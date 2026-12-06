@@ -89,6 +89,9 @@ STOP = set(norm(w).lower() for w in """the and for with from that this after int
 nba basketball report reports says said vs der die das und mit von für den dem des ein eine einer nach bei auf aus ist sind wird werden zum zur gegen auch noch nicht sich über unter wie was wer wieder jetzt nun
 basketball-bundesliga bundesliga sport spiel spieler trainer team sieg niederlage heute live""".split())
 
+IGNORE_SRC = set(CFG.get("ignore_sources", []))
+IGNORE_DOM = [d for d in CFG.get("ignore_sources", []) if "." in d]
+
 def tokens(t):
     return set(w for w in re.findall(r"[a-z0-9]{4,}", norm(t).lower()) if w not in STOP)
 
@@ -239,6 +242,7 @@ def main():
         age = (NOW - it["time"]).total_seconds() / 3600
         if age > maxh or age < -2 or not it["title"]: continue
         if len(it["title"].split()) < 4: continue
+        if it.get("source") in IGNORE_SRC or any(d in (it.get("link") or "") for d in IGNORE_DOM): continue  # Aggregatoren, die nur abschreiben
         key = norm(it["title"]).lower()[:90]
         if key in seen: continue
         seen.add(key)
@@ -256,11 +260,15 @@ def main():
     for it in items:
         best = None
         for c in clusters:
-            a, b = it["tok"], c["tok"]
-            j = len(a & b) / max(1, len(a | b))
-            shared = len(it["caps"] & c["caps"])
-            if j >= 0.34 or (shared >= 2 and j >= 0.22):
-                best = c; break
+            # mit der Leitmeldung und mit allen Wörtern des Themas vergleichen (keine Ketten über Nebenmeldungen)
+            for x in (c["items"][0], c):
+                a, b = it["tok"], x["tok"]
+                j = len(a & b) / max(1, len(a | b))
+                shared = len(it["caps"] & x["caps"])
+                # Vor- und Nachname allein (2 gemeinsame Namen) reichen nicht, es braucht mehr Überschneidung
+                if j >= 0.34 or (shared >= 3 and j >= 0.22) or (shared >= 2 and j >= 0.28):
+                    best = c; break
+            if best: break
         if best:
             best["items"].append(it); best["tok"] |= it["tok"]; best["caps"] |= it["caps"]
         else:
