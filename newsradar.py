@@ -99,10 +99,30 @@ IGNORE_DOM = [d for d in CFG.get("ignore_sources", []) if "." in d]
 def tokens(t):
     return set(w for w in re.findall(r"[a-z0-9]{4,}", norm(t).lower()) if w not in STOP)
 
-CAPSTOP = set("Basketball Bundesliga Sport Spiel Sieg Niederlage Team Trainer Coach Fans Fan Game Season Report News Live Video Heute Nach Gegen Warum Wie Was Der Die Das Ein Eine The And With After How Why What Who When NBA BBL".split())
+MONTHS = "January|February|March|April|May|June|July|August|September|October|November|December|Januar|Februar|März|Mai|Juni|Juli|Oktober|Dezember"
+CAPSTOP = set(MONTHS.split("|")) | set("Los Angeles New York Golden State Oklahoma Minnesota San Antonio Portland Trail Blazers Basketball Bundesliga Sport Spiel Sieg Niederlage Team Trainer Coach Fans Fan Game Season Report News Live Video Heute Nach Gegen Warum Wie Was Der Die Das Ein Eine The And With After How Why What Who When NBA BBL".split())
 GENERIC = re.compile(r"^(" + NBA_TEAMS + r"|Orlando|Charlotte|Brooklyn|Oklahoma|City|Bayern|Alba|ALBA|Berlin|Notes|Baskets|Basketball-Bundesliga|EuroLeague|Euroleague|Cup)$")
 def caps(t):
     return set(w for w in re.findall(r"\b[A-ZÄÖÜ][\wäöüÄÖÜß'.-]{2,}", t) if w not in CAPSTOP and not GENERIC.match(w))
+
+TEAM_ALIAS = {"cavs": "cavaliers", "mavs": "mavericks", "wolves": "timberwolves", "sixers": "76ers"}
+def teams(t):
+    return set(TEAM_ALIAS.get(w.lower(), w.lower()) for w in re.findall(r"\b(?:" + NBA_TEAMS + r")\b", t))
+
+def conflict(a, b):
+    """Zwei Meldungen über verschiedene Spieler oder Teams (z. B. gleiche Floskel „provide injury update on“
+    für Curry und Barrett) dürfen nicht über die Wortähnlichkeit zusammenfallen."""
+    da, db = a.get("dates", set()), b.get("dates", set())
+    if da and db and not (da & db):
+        return 2  # verschiedene Tage trennen immer (z. B. „Nightly Recap | December 4“ und „… December 5“)
+    pa, pb = a["caps"], b["caps"]
+    if pa and pb and not (pa & pb):
+        return True
+    ta, tb = a["teams"], b["teams"]
+    return bool(ta and tb and not (ta & tb))  # verschiedene Teams, z. B. zwei Spiele am selben Abend
+
+def dates(t):
+    return set(m.lower() for m in re.findall(r"(?:" + MONTHS + r")\s+\d{1,2}\b|\b\d{1,2}\.\s*(?:" + MONTHS + r")", t))
 
 def clean(s):
     s = html.unescape(re.sub(r"<[^>]+>", " ", html.unescape(s or "")))
@@ -285,7 +305,7 @@ def main():
         it["age"] = max(age, 0)
         it["s"] = score_item(it)
         if not it["s"]["basket"]: continue
-        it["tok"], it["caps"] = tokens(it["title"]), caps(it["title"])
+        it["tok"], it["caps"], it["teams"], it["dates"] = tokens(it["title"]), caps(it["title"]), teams(it["title"]), dates(it["title"])
         it["base"] = it["s"]["G"] + it["s"]["K"] + it["s"]["T"] + it["s"]["S"] + it["s"]["Q"]
         items.append(it)
     # Themen bündeln: gleiche Geschichte aus mehreren Quellen
@@ -300,13 +320,16 @@ def main():
                 j = len(a & b) / max(1, len(a | b))
                 shared = len(it["caps"] & x["caps"])
                 # Vor- und Nachname allein (2 gemeinsame Namen) reichen nicht, es braucht mehr Überschneidung
+                cf = conflict(it, x)
+                if cf == 2 or (cf and j < 0.6):
+                    continue
                 if j >= 0.34 or (shared >= 3 and j >= 0.22) or (shared >= 2 and j >= 0.28):
                     best = c; break
             if best: break
         if best:
-            best["items"].append(it); best["tok"] |= it["tok"]; best["caps"] |= it["caps"]
+            best["items"].append(it); best["tok"] |= it["tok"]; best["caps"] |= it["caps"]; best["teams"] |= it["teams"]; best["dates"] |= it["dates"]
         else:
-            clusters.append({"items": [it], "tok": set(it["tok"]), "caps": set(it["caps"])})
+            clusters.append({"items": [it], "tok": set(it["tok"]), "caps": set(it["caps"]), "teams": set(it["teams"]), "dates": set(it["dates"])})
     bbw = bbw_recent() + own_items
     out = []
     for c in clusters:
