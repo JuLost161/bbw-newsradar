@@ -94,5 +94,30 @@
   "points": -12.0,
   "reason": "FanDuel-Meldungen sind meist reine Vorberichte ohne neue Infos und damit wenig relevant, auch mit deutschem Spieler",
   "kind": "news"
+ },
+ {
+  "if": [
+   "comp:NBA",
+   "type:Verletzung"
+  ],
+  "unless": [
+   "star:Curry",
+   "star:Jalen Brunson",
+   "star:Paolo Banchero",
+   "star:Banchero",
+   "star:LeBron"
+  ],
+  "points": -4.0,
+  "reason": "Normale Verletzungsupdates zu Spielern ohne Star-Status oder Deutschland-Bezug sind wenig relevant (Note 5)",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "star:Paolo Banchero"
+  ],
+  "unless": [],
+  "points": 3.0,
+  "reason": "Banchero-Themen wurden durchweg als mittelmäßig relevant bewertet (Note 3), auch bei Verletzungen und Trade-Ideen",
+  "kind": "news"
  }
 ]
