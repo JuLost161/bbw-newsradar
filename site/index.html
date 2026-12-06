@@ -60,7 +60,7 @@ label.chk input{width:16px;height:16px;accent-color:var(--or)}
 .top .sc{color:var(--or)}.wichtig .sc{color:var(--navy)}.beobachten .sc,.rest .sc{color:var(--grey)}
 .srcline{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin-bottom:3px;font-size:13px;color:var(--mute)}
 .srcb{font:700 12px Inter,sans-serif;padding:2px 7px;border-radius:3px;background:var(--ink);color:var(--bg);text-decoration:none}
-.ttl{font-size:16.5px;font-weight:600;line-height:1.3;text-decoration:none}
+.ttl{font-size:19.5px;font-weight:600;line-height:1.3;text-decoration:none}
 .ttl:hover{text-decoration:underline}
 .sum{font-size:14.5px;margin:5px 0 0;max-width:72ch}
 .sum::before{content:"KI";font:700 9.5px Inter,sans-serif;letter-spacing:.06em;color:var(--mute);border:1px solid var(--rule);border-radius:3px;padding:1px 4px;margin-right:6px;vertical-align:2px}
@@ -68,10 +68,11 @@ label.chk input{width:16px;height:16px;accent-color:var(--or)}
 .tag{font-size:12px;padding:1px 7px;border-radius:3px;background:var(--panel);white-space:nowrap}
 .tag.de{background:color-mix(in srgb,var(--or) 16%,transparent)}
 .cov{font-size:13px;color:var(--warn);margin-top:6px}
-.fbrow{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:9px}
+.fbrow{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin-top:7px}
+.fbrow [data-cmt]{min-height:22px;height:22px;font-size:11.5px;padding:0 7px;color:var(--mute)}
 .fbrow>span{font-size:12.5px;color:var(--mute)}
 .grades{display:inline-flex}
-.grades button{width:32px;padding:0;border-radius:0;border-left-width:0;font-family:"Barlow Condensed",sans-serif;font-size:17px}
+.grades button{width:24px;min-height:20px;height:20px;padding:0;border-radius:0;border-left-width:0;font:700 12px/1 Inter,sans-serif}
 .grades button:first-child{border-left-width:1px;border-radius:4px 0 0 4px}
 .grades button:last-child{border-radius:0 4px 4px 0}
 .grades button{color:#fff;border-color:transparent;text-shadow:0 1px 1px rgba(0,0,0,.25)}
@@ -83,7 +84,7 @@ label.chk input{width:16px;height:16px;accent-color:var(--or)}
 .grades button[data-grade="6"]{background:#ec1c24}
 .grades button:hover{filter:brightness(1.1)}
 .grades:has([aria-pressed=true]) button:not([aria-pressed=true]){opacity:.35}
-.grades button[aria-pressed=true]{position:relative;z-index:1;box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--ink);transform:scale(1.08)}
+.grades button[aria-pressed=true]{position:relative;z-index:1;box-shadow:0 0 0 1.5px var(--bg),0 0 0 3px var(--ink)}
 .cmt{display:flex;gap:6px;flex:1 1 16em}
 .cmt input{flex:1}
 [hidden]{display:none!important}

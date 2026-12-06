@@ -72,6 +72,48 @@
       "url": "https://www.2basketballbundesliga.de/rss",
       "q": 8,
       "basket": true
+    },
+    {
+      "name": "Marc Stein (Bluesky)",
+      "url": "https://bsky.app/profile/thesteinline.bsky.social/rss",
+      "q": 10,
+      "basket": true
+    },
+    {
+      "name": "Shams Charania (via Bluesky)",
+      "url": "https://bsky.app/profile/shamsbot.bsky.social/rss",
+      "q": 10,
+      "basket": true
+    },
+    {
+      "name": "Jake Fischer (Bluesky)",
+      "url": "https://bsky.app/profile/jakelfischer.bsky.social/rss",
+      "q": 9,
+      "basket": true
+    },
+    {
+      "name": "Michael Scotto (Bluesky)",
+      "url": "https://bsky.app/profile/mikeascotto.bsky.social/rss",
+      "q": 8,
+      "basket": true
+    },
+    {
+      "name": "Underdog NBA (Bluesky)",
+      "url": "https://bsky.app/profile/underdognba.bsky.social/rss",
+      "q": 6,
+      "basket": true
+    },
+    {
+      "name": "Eurohoops (Bluesky)",
+      "url": "https://bsky.app/profile/eurohoops.bsky.social/rss",
+      "q": 8,
+      "basket": true
+    },
+    {
+      "name": "BasketNews (Bluesky)",
+      "url": "https://bsky.app/profile/basketnews.bsky.social/rss",
+      "q": 8,
+      "basket": true
     }
   ],
   "google_news": [
@@ -310,6 +352,30 @@
       "q": "site:kicker.de basketball when:3d",
       "lang": "de",
       "q_score": 8,
+      "basket": true
+    },
+    {
+      "q": "\"Shams Charania\" when:1d",
+      "lang": "en",
+      "q_score": 9,
+      "basket": true
+    },
+    {
+      "q": "\"Marc Stein\" when:2d",
+      "lang": "en",
+      "q_score": 9,
+      "basket": true
+    },
+    {
+      "q": "\"Jake Fischer\" when:2d",
+      "lang": "en",
+      "q_score": 9,
+      "basket": true
+    },
+    {
+      "q": "\"Chris Haynes\" NBA when:2d",
+      "lang": "en",
+      "q_score": 9,
       "basket": true
     }
   ],

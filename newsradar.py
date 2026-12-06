@@ -113,11 +113,18 @@ def parse_items(xml):
         src = re.search(r"<source[^>]*>(.*?)</source>", block)
         date = g("pubDate") or g("published") or g("updated") or g("dc:date")
         try:
-            dt = parsedate_to_datetime(date) if "," in date or re.match(r"\w{3} ", date) else datetime.fromisoformat(date.replace("Z", "+00:00"))
+            try:
+                dt = parsedate_to_datetime(date)
+            except Exception:
+                dt = datetime.fromisoformat(date.replace("Z", "+00:00"))
             if dt.tzinfo is None: dt = dt.replace(tzinfo=timezone.utc)
         except Exception:
             continue
-        out.append({"title": clean(g("title")), "link": clean(link), "time": dt, "desc": clean(g("description"))[:260],
+        title = clean(g("title"))
+        if not title:  # Social-Media-Posts (Bluesky) haben keinen Titel: Posttext als Titel
+            txt = re.sub(r"https?://\S+|\b\S+\.(com|net|ly|co)/\S*", "", clean(g("description"))).strip()
+            title = (txt[:180].rsplit(" ", 1)[0] + " …") if len(txt) > 180 else txt
+        out.append({"title": title, "link": clean(link), "time": dt, "desc": clean(g("description"))[:260],
                     "gsource": clean(src.group(1)) if src else None})
     return out
 
