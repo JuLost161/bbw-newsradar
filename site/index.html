@@ -74,8 +74,6 @@ label.chk input{width:16px;height:16px;accent-color:var(--or)}
 .item.done .sc{text-decoration:line-through;text-decoration-thickness:3px}
 .okb{display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:700;padding:1px 8px;border-radius:5px;background:#12b347;color:#fff}
 .fbrow{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin-top:7px}
-.fbrow .write{min-height:22px;height:22px;font-size:11.5px;padding:0 8px;display:inline-flex;align-items:center;border-radius:6px;background:#d97757;color:#fff;font-weight:600;text-decoration:none}
-.fbrow .write:hover{background:#c4623f}
 .fbrow [data-cmt]{min-height:22px;height:22px;font-size:11.5px;padding:0 7px;color:var(--mute)}
 .fbrow>span{font-size:12.5px;color:var(--mute)}
 .grades{display:inline-flex}
@@ -130,7 +128,7 @@ label.chk input{width:16px;height:16px;accent-color:var(--or)}
 .merk summary{cursor:pointer;font-weight:700;font-size:14px}
 .merk button.who{min-height:20px;height:20px;padding:0 7px;font-size:11.5px;font-weight:400;margin-left:4px}
 .merk ul{list-style:none;margin:4px 0 2px;padding:0}
-.merk li{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:4px 10px;align-items:center;padding:6px 0;border-top:1px solid var(--rule)}
+.merk li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;align-items:center;padding:6px 0;border-top:1px solid var(--rule)}
 .merk li a.mt{font-weight:600;font-size:14px;color:inherit}
 .merk li .mm{display:block;font-size:12px;color:var(--mute)}
 .merk li button.rm{min-height:24px;height:24px;padding:0 8px;font-size:14px;color:var(--mute)}
@@ -505,7 +503,7 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)syncMerk()
 function renderMerk(){
   const E=Object.entries(merk).sort((a,b)=>b[1].t-a[1].t);
   $('n-merk').textContent=E.length;$('merk').hidden=!E.length;$('merk-n').innerHTML='('+E.length+')'+(who?` · ${esc(who)} <button class="who" data-who>Name ändern</button>`:' · nur auf diesem Gerät <button class="who" data-who>Name festlegen</button>');
-  $('merk-list').innerHTML=E.map(([id,m])=>`<li><div><a class="mt" href="${esc(safeUrl(m.link))}" target="_blank" rel="noopener">${esc(m.title)}</a><span class="mm">${esc(m.source)} · gemerkt ${esc(knownAt(new Date(m.t).toISOString()))}${(D.items||[]).some(i=>i.id===id)?'':' · nicht mehr im Radar'}</span></div><a class="write" href="${esc(claudeUrl(m))}" data-cmd="${esc('/news '+(m.link||''))}">News schreiben ↗</a><button class="rm" data-merk="${esc(id)}" aria-label="Von der Merkliste entfernen">×</button></li>`).join('');
+  $('merk-list').innerHTML=E.map(([id,m])=>`<li><div><a class="mt" href="${esc(safeUrl(m.link))}" target="_blank" rel="noopener">${esc(m.title)}</a><span class="mm">${esc(m.source)} · gemerkt ${esc(knownAt(new Date(m.t).toISOString()))}${(D.items||[]).some(i=>i.id===id)?'':' · nicht mehr im Radar'}</span></div><button class="rm" data-merk="${esc(id)}" aria-label="Von der Merkliste entfernen">×</button></li>`).join('');
 }
 
 // ---------- Feedback: Note 1–6 + Kommentar ----------
@@ -535,15 +533,9 @@ document.addEventListener('submit',e=>{const f=e.target.closest('[data-cform]');
 
 // ---------- News ----------
 const knownAt=iso=>{const d=new Date(iso),hm=d.toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'})+' Uhr';return dayKey(iso)===dayKey(new Date().toISOString())?hm:d.toLocaleDateString('de-DE',{weekday:'short',day:'2-digit',month:'2-digit'})+', '+hm};
-// „News schreiben“: kopiert „/news <Artikel-Link>“ in die Zwischenablage und öffnet einen neuen Claude-Chat.
-// Die Claude-App lässt Befehle mit „/“ aus Links bewusst nicht vorausfüllen, darum der Weg über die Zwischenablage.
-// Link: wenn möglich der direkte Link einer Quelle statt des verschlüsselten Google-News-Links.
+// Link eines Themas: wenn möglich der direkte Link einer Quelle statt des verschlüsselten Google-News-Links.
 const realLink=x=>!/news\.google\./.test(x.link||'')?x.link:((x.sources||[]).find(s=>s.link&&!/news\.google\./.test(s.link))||{}).link||x.link;
-const claudeUrl=()=>'claude://claude.ai/new';
-document.addEventListener('click',e=>{const a=e.target.closest('a.write[data-cmd]');if(!a)return;
-  const t=a.dataset.cmd,old=()=>{const ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand('copy')}catch(_){}ta.remove()};
-  try{navigator.clipboard.writeText(t).catch(old)}catch(_){old()}
-  toast('„/news …“ kopiert – im Chat mit ⌘V einfügen');});
+
 // Benotete Themen werden eingeklappt (Platz sparen); erst ein Klick auf „Aufklappen“ zeigt sie wieder ganz.
 const openSet=new Set();
 function renderNews(){
@@ -570,7 +562,7 @@ function renderNews(){
 ${fold?`<div class="foldrow"><span class="g g${f.grade}">Note ${f.grade}</span>${merk[x.id]?'<span class="mm">★ gemerkt</span>':''}${f.comment?`<span class="mycmt">„${esc(f.comment)}“</span>`:''}<button class="unfold" data-unfold="${esc(x.id)}" aria-expanded="false">Aufklappen ▾</button></div>`:`${x.summary?`<p class="sum">${esc(x.summary)}</p>`:''}
 <div class="tags"><span class="tag">${esc(x.comp)}</span><span class="tag">${esc(x.type)}</span>${x.german.slice(0,4).map(g=>`<span class="tag de">${esc(g)}</span>`).join('')}</div>
 ${x.covered?`<div class="cov">↗ Unser Artikel: <a href="${esc(safeUrl(x.covered.url))}" target="_blank" rel="noopener">${esc(x.covered.title)}</a></div>`:''}
-<div class="fbrow"><span>Relevanz:</span><span class="grades" role="group" aria-label="Note von 1 sehr relevant bis 6 nicht relevant">${[1,2,3,4,5,6].map(n=>`<button data-grade="${n}" data-id="${esc(x.id)}" aria-pressed="${f.grade===n}" title="${n===1?'sehr relevant':n===6?'überhaupt nicht relevant':'Note '+n}">${n}</button>`).join('')}</span><button data-merk="${esc(x.id)}" aria-pressed="${!!merk[x.id]}">${merk[x.id]?'★ Gemerkt':'☆ Merken'}</button><a class="write" href="${esc(claudeUrl(x))}" data-cmd="${esc('/news '+realLink(x))}" title="Kopiert „/news“ + Artikel-Link und öffnet einen neuen Claude-Chat">News schreiben ↗</a><button data-cmt="${esc(x.id)}">${f.comment?'Kommentar ändern':'Kommentar'}</button>${f.comment?`<span class="mycmt">„${esc(f.comment)}“</span>`:''}
+<div class="fbrow"><span>Relevanz:</span><span class="grades" role="group" aria-label="Note von 1 sehr relevant bis 6 nicht relevant">${[1,2,3,4,5,6].map(n=>`<button data-grade="${n}" data-id="${esc(x.id)}" aria-pressed="${f.grade===n}" title="${n===1?'sehr relevant':n===6?'überhaupt nicht relevant':'Note '+n}">${n}</button>`).join('')}</span><button data-merk="${esc(x.id)}" aria-pressed="${!!merk[x.id]}">${merk[x.id]?'★ Gemerkt':'☆ Merken'}</button><button data-cmt="${esc(x.id)}">${f.comment?'Kommentar ändern':'Kommentar'}</button>${f.comment?`<span class="mycmt">„${esc(f.comment)}“</span>`:''}
 <form class="cmt" id="c-${esc(x.id)}" data-cform="${esc(x.id)}" hidden><input type="text" maxlength="400" placeholder="z. B. wenig relevant, bei den Nets zählt vor allem Moritz Wagner" value="${esc(f.comment||'')}" aria-label="Kommentar"><button>Senden</button></form></div>
 <details class="why"><summary>Warum dieser Score</summary><div class="parts">${parts}</div>
 <ol class="srcs">${x.sources.map(s=>`<li><a href="${esc(safeUrl(s.link))}" target="_blank" rel="noopener">${esc(s.title)}</a> · ${esc(s.name)} · ${esc(ago(new Date(s.time)))}</li>`).join('')}</ol></details>${f.grade?`<button class="unfold" data-fold="${esc(x.id)}" aria-expanded="true">Einklappen ▴</button>`:''}`}
