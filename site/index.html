@@ -137,6 +137,11 @@ label.chk input{width:16px;height:16px;accent-color:var(--or)}
 .fbrow [data-merk][aria-pressed=true]{background:#ffb300;color:#14171c;border-color:#ffb300}
 .c-merk[aria-pressed=true]{background:#ffb300;color:#14171c;border-color:#ffb300}
 .tlist{list-style:none;margin:0;padding:0}
+.potn{margin:10px 0 4px;padding:12px 14px;border-left:4px solid var(--or);background:color-mix(in srgb,var(--or) 12%,transparent)}
+.potn .lbl{font:700 11px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--or)}
+.potn .nm{font:700 26px/1.15 "Barlow Condensed",sans-serif;display:flex;align-items:center;gap:8px;margin-top:3px}
+.potn .ln{font-weight:600;font-size:15px;margin-top:2px}.potn .meta{font-size:13px;color:var(--mute);margin-top:3px}
+.also{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}.also .chip{text-decoration:none;color:inherit}.also .chip small{color:var(--mute)}
 .h24{font-size:13px;color:var(--mute);margin:8px 0 0}
 .pgrp{font:700 12px Inter,sans-serif;letter-spacing:.08em;color:var(--mute);margin:14px 0 2px;text-transform:uppercase}
 .prow{display:grid;grid-template-columns:46px 34px minmax(0,1fr) auto;gap:4px 10px;align-items:center;padding:8px 2px;border-bottom:1px solid var(--rule)}
@@ -274,7 +279,7 @@ td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 <section class="col" aria-labelledby="h-res">
 <div class="colhead">
 <h2 id="h-res">Ergebnisse <small id="n-res"></small></h2>
-<div class="sub" role="tablist"><button role="tab" data-v="top" aria-selected="true">Top-Leistungen</button><button role="tab" data-v="ger" aria-selected="false">Deutsche im Einsatz</button><button role="tab" data-v="games" aria-selected="false">Spiele</button></div>
+<div class="sub" role="tablist"><button role="tab" data-v="ger" aria-selected="true">Spieler</button><button role="tab" data-v="games" aria-selected="false">Spiele</button></div>
 <div class="chips" id="days" role="group" aria-label="Tag"></div>
 <button class="chip mfilt" id="rfbtn" data-sheet="rfilters" type="button">Filter</button>
 <div class="filters" id="rfilters">
@@ -284,12 +289,11 @@ td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 <label class="chk"><input type="checkbox" id="rDe"> Deutscher Bezug</label>
 <label class="chk"><input type="checkbox" id="rLive"> Nur live</label>
 </div>
-<p class="h24" id="h24">Spiele der letzten 24 Stunden</p>
+<p class="h24" id="h24">Leistungen der letzten 24 Stunden</p>
 <p class="warn" id="rwarn" hidden></p>
 </div>
-<ul id="tlist" class="tlist"></ul>
 <div id="rlist" hidden></div>
-<div id="glist" hidden></div>
+<div id="glist"></div>
 </section>
 </main>
 
@@ -360,7 +364,7 @@ const ago=t=>{const m=Math.round((Date.now()-t)/60000);if(m<1)return 'gerade ebe
 const toast=t=>{const e=$('toast');e.textContent=t;e.classList.add('on');setTimeout(()=>e.classList.remove('on'),2000)};
 const tierOf=s=>s>=70?'top':s>=50?'wichtig':s>=35?'beobachten':'rest';
 const PART=[['G','Deutscher Bezug',40],['K','Wettbewerb',15],['T','Nachrichtentyp',20],['S','Starfaktor',10],['Q','Quelle',10],['C','Bestätigung',15]];
-let D=null,tierSel='',rview='top',fb={},daySel=null;  // null -> beim ersten Aufbau „Heute“
+let D=null,tierSel='',rview='ger',fb={},daySel=null;  // null -> beim ersten Aufbau „Heute“
 const dayKey=iso=>new Date(iso).toLocaleDateString('sv-SE',{timeZone:'Europe/Berlin'});
 function renderDays(){
   const today=new Date(),days=[];
@@ -492,18 +496,7 @@ function renderRes(){
   const flt=rview==='games',in24=iso=>Date.now()-new Date(iso).getTime()<864e5;
   $('days').hidden=!flt;$('rfilters').hidden=!flt;$('h24').hidden=flt;$('rfbtn').hidden=!flt;
   if(flt&&daySel==='next'){renderPreview($('rlist'),false);return}
-  if(rview==='top'){
-    // Top 10 Leistungen nicht-deutscher Spieler plus alle Deutschen, gemeinsam nach Klasse der Leistung sortiert
-    const ok=l=>!l.dnp&&l.perf!=null&&in24(l.start);
-    const others=(D.topLines||[]).filter(ok).sort((a,b)=>b.perf-a.perf).slice(0,10);
-    let T=[...others,...(D.germanLines||[]).filter(ok)];
-    T.sort((a,b)=>b.perf-a.perf);
-    $('tlist').innerHTML=T.length?T.map((l,i)=>{
-      const t=new Date(l.start).getTime()+2*3600000;
-      return `<li class="trow${l.de?' de':''}"><span class="rk">${i+1}</span>${logo(l)}<div><span class="nm${l.de?' de':''}">${l.star?'★ ':''}${esc(l.name)}</span><span class="ttag">${esc(l.tag)}</span>
-<div class="meta">${esc(l.text)} · ${esc(l.team)} ${l.won===null?'<span class="live">LIVE</span>':l.won?'Sieg':'Niederlage'} gegen ${esc(l.opp)} ${esc(l.result)} · ${l.won===null?'läuft':esc(ago(t))}</div></div>
-${l.link?`<a class="bx" href="${esc(safeUrl(l.link))}" target="_blank" rel="noopener">Boxscore ↗</a>`:'<span></span>'}</li>`}).join(''):'<p class="empty">Keine besonderen Leistungen in den letzten 24 Stunden.</p>';
-  } else if(rview==='games'){
+  if(rview==='games'){
     let L=R.filter(g=>(!daySel||dayKey(g.start)===daySel)&&(!fc||g.comp===fc)&&(!de||g.parts.D>0||g.germans.length)&&(!lv||g.state==='live')&&match(g.home.name+' '+g.away.name+' '+g.reasons.join(' ')+' '+g.germans.map(x=>x.name).join(' ')));
     if($('rSort').value)L=[...L].sort((a,b)=>gEnd(b)-gEnd(a));
     $('rlist').innerHTML=L.length?L.map(g=>{
@@ -521,8 +514,17 @@ ${ger.length?`<ul class="glines">${ger.slice(0,3).map(l=>`<li><span class="de">$
 ${tops.length?`<p class="tops">Topscorer: ${tops.slice(0,4).map(p=>`<b>${esc(p.name)}</b> ${p.pts}`).join(' · ')}</p>`:''}
 </div></article>`}).join(''):'<p class="empty">Keine Spiele für diese Filter.</p>';
   } else {
+    // Reiter „Spieler“: Spieler der Nacht (beste Leistung der letzten 24 Std.), weitere Stars als Chips, dann alle Deutschen
+    const ok=l=>!l.dnp&&l.perf!=null&&in24(l.start);
+    const best=new Map();for(const l of [...(D.topLines||[]),...(D.germanLines||[])].filter(ok)){const k=l.name.toLowerCase();if(!best.has(k)||best.get(k).perf<l.perf)best.set(k,l)}
+    const B=[...best.values()].sort((a,b)=>b.perf-a.perf),hero=B[0],also=B.slice(1).filter(l=>!l.de).slice(0,6);
+    const res=l=>`${esc(l.team)} · ${l.won===null?'<span class="live">LIVE</span> gegen '+esc(l.opp):(l.won?'Sieg':'Niederlage')+' gegen '+esc(l.opp)+' '+esc(l.result)}`;
+    const top=hero?`<div class="potn${hero.de?' de':''}"><div class="lbl">Spieler der Nacht</div>
+<div class="nm">${logo(hero)}${esc(hero.name)}${hero.tag?`<span class="ttag">${esc(hero.tag)}</span>`:''}</div>
+<div class="ln">${esc(hero.text)}</div><div class="meta">${res(hero)}${hero.link?` · <a href="${esc(safeUrl(hero.link))}" target="_blank" rel="noopener">Boxscore ↗</a>`:''}</div></div>
+${also.length?`<div class="pgrp">Auch stark</div><div class="also">${also.map(l=>`<a class="chip" ${l.link?`href="${esc(safeUrl(l.link))}" target="_blank" rel="noopener"`:''} title="${esc(l.text+' · '+l.team)}">${esc(l.name)} <b>${l.st&&l.st.pts!=null?l.st.pts:''}</b>${l.tag&&/Double/.test(l.tag)?` <small>${esc(l.tag.replace(/.*?(Triple|Double)-Double.*/,'$1-Double'))}</small>`:''}</a>`).join('')}</div>`:''}`:'';
     let G=(D.germanLines||[]).filter(l=>!l.dnp&&in24(l.start));
-    $('glist').innerHTML=G.length?G.map(l=>{
+    $('glist').innerHTML=top+'<div class="pgrp">Deutsche im Einsatz</div>'+(G.length?G.map(l=>{
       const s=l.st||{},t=new Date(l.start).getTime()+2*3600000;
       const stat=(v,lab,hi)=>`<div class="stat${hi?' hi':''}"><b>${v}</b><span>${lab}</span></div>`;
       const pct=(m,a)=>a?` (${Math.round(m/a*100)} %)`:'';
@@ -531,12 +533,12 @@ ${tops.length?`<p class="tops">Topscorer: ${tops.slice(0,4).map(p=>`<b>${esc(p.n
 <div class="ctx">${esc(l.team)} · ${esc(l.comp)} · ${l.won===null?'läuft':l.won?'<span class="w">Sieg</span>':'<span class="lo">Niederlage</span>'} gegen ${esc(l.opp)}, ${esc(l.result)}</div>
 <div class="statrow">${stat(s.pts??l.pts,'PUNKTE',(s.pts??l.pts)>=20)}${s.reb!==undefined?stat(s.reb,'REBOUNDS',s.reb>=10):''}${s.ast!==undefined?stat(s.ast,'ASSISTS',s.ast>=10):''}${s.stl>=2?stat(s.stl,'STEALS'):''}${s.blk>=2?stat(s.blk,'BLOCKS'):''}<div class="stat gs"><b>${l.gs}</b><span>GAME SCORE</span></div></div>
 <div class="shoot">${s.min!==undefined?`<span>${esc(s.min)} Min.</span>`:''}${s.fga?`<span>Feld ${s.fgm}/${s.fga}${pct(s.fgm,s.fga)}</span>`:''}${s.tpa?`<span>Dreier ${s.tpm}/${s.tpa}</span>`:''}${s.fta?`<span>Freiwürfe ${s.ftm}/${s.fta}</span>`:''}${l.tags&&l.tags.length?`<span>${esc(l.tags.join(', '))}</span>`:''}${l.link?`<a href="${esc(safeUrl(l.link))}" target="_blank" rel="noopener">Boxscore ↗</a>`:''}</div>
-</div>`}).join(''):'<p class="empty">Keine Einsätze deutscher Spieler im Ausland in den letzten 24 Stunden.</p>';
+</div>`}).join(''):'<p class="empty">Keine Einsätze deutscher Spieler im Ausland in den letzten 24 Stunden.</p>');
   }
   const bad=Object.entries(D.resultSources||{}).filter(([k,v])=>typeof v==='string'&&k!=='bbw');
   $('rwarn').hidden=!bad.length;$('rwarn').textContent=bad.length?'Gerade nicht erreichbar: '+bad.map(([k])=>k).join(', '):'';
 }
-document.querySelector('.sub').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;rview=b.dataset.v;document.querySelectorAll('.sub button').forEach(x=>x.setAttribute('aria-selected',x===b));$('tlist').hidden=rview!=='top';$('rlist').hidden=rview!=='games';$('glist').hidden=rview!=='ger';$('rDe').parentElement.hidden=rview!=='games';renderRes()});
+document.querySelector('.sub').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;rview=b.dataset.v;document.querySelectorAll('.sub button').forEach(x=>x.setAttribute('aria-selected',x===b));$('rlist').hidden=rview!=='games';$('glist').hidden=rview!=='ger';$('rDe').parentElement.hidden=rview!=='games';renderRes()});
 // Mobil: Wischen zwischen News und Ergebnissen, Reiterleiste und Punkte synchron halten
 (()=>{
   const main=document.querySelector('main'),tabs=[...document.querySelectorAll('.mtabs button')],dots=[...document.querySelectorAll('.mdots i')];
