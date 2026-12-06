@@ -1,5 +1,5 @@
 {
-"since": 1796595282,
+"since": 1796595409,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -1677,6 +1677,104 @@
 },
 "title": "Stephen Curry names the positive side of his recent injury absence",
 "score": 72
+},
+{
+"mid": "Kj6K7sqr13vB",
+"t": 1796595285,
+"id": "7d4633fffe",
+"kind": "news",
+"grade": 2,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yahoo Sports",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 4.0,
+"S": 10.0,
+"Q": 6.0,
+"C": 15.0
+},
+"title": "Warriors’ Stephen Curry Reveals His Son’s Unexpected Favorite NBA Player",
+"score": 76
+},
+{
+"mid": "u4kQWGiF22Ji",
+"t": 1796595398,
+"id": "f9d67c9a9a",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "Das ist ein Rückblick zu einem Spiel vor zehn Jahren. Entsprechend irrelevant heute.",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:Substack"
+],
+"parts": {
+"G": 16.0,
+"K": 15.0,
+"T": 8.0,
+"S": 0.0,
+"Q": 4.0,
+"C": 0.0
+},
+"title": "Unfortunately, his big night was ruined as Washington lost to the Orlando Magic 116-124.",
+"score": 40
+},
+{
+"mid": "JrkeVdiJ1Wys",
+"t": 1796595399,
+"id": "f9d67c9a9a",
+"kind": "news",
+"grade": 6,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:Substack"
+],
+"parts": {
+"G": 16.0,
+"K": 15.0,
+"T": 8.0,
+"S": 0.0,
+"Q": 4.0,
+"C": 0.0
+},
+"title": "Unfortunately, his big night was ruined as Washington lost to the Orlando Magic 116-124.",
+"score": 40
+},
+{
+"mid": "Hh9ZA42lUHZM",
+"t": 1796595409,
+"id": "feec90a0da",
+"kind": "news",
+"grade": 3,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:HoopsHype"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 16.0,
+"S": 0.0,
+"Q": 8.0,
+"C": 0.0
+},
+"title": "OG Anunoby ruled out against Wizards",
+"score": 45
 }
 ]
 }

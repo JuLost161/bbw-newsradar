@@ -289,5 +289,26 @@
 "Q": 8,
 "C": 10
 }
+},
+{
+"id": "56ff44fae0",
+"t": "2026-12-06T22:19:22.961521+00:00",
+"title": "Stephen Curry back at Warriors practice as he nears return",
+"bbw": "NBA - Golden State Warriors hoffen auf Rückkehr von Stephen Curry gegen die New Orleans Pelicans",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ESPN",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 9,
+"C": 6
+}
 }
 ]
