@@ -1,5 +1,5 @@
 {
-"since": 1796582810,
+"since": 1796583200,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -160,6 +160,106 @@
 },
 "title": "Nets’ Nolan Traore on injury rehab process: ‘part of the journey’",
 "score": 56
+},
+{
+"mid": "W5ERSVnXBV3E",
+"t": 1796583115,
+"id": "8a9b690927",
+"kind": "news",
+"grade": 5,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Eurohoops",
+"ger:Iisalo"
+],
+"parts": {
+"G": 16.0,
+"K": 15.0,
+"T": 4.0,
+"S": 8.0,
+"Q": 8.0,
+"C": 6.0
+},
+"title": "Celtics and Grizzlies in the NBA Cup semifinals, Avdija didn’t make it",
+"score": 52
+},
+{
+"mid": "dnuL0BpeyjRH",
+"t": 1796583126,
+"id": "8a9b690927",
+"kind": "news",
+"grade": 5,
+"label": null,
+"comment": "Spielberichte decken wir selbst ab",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Eurohoops",
+"ger:Iisalo"
+],
+"parts": {
+"G": 16.0,
+"K": 15.0,
+"T": 4.0,
+"S": 8.0,
+"Q": 8.0,
+"C": 6.0
+},
+"title": "Celtics and Grizzlies in the NBA Cup semifinals, Avdija didn’t make it",
+"score": 52
+},
+{
+"mid": "GPMEf3qJLPtt",
+"t": 1796583199,
+"id": "04269f15d2",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "das video ist schon einen monat alt. dazu handelt es sich lediglich um einen highlight-clip. videos sind nur mit o-tönen relevant",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:ESPN",
+"ger:Moritz Wagner"
+],
+"parts": {
+"G": 34.0,
+"K": 15.0,
+"T": 6.0,
+"S": 0.0,
+"Q": 9.0,
+"C": 0.0
+},
+"title": "Moritz Wagner somehow gets the and-1 to fall",
+"score": 50
+},
+{
+"mid": "18nQYasFMnL2",
+"t": 1796583200,
+"id": "04269f15d2",
+"kind": "news",
+"grade": 6,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:ESPN",
+"ger:Moritz Wagner"
+],
+"parts": {
+"G": 34.0,
+"K": 15.0,
+"T": 6.0,
+"S": 0.0,
+"Q": 9.0,
+"C": 0.0
+},
+"title": "Moritz Wagner somehow gets the and-1 to fall",
+"score": 50
 }
 ]
 }

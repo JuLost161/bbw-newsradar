@@ -1,0 +1,41 @@
+[
+ {
+  "if": [
+   "comp:NBA",
+   "title:Nets"
+  ],
+  "unless": [
+   "ger:Moritz Wagner"
+  ],
+  "points": -8.0,
+  "reason": "Bei den Nets ist primär Moritz Wagner relevant; Nets-Themen ohne ihn haben kaum deutschen Bezug",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "type:Spielbericht"
+  ],
+  "unless": [],
+  "points": -8.0,
+  "reason": "Spielberichte deckt die Redaktion selbst ab",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "title:Highlight"
+  ],
+  "unless": [],
+  "points": -12.0,
+  "reason": "Reine Highlight-Clips sind nicht relevant; Videos nur mit O-Tönen interessant",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "title:Highlights"
+  ],
+  "unless": [],
+  "points": -12.0,
+  "reason": "Reine Highlight-Clips sind nicht relevant; Videos nur mit O-Tönen interessant",
+  "kind": "news"
+ }
+]

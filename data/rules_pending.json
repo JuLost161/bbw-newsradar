@@ -1,27 +1,4 @@
 {
- "processed": 0,
- "open": [
-  {
-   "title": "Darum spielt Franz Wagner so gut wie noch nie!",
-   "grade": null,
-   "comment": "wenig relevant, da keine neuen informationen",
-   "features": [
-    "comp:NBA",
-    "type:Meldung",
-    "src:Sport Bild",
-    "ger:Franz Wagner",
-    "ger:Wagner"
-   ]
-  },
-  {
-   "title": "Nets’ Nolan Traore on injury rehab process: ‘part of the journey’",
-   "grade": 5,
-   "comment": "wenig relevant, da kaum deutscher bezug. bei den nets ist primär moritz wagner relevant",
-   "features": [
-    "comp:NBA",
-    "type:Verletzung",
-    "src:New York Post"
-   ]
-  }
- ]
+ "processed": 1796583199,
+ "open": []
 }
