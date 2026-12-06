@@ -142,6 +142,7 @@ label.chk input{width:16px;height:16px;accent-color:var(--or)}
 .potn .nm{font:700 26px/1.15 "Barlow Condensed",sans-serif;display:flex;align-items:center;gap:8px;margin-top:3px}
 .potn .ln{font-weight:600;font-size:15px;margin-top:2px}.potn .meta{font-size:13px;color:var(--mute);margin-top:3px}
 .also{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}.also .chip{text-decoration:none;color:inherit}.also .chip small{color:var(--mute)}
+.lvchip .ldot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#e53935;margin-right:5px;vertical-align:1px;animation:pulse 1.2s ease-in-out infinite}
 .h24{font-size:13px;color:var(--mute);margin:8px 0 0}
 .pgrp{font:700 12px Inter,sans-serif;letter-spacing:.08em;color:var(--mute);margin:14px 0 2px;text-transform:uppercase}
 .prow{display:grid;grid-template-columns:46px 34px minmax(0,1fr) auto;gap:4px 10px;align-items:center;padding:8px 2px;border-bottom:1px solid var(--rule)}
@@ -287,7 +288,6 @@ td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 <select id="rComp" aria-label="Wettbewerb"><option value="">Alle Wettbewerbe</option></select>
 <input type="search" id="rQ" placeholder="Suche: Bayern, Bonga, Magic …" aria-label="Suche in Ergebnissen">
 <label class="chk"><input type="checkbox" id="rDe"> Deutscher Bezug</label>
-<label class="chk"><input type="checkbox" id="rLive"> Nur live</label>
 </div>
 <p class="h24" id="h24">Leistungen der letzten 24 Stunden</p>
 <p class="warn" id="rwarn" hidden></p>
@@ -364,14 +364,16 @@ const ago=t=>{const m=Math.round((Date.now()-t)/60000);if(m<1)return 'gerade ebe
 const toast=t=>{const e=$('toast');e.textContent=t;e.classList.add('on');setTimeout(()=>e.classList.remove('on'),2000)};
 const tierOf=s=>s>=70?'top':s>=50?'wichtig':s>=35?'beobachten':'rest';
 const PART=[['G','Deutscher Bezug',40],['K','Wettbewerb',15],['T','Nachrichtentyp',20],['S','Starfaktor',10],['Q','Quelle',10],['C','Bestätigung',15]];
-let D=null,tierSel='',rview='ger',fb={},daySel=null;  // null -> beim ersten Aufbau „Heute“
+let D=null,tierSel='',rview='ger',fb={},daySel=null,dayAuto=true;  // automatisch: „Live“, wenn Spiele laufen, sonst „Heute“ – bis man selbst einen Tag wählt
 const dayKey=iso=>new Date(iso).toLocaleDateString('sv-SE',{timeZone:'Europe/Berlin'});
 function renderDays(){
   const today=new Date(),days=[];
   for(let i=0;i<7;i++){const d=new Date(today.getTime()-i*864e5);days.push([d.toLocaleDateString('sv-SE',{timeZone:'Europe/Berlin'}),i===0?'Heute':i===1?'Gestern':d.toLocaleDateString('de-DE',{weekday:'short',day:'2-digit',month:'2-digit',timeZone:'Europe/Berlin'})])}
-  if(daySel===null)daySel=days[0][0];
+  const nLive=(D.results||[]).filter(g=>g.state==='live').length;
+  if(dayAuto||daySel===null||(daySel==='live'&&!nLive))daySel=nLive?'live':days[0][0];
   const cnt=k=>(D.results||[]).filter(g=>dayKey(g.start)===k).length;
   $('days').innerHTML=`<button class="chip" data-day="next" aria-pressed="${daySel==='next'}"><b>${(D.upcoming||[]).length}</b>Nächste 24 Std.</button>`
+    +`<button class="chip lvchip" data-day="live" aria-pressed="${daySel==='live'}"${nLive?'':' disabled style="opacity:.4"'}><b>${nLive}</b><i class="ldot"></i>Live</button>`
     +days.map(([k,l])=>`<button class="chip" data-day="${k}" aria-pressed="${daySel===k}"${cnt(k)||daySel===k?'':' disabled style="opacity:.4"'}><b>${cnt(k)}</b>${esc(l)}</button>`).join('')
     +`<button class="chip" data-day="" aria-pressed="${!daySel}">Alle 7 Tage</button>`;
 }
@@ -489,7 +491,7 @@ function renderPreview(el,onlyGer){
 function renderRes(){
   if(!D)return;
   const R=D.results||[];
-  const fc=$('rComp').value,q=$('rQ').value.trim().toLowerCase(),de=$('rDe').checked,lv=$('rLive').checked;
+  const fc=$('rComp').value,q=$('rQ').value.trim().toLowerCase(),de=$('rDe').checked;
   const match=(txt)=>!q||txt.toLowerCase().includes(q);
   $('rDe').parentElement.hidden=rview!=='games';
   // Tagesfilter und Filter gibt es nur im Reiter „Spiele“; Top-Leistungen und Deutsche zeigen immer die letzten 24 Stunden
@@ -497,7 +499,7 @@ function renderRes(){
   $('days').hidden=!flt;$('rfilters').hidden=!flt;$('h24').hidden=flt;$('rfbtn').hidden=!flt;
   if(flt&&daySel==='next'){renderPreview($('rlist'),false);return}
   if(rview==='games'){
-    let L=R.filter(g=>(!daySel||dayKey(g.start)===daySel)&&(!fc||g.comp===fc)&&(!de||g.parts.D>0||g.germans.length)&&(!lv||g.state==='live')&&match(g.home.name+' '+g.away.name+' '+g.reasons.join(' ')+' '+g.germans.map(x=>x.name).join(' ')));
+    let L=R.filter(g=>(!daySel||(daySel==='live'?g.state==='live':dayKey(g.start)===daySel))&&(!fc||g.comp===fc)&&(!de||g.parts.D>0||g.germans.length)&&match(g.home.name+' '+g.away.name+' '+g.reasons.join(' ')+' '+g.germans.map(x=>x.name).join(' ')));
     if($('rSort').value)L=[...L].sort((a,b)=>gEnd(b)-gEnd(a));
     $('rlist').innerHTML=L.length?L.map(g=>{
       const hw=g.home.score>g.away.score,fin=g.state==='final';
@@ -557,10 +559,10 @@ document.querySelector('.sub').addEventListener('click',e=>{const b=e.target.clo
     const r=e.target.closest('.trow');if(r&&!e.target.closest('a'))r.classList.toggle('open');
   });
 })();
-$('days').addEventListener('click',e=>{const b=e.target.closest('[data-day]');if(!b)return;daySel=b.dataset.day;renderDays();renderRes()});
+$('days').addEventListener('click',e=>{const b=e.target.closest('[data-day]');if(!b)return;daySel=b.dataset.day;dayAuto=false;renderDays();renderRes()});
 $('tiers').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;tierSel=tierSel===b.dataset.t?'':b.dataset.t;document.querySelectorAll('#tiers .chip').forEach(x=>x.setAttribute('aria-pressed',x.dataset.t===tierSel));renderNews()});
 ['fSort','fComp','fQ','fDe','fNew','fGraded'].forEach(id=>$(id).addEventListener('input',renderNews));
-['rSort','rComp','rQ','rDe','rLive'].forEach(id=>$(id).addEventListener('input',renderRes));
+['rSort','rComp','rQ','rDe'].forEach(id=>$(id).addEventListener('input',renderRes));
 
 function fill(id,vals){const s=$(id),cur=s.value;s.innerHTML=s.options[0].outerHTML+vals.map(v=>`<option value="${esc(v)}">${esc(v)}</option>`).join('');s.value=cur}
 function renderLearned(){

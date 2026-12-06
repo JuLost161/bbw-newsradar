@@ -83,13 +83,17 @@ def src_quality(name, fallback):
 
 SKILL = {"Meinung": "/feature", "Transfer offiziell": "/news", "Trainerwechsel": "/news", "Verletzung": "/news", "Sperre/Strafe": "/news",
          "Gerücht": "/news", "Rekord": "/slideshow oder /news", "Kontroverse": "/news", "Stimmen/Analyse": "/news",
-         "Spiel": "/spielbericht", "Meldung": "/news"}
+         "Spiel": "/spielbericht", "Meldung": "/news", "O-Töne (Verein)": "/news"}
 
 STOP = set(norm(w).lower() for w in """the and for with from that this after into over will have has his her their they them what when where while about more than just been were are was its it's who why how new news game games season team teams player players
 nba basketball report reports says said vs der die das und mit von für den dem des ein eine einer nach bei auf aus ist sind wird werden zum zur gegen auch noch nicht sich über unter wie was wer wieder jetzt nun
 basketball-bundesliga bundesliga sport spiel spieler trainer team sieg niederlage heute live""".split())
 
 IGNORE_SRC = set(CFG.get("ignore_sources", []))
+# Vereinsberichte: Gegner muss ein BBL-Klub sein; Fußball (fcbayern.com liefert beides) bleibt draußen
+CLUB_GAME = re.compile(r"Bonn|ALBA|Ulm|Chemnitz|Ludwigsburg|Bamberg|Würzburg|Rostock|Skyliners|Braunschweig|Weißenfels|MBC|Göttingen|Towers|Jena|Oldenburg|Heidelberg|Vechta|Trier|Bayreuth|Gießen|Bremerhaven|Crailsheim|Tübingen", re.I)
+FOOTBALL = re.compile(r"Champions League|Bundesliga(?!.*Basket)|DFB|Union|Eintracht|HSV|Hertha|Elfmeter|\bTore?\b|Kompany|Kane|Musiala|Allianz Arena|Slavia|Fußball|Frauen", re.I)
+CLUB_SRC = re.compile("|".join(re.escape(x) for x in CFG.get("club_sources", [])) or r"(?!)", re.I)  # offizielle Vereinsseiten
 IGNORE_DOM = [d for d in CFG.get("ignore_sources", []) if "." in d]
 
 def tokens(t):
@@ -266,6 +270,7 @@ def main():
     raw, ok, failed = load_sources()
     maxh = CFG["max_age_hours"]
     seen, items, own_items = set(), [], []
+    raw.sort(key=lambda it: not it["basket"])  # bei doppelten Schlagzeilen gewinnt die Fassung aus einem reinen Basketball-Feed
     for it in raw:
         age = (NOW - it["time"]).total_seconds() / 3600
         if age > maxh or age < -2 or not it["title"]: continue
@@ -327,8 +332,14 @@ def main():
         P = 0.6 if covered else 1.0
         if lead["s"]["noise"]: P *= 0.45
         score = int(round(min(100, raw_score) * F * P))
+        ttype = s["type"]
+        if s["comp"] in ("BBL", "BBL-Pokal") and (s["type"] == "Spiel" or BBL_GAME.search(lead["title"])):
+            # BBL-Spielberichte deckt BBW selbst ab – außer Berichte der Vereine: Die enthalten O-Töne von Trainern und Spielern
+            if not any(CLUB_SRC.search(x["source"]) for x in c["items"]) or not CLUB_GAME.search(lead["title"]) or FOOTBALL.search(lead["title"]): continue
+            ttype = "O-Töne (Verein)"
+            covered = None  # unser Spielbericht enthält diese Stimmen meist nicht
+            score = max(int(round(min(100, raw_score) * F)), CFG["thresholds"]["beobachten"] + 5)
         if score < CFG["thresholds"]["min"]: continue
-        if s["comp"] in ("BBL", "BBL-Pokal") and (s["type"] == "Spiel" or BBL_GAME.search(lead["title"])): continue  # BBL-Spielberichte deckt BBW selbst ab
         th = CFG["thresholds"]
         tier = "top" if score >= th["top"] else "wichtig" if score >= th["wichtig"] else "beobachten" if score >= th["beobachten"] else "rest"
         srcs = sorted(c["items"], key=lambda x: x["age"])
@@ -338,9 +349,9 @@ def main():
             "score": score, "tier": tier, "title": lead["title"], "link": lead["link"], "source": lead["source"],
             "desc": lead["desc"] if lead["desc"] and not lead["desc"].startswith(lead["title"][:30]) else "",
             "time": lead["time"].isoformat(), "firstSeenH": round(max(x["age"] for x in c["items"]), 1), "newestH": round(newest, 1),
-            "comp": s["comp"], "type": s["type"], "german": s["ger"], "stars": s["stars"],
+            "comp": s["comp"], "type": ttype, "german": s["ger"], "stars": s["stars"],
             "parts": {"G": s["G"], "K": s["K"], "T": s["T"], "S": s["S"], "Q": s["Q"], "C": C, "L": L, "F": round(F, 2), "P": P},
-            "covered": covered, "skill": SKILL.get(s["type"], "/news"),
+            "covered": covered, "skill": SKILL.get(ttype, "/news"),
             "sources": [{"name": x["source"], "title": x["title"], "link": x["link"], "time": x["time"].isoformat()} for x in srcs[:8]],
         })
     out.sort(key=lambda x: -x["score"])
