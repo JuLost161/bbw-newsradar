@@ -56,7 +56,6 @@ label.chk input{width:16px;height:16px;accent-color:var(--or)}
 .sub button:first-child{border-radius:4px 0 0 4px}.sub button:last-child{border-radius:0 4px 4px 0;border-left:0}
 .sub button[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .item{display:grid;grid-template-columns:52px minmax(0,1fr);gap:2px 14px;padding:14px 0;border-bottom:1px solid var(--rule)}
-.item.graded{opacity:.6}
 .sc{font:700 38px/1 "Barlow Condensed",sans-serif;text-align:right;font-variant-numeric:tabular-nums}
 .sc small{display:block;font:500 11px Inter,sans-serif;color:var(--mute);margin-top:4px}
 .top .sc{color:var(--or)}.wichtig .sc{color:var(--navy)}.beobachten .sc,.rest .sc{color:var(--grey)}
@@ -135,7 +134,8 @@ label.chk input{width:16px;height:16px;accent-color:var(--or)}
 @media (hover:hover){.item:not(.open):hover .sum{display:block;position:absolute;left:66px;right:0;top:calc(100% - 6px);z-index:5;margin:0;padding:8px 12px;background:var(--panel);border:1px solid var(--rule);border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,.35);max-width:none;pointer-events:none}}
 .merk button.who{min-height:20px;height:20px;padding:0 7px;font-size:11.5px;font-weight:400;margin-left:4px}
 .merk ul{list-style:none;margin:4px 0 2px;padding:0}
-.merk li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;align-items:center;padding:6px 0;border-top:1px solid var(--rule)}
+.merk li{display:grid;grid-template-columns:2.2em minmax(0,1fr) auto;gap:4px 10px;align-items:center;padding:6px 0;border-top:1px solid var(--rule)}
+.merk li .msc{font:700 18px/1 'Barlow Condensed',Inter,sans-serif;color:#ffb300;text-align:center}
 .merk li a.mt{font-weight:600;font-size:14px;color:inherit}
 .merk li .mm{display:block;font-size:12px;color:var(--mute)}
 .merk li button.rm{min-height:24px;height:24px;padding:0 8px;font-size:14px;color:var(--mute)}
@@ -175,6 +175,8 @@ label.chk input{width:16px;height:16px;accent-color:var(--or)}
 @media(max-width:760px){.briefbg{padding:0}.briefcard{border-radius:0;min-height:100%;padding:18px 16px calc(18px + env(safe-area-inset-bottom))}#briefbtn{min-height:30px;padding:0 8px;font-size:12px}}
 .foldrow{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:6px;font-size:13px;color:var(--mute)}
 .foldrow .g{font-weight:700;padding:1px 8px;border-radius:4px;background:var(--panel);border:1px solid var(--rule);color:var(--ink)}
+/* Note farbig: 1 dunkelgrün … 6 rot */
+.foldrow .g1{background:#1b7f3b;border-color:#1b7f3b;color:#fff}.foldrow .g2{background:#4caf50;border-color:#4caf50;color:#fff}.foldrow .g3{background:#a5c93a;border-color:#a5c93a;color:#14171c}.foldrow .g4{background:#f2c230;border-color:#f2c230;color:#14171c}.foldrow .g5{background:#ef8a2c;border-color:#ef8a2c;color:#14171c}.foldrow .g6{background:#d63b30;border-color:#d63b30;color:#fff}
 .foldrow .mycmt{font-style:italic}
 button.unfold{min-height:24px;height:24px;padding:0 9px;font-size:12px;margin-left:auto}
 .item .fbrow~button.unfold,.item details.why~button.unfold{margin-top:6px}
@@ -480,15 +482,15 @@ function saveMerk(){
 }
 if(!localStorage.getItem('bbw-merk-shared')){for(const id in merkAll)if(merkAll[id].on)merkAll[id].pending=true;localStorage.setItem('bbw-merk-shared','1');localStorage.removeItem('bbw-who')}  // bisher lokal/unter anderem Namen Gemerktes in die gemeinsame Liste
 saveMerk();
-const applyMerk=(id,e)=>{const c=merkAll[id];if(c&&c.t>=e.t)return false;merkAll[id]={on:!!e.on,t:+e.t,title:e.title||'',link:e.link||'',source:e.source||''};return true};
+const applyMerk=(id,e)=>{const c=merkAll[id];if(c&&c.t>=e.t)return false;merkAll[id]={on:!!e.on,t:+e.t,title:e.title||'',link:e.link||'',source:e.source||'',score:e.score};return true};
 function sendMerk(id){
   const m=merkAll[id];if(!who||!MT()||!m)return;m.pending=false;
-  fetch('https://ntfy.sh/'+MT(),{method:'POST',body:JSON.stringify({p:who,id,on:m.on,t:m.t,title:m.title,link:m.link,source:m.source})}).catch(()=>{m.pending=true;saveMerk()});
+  fetch('https://ntfy.sh/'+MT(),{method:'POST',body:JSON.stringify({p:who,id,on:m.on,t:m.t,title:m.title,link:m.link,source:m.source,score:m.score})}).catch(()=>{m.pending=true;saveMerk()});
 }
 function toggleMerk(id){
   const c=merkAll[id],x=(D.items||[]).find(i=>i.id===id);
   if(c&&c.on)merkAll[id]={...c,on:false,t:Date.now()};
-  else if(x)merkAll[id]={title:x.title,link:realLink(x),source:x.source,on:true,t:Date.now()};
+  else if(x)merkAll[id]={title:x.title,link:realLink(x),source:x.source,score:x.score,on:true,t:Date.now()};
   else return;
   sendMerk(id);
   saveMerk();renderNews();
@@ -504,9 +506,10 @@ async function syncMerk(){
 }
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)syncMerk()});
 function renderMerk(){
-  const E=Object.entries(merk).sort((a,b)=>b[1].t-a[1].t);
+  const sc=(id,m)=>{const x=(D.items||[]).find(i=>i.id===id);return x?x.score:(m.score??-1)};  // aktueller Score, sonst der beim Merken
+  const E=Object.entries(merk).sort((a,b)=>sc(b[0],b[1])-sc(a[0],a[1])||b[1].t-a[1].t);
   $('n-merk').textContent=E.length;$('merk').hidden=!E.length;$('merk-n').textContent='('+E.length+')';
-  $('merk-list').innerHTML=E.map(([id,m])=>`<li><div><a class="mt" href="${esc(safeUrl(m.link))}" target="_blank" rel="noopener">${esc(m.title)}</a><span class="mm">${esc(m.source)} · gemerkt ${esc(knownAt(new Date(m.t).toISOString()))}${(D.items||[]).some(i=>i.id===id)?'':' · nicht mehr im Radar'}</span></div><button class="rm" data-merk="${esc(id)}" aria-label="Von der Merkliste entfernen">×</button></li>`).join('');
+  $('merk-list').innerHTML=E.map(([id,m])=>`<li><span class="msc">${sc(id,m)>=0?sc(id,m):'–'}</span><div><a class="mt" href="${esc(safeUrl(m.link))}" target="_blank" rel="noopener">${esc(m.title)}</a><span class="mm">${esc(m.source)} · gemerkt ${esc(knownAt(new Date(m.t).toISOString()))}${(D.items||[]).some(i=>i.id===id)?'':' · nicht mehr im Radar'}</span></div><button class="rm" data-merk="${esc(id)}" aria-label="Von der Merkliste entfernen">×</button></li>`).join('');
 }
 
 // ---------- Feedback: Note 1–6 + Kommentar ----------

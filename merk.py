@@ -37,7 +37,7 @@ def run():
             if cur and cur["t"] >= t:
                 continue
             db["people"][p][iid] = {"on": bool(e.get("on")), "t": t, "title": str(e.get("title", ""))[:200],
-                                     "link": str(e.get("link", ""))[:500], "source": str(e.get("source", ""))[:80]}
+                                     "link": str(e.get("link", ""))[:500], "source": str(e.get("source", ""))[:80], "score": e.get("score") if isinstance(e.get("score"), (int, float)) else None}
             new += 1
         except Exception:
             continue
