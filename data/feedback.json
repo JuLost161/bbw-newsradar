@@ -1,5 +1,5 @@
 {
-"since": 1796593441,
+"since": 1796595282,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -1651,6 +1651,32 @@
 },
 "title": "Cavs vs Magic Through the Lens",
 "score": 41
+},
+{
+"mid": "ss63zYav6A7D",
+"t": 1796595282,
+"id": "5a101f0e9f",
+"kind": "news",
+"grade": 3,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:BasketNews.com",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 16.0,
+"S": 10.0,
+"Q": 8.0,
+"C": 0.0
+},
+"title": "Stephen Curry names the positive side of his recent injury absence",
+"score": 72
 }
 ]
 }
