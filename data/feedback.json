@@ -1,5 +1,5 @@
 {
-"since": 1796586054,
+"since": 1796587234,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -956,6 +956,56 @@
 },
 "title": "Tristan da Silva And Magic Square Off Against Cavaliers On Dec. 6",
 "score": 31
+},
+{
+"mid": "1zZhD6krpOjA",
+"t": 1796587234,
+"id": "c940089db8",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "das thema ist sehr relevant, da es sich um einen deutschen youngster handelt. allerdings liegt das spiel schon zwei tage zurück",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Wisevoter",
+"ger:Steinbach"
+],
+"parts": {
+"G": 26.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 4.0,
+"C": 0.0
+},
+"title": "Steinbach Leads Swarm Past Blue Coats",
+"score": 44
+},
+{
+"mid": "X4xMimow70MO",
+"t": 1796587234,
+"id": "c940089db8",
+"kind": "news",
+"grade": 5,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Wisevoter",
+"ger:Steinbach"
+],
+"parts": {
+"G": 26.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 4.0,
+"C": 0.0
+},
+"title": "Steinbach Leads Swarm Past Blue Coats",
+"score": 44
 }
 ]
 }
