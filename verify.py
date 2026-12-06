@@ -83,14 +83,16 @@ def check(items, now, min_score=30, limit=60, max_age_h=96):
         try:
             url = gn_decode(x["link"])
             d, desc = article_meta(url) if url else (None, "")
-            r = {"url": url, "date": d.isoformat() if d else None, "desc": desc} if url else {"fail": True}
-        except Exception:
-            r = {"url": None, "date": None, "fail": True}
+            r = {"url": url, "date": d.isoformat() if d else None, "desc": desc} if url else {"fail": True, "err": "keine URL"}
+        except Exception as e:
+            r = {"url": None, "date": None, "fail": True, "err": str(e)[:120]}
         return x, r
 
-    stale, resolved = [], 0
+    stale, resolved, errs = [], 0, []
     with cf.ThreadPoolExecutor(6) as ex:
         for x, r in ex.map(work, todo):
+            if r.get("err") and len(errs) < 2:
+                errs.append(r["err"])
             if not r.get("fail"):
                 cache[x["link"].split("?")[0]] = r
             if r.get("url"):
@@ -110,4 +112,4 @@ def check(items, now, min_score=30, limit=60, max_age_h=96):
     os.makedirs(os.path.dirname(CACHE), exist_ok=True)
     cache = dict(list(cache.items())[-3000:])
     json.dump(cache, open(CACHE, "w"))
-    return stale, {"checked": len(todo), "resolved": resolved, "stale": len(stale)}
+    return stale, {"checked": len(todo), "resolved": resolved, "stale": len(stale), "errors": errs}
