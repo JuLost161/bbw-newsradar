@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>BBW Newsradar</title>
+  <!-- Kalenderblatt -->
+  <rect x="4" y="8" width="56" height="52" rx="9" fill="#ffffff" stroke="#14171c" stroke-width="3"/>
+  <path d="M4 17a9 9 0 0 1 9-9h38a9 9 0 0 1 9 9v6H4z" fill="#14171c"/>
+  <!-- Ringe -->
+  <rect x="16" y="2" width="6" height="13" rx="3" fill="#ff6a1a" stroke="#14171c" stroke-width="2"/>
+  <rect x="42" y="2" width="6" height="13" rx="3" fill="#ff6a1a" stroke="#14171c" stroke-width="2"/>
+  <!-- Basketball als Datum -->
+  <circle cx="32" cy="41" r="15" fill="#ff6a1a" stroke="#14171c" stroke-width="2.5"/>
+  <path d="M17 41h30M32 26v30" stroke="#14171c" stroke-width="2.2" fill="none"/>
+  <path d="M21.5 30.5c5 3.5 5 17.5 0 21M42.5 30.5c-5 3.5-5 17.5 0 21" stroke="#14171c" stroke-width="2.2" fill="none"/>
+</svg>
