@@ -1,5 +1,5 @@
 {
-"since": 1796592442,
+"since": 1796592806,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -1457,6 +1457,32 @@
 },
 "title": "Bulls' recent turnaround could impact their trade deadline plans",
 "score": 33
+},
+{
+"mid": "YeQfUuglzHnL",
+"t": 1796592806,
+"id": "606560db9a",
+"kind": "news",
+"grade": 6,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Bleacher Report",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 4.0,
+"S": 10.0,
+"Q": 7.0,
+"C": 15.0
+},
+"title": "Stephen Curry Reveals Surprising Artists That Topped His 2026 'Spotify Wrapped'",
+"score": 72
 }
 ]
 }
