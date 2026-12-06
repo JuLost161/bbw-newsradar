@@ -14,6 +14,9 @@ UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/53
 BERLIN = timezone(timedelta(hours=1))  # Winterzeit; für Datumsgrenzen genau genug
 
 
+HOME_CLUBS = None  # unten gesetzt
+
+
 def norm(s):
     s = unicodedata.normalize("NFKD", s or "")
     return "".join(c for c in s if not unicodedata.combining(c)).replace("ß", "ss").lower().strip()
@@ -421,6 +424,8 @@ def run(cfg):
                       "away": {"name": c["away"], "short": c["away"], "score": c["score"][1], "record": ""},
                       "note": c["label"].split(",", 1)[-1].strip() if comp == "Ausland" else "", "link": c["url"], "bbw": c["url"],
                       "covered": c["tab"] == "bericht", "players": []})
+    global HOME_CLUBS
+    HOME_CLUBS = [norm(k) for k in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "config.json"), encoding="utf-8"))["german_clubs"] if len(norm(k)) >= 5]
     out, germans = [], []
     for g in games:
         try:
@@ -460,6 +465,8 @@ def run(cfg):
                 "boxscore": bool(g.get("players")), "top": top_lines(g), **a}
         out.append(item)
         for l in a["germans"]:
+            if g["comp"] in DOMESTIC or l["team"] == "Germany" or any(c in norm(l["team"]) for c in HOME_CLUBS):
+                continue  # nur Deutsche im Ausland
             if l["dnp"] and G.full.get(norm(l["name"]), ("", 0))[1] < 0.7:
                 continue
             won = (g["home"]["score"] > g["away"]["score"]) == (norm(l["team"])[:5] in norm(g["home"]["name"]) or norm(g["home"]["short"])[:5] in norm(l["team"]))
