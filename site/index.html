@@ -98,6 +98,22 @@ label.chk input{width:16px;height:16px;accent-color:var(--or)}
 .game{font-size:16px;font-weight:600;line-height:1.3}
 .game .r{font:700 22px "Barlow Condensed",sans-serif;font-variant-numeric:tabular-nums;margin:0 6px;white-space:nowrap}
 .game .l{font-weight:500;color:var(--mute)}
+.lg{display:inline-flex;align-items:center;justify-content:center;width:44px;height:26px;border-radius:5px;font:800 11.5px/1 Inter,sans-serif;letter-spacing:.02em;color:#fff;vertical-align:middle;margin-right:9px;flex:none;text-align:center}
+.lg small{font-size:8px;font-weight:700;display:block;letter-spacing:.04em;opacity:.9}
+.lg-nba{background:linear-gradient(90deg,#1d428a 50%,#c8102e 50%)}
+.lg-bbl{background:#f39200;color:#111}
+.lg-pokal{background:#f39200;color:#111;flex-direction:column}
+.lg-el{background:#ff6b00}
+.lg-ec{background:#004b9b}
+.lg-bcl{background:#0b1f4d;border:2px solid #f5c518}
+.lg-fec{background:#4a2c84}
+.lg-nat{background:linear-gradient(180deg,#111 33%,#dd0000 33% 66%,#ffce00 66%);color:#fff;text-shadow:0 1px 2px #000}
+.lg-ncaa{background:#0a5ea8}
+.lg-gl{background:#111;border:2px solid #c8102e}
+.lg-wnba{background:#ff6f20}
+.lg-dbbl{background:#d4006a}
+.lg-ball{background:none;width:44px}
+.game{display:flex;align-items:center;flex-wrap:wrap}
 .live{display:inline-block;font:700 10.5px Inter,sans-serif;letter-spacing:.06em;background:#c62828;color:#fff;padding:2px 5px;border-radius:3px;vertical-align:3px;margin-right:7px}
 .meta{font-size:13px;color:var(--mute);margin-top:2px}
 .ok{color:var(--good)}
@@ -300,6 +316,9 @@ ${x.covered?`<div class="cov">Möglicherweise schon bei uns: <a href="${esc(safe
 }
 
 // ---------- Ergebnisse ----------
+const BALL='<svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.5" fill="#e2571c" stroke="#7a2b08" stroke-width="1.2"/><path d="M1.5 12h21M12 1.5v21M4.6 4.6c3.2 3.2 3.2 11.6 0 14.8M19.4 4.6c-3.2 3.2-3.2 11.6 0 14.8" fill="none" stroke="#7a2b08" stroke-width="1.2"/></svg>';
+const LOGO={'NBA':['nba','NBA'],'BBL':['bbl','BBL'],'BBL-Pokal':['pokal','BBL<small>POKAL</small>'],'EuroLeague':['el','EL'],'EuroCup':['ec','EC'],'Champions League':['bcl','BCL'],'FIBA Europe Cup':['fec','FEC'],'Nationalteams':['nat','FIBA'],'NCAA':['ncaa','NCAA'],'G League':['gl','G-L'],'WNBA':['wnba','WNBA'],'DBBL':['dbbl','DBBL']};
+const logo=g=>{const l=LOGO[g.comp];return l?`<span class="lg lg-${l[0]}" title="${esc(g.comp)}" aria-label="${esc(g.comp)}">${l[1]}</span>`:`<span class="lg lg-ball" title="${esc(g.note||g.comp)}" aria-label="${esc(g.note||g.comp)}">${BALL}</span>`};
 const when=g=>new Date(g.start).toLocaleString('de-DE',{weekday:'short',hour:'2-digit',minute:'2-digit'})+' Uhr';
 function renderRes(){
   if(!D)return;
@@ -317,7 +336,7 @@ function renderRes(){
       return `<article class="item ${tierOf(g.score)}">
 <div class="sc">${g.score}<small>${esc(g.comp)}</small></div>
 <div>
-<div class="game">${g.state==='live'?'<span class="live">LIVE</span>':''}${nm(g.home,hw)}<span class="r">${g.home.score}:${g.away.score}${g.ot?' n.V.':''}</span>${nm(g.away,!hw)}</div>
+<div class="game">${logo(g)}${g.state==='live'?'<span class="live">LIVE</span>':''}${nm(g.home,hw)}<span class="r">${g.home.score}:${g.away.score}${g.ot?' n.V.':''}</span>${nm(g.away,!hw)}</div>
 <div class="meta">${esc(when(g))}${g.note?' · '+esc(g.note):''}${g.covered?' · <span class="ok">Bericht bei uns online</span>':''}</div>
 ${ger.length?`<ul class="glines">${ger.slice(0,3).map(l=>`<li><span class="de">${esc(l.name)}</span>: ${esc(l.text)}${l.tags&&l.tags.length?' · '+esc(l.tags.join(', ')):''}</li>`).join('')}${ger.length>3?`<li class="meta">+ ${ger.length-3} weitere Deutsche im Einsatz</li>`:''}</ul>`:''}
 ${tops.length?`<p class="tops">Topscorer: ${tops.slice(0,4).map(p=>`<b>${esc(p.name)}</b> ${p.pts}`).join(' · ')}</p>`:''}
