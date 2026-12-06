@@ -1,5 +1,5 @@
 {
-"since": 1796597485,
+"since": 1796598890,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -1877,6 +1877,131 @@
 },
 "title": "LIVE | Suns 50, Rockets 69",
 "score": 32
+},
+{
+"mid": "qb8JoAdClRWl",
+"t": 1796598840,
+"id": "ef909cb18f",
+"kind": "news",
+"grade": 6,
+"label": null,
+"comment": "",
+"feat": [
+"comp:BBL",
+"type:Meldung",
+"src:FC Bayern",
+"ger:FC Bayern"
+],
+"parts": {
+"G": 30.0,
+"K": 14.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 4.0,
+"C": 0.0
+},
+"title": "FC Bayern Online Adventskalender | Türchen 7",
+"score": 41
+},
+{
+"mid": "AW8jdbp82gKH",
+"t": 1796598846,
+"id": "ef909cb18f",
+"kind": "news",
+"grade": 0,
+"label": null,
+"comment": "",
+"feat": [
+"comp:BBL",
+"type:Meldung",
+"src:FC Bayern",
+"ger:FC Bayern"
+],
+"parts": {
+"G": 30.0,
+"K": 14.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 4.0,
+"C": 0.0
+},
+"title": "FC Bayern Online Adventskalender | Türchen 7",
+"score": 41
+},
+{
+"mid": "CoOI3mRmM5SS",
+"t": 1796598859,
+"id": "ef909cb18f",
+"kind": "news",
+"grade": 6,
+"label": null,
+"comment": "",
+"feat": [
+"comp:BBL",
+"type:Meldung",
+"src:FC Bayern",
+"ger:FC Bayern"
+],
+"parts": {
+"G": 30.0,
+"K": 14.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 4.0,
+"C": 0.0
+},
+"title": "FC Bayern Online Adventskalender | Türchen 7",
+"score": 41
+},
+{
+"mid": "DPrsJblhnc2O",
+"t": 1796598868,
+"id": "ef909cb18f",
+"kind": "news",
+"grade": 6,
+"label": null,
+"comment": "irrelevant, da kein news-charakter",
+"feat": [
+"comp:BBL",
+"type:Meldung",
+"src:FC Bayern",
+"ger:FC Bayern"
+],
+"parts": {
+"G": 30.0,
+"K": 14.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 4.0,
+"C": 0.0
+},
+"title": "FC Bayern Online Adventskalender | Türchen 7",
+"score": 41
+},
+{
+"mid": "cKbv46Pu8wVd",
+"t": 1796598890,
+"id": "254bfdbd36",
+"kind": "news",
+"grade": 2,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:TalkBasket",
+"star:Wembanyama"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 4.0,
+"S": 10.0,
+"Q": 5.0,
+"C": 0.0
+},
+"title": "Tony Allen criticizes Victor Wembanyama’s offensive decisions",
+"score": 46
 }
 ]
 }

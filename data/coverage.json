@@ -310,5 +310,26 @@
 "Q": 9,
 "C": 6
 }
+},
+{
+"id": "9b7780ce1e",
+"t": "2026-12-06T23:15:16.184568+00:00",
+"title": "Stephen Curry offers hopeful update on Warriors return",
+"bbw": "NBA - Golden State Warriors hoffen auf Rückkehr von Stephen Curry gegen die New Orleans Pelicans",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:TalkBasket",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 5,
+"C": 0
+}
 }
 ]
