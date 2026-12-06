@@ -33,7 +33,8 @@ def build(force=False):
     except Exception:
         old = {}
     today = now.date().isoformat()
-    if not force and (now.hour < HOUR or old.get("date") == today):
+    # nur zwischen 6 und 12 Uhr bauen (später am Tag wäre es kein Morgen-Briefing mehr)
+    if not force and (not HOUR <= now.hour < 12 or old.get("date") == today):
         return old, "unverändert"
     end = now.replace(hour=HOUR, minute=0, second=0, microsecond=0)
     start = end - timedelta(hours=8)  # 22 Uhr am Vorabend
