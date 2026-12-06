@@ -144,6 +144,22 @@ label.chk input{width:16px;height:16px;accent-color:var(--or)}
 .potn .ln{font-weight:600;font-size:15px;margin-top:2px}.potn .meta{font-size:13px;color:var(--mute);margin-top:3px}
 .also{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}.also .chip{text-decoration:none;color:inherit}.also .chip small{color:var(--mute)}
 .lvchip .ldot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#e53935;margin-right:5px;vertical-align:1px;animation:pulse 1.2s ease-in-out infinite}
+.briefbg{position:fixed;inset:0;z-index:30;background:rgba(0,0,0,.6);display:flex;align-items:flex-start;justify-content:center;padding:6vh 16px;overflow-y:auto}
+.briefbg[hidden]{display:none}
+.briefcard{background:var(--bg);border:1px solid var(--rule);border-top:4px solid var(--or);border-radius:10px;max-width:560px;width:100%;padding:20px 22px}
+.briefcard h2{font:700 30px/1.1 "Barlow Condensed",sans-serif;margin:0}
+.briefcard .bd{font-size:13px;color:var(--mute);margin-top:3px}
+.briefcard .bs{font-size:16px;line-height:1.5;margin:12px 0 4px;font-weight:500}
+.briefcard h3{font:700 12px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:16px 0 4px}
+.briefcard ol,.briefcard ul{list-style:none;margin:0;padding:0}
+.briefcard li{display:flex;gap:10px;align-items:baseline;padding:7px 0;border-top:1px solid var(--rule);font-size:14.5px}
+.briefcard li .sc{font:700 20px/1 "Barlow Condensed",sans-serif;min-width:26px;color:var(--or)}
+.briefcard li a{color:inherit;font-weight:600}
+.briefcard li .m{display:block;font-size:12.5px;color:var(--mute);font-weight:400}
+.briefcard li .de{color:var(--or);font-weight:700}
+.briefgo{display:block;width:100%;margin-top:18px;min-height:40px;font-weight:700;background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#briefbtn{margin-left:auto}#briefbtn:not([hidden])+#reload{margin-left:6px}
+@media(max-width:760px){.briefbg{padding:0}.briefcard{border-radius:0;min-height:100%;padding:18px 16px calc(18px + env(safe-area-inset-bottom))}#briefbtn{min-height:30px;padding:0 8px;font-size:12px}}
 .h24{font-size:13px;color:var(--mute);margin:8px 0 0}
 .pgrp{font:700 12px Inter,sans-serif;letter-spacing:.08em;color:var(--mute);margin:14px 0 2px;text-transform:uppercase}
 .prow{display:grid;grid-template-columns:46px 34px minmax(0,1fr) auto;gap:4px 10px;align-items:center;padding:8px 2px;border-bottom:1px solid var(--rule)}
@@ -249,7 +265,7 @@ td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 <header>
 <h1>BBW Newsradar</h1>
 <div class="status" id="status"><span>Lade Daten …</span></div>
-<button id="reload" title="Neuen Datenlauf starten"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>Aktualisieren</button>
+<button id="briefbtn" title="Morgen-Briefing öffnen" hidden>Briefing</button><button id="reload" title="Neuen Datenlauf starten"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>Aktualisieren</button>
 </header>
 <nav class="mtabs" aria-label="Bereiche"><button data-p="0" aria-current="true">News</button><button data-p="1">Ergebnisse</button></nav>
 
@@ -353,6 +369,7 @@ td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 </details>
 <div class="mdots" aria-hidden="true"><i class="on"></i><i></i></div>
 <div class="sheetbg" id="sheetbg" hidden></div>
+<div class="briefbg" id="brief" hidden><div class="briefcard" role="dialog" aria-modal="true" aria-labelledby="brief-h"><div id="brief-body"></div><button class="briefgo" id="brief-go">Zum Radar</button></div></div>
 <div class="toast" id="toast" role="status"></div>
 
 <script>
@@ -381,6 +398,35 @@ function renderDays(){
 try{fb=JSON.parse(localStorage.getItem('bbw-grade')||'{}')}catch(e){}
 // Merkliste: pro Person, auf allen Geräten gleich. Jede Änderung geht als kleine Nachricht an ntfy ("<topic>-merk");
 // merk.py speichert den Stand bei jedem Lauf dauerhaft (merk.json). Die Seite verbindet beides, neueste Änderung gewinnt.
+// Morgen-Briefing: briefing.py baut es ab 6 Uhr aus der vergangenen Nacht (22–6 Uhr). Beim ersten Öffnen des Tages
+// erscheint es als Startbildschirm, danach über den Knopf „Briefing“ oben.
+let BR=null;
+function showBrief(){
+  const b=BR;if(!b)return;
+  const d=new Date(b.date+'T12:00:00'),day=d.toLocaleDateString('de-DE',{weekday:'long',day:'numeric',month:'long'});
+  const res=l=>`${esc(l.team)}${l.won===null||l.won===undefined?'':l.won?' · Sieg':' · Niederlage'}${l.opp?' gegen '+esc(l.opp):''}${l.result?' '+esc(l.result):''}`;
+  const lk=(u,t)=>u?`<a href="${esc(safeUrl(u))}" target="_blank" rel="noopener">${t}</a>`:t;
+  $('brief-body').innerHTML=`<h2 id="brief-h">Guten Morgen</h2><div class="bd">${esc(day)} · Briefing von 6 Uhr · Nacht 22 bis 6 Uhr</div>
+${b.summary?`<p class="bs">${esc(b.summary)}</p>`:''}
+${b.themes.length?`<h3>Top-Themen der Nacht</h3><ol>${b.themes.map(t=>`<li><span class="sc">${t.score}</span><div>${lk(t.link,esc(t.title))}<span class="m">${esc(t.source)}${t.covered?' · ✓ bei uns online':''}</span></div></li>`).join('')}</ol>`:''}
+${b.stars.length?`<h3>Spieler der Nacht</h3><ul>${b.stars.map(l=>`<li><div>${lk(l.link,`<span class="${l.de?'de':''}">${esc(l.name)}</span>`)}${l.tag?` <span class="ttag">${esc(l.tag)}</span>`:''}<span class="m">${esc(l.text)} · ${res(l)}</span></div></li>`).join('')}</ul>`:''}
+${b.germans.length?`<h3>Deutsche in der Nacht</h3><ul>${b.germans.map(l=>`<li><div><span class="de">${esc(l.name)}</span> · ${esc(l.text)}<span class="m">${res(l)}</span></div></li>`).join('')}</ul>`:''}
+${!b.themes.length&&!b.stars.length&&!b.germans.length?'<p class="bs">Eine ruhige Nacht: keine neuen Top-Themen und keine Spiele mit Deutschen.</p>':''}`;
+  $('brief').hidden=false;$('brief').scrollTop=0;$('brief-go').focus({preventScroll:true});
+}
+function closeBrief(){$('brief').hidden=true;if(BR)localStorage.setItem('bbw-brief-seen',BR.date)}
+async function loadBrief(){
+  try{const b=await(await fetch('briefing.json?t='+Date.now(),{cache:'no-store'})).json();
+    const today=new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Berlin'});
+    if(b.date!==today){$('briefbtn').hidden=true;return}
+    BR=b;$('briefbtn').hidden=false;
+    if(localStorage.getItem('bbw-brief-seen')!==b.date&&$('brief').hidden)showBrief();
+  }catch(e){}
+}
+$('briefbtn').addEventListener('click',showBrief);
+$('brief-go').addEventListener('click',closeBrief);
+$('brief').addEventListener('click',e=>{if(e.target.id==='brief')closeBrief()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('brief').hidden)closeBrief()});
 const MT=()=>D&&D.feedbackTopic?D.feedbackTopic+'-merk':null;
 let who=localStorage.getItem('bbw-who')||'',merkAll={},merk={};
 try{merkAll=JSON.parse(localStorage.getItem('bbw-merk2')||'null')||{}}catch(e){}
@@ -453,7 +499,7 @@ const knownAt=iso=>{const d=new Date(iso),hm=d.toLocaleTimeString('de-DE',{hour:
 // „News schreiben“: kopiert „/news <Artikel-Link>“ in die Zwischenablage und öffnet einen neuen Claude-Chat.
 // Die Claude-App lässt Befehle mit „/“ aus Links bewusst nicht vorausfüllen, darum der Weg über die Zwischenablage.
 // Link: wenn möglich der direkte Link einer Quelle statt des verschlüsselten Google-News-Links.
-const realLink=x=>((x.sources||[]).find(s=>s.link&&!/news\.google\./.test(s.link))||{}).link||x.link;
+const realLink=x=>!/news\.google\./.test(x.link||'')?x.link:((x.sources||[]).find(s=>s.link&&!/news\.google\./.test(s.link))||{}).link||x.link;
 const claudeUrl=()=>'claude://claude.ai/new';
 document.addEventListener('click',e=>{const a=e.target.closest('a.write[data-cmd]');if(!a)return;
   const t=a.dataset.cmd,old=()=>{const ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand('copy')}catch(_){}ta.remove()};
@@ -621,7 +667,7 @@ async function load(manual){
     $('n-res').textContent=D.results.length+' Spiele'+(D.results.some(g=>g.state==='live')?' · live':'');
     fill('fComp',[...new Set(D.items.map(x=>x.comp))].sort());
     fill('rComp',[...new Set(D.results.map(x=>x.comp))].sort());
-    renderNews();renderDays();renderRes();renderLearned();syncMerk();
+    renderNews();renderDays();renderRes();renderLearned();syncMerk();loadBrief();
     if(manual)toast(prev===D.generated?'Schon aktuell, der nächste Datenlauf kommt in Kürze':'Neue Daten geladen');
   }catch(e){$('status').textContent='Die Daten konnten nicht geladen werden. Bitte später erneut versuchen.'}
   btn.classList.remove('spin');
