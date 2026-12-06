@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BBW Newsradar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a newsroom's morning desk, dense and fast to scan
+   IDEA a wire-service ticker ranked like a draft board: the score is the pick number
+   PICTURE the ranked list itself; each topic carries a big score and a bar of what built it
+   COLOUR white ground, ink, basketball orange for top, court navy for important, grey for watch
+   TYPE Barlow Condensed for scores and headings + Inter for text
+   LAYOUT status line and filters on top, list full width; on phones score sits above the title */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121417);--ink:light-dark(#16130f,#ece8e3);--mute:light-dark(#5d5850,#a8a29a);--rule:light-dark(#e4e0da,#2c2f34);--panel:light-dark(#f6f3ef,#1a1d21);--or:#e2571c;--navy:light-dark(#1f3a5f,#7fa9dc);--grey:light-dark(#8d877e,#7d8088);--warn:light-dark(#8a5a00,#f0c060)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,48px)}
+h2{font-size:28px}
+a{color:inherit}
+.band{padding-block:clamp(20px,3vw,40px);padding-inline:max(4vw,16px)}
+.wrap{max-width:1100px;margin:0 auto}
+header{border-top:10px solid var(--or)}
+.status{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:14px;color:var(--mute);margin-top:12px}
+.status b{color:var(--ink);font-weight:600}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#2a9d4b;margin-right:6px}
+.dot.old{background:var(--warn)}
+.tiers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:20px;border-top:2px solid var(--ink)}
+.tier{padding:10px 14px 6px 0;border-right:1px solid var(--rule);margin-right:14px;cursor:pointer;background:none;border-top:0;border-left:0;border-bottom:0;text-align:left;color:inherit;font:inherit;min-height:44px}
+.tier:last-child{border-right:0}
+.tier b{display:block;font:700 clamp(30px,4vw,42px)/1 "Barlow Condensed",sans-serif}
+.tier span{font-size:14px;color:var(--mute)}
+.tier[aria-pressed=true] span{color:var(--ink);font-weight:600;text-decoration:underline;text-underline-offset:4px}
+.t-top b{color:var(--or)}.t-wichtig b{color:var(--navy)}.t-beobachten b{color:var(--grey)}
+.filters{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:18px}
+select,input[type=search]{font:16px Inter,sans-serif;padding:9px 10px;min-height:44px;border:1px solid var(--rule);border-radius:4px;background:var(--bg);color:var(--ink)}
+input[type=search]{flex:1 1 14em}
+label.chk{display:flex;align-items:center;gap:8px;font-size:15px;min-height:44px;white-space:nowrap}
+label.chk input{width:18px;height:18px;accent-color:var(--or)}
+button{font:600 14px Inter,sans-serif;min-height:40px;padding:0 12px;border:1px solid var(--rule);border-radius:4px;background:var(--bg);color:var(--ink);cursor:pointer}
+button:hover{border-color:var(--ink)}
+:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+.list{margin-top:8px}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr);gap:4px 18px;padding:16px 0;border-bottom:1px solid var(--rule)}
+.item.done{opacity:.45}
+.sc{font:700 46px/1 "Barlow Condensed",sans-serif;text-align:right;font-variant-numeric:tabular-nums}
+.sc small{display:block;font:500 12px Inter,sans-serif;color:var(--mute);margin-top:4px}
+.top .sc{color:var(--or)}.wichtig .sc{color:var(--navy)}.beobachten .sc,.rest .sc{color:var(--grey)}
+.ttl{font-size:18px;font-weight:600;line-height:1.3;text-decoration:none}
+.ttl:hover{text-decoration:underline}
+.meta{font-size:14px;color:var(--mute);margin-top:4px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.tag{font-size:12.5px;padding:2px 8px;border-radius:3px;background:var(--panel);white-space:nowrap}
+.tag.de{background:color-mix(in srgb,var(--or) 16%,transparent)}
+.cov{font-size:14px;color:var(--warn);margin-top:8px}
+.desc{font-size:15px;margin:6px 0 0;max-width:72ch}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.why{margin-top:10px;font-size:14px}
+.why summary{cursor:pointer;color:var(--mute);min-height:32px}
+.parts{display:grid;grid-template-columns:minmax(9em,13em) minmax(0,1fr) 3.2em;gap:4px 10px;align-items:center;margin:8px 0;max-width:560px}
+.pbar{height:10px;background:var(--panel);border-radius:2px;overflow:hidden}
+.pbar span{display:block;height:100%;background:var(--or)}
+.pv{text-align:right;font-variant-numeric:tabular-nums}
+.srcs{margin:8px 0 0;padding-left:18px}
+.srcs li{margin-bottom:4px}
+.empty{padding:40px 0;color:var(--mute)}
+.method{background:var(--panel)}
+.method p,.method li{max-width:75ch}
+.formula{font:600 17px/1.5 Inter,sans-serif;background:var(--bg);padding:12px 14px;border-left:4px solid var(--or);overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:7px 8px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
+th{font-size:13px;color:var(--mute);font-weight:600}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.scroll{overflow-x:auto}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.toast{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:6px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.on{opacity:1}
+@media(prefers-reduced-motion:reduce){.toast{transition:none}}
+@media(max-width:760px){.grid2{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.tiers{grid-template-columns:repeat(2,minmax(0,1fr))}.tier{border-right:0}.item{grid-template-columns:minmax(0,1fr)}.sc{text-align:left;font-size:36px;display:flex;align-items:baseline;gap:8px}.sc small{display:inline;margin:0}.parts{grid-template-columns:minmax(0,1fr) 5em 2.6em}}
+</style>
+</head>
+<body>
+<header class="band">
+<div class="wrap">
+<h1>Newsradar: Was heute für basketball-world zählt</h1>
+<div class="status" id="status"><span>Lade aktuelle Meldungen …</span></div>
+<div class="tiers" id="tiers">
+<button class="tier t-top" data-t="top" aria-pressed="false"><b id="n-top">–</b><span>Jetzt aufgreifen (ab 70)</span></button>
+<button class="tier t-wichtig" data-t="wichtig" aria-pressed="false"><b id="n-wichtig">–</b><span>Wichtig (50–69)</span></button>
+<button class="tier t-beobachten" data-t="beobachten" aria-pressed="false"><b id="n-beobachten">–</b><span>Beobachten (35–49)</span></button>
+<button class="tier" data-t="rest" aria-pressed="false"><b id="n-rest">–</b><span>Randnotizen (25–34)</span></button>
+</div>
+<div class="filters">
+<select id="fComp" aria-label="Wettbewerb"><option value="">Alle Wettbewerbe</option></select>
+<select id="fType" aria-label="Nachrichtentyp"><option value="">Alle Typen</option></select>
+<input type="search" id="fQ" placeholder="Suche, z. B. Wagner, Bayern, Trade" aria-label="Suche">
+<label class="chk"><input type="checkbox" id="fDe"> Nur mit deutschem Bezug</label>
+<label class="chk"><input type="checkbox" id="fNew"> Nur noch nicht bei uns</label>
+<label class="chk"><input type="checkbox" id="fDone"> Erledigte ausblenden</label>
+</div>
+</div>
+</header>
+
+<main class="band" style="padding-top:0">
+<div class="wrap">
+<div class="list" id="list"><p class="empty">Meldungen werden geladen.</p></div>
+</div>
+</main>
+
+<section class="band method" id="methodik">
+<div class="wrap">
+<h2>So entsteht der Score</h2>
+<p>Jede Meldung bekommt Punkte aus sechs Bausteinen. Die Gewichte stammen aus der Themenanalyse von basketball-world.news (496 Beiträge, 15.11.–06.12.2026): Der deutsche Bezug wiegt am meisten, weil er die Marke trägt. Danach kommen Wettbewerb und Nachrichtentyp.</p>
+<p class="formula">Score = (Deutscher Bezug + Wettbewerb + Nachrichtentyp + Starfaktor + Quelle + Bestätigung) × Frische × Abzug</p>
+<div class="grid2">
+<div class="scroll"><table>
+<thead><tr><th>Baustein</th><th style="text-align:right">Punkte</th><th>Beispiele</th></tr></thead>
+<tbody>
+<tr><td>Deutscher Bezug</td><td class="n">0–40</td><td>Franz Wagner 40, DBB 32, Bayern 30, BBL-Klub 25, Orlando Magic 16, Nets/Thunder/Hornets 8</td></tr>
+<tr><td>Wettbewerb</td><td class="n">3–15</td><td>NBA 15, BBL 14, Nationalteams 12, EuroLeague 11, EuroCup/BCL 8, ProA/DBBL 8</td></tr>
+<tr><td>Nachrichtentyp</td><td class="n">3–20</td><td>Transfer offiziell 20, Trainerwechsel 18, Verletzung 16, Sperre 14, Gerücht/Rekord/Kontroverse 12, Spiel 8</td></tr>
+<tr><td>Starfaktor</td><td class="n">0–10</td><td>Doncic, LeBron, Wembanyama, Jokic, Giannis, Curry, Flagg</td></tr>
+<tr><td>Quelle</td><td class="n">2–10</td><td>The Athletic/Stein 10, ESPN/DBB 9, HoopsHype/Orlando Sentinel/Eurohoops 8, Lokalzeitungen 7</td></tr>
+<tr><td>Bestätigung</td><td class="n">0–15</td><td>Gleiche Geschichte in 2 Quellen +6, in 3 +10, in 4 und mehr +15</td></tr>
+</tbody></table></div>
+<div>
+<ul>
+<li><b>Frische:</b> Der Score halbiert sich etwa alle 30 Stunden, fällt aber nie unter 40 Prozent.</li>
+<li><b>Schon bei uns:</b> Steht ein passender Artikel bereits auf basketball-world.news oder kicker, wird der Score mit 0,6 multipliziert und markiert.</li>
+<li><b>Rauschen:</b> Fantasy-Tipps, Wettquoten, Livestream- und TV-Hinweise, Spielpläne und Bildergalerien werden mit 0,45 multipliziert.</li>
+<li><b>Lücken-Bonus:</b> ProA, DBBL und deutsche WNBA-Spielerinnen bekommen 4 Extrapunkte, weil sie in der Analyse fast fehlten.</li>
+<li><b>Bündelung:</b> Meldungen zur selben Geschichte werden zusammengefasst. Angezeigt wird die beste Quelle, die übrigen stehen unter „Warum dieser Score“.</li>
+</ul>
+<p class="note" style="font-size:14px;color:var(--mute)">Abgefragt werden rund 55 Quellen: direkte RSS-Feeds (The Athletic, Stein Line, Hoops Rumors, Eurohoops, Sportando, DBB, Sportschau u. a.) sowie gezielte Google-News-Abfragen für HoopsHype, ESPN, Bleacher Report, BasketNews, Orlando Sentinel, NBA.com, BILD, SPORT1, die BBL und die Lokalmedien aller 18 BBL-Klubs.</p>
+</div>
+</div>
+</div>
+</section>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl=u=>/^https:\/\//.test(u||'')?u:'#';
+const PART=[['G','Deutscher Bezug',40],['K','Wettbewerb',15],['T','Nachrichtentyp',20],['S','Starfaktor',10],['Q','Quelle',10],['C','Bestätigung',15]];
+let D=null,tierSel='',done={};
+try{done=JSON.parse(localStorage.getItem('bbw-done')||'{}')}catch(e){}
+const saveDone=()=>{try{localStorage.setItem('bbw-done',JSON.stringify(done))}catch(e){}};
+const ago=iso=>{const m=Math.round((Date.now()-new Date(iso))/60000);if(m<60)return `vor ${Math.max(m,1)} Min.`;const h=Math.round(m/60);return h<24?`vor ${h} Std.`:`vor ${Math.round(h/24)} Tag${h>=36?'en':''}`};
+const toast=t=>{const e=$('toast');e.textContent=t;e.classList.add('on');setTimeout(()=>e.classList.remove('on'),1800)};
+
+function fill(id,vals){const s=$(id),cur=s.value;s.innerHTML=s.options[0].outerHTML+vals.map(v=>`<option value="${esc(v)}">${esc(v)}</option>`).join('');s.value=cur}
+
+function render(){
+  if(!D)return;
+  const fc=$('fComp').value,ft=$('fType').value,q=$('fQ').value.trim().toLowerCase(),de=$('fDe').checked,nw=$('fNew').checked,hd=$('fDone').checked;
+  const base=D.items.filter(x=>(!fc||x.comp===fc)&&(!ft||x.type===ft)&&(!de||x.german.length)&&(!nw||!x.covered)&&(!hd||!done[x.id])&&(!q||(x.title+' '+x.german.join(' ')+' '+x.sources.map(s=>s.title).join(' ')).toLowerCase().includes(q)));
+  for(const t of ['top','wichtig','beobachten','rest'])$('n-'+t).textContent=base.filter(x=>x.tier===t).length;
+  const L=tierSel?base.filter(x=>x.tier===tierSel):base;
+  $('list').innerHTML=L.length?L.map(x=>{
+    const extra=x.sources.length-1;
+    const parts=PART.map(([k,l,m])=>`<span>${l}</span><div class="pbar"><span style="width:${Math.max(0,x.parts[k])/m*100}%"></span></div><span class="pv">${x.parts[k]}</span>`).join('')+
+      `<span>Frische</span><div class="pbar"><span style="width:${x.parts.F*100}%;background:var(--navy)"></span></div><span class="pv">×${x.parts.F.toFixed(2)}</span>`+
+      (x.parts.P<1?`<span>Abzug</span><div class="pbar"><span style="width:${x.parts.P*100}%;background:var(--grey)"></span></div><span class="pv">×${x.parts.P.toFixed(2)}</span>`:'');
+    return `<article class="item ${esc(x.tier)}${done[x.id]?' done':''}">
+<div class="sc">${x.score}<small>${esc(ago(new Date(Date.now()-x.newestH*3600000).toISOString()))}</small></div>
+<div>
+<a class="ttl" href="${esc(safeUrl(x.link))}" target="_blank" rel="noopener">${esc(x.title)}</a>
+<div class="meta">${esc(x.source)}${extra>0?` und ${extra} weitere Quelle${extra>1?'n':''}`:''}</div>
+${x.desc?`<p class="desc">${esc(x.desc)}</p>`:''}
+<div class="tags"><span class="tag">${esc(x.comp)}</span><span class="tag">${esc(x.type)}</span>${x.german.filter(g=>g!=='Deutschland-Bezug').slice(0,4).map(g=>`<span class="tag de">${esc(g)}</span>`).join('')}${x.german.includes('Deutschland-Bezug')?'<span class="tag de">Deutschland-Bezug</span>':''}</div>
+${x.covered?`<div class="cov">Möglicherweise schon bei uns: <a href="${esc(safeUrl(x.covered.url))}" target="_blank" rel="noopener">${esc(x.covered.title)}</a></div>`:''}
+<div class="acts"><button data-copy="${esc(x.id)}">${esc(x.skill.split(' ')[0])} kopieren</button><button data-done="${esc(x.id)}">${done[x.id]?'Wieder öffnen':'Erledigt'}</button></div>
+<details class="why"><summary>Warum dieser Score</summary><div class="parts">${parts}</div>
+<ol class="srcs">${x.sources.map(s=>`<li><a href="${esc(safeUrl(s.link))}" target="_blank" rel="noopener">${esc(s.title)}</a> · ${esc(s.name)} · ${esc(ago(s.time))}</li>`).join('')}</ol></details>
+</div></article>`}).join(''):'<p class="empty">Keine Meldungen für diese Filter.</p>';
+}
+
+$('list').addEventListener('click',e=>{
+  const c=e.target.closest('[data-copy]'),d=e.target.closest('[data-done]');
+  if(c){const x=D.items.find(i=>i.id===c.dataset.copy);const txt=`${x.skill.split(' ')[0]} ${x.title}\nQuelle: ${x.source} – ${x.link}${x.sources.length>1?'\nWeitere: '+x.sources.slice(1,4).map(s=>s.name+' – '+s.link).join('\n'):''}`;
+    navigator.clipboard.writeText(txt).then(()=>toast('Auftrag für Claude kopiert')).catch(()=>toast('Kopieren nicht möglich'))}
+  if(d){const id=d.dataset.done;if(done[id])delete done[id];else done[id]=Date.now();saveDone();render()}
+});
+$('tiers').addEventListener('click',e=>{const b=e.target.closest('.tier');if(!b)return;tierSel=tierSel===b.dataset.t?'':b.dataset.t;document.querySelectorAll('.tier').forEach(x=>x.setAttribute('aria-pressed',x.dataset.t===tierSel));render()});
+['fComp','fType','fQ','fDe','fNew','fDone'].forEach(id=>$(id).addEventListener('input',render));
+
+async function load(){
+  try{
+    const r=await fetch('feed.json?t='+Date.now(),{cache:'no-store'});
+    D=await r.json();
+    const age=(Date.now()-new Date(D.generated))/60000;
+    $('status').innerHTML=`<span><i class="dot${age>90?' old':''}"></i>Stand <b>${esc(new Date(D.generated).toLocaleString('de-DE',{weekday:'short',hour:'2-digit',minute:'2-digit',day:'2-digit',month:'2-digit'}))} Uhr</b> (${esc(ago(D.generated))})</span><span><b>${D.articlesScanned}</b> Artikel aus <b>${D.sourcesOk.length}</b> Quellen geprüft</span><span><b>${D.items.length}</b> Themen bewertet</span><span>Abgleich mit <b>${D.bbwChecked}</b> BBW-Schlagzeilen</span>${D.sourcesFailed.length?`<span>${D.sourcesFailed.length} Quellen nicht erreichbar</span>`:''}`;
+    fill('fComp',[...new Set(D.items.map(x=>x.comp))].sort());
+    fill('fType',[...new Set(D.items.map(x=>x.type))].sort());
+    render();
+  }catch(e){$('status').textContent='Die Meldungen konnten nicht geladen werden. Bitte später neu laden.'}
+}
+load();
+setInterval(load,5*60*1000);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,441 @@
+{
+  "_hinweis": "Gewichte und Quellen des BBW-Newsradars. Werte anpassen und Skript neu starten; die Logik steht in newsradar.py.",
+  "feeds": [
+    {
+      "name": "The Athletic",
+      "url": "https://www.nytimes.com/athletic/rss/nba/",
+      "q": 10,
+      "basket": true
+    },
+    {
+      "name": "The Stein Line",
+      "url": "https://marcstein.substack.com/feed",
+      "q": 10,
+      "basket": true
+    },
+    {
+      "name": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/feed",
+      "q": 7,
+      "basket": true
+    },
+    {
+      "name": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/feed/",
+      "q": 8,
+      "basket": true
+    },
+    {
+      "name": "Sportando",
+      "url": "https://sportando.basketball/en/feed/",
+      "q": 7,
+      "basket": true
+    },
+    {
+      "name": "TalkBasket",
+      "url": "https://www.talkbasket.net/feed",
+      "q": 5,
+      "basket": true
+    },
+    {
+      "name": "CBS Sports NBA",
+      "url": "https://www.cbssports.com/rss/headlines/nba/",
+      "q": 7,
+      "basket": true
+    },
+    {
+      "name": "NetsDaily",
+      "url": "https://www.netsdaily.com/rss/current.xml",
+      "q": 6,
+      "basket": true
+    },
+    {
+      "name": "DBB",
+      "url": "https://www.basketball-bund.de/feed/",
+      "q": 9,
+      "basket": true
+    },
+    {
+      "name": "Sportschau",
+      "url": "https://www.sportschau.de/basketball/index~rss2.xml",
+      "q": 8,
+      "basket": true
+    },
+    {
+      "name": "Spiegel",
+      "url": "https://www.spiegel.de/sport/basketball/index.rss",
+      "q": 7,
+      "basket": true
+    },
+    {
+      "name": "2. Basketball-Bundesliga",
+      "url": "https://www.2basketballbundesliga.de/rss",
+      "q": 8,
+      "basket": true
+    }
+  ],
+  "google_news": [
+    {
+      "q": "site:hoopshype.com when:2d",
+      "lang": "en",
+      "q_score": 8,
+      "basket": true
+    },
+    {
+      "q": "site:espn.com NBA when:2d",
+      "lang": "en",
+      "q_score": 9
+    },
+    {
+      "q": "site:bleacherreport.com NBA when:2d",
+      "lang": "en",
+      "q_score": 7
+    },
+    {
+      "q": "site:basketnews.com when:2d",
+      "lang": "en",
+      "q_score": 8,
+      "basket": true
+    },
+    {
+      "q": "site:thescore.com NBA when:2d",
+      "lang": "en",
+      "q_score": 6
+    },
+    {
+      "q": "site:spotrac.com NBA when:3d",
+      "lang": "en",
+      "q_score": 6
+    },
+    {
+      "q": "site:euroleaguebasketball.net when:2d",
+      "lang": "en",
+      "q_score": 9,
+      "basket": true
+    },
+    {
+      "q": "site:orlandosentinel.com Magic when:2d",
+      "lang": "en",
+      "q_score": 8
+    },
+    {
+      "q": "site:nba.com Magic when:2d",
+      "lang": "en",
+      "q_score": 8
+    },
+    {
+      "q": "\"Orlando Magic\" when:1d",
+      "lang": "en",
+      "q_score": 6
+    },
+    {
+      "q": "site:oklahoman.com Thunder when:2d",
+      "lang": "en",
+      "q_score": 7
+    },
+    {
+      "q": "site:nypost.com Nets when:2d",
+      "lang": "en",
+      "q_score": 6
+    },
+    {
+      "q": "Hornets (Schroder OR Steinbach) when:2d",
+      "lang": "en",
+      "q_score": 6
+    },
+    {
+      "q": "\"Franz Wagner\" OR \"Moritz Wagner\" OR \"Tristan da Silva\" when:2d",
+      "lang": "en",
+      "q_score": 6
+    },
+    {
+      "q": "\"Isaiah Hartenstein\" OR \"Dennis Schroder\" OR \"Maxi Kleber\" when:2d",
+      "lang": "en",
+      "q_score": 6
+    },
+    {
+      "q": "\"Daniel Theis\" OR \"Isaac Bonga\" OR \"Johannes Thiemann\" OR \"Andreas Obst\" when:3d",
+      "lang": "en",
+      "q_score": 6
+    },
+    {
+      "q": "\"Leonie Fiebich\" OR \"Satou Sabally\" OR \"Nyara Sabally\" when:7d",
+      "lang": "en",
+      "q_score": 6
+    },
+    {
+      "q": "Bayern Munich basketball EuroLeague when:2d",
+      "lang": "en",
+      "q_score": 6
+    },
+    {
+      "q": "site:bild.de Basketball when:2d",
+      "lang": "de",
+      "q_score": 6
+    },
+    {
+      "q": "site:sport1.de Basketball when:2d",
+      "lang": "de",
+      "q_score": 6
+    },
+    {
+      "q": "site:easycredit-bbl.de when:3d",
+      "lang": "de",
+      "q_score": 9,
+      "basket": true
+    },
+    {
+      "q": "Basketball Bundesliga when:1d",
+      "lang": "de",
+      "q_score": 6
+    },
+    {
+      "q": "Basketball Nationalmannschaft DBB when:3d",
+      "lang": "de",
+      "q_score": 7
+    },
+    {
+      "q": "\"FC Bayern Basketball\" when:2d",
+      "lang": "de",
+      "q_score": 7
+    },
+    {
+      "q": "\"Alba Berlin\" when:2d",
+      "lang": "de",
+      "q_score": 7
+    },
+    {
+      "q": "\"Gladiators Trier\" when:3d",
+      "lang": "de",
+      "q_score": 7
+    },
+    {
+      "q": "\"Telekom Baskets\" when:3d",
+      "lang": "de",
+      "q_score": 7
+    },
+    {
+      "q": "\"ratiopharm ulm\" when:3d",
+      "lang": "de",
+      "q_score": 7
+    },
+    {
+      "q": "\"Niners Chemnitz\" when:3d",
+      "lang": "de",
+      "q_score": 7
+    },
+    {
+      "q": "\"Rostock Seawolves\" when:3d",
+      "lang": "de",
+      "q_score": 7
+    },
+    {
+      "q": "\"Rasta Vechta\" when:3d",
+      "lang": "de",
+      "q_score": 7
+    },
+    {
+      "q": "\"Veolia Towers\" when:3d",
+      "lang": "de",
+      "q_score": 7
+    },
+    {
+      "q": "\"Baskets Oldenburg\" when:3d",
+      "lang": "de",
+      "q_score": 7
+    },
+    {
+      "q": "\"Riesen Ludwigsburg\" when:3d",
+      "lang": "de",
+      "q_score": 7
+    },
+    {
+      "q": "\"Würzburg Baskets\" when:3d",
+      "lang": "de",
+      "q_score": 7
+    },
+    {
+      "q": "\"Science City Jena\" when:3d",
+      "lang": "de",
+      "q_score": 7
+    },
+    {
+      "q": "\"Phoenix Hagen\" when:3d",
+      "lang": "de",
+      "q_score": 7
+    },
+    {
+      "q": "\"Löwen Braunschweig\" when:3d",
+      "lang": "de",
+      "q_score": 7
+    },
+    {
+      "q": "\"Skyliners Frankfurt\" when:3d",
+      "lang": "de",
+      "q_score": 7
+    },
+    {
+      "q": "\"Bamberg Baskets\" when:3d",
+      "lang": "de",
+      "q_score": 7
+    },
+    {
+      "q": "\"Mitteldeutscher BC\" OR \"MBC Weißenfels\" when:3d",
+      "lang": "de",
+      "q_score": 7
+    },
+    {
+      "q": "ProA Basketball when:3d",
+      "lang": "de",
+      "q_score": 6
+    },
+    {
+      "q": "\"Damen Basketball Bundesliga\" OR DBBL when:7d",
+      "lang": "de",
+      "q_score": 6
+    }
+  ],
+  "german_people": {
+    "Franz Wagner": 40,
+    "Moritz Wagner": 34,
+    "Wagner-Brüder": 38,
+    "Wagner brothers": 38,
+    "Tristan da Silva": 34,
+    "Oscar da Silva": 26,
+    "Isaiah Hartenstein": 34,
+    "Hartenstein": 32,
+    "Dennis Schröder": 34,
+    "Dennis Schroder": 34,
+    "Dennis Schroeder": 34,
+    "Maxi Kleber": 28,
+    "Daniel Theis": 28,
+    "Johannes Thiemann": 26,
+    "Isaac Bonga": 26,
+    "Andreas Obst": 30,
+    "Johannes Voigtmann": 24,
+    "Justus Hollatz": 24,
+    "Niels Giffey": 20,
+    "Steinbach": 26,
+    "Kayil": 26,
+    "Weidemann": 24,
+    "Ariel Hukporti": 24,
+    "Lukosius": 20,
+    "Leonie Fiebich": 28,
+    "Satou Sabally": 28,
+    "Nyara Sabally": 26,
+    "Nowitzki": 30,
+    "Mumbru": 30,
+    "Bundestrainer": 28,
+    "Iisalo": 16,
+    "Pesic": 18,
+    "Grünloh": 18,
+    "Adekunle": 16,
+    "Kharchenkov": 16,
+    "Neugebauer": 16,
+    "Tischler": 18,
+    "Krämer": 16,
+    "Hukporti": 24,
+    "Thiemann": 24,
+    "Bonga": 24,
+    "Voigtmann": 22,
+    "Hollatz": 22,
+    "Fiebich": 26,
+    "Kleber": 24,
+    "Giffey": 18,
+    "Satou": 20
+  },
+  "german_clubs": {
+    "FC Bayern": 30,
+    "Bayern Munich": 30,
+    "Bayern München": 30,
+    "Bayern Basketball": 30,
+    "Alba Berlin": 28,
+    "ALBA BERLIN": 28,
+    "Gladiators Trier": 25,
+    "Telekom Baskets": 25,
+    "ratiopharm ulm": 25,
+    "Niners Chemnitz": 25,
+    "Rostock Seawolves": 25,
+    "Seawolves": 25,
+    "Rasta Vechta": 25,
+    "Veolia Towers": 25,
+    "Towers Hamburg": 25,
+    "Baskets Oldenburg": 25,
+    "Riesen Ludwigsburg": 25,
+    "Würzburg Baskets": 25,
+    "Science City Jena": 25,
+    "Phoenix Hagen": 25,
+    "Löwen Braunschweig": 25,
+    "Skyliners": 25,
+    "Bamberg Baskets": 25,
+    "Mitteldeutscher BC": 25,
+    "MBC": 22,
+    "easyCredit BBL": 25,
+    "BBL": 22,
+    "Basketball-Bundesliga": 22,
+    "DBB": 32,
+    "Nationalmannschaft": 30,
+    "German national team": 32,
+    "Team Germany": 32,
+    "Deutschland": 18,
+    "Germany": 18,
+    "ProA": 18,
+    "ProB": 14,
+    "DBBL": 18,
+    "Damen Basketball Bundesliga": 18
+  },
+  "stars": {
+    "Doncic": 10,
+    "Dončić": 10,
+    "LeBron": 10,
+    "Wembanyama": 10,
+    "Wemby": 10,
+    "Cooper Flagg": 10,
+    "Flagg": 9,
+    "Stephen Curry": 10,
+    "Curry": 8,
+    "Jokic": 10,
+    "Jokić": 10,
+    "Giannis": 10,
+    "Gilgeous-Alexander": 9,
+    "SGA": 9,
+    "Jayson Tatum": 8,
+    "Anthony Edwards": 8,
+    "Jalen Brunson": 7,
+    "James Harden": 7,
+    "Joel Embiid": 7,
+    "Kevin Durant": 8,
+    "Anthony Davis": 8,
+    "Ja Morant": 7,
+    "Haliburton": 6,
+    "Paolo Banchero": 8,
+    "Banchero": 8
+  },
+  "competitions": {
+    "NBA": 15,
+    "EuroLeague": 11,
+    "BBL": 14,
+    "Nationalteams": 12,
+    "EuroCup/BCL/FEC": 8,
+    "ProA/DBBL": 8,
+    "NCAA": 6,
+    "WNBA": 6,
+    "Sonstiges": 3
+  },
+  "thresholds": {
+    "top": 70,
+    "wichtig": 50,
+    "beobachten": 35,
+    "min": 25
+  },
+  "max_age_hours": 48,
+  "german_teams": {
+    "Orlando Magic": 16,
+    "Magic": 14,
+    "Orlando": 12,
+    "Thunder": 8,
+    "Hornets": 8,
+    "Nets": 8,
+    "Knicks": 6
+  }
+}

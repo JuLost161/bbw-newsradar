@@ -1,0 +1,298 @@
+#!/usr/bin/env python3
+"""BBW-Newsradar: holt Basketball-News aus RSS und Google News, bewertet sie für
+basketball-world.news und schreibt das Ergebnis nach feed.json.
+
+Aufruf:  python3 newsradar.py            (schreibt feed.json neben dieses Skript)
+Nur Python-Standardbibliothek, läuft ab Python 3.8.
+"""
+import json, re, time, hashlib, html, unicodedata, urllib.request, urllib.parse, sys, os
+import concurrent.futures as cf
+from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+CFG = json.load(open(os.path.join(HERE, "config.json"), encoding="utf-8"))
+UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36",
+      "Accept": "application/rss+xml,application/xml,text/xml,*/*"}
+NOW = datetime.now(timezone.utc)
+
+# ---------- Hilfsfunktionen ----------
+def norm(s):
+    s = unicodedata.normalize("NFKD", s)
+    return "".join(c for c in s if not unicodedata.combining(c)).replace("ß", "ss")
+
+def rx(name):
+    n = re.escape(norm(name))
+    flags = 0 if (name.isupper() and len(name) <= 5) else re.I   # Kürzel wie BBL, DBB, MBC exakt
+    return re.compile(r"(?<![\w-])" + n + r"(?![\w])", flags)
+
+def compile_dict(d):
+    return [(k, v, rx(k)) for k, v in d.items()]
+
+PEOPLE = compile_dict(CFG["german_people"])
+CLUBS = compile_dict(CFG["german_clubs"])
+STARS = compile_dict(CFG["stars"])
+
+NBA_TEAMS = r"Hawks|Celtics|Nets|Hornets|Bulls|Cavaliers|Cavs|Mavericks|Mavs|Nuggets|Pistons|Warriors|Rockets|Pacers|Clippers|Lakers|Grizzlies|Heat|Bucks|Timberwolves|Wolves|Pelicans|Knicks|Thunder|Magic|76ers|Sixers|Suns|Trail Blazers|Blazers|Kings|Spurs|Raptors|Jazz|Wizards"
+COMP_RULES = [
+    ("ProA/DBBL", re.compile(r"\bProA\b|\bProB\b|DBBL|Damen Basketball|2\. Basketball", re.I)),
+    ("WNBA", re.compile(r"\bWNBA\b|\bLiberty\b|\bLynx\b|\bAces\b|Fever\b|\bSky\b|Sparks|Valkyries|Mercury|Dream\b", 0)),
+    ("NCAA", re.compile(r"\bNCAA\b|college basketball|March Madness|\bCollege\b|Duke|Kentucky|Gonzaga|UConn|Virginia Cavaliers|Big Ten|\bSEC\b|\bACC\b", 0)),
+    ("Nationalteams", re.compile(r"national team|Nationalmannschaft|Nationalteam|WM-Quali|World Cup qualif|EuroBasket|FIBA World Cup|DBB-Team|DBB-Frauen|Bundestrainer|Länderspiel", re.I)),
+    ("EuroCup/BCL/FEC", re.compile(r"EuroCup|Champions League|\bBCL\b|Europe Cup|Eurocup", re.I)),
+    ("EuroLeague", re.compile(r"EuroLeague|Euroleague|Real Madrid|Barcelona|Barça|Barca\b|Panathinaikos|Olympiacos|Olympiakos|Fenerbahce|Fenerbahçe|Efes|Zalgiris|Žalgiris|Partizan|Crvena|Red Star|Roter Stern|Maccabi|Hapoel|Monaco|Virtus|Bologna|Olimpia Milano|Armani|Baskonia|Valencia Basket|Paris Basketball|ASVEL|Dubai Basketball", 0)),
+    ("BBL", re.compile(r"\bBBL\b|Basketball-Bundesliga|Basketball Bundesliga|easyCredit|Bayern|Alba|ALBA|Trier|Telekom Baskets|ulm\b|Ulm\b|Chemnitz|Seawolves|Vechta|Towers|Oldenburg|Ludwigsburg|Würzburg|Jena|Hagen|Braunschweig|Skyliners|Bamberg|Weißenfels|MBC\b", 0)),
+    ("NBA", re.compile(r"\bNBA\b|G League|G-League|" + NBA_TEAMS, 0)),
+]
+SOURCE_COMP = {"Hoops Rumors": "NBA", "The Stein Line": "NBA", "CBS Sports NBA": "NBA", "The Athletic": "NBA", "NetsDaily": "NBA",
+               "Eurohoops": "EuroLeague", "Sportando": "EuroLeague", "TalkBasket": "EuroLeague", "DBB": "Nationalteams",
+               "2. Basketball-Bundesliga": "ProA/DBBL", "Sportschau": "BBL", "Spiegel": "BBL"}
+
+NBA_DE = re.compile(r"Franz Wagner|Moritz Wagner|da Silva|Hartenstein|Schr[öo]e?der|Kleber|Hukporti|Steinbach", 0)
+BASKET = re.compile(r"basketball|basket|\bNBA\b|EuroLeague|\bBBL\b|\bDBB\b|dunk|rebound|three-pointer|Dreier|Korb|point guard|Playoffs|" + NBA_TEAMS, re.I)
+
+TYPES = [  # (Typ, Punkte, Regex) – stärkster Treffer zählt
+    ("Meinung", 3, re.compile(r"trade idea|mock trade|ranking (the|every)|power rankings|grades|overreaction|predictions?|bold take", re.I)),
+    ("Transfer offiziell", 20, re.compile(r"\bofficial(ly)?\b|offiziell|\bsigns? (with|a |to |contract|deal|extension|two-|three-|four-|five-|multi)|\bsigned (with|a|to)|\bsigning\b|unterschrieben|agree[sd]? to|\binks?\b|\bextension\b|verlängert|unterschreibt|unterzeichnet|wechselt|verpflichtet|Neuzugang|traded|acquire[sd]?|waive[sd]?|released|entlassen\b.*Spieler", re.I)),
+    ("Trainerwechsel", 18, re.compile(r"\bfired\b|dismiss|parts ways|head coach.*(hire|named)|Trainer.*(entlassen|gefeuert|trennt)|trennt sich|Trainerwechsel|neuer (Head)?[Cc]oach|neuer Trainer", re.I)),
+    ("Verletzung", 16, re.compile(r"injur|out for|sidelined|surgery|torn|sprain|fracture|ACL|Achilles|concussion|Verletz|fällt .*aus|Ausfall|Operation|Kreuzband|ruled? out|rule out|questionable|doubtful|day-to-day|Comeback nach|comeback from injury|return(s|ing)? from", re.I)),
+    ("Sperre/Strafe", 14, re.compile(r"suspend|suspension|\bfined\b|ejected|Sperre|gesperrt|Geldstrafe|Strafe", re.I)),
+    ("Gerücht", 12, re.compile(r"rumou?r|report(ed|edly)|interest(ed)? in|eyeing|targets?\b|could (sign|trade|land)|considering|trade (talks|market|candidate)|Gerücht|Interesse|soll\b|angeblich|Medienbericht|buhlt", re.I)),
+    ("Rekord", 12, re.compile(r"record|career[- ]high|milestone|history|historic|first since|Rekord|Karrierebestwert|historisch|Meilenstein|Bestwert", re.I)),
+    ("Kontroverse", 12, re.compile(r"racis|lawsuit|sue[sd]?\b|arrest|feud|slams?\b|blasts?\b|rips?\b|controvers|Eklat|Rassis|Streit|Ärger|Kritik|attackiert|wettert", re.I)),
+    ("Spiel", 8, re.compile(r"\bbeat(s)?\b|defeat|\bwin(s)?\b|\bloss\b|rout|edge[sd]? |rally|overtime|buzzer|game recap|siegt|gewinnt|verliert|Niederlage|\bSieg\b|Krimi|Pleite|Erfolg|bezwingt|unterliegt|\d{2,3}[:\-]\d{2,3}", re.I)),
+    ("Stimmen/Analyse", 6, re.compile(r"says|said|explains|on why|why |how |what |takeaways|analysis|grades|power rankings|sagt|erklärt|Analyse|warum|wieso|was .* bedeutet", re.I)),
+]
+NOISE = re.compile(r"fantasy|Practice:|TV & Stream|TV and Stream|^Watch |^Wie |Sendetermin|Pregame|Roster\b|Live Updates|Game Preview|[Ss]chedule|/ 20\d\d-|News and Rumors|Bilder vom|Fotos|Galerie|Bildergalerie|waiver|Livestream|Fan-Infos|injury report|injury update ahead|status (for|vs)|preview|Vorbericht|so sehen Sie|wo läuft|odds|\bbet(s|ting)?\b|picks?\b|prediction|parlay|\bprops?\b|best bets|DFS|how to watch|live stream|tickets?\b|Spielplan|Tipp|Prognose|Quoten|Wettquoten|Liveticker|im TV|im Stream|Übertragung|Game Summary|box score", re.I)
+
+SRC_Q = {"the athletic": 10, "the stein line": 10, "espn": 9, "nba.com": 8, "orlando sentinel": 8, "hoopshype": 8, "basketnews.com": 8, "basketnews": 8,
+         "eurohoops": 8, "euroleague basketball": 9, "hoops rumors": 7, "bleacher report": 7, "cbs sports": 7, "the oklahoman": 7, "new york post": 6,
+         "yahoo sports": 6, "sportando": 7, "talkbasket": 5, "talkbasket.net": 5, "clutchpoints": 4, "fadeaway world": 3, "hitc": 3, "thescore": 6, "spotrac": 6,
+         "dbb": 9, "easycredit bbl": 9, "sportschau": 8, "sportschau.de": 8, "der spiegel": 7, "spiegel": 7, "sport1": 6, "bild": 6, "sport bild": 6,
+         "tagesspiegel": 7, "berliner morgenpost": 7, "die zeit": 6, "sz.de": 7, "süddeutsche zeitung": 7, "faz": 7, "ndr.de": 7, "mdr.de": 7, "br24": 7,
+         "general-anzeiger bonn": 7, "volksfreund": 7, "freie presse": 7, "main-post": 7, "nordwest-zeitung": 7, "nwzonline": 7, "ostsee-zeitung": 7,
+         "hamburger abendblatt": 7, "südwest presse": 7, "abendzeitung münchen": 7, "tz": 6, "merkur": 6, "frankfurter rundschau": 6, "netsdaily": 6,
+         "2. basketball-bundesliga": 8, "news.de": 2, "magentasport": 7, "dyn": 7}
+OWN = re.compile(r"basketball-world|kicker", re.I)
+def src_quality(name, fallback):
+    n = name.lower().strip()
+    if n in SRC_Q: return SRC_Q[n]
+    for k, v in SRC_Q.items():
+        if k in n: return v
+    return 3 if name.startswith("www.") or fallback is None else min(fallback, 4)
+
+SKILL = {"Meinung": "/feature", "Transfer offiziell": "/news", "Trainerwechsel": "/news", "Verletzung": "/news", "Sperre/Strafe": "/news",
+         "Gerücht": "/news", "Rekord": "/slideshow oder /news", "Kontroverse": "/news", "Stimmen/Analyse": "/news",
+         "Spiel": "/spielbericht", "Meldung": "/news"}
+
+STOP = set(norm(w).lower() for w in """the and for with from that this after into over will have has his her their they them what when where while about more than just been were are was its it's who why how new news game games season team teams player players
+nba basketball report reports says said vs der die das und mit von für den dem des ein eine einer nach bei auf aus ist sind wird werden zum zur gegen auch noch nicht sich über unter wie was wer wieder jetzt nun
+basketball-bundesliga bundesliga sport spiel spieler trainer team sieg niederlage heute live""".split())
+
+def tokens(t):
+    return set(w for w in re.findall(r"[a-z0-9]{4,}", norm(t).lower()) if w not in STOP)
+
+CAPSTOP = set("Basketball Bundesliga Sport Spiel Sieg Niederlage Team Trainer Coach Fans Fan Game Season Report News Live Video Heute Nach Gegen Warum Wie Was Der Die Das Ein Eine The And With After How Why What Who When NBA BBL".split())
+GENERIC = re.compile(r"^(" + NBA_TEAMS + r"|Orlando|Charlotte|Brooklyn|Oklahoma|City|Bayern|Alba|ALBA|Berlin|Notes|Baskets|Basketball-Bundesliga|EuroLeague|Euroleague|Cup)$")
+def caps(t):
+    return set(w for w in re.findall(r"\b[A-ZÄÖÜ][\wäöüÄÖÜß'.-]{2,}", t) if w not in CAPSTOP and not GENERIC.match(w))
+
+def clean(s):
+    s = html.unescape(re.sub(r"<[^>]+>", " ", html.unescape(s or "")))
+    return re.sub(r"\s+", " ", s).strip()
+
+def fetch(url):
+    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=25) as r:
+        return r.read().decode("utf-8", "ignore")
+
+def parse_items(xml):
+    out = []
+    for block in re.findall(r"<item[\s>].*?</item>|<entry[\s>].*?</entry>", xml, re.S):
+        g = lambda tag: (re.search(r"<%s[^>]*>(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?</%s>" % (tag, tag), block, re.S) or [None, ""])[1]
+        link = g("link") or (re.search(r'<link[^>]+href="([^"]+)"', block) or [None, ""])[1]
+        src = re.search(r"<source[^>]*>(.*?)</source>", block)
+        date = g("pubDate") or g("published") or g("updated") or g("dc:date")
+        try:
+            dt = parsedate_to_datetime(date) if "," in date or re.match(r"\w{3} ", date) else datetime.fromisoformat(date.replace("Z", "+00:00"))
+            if dt.tzinfo is None: dt = dt.replace(tzinfo=timezone.utc)
+        except Exception:
+            continue
+        out.append({"title": clean(g("title")), "link": clean(link), "time": dt, "desc": clean(g("description"))[:260],
+                    "gsource": clean(src.group(1)) if src else None})
+    return out
+
+# ---------- Abruf ----------
+def load_sources():
+    jobs = []
+    for f in CFG["feeds"]:
+        jobs.append((f["name"], f["url"], f["q"], f.get("basket", False), False))
+    for g in CFG["google_news"]:
+        p = {"en": "hl=en-US&gl=US&ceid=US:en", "de": "hl=de&gl=DE&ceid=DE:de"}[g["lang"]]
+        u = "https://news.google.com/rss/search?q=" + urllib.parse.quote(g["q"]) + "&" + p
+        jobs.append(("Google News: " + g["q"], u, g["q_score"], g.get("basket", False), True))
+    items, ok, failed = [], [], []
+    def run(job):
+        name, url, q, basket, is_g = job
+        for attempt in range(2):
+            try:
+                return job, parse_items(fetch(url))
+            except Exception as e:
+                err = str(e)[:80]; time.sleep(1.5)
+        return job, err
+    with cf.ThreadPoolExecutor(6) as ex:
+        for job, res in ex.map(run, jobs):
+            name, url, q, basket, is_g = job
+            if isinstance(res, str):
+                failed.append({"name": name, "error": res}); continue
+            ok.append({"name": name, "count": len(res)})
+            for it in res:
+                src = it["gsource"] if is_g and it["gsource"] else name
+                title = it["title"]
+                if is_g and it["gsource"] and title.endswith(" - " + it["gsource"]):
+                    title = title[: -len(it["gsource"]) - 3]
+                title = re.sub(r"\s+[-|]\s+(SZ\.de|Sport|BILD|SPORT1)$", "", title).strip()
+                if re.search(r"[\u3040-\u30ff\u4e00-\u9fff\uac00-\ud7af\u0400-\u04ff]", title): continue
+                own = bool(OWN.search(src))
+                qq = q if not is_g else src_quality(src, q)
+                if is_g: it["desc"] = ""
+                items.append({**it, "title": title, "source": src, "q": qq, "basket": basket, "feed": name, "own": own})
+    return items, ok, failed
+
+def bbw_recent():
+    out = []
+    for p in (1, 2, 3, 4):
+        try:
+            j = json.loads(fetch("https://www.basketball-world.news/api/headlines/%d/25" % p))
+        except Exception:
+            break
+        for h in (j or {}).get("headlines", []):
+            try:
+                dt = datetime.strptime(h["datePublished"][4:24], "%b %d %Y %H:%M:%S").replace(tzinfo=timezone(__import__("datetime").timedelta(hours=1)))
+            except Exception:
+                continue
+            path = {"Article": "artikel", "Slideshow": "slideshow", "VideoTeaser": "videos"}.get(h["type"])
+            url = ("https://www.basketball-world.news/%s/%s-%s" % (path, h["urlFriendly"], h["id"])) if path else (h.get("teaserLink") or "https://www.basketball-world.news/schlagzeilen")
+            out.append({"title": h["title"], "time": dt, "url": url, "caps": caps(h["title"]), "tok": tokens(h["title"])})
+    return out
+
+# ---------- Bewertung ----------
+def score_item(it):
+    text = it["title"] + " " + it["desc"]
+    nt = norm(text)
+    ger, G = [], 0
+    for name, w, r in PEOPLE + CLUBS:
+        if r.search(nt):
+            ger.append(name); G = max(G, w)
+    # mehrdeutige Kurzformen nur im passenden Kontext
+    if re.search(r"\bWagner\b", text) and re.search(r"Magic|Orlando|Nets|Brooklyn|Bruder|brothers", text): ger.append("Wagner"); G = max(G, 36)
+    if re.search(r"\bda Silva\b", text) and re.search(r"Magic|Orlando", text): ger.append("da Silva"); G = max(G, 32)
+    if re.search(r"\bObst\b", text) and re.search(r"Bayern|DBB|Dreier|EuroLeague|Nationalmannschaft", text): ger.append("Obst"); G = max(G, 28)
+    if re.search(r"\bSchr[öo]der\b", text) and re.search(r"Hornets|Charlotte|DBB|NBA", text): ger.append("Schröder"); G = max(G, 32)
+    if re.search(r"\b(Germany|German|Deutschland|deutsche[rn]?)\b", text) and BASKET.search(text): G = max(G, 18); ger.append("Deutschland-Bezug")
+    for name, w in CFG.get("german_teams", {}).items():
+        if re.search(r"\b" + re.escape(name) + r"\b", text) and BASKET.search(text):
+            G = max(G, w)
+    S = max([w for n, w, r in STARS if r.search(nt)] or [0])
+    stars = [n for n, w, r in STARS if r.search(nt)]
+    people_hit = any(r.search(nt) for n, w, r in PEOPLE)
+    is_basket = it["basket"] or bool(BASKET.search(text)) or people_hit or S > 0
+    comp = next((c for c, r in COMP_RULES if r.search(text)), None)
+    if not comp:
+        if S or NBA_DE.search(text) or "hoopshype" in it["source"].lower(): comp = "NBA"
+        else: comp = SOURCE_COMP.get(it["feed"], "Sonstiges")
+    K = CFG["competitions"].get(comp, 3)
+    ttype, T = "Meldung", 4
+    for name, pts, r in TYPES:
+        if r.search(it["title"]):
+            ttype, T = name, pts; break
+    if ttype == "Transfer offiziell" and TYPES[4][2].search(it["title"]):
+        ttype, T = "Gerücht", 12
+    noise = bool(NOISE.search(it["title"]))
+    if noise: T -= 6
+    if comp == "ProA/DBBL" or comp == "WNBA" and G: T += 4   # bewusst gesetzter Lücken-Bonus aus der Themenanalyse
+    return {"G": G, "K": K, "T": T, "S": S, "Q": it["q"], "ger": sorted(set(ger)), "stars": stars,
+            "comp": comp, "type": ttype, "basket": is_basket, "noise": noise}
+
+def freshness(hours):
+    return max(0.4, 0.5 ** (hours / 30.0))
+
+def main():
+    t0 = time.time()
+    raw, ok, failed = load_sources()
+    maxh = CFG["max_age_hours"]
+    seen, items, own_items = set(), [], []
+    for it in raw:
+        age = (NOW - it["time"]).total_seconds() / 3600
+        if age > maxh or age < -2 or not it["title"]: continue
+        if len(it["title"].split()) < 4: continue
+        key = norm(it["title"]).lower()[:90]
+        if key in seen: continue
+        seen.add(key)
+        if it.get("own"):
+            own_items.append({"title": it["title"], "time": it["time"], "url": it["link"], "caps": caps(it["title"]), "tok": tokens(it["title"])}); continue
+        it["age"] = max(age, 0)
+        it["s"] = score_item(it)
+        if not it["s"]["basket"]: continue
+        it["tok"], it["caps"] = tokens(it["title"]), caps(it["title"])
+        it["base"] = it["s"]["G"] + it["s"]["K"] + it["s"]["T"] + it["s"]["S"] + it["s"]["Q"]
+        items.append(it)
+    # Themen bündeln: gleiche Geschichte aus mehreren Quellen
+    items.sort(key=lambda x: -x["base"])
+    clusters = []
+    for it in items:
+        best = None
+        for c in clusters:
+            a, b = it["tok"], c["tok"]
+            j = len(a & b) / max(1, len(a | b))
+            shared = len(it["caps"] & c["caps"])
+            if j >= 0.34 or (shared >= 2 and j >= 0.22):
+                best = c; break
+        if best:
+            best["items"].append(it); best["tok"] |= it["tok"]; best["caps"] |= it["caps"]
+        else:
+            clusters.append({"items": [it], "tok": set(it["tok"]), "caps": set(it["caps"])})
+    bbw = bbw_recent() + own_items
+    out = []
+    for c in clusters:
+        lead = max(c["items"], key=lambda x: (x["q"], x["base"], -x["age"]))
+        s = dict(lead["s"])
+        for x in c["items"]:  # bester Wert je Baustein über alle Quellen
+            for k in ("G", "K", "S"):
+                s[k] = max(s[k], x["s"][k])
+            s["ger"] = sorted(set(s["ger"]) | set(x["s"]["ger"]))
+        nsrc = len(set(x["source"] for x in c["items"]))
+        C = {1: 0, 2: 6, 3: 10}.get(nsrc, 15)
+        newest = min(x["age"] for x in c["items"])
+        F = freshness(newest)
+        raw_score = s["G"] + s["K"] + s["T"] + s["S"] + s["Q"] + C
+        covered = None
+        for b in bbw:
+            if abs((b["time"] - lead["time"]).total_seconds()) > 40 * 3600: continue
+            if len(b["caps"] & c["caps"]) >= 2 or (len(b["caps"] & c["caps"]) >= 1 and len(b["tok"] & c["tok"]) >= 2):
+                covered = {"title": b["title"], "url": b["url"]}; break
+        P = 0.6 if covered else 1.0
+        if lead["s"]["noise"]: P *= 0.45
+        score = int(round(min(100, raw_score) * F * P))
+        if score < CFG["thresholds"]["min"]: continue
+        th = CFG["thresholds"]
+        tier = "top" if score >= th["top"] else "wichtig" if score >= th["wichtig"] else "beobachten" if score >= th["beobachten"] else "rest"
+        srcs = sorted(c["items"], key=lambda x: x["age"])
+        out.append({
+            "id": hashlib.md5(norm(lead["title"]).lower().encode()).hexdigest()[:10],
+            "score": score, "tier": tier, "title": lead["title"], "link": lead["link"], "source": lead["source"],
+            "desc": lead["desc"] if lead["desc"] and not lead["desc"].startswith(lead["title"][:30]) else "",
+            "time": lead["time"].isoformat(), "firstSeenH": round(max(x["age"] for x in c["items"]), 1), "newestH": round(newest, 1),
+            "comp": s["comp"], "type": s["type"], "german": s["ger"], "stars": s["stars"],
+            "parts": {"G": s["G"], "K": s["K"], "T": s["T"], "S": s["S"], "Q": s["Q"], "C": C, "F": round(F, 2), "P": P},
+            "covered": covered, "skill": SKILL.get(s["type"], "/news"),
+            "sources": [{"name": x["source"], "title": x["title"], "link": x["link"], "time": x["time"].isoformat()} for x in srcs[:8]],
+        })
+    out.sort(key=lambda x: -x["score"])
+    res = {"generated": NOW.isoformat(), "runtimeSec": round(time.time() - t0, 1), "articlesScanned": len(items),
+           "sourcesOk": ok, "sourcesFailed": failed, "bbwChecked": len(bbw), "items": out[:160]}
+    path = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, "feed.json")
+    json.dump(res, open(path, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    print("%d Artikel geprüft, %d Themen bewertet, %d Quellen ok, %d fehlgeschlagen, %.0fs -> %s" % (len(items), len(out), len(ok), len(failed), time.time() - t0, path))
+
+if __name__ == "__main__":
+    main()
