@@ -1,5 +1,5 @@
 {
-"since": 1796582553,
+"since": 1796582810,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -121,6 +121,30 @@
 "grade": null,
 "label": null,
 "comment": "wenig relevant, da kaum deutscher bezug. bei den nets ist primär moritz wagner relevant",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:New York Post"
+],
+"parts": {
+"G": 16.0,
+"K": 15.0,
+"T": 16.0,
+"S": 0.0,
+"Q": 6.0,
+"C": 6.0
+},
+"title": "Nets’ Nolan Traore on injury rehab process: ‘part of the journey’",
+"score": 56
+},
+{
+"mid": "RXHmek8dG705",
+"t": 1796582810,
+"id": "c8bff35471",
+"kind": "news",
+"grade": 5,
+"label": null,
+"comment": "",
 "feat": [
 "comp:NBA",
 "type:Verletzung",
