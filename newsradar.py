@@ -398,7 +398,7 @@ def main():
             x["parts"]["C"] = C
             th = CFG["thresholds"]
             x["tier"] = "top" if x["score"] >= th["top"] else "wichtig" if x["score"] >= th["wichtig"] else "beobachten" if x["score"] >= th["beobachten"] else "rest"
-    # Breaking News: Score ab 90 oder ein NBA-Trade (keine Trade-Ideen oder -Gerüchte); „known“ = erste Meldung
+    # Breaking News: Claude entscheidet (breaking.py); ohne Claude nur NBA-Trades per Wortmuster; „known“ = erste Meldung
     TRADE = re.compile(r"\btrad(e|es|ed|ing)\b.*\bto\b|\btraded\b|\bacquir(e|es|ed|ing)\b|\bswap\b|deal (sends|that sends)|agree(d|s)? to (a )?trade|getauscht|Trade perfekt", re.I)
     NOT_TRADE = re.compile(r"trade (idea|package|target|candidate|market|talks|rumou?rs?|proposal|machine|value|request|deadline)|mock|could|should|would|might|possible|potential|eye|interest|explor|ideas?\b|grade|winners|losers|\?|after (the |his |being )?trad|since (the |his |being )?trad|post-trade|following (the |his )?trade|debut|first game|reunion|return(s|ing)? to|revisit|look back|rumou?rs? about", re.I)
     # Die Note der Redaktion setzt den Score direkt in einen festen Bereich (z. B. Note 2 -> mindestens 60).
@@ -416,7 +416,8 @@ def main():
         trade = x["comp"] == "NBA" and x["type"] != "Meinung" and any(TRADE.search(t) and not NOT_TRADE.search(t) for t in [x["title"]] + [s["title"] for s in x["sources"][:4]])
         known = min(s["time"] for s in x["sources"])
         fresh = (NOW - datetime.fromisoformat(known)).total_seconds() < 24 * 3600  # Breaking nur in den ersten 24 Stunden
-        x["breaking"] = ("Trade" if trade else ("Score" if x["score"] >= 90 else None)) if fresh else None
+        x["breaking"] = "Trade" if trade and fresh else None  # Rückfall ohne Claude; sonst entscheidet breaking.py
+        x["_fresh"] = fresh
         if x["breaking"]:
             x["known"] = known
     def uncover(x):  # vermutete Umsetzung war falsch: Abzug und Markierung zurücknehmen
@@ -439,6 +440,18 @@ def main():
     for x in out:
         apply_grade(x)
         mark_breaking(x)
+    try:  # Breaking = aktuell und dringlich (Trade, Vertrag, Entlassung, schwere Verletzung …), nicht der Score
+        import breaking
+        res, bstat = breaking.classify([x for x in out if x["_fresh"]])
+        if res is not None:
+            for x in out:
+                x["breaking"] = res.get(x["id"]) if x["_fresh"] else None
+                if x["breaking"]:
+                    x["known"] = min(s["time"] for s in x["sources"])
+    except Exception as e:
+        bstat = {"fehler": str(e)[:100]}
+    for x in out:
+        x.pop("_fresh", None)
     out.sort(key=lambda x: -x["score"])
     remember_coverage(out, bbw)
     try:  # echtes Erscheinungsdatum prüfen (Google News meldet Altartikel teils als neu)
@@ -456,7 +469,7 @@ def main():
     for x in out:
         x.pop("articleDesc", None)
     res = {"generated": NOW.isoformat(), "runtimeSec": round(time.time() - t0, 1), "articlesScanned": len(items),
-           "sourcesOk": ok, "sourcesFailed": failed, "bbwChecked": len(bbw), "feedbackTopic": CFG["feedback"]["topic"], "learning": {"graded": LEARN.n, "covered": LEARN.covered, "weights": LEARN.weights, "insights": insights_recent(), "comments": sum(1 for e in __import__("feedback").latest().values() if e["comment"]), "rules": [{k: r[k] for k in ("if", "unless", "points", "reason")} for r in LEARN.rules]}, "dateCheck": vstat, "summaryStatus": sstat, "dedupeStatus": dstat, "clusterCheck": kstat, "coverageCheck": cstat, "items": out[:160]}
+           "sourcesOk": ok, "sourcesFailed": failed, "bbwChecked": len(bbw), "feedbackTopic": CFG["feedback"]["topic"], "learning": {"graded": LEARN.n, "covered": LEARN.covered, "weights": LEARN.weights, "insights": insights_recent(), "comments": sum(1 for e in __import__("feedback").latest().values() if e["comment"]), "rules": [{k: r[k] for k in ("if", "unless", "points", "reason")} for r in LEARN.rules]}, "dateCheck": vstat, "summaryStatus": sstat, "dedupeStatus": dstat, "clusterCheck": kstat, "breakingCheck": bstat, "coverageCheck": cstat, "items": out[:160]}
     try:
         import results
         res.update(results.run(CFG))
