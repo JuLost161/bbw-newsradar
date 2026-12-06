@@ -546,9 +546,11 @@ document.querySelector('.sub').addEventListener('click',e=>{const b=e.target.clo
     const x=i*main.clientWidth;main.scrollTo({left:x,behavior:'smooth'});
     setTimeout(()=>{if(Math.abs(main.scrollLeft-x)>4)main.scrollLeft=x;mark(i)},450);  // Rückfall, falls der Browser nicht animiert
   }));
-  const close=()=>{document.querySelectorAll('.filters.open').forEach(f=>f.classList.remove('open'));$('sheetbg').hidden=true};
+  // Die Filter liegen im klebenden Spaltenkopf (eigene Ebene); geöffnet wandern sie an body, sonst überdeckt sie der Schleier.
+  const home=new Map();
+  const close=()=>{document.querySelectorAll('.filters.open').forEach(f=>{f.classList.remove('open');const h=home.get(f);if(h)h.p.insertBefore(f,h.n)});$('sheetbg').hidden=true};
   document.addEventListener('click',e=>{
-    const b=e.target.closest('.mfilt');if(b){const f=$(b.dataset.sheet),open=!f.classList.contains('open');close();if(open){f.classList.add('open');$('sheetbg').hidden=false}return}
+    const b=e.target.closest('.mfilt');if(b){const f=$(b.dataset.sheet),open=!f.classList.contains('open');close();if(open){home.set(f,{p:f.parentNode,n:f.nextSibling});document.body.appendChild(f);f.classList.add('open');$('sheetbg').hidden=false}return}
     if(e.target.id==='sheetbg'){close();return}
     const r=e.target.closest('.trow');if(r&&!e.target.closest('a'))r.classList.toggle('open');
   });

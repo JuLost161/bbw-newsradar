@@ -2,7 +2,7 @@ name: Newsradar aktualisieren
 
 on:
   schedule:
-    - cron: "*/20 * * * *"   # alle 20 Minuten (GitHub kann Läufe um einige Minuten verzögern)
+    - cron: "*/20 * * * *"   # Rückfallnetz: GitHub führt das oft nur etwa stündlich aus, der Takt kommt vom Job "next"
   workflow_dispatch:          # manuell starten über den Reiter "Actions"
   push:
     branches: [main]
@@ -12,13 +12,12 @@ permissions:
   pages: write
   id-token: write
 
-concurrency:
-  group: newsradar
-  cancel-in-progress: false
-
 jobs:
   update:
     runs-on: ubuntu-latest
+    concurrency:
+      group: newsradar
+      cancel-in-progress: false
     timeout-minutes: 10
     environment:
       name: github-pages
@@ -95,3 +94,25 @@ jobs:
           path: site
       - id: deploy
         uses: actions/deploy-pages@v4
+
+  # GitHub verschleppt Zeitpläne (oft nur ein Lauf pro Stunde). Darum stößt jeder Lauf 20 Minuten nach seinem Start
+  # selbst den nächsten an – aber nur, wenn es keinen neueren Lauf gibt; so bleibt es bei genau einer Kette.
+  next:
+    needs: update
+    if: ${{ !cancelled() && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      actions: write
+    steps:
+      - name: Nächsten Lauf nach 20 Minuten anstoßen
+        env:
+          GH_TOKEN: ${{ github.token }}
+          R: ${{ github.repository }}
+        run: |
+          created=$(gh run view ${{ github.run_id }} -R "$R" --json createdAt -q .createdAt)
+          wait=$(( $(date -d "$created" +%s) + 1200 - $(date +%s) ))
+          [ $wait -gt 0 ] && sleep $wait
+          newer=$(gh run list -R "$R" -w update.yml -L 20 --json databaseId,createdAt,status,conclusion \
+            -q "[.[] | select(.databaseId != ${{ github.run_id }} and .createdAt > \"$created\" and .conclusion != \"cancelled\")] | length")
+          if [ "$newer" = "0" ]; then gh workflow run update.yml -R "$R" --ref main; echo "nächster Lauf angestoßen"; else echo "neuerer Lauf übernimmt"; fi
