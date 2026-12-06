@@ -303,11 +303,8 @@ document.addEventListener('click',e=>{
 document.addEventListener('submit',e=>{const f=e.target.closest('[data-cform]');if(!f)return;e.preventDefault();const v=f.querySelector('input').value.trim();if(!v)return;sendFb(f.dataset.cform,undefined,v);});
 
 // ---------- News ----------
-// Öffnet claude.ai mit vorausgefüllter Anfrage für den Skill /news
-const claudeUrl=x=>{
-  const q=['/news',x.title,x.link,...(x.sources||[]).filter(s=>s.link!==x.link).slice(0,2).map(s=>s.link)].join('\n');
-  return 'https://claude.ai/new?q='+encodeURIComponent(q);
-};
+// Öffnet die Claude-App (Code-Bereich, wo die Redaktions-Skills liegen) mit „/news <Link>“
+const claudeUrl=x=>'claude://code/new?q='+encodeURIComponent('/news '+x.link);
 function renderNews(){
   if(!D)return;
   const fc=$('fComp').value,q=$('fQ').value.trim().toLowerCase(),de=$('fDe').checked,nw=$('fNew').checked,hg=$('fGraded').checked;
@@ -330,7 +327,7 @@ function renderNews(){
 ${x.summary?`<p class="sum">${esc(x.summary)}</p>`:''}
 <div class="tags"><span class="tag">${esc(x.comp)}</span><span class="tag">${esc(x.type)}</span>${x.german.slice(0,4).map(g=>`<span class="tag de">${esc(g)}</span>`).join('')}</div>
 ${x.covered?`<div class="cov">↗ Unser Artikel: <a href="${esc(safeUrl(x.covered.url))}" target="_blank" rel="noopener">${esc(x.covered.title)}</a></div>`:''}
-<div class="fbrow"><span>Relevanz:</span><span class="grades" role="group" aria-label="Note von 1 sehr relevant bis 6 nicht relevant">${[1,2,3,4,5,6].map(n=>`<button data-grade="${n}" data-id="${esc(x.id)}" aria-pressed="${f.grade===n}" title="${n===1?'sehr relevant':n===6?'überhaupt nicht relevant':'Note '+n}">${n}</button>`).join('')}</span><a class="write" href="${esc(claudeUrl(x))}" target="_blank" rel="noopener" title="Öffnet Claude mit fertiger Anfrage für den News-Skill">News schreiben ↗</a><button data-cmt="${esc(x.id)}">${f.comment?'Kommentar ändern':'Kommentar'}</button>${f.comment?`<span class="mycmt">„${esc(f.comment)}“</span>`:''}
+<div class="fbrow"><span>Relevanz:</span><span class="grades" role="group" aria-label="Note von 1 sehr relevant bis 6 nicht relevant">${[1,2,3,4,5,6].map(n=>`<button data-grade="${n}" data-id="${esc(x.id)}" aria-pressed="${f.grade===n}" title="${n===1?'sehr relevant':n===6?'überhaupt nicht relevant':'Note '+n}">${n}</button>`).join('')}</span><a class="write" href="${esc(claudeUrl(x))}" title="Öffnet die Claude-App mit /news und dem Link">News schreiben ↗</a><button data-cmt="${esc(x.id)}">${f.comment?'Kommentar ändern':'Kommentar'}</button>${f.comment?`<span class="mycmt">„${esc(f.comment)}“</span>`:''}
 <form class="cmt" id="c-${esc(x.id)}" data-cform="${esc(x.id)}" hidden><input type="text" maxlength="400" placeholder="z. B. wenig relevant, bei den Nets zählt vor allem Moritz Wagner" value="${esc(f.comment||'')}" aria-label="Kommentar"><button>Senden</button></form></div>
 <details class="why"><summary>Warum dieser Score</summary><div class="parts">${parts}</div>
 <ol class="srcs">${x.sources.map(s=>`<li><a href="${esc(safeUrl(s.link))}" target="_blank" rel="noopener">${esc(s.title)}</a> · ${esc(s.name)} · ${esc(ago(new Date(s.time)))}</li>`).join('')}</ol></details>

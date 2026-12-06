@@ -359,6 +359,12 @@
    "lang": "en",
    "q_score": 9,
    "basket": true
+  },
+  {
+   "q": "site:fcbayern.com basketball when:3d",
+   "lang": "de",
+   "q_score": 9,
+   "basket": true
   }
  ],
  "german_people": {
