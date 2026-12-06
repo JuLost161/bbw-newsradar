@@ -1,5 +1,5 @@
 {
-"since": 1796587234,
+"since": 1796588244,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -1006,6 +1006,58 @@
 },
 "title": "Steinbach Leads Swarm Past Blue Coats",
 "score": 44
+},
+{
+"mid": "LTZsqmd3etEx",
+"t": 1796588244,
+"id": "85522c5e0c",
+"kind": "news",
+"grade": 2,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Bleacher Report",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 16.0,
+"S": 10.0,
+"Q": 7.0,
+"C": 15.0
+},
+"title": "Stephen Curry Injury Update, Latest on Warriors Star's Return Timeline Amid Oblique Issue",
+"score": 46
+},
+{
+"mid": "B998FzTLiUvu",
+"t": 1796588244,
+"id": "85522c5e0c",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "relevant, weil es sich um Stephen Curry (einen Superstar) handelt und die wichtige info bezüglich seines rückkehrdatums nach verletzung",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Bleacher Report",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 16.0,
+"S": 10.0,
+"Q": 7.0,
+"C": 15.0
+},
+"title": "Stephen Curry Injury Update, Latest on Warriors Star's Return Timeline Amid Oblique Issue",
+"score": 46
 }
 ]
 }

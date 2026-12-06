@@ -231,5 +231,25 @@
 "Q": 7,
 "C": 6
 }
+},
+{
+"id": "75763eeb79",
+"t": "2026-12-06T20:19:17.734366+00:00",
+"title": "Curry's Son Idolizes Magic's Jamal Cain",
+"bbw": "NBA - Golden State Warriors hoffen auf Rückkehr von Stephen Curry gegen die New Orleans Pelicans",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Wisevoter",
+"star:Curry"
+],
+"parts": {
+"G": 14,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 4,
+"C": 15
+}
 }
 ]
