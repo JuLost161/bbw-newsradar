@@ -137,6 +137,7 @@ label.chk input{width:16px;height:16px;accent-color:var(--or)}
 .fbrow [data-merk][aria-pressed=true]{background:#ffb300;color:#14171c;border-color:#ffb300}
 .c-merk[aria-pressed=true]{background:#ffb300;color:#14171c;border-color:#ffb300}
 .tlist{list-style:none;margin:0;padding:0}
+.h24{font-size:13px;color:var(--mute);margin:8px 0 0}
 .pgrp{font:700 12px Inter,sans-serif;letter-spacing:.08em;color:var(--mute);margin:14px 0 2px;text-transform:uppercase}
 .prow{display:grid;grid-template-columns:46px 34px minmax(0,1fr) auto;gap:4px 10px;align-items:center;padding:8px 2px;border-bottom:1px solid var(--rule)}
 .prow .pt{font:700 19px/1 "Barlow Condensed",sans-serif;font-variant-numeric:tabular-nums}
@@ -226,7 +227,7 @@ td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 <section class="col" aria-labelledby="h-res">
 <div class="colhead">
 <h2 id="h-res">Ergebnisse <small id="n-res"></small></h2>
-<div class="sub" role="tablist"><button role="tab" data-v="top" aria-selected="true">Top-Leistungen</button><button role="tab" data-v="games" aria-selected="false">Spiele</button><button role="tab" data-v="ger" aria-selected="false">Deutsche im Einsatz</button></div>
+<div class="sub" role="tablist"><button role="tab" data-v="top" aria-selected="true">Top-Leistungen</button><button role="tab" data-v="ger" aria-selected="false">Deutsche im Einsatz</button><button role="tab" data-v="games" aria-selected="false">Spiele</button></div>
 <div class="chips" id="days" role="group" aria-label="Tag"></div>
 <div class="filters" id="rfilters">
 <select id="rSort" aria-label="Sortierung"><option value="">Nach Score</option><option value="t">Zuletzt beendet zuerst</option></select>
@@ -235,6 +236,7 @@ td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 <label class="chk"><input type="checkbox" id="rDe"> Deutscher Bezug</label>
 <label class="chk"><input type="checkbox" id="rLive"> Nur live</label>
 </div>
+<p class="h24" id="h24">Spiele der letzten 24 Stunden</p>
 <p class="warn" id="rwarn" hidden></p>
 </div>
 <ul id="tlist" class="tlist"></ul>
@@ -435,22 +437,21 @@ function renderRes(){
   const fc=$('rComp').value,q=$('rQ').value.trim().toLowerCase(),de=$('rDe').checked,lv=$('rLive').checked;
   const match=(txt)=>!q||txt.toLowerCase().includes(q);
   $('rDe').parentElement.hidden=rview!=='games';
-  if(daySel==='next'){  // kommende Spiele statt Ergebnisse
-    if(rview==='top')$('tlist').innerHTML='<p class="empty">Leistungen gibt es erst nach den Spielen. Die kommenden Partien stehen im Reiter „Spiele“.</p>';
-    else renderPreview(rview==='games'?$('rlist'):$('glist'),rview==='ger');
-    return;
-  }
+  // Tagesfilter und Filter gibt es nur im Reiter „Spiele“; Top-Leistungen und Deutsche zeigen immer die letzten 24 Stunden
+  const flt=rview==='games',in24=iso=>Date.now()-new Date(iso).getTime()<864e5;
+  $('days').hidden=!flt;$('rfilters').hidden=!flt;$('h24').hidden=flt;
+  if(flt&&daySel==='next'){renderPreview($('rlist'),false);return}
   if(rview==='top'){
     // Top 10 Leistungen nicht-deutscher Spieler plus alle Deutschen, gemeinsam nach Klasse der Leistung sortiert
-    const ok=l=>!l.dnp&&l.perf!=null&&(!daySel||dayKey(l.start)===daySel)&&(!fc||l.comp===fc)&&(!lv||l.won===null)&&match(l.name+' '+l.team+' '+l.opp);
+    const ok=l=>!l.dnp&&l.perf!=null&&in24(l.start);
     const others=(D.topLines||[]).filter(ok).sort((a,b)=>b.perf-a.perf).slice(0,10);
     let T=[...others,...(D.germanLines||[]).filter(ok)];
-    T=$('rSort').value?T.sort((a,b)=>new Date(b.start)-new Date(a.start)):T.sort((a,b)=>b.perf-a.perf);
+    T.sort((a,b)=>b.perf-a.perf);
     $('tlist').innerHTML=T.length?T.map((l,i)=>{
       const t=new Date(l.start).getTime()+2*3600000;
       return `<li class="trow${l.de?' de':''}"><span class="rk">${i+1}</span>${logo(l)}<div><span class="nm${l.de?' de':''}">${l.star?'★ ':''}${esc(l.name)}</span><span class="ttag">${esc(l.tag)}</span>
 <div class="meta">${esc(l.text)} · ${esc(l.team)} ${l.won===null?'<span class="live">LIVE</span>':l.won?'Sieg':'Niederlage'} gegen ${esc(l.opp)} ${esc(l.result)} · ${l.won===null?'läuft':esc(ago(t))}</div></div>
-${l.link?`<a class="bx" href="${esc(safeUrl(l.link))}" target="_blank" rel="noopener">Boxscore ↗</a>`:'<span></span>'}</li>`}).join(''):'<p class="empty">Keine besonderen Leistungen für diese Filter.</p>';
+${l.link?`<a class="bx" href="${esc(safeUrl(l.link))}" target="_blank" rel="noopener">Boxscore ↗</a>`:'<span></span>'}</li>`}).join(''):'<p class="empty">Keine besonderen Leistungen in den letzten 24 Stunden.</p>';
   } else if(rview==='games'){
     let L=R.filter(g=>(!daySel||dayKey(g.start)===daySel)&&(!fc||g.comp===fc)&&(!de||g.parts.D>0||g.germans.length)&&(!lv||g.state==='live')&&match(g.home.name+' '+g.away.name+' '+g.reasons.join(' ')+' '+g.germans.map(x=>x.name).join(' ')));
     if($('rSort').value)L=[...L].sort((a,b)=>gEnd(b)-gEnd(a));
@@ -469,8 +470,7 @@ ${ger.length?`<ul class="glines">${ger.slice(0,3).map(l=>`<li><span class="de">$
 ${tops.length?`<p class="tops">Topscorer: ${tops.slice(0,4).map(p=>`<b>${esc(p.name)}</b> ${p.pts}`).join(' · ')}</p>`:''}
 </div></article>`}).join(''):'<p class="empty">Keine Spiele für diese Filter.</p>';
   } else {
-    let G=(D.germanLines||[]).filter(l=>!l.dnp&&(!daySel||dayKey(l.start)===daySel)&&(!fc||l.comp===fc)&&(!lv||l.won===null)&&match(l.name+' '+l.team+' '+l.opp));
-    if($('rSort').value)G=[...G].sort((a,b)=>gEnd({start:b.start,state:b.won===null?'live':'final'})-gEnd({start:a.start,state:a.won===null?'live':'final'}));
+    let G=(D.germanLines||[]).filter(l=>!l.dnp&&in24(l.start));
     $('glist').innerHTML=G.length?G.map(l=>{
       const s=l.st||{},t=new Date(l.start).getTime()+2*3600000;
       const stat=(v,lab,hi)=>`<div class="stat${hi?' hi':''}"><b>${v}</b><span>${lab}</span></div>`;
@@ -480,7 +480,7 @@ ${tops.length?`<p class="tops">Topscorer: ${tops.slice(0,4).map(p=>`<b>${esc(p.n
 <div class="ctx">${esc(l.team)} · ${esc(l.comp)} · ${l.won===null?'läuft':l.won?'<span class="w">Sieg</span>':'<span class="lo">Niederlage</span>'} gegen ${esc(l.opp)}, ${esc(l.result)}</div>
 <div class="statrow">${stat(s.pts??l.pts,'PUNKTE',(s.pts??l.pts)>=20)}${s.reb!==undefined?stat(s.reb,'REBOUNDS',s.reb>=10):''}${s.ast!==undefined?stat(s.ast,'ASSISTS',s.ast>=10):''}${s.stl>=2?stat(s.stl,'STEALS'):''}${s.blk>=2?stat(s.blk,'BLOCKS'):''}<div class="stat gs"><b>${l.gs}</b><span>GAME SCORE</span></div></div>
 <div class="shoot">${s.min!==undefined?`<span>${esc(s.min)} Min.</span>`:''}${s.fga?`<span>Feld ${s.fgm}/${s.fga}${pct(s.fgm,s.fga)}</span>`:''}${s.tpa?`<span>Dreier ${s.tpm}/${s.tpa}</span>`:''}${s.fta?`<span>Freiwürfe ${s.ftm}/${s.fta}</span>`:''}${l.tags&&l.tags.length?`<span>${esc(l.tags.join(', '))}</span>`:''}${l.link?`<a href="${esc(safeUrl(l.link))}" target="_blank" rel="noopener">Boxscore ↗</a>`:''}</div>
-</div>`}).join(''):'<p class="empty">Gerade keine Einsätze mit Boxscore.</p>';
+</div>`}).join(''):'<p class="empty">Keine Einsätze deutscher Spieler im Ausland in den letzten 24 Stunden.</p>';
   }
   const bad=Object.entries(D.resultSources||{}).filter(([k,v])=>typeof v==='string'&&k!=='bbw');
   $('rwarn').hidden=!bad.length;$('rwarn').textContent=bad.length?'Gerade nicht erreichbar: '+bad.map(([k])=>k).join(', '):'';
