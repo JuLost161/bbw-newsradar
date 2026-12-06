@@ -23,7 +23,7 @@ jobs:
     concurrency:
       group: newsradar
       cancel-in-progress: false
-    timeout-minutes: 10
+    timeout-minutes: 15
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}

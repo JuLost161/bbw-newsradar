@@ -338,6 +338,11 @@ def main():
             best["items"].append(it); best["tok"] |= it["tok"]; best["caps"] |= it["caps"]; best["teams"] |= it["teams"]; best["dates"] |= it["dates"]
         else:
             clusters.append({"items": [it], "tok": set(it["tok"]), "caps": set(it["caps"]), "teams": set(it["teams"]), "dates": set(it["dates"])})
+    try:  # Claude prüft die Wort-Bündel und löst fremde Meldungen heraus (z. B. zwei verschiedene Curry-Geschichten)
+        import dedupe
+        clusters, kstat = dedupe.split_clusters(clusters)
+    except Exception as e:
+        kstat = {"fehler": str(e)[:120]}
     bbw = bbw_recent() + own_items
     out = []
     for c in clusters:
@@ -438,7 +443,7 @@ def main():
     for x in out:
         x.pop("articleDesc", None)
     res = {"generated": NOW.isoformat(), "runtimeSec": round(time.time() - t0, 1), "articlesScanned": len(items),
-           "sourcesOk": ok, "sourcesFailed": failed, "bbwChecked": len(bbw), "feedbackTopic": CFG["feedback"]["topic"], "learning": {"graded": LEARN.n, "covered": LEARN.covered, "weights": LEARN.weights, "insights": insights_recent(), "comments": sum(1 for e in __import__("feedback").latest().values() if e["comment"]), "rules": [{k: r[k] for k in ("if", "unless", "points", "reason")} for r in LEARN.rules]}, "dateCheck": vstat, "summaryStatus": sstat, "dedupeStatus": dstat, "coverageCheck": cstat, "items": out[:160]}
+           "sourcesOk": ok, "sourcesFailed": failed, "bbwChecked": len(bbw), "feedbackTopic": CFG["feedback"]["topic"], "learning": {"graded": LEARN.n, "covered": LEARN.covered, "weights": LEARN.weights, "insights": insights_recent(), "comments": sum(1 for e in __import__("feedback").latest().values() if e["comment"]), "rules": [{k: r[k] for k in ("if", "unless", "points", "reason")} for r in LEARN.rules]}, "dateCheck": vstat, "summaryStatus": sstat, "dedupeStatus": dstat, "clusterCheck": kstat, "coverageCheck": cstat, "items": out[:160]}
     try:
         import results
         res.update(results.run(CFG))

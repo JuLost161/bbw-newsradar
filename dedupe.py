@@ -132,3 +132,68 @@ def verify_coverage(out, uncover):
             uncover(x); wrong += 1
     status["verworfen"] = wrong
     return status
+
+
+SPLIT_CACHE = os.path.join(HERE, ".cache", "cluster_checks.json")
+SPLIT_SYSTEM = """Du prüfst Themen-Bündel eines Basketball-Newsradars. Die Bündel entstehen automatisch über gemeinsame Wörter
+und fassen dabei manchmal verschiedene Nachrichten zusammen. Du bekommst Paare aus der Leit-Schlagzeile eines Bündels und einer
+weiteren Schlagzeile desselben Bündels. Antworte je Paar mit true nur, wenn beide über DIESELBE konkrete Nachricht berichten
+(dasselbe Ereignis, dieselbe Aussage, dieselbe Verletzung, derselbe Trade, dasselbe Spiel).
+Derselbe Spieler oder dasselbe Team allein reicht NICHT: „Curry verrät den Lieblingsspieler seines Sohnes“ und
+„Curry über seine Bindung zum verletzten Jimmy Butler“ sind verschiedene Nachrichten. Im Zweifel false."""
+SPLIT_SCHEMA = COVER_SCHEMA
+
+
+def split_clusters(clusters):
+    """Lässt Claude jedes Wort-Bündel prüfen und löst Schlagzeilen heraus, die nicht zur Leitmeldung gehören.
+    Ergebnisse je Paar (Leit-Schlagzeile, Schlagzeile) werden in .cache/cluster_checks.json gemerkt."""
+    import hashlib
+    try:
+        cache = json.load(open(SPLIT_CACHE, encoding="utf-8"))
+    except Exception:
+        cache = {}
+    key = lambda a, b: hashlib.sha1((a + "\n" + b).encode()).hexdigest()[:16]
+    pairs = {}
+    for c in clusters:
+        lead = c["items"][0]["title"]
+        for it in c["items"][1:]:
+            k = key(lead, it["title"])
+            if k not in cache:
+                pairs[k] = {"key": k, "leit": lead, "andere": it["title"]}
+    status = {"geprueft": len(pairs)}
+    if pairs:
+        import llm
+        if not llm.available():
+            status["hinweis"] = "kein Claude-Zugang, Wortvergleich gilt"
+        else:
+            todo = list(pairs.values())
+            for i in range(0, len(todo), 120):
+                try:
+                    data = llm.ask_json(SPLIT_SYSTEM, json.dumps(todo[i:i + 120], ensure_ascii=False), SPLIT_SCHEMA)
+                    for ch in data.get("checks", []):
+                        if ch["key"] in pairs:
+                            cache[ch["key"]] = bool(ch["same"])
+                except Exception as e:
+                    status["fehler"] = str(e)[:120]
+                    break
+            os.makedirs(os.path.dirname(SPLIT_CACHE), exist_ok=True)
+            json.dump(dict(list(cache.items())[-8000:]), open(SPLIT_CACHE, "w", encoding="utf-8"))
+
+    def make(items):
+        c = {"items": items}
+        for f in ("tok", "caps", "teams", "dates"):
+            c[f] = set().union(*(x[f] for x in items))
+        return c
+    out, split = [], 0
+    for c in clusters:
+        lead = c["items"][0]
+        keep = [lead] + [it for it in c["items"][1:] if cache.get(key(lead["title"], it["title"])) is not False]
+        rest = [it for it in c["items"][1:] if it not in keep]
+        if not rest:
+            out.append(c); continue
+        out.append(make(keep))
+        # herausgelöste Schlagzeilen werden eigene Themen; echte Doppelungen darunter fasst merge() danach per Claude zusammen
+        for it in rest:
+            out.append(make([it])); split += 1
+    status["herausgeloest"] = split
+    return out, status
