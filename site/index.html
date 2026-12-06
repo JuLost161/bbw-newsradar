@@ -131,7 +131,7 @@ label.chk input{width:16px;height:16px;accent-color:var(--or)}
 /* Feed: zugeklappte Karten nur mit Titel; KI-Beschreibung beim Drüberfahren mit der Maus */
 .item:not(.open) .tags,.item:not(.open) .cov,.item:not(.open) details.why{display:none}
 .item{position:relative}
-.item:not(.open) .sum{display:none}
+.item:not(.open):not(.peek) .sum{display:none}
 @media (hover:hover){.item:not(.open):hover .sum{display:block;position:absolute;left:66px;right:0;top:calc(100% - 6px);z-index:5;margin:0;padding:8px 12px;background:var(--panel);border:1px solid var(--rule);border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,.35);max-width:none;pointer-events:none}}
 .merk button.who{min-height:20px;height:20px;padding:0 7px;font-size:11.5px;font-weight:400;margin-left:4px}
 .merk ul{list-style:none;margin:4px 0 2px;padding:0}
@@ -470,7 +470,7 @@ $('brief-go').addEventListener('click',closeBrief);
 $('brief').addEventListener('click',e=>{if(e.target.id==='brief')closeBrief()});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('brief').hidden)closeBrief()});
 const MT=()=>D&&D.feedbackTopic?D.feedbackTopic+'-merk':null;
-let who=localStorage.getItem('bbw-who')||'',merkAll={},merk={};
+const who='bbw';let merkAll={},merk={};  // eine gemeinsame Liste für alle Geräte, ohne Namen
 try{merkAll=JSON.parse(localStorage.getItem('bbw-merk2')||'null')||{}}catch(e){}
 try{for(const[id,m]of Object.entries(JSON.parse(localStorage.getItem('bbw-merk')||'{}')))if(!merkAll[id])merkAll[id]={...m,on:true,pending:true}}catch(e){}  // alte, nur lokale Liste übernehmen
 function saveMerk(){
@@ -478,23 +478,19 @@ function saveMerk(){
   merk=Object.fromEntries(Object.entries(merkAll).filter(([,m])=>m.on));
   localStorage.setItem('bbw-merk2',JSON.stringify(merkAll));localStorage.removeItem('bbw-merk');
 }
+if(!localStorage.getItem('bbw-merk-shared')){for(const id in merkAll)if(merkAll[id].on)merkAll[id].pending=true;localStorage.setItem('bbw-merk-shared','1');localStorage.removeItem('bbw-who')}  // bisher lokal/unter anderem Namen Gemerktes in die gemeinsame Liste
 saveMerk();
 const applyMerk=(id,e)=>{const c=merkAll[id];if(c&&c.t>=e.t)return false;merkAll[id]={on:!!e.on,t:+e.t,title:e.title||'',link:e.link||'',source:e.source||''};return true};
 function sendMerk(id){
   const m=merkAll[id];if(!who||!MT()||!m)return;m.pending=false;
   fetch('https://ntfy.sh/'+MT(),{method:'POST',body:JSON.stringify({p:who,id,on:m.on,t:m.t,title:m.title,link:m.link,source:m.source})}).catch(()=>{m.pending=true;saveMerk()});
 }
-function askWho(){
-  const n=prompt('Dein Name für die Merkliste. Gib auf allen Geräten denselben Namen ein, dann ist die Liste überall gleich:',who);
-  if(n===null||!n.trim())return false;who=n.trim().toLowerCase().slice(0,40);localStorage.setItem('bbw-who',who);return true;
-}
 function toggleMerk(id){
-  if(!who)askWho();
   const c=merkAll[id],x=(D.items||[]).find(i=>i.id===id);
   if(c&&c.on)merkAll[id]={...c,on:false,t:Date.now()};
   else if(x)merkAll[id]={title:x.title,link:realLink(x),source:x.source,on:true,t:Date.now()};
   else return;
-  if(who)sendMerk(id);else merkAll[id].pending=true;
+  sendMerk(id);
   saveMerk();renderNews();
 }
 async function syncMerk(){
@@ -509,7 +505,7 @@ async function syncMerk(){
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)syncMerk()});
 function renderMerk(){
   const E=Object.entries(merk).sort((a,b)=>b[1].t-a[1].t);
-  $('n-merk').textContent=E.length;$('merk').hidden=!E.length;$('merk-n').innerHTML='('+E.length+')'+(who?` · ${esc(who)} <button class="who" data-who>Name ändern</button>`:' · nur auf diesem Gerät <button class="who" data-who>Name festlegen</button>');
+  $('n-merk').textContent=E.length;$('merk').hidden=!E.length;$('merk-n').textContent='('+E.length+')';
   $('merk-list').innerHTML=E.map(([id,m])=>`<li><div><a class="mt" href="${esc(safeUrl(m.link))}" target="_blank" rel="noopener">${esc(m.title)}</a><span class="mm">${esc(m.source)} · gemerkt ${esc(knownAt(new Date(m.t).toISOString()))}${(D.items||[]).some(i=>i.id===id)?'':' · nicht mehr im Radar'}</span></div><button class="rm" data-merk="${esc(id)}" aria-label="Von der Merkliste entfernen">×</button></li>`).join('');
 }
 
@@ -530,10 +526,10 @@ function sendFb(id,grade,comment){
 }
 document.addEventListener('click',e=>{
   const g=e.target.closest('[data-grade]');if(g){openSet.delete(g.dataset.id);sendFb(g.dataset.id,+g.dataset.grade);return}
-  if(e.target.closest('[data-who]')){e.preventDefault();if(askWho()){for(const id in merkAll)merkAll[id].pending=true;syncMerk();renderNews()}return}
   const uf=e.target.closest('[data-unfold]');if(uf){openSet.add(uf.dataset.unfold);renderNews();return}
   const fo=e.target.closest('[data-fold]');if(fo){openSet.delete(fo.dataset.fold);renderNews();return}
   const mk=e.target.closest('[data-merk]');if(mk){toggleMerk(mk.dataset.merk);return}
+  const pk=e.target.closest('#list [data-peek]');if(pk&&matchMedia('(hover:none)').matches&&!e.target.closest('a,button,form,details,input')){const id=pk.dataset.peek;peekSet.has(id)?peekSet.delete(id):peekSet.add(id);pk.classList.toggle('peek');return}
   const o=e.target.closest('[data-cmt]');if(o){const f=$('c-'+o.dataset.cmt);f.hidden=!f.hidden;if(!f.hidden)f.querySelector('input').focus();return}
 });
 document.addEventListener('submit',e=>{const f=e.target.closest('[data-cform]');if(!f)return;e.preventDefault();const v=f.querySelector('input').value.trim();if(!v)return;sendFb(f.dataset.cform,undefined,v);});
@@ -545,7 +541,7 @@ const realLink=x=>!/news\.google\./.test(x.link||'')?x.link:((x.sources||[]).fin
 
 // Relevanz-Zeile (Noten, Merken, Kommentar) ist immer eingeklappt; „Benoten ▾“ klappt sie auf. Benotete Themen
 // werden ganz eingeklappt, „Aufklappen“ zeigt sie wieder; nach dem Benoten klappt alles wieder zu.
-const openSet=new Set();
+const openSet=new Set(),peekSet=new Set();  // peek: auf dem Handy per Antippen die KI-Beschreibung zeigen
 $('merk').addEventListener('toggle',()=>$('tiers').querySelector('[data-t=merk]').setAttribute('aria-pressed',$('merk').open));
 function renderNews(){
   if(!D)return;
@@ -563,7 +559,7 @@ function renderNews(){
       +((x.parts.L||(x.learn||[]).length)?`<span>Gelernt</span><div class="pbar"><span style="width:${Math.min(100,Math.abs(x.parts.L)/15*100)}%;background:${x.parts.L<0?'var(--bad)':'var(--good)'}"></span></div><span class="pv">${x.parts.L>0?'+':''}${x.parts.L}</span>${(x.learn||[]).length?`<span style="grid-column:1/-1;color:var(--mute)">Gründe: ${x.learn.map(([n,d])=>esc(n.replace(/^[a-z]+:/,''))+' '+(d>0?'+':'')+d).join(' · ')}</span>`:''}`:'')
       +`<span>Frische</span><div class="pbar"><span style="width:${x.parts.F*100}%;background:var(--navy)"></span></div><span class="pv">×${x.parts.F.toFixed(2)}</span>`
       +(x.parts.P<1?`<span>Abzug</span><div class="pbar"><span style="width:${x.parts.P*100}%;background:var(--grey)"></span></div><span class="pv">×${x.parts.P.toFixed(2)}</span>`:'');
-    return `<article class="item ${esc(x.tier)}${openSet.has(x.id)?' open':''}${f.grade?' graded':''}${x.covered?' done':''}${x.breaking?' breaking':''}">
+    return `<article data-peek="${esc(x.id)}" class="item ${esc(x.tier)}${openSet.has(x.id)?' open':''}${peekSet.has(x.id)?' peek':''}${f.grade?' graded':''}${x.covered?' done':''}${x.breaking?' breaking':''}">
 <div class="sc">${x.score}<small>${esc(ago(Date.now()-x.newestH*3600000))}</small></div>
 <div>
 <div class="srcline">${x.breaking?`<span class="brk"><i></i>BREAKING${x.breaking==='Trade'?' · TRADE':''}</span><span class="known">bekannt seit ${esc(knownAt(x.known))}</span>`:''}${x.covered?`<span class="okb">✓ Bei uns online${x.covered.time?' · '+esc(new Date(x.covered.time).toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'})):''}</span>`:''}<a class="srcb" href="${esc(safeUrl(x.link))}" target="_blank" rel="noopener">${esc(x.source)}</a>${others.length?`<span>+ ${esc(others.slice(0,3).join(', '))}</span>`:''}${x.published?`<span>erschienen ${esc(new Date(x.published).toLocaleString('de-DE',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}))}</span>`:''}</div>
