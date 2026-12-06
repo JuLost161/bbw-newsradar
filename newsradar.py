@@ -393,14 +393,14 @@ def main():
             x["parts"]["C"] = C
             th = CFG["thresholds"]
             x["tier"] = "top" if x["score"] >= th["top"] else "wichtig" if x["score"] >= th["wichtig"] else "beobachten" if x["score"] >= th["beobachten"] else "rest"
-    # Breaking News: Score ab 80 oder ein NBA-Trade (keine Trade-Ideen oder -Gerüchte); „known“ = erste Meldung
+    # Breaking News: Score ab 90 oder ein NBA-Trade (keine Trade-Ideen oder -Gerüchte); „known“ = erste Meldung
     TRADE = re.compile(r"\btrad(e|es|ed|ing)\b.*\bto\b|\btraded\b|\bacquir(e|es|ed|ing)\b|\bswap\b|deal (sends|that sends)|agree(d|s)? to (a )?trade|getauscht|Trade perfekt", re.I)
     NOT_TRADE = re.compile(r"trade (idea|package|target|candidate|market|talks|rumou?rs?|proposal|machine|value|request|deadline)|mock|could|should|would|might|possible|potential|eye|interest|explor|ideas?\b|grade|winners|losers|\?|after (the |his |being )?trad|since (the |his |being )?trad|post-trade|following (the |his )?trade|debut|first game|reunion|return(s|ing)? to|revisit|look back|rumou?rs? about", re.I)
     def mark_breaking(x):
         trade = x["comp"] == "NBA" and x["type"] != "Meinung" and any(TRADE.search(t) and not NOT_TRADE.search(t) for t in [x["title"]] + [s["title"] for s in x["sources"][:4]])
         known = min(s["time"] for s in x["sources"])
         fresh = (NOW - datetime.fromisoformat(known)).total_seconds() < 24 * 3600  # Breaking nur in den ersten 24 Stunden
-        x["breaking"] = ("Trade" if trade else ("Score" if x["score"] >= 80 else None)) if fresh else None
+        x["breaking"] = ("Trade" if trade else ("Score" if x["score"] >= 90 else None)) if fresh else None
         if x["breaking"]:
             x["known"] = known
     def uncover(x):  # vermutete Umsetzung war falsch: Abzug und Markierung zurücknehmen
