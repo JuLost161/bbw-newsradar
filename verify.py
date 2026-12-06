@@ -14,10 +14,10 @@ CACHE = os.path.join(HERE, ".cache", "dates.json")
 UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"}
 
 
-def _get(url, data=None, headers=None):
+def _get(url, data=None, headers=None, limit=400000):
     req = urllib.request.Request(url, data=data, headers={**UA, **(headers or {})})
     with urllib.request.urlopen(req, timeout=15) as r:
-        return r.geturl(), r.read(400000).decode("utf-8", "ignore")
+        return r.geturl(), r.read(limit).decode("utf-8", "ignore")
 
 
 def gn_decode(link):
@@ -28,7 +28,7 @@ def gn_decode(link):
     gid = m.group(1)
     sg = ts = None
     for base in ("https://news.google.com/articles/%s", "https://news.google.com/rss/articles/%s"):
-        final, page = _get(base % gid)
+        final, page = _get(base % gid, limit=5000000)
         if "consent.google" in final:
             raise RuntimeError("Consent-Seite")
         sg = re.search(r'data-n-a-sg="([^"]+)"', page)

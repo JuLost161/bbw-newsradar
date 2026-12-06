@@ -433,7 +433,8 @@ def run(cfg):
         if g["comp"] in ONLY_GERMANS:
             if not any(not l["dnp"] for l in a["germans"]):
                 continue
-            a["parts"]["W"] = a["parts"]["S"] = a["parts"]["X"] = a["parts"]["B"] = 0
+            a["parts"]["S"] = a["parts"]["X"] = a["parts"]["B"] = 0
+            a["parts"]["W"] = 6  # Grundwert: ein Deutscher war im Einsatz
             a["reasons"] = [r for r in a["reasons"] if r not in ("knapp", "Topspiel", "Überraschung", "Verlängerung")]
         if g["comp"] == "Nationalteams" and not a["parts"]["D"] and not a["germans"]:
             a["parts"]["W"] = 4  # fremde Länderspiele nur am Rand
@@ -448,7 +449,7 @@ def run(cfg):
             continue
         for side in ("home", "away"):  # Kürzel wie "FCB" durch den Namen ersetzen
             sd = g[side]
-            if len(sd.get("short", "")) <= 4 and sd.get("short", "").isupper() and sd.get("name"):
+            if sd.get("name") and (not sd.get("short") or (len(sd["short"]) <= 4 and sd["short"].isupper())):
                 sd["short"] = sd["name"]
         item = {"key": g["key"], "comp": g["comp"], "state": g["state"], "start": g["start"], "ot": g.get("ot", False),
                 "home": {k: g["home"][k] for k in ("name", "short", "score", "record")}, "away": {k: g["away"][k] for k in ("name", "short", "score", "record")},

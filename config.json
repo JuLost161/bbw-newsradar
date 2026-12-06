@@ -498,12 +498,18 @@
     "clubs_with_germans": {
       "Maccabi": "Theis",
       "Panathinaikos": "Bonga",
-      "Zalgiris": "Thiemann",
-      "Žalgiris": "Thiemann",
+      "Zalgiris": "Lo",
+      "Žalgiris": "Lo",
       "Roter Stern": "Krämer",
       "Crvena": "Krämer",
       "Greensboro Swarm": "Steinbach",
-      "Oklahoma City Blue": "Tilly"
+      "Oklahoma City Blue": "Tilly",
+      "Rytas": "Bruhnke",
+      "Valencia": "Osetkowski",
+      "Unicaja": "Lukosius",
+      "Burgos": "Sengfelder",
+      "Venezia": "Olinde",
+      "Tortona": "Jallow"
     },
     "german_players": {
       "Franz Wagner": 1.0,
@@ -541,7 +547,16 @@
       "Satou Sabally": 0.6,
       "Nyara Sabally": 0.55,
       "Luisa Geiselsoder": 0.45,
-      "Marie Gulich": 0.45
+      "Marie Gulich": 0.45,
+      "Kay Bruhnke": 0.35,
+      "Dylan Osetkowski": 0.4,
+      "Simonas Lukosius": 0.3,
+      "Christian Sengfelder": 0.4,
+      "Len Schoormann": 0.3,
+      "Ismet Akpinar": 0.4,
+      "Tim Schneider": 0.3,
+      "Kevin Yebo": 0.3,
+      "Mahir Agva": 0.3
     },
     "unique_surnames": [
       "Hartenstein",
