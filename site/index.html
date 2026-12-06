@@ -518,7 +518,13 @@ function sendFb(id,grade,comment){
   const g=grade!==undefined?grade:(cur.grade||null),c=comment!==undefined?comment:(cur.comment||'');
   fb[id]={grade:g,comment:c,t:Math.floor(Date.now()/1000)};try{localStorage.setItem('bbw-grade',JSON.stringify(fb))}catch(e){}
   const parts={};PART.forEach(([k])=>parts[k]=x.parts[k]);
-  const evt={id,kind:'news',grade:g,comment:comment!==undefined?comment:'',feat:x.feat||[],parts,title:x.title,score:x.score};
+  if(x._s0===undefined)x._s0=x.scoreRaw??x.score;
+  const evt={id,kind:'news',grade:g,comment:comment!==undefined?comment:'',feat:x.feat||[],parts,title:x.title,score:x._s0};
+  // Note sofort in den Score übersetzen (gleiche Bereiche wie newsradar.py, z. B. Note 2 -> mindestens 60)
+  const B={1:[80,100],2:[60,79],3:[45,64],4:[30,49],5:[15,34],6:[0,19]}[g];
+  x.score=B?Math.min(B[1],Math.max(B[0],x._s0)):x._s0;
+  x.tier=x.score>=70?'top':x.score>=50?'wichtig':x.score>=35?'beobachten':'rest';
+  D.items.sort((a,b)=>b.score-a.score);
   fetch('https://ntfy.sh/'+D.feedbackTopic,{method:'POST',body:JSON.stringify(evt)})
     .then(r=>toast(r.ok?(g===0?'Note zurückgenommen':'Gespeichert, fließt in den nächsten Lauf ein'):'Nicht gespeichert, bitte erneut versuchen'))
     .catch(()=>toast('Nicht gespeichert, bitte erneut versuchen'));

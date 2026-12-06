@@ -71,8 +71,19 @@ def merge(out, rescore):
     by_root = {}
     for x in out:
         by_root.setdefault(find(x["id"]), []).append(x)
+    # Jede Zusammenführung paarweise bestätigen lassen: Alte Gruppen können über Ketten fremde Themen verbinden
+    groups = [g for g in by_root.values() if len(g) > 1]
+    pc, pst = check_pairs([(l["title"], x["title"]) for g in groups for l in [max(g, key=lambda x: x["score"])] for x in g if x is not l])
+    status["paarpruefung"] = pst
+    split_items = []
+    for root, g in list(by_root.items()):
+        if len(g) < 2: continue
+        lead = max(g, key=lambda x: x["score"])
+        keep = [x for x in g if x is lead or pc.get(_pkey(lead["title"], x["title"])) is True]
+        split_items += [[x] for x in g if all(x is not k for k in keep)]
+        by_root[root] = keep
     merged, dropped = [], 0
-    for items in by_root.values():
+    for items in list(by_root.values()) + split_items:
         lead = max(items, key=lambda x: x["score"])
         for x in items:
             if x is lead:
@@ -144,40 +155,48 @@ Derselbe Spieler oder dasselbe Team allein reicht NICHT: „Curry verrät den Li
 SPLIT_SCHEMA = COVER_SCHEMA
 
 
-def split_clusters(clusters):
-    """Lässt Claude jedes Wort-Bündel prüfen und löst Schlagzeilen heraus, die nicht zur Leitmeldung gehören.
-    Ergebnisse je Paar (Leit-Schlagzeile, Schlagzeile) werden in .cache/cluster_checks.json gemerkt."""
+def _pkey(a, b):
     import hashlib
+    return hashlib.sha1((a + "\n" + b).encode()).hexdigest()[:16]
+
+
+def check_pairs(pairs):
+    """pairs: Liste (Leit-Schlagzeile, Schlagzeile). Gibt {key: True/False} zurück (Cache + Claude für Unbekanntes)."""
     try:
         cache = json.load(open(SPLIT_CACHE, encoding="utf-8"))
     except Exception:
         cache = {}
-    key = lambda a, b: hashlib.sha1((a + "\n" + b).encode()).hexdigest()[:16]
-    pairs = {}
-    for c in clusters:
-        lead = c["items"][0]["title"]
-        for it in c["items"][1:]:
-            k = key(lead, it["title"])
-            if k not in cache:
-                pairs[k] = {"key": k, "leit": lead, "andere": it["title"]}
-    status = {"geprueft": len(pairs)}
-    if pairs:
+    todo = {}
+    for a, b in pairs:
+        k = _pkey(a, b)
+        if k not in cache:
+            todo[k] = {"key": k, "leit": a, "andere": b}
+    status = {"geprueft": len(todo)}
+    if todo:
         import llm
         if not llm.available():
-            status["hinweis"] = "kein Claude-Zugang, Wortvergleich gilt"
+            status["hinweis"] = "kein Claude-Zugang"
         else:
-            todo = list(pairs.values())
-            for i in range(0, len(todo), 120):
+            T = list(todo.values())
+            for i in range(0, len(T), 120):
                 try:
-                    data = llm.ask_json(SPLIT_SYSTEM, json.dumps(todo[i:i + 120], ensure_ascii=False), SPLIT_SCHEMA)
+                    data = llm.ask_json(SPLIT_SYSTEM, json.dumps(T[i:i + 120], ensure_ascii=False), SPLIT_SCHEMA)
                     for ch in data.get("checks", []):
-                        if ch["key"] in pairs:
+                        if ch["key"] in todo:
                             cache[ch["key"]] = bool(ch["same"])
                 except Exception as e:
                     status["fehler"] = str(e)[:120]
                     break
             os.makedirs(os.path.dirname(SPLIT_CACHE), exist_ok=True)
             json.dump(dict(list(cache.items())[-8000:]), open(SPLIT_CACHE, "w", encoding="utf-8"))
+    return cache, status
+
+
+def split_clusters(clusters):
+    """Lässt Claude jedes Wort-Bündel prüfen und löst Schlagzeilen heraus, die nicht zur Leitmeldung gehören.
+    Ergebnisse je Paar (Leit-Schlagzeile, Schlagzeile) werden in .cache/cluster_checks.json gemerkt."""
+    cache, status = check_pairs([(c["items"][0]["title"], it["title"]) for c in clusters for it in c["items"][1:]])
+    key = _pkey
 
     def make(items):
         c = {"items": items}
