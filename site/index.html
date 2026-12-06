@@ -150,7 +150,7 @@ aside .ln span{color:var(--mute)}
 <div class="wrap">
 <div class="list" id="list"><p class="empty">Meldungen werden geladen.</p></div>
 <div class="res-grid" id="v-res" hidden>
-<div class="list" id="rlist"></div>
+<div><p class="cov" id="rwarn" hidden></p><div class="list" id="rlist"></div></div>
 <aside><h3>Deutsche im Einsatz</h3><p style="font-size:13px;color:var(--mute);margin:0 0 4px">Sortiert nach Game Score. Nur Spiele mit Boxscore (NBA, EuroLeague, EuroCup, NCAA, WNBA).</p><div id="glist"></div></aside>
 </div>
 </div>
@@ -248,6 +248,9 @@ ${g.germans.length?`<ul class="glines">${g.germans.map(l=>`<li><span class="gs">
 <div class="acts">${g.link?`<a class="btn" href="${esc(safeUrl(g.link))}" target="_blank" rel="noopener">${g.link.includes('basketball-world')?'Spiel bei BBW':'Boxscore'}</a>`:''}<button data-rcopy="${esc(g.key)}">${esc(g.skill)} kopieren</button><button data-done="${esc(g.key)}">${done[g.key]?'Wieder öffnen':'Erledigt'}</button></div>
 <details class="why"><summary>Warum dieser Score</summary><div class="parts">${parts}</div></details>
 </div></article>`}).join(''):'<p class="empty">Keine Spiele für diese Filter.</p>';
+  const rs=D.resultSources||{},bad=Object.entries(rs).filter(([k,v])=>typeof v==='string');
+  $('rwarn').hidden=!bad.length;
+  $('rwarn').textContent=bad.some(([k])=>k==='bbw')?'Der Matchkalender von basketball-world.news war beim letzten Lauf nicht erreichbar. BBL, ProA, ProB, BCL, FIBA Europe Cup und Auslandsligen fehlen deshalb gerade, NBA, EuroLeague, EuroCup und College sind vollständig.':bad.length?'Eine Ergebnisquelle war beim letzten Lauf nicht erreichbar: '+bad.map(([k])=>k).join(', '):'';
   const G=(D.germanLines||[]).filter(l=>!l.dnp);
   $('glist').innerHTML=G.length?G.map(l=>`<div class="ln"><b>${esc(l.name)}</b><span class="v">${l.gs}</span><span>${esc(l.text)}<br>${esc(l.comp)} · ${l.won===null?'läuft':l.won?'Sieg':'Niederlage'} gegen ${esc(l.opp)} (${esc(l.result)})</span></div>`).join(''):'<p class="empty" style="padding:12px 0">Gerade keine Einsätze mit Boxscore.</p>';
 }
