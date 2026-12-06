@@ -26,7 +26,7 @@
    "type:Spielbericht"
   ],
   "unless": [],
-  "points": -12.0,
+  "points": -15.0,
   "reason": "BBL-Spielberichte deckt die Redaktion selbst ab und sollen komplett aus dem Newsfeed raus",
   "kind": "news"
  },
@@ -35,8 +35,8 @@
    "src:easyCredit BBL"
   ],
   "unless": [],
-  "points": -10.0,
-  "reason": "Meldungen der Liga sind meist BBL-Spielberichte, die die Redaktion selbst abdeckt",
+  "points": -18.0,
+  "reason": "Meldungen der Liga sind meist BBL-Spielberichte, die die Redaktion selbst abdeckt und komplett aus dem Newsfeed haben will",
   "kind": "news"
  },
  {
@@ -45,7 +45,7 @@
    "src:Sportschau"
   ],
   "unless": [],
-  "points": -10.0,
+  "points": -18.0,
   "reason": "BBL-Meldungen der Sportschau sind meist Spielberichte, die die Redaktion selbst abdeckt und nicht im Newsfeed haben will",
   "kind": "news"
  },
@@ -79,11 +79,88 @@
  },
  {
   "if": [
+   "title:LIVE"
+  ],
+  "unless": [
+   "ger:Nowitzki"
+  ],
+  "points": -15.0,
+  "reason": "Live-Ticker und Zwischenstände (z. B. 'LIVE | Suns 50, Rockets 69') haben keinen News-Charakter und sollen ausgelassen werden",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "title:Matchup"
+  ],
+  "unless": [],
+  "points": -15.0,
+  "reason": "Matchup-Vorberichte ohne neue Infos haben keinen News-Charakter",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "title:Adventskalender"
+  ],
+  "unless": [],
+  "points": -20,
+  "reason": "Adventskalender-Aktionen der Klubs haben keinen News-Charakter",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "title:Lens"
+  ],
+  "unless": [],
+  "points": -12.0,
+  "reason": "Bildergalerien wie 'Through the Lens' haben keinen News-Charakter",
+  "kind": "news"
+ },
+ {
+  "if": [
    "ger:Nowitzki"
   ],
   "unless": [],
   "points": 20,
   "reason": "Praktisch alles, was Dirk Nowitzki sagt, ist sehr relevant",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "ger:Schröder"
+  ],
+  "unless": [],
+  "points": 20,
+  "reason": "Alles bezüglich Dennis Schröder ist für die Redaktion sehr relevant",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "ger:Dennis Schroder"
+  ],
+  "unless": [
+   "ger:Schröder"
+  ],
+  "points": 20,
+  "reason": "Alles bezüglich Dennis Schröder ist für die Redaktion sehr relevant (Schreibweise ohne Umlaut)",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "ger:Hartenstein"
+  ],
+  "unless": [],
+  "points": 8.0,
+  "reason": "Hartenstein-Themen werden gut benotet und tauchen in eigenen Schlagzeilen auf",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "title:NBA",
+   "title:Europe"
+  ],
+  "unless": [],
+  "points": 20,
+  "reason": "NBA-Europe-Artikel sind gerade ein wichtiges Thema und mindestens eine Note 3 wert",
   "kind": "news"
  },
  {
@@ -100,8 +177,8 @@
    "star:Jalen Brunson"
   ],
   "unless": [],
-  "points": 4.0,
-  "reason": "Brunson ist ein Superstar bei den Knicks und damit relevant",
+  "points": 10.0,
+  "reason": "Brunson ist ein Superstar bei den Knicks und damit durchaus relevant (Note 3), auch wenn 'Knicks' nicht in der Schlagzeile steht",
   "kind": "news"
  },
  {
@@ -112,6 +189,15 @@
   "unless": [],
   "points": 3.0,
   "reason": "Die Knicks sind bekannter und polarisierender als die meisten anderen Teams",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "star:Wembanyama"
+  ],
+  "unless": [],
+  "points": 5.0,
+  "reason": "Wembanyama-Themen werden gut benotet und regelmäßig selbst aufgegriffen",
   "kind": "news"
  },
  {

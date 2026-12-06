@@ -50,5 +50,80 @@
     "points": 8.0
    }
   ]
+ },
+ {
+  "day": "2026-12-07",
+  "at": "2026-12-07T00:25+01:00",
+  "comments": 28,
+  "grades": 21,
+  "covered": 17,
+  "findings": [
+   "Alles zu Dennis Schröder und Dirk Nowitzki ist Top-Relevanz (Note 1) – das Radar lag hier 26 bzw. 38 Punkte zu niedrig.",
+   "Starke, klare O-Töne werden gut benotet, auch ohne deutschen Bezug (Murray zu Charakter-Vorwürfen, Iverson zur 'worst injury' jeweils Note 2, rund 30 Punkte zu niedrig); bei nur mittelmäßigen Zitaten mittelmäßig relevant",
+   "Inhalte ohne News-Charakter – Matchup-Vorberichte, Live-Scores, Bildergalerien, Adventskalender, Rückblicke auf alte Spiele – bekommen durchweg Note 6 und lagen 13 bis 32 Punkte zu hoch.",
+   "Selbst Superstar-Themen fallen durch, wenn der Basketballbezug fehlt: Currys 'Spotify Wrapped' bekam Note 6 und lag 53 Punkte zu hoch.",
+   "BBL-Spielberichte sollen komplett raus, während NBA-Europe-Themen derzeit mindestens Note 3 verdienen."
+  ],
+  "added": [
+   {
+    "points": -15.0,
+    "reason": "Live-Ticker und Zwischenstände (z. B. 'LIVE | Suns 50, Rockets 69') haben keinen News-Charakter und sollen ausgelassen werden"
+   },
+   {
+    "points": -15.0,
+    "reason": "Matchup-Vorberichte ohne neue Infos haben keinen News-Charakter"
+   },
+   {
+    "points": -20,
+    "reason": "Adventskalender-Aktionen der Klubs haben keinen News-Charakter"
+   },
+   {
+    "points": -12.0,
+    "reason": "Bildergalerien wie 'Through the Lens' haben keinen News-Charakter"
+   },
+   {
+    "points": 20,
+    "reason": "Alles bezüglich Dennis Schröder ist für die Redaktion sehr relevant"
+   },
+   {
+    "points": 20,
+    "reason": "Alles bezüglich Dennis Schröder ist für die Redaktion sehr relevant (Schreibweise ohne Umlaut)"
+   },
+   {
+    "points": 8.0,
+    "reason": "Hartenstein-Themen werden gut benotet und tauchen in eigenen Schlagzeilen auf"
+   },
+   {
+    "points": 20,
+    "reason": "NBA-Europe-Artikel sind gerade ein wichtiges Thema und mindestens eine Note 3 wert"
+   },
+   {
+    "points": 5.0,
+    "reason": "Wembanyama-Themen werden gut benotet und regelmäßig selbst aufgegriffen"
+   }
+  ],
+  "removed": [],
+  "changed": [
+   {
+    "reason": "BBL-Spielberichte deckt die Redaktion selbst ab und sollen komplett aus dem Newsfeed raus",
+    "from": -12.0,
+    "points": -15.0
+   },
+   {
+    "reason": "Meldungen der Liga sind meist BBL-Spielberichte, die die Redaktion selbst abdeckt und komplett aus dem Newsfeed haben will",
+    "from": -10.0,
+    "points": -18.0
+   },
+   {
+    "reason": "BBL-Meldungen der Sportschau sind meist Spielberichte, die die Redaktion selbst abdeckt und nicht im Newsfeed haben will",
+    "from": -10.0,
+    "points": -18.0
+   },
+   {
+    "reason": "Brunson ist ein Superstar bei den Knicks und damit durchaus relevant (Note 3), auch wenn 'Knicks' nicht in der Schlagzeile steht",
+    "from": 4.0,
+    "points": 10.0
+   }
+  ]
  }
 ]

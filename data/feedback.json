@@ -1,5 +1,5 @@
 {
-"since": 1796599402,
+"since": 1796599467,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -2122,6 +2122,54 @@
 },
 "title": "Paris Basketball, Tyson Etienne sidelined with a fracture to his right pinky finger",
 "score": 30
+},
+{
+"mid": "yZu2OvfKLdYS",
+"t": 1796599435,
+"id": "8b00e01974",
+"kind": "news",
+"grade": 2,
+"label": null,
+"comment": "",
+"feat": [
+"comp:EuroLeague",
+"type:Verletzung",
+"src:TalkBasket"
+],
+"parts": {
+"G": 0.0,
+"K": 11.0,
+"T": 16.0,
+"S": 0.0,
+"Q": 5.0,
+"C": 0.0
+},
+"title": "Allen Iverson recalls worst injury involving Shaquille O’Neal",
+"score": 33
+},
+{
+"mid": "vLlSwLf5I778",
+"t": 1796599467,
+"id": "8b00e01974",
+"kind": "news",
+"grade": 2,
+"label": null,
+"comment": "eher relevant, weil der O-Ton von Iverson recht stark ist: \"worst injury of my career\"",
+"feat": [
+"comp:EuroLeague",
+"type:Verletzung",
+"src:TalkBasket"
+],
+"parts": {
+"G": 0.0,
+"K": 11.0,
+"T": 16.0,
+"S": 0.0,
+"Q": 5.0,
+"C": 0.0
+},
+"title": "Allen Iverson recalls worst injury involving Shaquille O’Neal",
+"score": 33
 }
 ]
 }

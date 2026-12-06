@@ -353,8 +353,29 @@
 }
 },
 {
+"id": "612810674f",
+"t": "2026-12-06T23:26:48.583245+00:00",
+"title": "Sources: Warriors expect Stephen Curry back vs. Pelicans on Monday",
+"bbw": "NBA - Golden State Warriors hoffen auf Rückkehr von Stephen Curry gegen die New Orleans Pelicans",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ESPN Philippines",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 9,
+"C": 15
+}
+},
+{
 "id": "9eca9b4c50",
-"t": "2026-12-06T23:23:42.323776+00:00",
+"t": "2026-12-06T23:26:48.583245+00:00",
 "title": "Steve Kerr says Stephen Curry will likely be capped …",
 "bbw": "NBA - Golden State Warriors hoffen auf Rückkehr von Stephen Curry gegen die New Orleans Pelicans",
 "feat": [
