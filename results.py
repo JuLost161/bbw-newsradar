@@ -185,12 +185,13 @@ def euroleague(code, comp, season_year, since, until):
 
 # ---------- Spielkalender basketball-world.news ----------
 def bbw_calendar(days):
-    games = []
+    games, errs, sizes = [], [], []
     for day in days:
         try:
             h = get("https://www.basketball-world.news/matchkalender/" + day.strftime("%d-%m-%Y"), as_json=False)
-        except Exception:
-            continue
+        except Exception as e:
+            errs.append(str(e)[:80]); continue
+        sizes.append(len(h))
         body = re.sub(r"<script.*?</script>", "", h.split("<body", 1)[-1], flags=re.S)
         tok = re.compile(r'href="/spieltag/([^/"]+)/[^"]*"[^>]*>(.*?)</a>'
                          r'|<a href="/verein/[^"]+/info"[^>]*>(.*?)</a>\s*<a[^>]*href="(/spiel/[^"]+?-(\d+)/(\w+))"[^>]*>(.*?)</a>\s*<a href="/verein/[^"]+/info"[^>]*>(.*?)</a>', re.S)
@@ -216,6 +217,8 @@ def bbw_calendar(days):
                           "url": "https://www.basketball-world.news" + m.group(4), "fid": m.group(5), "tab": m.group(6),
                           "score": (int(sm.group(1)), int(sm.group(2))) if sm else None,
                           "live": "text-yellow" in score_html and bool(sm), "ot": bool(re.search(r"OT|n\.V\.", raw)), "day": day.isoformat()})
+    if not games:
+        raise RuntimeError("Kalender leer: %s / Seitengrößen %s" % ("; ".join(errs) or "keine Fehler", sizes))
     return games
 
 
