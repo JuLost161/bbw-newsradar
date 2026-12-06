@@ -7,232 +7,224 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* VOICE work: a newsroom's morning desk, dense and fast to scan
-   IDEA a wire-service ticker ranked like a draft board: the score is the pick number
-   PICTURE the ranked list itself; each topic carries a big score and a bar of what built it
+/* VOICE work: a newsroom desk, dense and fast to scan
+   IDEA two wire tickers side by side: news on the left, results on the right, both ranked like a draft board
+   PICTURE the ranked lists themselves; each card carries a big score
    COLOUR white ground, ink, basketball orange for top, court navy for important, grey for watch
    TYPE Barlow Condensed for scores and headings + Inter for text
-   LAYOUT status line and filters on top, list full width; on phones score sits above the title */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121417);--ink:light-dark(#16130f,#ece8e3);--mute:light-dark(#5d5850,#a8a29a);--rule:light-dark(#e4e0da,#2c2f34);--panel:light-dark(#f6f3ef,#1a1d21);--or:#e2571c;--navy:light-dark(#1f3a5f,#7fa9dc);--grey:light-dark(#8d877e,#7d8088);--warn:light-dark(#8a5a00,#f0c060)}
-:root[data-theme=light]{color-scheme:light}
-:root[data-theme=dark]{color-scheme:dark}
+   LAYOUT slim header with status and refresh; two independently scrolling halves; stacked on narrow screens */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121417);--ink:light-dark(#16130f,#ece8e3);--mute:light-dark(#5d5850,#a8a29a);--rule:light-dark(#e4e0da,#2c2f34);--panel:light-dark(#f6f3ef,#1a1d21);--or:#e2571c;--navy:light-dark(#1f3a5f,#7fa9dc);--grey:light-dark(#8d877e,#7d8088);--warn:light-dark(#8a5a00,#f0c060);--good:light-dark(#2a7d3f,#6fcf8a);--bad:light-dark(#b3261e,#f08a80)}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 Inter,system-ui,sans-serif;display:flex;flex-direction:column}
 h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.05;margin:0;text-wrap:balance}
-h1{font-size:clamp(34px,5vw,48px)}
-h2{font-size:28px}
 a{color:inherit}
-.band{padding-block:clamp(20px,3vw,40px);padding-inline:max(4vw,16px)}
-.wrap{max-width:1100px;margin:0 auto}
-header{border-top:10px solid var(--or)}
-.status{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:14px;color:var(--mute);margin-top:12px}
-.status b{color:var(--ink);font-weight:600}
-.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#2a9d4b;margin-right:6px}
-.dot.old{background:var(--warn)}
-.tiers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:20px;border-top:2px solid var(--ink)}
-.tier{padding:10px 14px 6px 0;border-right:1px solid var(--rule);margin-right:14px;cursor:pointer;background:none;border-top:0;border-left:0;border-bottom:0;text-align:left;color:inherit;font:inherit;min-height:44px}
-.tier:last-child{border-right:0}
-.tier b{display:block;font:700 clamp(30px,4vw,42px)/1 "Barlow Condensed",sans-serif}
-.tier span{font-size:14px;color:var(--mute)}
-.tier[aria-pressed=true] span{color:var(--ink);font-weight:600;text-decoration:underline;text-underline-offset:4px}
-.t-top b{color:var(--or)}.t-wichtig b{color:var(--navy)}.t-beobachten b{color:var(--grey)}
-.filters{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:18px}
-select,input[type=search]{font:16px Inter,sans-serif;padding:9px 10px;min-height:44px;border:1px solid var(--rule);border-radius:4px;background:var(--bg);color:var(--ink)}
-input[type=search]{flex:1 1 14em}
-label.chk{display:flex;align-items:center;gap:8px;font-size:15px;min-height:44px;white-space:nowrap}
-label.chk input{width:18px;height:18px;accent-color:var(--or)}
-button{font:600 14px Inter,sans-serif;min-height:40px;padding:0 12px;border:1px solid var(--rule);border-radius:4px;background:var(--bg);color:var(--ink);cursor:pointer}
-button:hover,.btn:hover{border-color:var(--ink)}
-.btn{display:inline-flex;align-items:center;font:600 14px Inter,sans-serif;min-height:40px;padding:0 12px;border:1px solid var(--rule);border-radius:4px;text-decoration:none}
+button{font:600 13px Inter,sans-serif;min-height:34px;padding:0 10px;border:1px solid var(--rule);border-radius:4px;background:var(--bg);color:var(--ink);cursor:pointer}
+button:hover{border-color:var(--ink)}
 :focus-visible{outline:3px solid var(--or);outline-offset:2px}
-.list{margin-top:8px}
-.item{display:grid;grid-template-columns:72px minmax(0,1fr);gap:4px 18px;padding:16px 0;border-bottom:1px solid var(--rule)}
-.item.done{opacity:.55}
-.srcline{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-bottom:4px;font-size:14px}
-.srcb{font:700 13px Inter,sans-serif;letter-spacing:.02em;padding:3px 8px;border-radius:3px;background:var(--ink);color:var(--bg);text-decoration:none}
-.srcb.de{background:var(--navy);color:var(--bg)}
-.srcline .more{color:var(--mute)}
-.sum{font-size:15.5px;margin:6px 0 0;max-width:72ch}
-.sum::before{content:"KI";font:700 10px Inter,sans-serif;letter-spacing:.06em;color:var(--mute);border:1px solid var(--rule);border-radius:3px;padding:1px 4px;margin-right:7px;vertical-align:2px}
-.fb{display:inline-flex;border:1px solid var(--rule);border-radius:4px;overflow:hidden}
-.fb button{border:0;border-radius:0;border-right:1px solid var(--rule)}
-.fb button:last-child{border-right:0}
-.fb button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
-.fbstate{font-size:13px;color:var(--mute);align-self:center}
-.tops{margin:6px 0 0;font-size:14.5px;color:var(--mute)}
-.tops b{color:var(--ink);font-weight:600}
-.views{margin-top:0;margin-bottom:6px}
-.views button{font-size:30px;padding:8px 26px 8px 0}
-.sc{font:700 46px/1 "Barlow Condensed",sans-serif;text-align:right;font-variant-numeric:tabular-nums}
-.sc small{display:block;font:500 12px Inter,sans-serif;color:var(--mute);margin-top:4px}
+select,input[type=search],input[type=text]{font:14px Inter,sans-serif;padding:6px 8px;min-height:36px;border:1px solid var(--rule);border-radius:4px;background:var(--bg);color:var(--ink)}
+header{border-top:8px solid var(--or);padding:12px max(2vw,14px) 10px;border-bottom:2px solid var(--ink);display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px}
+header h1{font-size:clamp(26px,3vw,34px)}
+.status{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px;color:var(--mute);flex:1 1 20em}
+.status b{color:var(--ink);font-weight:600}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--good);margin-right:5px}
+.dot.old{background:var(--warn)}
+#reload{display:inline-flex;align-items:center;gap:6px}
+#reload.spin svg{animation:spin 1s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){#reload.spin svg{animation:none}}
+main{flex:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:0}
+.col{overflow-y:auto;padding:12px max(1.6vw,14px) 30px;min-height:0}
+.col+.col{border-left:1px solid var(--rule)}
+.colhead{position:sticky;top:-12px;background:var(--bg);z-index:2;padding:12px 0 8px;margin-top:-12px;border-bottom:1px solid var(--rule)}
+.colhead h2{font-size:30px;display:flex;align-items:baseline;gap:10px}
+.colhead h2 small{font:500 13px Inter,sans-serif;color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.chip{min-height:30px;padding:0 10px;border-radius:15px;font-weight:600}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip b{font-family:"Barlow Condensed",sans-serif;font-size:16px;margin-right:4px}
+.c-top b{color:var(--or)}.c-wichtig b{color:var(--navy)}
+.chip[aria-pressed=true] b{color:inherit}
+.filters{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;margin-top:8px}
+.filters input[type=search]{flex:1 1 10em}
+label.chk{display:flex;align-items:center;gap:6px;font-size:13px;min-height:32px;white-space:nowrap}
+label.chk input{width:16px;height:16px;accent-color:var(--or)}
+.sub{display:flex;gap:0;margin-top:8px}
+.sub button{border-radius:0;font-size:14px;padding:0 14px}
+.sub button:first-child{border-radius:4px 0 0 4px}.sub button:last-child{border-radius:0 4px 4px 0;border-left:0}
+.sub button[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.item{display:grid;grid-template-columns:52px minmax(0,1fr);gap:2px 14px;padding:14px 0;border-bottom:1px solid var(--rule)}
+.item.graded{opacity:.6}
+.sc{font:700 38px/1 "Barlow Condensed",sans-serif;text-align:right;font-variant-numeric:tabular-nums}
+.sc small{display:block;font:500 11px Inter,sans-serif;color:var(--mute);margin-top:4px}
 .top .sc{color:var(--or)}.wichtig .sc{color:var(--navy)}.beobachten .sc,.rest .sc{color:var(--grey)}
-.ttl{font-size:18px;font-weight:600;line-height:1.3;text-decoration:none}
+.srcline{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin-bottom:3px;font-size:13px;color:var(--mute)}
+.srcb{font:700 12px Inter,sans-serif;padding:2px 7px;border-radius:3px;background:var(--ink);color:var(--bg);text-decoration:none}
+.ttl{font-size:16.5px;font-weight:600;line-height:1.3;text-decoration:none}
 .ttl:hover{text-decoration:underline}
-.meta{font-size:14px;color:var(--mute);margin-top:4px}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
-.tag{font-size:12.5px;padding:2px 8px;border-radius:3px;background:var(--panel);white-space:nowrap}
+.sum{font-size:14.5px;margin:5px 0 0;max-width:72ch}
+.sum::before{content:"KI";font:700 9.5px Inter,sans-serif;letter-spacing:.06em;color:var(--mute);border:1px solid var(--rule);border-radius:3px;padding:1px 4px;margin-right:6px;vertical-align:2px}
+.tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}
+.tag{font-size:12px;padding:1px 7px;border-radius:3px;background:var(--panel);white-space:nowrap}
 .tag.de{background:color-mix(in srgb,var(--or) 16%,transparent)}
-.cov{font-size:14px;color:var(--warn);margin-top:8px}
-.desc{font-size:15px;margin:6px 0 0;max-width:72ch}
-.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
-.why{margin-top:10px;font-size:14px}
-.why summary{cursor:pointer;color:var(--mute);min-height:32px}
-.parts{display:grid;grid-template-columns:minmax(9em,13em) minmax(0,1fr) 3.2em;gap:4px 10px;align-items:center;margin:8px 0;max-width:560px}
-.pbar{height:10px;background:var(--panel);border-radius:2px;overflow:hidden}
+.cov{font-size:13px;color:var(--warn);margin-top:6px}
+.fbrow{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:9px}
+.fbrow>span{font-size:12.5px;color:var(--mute)}
+.grades{display:inline-flex}
+.grades button{width:32px;padding:0;border-radius:0;border-left-width:0;font-family:"Barlow Condensed",sans-serif;font-size:17px}
+.grades button:first-child{border-left-width:1px;border-radius:4px 0 0 4px}
+.grades button:last-child{border-radius:0 4px 4px 0}
+.grades button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.cmt{display:flex;gap:6px;flex:1 1 16em}
+.cmt input{flex:1}
+[hidden]{display:none!important}
+.mycmt{font-size:12.5px;color:var(--mute);font-style:italic}
+.why{margin-top:6px;font-size:13px}
+.why summary{cursor:pointer;color:var(--mute)}
+.parts{display:grid;grid-template-columns:minmax(8em,12em) minmax(0,1fr) 3em;gap:3px 8px;align-items:center;margin:6px 0;max-width:520px}
+.pbar{height:8px;background:var(--panel);border-radius:2px;overflow:hidden}
 .pbar span{display:block;height:100%;background:var(--or)}
 .pv{text-align:right;font-variant-numeric:tabular-nums}
-.srcs{margin:8px 0 0;padding-left:18px}
-.srcs li{margin-bottom:4px}
-.empty{padding:40px 0;color:var(--mute)}
-.method{background:var(--panel)}
-.method p,.method li{max-width:75ch}
-.formula{font:600 17px/1.5 Inter,sans-serif;background:var(--bg);padding:12px 14px;border-left:4px solid var(--or);overflow-x:auto}
-table{border-collapse:collapse;width:100%;font-size:14px}
-th,td{padding:7px 8px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
-th{font-size:13px;color:var(--mute);font-weight:600}
+.srcs{margin:6px 0 0;padding-left:18px}
+.game{font-size:16px;font-weight:600;line-height:1.3}
+.game .r{font:700 22px "Barlow Condensed",sans-serif;font-variant-numeric:tabular-nums;margin:0 6px;white-space:nowrap}
+.game .l{font-weight:500;color:var(--mute)}
+.live{display:inline-block;font:700 10.5px Inter,sans-serif;letter-spacing:.06em;background:#c62828;color:#fff;padding:2px 5px;border-radius:3px;vertical-align:3px;margin-right:7px}
+.meta{font-size:13px;color:var(--mute);margin-top:2px}
+.ok{color:var(--good)}
+.tops{margin:5px 0 0;font-size:13.5px;color:var(--mute)}
+.tops b{color:var(--ink);font-weight:600}
+.glines{margin:6px 0 0;padding:0;list-style:none;font-size:14px}
+.glines li{padding:2px 0}
+.glines .de{font-weight:600}
+.pl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;padding:12px 0;border-bottom:1px solid var(--rule)}
+.pl h3{font-size:22px}
+.pl .when{font-size:12.5px;color:var(--mute);text-align:right;white-space:nowrap}
+.pl .ctx{grid-column:1/-1;font-size:13px;color:var(--mute)}
+.pl .ctx .w{color:var(--good);font-weight:600}.pl .ctx .lo{color:var(--bad);font-weight:600}
+.statrow{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px;align-items:stretch}
+.stat{min-width:58px;padding:4px 8px;border:1px solid var(--rule);border-radius:4px;text-align:center}
+.stat b{display:block;font:700 24px/1 "Barlow Condensed",sans-serif;font-variant-numeric:tabular-nums}
+.stat span{font-size:10.5px;letter-spacing:.06em;color:var(--mute)}
+.stat.gs{background:var(--panel)}
+.stat.hi b{color:var(--or)}
+.shoot{grid-column:1/-1;font-size:13px;color:var(--mute);display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center}
+.shoot a{color:var(--ink);font-weight:600}
+.empty{padding:30px 0;color:var(--mute)}
+.warn{font-size:13px;color:var(--warn);margin:8px 0 0}
+details.method{border-top:2px solid var(--ink);background:var(--panel)}
+details.method>summary{padding:12px max(2vw,14px);cursor:pointer;font:700 20px "Barlow Condensed",sans-serif}
+.mwrap{padding:0 max(2vw,14px) 30px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px}
+.mwrap h3{font-size:22px;margin:6px 0}
+.mwrap p,.mwrap li{font-size:14px;max-width:75ch}
+.formula{font:600 14.5px/1.5 Inter,sans-serif;background:var(--bg);padding:10px 12px;border-left:4px solid var(--or)}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{padding:5px 6px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
+th{font-size:12px;color:var(--mute);font-weight:600}
 td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
-.scroll{overflow-x:auto}
-.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
-.toast{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:6px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:9px 15px;border-radius:6px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:9}
 .toast.on{opacity:1}
-.views{display:flex;gap:0;margin-top:18px;border-bottom:2px solid var(--ink)}
-.views button{border:0;border-radius:0;background:none;font:700 32px "Barlow Condensed",sans-serif;padding:8px 28px 8px 0;min-height:48px;color:var(--mute)}
-.views button[aria-selected=true]{color:var(--ink);box-shadow:inset 0 -4px 0 var(--or)}
-.views button b{font:600 13px Inter,sans-serif;margin-left:6px;color:var(--mute)}
-[hidden]{display:none!important}
-.res-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,340px);gap:32px;align-items:start}
-.game{font-size:19px;font-weight:600;line-height:1.3}
-.game .r{font:700 24px "Barlow Condensed",sans-serif;font-variant-numeric:tabular-nums;margin:0 6px;white-space:nowrap}
-.game .w{font-weight:700}.game .l{font-weight:500;color:var(--mute)}
-.live{display:inline-block;font:700 11px Inter,sans-serif;letter-spacing:.06em;background:#c62828;color:#fff;padding:2px 6px;border-radius:3px;vertical-align:3px;margin-right:8px}
-.glines{margin:8px 0 0;padding:0;list-style:none;font-size:15px}
-.glines li{padding:3px 0}
-.glines b{font-weight:600}
-.gs{display:inline-block;min-width:3.4em;font:600 13px Inter,sans-serif;color:var(--mute)}
-.ok{color:#2a7d3f}
-aside h3{font-size:24px;margin-bottom:6px}
-aside .ln{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;padding:9px 0;border-bottom:1px solid var(--rule);font-size:14px}
-aside .ln b{font-size:15px}
-aside .ln .v{font:700 22px/1 "Barlow Condensed",sans-serif;text-align:right;grid-row:span 2}
-aside .ln span{color:var(--mute)}
-@media(max-width:900px){.res-grid{grid-template-columns:minmax(0,1fr)}}
-@media(prefers-reduced-motion:reduce){.toast{transition:none}}
-@media(max-width:760px){.grid2{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){.tiers{grid-template-columns:repeat(2,minmax(0,1fr))}.tier{border-right:0}.item{grid-template-columns:minmax(0,1fr)}.sc{text-align:left;font-size:36px;display:flex;align-items:baseline;gap:8px}.sc small{display:inline;margin:0}.parts{grid-template-columns:minmax(0,1fr) 5em 2.6em}}
+@media(max-width:1000px){body{display:block}main{display:block}.col{overflow:visible}.col+.col{border-left:0;border-top:2px solid var(--ink)}.colhead{top:0}.mwrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.item{grid-template-columns:minmax(0,1fr)}.sc{text-align:left;display:flex;align-items:baseline;gap:8px;font-size:30px}.sc small{display:inline;margin:0}}
 </style>
 </head>
 <body>
-<header class="band">
-<div class="wrap">
-<h1>Newsradar: Was heute für basketball-world zählt</h1>
-<div class="views" role="tablist" style="margin-top:16px"><button role="tab" data-v="news" aria-selected="true">News<b id="c-news"></b></button><button role="tab" data-v="res" aria-selected="false">Ergebnisse<b id="c-res"></b></button></div>
-<div class="status" id="status"><span>Lade aktuelle Meldungen …</span></div>
-<div id="h-news">
-<div class="tiers" id="tiers">
-<button class="tier t-top" data-t="top" aria-pressed="false"><b id="n-top">–</b><span>Jetzt aufgreifen (ab 70)</span></button>
-<button class="tier t-wichtig" data-t="wichtig" aria-pressed="false"><b id="n-wichtig">–</b><span>Wichtig (50–69)</span></button>
-<button class="tier t-beobachten" data-t="beobachten" aria-pressed="false"><b id="n-beobachten">–</b><span>Beobachten (35–49)</span></button>
-<button class="tier" data-t="rest" aria-pressed="false"><b id="n-rest">–</b><span>Randnotizen (25–34)</span></button>
+<header>
+<h1>BBW Newsradar</h1>
+<div class="status" id="status"><span>Lade Daten …</span></div>
+<button id="reload" title="Neueste Daten laden"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>Aktualisieren</button>
+</header>
+
+<main>
+<section class="col" aria-labelledby="h-news">
+<div class="colhead">
+<h2 id="h-news">News <small id="n-news"></small></h2>
+<div class="chips" id="tiers">
+<button class="chip c-top" data-t="top" aria-pressed="false"><b id="n-top">0</b>Jetzt aufgreifen</button>
+<button class="chip c-wichtig" data-t="wichtig" aria-pressed="false"><b id="n-wichtig">0</b>Wichtig</button>
+<button class="chip" data-t="beobachten" aria-pressed="false"><b id="n-beobachten">0</b>Beobachten</button>
+<button class="chip" data-t="rest" aria-pressed="false"><b id="n-rest">0</b>Rand</button>
 </div>
 <div class="filters">
 <select id="fComp" aria-label="Wettbewerb"><option value="">Alle Wettbewerbe</option></select>
-<select id="fType" aria-label="Nachrichtentyp"><option value="">Alle Typen</option></select>
-<input type="search" id="fQ" placeholder="Suche, z. B. Wagner, Bayern, Trade" aria-label="Suche">
-<label class="chk"><input type="checkbox" id="fDe"> Nur mit deutschem Bezug</label>
-<label class="chk"><input type="checkbox" id="fNew"> Nur noch nicht bei uns</label>
-<label class="chk"><input type="checkbox" id="fDone"> Bewertete ausblenden</label>
+<input type="search" id="fQ" placeholder="Suche: Wagner, Bayern, Trade …" aria-label="Suche in News">
+<label class="chk"><input type="checkbox" id="fDe"> Deutscher Bezug</label>
+<label class="chk"><input type="checkbox" id="fNew"> Noch nicht bei uns</label>
+<label class="chk"><input type="checkbox" id="fGraded"> Benotete ausblenden</label>
 </div>
 </div>
-<div id="h-res" hidden>
-<div class="tiers" id="rtiers">
-<button class="tier t-top" data-t="top" aria-pressed="false"><b id="r-top">–</b><span>Muss-Thema (ab 70)</span></button>
-<button class="tier t-wichtig" data-t="wichtig" aria-pressed="false"><b id="r-wichtig">–</b><span>Wichtig (50–69)</span></button>
-<button class="tier t-beobachten" data-t="beobachten" aria-pressed="false"><b id="r-beobachten">–</b><span>Beobachten (35–49)</span></button>
-<button class="tier" data-t="rest" aria-pressed="false"><b id="r-rest">–</b><span>Übrige (unter 35)</span></button>
-</div>
-<div class="filters">
+<div id="list"><p class="empty">Meldungen werden geladen.</p></div>
+</section>
+
+<section class="col" aria-labelledby="h-res">
+<div class="colhead">
+<h2 id="h-res">Ergebnisse <small id="n-res"></small></h2>
+<div class="sub" role="tablist"><button role="tab" data-v="games" aria-selected="true">Spiele</button><button role="tab" data-v="ger" aria-selected="false">Deutsche im Einsatz</button></div>
+<div class="filters" id="rfilters">
 <select id="rComp" aria-label="Wettbewerb"><option value="">Alle Wettbewerbe</option></select>
-<input type="search" id="rQ" placeholder="Suche, z. B. Bayern, Wagner, Magic" aria-label="Suche in Ergebnissen">
-<label class="chk"><input type="checkbox" id="rDe"> Nur mit deutschem Bezug</label>
-<label class="chk"><input type="checkbox" id="rNew"> Nur ohne Bericht bei uns</label>
+<input type="search" id="rQ" placeholder="Suche: Bayern, Bonga, Magic …" aria-label="Suche in Ergebnissen">
+<label class="chk"><input type="checkbox" id="rDe"> Deutscher Bezug</label>
 <label class="chk"><input type="checkbox" id="rLive"> Nur live</label>
 </div>
+<p class="warn" id="rwarn" hidden></p>
 </div>
-</div>
-</header>
-
-<main class="band" style="padding-top:0">
-<div class="wrap">
-<div class="list" id="list"><p class="empty">Meldungen werden geladen.</p></div>
-<div class="res-grid" id="v-res" hidden>
-<div><p class="cov" id="rwarn" hidden></p><div class="list" id="rlist"></div></div>
-<aside><h3>Deutsche im Einsatz</h3><p style="font-size:13px;color:var(--mute);margin:0 0 4px">Sortiert nach Game Score, aus allen Ligen mit Boxscore.</p><div id="glist"></div></aside>
-</div>
-</div>
+<div id="rlist"></div>
+<div id="glist" hidden></div>
+</section>
 </main>
 
-<section class="band method" id="m-news">
-<div class="wrap">
-<h2>So entsteht der Score</h2>
-<p>Jede Meldung bekommt Punkte aus sechs Bausteinen. Die Gewichte stammen aus der Themenanalyse von basketball-world.news (496 Beiträge, 15.11.–06.12.2026): Der deutsche Bezug wiegt am meisten, weil er die Marke trägt. Danach kommen Wettbewerb und Nachrichtentyp.</p>
-<p class="formula">Score = (Deutscher Bezug + Wettbewerb + Nachrichtentyp + Starfaktor + Quelle + Bestätigung) × Frische × Abzug</p>
-<div class="grid2">
-<div class="scroll"><table>
-<thead><tr><th>Baustein</th><th style="text-align:right">Punkte</th><th>Beispiele</th></tr></thead>
-<tbody>
-<tr><td>Deutscher Bezug</td><td class="n">0–40</td><td>Franz Wagner 40, DBB 32, Bayern 30, BBL-Klub 25, Orlando Magic 16, Nets/Thunder/Hornets 8</td></tr>
-<tr><td>Wettbewerb</td><td class="n">3–15</td><td>NBA 15, BBL 14, Nationalteams 12, EuroLeague 11, EuroCup/BCL 8, ProA/DBBL 8</td></tr>
-<tr><td>Nachrichtentyp</td><td class="n">3–20</td><td>Transfer offiziell 20, Trainerwechsel 18, Verletzung 16, Sperre 14, Gerücht/Rekord/Kontroverse 12, Spiel 8</td></tr>
-<tr><td>Starfaktor</td><td class="n">0–10</td><td>Doncic, LeBron, Wembanyama, Jokic, Giannis, Curry, Flagg</td></tr>
-<tr><td>Quelle</td><td class="n">2–10</td><td>The Athletic/Stein 10, ESPN/DBB 9, HoopsHype/Orlando Sentinel/Eurohoops 8, Lokalzeitungen 7</td></tr>
-<tr><td>Bestätigung</td><td class="n">0–15</td><td>Gleiche Geschichte in 2 Quellen +6, in 3 +10, in 4 und mehr +15</td></tr>
-</tbody></table></div>
+<details class="method" id="methodik">
+<summary>So entstehen die Scores und was das System gelernt hat</summary>
+<div class="mwrap">
 <div>
+<h3>News-Score</h3>
+<p class="formula">Score = (Deutscher Bezug + Wettbewerb + Nachrichtentyp + Starfaktor + Quelle + Bestätigung, jeweils × gelerntes Gewicht) + Lernwert ± Regeln, × Frische × Abzug</p>
+<table>
+<thead><tr><th>Baustein</th><th style="text-align:right">Punkte</th><th style="text-align:right">Gewicht</th><th>Beispiele</th></tr></thead>
+<tbody>
+<tr><td>Deutscher Bezug</td><td class="n">0–40</td><td class="n" id="w-G">1,00</td><td>Franz Wagner 40, DBB 32, Bayern 30, BBL-Klub 25, Orlando Magic 16, Nets/Thunder/Hornets 8</td></tr>
+<tr><td>Wettbewerb</td><td class="n">3–15</td><td class="n" id="w-K">1,00</td><td>NBA 15, BBL 14, Nationalteams 12, EuroLeague 11, EuroCup/BCL 8</td></tr>
+<tr><td>Nachrichtentyp</td><td class="n">3–20</td><td class="n" id="w-T">1,00</td><td>Transfer offiziell 20, Trainerwechsel 18, Verletzung 16, Sperre 14, Gerücht/Rekord 12</td></tr>
+<tr><td>Starfaktor</td><td class="n">0–10</td><td class="n" id="w-S">1,00</td><td>Doncic, LeBron, Wembanyama, Jokic, Giannis, Curry, Flagg</td></tr>
+<tr><td>Quelle</td><td class="n">2–10</td><td class="n" id="w-Q">1,00</td><td>The Athletic/Stein 10, ESPN/DBB 9, HoopsHype/Eurohoops 8, Lokalzeitungen 7</td></tr>
+<tr><td>Bestätigung</td><td class="n">0–15</td><td class="n" id="w-C">1,00</td><td>Gleiche Geschichte in 2 Quellen +6, in 3 +10, in 4+ +15</td></tr>
+</tbody></table>
 <ul>
-<li><b>Frische:</b> Der Score halbiert sich etwa alle 30 Stunden, fällt aber nie unter 40 Prozent.</li>
-<li><b>Schon bei uns:</b> Steht ein passender Artikel bereits auf basketball-world.news oder kicker, wird der Score mit 0,6 multipliziert und markiert.</li>
-<li><b>Rauschen:</b> Fantasy-Tipps, Wettquoten, Livestream- und TV-Hinweise, Spielpläne und Bildergalerien werden mit 0,45 multipliziert.</li>
-<li><b>Lücken-Bonus:</b> ProA, DBBL und deutsche WNBA-Spielerinnen bekommen 4 Extrapunkte, weil sie in der Analyse fast fehlten.</li>
-<li><b>Lernen aus Feedback:</b> Die drei Knöpfe an jedem Vorschlag („Umgesetzt“, „Relevant, keine Kapazität“, „Nicht relevant“) gelten für alle Kolleginnen und Kollegen. Das System zählt, welche Wettbewerbe, Spieler, Klubs, Nachrichtentypen und Quellen wir aufgreifen oder verwerfen, und verschiebt ähnliche Themen künftig um bis zu ±15 Punkte. „Keine Kapazität“ zählt als relevant, damit fehlende Zeit nicht als fehlendes Interesse gelernt wird. Wirkung ab etwa drei Rückmeldungen.</li>
-<li><b>Datumsprüfung:</b> Bei Google-News-Treffern wird das echte Erscheinungsdatum aus dem Artikel gelesen. Ältere Artikel (über 4 Tage) fliegen raus.</li>
-<li><b>KI-Zusammenfassung:</b> Die Kurztexte mit „KI“-Marke schreibt Claude ausschließlich aus Schlagzeilen und Anrisstexten der Quellen. Vor der Übernahme bitte die Quelle prüfen.</li>
-<li><b>BBL-Spielberichte</b> erscheinen hier nicht, weil wir sie selbst abdecken. Die Spiele stehen im Reiter „Ergebnisse“.</li>
-<li><b>Bündelung:</b> Meldungen zur selben Geschichte werden zusammengefasst. Angezeigt wird die beste Quelle, die übrigen stehen unter „Warum dieser Score“.</li>
+<li><b>Noten 1–6:</b> Jede Bewertung gilt für die ganze Redaktion. Drei Lernwege, alle ohne KI-Schlüssel:
+  <br>1. <i>Merkmale</i> (Wettbewerb, Spieler, Klubs, Typ, Quelle) gut oder schlecht benoteter Themen verschieben ähnliche Themen um bis zu ±15 Punkte (ab 3 Noten).
+  <br>2. <i>Gewichte</i> der Bausteine werden per Ausgleichsrechnung an die Noten angepasst (0,5 bis 1,6, ab 8 Noten; siehe Spalte „Gewicht“).
+  <br>3. <i>Regeln</i> aus Kommentaren, z. B. „Nets nur mit Moritz Wagner relevant“, bis ±20 Punkte. Mit hinterlegtem Claude-Zugang leitet das System sie automatisch ab, sonst übersetzt Claude sie auf Zuruf im Chat.</li>
+<li><b>Frische:</b> halbiert sich etwa alle 30 Stunden, nie unter 40 Prozent.</li>
+<li><b>Schon bei uns:</b> Steht ein passender Artikel auf basketball-world.news oder kicker, gilt × 0,6. Fantasy, Wetten, TV-Hinweise, Spielpläne: × 0,45.</li>
+<li><b>Datumsprüfung:</b> Google-News-Treffer werden mit dem echten Erscheinungsdatum des Artikels abgeglichen. Älter als 4 Tage fliegt raus.</li>
+<li><b>BBL-Spielberichte</b> erscheinen nicht, weil wir sie selbst abdecken.</li>
+<li><b>KI-Zusammenfassung:</b> schreibt Claude nur aus Schlagzeilen und Anrisstexten. Vor Übernahme die Quelle prüfen.</li>
 </ul>
-<p class="note" style="font-size:14px;color:var(--mute)">Abgefragt werden rund 55 Quellen: direkte RSS-Feeds (The Athletic, Stein Line, Hoops Rumors, Eurohoops, Sportando, DBB, Sportschau u. a.) sowie gezielte Google-News-Abfragen für HoopsHype, ESPN, Bleacher Report, BasketNews, Orlando Sentinel, NBA.com, BILD, SPORT1, die BBL und die Lokalmedien aller 18 BBL-Klubs.</p>
+<div id="learned"></div>
 </div>
-</div>
-</div>
-</section>
-<section class="band method" id="m-res" hidden>
-<div class="wrap">
-<h2>So entsteht der Ergebnis-Score</h2>
-<p>Jedes Spiel der letzten 48 Stunden wird bewertet. Der Wettbewerb allein entscheidet nicht: Ein starkes Spiel eines deutschen Profis hebt auch ein College- oder G-League-Spiel nach oben.</p>
+<div>
+<h3>Ergebnis-Score</h3>
 <p class="formula">Score = (Wettbewerb + Deutscher Klub + Leistung deutscher Spieler + Spannung + Starleistung + Bedeutung) × 1,5 × Frische × Abdeckung</p>
-<div class="grid2">
-<div class="scroll"><table>
+<table>
 <thead><tr><th>Baustein</th><th style="text-align:right">Punkte</th><th>So wird gerechnet</th></tr></thead>
 <tbody>
-<tr><td>Wettbewerb</td><td class="n">3–20</td><td>Nationalteams 20, BBL 18, Pokal 16, NBA/EuroLeague 14, EuroCup/BCL 10, ProA 8, DBBL/WNBA 6, NCAA 5, G League 4, Auslandsligen 3</td></tr>
-<tr><td>Deutscher Klub</td><td class="n">0–25</td><td>DBB-Team 25, Bayern 18, ALBA 16, andere BBL-Klubs im Europacup 14, deutsche Ligen 10, Auslandsklub mit deutschem Spieler 10</td></tr>
-<tr><td>Leistung deutscher Spieler</td><td class="n">0–40</td><td>Game Score (Hollinger) des besten Deutschen, Bonus für 20+/30+ Punkte, Double- und Triple-Double, gewichtet nach Bekanntheit (Franz Wagner voll, Talente geringer). +3 je weiterer starker Deutscher, +6 bei deutschem Duell</td></tr>
+<tr><td>Wettbewerb</td><td class="n">4–20</td><td>Nationalteams 20, BBL 18, Pokal 16, NBA/EuroLeague 14, EuroCup/BCL 10, DBBL/WNBA 6</td></tr>
+<tr><td>Deutscher Klub</td><td class="n">0–25</td><td>DBB-Team 25, Bayern 18, ALBA 16, andere BBL-Klubs 10–14, Auslandsklub mit Deutschem 10</td></tr>
+<tr><td>Leistung Deutsche</td><td class="n">0–40</td><td>Game Score des besten Deutschen, Bonus für 20+/30+ Punkte, Double- und Triple-Double, gewichtet nach Bekanntheit</td></tr>
 <tr><td>Spannung</td><td class="n">0–13</td><td>Bis 3 Punkte Differenz 8, bis 6 Punkte 5, Verlängerung +5</td></tr>
 <tr><td>Starleistung</td><td class="n">0–12</td><td>50+ Punkte 12, 40+ Punkte 8, Triple-Double 6</td></tr>
-<tr><td>Bedeutung</td><td class="n">0–17</td><td>K.-o.-Spiel/Pokal +8, Duell zweier Topteams +4, Überraschung +5</td></tr>
-</tbody></table></div>
-<div>
+<tr><td>Bedeutung</td><td class="n">0–17</td><td>K.-o.-Spiel/Pokal +8, Topduell +4, Überraschung +5</td></tr>
+</tbody></table>
 <ul>
-<li><b>Frische:</b> Volle Punkte bis 10 Stunden nach dem Spiel, danach Halbierung alle 20 Stunden, nie unter 40 Prozent. Laufende Spiele zählen mit 85 Prozent.</li>
-<li><b>Abdeckung:</b> Hat basketball-world.news schon einen Spielbericht, wird der Score mit 0,7 multipliziert.</li>
-<li><b>Quellen:</b> NBA, NCAA, WNBA und G League über ESPN, EuroLeague und EuroCup über die Euroleague-Schnittstelle, BBL und Pokal über easycredit-bbl.de, ProA, ProB und DBBL über die offiziellen Ligaseiten, Champions League, FIBA Europe Cup und Länderspiele über die FIBA-Seiten, Auslandsligen über die jeweiligen Ligaseiten.</li>
-<li><b>Nur deutsche Leistungen:</b> Aus G League, College und Auslandsligen erscheinen nur Spiele mit deutschem Einsatz. Bewertet wird dort allein die Leistung der Deutschen, nicht Spannung oder Bedeutung des Spiels.</li>
-<li><b>Feedback:</b> Wie bei den News lernt der Score aus „Umgesetzt“, „Relevant, keine Kapazität“ und „Nicht relevant“ (bis ±15 Punkte).</li>
-
+<li><b>Nur deutsche Leistungen:</b> Aus G League, College und Auslandsligen (ACB, Serie A, LKL, ABA, GBL, Israel) erscheinen nur Spiele mit deutschem Einsatz, bewertet wird nur deren Leistung.</li>
+<li><b>Nicht enthalten:</b> ProA und ProB. Die Türkei und Frankreich fehlen, weil es dort keine frei zugänglichen Daten gibt.</li>
+<li><b>Frische:</b> volle Punkte bis 10 Stunden nach Spielende, danach Halbierung alle 20 Stunden. Live-Spiele zählen mit 85 Prozent.</li>
+<li><b>Quellen:</b> ESPN (NBA, NCAA, WNBA, G League), Euroleague, easycredit-bbl.de, toyota-dbbl.de, fiba.basketball und die offiziellen Seiten der Auslandsligen.</li>
+<li><b>Game Score (GmSc):</b> Hollingers Kennzahl für die Gesamtleistung in einem Spiel. Etwa 10 ist ordentlich, 20 stark, 30 überragend.</li>
 </ul>
 </div>
 </div>
-</div>
-</section>
+</details>
 <div class="toast" id="toast" role="status"></div>
 
 <script>
@@ -240,126 +232,133 @@ aside .ln span{color:var(--mute)}
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeUrl=u=>/^https:\/\//.test(u||'')?u:'#';
-const PART=[['G','Deutscher Bezug',40],['K','Wettbewerb',15],['T','Nachrichtentyp',20],['S','Starfaktor',10],['Q','Quelle',10],['C','Bestätigung',15]];
-const learnRow=x=>{const L=(x.parts&&x.parts.L)||0;if(!L&&!(x.learn||[]).length)return'';const w=Math.min(100,Math.abs(L)/15*100);return `<span>Gelernt aus Feedback</span><div class="pbar"><span style="width:${w}%;background:${L<0?'var(--grey)':'#2a7d3f'}"></span></div><span class="pv">${L>0?'+':''}${L}</span>`+((x.learn||[]).length?`<span style="grid-column:1/-1;font-size:13px;color:var(--mute)">Grund: ${x.learn.map(([f,d])=>esc(f.replace(/^[a-z]+:/,''))+' '+(d>0?'+':'')+d).join(', ')}</span>`:'')};
-let D=null,tierSel='',fbl={};
-const FBL={done:'Umgesetzt',later:'Relevant, keine Kapazität',no:'Nicht relevant'};
-try{fbl=JSON.parse(localStorage.getItem('bbw-fb')||'{}')}catch(e){}
-const fbOf=x=>{const id=x.id||x.key,l=fbl[id],s=x.fb;if(l&&(!s||l.t>=s.t))return l.label==='clear'?null:l.label;return s?s.label:null};
-const done=new Proxy({}, {get:(o,id)=>{const x=(D&&(D.items.find(i=>i.id===id)||(D.results||[]).find(g=>g.key===id)));return x?!!fbOf(x):false}});
-const fbBtns=(x)=>{const id=x.id||x.key,cur=fbOf(x);return `<span class="fb" role="group" aria-label="Rückmeldung">${Object.entries(FBL).map(([k,l])=>`<button data-fb="${k}" data-id="${esc(id)}" aria-pressed="${cur===k}">${l}</button>`).join('')}</span>`};
-function sendFb(id,label){
-  const x=D.items.find(i=>i.id===id),g=(D.results||[]).find(r=>r.key===id),it=x||g;if(!it)return;
-  const cur=fbOf(it);if(cur===label)label='clear';
-  fbl[id]={label,t:Math.floor(Date.now()/1000)};try{localStorage.setItem('bbw-fb',JSON.stringify(fbl))}catch(e){}
-  const evt={id,label,kind:x?'news':'res',feat:it.feat||[],score:it.score,title:x?x.title:`${g.home.name} – ${g.away.name}`};
-  fetch('https://ntfy.sh/'+D.feedbackTopic,{method:'POST',body:JSON.stringify(evt)}).then(r=>toast(r.ok?(label==='clear'?'Rückmeldung zurückgenommen':'Danke! Fließt in den nächsten Lauf ein'):'Rückmeldung nicht gespeichert')).catch(()=>toast('Rückmeldung nicht gespeichert'));
-  render();renderRes();
-}
-document.addEventListener('click',e=>{const b=e.target.closest('[data-fb]');if(b)sendFb(b.dataset.id,b.dataset.fb)});
-const ago=iso=>{const m=Math.round((Date.now()-new Date(iso))/60000);if(m<60)return `vor ${Math.max(m,1)} Min.`;const h=Math.round(m/60);return h<24?`vor ${h} Std.`:`vor ${Math.round(h/24)} Tag${h>=36?'en':''}`};
-const toast=t=>{const e=$('toast');e.textContent=t;e.classList.add('on');setTimeout(()=>e.classList.remove('on'),1800)};
-
-const RPART=[['W','Wettbewerb',20],['D','Deutscher Klub',25],['P','Leistung Deutsche',40],['S','Spannung',13],['X','Starleistung',12],['B','Bedeutung',17]];
+const fmtW=v=>Number(v).toFixed(2).replace('.',',');
+const ago=t=>{const m=Math.round((Date.now()-t)/60000);if(m<1)return 'gerade eben';if(m<60)return `vor ${m} Min.`;const h=Math.round(m/60);if(h<24)return `vor ${h} Std.`;const d=Math.round(h/24);return d===1?'vor 1 Tag':`vor ${d} Tagen`};
+const toast=t=>{const e=$('toast');e.textContent=t;e.classList.add('on');setTimeout(()=>e.classList.remove('on'),2000)};
 const tierOf=s=>s>=70?'top':s>=50?'wichtig':s>=35?'beobachten':'rest';
-let view=location.hash==='#ergebnisse'?'res':'news',rtier='';
-const when=g=>{const d=new Date(g.start);return g.key.startsWith('bbw-')?d.toLocaleDateString('de-DE',{weekday:'short',day:'2-digit',month:'2-digit'}):d.toLocaleString('de-DE',{weekday:'short',hour:'2-digit',minute:'2-digit'})+' Uhr'};
-function renderRes(){
-  if(!D||!D.results)return;
-  const fc=$('rComp').value,q=$('rQ').value.trim().toLowerCase(),de=$('rDe').checked,nw=$('rNew').checked,lv=$('rLive').checked;
-  const base=D.results.filter(g=>(!fc||g.comp===fc)&&(!de||g.parts.D>0||g.germans.length)&&(!nw||!g.covered)&&(!lv||g.state==='live')&&(!q||(g.home.name+' '+g.away.name+' '+g.reasons.join(' ')+' '+g.germans.map(x=>x.name).join(' ')).toLowerCase().includes(q)));
-  for(const t of ['top','wichtig','beobachten','rest'])$('r-'+t).textContent=base.filter(g=>tierOf(g.score)===t).length;
-  const L=rtier?base.filter(g=>tierOf(g.score)===rtier):base;
-  $('rlist').innerHTML=L.length?L.map(g=>{
-    const hw=g.home.score>g.away.score,fin=g.state==='final',t=tierOf(g.score);
-    const parts=RPART.map(([k,l,m])=>`<span>${l}</span><div class="pbar"><span style="width:${Math.min(100,g.parts[k]/m*100)}%"></span></div><span class="pv">${g.parts[k]}</span>`).join('')+
-      learnRow(g)+`<span>Frische</span><div class="pbar"><span style="width:${g.parts.F*100}%;background:var(--navy)"></span></div><span class="pv">×${g.parts.F.toFixed(2)}</span>`+
-      (g.parts.C<1?`<span>Bericht schon online</span><div class="pbar"><span style="width:${g.parts.C*100}%;background:var(--grey)"></span></div><span class="pv">×${g.parts.C.toFixed(2)}</span>`:'');
-    const nm=(s,w)=>`<span class="${fin?(w?'w':'l'):''}">${esc(s.short||s.name)}</span>`;
-    return `<article class="item ${t}${done[g.key]?' done':''}">
-<div class="sc">${g.score}<small>${esc(g.comp)}</small></div>
-<div>
-<div class="game">${g.state==='live'?'<span class="live">LIVE</span>':''}${nm(g.home,hw)}<span class="r">${g.home.score}:${g.away.score}${g.ot?' n.V.':''}</span>${nm(g.away,!hw)}</div>
-<div class="meta">${esc(when(g))}${g.note?' · '+esc(g.note):''} · ${g.covered?'<span class="ok">Bericht bei uns online</span>':'noch kein Bericht bei uns'}</div>
-${g.reasons.length?`<div class="tags">${g.reasons.map(r=>`<span class="tag${/^mit |^[A-ZÄÖÜ][a-zäöüé]+ [A-ZÄÖÜ]/.test(r)?' de':''}">${esc(r)}</span>`).join('')}</div>`:''}
-${(()=>{const gn=new Set(g.germans.map(l=>l.name.toLowerCase()));const t=(g.top||[]).filter(p=>!gn.has(p.name.toLowerCase()));return t.length?`<p class="tops">Topscorer: ${t.map(p=>`<b>${esc(p.name)}</b> ${p.pts} Pkt${p.tag?' ('+esc(p.tag)+')':''}`).join(' · ')}</p>`:''})()}
-${g.germans.length?`<ul class="glines">${g.germans.filter(l=>!l.dnp).slice(0,3).map(l=>`<li><span class="gs">${l.dnp?'–':'GmSc '+l.gs}</span><b>${esc(l.name)}</b>: ${esc(l.dnp?'nicht eingesetzt':l.text)}${l.tags&&l.tags.length?' · '+esc(l.tags.join(', ')):''}</li>`).join('')}${g.germans.filter(l=>!l.dnp).length>3?`<li class="gs" style="min-width:0">+ ${g.germans.filter(l=>!l.dnp).length-3} weitere Deutsche im Einsatz</li>`:''}</ul>`:''}
-<div class="acts">${g.link?`<a class="btn" href="${esc(safeUrl(g.link))}" target="_blank" rel="noopener">${g.link.includes('basketball-world')?'Spiel bei BBW':'Boxscore'}</a>`:''}<button data-rcopy="${esc(g.key)}">${esc(g.skill)} kopieren</button>${fbBtns(g)}</div>
-<details class="why"><summary>Warum dieser Score</summary><div class="parts">${parts}</div></details>
-</div></article>`}).join(''):'<p class="empty">Keine Spiele für diese Filter.</p>';
-  const rs=D.resultSources||{},bad=Object.entries(rs).filter(([k,v])=>typeof v==='string'&&k!=='bbw'&&!/No module/.test(v));
-  $('rwarn').hidden=!bad.length;
-  $('rwarn').textContent=bad.length?'Eine Ergebnisquelle war beim letzten Lauf nicht erreichbar: '+bad.map(([k])=>k).join(', '):'';
-  const G=(D.germanLines||[]).filter(l=>!l.dnp);
-  $('glist').innerHTML=G.length?G.map(l=>`<div class="ln"><b>${esc(l.name)}</b><span class="v">${l.gs}</span><span>${esc(l.text)}<br>${esc(l.comp)} · ${l.won===null?'läuft':l.won?'Sieg':'Niederlage'} gegen ${esc(l.opp)} (${esc(l.result)})</span></div>`).join(''):'<p class="empty" style="padding:12px 0">Gerade keine Einsätze mit Boxscore.</p>';
+const PART=[['G','Deutscher Bezug',40],['K','Wettbewerb',15],['T','Nachrichtentyp',20],['S','Starfaktor',10],['Q','Quelle',10],['C','Bestätigung',15]];
+let D=null,tierSel='',rview='games',fb={};
+try{fb=JSON.parse(localStorage.getItem('bbw-grade')||'{}')}catch(e){}
+
+// ---------- Feedback: Note 1–6 + Kommentar ----------
+const fbOf=x=>{const l=fb[x.id],s=x.fb;if(l&&(!s||l.t>=s.t))return l;return s||null};
+function sendFb(id,grade,comment){
+  const x=D.items.find(i=>i.id===id);if(!x)return;
+  const cur=fbOf(x)||{};
+  if(grade!==undefined&&cur.grade===grade)grade=0;           // gleiche Note erneut = zurücknehmen
+  const g=grade!==undefined?grade:(cur.grade||null),c=comment!==undefined?comment:(cur.comment||'');
+  fb[id]={grade:g,comment:c,t:Math.floor(Date.now()/1000)};try{localStorage.setItem('bbw-grade',JSON.stringify(fb))}catch(e){}
+  const parts={};PART.forEach(([k])=>parts[k]=x.parts[k]);
+  const evt={id,kind:'news',grade:g,comment:comment!==undefined?comment:'',feat:x.feat||[],parts,title:x.title,score:x.score};
+  fetch('https://ntfy.sh/'+D.feedbackTopic,{method:'POST',body:JSON.stringify(evt)})
+    .then(r=>toast(r.ok?(g===0?'Note zurückgenommen':'Gespeichert, fließt in den nächsten Lauf ein'):'Nicht gespeichert, bitte erneut versuchen'))
+    .catch(()=>toast('Nicht gespeichert, bitte erneut versuchen'));
+  renderNews();
 }
-function setView(v){view=v;document.querySelectorAll('.views button').forEach(b=>b.setAttribute('aria-selected',b.dataset.v===v));
-  $('h-news').hidden=$('list').hidden=$('m-news').hidden=v!=='news';$('h-res').hidden=$('v-res').hidden=$('m-res').hidden=v!=='res';history.replaceState(null,'',v==='res'?'#ergebnisse':location.pathname+location.search)}
-document.querySelector('.views').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setView(b.dataset.v)});
-$('rtiers').addEventListener('click',e=>{const b=e.target.closest('.tier');if(!b)return;rtier=rtier===b.dataset.t?'':b.dataset.t;document.querySelectorAll('#rtiers .tier').forEach(x=>x.setAttribute('aria-pressed',x.dataset.t===rtier));renderRes()});
-['rComp','rQ','rDe','rNew','rLive'].forEach(id=>$(id).addEventListener('input',renderRes));
-$('rlist').addEventListener('click',e=>{
-  const c=e.target.closest('[data-rcopy]'),d=e.target.closest('[data-done]');
-  if(c){const g=D.results.find(x=>x.key===c.dataset.rcopy);const ger=g.germans.filter(l=>!l.dnp).map(l=>`${l.name}: ${l.text}`).join('\n');
-    const txt=`${g.skill} ${g.home.name} – ${g.away.name} ${g.home.score}:${g.away.score}${g.ot?' n.V.':''} (${g.comp}${g.note?', '+g.note:''})\n${g.link}${ger?'\nDeutsche: \n'+ger:''}`;
-    navigator.clipboard.writeText(txt).then(()=>toast('Auftrag für Claude kopiert')).catch(()=>toast('Kopieren nicht möglich'))}
-
+document.addEventListener('click',e=>{
+  const g=e.target.closest('[data-grade]');if(g){sendFb(g.dataset.id,+g.dataset.grade);return}
+  const o=e.target.closest('[data-cmt]');if(o){const f=$('c-'+o.dataset.cmt);f.hidden=!f.hidden;if(!f.hidden)f.querySelector('input').focus();return}
 });
+document.addEventListener('submit',e=>{const f=e.target.closest('[data-cform]');if(!f)return;e.preventDefault();const v=f.querySelector('input').value.trim();if(!v)return;sendFb(f.dataset.cform,undefined,v);});
 
-function fill(id,vals){const s=$(id),cur=s.value;s.innerHTML=s.options[0].outerHTML+vals.map(v=>`<option value="${esc(v)}">${esc(v)}</option>`).join('');s.value=cur}
-
-function render(){
+// ---------- News ----------
+function renderNews(){
   if(!D)return;
-  const fc=$('fComp').value,ft=$('fType').value,q=$('fQ').value.trim().toLowerCase(),de=$('fDe').checked,nw=$('fNew').checked,hd=$('fDone').checked;
-  const base=D.items.filter(x=>(!fc||x.comp===fc)&&(!ft||x.type===ft)&&(!de||x.german.length)&&(!nw||!x.covered)&&(!hd||!done[x.id])&&(!q||(x.title+' '+x.german.join(' ')+' '+x.sources.map(s=>s.title).join(' ')).toLowerCase().includes(q)));
+  const fc=$('fComp').value,q=$('fQ').value.trim().toLowerCase(),de=$('fDe').checked,nw=$('fNew').checked,hg=$('fGraded').checked;
+  const base=D.items.filter(x=>{const f=fbOf(x);return (!fc||x.comp===fc)&&(!de||x.german.length)&&(!nw||!x.covered)&&(!hg||!(f&&f.grade))&&(!q||(x.title+' '+(x.summary||'')+' '+x.german.join(' ')+' '+x.sources.map(s=>s.title).join(' ')).toLowerCase().includes(q))});
   for(const t of ['top','wichtig','beobachten','rest'])$('n-'+t).textContent=base.filter(x=>x.tier===t).length;
   const L=tierSel?base.filter(x=>x.tier===tierSel):base;
   $('list').innerHTML=L.length?L.map(x=>{
-    const extra=x.sources.length-1;
-    const parts=PART.map(([k,l,m])=>`<span>${l}</span><div class="pbar"><span style="width:${Math.max(0,x.parts[k])/m*100}%"></span></div><span class="pv">${x.parts[k]}</span>`).join('')+
-      learnRow(x)+`<span>Frische</span><div class="pbar"><span style="width:${x.parts.F*100}%;background:var(--navy)"></span></div><span class="pv">×${x.parts.F.toFixed(2)}</span>`+
-      (x.parts.P<1?`<span>Abzug</span><div class="pbar"><span style="width:${x.parts.P*100}%;background:var(--grey)"></span></div><span class="pv">×${x.parts.P.toFixed(2)}</span>`:'');
-    return `<article class="item ${esc(x.tier)}${done[x.id]?' done':''}">
-<div class="sc">${x.score}<small>${esc(ago(new Date(Date.now()-x.newestH*3600000).toISOString()))}</small></div>
+    const f=fbOf(x)||{},others=[...new Set(x.sources.map(s=>s.name).filter(n=>n!==x.source))];
+    const W=(D.learning||{}).weights||{};
+    const parts=PART.map(([k,l,m])=>`<span>${l}${W[k]&&W[k]!==1?` <small>×${fmtW(W[k])}</small>`:''}</span><div class="pbar"><span style="width:${Math.max(0,x.parts[k])/m*100}%"></span></div><span class="pv">${x.parts[k]}</span>`).join('')
+      +((x.parts.L||(x.learn||[]).length)?`<span>Gelernt</span><div class="pbar"><span style="width:${Math.min(100,Math.abs(x.parts.L)/15*100)}%;background:${x.parts.L<0?'var(--bad)':'var(--good)'}"></span></div><span class="pv">${x.parts.L>0?'+':''}${x.parts.L}</span>${(x.learn||[]).length?`<span style="grid-column:1/-1;color:var(--mute)">Gründe: ${x.learn.map(([n,d])=>esc(n.replace(/^[a-z]+:/,''))+' '+(d>0?'+':'')+d).join(' · ')}</span>`:''}`:'')
+      +`<span>Frische</span><div class="pbar"><span style="width:${x.parts.F*100}%;background:var(--navy)"></span></div><span class="pv">×${x.parts.F.toFixed(2)}</span>`
+      +(x.parts.P<1?`<span>Abzug</span><div class="pbar"><span style="width:${x.parts.P*100}%;background:var(--grey)"></span></div><span class="pv">×${x.parts.P.toFixed(2)}</span>`:'');
+    return `<article class="item ${esc(x.tier)}${f.grade?' graded':''}">
+<div class="sc">${x.score}<small>${esc(ago(Date.now()-x.newestH*3600000))}</small></div>
 <div>
-<div class="srcline"><a class="srcb" href="${esc(safeUrl(x.link))}" target="_blank" rel="noopener">${esc(x.source)}</a>${extra>0?`<span class="more">+ ${extra} weitere Quelle${extra>1?'n':''}: ${esc([...new Set(x.sources.map(s=>s.name).filter(n=>n!==x.source))].slice(0,3).join(', ')||x.source)}</span>`:''}${x.published?`<span class="more">erschienen ${esc(new Date(x.published).toLocaleString('de-DE',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}))}</span>`:''}</div>
+<div class="srcline"><a class="srcb" href="${esc(safeUrl(x.link))}" target="_blank" rel="noopener">${esc(x.source)}</a>${others.length?`<span>+ ${esc(others.slice(0,3).join(', '))}</span>`:''}${x.published?`<span>erschienen ${esc(new Date(x.published).toLocaleString('de-DE',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}))}</span>`:''}</div>
 <a class="ttl" href="${esc(safeUrl(x.link))}" target="_blank" rel="noopener">${esc(x.title)}</a>
-${x.summary?`<p class="sum">${esc(x.summary)}</p>`:x.desc?`<p class="desc">${esc(x.desc)}</p>`:''}
-<div class="tags"><span class="tag">${esc(x.comp)}</span><span class="tag">${esc(x.type)}</span>${x.german.filter(g=>g!=='Deutschland-Bezug').slice(0,4).map(g=>`<span class="tag de">${esc(g)}</span>`).join('')}${x.german.includes('Deutschland-Bezug')?'<span class="tag de">Deutschland-Bezug</span>':''}</div>
+${x.summary?`<p class="sum">${esc(x.summary)}</p>`:''}
+<div class="tags"><span class="tag">${esc(x.comp)}</span><span class="tag">${esc(x.type)}</span>${x.german.slice(0,4).map(g=>`<span class="tag de">${esc(g)}</span>`).join('')}</div>
 ${x.covered?`<div class="cov">Möglicherweise schon bei uns: <a href="${esc(safeUrl(x.covered.url))}" target="_blank" rel="noopener">${esc(x.covered.title)}</a></div>`:''}
-<div class="acts"><button data-copy="${esc(x.id)}">${esc(x.skill.split(' ')[0])} kopieren</button>${fbBtns(x)}</div>
+<div class="fbrow"><span>Relevanz:</span><span class="grades" role="group" aria-label="Note von 1 sehr relevant bis 6 nicht relevant">${[1,2,3,4,5,6].map(n=>`<button data-grade="${n}" data-id="${esc(x.id)}" aria-pressed="${f.grade===n}" title="${n===1?'sehr relevant':n===6?'überhaupt nicht relevant':'Note '+n}">${n}</button>`).join('')}</span><button data-cmt="${esc(x.id)}">${f.comment?'Kommentar ändern':'Kommentar'}</button>${f.comment?`<span class="mycmt">„${esc(f.comment)}“</span>`:''}
+<form class="cmt" id="c-${esc(x.id)}" data-cform="${esc(x.id)}" hidden><input type="text" maxlength="400" placeholder="z. B. wenig relevant, bei den Nets zählt vor allem Moritz Wagner" value="${esc(f.comment||'')}" aria-label="Kommentar"><button>Senden</button></form></div>
 <details class="why"><summary>Warum dieser Score</summary><div class="parts">${parts}</div>
-<ol class="srcs">${x.sources.map(s=>`<li><a href="${esc(safeUrl(s.link))}" target="_blank" rel="noopener">${esc(s.title)}</a> · ${esc(s.name)} · ${esc(ago(s.time))}</li>`).join('')}</ol></details>
+<ol class="srcs">${x.sources.map(s=>`<li><a href="${esc(safeUrl(s.link))}" target="_blank" rel="noopener">${esc(s.title)}</a> · ${esc(s.name)} · ${esc(ago(new Date(s.time)))}</li>`).join('')}</ol></details>
 </div></article>`}).join(''):'<p class="empty">Keine Meldungen für diese Filter.</p>';
 }
 
-$('list').addEventListener('click',e=>{
-  const c=e.target.closest('[data-copy]'),d=e.target.closest('[data-done]');
-  if(c){const x=D.items.find(i=>i.id===c.dataset.copy);const txt=`${x.skill.split(' ')[0]} ${x.title}\nQuelle: ${x.source} – ${x.link}${x.sources.length>1?'\nWeitere: '+x.sources.slice(1,4).map(s=>s.name+' – '+s.link).join('\n'):''}`;
-    navigator.clipboard.writeText(txt).then(()=>toast('Auftrag für Claude kopiert')).catch(()=>toast('Kopieren nicht möglich'))}
+// ---------- Ergebnisse ----------
+const when=g=>new Date(g.start).toLocaleString('de-DE',{weekday:'short',hour:'2-digit',minute:'2-digit'})+' Uhr';
+function renderRes(){
+  if(!D)return;
+  const R=D.results||[];
+  const fc=$('rComp').value,q=$('rQ').value.trim().toLowerCase(),de=$('rDe').checked,lv=$('rLive').checked;
+  const match=(txt)=>!q||txt.toLowerCase().includes(q);
+  if(rview==='games'){
+    const L=R.filter(g=>(!fc||g.comp===fc)&&(!de||g.parts.D>0||g.germans.length)&&(!lv||g.state==='live')&&match(g.home.name+' '+g.away.name+' '+g.reasons.join(' ')+' '+g.germans.map(x=>x.name).join(' ')));
+    $('rlist').innerHTML=L.length?L.map(g=>{
+      const hw=g.home.score>g.away.score,fin=g.state==='final';
+      const nm=(s,w)=>`<span class="${fin&&!w?'l':''}">${esc(s.short||s.name)}</span>`;
+      const gn=new Set(g.germans.map(l=>l.name.toLowerCase()));
+      const tops=(g.top||[]).filter(p=>!gn.has(p.name.toLowerCase()));
+      const ger=g.germans.filter(l=>!l.dnp);
+      return `<article class="item ${tierOf(g.score)}">
+<div class="sc">${g.score}<small>${esc(g.comp)}</small></div>
+<div>
+<div class="game">${g.state==='live'?'<span class="live">LIVE</span>':''}${nm(g.home,hw)}<span class="r">${g.home.score}:${g.away.score}${g.ot?' n.V.':''}</span>${nm(g.away,!hw)}</div>
+<div class="meta">${esc(when(g))}${g.note?' · '+esc(g.note):''}${g.covered?' · <span class="ok">Bericht bei uns online</span>':''}</div>
+${ger.length?`<ul class="glines">${ger.slice(0,3).map(l=>`<li><span class="de">${esc(l.name)}</span>: ${esc(l.text)}${l.tags&&l.tags.length?' · '+esc(l.tags.join(', ')):''}</li>`).join('')}${ger.length>3?`<li class="meta">+ ${ger.length-3} weitere Deutsche im Einsatz</li>`:''}</ul>`:''}
+${tops.length?`<p class="tops">Topscorer: ${tops.slice(0,4).map(p=>`<b>${esc(p.name)}</b> ${p.pts}`).join(' · ')}</p>`:''}
+</div></article>`}).join(''):'<p class="empty">Keine Spiele für diese Filter.</p>';
+  } else {
+    const G=(D.germanLines||[]).filter(l=>!l.dnp&&(!fc||l.comp===fc)&&(!lv||l.won===null)&&match(l.name+' '+l.team+' '+l.opp));
+    $('glist').innerHTML=G.length?G.map(l=>{
+      const s=l.st||{},t=new Date(l.start).getTime()+2*3600000;
+      const stat=(v,lab,hi)=>`<div class="stat${hi?' hi':''}"><b>${v}</b><span>${lab}</span></div>`;
+      const pct=(m,a)=>a?` (${Math.round(m/a*100)} %)`:'';
+      return `<div class="pl">
+<h3>${esc(l.name)}</h3><div class="when">${l.won===null?'<span class="live">LIVE</span>':esc(ago(t))}</div>
+<div class="ctx">${esc(l.team)} · ${esc(l.comp)} · ${l.won===null?'läuft':l.won?'<span class="w">Sieg</span>':'<span class="lo">Niederlage</span>'} gegen ${esc(l.opp)}, ${esc(l.result)}</div>
+<div class="statrow">${stat(s.pts??l.pts,'PUNKTE',(s.pts??l.pts)>=20)}${s.reb!==undefined?stat(s.reb,'REBOUNDS',s.reb>=10):''}${s.ast!==undefined?stat(s.ast,'ASSISTS',s.ast>=10):''}${s.stl>=2?stat(s.stl,'STEALS'):''}${s.blk>=2?stat(s.blk,'BLOCKS'):''}<div class="stat gs"><b>${l.gs}</b><span>GAME SCORE</span></div></div>
+<div class="shoot">${s.min!==undefined?`<span>${esc(s.min)} Min.</span>`:''}${s.fga?`<span>Feld ${s.fgm}/${s.fga}${pct(s.fgm,s.fga)}</span>`:''}${s.tpa?`<span>Dreier ${s.tpm}/${s.tpa}</span>`:''}${s.fta?`<span>Freiwürfe ${s.ftm}/${s.fta}</span>`:''}${l.tags&&l.tags.length?`<span>${esc(l.tags.join(', '))}</span>`:''}${l.link?`<a href="${esc(safeUrl(l.link))}" target="_blank" rel="noopener">Boxscore ↗</a>`:''}</div>
+</div>`}).join(''):'<p class="empty">Gerade keine Einsätze mit Boxscore.</p>';
+  }
+  const bad=Object.entries(D.resultSources||{}).filter(([k,v])=>typeof v==='string'&&k!=='bbw');
+  $('rwarn').hidden=!bad.length;$('rwarn').textContent=bad.length?'Gerade nicht erreichbar: '+bad.map(([k])=>k).join(', '):'';
+}
+document.querySelector('.sub').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;rview=b.dataset.v;document.querySelectorAll('.sub button').forEach(x=>x.setAttribute('aria-selected',x===b));$('rlist').hidden=rview!=='games';$('glist').hidden=rview!=='ger';$('rDe').parentElement.hidden=rview!=='games';renderRes()});
+$('tiers').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;tierSel=tierSel===b.dataset.t?'':b.dataset.t;document.querySelectorAll('#tiers .chip').forEach(x=>x.setAttribute('aria-pressed',x.dataset.t===tierSel));renderNews()});
+['fComp','fQ','fDe','fNew','fGraded'].forEach(id=>$(id).addEventListener('input',renderNews));
+['rComp','rQ','rDe','rLive'].forEach(id=>$(id).addEventListener('input',renderRes));
 
-});
-$('tiers').addEventListener('click',e=>{const b=e.target.closest('.tier');if(!b)return;tierSel=tierSel===b.dataset.t?'':b.dataset.t;document.querySelectorAll('#tiers .tier').forEach(x=>x.setAttribute('aria-pressed',x.dataset.t===tierSel));render()});
-['fComp','fType','fQ','fDe','fNew','fDone'].forEach(id=>$(id).addEventListener('input',render));
-
-async function load(){
+function fill(id,vals){const s=$(id),cur=s.value;s.innerHTML=s.options[0].outerHTML+vals.map(v=>`<option value="${esc(v)}">${esc(v)}</option>`).join('');s.value=cur}
+function renderLearned(){
+  const L=D.learning||{};const W=L.weights||{};
+  for(const k of ['G','K','T','S','Q','C'])if(W[k]!==undefined)$('w-'+k).textContent=fmtW(W[k]);
+  $('learned').innerHTML=`<p><b>Stand:</b> ${L.graded||0} benotete Themen.${(L.graded||0)<8?' Die Gewichte passen sich ab 8 Noten an.':''}</p>`+((L.rules||[]).length?`<p><b>Aktive Regeln aus Kommentaren:</b></p><ul>${L.rules.map(r=>`<li>${r.points>0?'+':''}${r.points} Punkte: ${esc(r.reason)}</li>`).join('')}</ul>`:'');
+}
+async function load(manual){
+  const btn=$('reload');btn.classList.add('spin');
   try{
     const r=await fetch('feed.json?t='+Date.now(),{cache:'no-store'});
-    D=await r.json();
-    const age=(Date.now()-new Date(D.generated))/60000;
-    $('status').innerHTML=`<span><i class="dot${age>90?' old':''}"></i>Stand <b>${esc(new Date(D.generated).toLocaleString('de-DE',{weekday:'short',hour:'2-digit',minute:'2-digit',day:'2-digit',month:'2-digit'}))} Uhr</b> (${esc(ago(D.generated))})</span><span><b>${D.articlesScanned}</b> Artikel aus <b>${D.sourcesOk.length}</b> Quellen geprüft</span><span><b>${D.items.length}</b> Themen bewertet</span><span>Abgleich mit <b>${D.bbwChecked}</b> BBW-Schlagzeilen</span>${D.sourcesFailed.length?`<span>${D.sourcesFailed.length} Quellen nicht erreichbar</span>`:''}`;
+    const prev=D&&D.generated;D=await r.json();D.results=D.results||[];
+    const gen=new Date(D.generated),age=(Date.now()-gen)/60000;
+    $('status').innerHTML=`<span><i class="dot${age>60?' old':''}"></i>Daten von <b>${esc(gen.toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'}))} Uhr</b> (${esc(ago(gen))})</span><span><b>${D.articlesScanned}</b> Artikel aus <b>${D.sourcesOk.length}</b> Quellen</span><span>Neue Daten etwa alle 20 Minuten, die Seite lädt sie alle 5 Minuten selbst</span>`;
+    $('n-news').textContent=D.items.length+' Themen';
+    $('n-res').textContent=D.results.length+' Spiele'+(D.results.some(g=>g.state==='live')?' · live':'');
     fill('fComp',[...new Set(D.items.map(x=>x.comp))].sort());
-    fill('fType',[...new Set(D.items.map(x=>x.type))].sort());
-    D.results=D.results||[];
     fill('rComp',[...new Set(D.results.map(x=>x.comp))].sort());
-    $('c-news').textContent=D.items.filter(x=>x.tier!=='rest').length;
-    $('c-res').textContent=D.results.length+(D.results.some(g=>g.state==='live')?' · live':'');
-    render();renderRes();
-  }catch(e){$('status').textContent='Die Meldungen konnten nicht geladen werden. Bitte später neu laden.'}
+    renderNews();renderRes();renderLearned();
+    if(manual)toast(prev===D.generated?'Schon aktuell, der nächste Datenlauf kommt in Kürze':'Neue Daten geladen');
+  }catch(e){$('status').textContent='Die Daten konnten nicht geladen werden. Bitte später erneut versuchen.'}
+  btn.classList.remove('spin');
 }
-setView(view);
+$('reload').addEventListener('click',()=>load(true));
 load();
-setInterval(load,5*60*1000);
+setInterval(()=>load(),5*60*1000);
 }
 </script>
 </body>

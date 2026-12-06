@@ -272,8 +272,9 @@ def main():
         newest = min(x["age"] for x in c["items"])
         F = freshness(newest)
         feats = ["comp:" + s["comp"], "type:" + s["type"], "src:" + lead["source"]] + ["ger:" + g for g in s["ger"]] + ["star:" + x for x in s["stars"]]
-        L, why = LEARN.adjust(feats)
-        raw_score = max(0, s["G"] + s["K"] + s["T"] + s["S"] + s["Q"] + C + L)
+        L, why = LEARN.adjust(feats, lead["title"])
+        W = LEARN.weights  # aus den Redaktionsnoten gelernte Gewichte der Bausteine (Start: alle 1)
+        raw_score = max(0, W["G"] * s["G"] + W["K"] * s["K"] + W["T"] * s["T"] + W["S"] * s["S"] + W["Q"] * s["Q"] + W["C"] * C + L)
         covered = None
         for b in bbw:
             if abs((b["time"] - lead["time"]).total_seconds()) > 40 * 3600: continue
@@ -314,7 +315,7 @@ def main():
     for x in out:
         x.pop("articleDesc", None)
     res = {"generated": NOW.isoformat(), "runtimeSec": round(time.time() - t0, 1), "articlesScanned": len(items),
-           "sourcesOk": ok, "sourcesFailed": failed, "bbwChecked": len(bbw), "feedbackTopic": CFG["feedback"]["topic"], "dateCheck": vstat, "summaryStatus": sstat, "items": out[:160]}
+           "sourcesOk": ok, "sourcesFailed": failed, "bbwChecked": len(bbw), "feedbackTopic": CFG["feedback"]["topic"], "learning": {"graded": LEARN.n, "weights": LEARN.weights, "rules": [{k: r[k] for k in ("if", "unless", "points", "reason")} for r in LEARN.rules]}, "dateCheck": vstat, "summaryStatus": sstat, "items": out[:160]}
     try:
         import results
         res.update(results.run(CFG))

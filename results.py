@@ -266,7 +266,8 @@ def assess(g, cfg, G, now):
         bonus += 8 if dd >= 3 else 3 if dd == 2 else 0
         val = (max(0, min(gs, 35)) * 0.9 + bonus) * (0.6 + 0.4 * prom)
         tags = (["Triple-Double"] if dd >= 3 else ["Double-Double"] if dd == 2 else [])
-        ger_lines.append({"name": disp, "team": p["team"], "dnp": False, "gs": gs, "pts": s["pts"], "text": line_text(s), "tags": tags, "val": round(val, 1)})
+        ger_lines.append({"name": disp, "team": p["team"], "dnp": False, "gs": gs, "pts": s["pts"], "text": line_text(s), "tags": tags, "val": round(val, 1),
+                          "st": {k: s.get(k, 0) for k in ("min", "pts", "reb", "ast", "stl", "blk", "to", "fgm", "fga", "tpm", "tpa", "ftm", "fta")}})
         if val > P:
             P, best = val, disp
     extra = sum(1 for l in ger_lines if not l["dnp"] and l["gs"] >= 10) - 1
@@ -428,6 +429,8 @@ def run(cfg):
             continue
         if start < since:
             continue
+        if g["comp"] in ("ProA", "ProB"):
+            continue  # ProA/ProB sind für die Ergebnisliste nicht relevant
         a = assess(g, rc, G, now)
         # G League, College und Auslandsligen: nur relevant, wenn ein Deutscher gespielt hat – und nur seine Leistung zählt
         if g["comp"] in ONLY_GERMANS:

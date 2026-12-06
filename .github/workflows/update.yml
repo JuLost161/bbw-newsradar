@@ -42,9 +42,21 @@ jobs:
       - name: Redaktions-Feedback abholen
         run: python feedback.py pull
 
+      - name: Claude Code für das Abo bereitstellen
+        env:
+          TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: if [ -n "$TOKEN" ]; then npm install -g @anthropic-ai/claude-code --silent; fi
+
+      - name: Regeln aus Kommentaren ableiten
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: python rules.py
+
       - name: Meldungen abrufen und bewerten
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
         run: python newsradar.py site/feed.json
 
       - name: Feedback dauerhaft speichern

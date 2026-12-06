@@ -1,24 +1,29 @@
 """Redaktions-Feedback sammeln und daraus lernen.
 
-Die Website schickt jeden Klick („Umgesetzt“, „Relevant, keine Kapazität“, „Nicht relevant“)
-als kurze Nachricht an einen ntfy.sh-Kanal. Dieser Kanal hält Nachrichten 12 Stunden vor.
-`python feedback.py pull` holt neue Nachrichten ab und speichert sie dauerhaft in
+Die Website schickt jede Bewertung (Schulnote 1 = sehr relevant … 6 = überhaupt nicht relevant,
+optional mit Kommentar) als kurze Nachricht an einen ntfy.sh-Kanal, der Nachrichten 12 Stunden
+vorhält. `python feedback.py pull` holt neue Nachrichten ab und speichert sie dauerhaft in
 data/feedback.json (der GitHub-Lauf committet die Datei).
 
-Lernen: Für jedes Merkmal (Wettbewerb, Nachrichtentyp, deutscher Spieler/Klub, Quelle, Team …)
-wird gezählt, wie oft Themen damit als relevant (umgesetzt oder „keine Kapazität“) bzw. als
-nicht relevant markiert wurden. Daraus entsteht ein Lernwert von -15 bis +15 Punkten.
-„Keine Kapazität“ zählt als relevant: Das Thema war gut, es fehlte nur die Zeit.
+Gelernt wird auf drei Wegen, alle ohne KI-Schlüssel:
+1. Merkmale: Für jedes Merkmal (Wettbewerb, Nachrichtentyp, deutscher Spieler/Klub, Quelle, Star)
+   wird gezählt, wie gut Themen damit benotet wurden -> Lernwert -15 … +15 Punkte je Thema.
+2. Gewichte: Aus allen Noten wird per Ausgleichsrechnung bestimmt, wie stark die Bausteine
+   (Deutscher Bezug, Wettbewerb, Typ, Star, Quelle, Bestätigung) zählen sollen (Faktor 0,5 … 1,6).
+   Ohne Daten bleibt alles bei 1; die Standardgewichte wirken wie 20 Bewertungen Vorwissen.
+3. Regeln: data/rules.json enthält Regeln aus den Kommentaren („Nets nur mit Moritz Wagner“).
+   Mit ANTHROPIC_API_KEY leitet rules.py sie automatisch ab, sonst per Hand bzw. auf Zuruf.
 """
-import json, os, sys, time, urllib.request
+import json, os, sys, urllib.request
 from collections import defaultdict
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PATH = os.path.join(HERE, "data", "feedback.json")
+RULES = os.path.join(HERE, "data", "rules.json")
 CFG = json.load(open(os.path.join(HERE, "config.json"), encoding="utf-8"))
 TOPIC = CFG["feedback"]["topic"]
-WEIGHT = {"done": 1.0, "later": 0.8, "no": -1.0}  # Vorzeichen: relevant (+) / nicht relevant (-)
-LABELS = {"done": "Umgesetzt", "later": "Relevant, keine Kapazität", "no": "Nicht relevant"}
+OLD = {"done": 2, "later": 2, "no": 5}  # alte Knöpfe -> Note
+COMPONENTS = ["G", "K", "T", "S", "Q", "C"]
 
 
 def load():
@@ -41,11 +46,15 @@ def pull():
             if m.get("event") != "message" or m["id"] in known:
                 continue
             e = json.loads(m["message"])
-            if e.get("label") not in (*WEIGHT, "clear") or not e.get("id"):
+            grade = e.get("grade")
+            grade = int(grade) if grade not in (None, "") and str(grade).isdigit() and 0 <= int(grade) <= 6 else None  # 0 = zurückgenommen
+            if not e.get("id") or (grade is None and not e.get("comment") and e.get("label") not in (*OLD, "clear")):
                 continue
+            parts = {k: float(v) for k, v in (e.get("parts") or {}).items() if k in COMPONENTS and isinstance(v, (int, float))}
             db["events"].append({"mid": m["id"], "t": m["time"], "id": str(e["id"])[:40], "kind": e.get("kind", "news"),
-                                 "label": e["label"], "feat": [str(f)[:80] for f in e.get("feat", [])][:20],
-                                 "title": str(e.get("title", ""))[:200], "score": e.get("score"), "who": str(e.get("who", ""))[:30]})
+                                 "grade": grade, "label": e.get("label"), "comment": str(e.get("comment") or "")[:500],
+                                 "feat": [str(f)[:80] for f in e.get("feat", [])][:20], "parts": parts,
+                                 "title": str(e.get("title", ""))[:200], "score": e.get("score")})
             db["since"] = max(int(db.get("since") or 0), int(m["time"]))
             new += 1
         except Exception:
@@ -57,45 +66,107 @@ def pull():
 
 
 def latest(db=None):
-    """Letzte Markierung je Thema (clear = zurückgenommen)."""
+    """Aktueller Stand je Thema: letzte Note und letzter Kommentar (zurückgenommen -> entfernt)."""
     db = db or load()
-    last = {}
+    state = {}
     for e in sorted(db["events"], key=lambda e: e["t"]):
-        last[e["id"]] = e
-    return {k: v for k, v in last.items() if v["label"] != "clear"}
+        s = state.setdefault(e["id"], {"id": e["id"], "kind": e.get("kind", "news"), "grade": None, "comment": "",
+                                       "feat": [], "parts": {}, "title": "", "t": 0, "ct": 0})
+        if e.get("label") == "clear" or e.get("grade") == 0:
+            s["grade"] = None
+        elif e.get("grade"):
+            s["grade"] = e["grade"]
+        elif e.get("label") in OLD:
+            s["grade"] = OLD[e["label"]]
+        if e.get("comment"):
+            s["comment"], s["ct"] = e["comment"], e["t"]
+        for k in ("feat", "parts", "title"):
+            if e.get(k):
+                s[k] = e[k]
+        s["t"] = e["t"]
+    return {k: v for k, v in state.items() if v["grade"] or v["comment"]}
+
+
+def relevance(grade):
+    """Note 1 -> +1 (sehr relevant), 3,5 -> 0, 6 -> -1."""
+    return (3.5 - grade) / 2.5
+
+
+def _solve(A, b):
+    n = len(b)
+    M = [row[:] + [b[i]] for i, row in enumerate(A)]
+    for c in range(n):
+        p = max(range(c, n), key=lambda r: abs(M[r][c]))
+        M[c], M[p] = M[p], M[c]
+        if abs(M[c][c]) < 1e-9:
+            return None
+        for r in range(n):
+            if r != c:
+                f = M[r][c] / M[c][c]
+                M[r] = [x - f * y for x, y in zip(M[r], M[c])]
+    return [M[i][n] / M[i][i] for i in range(n)]
 
 
 class Learner:
     def __init__(self, kind):
         self.state = {k: v for k, v in latest().items() if v.get("kind", "news") == kind}
-        pos = neg = 0.0
+        graded = [e for e in self.state.values() if e["grade"]]
+        self.n = len(graded)
         self.f = defaultdict(lambda: [0.0, 0.0])
-        for e in self.state.values():
-            w = WEIGHT[e["label"]]
+        pos = neg = 0.0
+        for e in graded:
+            w = relevance(e["grade"])
             for ft in set(e["feat"]):
                 self.f[ft][0 if w > 0 else 1] += abs(w)
             pos += max(w, 0); neg += max(-w, 0)
-        self.n = pos + neg
-        self.r0 = (pos + 1) / (self.n + 2)
+        self.r0 = (pos + 1) / (pos + neg + 2)
+        self.weights = self._fit([e for e in graded if e.get("parts")])
+        try:
+            self.rules = [r for r in json.load(open(RULES, encoding="utf-8")) if r.get("kind", "news") == kind]
+        except Exception:
+            self.rules = []
 
-    def adjust(self, feats):
-        """Lernwert in Punkten (-15..+15) und die stärksten Gründe."""
-        if self.n < 3:
-            return 0, []
-        m, out = 4.0, []
-        for ft in set(feats):
-            p, n = self.f.get(ft, (0, 0))
-            if p + n < 1:
-                continue
-            rate = (p + m * self.r0) / (p + n + m)
-            out.append((ft, 30 * (rate - self.r0)))
+    def _fit(self, rows, prior=20.0):
+        """Gewichte der Bausteine aus den Noten (Ridge-Regression mit Vorwissen w = 1)."""
+        w = {k: 1.0 for k in COMPONENTS}
+        if len(rows) < 8:
+            return w
+        X = [[r["parts"].get(k, 0.0) for k in COMPONENTS] for r in rows]
+        T = [20 + 70 * (6 - r["grade"]) / 5 for r in rows]  # Note 1 -> 90 Punkte Rohwert, Note 6 -> 20
+        n = len(COMPONENTS)
+        lam = [prior * max(1e-6, sum(x[k] ** 2 for x in X) / len(X)) for k in range(n)]
+        A = [[sum(x[i] * x[j] for x in X) + (lam[i] if i == j else 0) for j in range(n)] for i in range(n)]
+        b = [sum(x[i] * t for x, t in zip(X, T)) + lam[i] for i in range(n)]
+        sol = _solve(A, b)
+        if sol:
+            w = {k: round(min(1.6, max(0.5, v)), 2) for k, v in zip(COMPONENTS, sol)}
+        return w
+
+    def adjust(self, feats, title=""):
+        """Lernwert in Punkten (Merkmale ±15, Regeln zusätzlich) und die stärksten Gründe."""
+        out = []
+        if self.n >= 3:
+            m = 4.0
+            for ft in set(feats):
+                p, n = self.f.get(ft, (0, 0))
+                if p + n < 0.5:
+                    continue
+                rate = (p + m * self.r0) / (p + n + m)
+                out.append((ft, 30 * (rate - self.r0)))
         total = max(-15, min(15, sum(d for _, d in out)))
+        fs, tl = set(feats), title.lower()
+        has = lambda c: (c[6:].lower() in tl) if c.startswith("title:") else c in fs
+        for r in self.rules:
+            if all(has(c) for c in r.get("if", [])) and not any(has(c) for c in r.get("unless", [])):
+                pts = max(-20, min(20, float(r.get("points", 0))))
+                total += pts
+                out.append(("Regel: " + r.get("reason", "")[:60], pts))
         out.sort(key=lambda x: -abs(x[1]))
         return round(total, 1), [(ft, round(d, 1)) for ft, d in out[:3] if abs(d) >= 0.5]
 
     def mark(self, item_id):
         e = self.state.get(item_id)
-        return {"label": e["label"], "t": e["t"]} if e else None
+        return {"grade": e["grade"], "comment": e["comment"], "t": e["t"]} if e else None
 
 
 if __name__ == "__main__":

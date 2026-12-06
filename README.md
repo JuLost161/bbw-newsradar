@@ -45,8 +45,15 @@ Neuer deutscher Spieler: unter `results.german_players` eintragen. Auslandsklub 
 
 ## Feedback und Lernen
 
-Die Knöpfe „Umgesetzt“, „Relevant, keine Kapazität“ und „Nicht relevant“ schicken eine Nachricht an den ntfy.sh-Kanal aus `config.json` (`feedback.topic`). Jeder Lauf holt neue Rückmeldungen ab (`feedback.py pull`) und speichert sie in `data/feedback.json`. Daraus lernt der Score (±15 Punkte), siehe `feedback.py`.
+Jede News lässt sich mit einer Note von 1 (sehr relevant) bis 6 (überhaupt nicht relevant) bewerten, optional mit Kommentar. Die Bewertung geht an den ntfy.sh-Kanal aus `config.json` (`feedback.topic`). Jeder Lauf holt neue Bewertungen ab (`feedback.py pull`) und speichert sie in `data/feedback.json`.
+
+Gelernt wird ohne KI-Schlüssel auf zwei Wegen: Merkmale gut oder schlecht benoteter Themen (±15 Punkte) und die Gewichte der Score-Bausteine per Ausgleichsrechnung (0,5–1,6, ab 8 Noten). Kommentare werden zu Regeln in `data/rules.json` (`rules.py`): automatisch mit Claude-Zugang, sonst bleiben sie in `data/rules_pending.json` liegen und können im Chat mit Claude übersetzt werden.
 
 ## KI-Zusammenfassungen
 
-`summarize.py` schreibt mit Claude kurze deutsche Zusammenfassungen. Dafür braucht das Repo ein Secret `ANTHROPIC_API_KEY` (Settings → Secrets and variables → Actions). Ohne Schlüssel läuft alles andere weiter.
+`summarize.py` schreibt mit Claude kurze deutsche Zusammenfassungen, `rules.py` übersetzt Kommentare in Regeln. Beides braucht einen Claude-Zugang als Repo-Secret (Settings → Secrets and variables → Actions):
+
+- **Über das Claude-Abo (empfohlen):** im eigenen Terminal `claude setup-token` ausführen und den Token als Secret `CLAUDE_CODE_OAUTH_TOKEN` speichern. Die Nutzung zählt auf das Abo-Kontingent.
+- **Über die Claude API:** Secret `ANTHROPIC_API_KEY`, Abrechnung nach Verbrauch.
+
+Ohne Zugang läuft alles andere weiter.
