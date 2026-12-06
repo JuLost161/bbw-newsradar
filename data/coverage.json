@@ -188,5 +188,25 @@
 "Q": 8,
 "C": 10
 }
+},
+{
+"id": "6bb013fa2c",
+"t": "2026-12-06T20:53:34.637016+00:00",
+"title": "Jayson Tatum takes 'big step' with efficient night in Celtics' NBA Cup win",
+"bbw": "NBA - Jayson Tatum und Payton Pritchard drehen das Spiel: Boston Celtics werfen Detroit Pistons aus dem NBA Cup",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:ESPN",
+"star:Jayson Tatum"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 8,
+"S": 8,
+"Q": 9,
+"C": 6
+}
 }
 ]
