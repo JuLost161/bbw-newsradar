@@ -1,5 +1,5 @@
 {
-"since": 1796592806,
+"since": 1796593441,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -1483,6 +1483,174 @@
 },
 "title": "Stephen Curry Reveals Surprising Artists That Topped His 2026 'Spotify Wrapped'",
 "score": 72
+},
+{
+"mid": "LWK7lv6uRoFL",
+"t": 1796593395,
+"id": "251afc95d4",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "live-scores bitte komplett auslassen. wir sind ja nur auf der suche nach artikeln mit news-charakter",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ESPN"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 9.0,
+"C": 15.0
+},
+"title": "Suns vs. Rockets (Dec 6, 2026) Live Score",
+"score": 48
+},
+{
+"mid": "c8UhghT51skq",
+"t": 1796593396,
+"id": "251afc95d4",
+"kind": "news",
+"grade": 6,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ESPN"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 9.0,
+"C": 15.0
+},
+"title": "Suns vs. Rockets (Dec 6, 2026) Live Score",
+"score": 48
+},
+{
+"mid": "WU60Go1OaiYL",
+"t": 1796593402,
+"id": "17098e7e53",
+"kind": "news",
+"grade": 3,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:TalkBasket"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 5.0,
+"C": 0.0
+},
+"title": "LaMarcus Aldridge scored 20,000-plus NBA points using 3 moves",
+"score": 29
+},
+{
+"mid": "ZqzM3XXogo4n",
+"t": 1796593408,
+"id": "4c4cb15802",
+"kind": "news",
+"grade": 3,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:HoopsHype"
+],
+"parts": {
+"G": 8.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 8.0,
+"C": 6.0
+},
+"title": "The Raptors have upgraded Scottie Barnes (right elbow …",
+"score": 44
+},
+{
+"mid": "cxnK5oolykph",
+"t": 1796593424,
+"id": "da3d091a79",
+"kind": "news",
+"grade": 3,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:HoopsHype"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 8.0,
+"C": 10.0
+},
+"title": "Jalen Green cleared to make Pelicans debut on Monday",
+"score": 44
+},
+{
+"mid": "wGG1dRwkb2Tq",
+"t": 1796593441,
+"id": "560dba3327",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "irrelevant, da kein news-charakter",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NBA.com"
+],
+"parts": {
+"G": 14.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 8.0,
+"C": 0.0
+},
+"title": "Cavs vs Magic Through the Lens",
+"score": 41
+},
+{
+"mid": "18PMt5kijDTS",
+"t": 1796593441,
+"id": "560dba3327",
+"kind": "news",
+"grade": 6,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NBA.com"
+],
+"parts": {
+"G": 14.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 8.0,
+"C": 0.0
+},
+"title": "Cavs vs Magic Through the Lens",
+"score": 41
 }
 ]
 }
