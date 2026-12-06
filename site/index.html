@@ -301,7 +301,7 @@ td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 <label class="chk"><input type="checkbox" id="fGraded"> Benotete ausblenden</label>
 </div>
 </div>
-<details class="merk" id="merk" hidden open><summary>Merkliste <span id="merk-n"></span></summary><ul id="merk-list"></ul></details>
+<details class="merk" id="merk" hidden><summary>Merkliste <span id="merk-n"></span></summary><ul id="merk-list"></ul></details>
 <div id="list"><p class="empty">Meldungen werden geladen.</p></div>
 </section>
 
@@ -539,13 +539,14 @@ const realLink=x=>!/news\.google\./.test(x.link||'')?x.link:((x.sources||[]).fin
 // Relevanz-Zeile (Noten, Merken, Kommentar) ist immer eingeklappt; „Benoten ▾“ klappt sie auf. Benotete Themen
 // werden ganz eingeklappt, „Aufklappen“ zeigt sie wieder; nach dem Benoten klappt alles wieder zu.
 const openSet=new Set();
+$('merk').addEventListener('toggle',()=>$('tiers').querySelector('[data-t=merk]').setAttribute('aria-pressed',$('merk').open));
 function renderNews(){
   if(!D)return;
   const fc=$('fComp').value,q=$('fQ').value.trim().toLowerCase(),de=$('fDe').checked,nw=$('fNew').checked,hg=$('fGraded').checked;
-  const base=D.items.filter(x=>{const f=fbOf(x);return (!fc||x.comp===fc)&&(!de||x.german.length)&&(!nw||!x.covered)&&(!hg||!(f&&f.grade))&&(!q||(x.title+' '+(x.summary||'')+' '+x.german.join(' ')+' '+x.sources.map(s=>s.title).join(' ')).toLowerCase().includes(q))});
+  const base=D.items.filter(x=>{const f=fbOf(x);return !merk[x.id]&&(!fc||x.comp===fc)&&(!de||x.german.length)&&(!nw||!x.covered)&&(!hg||!(f&&f.grade))&&(!q||(x.title+' '+(x.summary||'')+' '+x.german.join(' ')+' '+x.sources.map(s=>s.title).join(' ')).toLowerCase().includes(q))});
   for(const t of ['top','wichtig','beobachten','rest'])$('n-'+t).textContent=base.filter(x=>x.tier===t).length;
   $('n-merk')&&renderMerk();
-  let L=tierSel==='merk'?base.filter(x=>merk[x.id]):tierSel?base.filter(x=>x.tier===tierSel):base;
+  let L=tierSel?base.filter(x=>x.tier===tierSel):base;
   if($('fSort').value)L=[...L].sort((a,b)=>new Date(b.published||b.time)-new Date(a.published||a.time));
   L=[...L.filter(x=>x.breaking),...L.filter(x=>!x.breaking)];  // Breaking News immer oben
   $('list').innerHTML=L.length?L.map(x=>{
@@ -681,7 +682,7 @@ document.querySelector('.sub').addEventListener('click',e=>{const b=e.target.clo
   });
 })();
 $('days').addEventListener('click',e=>{const b=e.target.closest('[data-day]');if(!b)return;daySel=b.dataset.day;dayAuto=false;renderDays();renderRes()});
-$('tiers').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;tierSel=tierSel===b.dataset.t?'':b.dataset.t;document.querySelectorAll('#tiers .chip').forEach(x=>x.setAttribute('aria-pressed',x.dataset.t===tierSel));renderNews()});
+$('tiers').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;if(b.dataset.t==='merk'){const m=$('merk');if(!m.hidden){m.open=!m.open;if(m.open)m.scrollIntoView({block:'nearest',behavior:'smooth'})}return}tierSel=tierSel===b.dataset.t?'':b.dataset.t;document.querySelectorAll('#tiers .chip').forEach(x=>x.setAttribute('aria-pressed',x.dataset.t===tierSel));renderNews()});
 ['fSort','fComp','fQ','fDe','fNew','fGraded'].forEach(id=>$(id).addEventListener('input',renderNews));
 ['rSort','rComp','rQ','rDe'].forEach(id=>$(id).addEventListener('input',renderRes));
 
