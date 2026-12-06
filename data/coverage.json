@@ -147,5 +147,27 @@
 "Q": 7,
 "C": 6
 }
+},
+{
+"id": "29bde9c11e",
+"t": "2026-12-06T20:36:55.967934+00:00",
+"title": "Skyliners Frankfurt ziehen Braunschweig früh den Stecker",
+"bbw": "LIVE! Frankfurt in Braunschweig deutlich vorne",
+"feat": [
+"comp:BBL",
+"type:Meldung",
+"src:Sportschau",
+"ger:BBL",
+"ger:Löwen Braunschweig",
+"ger:Skyliners"
+],
+"parts": {
+"G": 25,
+"K": 14,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 10
+}
 }
 ]

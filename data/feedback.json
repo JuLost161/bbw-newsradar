@@ -1,5 +1,5 @@
 {
-"since": 1796588244,
+"since": 1796589323,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -1058,6 +1058,84 @@
 },
 "title": "Stephen Curry Injury Update, Latest on Warriors Star's Return Timeline Amid Oblique Issue",
 "score": 46
+},
+{
+"mid": "TOG5ol7hMZT4",
+"t": 1796589297,
+"id": "606560db9a",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "wenig relevant, da kaum Basketball-bezug",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Bleacher Report",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 4.0,
+"S": 10.0,
+"Q": 7.0,
+"C": 15.0
+},
+"title": "Stephen Curry Reveals Surprising Artists That Topped His 2026 'Spotify Wrapped'",
+"score": 75
+},
+{
+"mid": "MpEIgQrDk3wO",
+"t": 1796589298,
+"id": "606560db9a",
+"kind": "news",
+"grade": 5,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Bleacher Report",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 4.0,
+"S": 10.0,
+"Q": 7.0,
+"C": 15.0
+},
+"title": "Stephen Curry Reveals Surprising Artists That Topped His 2026 'Spotify Wrapped'",
+"score": 75
+},
+{
+"mid": "259NElSlgyOe",
+"t": 1796589323,
+"id": "5a101f0e9f",
+"kind": "news",
+"grade": 2,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:BasketNews.com",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 16.0,
+"S": 10.0,
+"Q": 8.0,
+"C": 0.0
+},
+"title": "Stephen Curry names the positive side of his recent injury absence",
+"score": 63
 }
 ]
 }
