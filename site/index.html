@@ -128,6 +128,7 @@ label.chk input{width:16px;height:16px;accent-color:var(--or)}
 .ok{color:var(--good)}
 .merk{border:1px solid var(--rule);border-radius:8px;padding:6px 12px;margin:10px 0;background:var(--panel)}
 .merk summary{cursor:pointer;font-weight:700;font-size:14px}
+.merk button.who{min-height:20px;height:20px;padding:0 7px;font-size:11.5px;font-weight:400;margin-left:4px}
 .merk ul{list-style:none;margin:4px 0 2px;padding:0}
 .merk li{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:4px 10px;align-items:center;padding:6px 0;border-top:1px solid var(--rule)}
 .merk li a.mt{font-weight:600;font-size:14px;color:inherit}
@@ -378,16 +379,49 @@ function renderDays(){
     +`<button class="chip" data-day="" aria-pressed="${!daySel}">Alle 7 Tage</button>`;
 }
 try{fb=JSON.parse(localStorage.getItem('bbw-grade')||'{}')}catch(e){}
-// Merkliste: pro Person im eigenen Browser; Titel und Link werden mitgespeichert, damit Einträge auch nach dem Verschwinden aus dem Radar bleiben
-let merk={};try{merk=JSON.parse(localStorage.getItem('bbw-merk')||'{}')}catch(e){}
-function toggleMerk(id){
-  if(merk[id])delete merk[id];
-  else{const x=(D.items||[]).find(i=>i.id===id);if(!x)return;merk[id]={title:x.title,link:realLink(x),source:x.source,t:Date.now()}}
-  localStorage.setItem('bbw-merk',JSON.stringify(merk));renderNews();
+// Merkliste: pro Person, auf allen Geräten gleich. Jede Änderung geht als kleine Nachricht an ntfy ("<topic>-merk");
+// merk.py speichert den Stand bei jedem Lauf dauerhaft (merk.json). Die Seite verbindet beides, neueste Änderung gewinnt.
+const MT=()=>D&&D.feedbackTopic?D.feedbackTopic+'-merk':null;
+let who=localStorage.getItem('bbw-who')||'',merkAll={},merk={};
+try{merkAll=JSON.parse(localStorage.getItem('bbw-merk2')||'null')||{}}catch(e){}
+try{for(const[id,m]of Object.entries(JSON.parse(localStorage.getItem('bbw-merk')||'{}')))if(!merkAll[id])merkAll[id]={...m,on:true,pending:true}}catch(e){}  // alte, nur lokale Liste übernehmen
+function saveMerk(){
+  for(const id in merkAll)if(!merkAll[id].on&&Date.now()-merkAll[id].t>3*864e5)delete merkAll[id];
+  merk=Object.fromEntries(Object.entries(merkAll).filter(([,m])=>m.on));
+  localStorage.setItem('bbw-merk2',JSON.stringify(merkAll));localStorage.removeItem('bbw-merk');
 }
+saveMerk();
+const applyMerk=(id,e)=>{const c=merkAll[id];if(c&&c.t>=e.t)return false;merkAll[id]={on:!!e.on,t:+e.t,title:e.title||'',link:e.link||'',source:e.source||''};return true};
+function sendMerk(id){
+  const m=merkAll[id];if(!who||!MT()||!m)return;m.pending=false;
+  fetch('https://ntfy.sh/'+MT(),{method:'POST',body:JSON.stringify({p:who,id,on:m.on,t:m.t,title:m.title,link:m.link,source:m.source})}).catch(()=>{m.pending=true;saveMerk()});
+}
+function askWho(){
+  const n=prompt('Dein Name für die Merkliste. Gib auf allen Geräten denselben Namen ein, dann ist die Liste überall gleich:',who);
+  if(n===null||!n.trim())return false;who=n.trim().toLowerCase().slice(0,40);localStorage.setItem('bbw-who',who);return true;
+}
+function toggleMerk(id){
+  if(!who)askWho();
+  const c=merkAll[id],x=(D.items||[]).find(i=>i.id===id);
+  if(c&&c.on)merkAll[id]={...c,on:false,t:Date.now()};
+  else if(x)merkAll[id]={title:x.title,link:realLink(x),source:x.source,on:true,t:Date.now()};
+  else return;
+  if(who)sendMerk(id);else merkAll[id].pending=true;
+  saveMerk();renderNews();
+}
+async function syncMerk(){
+  if(!who||!MT())return;
+  let ch=false;
+  try{const S=await(await fetch('merk.json?t='+Date.now(),{cache:'no-store'})).json();for(const[id,e]of Object.entries((S.people||{})[who]||{}))ch=applyMerk(id,e)||ch}catch(e){}
+  try{const t=await(await fetch('https://ntfy.sh/'+MT()+'/json?poll=1&since=12h')).text();
+    for(const ln of t.split('\n')){if(!ln)continue;try{const m=JSON.parse(ln);if(m.event!=='message')continue;const e=JSON.parse(m.message);if(String(e.p).toLowerCase()===who)ch=applyMerk(String(e.id),e)||ch}catch(_){}}}catch(e){}
+  for(const id in merkAll)if(merkAll[id].pending)sendMerk(id);
+  saveMerk();if(ch)renderNews();
+}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)syncMerk()});
 function renderMerk(){
   const E=Object.entries(merk).sort((a,b)=>b[1].t-a[1].t);
-  $('n-merk').textContent=E.length;$('merk').hidden=!E.length;$('merk-n').textContent='('+E.length+')';
+  $('n-merk').textContent=E.length;$('merk').hidden=!E.length;$('merk-n').innerHTML='('+E.length+')'+(who?` · ${esc(who)} <button class="who" data-who>Name ändern</button>`:' · nur auf diesem Gerät <button class="who" data-who>Name festlegen</button>');
   $('merk-list').innerHTML=E.map(([id,m])=>`<li><div><a class="mt" href="${esc(safeUrl(m.link))}" target="_blank" rel="noopener">${esc(m.title)}</a><span class="mm">${esc(m.source)} · gemerkt ${esc(knownAt(new Date(m.t).toISOString()))}${(D.items||[]).some(i=>i.id===id)?'':' · nicht mehr im Radar'}</span></div><a class="write" href="${esc(claudeUrl(m))}" data-cmd="${esc('/news '+(m.link||''))}">News schreiben ↗</a><button class="rm" data-merk="${esc(id)}" aria-label="Von der Merkliste entfernen">×</button></li>`).join('');
 }
 
@@ -408,6 +442,7 @@ function sendFb(id,grade,comment){
 }
 document.addEventListener('click',e=>{
   const g=e.target.closest('[data-grade]');if(g){sendFb(g.dataset.id,+g.dataset.grade);return}
+  if(e.target.closest('[data-who]')){e.preventDefault();if(askWho()){for(const id in merkAll)merkAll[id].pending=true;syncMerk();renderNews()}return}
   const mk=e.target.closest('[data-merk]');if(mk){toggleMerk(mk.dataset.merk);return}
   const o=e.target.closest('[data-cmt]');if(o){const f=$('c-'+o.dataset.cmt);f.hidden=!f.hidden;if(!f.hidden)f.querySelector('input').focus();return}
 });
@@ -586,7 +621,7 @@ async function load(manual){
     $('n-res').textContent=D.results.length+' Spiele'+(D.results.some(g=>g.state==='live')?' · live':'');
     fill('fComp',[...new Set(D.items.map(x=>x.comp))].sort());
     fill('rComp',[...new Set(D.results.map(x=>x.comp))].sort());
-    renderNews();renderDays();renderRes();renderLearned();
+    renderNews();renderDays();renderRes();renderLearned();syncMerk();
     if(manual)toast(prev===D.generated?'Schon aktuell, der nächste Datenlauf kommt in Kürze':'Neue Daten geladen');
   }catch(e){$('status').textContent='Die Daten konnten nicht geladen werden. Bitte später erneut versuchen.'}
   btn.classList.remove('spin');

@@ -3,3 +3,4 @@ site/feed.json
 __pycache__/
 .DS_Store
 .cache/
+site/merk.json
