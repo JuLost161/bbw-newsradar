@@ -5,6 +5,7 @@ Sammelt alle 20 Minuten Basketball-News aus rund 55 Quellen, bewertet sie nach i
 ## So funktioniert es
 
 - `newsradar.py` holt die RSS-Feeds und Google-News-Abfragen, bündelt Meldungen zur selben Geschichte, berechnet den Score und schreibt `feed.json`.
+- `results.py` holt die Ergebnisse der letzten 48 Stunden (ESPN für NBA/NCAA/WNBA, Euroleague-Schnittstelle, Matchkalender von basketball-world.news für alle übrigen Ligen) und bewertet sie, inklusive Leistung deutscher Spieler.
 - `config.json` enthält Quellen und Gewichte (deutsche Spieler, Klubs, Stars, Wettbewerbe, Schwellen für die Stufen).
 - `site/index.html` ist die Website. Sie lädt `feed.json` und aktualisiert sich alle 5 Minuten selbst.
 - `.github/workflows/update.yml` lässt das Ganze alle 20 Minuten auf GitHub laufen und veröffentlicht das Ergebnis über GitHub Pages.
@@ -28,3 +29,9 @@ Dann http://localhost:8000 öffnen.
 
 Score = (Deutscher Bezug 0–40 + Wettbewerb 3–15 + Nachrichtentyp 3–20 + Starfaktor 0–10 + Quelle 2–10 + Bestätigung 0–15) × Frische × Abzug.
 Abzug: 0,6, wenn das Thema schon auf basketball-world.news oder kicker steht; 0,45 für Fantasy-, Wett-, TV- und Spielplan-Meldungen.
+
+## Ergebnis-Score
+
+Score = (Wettbewerb 3–20 + Deutscher Klub 0–25 + Leistung deutscher Spieler 0–40 + Spannung 0–13 + Starleistung 0–12 + Bedeutung 0–17) × 1,5 × Frische × Abdeckung.
+Die Spielerleistung beruht auf dem Game Score und wird nach Bekanntheit gewichtet (`results.german_players` in `config.json`, Wert 0–1). Hat basketball-world.news schon einen Spielbericht, gilt Abdeckung 0,7.
+Neuer deutscher Spieler: unter `results.german_players` eintragen. Auslandsklub mit deutschem Spieler: unter `results.clubs_with_germans`.

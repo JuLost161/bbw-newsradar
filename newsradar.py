@@ -290,9 +290,14 @@ def main():
     out.sort(key=lambda x: -x["score"])
     res = {"generated": NOW.isoformat(), "runtimeSec": round(time.time() - t0, 1), "articlesScanned": len(items),
            "sourcesOk": ok, "sourcesFailed": failed, "bbwChecked": len(bbw), "items": out[:160]}
+    try:
+        import results
+        res.update(results.run(CFG))
+    except Exception as e:  # Ergebnisse dürfen den News-Lauf nie blockieren
+        res.update({"results": [], "germanLines": [], "resultSources": {"fehler": str(e)[:120]}})
     path = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, "feed.json")
     json.dump(res, open(path, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
-    print("%d Artikel geprüft, %d Themen bewertet, %d Quellen ok, %d fehlgeschlagen, %.0fs -> %s" % (len(items), len(out), len(ok), len(failed), time.time() - t0, path))
+    print("%d Artikel geprüft, %d Themen bewertet, %d Spiele, %d Quellen ok, %d fehlgeschlagen, %.0fs -> %s" % (len(items), len(out), len(res["results"]), len(ok), len(failed), time.time() - t0, path))
 
 if __name__ == "__main__":
     main()

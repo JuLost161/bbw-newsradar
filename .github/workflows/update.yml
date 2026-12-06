@@ -30,6 +30,12 @@ jobs:
         with:
           python-version: "3.12"
 
+      - uses: actions/cache@v4
+        with:
+          path: .cache
+          key: box-${{ github.run_id }}
+          restore-keys: box-
+
       - name: Meldungen abrufen und bewerten
         run: python newsradar.py site/feed.json
 
@@ -38,7 +44,7 @@ jobs:
           python - <<'EOF'
           import json, sys
           d = json.load(open("site/feed.json"))
-          print(len(d["items"]), "Themen,", len(d["sourcesOk"]), "Quellen ok,", len(d["sourcesFailed"]), "fehlgeschlagen")
+          print(len(d["items"]), "Themen,", len(d["results"]), "Spiele,", d["resultSources"],  len(d["sourcesOk"]), "Quellen ok,", len(d["sourcesFailed"]), "fehlgeschlagen")
           sys.exit(0 if d["items"] else 1)
           EOF
 

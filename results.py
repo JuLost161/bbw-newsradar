@@ -1,0 +1,411 @@
+"""Ergebnisse für den BBW-Newsradar: holt Spiele der letzten ~36 Stunden, liest Boxscores
+und bewertet jedes Spiel nach Relevanz für basketball-world.news.
+
+Quellen: ESPN (NBA, NCAA, WNBA, mit Boxscore), EuroLeague-API (EuroLeague/EuroCup, mit Boxscore),
+Spielkalender von basketball-world.news (BBL, ProA, ProB, BCL, FEC, Auslandsligen; nur Ergebnis).
+"""
+import json, os, re, html, time, unicodedata, urllib.request
+import concurrent.futures as cf
+from datetime import datetime, timezone, timedelta
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+CACHE = os.path.join(HERE, ".cache", "box")
+UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 Chrome/124 Safari/537.36"}
+BERLIN = timezone(timedelta(hours=1))  # Winterzeit; für Datumsgrenzen genau genug
+
+
+def norm(s):
+    s = unicodedata.normalize("NFKD", s or "")
+    return "".join(c for c in s if not unicodedata.combining(c)).replace("ß", "ss").lower().strip()
+
+
+def get(url, as_json=True):
+    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=25) as r:
+        b = r.read().decode("utf-8", "ignore")
+    return json.loads(b) if as_json else b
+
+
+def cached(key, final, fetch):
+    """Boxscores beendeter Spiele ändern sich nicht mehr: einmal holen, danach aus dem Cache."""
+    path = os.path.join(CACHE, re.sub(r"[^\w.-]", "_", key) + ".json")
+    if os.path.exists(path):
+        try:
+            return json.load(open(path))
+        except Exception:
+            pass
+    data = fetch()
+    if final and data is not None:
+        os.makedirs(CACHE, exist_ok=True)
+        json.dump(data, open(path, "w"))
+    return data
+
+
+class Germans:
+    def __init__(self, cfg):
+        self.full = {norm(k): (k, v) for k, v in cfg["german_players"].items()}
+        self.sur = {norm(k): k for k in cfg.get("unique_surnames", [])}
+
+    def match(self, name):
+        n = norm(name)
+        if "," in n:  # EuroLeague-Format "THEIS, DANIEL"
+            last, first = [x.strip() for x in n.split(",", 1)]
+            n = first + " " + last
+        if n in self.full:
+            return self.full[n]
+        last = n.split()[-1] if n else ""
+        if last in self.sur:
+            disp = " ".join(w.capitalize() for w in n.split())
+            return disp, 0.6
+        return None
+
+
+def game_score(s):
+    """Hollinger Game Score aus einer Statistikzeile."""
+    return (s["pts"] + 0.4 * s["fgm"] - 0.7 * s["fga"] - 0.4 * (s["fta"] - s["ftm"]) + 0.7 * s["oreb"]
+            + 0.3 * s["dreb"] + s["stl"] + 0.7 * s["ast"] + 0.7 * s["blk"] - 0.4 * s["pf"] - s["to"])
+
+
+def line_text(s):
+    parts = ["%d Pkt" % s["pts"], "%d Reb" % s["reb"], "%d Ast" % s["ast"]]
+    if s["stl"] >= 3: parts.append("%d Stl" % s["stl"])
+    if s["blk"] >= 3: parts.append("%d Blk" % s["blk"])
+    parts.append("%d/%d FG" % (s["fgm"], s["fga"]))
+    if s["tpa"]: parts.append("%d/%d Dreier" % (s["tpm"], s["tpa"]))
+    return ", ".join(parts) + " in %s Min." % s["min"]
+
+
+# ---------- ESPN ----------
+def split2(v):
+    try:
+        a, b = v.split("-"); return int(a), int(b)
+    except Exception:
+        return 0, 0
+
+
+def espn_players(summary, team_by_id):
+    out = []
+    for team in summary.get("boxscore", {}).get("players", []):
+        tname = team["team"]["displayName"]
+        for st in team.get("statistics", []):
+            keys = st.get("names") or st.get("labels") or []
+            for a in st.get("athletes", []):
+                if a.get("didNotPlay") or not a.get("stats"):
+                    out.append({"name": a["athlete"]["displayName"], "team": tname, "dnp": True}); continue
+                v = dict(zip(keys, a["stats"]))
+                fgm, fga = split2(v.get("FG", "0-0")); tpm, tpa = split2(v.get("3PT", "0-0")); ftm, fta = split2(v.get("FT", "0-0"))
+                i = lambda k: int(re.sub(r"[^\d-]", "", str(v.get(k, 0))) or 0)
+                s = {"min": v.get("MIN", "0"), "pts": i("PTS"), "reb": i("REB"), "ast": i("AST"), "stl": i("STL"), "blk": i("BLK"),
+                     "to": i("TO"), "pf": i("PF"), "oreb": i("OREB"), "dreb": i("DREB"), "fgm": fgm, "fga": fga, "tpm": tpm, "tpa": tpa, "ftm": ftm, "fta": fta}
+                out.append({"name": a["athlete"]["displayName"], "team": tname, "dnp": False, "s": s})
+    return out
+
+
+def espn(sport, comp, dates, team_filter=None):
+    games = []
+    for d in dates:
+        url = "https://site.api.espn.com/apis/site/v2/sports/basketball/%s/scoreboard?dates=%s&limit=400%s" % (
+            sport, d, "&groups=50" if sport == "mens-college-basketball" else "")
+        try:
+            sb = get(url)
+        except Exception:
+            continue
+        for e in sb.get("events", []):
+            c = e["competitions"][0]
+            teams = {t["homeAway"]: t for t in c["competitors"]}
+            if team_filter and not any(t["team"]["displayName"] in team_filter for t in teams.values()):
+                continue
+            state = e["status"]["type"]["state"]
+            if state == "pre":
+                continue
+            side = lambda t: {"name": t["team"]["displayName"], "short": t["team"].get("shortDisplayName") or t["team"]["displayName"],
+                              "score": int(t.get("score") or 0), "record": (t.get("records") or [{}])[0].get("summary", "")}
+            link = next((l["href"] for l in e.get("links", []) if "summary" in l.get("rel", []) or "gamecast" in l.get("rel", [])), "")
+            games.append({"key": "espn-%s-%s" % (sport, e["id"]), "src": "espn", "sport": sport, "eid": e["id"], "comp": comp,
+                          "start": e["date"], "state": "live" if state == "in" else "final",
+                          "ot": e["status"].get("period", 4) > (4 if sport != "mens-college-basketball" else 2),
+                          "home": side(teams["home"]), "away": side(teams["away"]),
+                          "note": " · ".join(n.get("headline", "") for n in c.get("notes", []) if n.get("headline")),
+                          "link": link})
+    def box(g):
+        fetch = lambda: espn_players(get("https://site.api.espn.com/apis/site/v2/sports/basketball/%s/summary?event=%s" % (g["sport"], g["eid"])), None)
+        try:
+            g["players"] = cached(g["key"], g["state"] == "final", fetch)
+        except Exception:
+            g["players"] = []
+        return g
+    with cf.ThreadPoolExecutor(6) as ex:
+        return list(ex.map(box, games))
+
+
+# ---------- EuroLeague / EuroCup ----------
+def euroleague(code, comp, season_year, since, until):
+    season = "%s%d" % (code, season_year)
+    try:
+        data = get("https://api-live.euroleague.net/v2/competitions/%s/seasons/%s/games" % (code, season))["data"]
+    except Exception:
+        return []
+    games = []
+    for d in data:
+        try:
+            t = datetime.fromisoformat(d["utcDate"].replace("Z", "+00:00"))
+        except Exception:
+            continue
+        if t.tzinfo is None: t = t.replace(tzinfo=timezone.utc)
+        if not (since <= t <= until) or t > datetime.now(timezone.utc):
+            continue
+        side = lambda x: {"name": x["club"]["name"], "short": x["club"].get("abbreviatedName") or x["club"]["name"], "score": int(x.get("score") or 0), "record": ""}
+        games.append({"key": "el-%s-%s" % (season, d["gameCode"]), "src": "el", "code": d["gameCode"], "season": season, "comp": comp,
+                      "start": t.isoformat(), "state": "final" if d.get("played") else "live", "ot": False,
+                      "home": side(d["local"]), "away": side(d["road"]), "note": d.get("roundName") or "", "link": ""})
+    def box(g):
+        def fetch():
+            b = get("https://live.euroleague.net/api/Boxscore?gamecode=%s&seasoncode=%s" % (g["code"], g["season"]))
+            g["ot"] = len(b.get("ByQuarter", [{}])[0]) > 5 if b.get("ByQuarter") else False
+            out = []
+            for team in b.get("Stats", []):
+                for p in team.get("PlayersStats", []):
+                    if not p.get("Minutes") or p["Minutes"] in ("DNP", "0:00"):
+                        continue
+                    s = {"min": p["Minutes"].split(":")[0], "pts": p["Points"], "reb": p["TotalRebounds"], "ast": p["Assistances"], "stl": p["Steals"],
+                         "blk": p["BlocksFavour"], "to": p["Turnovers"], "pf": p["FoulsCommited"], "oreb": p["OffensiveRebounds"], "dreb": p["DefensiveRebounds"],
+                         "fgm": p["FieldGoalsMade2"] + p["FieldGoalsMade3"], "fga": p["FieldGoalsAttempted2"] + p["FieldGoalsAttempted3"],
+                         "tpm": p["FieldGoalsMade3"], "tpa": p["FieldGoalsAttempted3"], "ftm": p["FreeThrowsMade"], "fta": p["FreeThrowsAttempted"], "pir": p.get("Valuation")}
+                    out.append({"name": p["Player"], "team": team.get("Team", ""), "dnp": False, "s": s})
+            return {"players": out, "ot": g["ot"], "live": bool(b.get("Live"))}
+        try:
+            r = cached(g["key"], g["state"] == "final", fetch)
+            g["players"], g["ot"] = r["players"], r["ot"]
+            if r.get("live"): g["state"] = "live"
+        except Exception:
+            g["players"] = []
+        return g
+    with cf.ThreadPoolExecutor(4) as ex:
+        return list(ex.map(box, games))
+
+
+# ---------- Spielkalender basketball-world.news ----------
+def bbw_calendar(days):
+    games = []
+    for day in days:
+        try:
+            h = get("https://www.basketball-world.news/matchkalender/" + day.strftime("%d-%m-%Y"), as_json=False)
+        except Exception:
+            continue
+        body = re.sub(r"<script.*?</script>", "", h.split("<body", 1)[-1], flags=re.S)
+        tok = re.compile(r'href="/spieltag/([^/"]+)/[^"]*"[^>]*>(.*?)</a>'
+                         r'|<a href="/verein/[^"]+/info"[^>]*>(.*?)</a>\s*<a[^>]*href="(/spiel/[^"]+?-(\d+)/(\w+))"[^>]*>(.*?)</a>\s*<a href="/verein/[^"]+/info"[^>]*>(.*?)</a>', re.S)
+        league, label = None, ""
+        for m in tok.finditer(body):
+            if m.group(1):
+                league = m.group(1)
+                label = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", m.group(2)))).strip()
+                continue
+            def team(chunk):
+                names = [html.unescape(x).strip() for x in re.findall(r"<span[^>]*>([^<]{2,})</span>", chunk)]
+                return names[-1] if names else ""
+            score_html = m.group(7)
+            raw = "|".join(x.strip() for x in re.sub(r"<[^>]+>", "|", score_html).split("|") if x.strip())
+            sm = re.match(r"(\d+)\|:\|(\d+)", raw)
+            slug = re.sub(r"-\d+$", "", m.group(4).split("/")[2])
+            sh, _, sa = slug.partition("-gegen-")
+            nice = lambda x: " ".join(w.capitalize() for w in re.sub(r"-\d{4}-.*$", "", x).split("-"))
+            def pick(chunk, sl):
+                t = team(chunk)  # Name aus dem HTML nur, wenn er zum Slug passt (React-Platzhalter liefern sonst Fremdnamen)
+                return t if t and any(w in sl for w in re.findall(r"[a-z]{3,}", norm(t) + " " + norm(t.lower().replace("ä", "ae").replace("ö", "oe").replace("ü", "ue")))) else nice(sl)
+            games.append({"league": league, "label": label, "home": pick(m.group(3), sh), "away": pick(m.group(8), sa),
+                          "url": "https://www.basketball-world.news" + m.group(4), "fid": m.group(5), "tab": m.group(6),
+                          "score": (int(sm.group(1)), int(sm.group(2))) if sm else None,
+                          "live": "text-yellow" in score_html and bool(sm), "ot": bool(re.search(r"OT|n\.V\.", raw)), "day": day.isoformat()})
+    return games
+
+
+BBW_COMP = {"bbl": "BBL", "pro-a": "ProA", "pro-b-nord": "ProB", "pro-b-sued": "ProB", "bbl-pokal": "BBL-Pokal",
+            "dbbl": "DBBL", "frauen-bbl": "DBBL", "basketball-champions-league": "Champions League", "fiba-europe-cup": "FIBA Europe Cup",
+            "euroleague": "EuroLeague", "eurocup": "EuroCup", "nba": "NBA",
+            "nba-g-league": "G League", "nba-g-league-showcase-cup": "G League"}
+
+
+def tokens(name):
+    return set(w for w in re.findall(r"[a-z]{3,}", norm(name)) if w not in ("basketball", "club", "the", "bc", "kk", "aktor"))
+
+
+# ---------- Bewertung ----------
+def assess(g, cfg, G, now):
+    W = cfg["comp_weights"].get(g["comp"], cfg["comp_weights"]["Ausland"])
+    reasons, ger_lines = [], []
+    # Deutsche Klubs / DBB
+    D = 0
+    names = g["home"]["name"] + " " + g["away"]["name"]
+    if g["comp"] in ("BBL", "ProA", "ProB", "DBBL", "BBL-Pokal"):
+        D = cfg["german_team_points"]["domestic"]
+    for club, pts in cfg["german_clubs_abroad"].items():  # deutsche Klubs im Europapokal, DBB-Teams
+        if norm(club) in norm(names):
+            D = max(D, pts); reasons.append(club)
+    for club, who in cfg["clubs_with_germans"].items():  # Auslandsklubs ohne Boxscore
+        if norm(club) in norm(names) and not g.get("players"):
+            D = max(D, 10); reasons.append("mit " + who)
+    # Deutsche Spieler
+    P, best = 0, None
+    sides = set()
+    for p in g.get("players") or []:
+        m = G.match(p["name"])
+        if not m:
+            continue
+        disp, prom = m
+        if p.get("dnp"):
+            ger_lines.append({"name": disp, "team": p["team"], "dnp": True, "gs": -1, "text": "nicht eingesetzt"})
+            continue
+        s = p["s"]
+        gs = round(game_score(s), 1)
+        sides.add(p["team"])
+        bonus = (6 if s["pts"] >= 30 else 3 if s["pts"] >= 20 else 0)
+        dd = sum(1 for k in ("pts", "reb", "ast", "stl", "blk") if s[k] >= 10)
+        bonus += 8 if dd >= 3 else 3 if dd == 2 else 0
+        val = (max(0, min(gs, 35)) * 0.9 + bonus) * (0.6 + 0.4 * prom)
+        tags = (["Triple-Double"] if dd >= 3 else ["Double-Double"] if dd == 2 else [])
+        ger_lines.append({"name": disp, "team": p["team"], "dnp": False, "gs": gs, "pts": s["pts"], "text": line_text(s), "tags": tags, "val": round(val, 1)})
+        if val > P:
+            P, best = val, disp
+    extra = sum(1 for l in ger_lines if not l["dnp"] and l["gs"] >= 10) - 1
+    if extra > 0: P += 3 * extra
+    if len(sides) >= 2:
+        P += 6; reasons.append("deutsches Duell")
+    P = min(P, 40)
+    if best: reasons.insert(0, best)
+    # Spannung
+    hs, as_ = g["home"]["score"], g["away"]["score"]
+    margin = abs(hs - as_)
+    S = (8 if margin <= 3 else 5 if margin <= 6 else 0) + (5 if g.get("ot") else 0)
+    if margin <= 3: reasons.append("knapp")
+    if g.get("ot"): reasons.append("Verlängerung")
+    # Starleistung (alle Spieler)
+    X, star = 0, None
+    for p in g.get("players") or []:
+        if p.get("dnp"): continue
+        s = p["s"]
+        dd = sum(1 for k in ("pts", "reb", "ast") if s[k] >= 10)
+        x = 12 if s["pts"] >= 50 else 8 if s["pts"] >= 40 else 6 if dd >= 3 else 0
+        if x > X:
+            X, star = x, "%s %d Pkt" % (p["name"].title() if "," in p["name"] else p["name"], s["pts"]) + (" (Triple-Double)" if dd >= 3 and s["pts"] < 40 else "")
+    if star: reasons.append(star)
+    # Bedeutung: K.-o.-Spiel, Topspiel, Überraschung
+    B = 0
+    if re.search(r"Cup|Playoff|Final|Semifinal|Quarterfinal|Halbfinale|Viertelfinale|Pokal", g.get("note", ""), re.I):
+        B += 8; reasons.append(g["note"])
+    def pct(r):
+        try:
+            w, l = [int(x) for x in r.split("-")[:2]]; return w / max(1, w + l), w + l
+        except Exception:
+            return None, 0
+    ph, nh = pct(g["home"].get("record", "")); pa, na = pct(g["away"].get("record", ""))
+    if ph is not None and pa is not None and nh >= 8 and na >= 8:
+        if ph >= 0.6 and pa >= 0.6: B += 4; reasons.append("Topspiel")
+        win, lose = (ph, pa) if hs > as_ else (pa, ph)
+        if lose - win >= 0.25: B += 5; reasons.append("Überraschung")
+    raw = W + D + P + S + X + B
+    # Frische und Abdeckung
+    try:
+        start = datetime.fromisoformat(g["start"].replace("Z", "+00:00"))
+    except Exception:
+        start = now
+    hours = max(0.0, (now - start).total_seconds() / 3600 - 2)  # ~2 h Spieldauer
+    F = 1.0 if hours <= 10 else max(0.4, 0.5 ** ((hours - 10) / 20))
+    if g["state"] == "live": F = 0.85
+    C = 0.7 if g.get("covered") else 1.0
+    score = int(round(min(100, raw * 1.5) * F * C))
+    if g["comp"] in ("BBL", "EuroLeague", "EuroCup", "Champions League", "FIBA Europe Cup", "Nationalteams") and D:
+        skill = "/spielbericht"
+    elif P >= 15:
+        skill = "/spielbericht"
+    elif g["comp"] == "NBA":
+        skill = "/roundup"
+    else:
+        skill = "/news"
+    ger_lines.sort(key=lambda l: -l["gs"])
+    return {"score": score, "parts": {"W": W, "D": D, "P": round(P, 1), "S": S, "X": X, "B": B, "F": round(F, 2), "C": C},
+            "reasons": list(dict.fromkeys(r for r in reasons if r))[:6], "germans": ger_lines, "skill": skill}
+
+
+def run(cfg):
+    rc = cfg["results"]
+    G = Germans(rc)
+    now = datetime.now(timezone.utc)
+    us_days = [(now - timedelta(days=k)).astimezone(timezone(timedelta(hours=-5))).strftime("%Y%m%d") for k in (2, 1, 0)]
+    us_days = list(dict.fromkeys(us_days))
+    de_days = list(dict.fromkeys([(now - timedelta(days=1)).astimezone(BERLIN).date(), now.astimezone(BERLIN).date()]))
+    since = now - timedelta(hours=rc["window_hours"])
+    jobs = {
+        "nba": lambda: espn("nba", "NBA", us_days),
+        "ncaa": lambda: espn("mens-college-basketball", "NCAA", us_days, set(rc["ncaa_teams"])),
+        "wnba": lambda: espn("wnba", "WNBA", us_days),
+        "el": lambda: euroleague("E", "EuroLeague", rc["season_year"], since, now),
+        "ec": lambda: euroleague("U", "EuroCup", rc["season_year"], since, now),
+        "bbw": lambda: bbw_calendar(de_days),
+    }
+    res, status = {}, {}
+    with cf.ThreadPoolExecutor(6) as ex:
+        futs = {k: ex.submit(f) for k, f in jobs.items()}
+        for k, f in futs.items():
+            try:
+                res[k] = f.result(); status[k] = len(res[k])
+            except Exception as e:
+                res[k] = []; status[k] = "Fehler: %s" % str(e)[:60]
+    games = res["nba"] + res["ncaa"] + res["wnba"] + res["el"] + res["ec"]
+    cal = res["bbw"]
+    # Abdeckung: hat basketball-world.news schon einen Spielbericht (Link endet auf /bericht)?
+    for g in games:
+        th, ta = tokens(g["home"]["name"]), tokens(g["away"]["name"])
+        for c in cal:
+            if th & tokens(c["home"]) and ta & tokens(c["away"]):
+                g["bbw"] = c["url"]; g["covered"] = c["tab"] == "bericht"; break
+    # Kalenderspiele ohne eigene Quelle (BBL, ProA, BCL, FEC, Auslandsligen)
+    own = {"nba", "euroleague", "eurocup"}
+    for c in cal:
+        if c["league"] in own or not c["score"]:
+            continue
+        comp = BBW_COMP.get(c["league"], "Ausland")
+        if comp in ("Ausland", "G League") and not any(norm(k) in norm(c["home"] + " " + c["away"]) for k in rc["clubs_with_germans"]):
+            continue  # Auslandsligen nur, wenn ein Klub mit deutschem Spieler beteiligt ist
+        start = datetime.fromisoformat(c["day"]).replace(hour=19, tzinfo=BERLIN)
+        games.append({"key": "bbw-" + c["fid"], "src": "bbw", "comp": comp, "start": start.isoformat(), "state": "live" if c["live"] else "final",
+                      "ot": c["ot"], "home": {"name": c["home"], "short": c["home"], "score": c["score"][0], "record": ""},
+                      "away": {"name": c["away"], "short": c["away"], "score": c["score"][1], "record": ""},
+                      "note": c["label"].split(",", 1)[-1].strip() if comp == "Ausland" else "", "link": c["url"], "bbw": c["url"],
+                      "covered": c["tab"] == "bericht", "players": []})
+    out, germans = [], []
+    for g in games:
+        try:
+            start = datetime.fromisoformat(g["start"].replace("Z", "+00:00"))
+        except Exception:
+            continue
+        if start < since:
+            continue
+        a = assess(g, rc, G, now)
+        if g["src"] == "bbw" and g["comp"] == "BBL" and a["score"] < 1:
+            continue
+        item = {"key": g["key"], "comp": g["comp"], "state": g["state"], "start": g["start"], "ot": g.get("ot", False),
+                "home": {k: g["home"][k] for k in ("name", "short", "score", "record")}, "away": {k: g["away"][k] for k in ("name", "short", "score", "record")},
+                "note": g.get("note", ""), "link": g.get("link") or g.get("bbw") or "", "bbw": g.get("bbw"), "covered": bool(g.get("covered")),
+                "boxscore": bool(g.get("players")), **a}
+        out.append(item)
+        for l in a["germans"]:
+            if l["dnp"] and G.full.get(norm(l["name"]), ("", 0))[1] < 0.7:
+                continue
+            won = (g["home"]["score"] > g["away"]["score"]) == (norm(l["team"])[:5] in norm(g["home"]["name"]) or norm(g["home"]["short"])[:5] in norm(l["team"]))
+            opp = g["away"]["short"] if norm(l["team"])[:5] in norm(g["home"]["name"]) or norm(g["home"]["short"])[:5] in norm(l["team"]) else g["home"]["short"]
+            germans.append({**l, "comp": g["comp"], "opp": opp, "won": won if g["state"] == "final" else None,
+                            "result": "%d:%d" % (g["home"]["score"], g["away"]["score"]), "start": g["start"], "key": g["key"], "link": item["link"]})
+    out.sort(key=lambda x: -x["score"])
+    germans.sort(key=lambda l: (l["dnp"], -l["gs"]))
+    return {"results": out[: rc["max_games"]], "germanLines": germans, "resultSources": status}
+
+
+if __name__ == "__main__":
+    cfg = json.load(open(os.path.join(HERE, "config.json"), encoding="utf-8"))
+    t = time.time()
+    r = run(cfg)
+    print(r["resultSources"], "%.0fs" % (time.time() - t))
+    for g in r["results"][:25]:
+        print(g["score"], g["comp"], g["state"], "%s %d:%d %s" % (g["home"]["short"], g["home"]["score"], g["away"]["score"], g["away"]["short"]), g["reasons"], g["parts"], "COV" if g["covered"] else "")
+    for l in r["germanLines"][:15]:
+        print(" ", l["name"], l["comp"], l.get("text"), l.get("gs"), "vs", l["opp"], l["won"])
