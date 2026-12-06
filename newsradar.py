@@ -432,8 +432,21 @@ def main():
         cstat = dedupe.verify_coverage(out, uncover)
     except Exception as e:
         cstat = {"fehler": str(e)[:100]}
+    # Artikeltexte (nur intern) für die oberen 60 und alle benoteten Themen: Grundlage für Bündelprüfung, Breaking,
+    # Beschreibung, präzisen Titel und Lernanalyse
+    def text_targets(L):
+        return L[:60] + [x for x in L[60:] if x.get("fb")]
+    try:
+        import articles
+        astat = articles.fetch(text_targets(out))
+    except Exception as e:
+        astat = {"fehler": str(e)[:100]}
     try:  # Doppelungen, die die Wortähnlichkeit nicht erkennt, prüft Claude
         import dedupe
+        try:
+            dedupe.TEXTS = articles.texts_by_title()
+        except Exception:
+            pass
         out, dstat = dedupe.merge(out, rescore)
     except Exception as e:
         dstat = {"fehler": str(e)[:100]}
@@ -461,6 +474,12 @@ def main():
         out = [x for x in out if x["id"] not in ids]
     except Exception as e:
         vstat = {"fehler": str(e)[:100]}
+    try:  # nach dem Auflösen der Google-Links fehlende Texte nachladen
+        import articles
+        a2 = articles.fetch(text_targets(out))
+        astat = {"vorher": astat, "nachher": a2}
+    except Exception as e:
+        astat = {"fehler": str(e)[:100]}
     try:
         import summarize
         sstat = summarize.add_summaries(out[:160])
@@ -468,8 +487,9 @@ def main():
         sstat = {"fehler": str(e)[:100]}
     for x in out:
         x.pop("articleDesc", None)
+        x.pop("_text", None)  # Artikeltexte bleiben intern
     res = {"generated": NOW.isoformat(), "runtimeSec": round(time.time() - t0, 1), "articlesScanned": len(items),
-           "sourcesOk": ok, "sourcesFailed": failed, "bbwChecked": len(bbw), "feedbackTopic": CFG["feedback"]["topic"], "learning": {"graded": LEARN.n, "covered": LEARN.covered, "weights": LEARN.weights, "insights": insights_recent(), "comments": sum(1 for e in __import__("feedback").latest().values() if e["comment"]), "rules": [{k: r[k] for k in ("if", "unless", "points", "reason")} for r in LEARN.rules]}, "dateCheck": vstat, "summaryStatus": sstat, "dedupeStatus": dstat, "clusterCheck": kstat, "breakingCheck": bstat, "coverageCheck": cstat, "items": out[:160]}
+           "sourcesOk": ok, "sourcesFailed": failed, "bbwChecked": len(bbw), "feedbackTopic": CFG["feedback"]["topic"], "learning": {"graded": LEARN.n, "covered": LEARN.covered, "weights": LEARN.weights, "insights": insights_recent(), "comments": sum(1 for e in __import__("feedback").latest().values() if e["comment"]), "rules": [{k: r[k] for k in ("if", "unless", "points", "reason")} for r in LEARN.rules]}, "dateCheck": vstat, "summaryStatus": sstat, "dedupeStatus": dstat, "clusterCheck": kstat, "breakingCheck": bstat, "articleText": astat, "coverageCheck": cstat, "items": out[:160]}
     try:
         import results
         res.update(results.run(CFG))

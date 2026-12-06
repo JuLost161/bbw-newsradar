@@ -23,6 +23,7 @@ Einmal am Tag bekommst du gebündelt: alle Kommentare mit Noten, Noten ohne Komm
 Deine Aufgabe: Erkenne Muster über alle diese Signale hinweg und leite daraus allgemeine Regeln ab, die künftige ähnliche Themen besser bewerten.
 Wichtigster Hinweis: Bei benoteten Themen steht oft system_score (was das Radar vergeben hatte), ziel (der Score-Bereich, der zur Note passt)
 und abweichung (positiv = das Radar lag zu niedrig, negativ = zu hoch). Die Liste ist nach der Größe der Abweichung sortiert.
+Wo artikel_anfang mitgeliefert ist, lies den Inhalt mit: Er zeigt oft besser als die Schlagzeile, worum es geht.
 Entschlüssle für die großen Abweichungen, WARUM die Redaktion anders eingeordnet hat (Thema, Spieler, Team, Quelle, Nachrichtentyp, Wörter
 in der Schlagzeile) und formuliere Regeln, deren Punkte die Abweichung bei ähnlichen künftigen Themen ungefähr ausgleichen.
 Bausteine: G = Deutschland-Bezug, K = Wettbewerb, T = Nachrichtentyp, S = Star, Q = Quelle, C = Bestätigung durch mehrere Quellen.
@@ -81,12 +82,19 @@ def run(force=False):
         if not e.get("grade") or e.get("score") is None: return None
         lo, hi = BAND[e["grade"]]
         return lo - e["score"] if e["score"] < lo else hi - e["score"] if e["score"] > hi else 0
+    try:
+        import articles
+        text_of = articles.text_by_id
+    except Exception:
+        text_of = lambda i: ""
     def row(e):
         r = {"title": e["title"], "grade": e["grade"], "features": e["feat"]}
         if e.get("score") is not None:
             r.update({"system_score": e["score"], "ziel": "%d-%d" % BAND[e["grade"]] if e.get("grade") else None, "abweichung": gap(e),
                       "bausteine": e.get("parts", {})})
         if e["comment"]: r["comment"] = e["comment"]
+        t = text_of(e["id"])
+        if t: r["artikel_anfang"] = t[:800]  # Inhalt statt nur Schlagzeile: z. B. „keine neuen Infos“ oder „starker O-Ton“ erkennbar
         return r
     order = lambda e: -abs(gap(e) or 0)
     comments = [row(e) for e in sorted(state.values(), key=order) if e["comment"]]

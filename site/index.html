@@ -490,7 +490,7 @@ function sendMerk(id){
 function toggleMerk(id){
   const c=merkAll[id],x=(D.items||[]).find(i=>i.id===id);
   if(c&&c.on)merkAll[id]={...c,on:false,t:Date.now()};
-  else if(x)merkAll[id]={title:x.title,link:realLink(x),source:x.source,score:x.score,on:true,t:Date.now()};
+  else if(x)merkAll[id]={title:x.aiTitle||x.title,link:realLink(x),source:x.source,score:x.score,on:true,t:Date.now()};
   else return;
   sendMerk(id);
   saveMerk();renderNews();
@@ -555,7 +555,7 @@ $('merk').addEventListener('toggle',()=>$('tiers').querySelector('[data-t=merk]'
 function renderNews(){
   if(!D)return;
   const fc=$('fComp').value,q=$('fQ').value.trim().toLowerCase(),de=$('fDe').checked,nw=$('fNew').checked,hg=$('fGraded').checked;
-  const base=D.items.filter(x=>{const f=fbOf(x);return !merk[x.id]&&(!fc||x.comp===fc)&&(!de||x.german.length)&&(!nw||!x.covered)&&(!hg||!(f&&f.grade))&&(!q||(x.title+' '+(x.summary||'')+' '+x.german.join(' ')+' '+x.sources.map(s=>s.title).join(' ')).toLowerCase().includes(q))});
+  const base=D.items.filter(x=>{const f=fbOf(x);return !merk[x.id]&&(!fc||x.comp===fc)&&(!de||x.german.length)&&(!nw||!x.covered)&&(!hg||!(f&&f.grade))&&(!q||(x.title+' '+(x.aiTitle||'')+' '+(x.summary||'')+' '+x.german.join(' ')+' '+x.sources.map(s=>s.title).join(' ')).toLowerCase().includes(q))});
   for(const t of ['top','wichtig','beobachten','rest'])$('n-'+t).textContent=base.filter(x=>x.tier===t).length;
   $('n-merk')&&renderMerk();
   let L=tierSel?base.filter(x=>x.tier===tierSel):base;
@@ -572,7 +572,7 @@ function renderNews(){
 <div class="sc">${x.score}<small>${esc(ago(Date.now()-x.newestH*3600000))}</small></div>
 <div>
 <div class="srcline">${x.breaking?`<span class="brk"><i></i>BREAKING${x.breaking&&x.breaking!=='Score'?' · '+esc(String(x.breaking).toUpperCase()):''}</span><span class="known">bekannt seit ${esc(knownAt(x.known))}</span>`:''}${x.covered?`<span class="okb">✓ Bei uns online${x.covered.time?' · '+esc(new Date(x.covered.time).toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'})):''}</span>`:''}<a class="srcb" href="${esc(safeUrl(x.link))}" target="_blank" rel="noopener">${esc(x.source)}</a>${others.length?`<span>+ ${esc(others.slice(0,3).join(', '))}</span>`:''}${x.published?`<span>erschienen ${esc(new Date(x.published).toLocaleString('de-DE',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}))}</span>`:''}</div>
-<a class="ttl" href="${esc(safeUrl(x.link))}" target="_blank" rel="noopener">${esc(x.title)}</a>
+<a class="ttl" href="${esc(safeUrl(x.link))}" target="_blank" rel="noopener"${x.aiTitle?` title="Original: ${esc(x.title)}"`:''}>${esc(x.aiTitle||x.title)}</a>
 ${fold?`<div class="foldrow"><span class="g g${f.grade}">Note ${f.grade}</span>${merk[x.id]?'<span class="mm">★ gemerkt</span>':''}${f.comment?`<span class="mycmt">„${esc(f.comment)}“</span>`:''}<button class="unfold" data-unfold="${esc(x.id)}" aria-expanded="false">Aufklappen ▾</button></div>`:`${x.summary?`<p class="sum">${esc(x.summary)}</p>`:''}
 <div class="tags"><span class="tag">${esc(x.comp)}</span><span class="tag">${esc(x.type)}</span>${x.german.slice(0,4).map(g=>`<span class="tag de">${esc(g)}</span>`).join('')}</div>
 ${x.covered?`<div class="cov">↗ Unser Artikel: <a href="${esc(safeUrl(x.covered.url))}" target="_blank" rel="noopener">${esc(x.covered.title)}</a></div>`:''}

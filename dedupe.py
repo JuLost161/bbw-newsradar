@@ -146,9 +146,10 @@ def verify_coverage(out, uncover):
 
 
 SPLIT_CACHE = os.path.join(HERE, ".cache", "cluster_checks.json")
+TEXTS = {}  # Schlagzeile -> Artikelanfang (von newsradar.py gesetzt, falls vorhanden)
 SPLIT_SYSTEM = """Du prüfst Themen-Bündel eines Basketball-Newsradars. Die Bündel entstehen automatisch über gemeinsame Wörter
 und fassen dabei manchmal verschiedene Nachrichten zusammen. Du bekommst Paare aus der Leit-Schlagzeile eines Bündels und einer
-weiteren Schlagzeile desselben Bündels. Antworte je Paar mit true nur, wenn beide über DIESELBE konkrete Nachricht berichten
+weiteren Schlagzeile desselben Bündels, wenn vorhanden mit dem Anfang der Artikeltexte. Antworte je Paar mit true nur, wenn beide über DIESELBE konkrete Nachricht berichten
 (dasselbe Ereignis, dieselbe Aussage, dieselbe Verletzung, derselbe Trade, dasselbe Spiel).
 Derselbe Spieler oder dasselbe Team allein reicht NICHT: „Curry verrät den Lieblingsspieler seines Sohnes“ und
 „Curry über seine Bindung zum verletzten Jimmy Butler“ sind verschiedene Nachrichten. Im Zweifel false."""
@@ -171,6 +172,8 @@ def check_pairs(pairs):
         k = _pkey(a, b)
         if k not in cache:
             todo[k] = {"key": k, "leit": a, "andere": b}
+            if TEXTS.get(a): todo[k]["leit_artikel"] = TEXTS[a][:500]
+            if TEXTS.get(b): todo[k]["andere_artikel"] = TEXTS[b][:500]
     status = {"geprueft": len(todo)}
     if todo:
         import llm

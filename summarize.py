@@ -8,45 +8,52 @@ import json, os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 CACHE = os.path.join(HERE, ".cache", "summaries.json")
+CACHE2 = os.path.join(HERE, ".cache", "summaries2.json")  # {id: {s: Zusammenfassung, t: KI-Titel, txt: mit Artikeltext}}
 
 SYSTEM = """Du bist Redakteur bei basketball-world.news, einem deutschen Basketball-Portal.
-Du bekommst Basketball-Meldungen als JSON: Schlagzeile(n) verschiedener Quellen und, falls vorhanden, Anrisstexte.
-Schreibe zu jeder Meldung eine Zusammenfassung auf Deutsch in ein bis zwei Sätzen (höchstens 220 Zeichen).
+Du bekommst Basketball-Meldungen als JSON: Schlagzeile(n) verschiedener Quellen, falls vorhanden Anrisstexte und den Anfang des Artikeltexts.
+Liefere je Meldung:
+- text: Zusammenfassung auf Deutsch in ein bis zwei Sätzen (höchstens 220 Zeichen), mit dem Kern der Nachricht aus dem Artikel.
+- titel: präzise deutsche Schlagzeile (höchstens 90 Zeichen), die sagt, was wirklich passiert ist – konkret statt Clickbait,
+  z. B. „Heat: Giannis Antetokounmpo fällt mit Zehenverletzung gegen die Knicks aus“ statt „The Heat have listed Giannis Antetokounmpo (left toe …“.
 Regeln:
 - Nur Fakten verwenden, die in den gelieferten Texten stehen. Nichts ergänzen, nichts vermuten.
-- Wenn nur eine Schlagzeile vorliegt, formuliere sie als sachlichen deutschen Satz aus und erfinde keine Details.
+- Wenn nur eine Schlagzeile vorliegt, formuliere sie sachlich aus und erfinde keine Details.
 - Englische Quellen ins Deutsche übertragen; Namen von Spielern und Teams unverändert lassen.
 - Wenn ein deutscher Spieler oder Klub vorkommt, ihn nennen.
 - Kein Clickbait, keine Wertungen, keine Anrede."""
 
 SCHEMA = {
     "type": "object",
-    "properties": {
-        "summaries": {
-            "type": "array",
-            "items": {
-                "type": "object",
-                "properties": {"id": {"type": "string"}, "text": {"type": "string"}},
-                "required": ["id", "text"],
-                "additionalProperties": False,
-            },
-        }
-    },
-    "required": ["summaries"],
-    "additionalProperties": False,
+    "properties": {"summaries": {"type": "array", "items": {
+        "type": "object", "properties": {"id": {"type": "string"}, "text": {"type": "string"}, "titel": {"type": "string"}},
+        "required": ["id", "text", "titel"], "additionalProperties": False}}},
+    "required": ["summaries"], "additionalProperties": False,
 }
 
 
 def add_summaries(items, limit=60):
-    """Ergänzt item['summary']; gibt eine kurze Statusmeldung zurück."""
+    """Ergänzt item['summary'] und item['aiTitle']. Themen mit Artikeltext werden neu bearbeitet, wenn ihr
+    gespeicherter Eintrag noch ohne Text entstand. Gibt eine kurze Statusmeldung zurück."""
     try:
-        cache = json.load(open(CACHE, encoding="utf-8"))
+        cache = json.load(open(CACHE2, encoding="utf-8"))
     except Exception:
         cache = {}
+    try:
+        old = json.load(open(CACHE, encoding="utf-8"))  # alte Zusammenfassungen (nur Text) als Rückfall
+    except Exception:
+        old = {}
+    def apply(x):
+        c = cache.get(x["id"])
+        if c:
+            x["summary"] = c["s"]
+            if c.get("t"): x["aiTitle"] = c["t"]
+        elif x["id"] in old:
+            x["summary"] = old[x["id"]]
     for x in items:
-        if x["id"] in cache:
-            x["summary"] = cache[x["id"]]
-    todo = [x for x in items if x["id"] not in cache][:limit]
+        apply(x)
+    need = lambda x: x["id"] not in cache or (x.get("_text") and not cache[x["id"]].get("txt"))
+    todo = [x for x in items if need(x)][:limit]
     if not todo:
         return {"neu": 0}
     import llm
@@ -54,16 +61,19 @@ def add_summaries(items, limit=60):
         return {"neu": 0, "hinweis": "kein Claude-Zugang (CLAUDE_CODE_OAUTH_TOKEN oder ANTHROPIC_API_KEY) hinterlegt"}
     payload = [{"id": x["id"],
                 "schlagzeilen": [s["title"] + " (" + s["name"] + ")" for s in x["sources"][:5]],
-                "anriss": " ".join(filter(None, [x.get("desc", ""), x.get("articleDesc", "")]))[:600]}
+                "anriss": " ".join(filter(None, [x.get("desc", ""), x.get("articleDesc", "")]))[:600],
+                "artikel": x.get("_text", "")[:1500]}
                for x in todo]
     try:
         data = llm.ask_json(SYSTEM, json.dumps(payload, ensure_ascii=False), SCHEMA)
     except Exception as e:
         return {"neu": 0, "fehler": str(e)[:120], "via": llm.via()}
-    got = {s["id"]: s["text"].strip() for s in data.get("summaries", []) if s.get("text", "").strip()}
+    got = {s["id"]: s for s in data.get("summaries", []) if s.get("text", "").strip()}
     for x in todo:
-        if x["id"] in got:
-            x["summary"] = cache[x["id"]] = got[x["id"]]
-    os.makedirs(os.path.dirname(CACHE), exist_ok=True)
-    json.dump(dict(list(cache.items())[-4000:]), open(CACHE, "w", encoding="utf-8"), ensure_ascii=False)
-    return {"neu": len(got), "via": llm.via()}
+        g = got.get(x["id"])
+        if g:
+            cache[x["id"]] = {"s": g["text"].strip(), "t": g.get("titel", "").strip()[:120], "txt": bool(x.get("_text"))}
+            apply(x)
+    os.makedirs(os.path.dirname(CACHE2), exist_ok=True)
+    json.dump(dict(list(cache.items())[-4000:]), open(CACHE2, "w", encoding="utf-8"), ensure_ascii=False)
+    return {"neu": len(got), "mit_artikeltext": sum(1 for x in todo if x.get("_text")), "via": llm.via()}

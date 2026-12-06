@@ -46,7 +46,7 @@ def classify(items):
             status["hinweis"] = "kein Claude-Zugang, nur Trade-Erkennung"
             return None, status
         payload = [{"id": x["id"], "schlagzeilen": [x["title"]] + [s["title"] for s in x["sources"] if s["title"] != x["title"]][:3],
-                    "anriss": (x.get("desc") or x.get("articleDesc") or "")[:300]} for x in todo]
+                    "anriss": (x.get("desc") or x.get("articleDesc") or "")[:300], "artikel": x.get("_text", "")[:700]} for x in todo]
         for i in range(0, len(payload), 80):
             try:
                 data = llm.ask_json(SYSTEM, json.dumps(payload[i:i + 80], ensure_ascii=False), SCHEMA)

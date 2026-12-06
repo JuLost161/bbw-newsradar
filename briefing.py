@@ -48,7 +48,7 @@ def build(force=False):
         if not night(first.astimezone(BER)):
             continue
         link = x["link"] if "news.google." not in x["link"] else next((s["link"] for s in x.get("sources", []) if "news.google." not in s.get("link", "")), x["link"])
-        themes.append({"id": x["id"], "title": x["title"], "score": x["score"], "tier": x["tier"], "source": x["source"],
+        themes.append({"id": x["id"], "title": x.get("aiTitle") or x["title"], "score": x["score"], "tier": x["tier"], "source": x["source"],
                        "link": link, "breaking": x.get("breaking"), "covered": bool(x.get("covered"))})
     themes.sort(key=lambda t: -t["score"])
     themes = themes[:5]
