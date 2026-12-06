@@ -50,13 +50,14 @@ def pull():
             e = json.loads(m["message"])
             grade = e.get("grade")
             grade = int(grade) if grade not in (None, "") and str(grade).isdigit() and 0 <= int(grade) <= 6 else None  # 0 = zurückgenommen
-            if not e.get("id") or (grade is None and not e.get("comment") and e.get("label") not in (*OLD, "clear")):
+            done = e.get("done") if isinstance(e.get("done"), bool) else None  # „von uns umgesetzt“ (manuell)
+            if not e.get("id") or (grade is None and done is None and not e.get("comment") and e.get("label") not in (*OLD, "clear")):
                 continue
             parts = {k: float(v) for k, v in (e.get("parts") or {}).items() if k in COMPONENTS and isinstance(v, (int, float))}
             db["events"].append({"mid": m["id"], "t": m["time"], "id": str(e["id"])[:40], "kind": e.get("kind", "news"),
                                  "grade": grade, "label": e.get("label"), "comment": str(e.get("comment") or "")[:500],
                                  "feat": [str(f)[:80] for f in e.get("feat", [])][:20], "parts": parts,
-                                 "title": str(e.get("title", ""))[:200], "score": e.get("score")})
+                                 "title": str(e.get("title", ""))[:200], "score": e.get("score"), "done": done})
             db["since"] = max(int(db.get("since") or 0), int(m["time"]))
             new += 1
         except Exception:
@@ -73,7 +74,7 @@ def latest(db=None):
     state = {}
     for e in sorted(db["events"], key=lambda e: e["t"]):
         s = state.setdefault(e["id"], {"id": e["id"], "kind": e.get("kind", "news"), "grade": None, "comment": "",
-                                       "feat": [], "parts": {}, "title": "", "t": 0, "ct": 0})
+                                       "feat": [], "parts": {}, "title": "", "t": 0, "ct": 0, "done": False, "dt": 0})
         if e.get("label") == "clear" or e.get("grade") == 0:
             s["grade"] = None
         elif e.get("grade"):
@@ -82,11 +83,13 @@ def latest(db=None):
             s["grade"] = OLD[e["label"]]
         if e.get("comment"):
             s["comment"], s["ct"] = e["comment"], e["t"]
+        if e.get("done") is not None:
+            s["done"], s["dt"] = e["done"], e["t"]
         for k in ("feat", "parts", "title", "score"):
             if e.get(k):
                 s[k] = e[k]
         s["t"] = e["t"]
-    return {k: v for k, v in state.items() if v["grade"] or v["comment"]}
+    return {k: v for k, v in state.items() if v["grade"] or v["comment"] or v["done"]}
 
 
 def relevance(grade):
@@ -114,6 +117,8 @@ class Learner:
         self.state = {k: v for k, v in latest().items() if v.get("kind", "news") == kind}
         graded = [dict(e, w=1.0) for e in self.state.values() if e["grade"]]
         self.n = len(graded)
+        # Von der Redaktion als umgesetzt markiert (ohne Note) = klares Zeichen „relevant“ (wie Note 2)
+        graded += [{"grade": 2, "feat": e["feat"], "parts": e["parts"], "w": 1.0} for e in self.state.values() if e["done"] and not e["grade"]]
         # Umgesetzte Artikel als stilles Signal „relevant“ (Note 2), sofern die Redaktion das Thema nicht selbst benotet hat.
         # Nicht umgesetzte Themen zählen bewusst nicht negativ, weil oft nur die Kapazität fehlt.
         self.covered = 0
@@ -180,7 +185,7 @@ class Learner:
 
     def mark(self, item_id):
         e = self.state.get(item_id)
-        return {"grade": e["grade"], "comment": e["comment"], "t": e["t"]} if e else None
+        return {"grade": e["grade"], "comment": e["comment"], "t": e["t"], "done": e["done"], "dt": e["dt"]} if e else None
 
 
 if __name__ == "__main__":

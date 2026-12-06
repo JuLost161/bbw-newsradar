@@ -101,6 +101,8 @@ def run(force=False):
     grades = [row(e) for e in sorted(state.values(), key=order) if e["grade"] and not e["comment"]]
     cov = load(os.path.join(HERE, "data", "coverage.json"), [])[-150:]
     covered = [{"radar": c["title"], "unser_artikel": c["bbw"], "features": c["feat"]} for c in cov]
+    covered += [{"radar": e["title"], "unser_artikel": "(von der Redaktion als umgesetzt markiert)", "features": e["feat"]}
+                for e in state.values() if e["done"]]
     headlines = [h["title"] for h in load(os.path.join(HERE, "data", "bbw_headlines.json"), [])][-200:]
     if not (comments or grades or covered):
         print("noch keine Daten"); return

@@ -222,7 +222,7 @@ def remember_coverage(out, bbw):
         cov = []
     known = {e["id"] for e in cov}
     for x in out:
-        if x["covered"] and x["id"] not in known:
+        if x["covered"] and not x["covered"].get("manual") and x["id"] not in known:
             cov.append({"id": x["id"], "t": NOW.isoformat(), "title": x["title"], "bbw": x["covered"]["title"], "feat": x["feat"],
                         "parts": {k: x["parts"][k] for k in ("G", "K", "T", "S", "Q", "C")}})
     cov = cov[-1500:]
@@ -441,6 +441,10 @@ def main():
         astat = articles.fetch(text_targets(out))
     except Exception as e:
         astat = {"fehler": str(e)[:100]}
+    for x in out:  # von der Redaktion selbst als umgesetzt markiert
+        if (x.get("fb") or {}).get("done") and not x.get("covered"):
+            x["covered"] = {"title": "Von der Redaktion als umgesetzt markiert", "url": None, "manual": True,
+                            "time": datetime.fromtimestamp(x["fb"]["dt"], timezone.utc).isoformat() if x["fb"].get("dt") else None}
     try:  # Doppelungen, die die Wortähnlichkeit nicht erkennt, prüft Claude
         import dedupe
         try:

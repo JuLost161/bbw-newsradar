@@ -134,7 +134,7 @@ label.chk input{width:16px;height:16px;accent-color:var(--or)}
 @media (hover:hover){.item:not(.open):hover .sum{display:block;position:absolute;left:66px;right:0;top:calc(100% - 6px);z-index:5;margin:0;padding:8px 12px;background:var(--panel);border:1px solid var(--rule);border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,.35);max-width:none;pointer-events:none}}
 .merk button.who{min-height:20px;height:20px;padding:0 7px;font-size:11.5px;font-weight:400;margin-left:4px}
 .merk ul{list-style:none;margin:4px 0 2px;padding:0}
-.merk li{display:grid;grid-template-columns:2.2em minmax(0,1fr) auto;gap:4px 10px;align-items:center;padding:6px 0;border-top:1px solid var(--rule)}
+.merk li{display:grid;grid-template-columns:2.2em minmax(0,1fr) auto auto;gap:4px 10px;align-items:center;padding:6px 0;border-top:1px solid var(--rule)}
 .merk li .msc{font:700 18px/1 'Barlow Condensed',Inter,sans-serif;color:#ffb300;text-align:center}
 .merk li a.mt{font-weight:600;font-size:14px;color:inherit}
 .merk li .mm{display:block;font-size:12px;color:var(--mute)}
@@ -178,6 +178,10 @@ label.chk input{width:16px;height:16px;accent-color:var(--or)}
 /* Note farbig: 1 dunkelgrün … 6 rot */
 .foldrow .g1{background:#1b7f3b;border-color:#1b7f3b;color:#fff}.foldrow .g2{background:#4caf50;border-color:#4caf50;color:#fff}.foldrow .g3{background:#a5c93a;border-color:#a5c93a;color:#14171c}.foldrow .g4{background:#f2c230;border-color:#f2c230;color:#14171c}.foldrow .g5{background:#ef8a2c;border-color:#ef8a2c;color:#14171c}.foldrow .g6{background:#d63b30;border-color:#d63b30;color:#fff}
 .foldrow .mycmt{font-style:italic}
+button.donebtn{min-height:24px;height:24px;padding:0 9px;font-size:12px}
+button.donebtn[aria-pressed=true]{background:#12b347;border-color:#12b347;color:#fff}
+.foldrow button.donebtn+button.unfold{margin-left:0}
+.foldrow button.donebtn{margin-left:auto}
 button.unfold{min-height:24px;height:24px;padding:0 9px;font-size:12px;margin-left:auto}
 .item .fbrow~button.unfold,.item details.why~button.unfold{margin-top:6px}
 .h24{font-size:13px;color:var(--mute);margin:8px 0 0}
@@ -507,9 +511,31 @@ async function syncMerk(){
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)syncMerk()});
 function renderMerk(){
   const sc=(id,m)=>{const x=(D.items||[]).find(i=>i.id===id);return x?x.score:(m.score??-1)};  // aktueller Score, sonst der beim Merken
-  const E=Object.entries(merk).sort((a,b)=>sc(b[0],b[1])-sc(a[0],a[1])||b[1].t-a[1].t);
+  const dn=id=>{const x=(D.items||[]).find(i=>i.id===id);return x?covd(x):isDone(id)};
+  const E=Object.entries(merk).sort((a,b)=>dn(a[0])-dn(b[0])||sc(b[0],b[1])-sc(a[0],a[1])||b[1].t-a[1].t);
   $('n-merk').textContent=E.length;$('merk').hidden=!E.length;$('merk-n').textContent='('+E.length+')';
-  $('merk-list').innerHTML=E.map(([id,m])=>`<li><span class="msc">${sc(id,m)>=0?sc(id,m):'–'}</span><div><a class="mt" href="${esc(safeUrl(m.link))}" target="_blank" rel="noopener">${esc(m.title)}</a><span class="mm">${esc(m.source)} · gemerkt ${esc(knownAt(new Date(m.t).toISOString()))}${(D.items||[]).some(i=>i.id===id)?'':' · nicht mehr im Radar'}</span></div><button class="rm" data-merk="${esc(id)}" aria-label="Von der Merkliste entfernen">×</button></li>`).join('');
+  $('merk-list').innerHTML=E.map(([id,m])=>`<li><span class="msc">${sc(id,m)>=0?sc(id,m):'–'}</span><div><a class="mt" href="${esc(safeUrl(m.link))}" target="_blank" rel="noopener">${esc(m.title)}</a><span class="mm">${esc(m.source)} · gemerkt ${esc(knownAt(new Date(m.t).toISOString()))}${(D.items||[]).some(i=>i.id===id)?'':' · nicht mehr im Radar'}</span></div><button class="donebtn" data-done="${esc(id)}" aria-pressed="${dn(id)}">${dn(id)?'✓ Umgesetzt':'Umgesetzt?'}</button><button class="rm" data-merk="${esc(id)}" aria-label="Von der Merkliste entfernen">×</button></li>`).join('');
+}
+
+// ---------- „Von uns umgesetzt“: manuelle Markierung je Artikel, geht als Feedback an ntfy (fließt ins Lernen ein) ----------
+let doneLoc={};try{doneLoc=JSON.parse(localStorage.getItem('bbw-done')||'{}')}catch(e){}
+function isDone(id){
+  const x=(D&&D.items||[]).find(i=>i.id===id),l=doneLoc[id],s=x&&x.fb&&x.fb.dt?{on:!!x.fb.done,t:x.fb.dt*1000}:null;
+  if(l&&(!s||l.t>=s.t))return l.on;
+  if(s)return s.on;
+  return !!(x&&x.covered&&x.covered.manual);
+}
+const covd=x=>(x.covered&&!x.covered.manual)||isDone(x.id);
+function toggleDone(id){
+  const x=(D.items||[]).find(i=>i.id===id),m=merkAll[id]||{},on=!isDone(id);
+  doneLoc[id]={on,t:Date.now()};
+  for(const k in doneLoc)if(Date.now()-doneLoc[k].t>7*864e5)delete doneLoc[k];
+  localStorage.setItem('bbw-done',JSON.stringify(doneLoc));
+  const parts={};if(x)PART.forEach(([k])=>parts[k]=x.parts[k]);
+  fetch('https://ntfy.sh/'+D.feedbackTopic,{method:'POST',body:JSON.stringify({id,kind:'news',done:on,feat:x?x.feat||[]:[],parts,title:x?x.title:(m.title||''),score:x?(x._s0??x.scoreRaw??x.score):m.score})})
+    .then(r=>toast(r.ok?(on?($('fNew').checked&&!merk[id]?'Als umgesetzt markiert, ausgeblendet („Noch nicht bei uns“)':'Als umgesetzt markiert'):'Markierung zurückgenommen'):'Nicht gespeichert, bitte erneut versuchen'))
+    .catch(()=>toast('Nicht gespeichert, bitte erneut versuchen'));
+  renderNews();
 }
 
 // ---------- Feedback: Note 1–6 + Kommentar ----------
@@ -537,6 +563,7 @@ document.addEventListener('click',e=>{
   const g=e.target.closest('[data-grade]');if(g){openSet.delete(g.dataset.id);sendFb(g.dataset.id,+g.dataset.grade);return}
   const uf=e.target.closest('[data-unfold]');if(uf){openSet.add(uf.dataset.unfold);renderNews();return}
   const fo=e.target.closest('[data-fold]');if(fo){openSet.delete(fo.dataset.fold);renderNews();return}
+  const dk=e.target.closest('[data-done]');if(dk){toggleDone(dk.dataset.done);return}
   const mk=e.target.closest('[data-merk]');if(mk){toggleMerk(mk.dataset.merk);return}
   const pk=e.target.closest('#list [data-peek]');if(pk&&matchMedia('(hover:none)').matches&&!e.target.closest('a,button,form,details,input')){const id=pk.dataset.peek;peekSet.has(id)?peekSet.delete(id):peekSet.add(id);pk.classList.toggle('peek');return}
   const o=e.target.closest('[data-cmt]');if(o){const f=$('c-'+o.dataset.cmt);f.hidden=!f.hidden;if(!f.hidden)f.querySelector('input').focus();return}
@@ -555,7 +582,7 @@ $('merk').addEventListener('toggle',()=>$('tiers').querySelector('[data-t=merk]'
 function renderNews(){
   if(!D)return;
   const fc=$('fComp').value,q=$('fQ').value.trim().toLowerCase(),de=$('fDe').checked,nw=$('fNew').checked,hg=$('fGraded').checked;
-  const base=D.items.filter(x=>{const f=fbOf(x);return !merk[x.id]&&(!fc||x.comp===fc)&&(!de||x.german.length)&&(!nw||!x.covered)&&(!hg||!(f&&f.grade))&&(!q||(x.title+' '+(x.aiTitle||'')+' '+(x.summary||'')+' '+x.german.join(' ')+' '+x.sources.map(s=>s.title).join(' ')).toLowerCase().includes(q))});
+  const base=D.items.filter(x=>{const f=fbOf(x);return !merk[x.id]&&(!fc||x.comp===fc)&&(!de||x.german.length)&&(!nw||!covd(x))&&(!hg||!(f&&f.grade))&&(!q||(x.title+' '+(x.aiTitle||'')+' '+(x.summary||'')+' '+x.german.join(' ')+' '+x.sources.map(s=>s.title).join(' ')).toLowerCase().includes(q))});
   for(const t of ['top','wichtig','beobachten','rest'])$('n-'+t).textContent=base.filter(x=>x.tier===t).length;
   $('n-merk')&&renderMerk();
   let L=tierSel?base.filter(x=>x.tier===tierSel):base;
@@ -568,16 +595,16 @@ function renderNews(){
       +((x.parts.L||(x.learn||[]).length)?`<span>Gelernt</span><div class="pbar"><span style="width:${Math.min(100,Math.abs(x.parts.L)/15*100)}%;background:${x.parts.L<0?'var(--bad)':'var(--good)'}"></span></div><span class="pv">${x.parts.L>0?'+':''}${x.parts.L}</span>${(x.learn||[]).length?`<span style="grid-column:1/-1;color:var(--mute)">Gründe: ${x.learn.map(([n,d])=>esc(n.replace(/^[a-z]+:/,''))+' '+(d>0?'+':'')+d).join(' · ')}</span>`:''}`:'')
       +`<span>Frische</span><div class="pbar"><span style="width:${x.parts.F*100}%;background:var(--navy)"></span></div><span class="pv">×${x.parts.F.toFixed(2)}</span>`
       +(x.parts.P<1?`<span>Abzug</span><div class="pbar"><span style="width:${x.parts.P*100}%;background:var(--grey)"></span></div><span class="pv">×${x.parts.P.toFixed(2)}</span>`:'');
-    return `<article data-peek="${esc(x.id)}" class="item ${esc(x.tier)}${openSet.has(x.id)?' open':''}${peekSet.has(x.id)?' peek':''}${f.grade?' graded':''}${x.covered?' done':''}${x.breaking?' breaking':''}">
+    return `<article data-peek="${esc(x.id)}" class="item ${esc(x.tier)}${openSet.has(x.id)?' open':''}${peekSet.has(x.id)?' peek':''}${f.grade?' graded':''}${covd(x)?' done':''}${x.breaking?' breaking':''}">
 <div class="sc">${x.score}<small>${esc(ago(Date.now()-x.newestH*3600000))}</small></div>
 <div>
-<div class="srcline">${x.breaking?`<span class="brk"><i></i>BREAKING${x.breaking&&x.breaking!=='Score'?' · '+esc(String(x.breaking).toUpperCase()):''}</span><span class="known">bekannt seit ${esc(knownAt(x.known))}</span>`:''}${x.covered?`<span class="okb">✓ Bei uns online${x.covered.time?' · '+esc(new Date(x.covered.time).toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'})):''}</span>`:''}<a class="srcb" href="${esc(safeUrl(x.link))}" target="_blank" rel="noopener">${esc(x.source)}</a>${others.length?`<span>+ ${esc(others.slice(0,3).join(', '))}</span>`:''}${x.published?`<span>erschienen ${esc(new Date(x.published).toLocaleString('de-DE',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}))}</span>`:''}</div>
+<div class="srcline">${x.breaking?`<span class="brk"><i></i>BREAKING${x.breaking&&x.breaking!=='Score'?' · '+esc(String(x.breaking).toUpperCase()):''}</span><span class="known">bekannt seit ${esc(knownAt(x.known))}</span>`:''}${isDone(x.id)&&!(x.covered&&!x.covered.manual)?'<span class="okb">✓ Von uns umgesetzt</span>':''}${x.covered&&!x.covered.manual?`<span class="okb">✓ Bei uns online${x.covered.time?' · '+esc(new Date(x.covered.time).toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'})):''}</span>`:''}<a class="srcb" href="${esc(safeUrl(x.link))}" target="_blank" rel="noopener">${esc(x.source)}</a>${others.length?`<span>+ ${esc(others.slice(0,3).join(', '))}</span>`:''}${x.published?`<span>erschienen ${esc(new Date(x.published).toLocaleString('de-DE',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}))}</span>`:''}</div>
 <a class="ttl" href="${esc(safeUrl(x.link))}" target="_blank" rel="noopener"${x.aiTitle?` title="Original: ${esc(x.title)}"`:''}>${esc(x.aiTitle||x.title)}</a>
-${fold?`<div class="foldrow"><span class="g g${f.grade}">Note ${f.grade}</span>${merk[x.id]?'<span class="mm">★ gemerkt</span>':''}${f.comment?`<span class="mycmt">„${esc(f.comment)}“</span>`:''}<button class="unfold" data-unfold="${esc(x.id)}" aria-expanded="false">Aufklappen ▾</button></div>`:`${x.summary?`<p class="sum">${esc(x.summary)}</p>`:''}
+${fold?`<div class="foldrow"><span class="g g${f.grade}">Note ${f.grade}</span>${merk[x.id]?'<span class="mm">★ gemerkt</span>':''}${f.comment?`<span class="mycmt">„${esc(f.comment)}“</span>`:''}<button class="donebtn" data-done="${esc(x.id)}" aria-pressed="${isDone(x.id)}">${isDone(x.id)?'✓ Umgesetzt':'Umgesetzt?'}</button><button class="unfold" data-unfold="${esc(x.id)}" aria-expanded="false">Aufklappen ▾</button></div>`:`${x.summary?`<p class="sum">${esc(x.summary)}</p>`:''}
 <div class="tags"><span class="tag">${esc(x.comp)}</span><span class="tag">${esc(x.type)}</span>${x.german.slice(0,4).map(g=>`<span class="tag de">${esc(g)}</span>`).join('')}</div>
-${x.covered?`<div class="cov">↗ Unser Artikel: <a href="${esc(safeUrl(x.covered.url))}" target="_blank" rel="noopener">${esc(x.covered.title)}</a></div>`:''}
-${openSet.has(x.id)?`<div class="fbrow"><span>Relevanz:</span><span class="grades" role="group" aria-label="Note von 1 sehr relevant bis 6 nicht relevant">${[1,2,3,4,5,6].map(n=>`<button data-grade="${n}" data-id="${esc(x.id)}" aria-pressed="${f.grade===n}" title="${n===1?'sehr relevant':n===6?'überhaupt nicht relevant':'Note '+n}">${n}</button>`).join('')}</span><button data-merk="${esc(x.id)}" aria-pressed="${!!merk[x.id]}">${merk[x.id]?'★ Gemerkt':'☆ Merken'}</button><button data-cmt="${esc(x.id)}">${f.comment?'Kommentar ändern':'Kommentar'}</button>${f.comment?`<span class="mycmt">„${esc(f.comment)}“</span>`:''}
-<form class="cmt" id="c-${esc(x.id)}" data-cform="${esc(x.id)}" hidden><input type="text" maxlength="400" placeholder="z. B. wenig relevant, bei den Nets zählt vor allem Moritz Wagner" value="${esc(f.comment||'')}" aria-label="Kommentar"><button>Senden</button></form></div>`:`<div class="foldrow">${merk[x.id]?'<span class="mm">★ gemerkt</span>':''}<button class="unfold" data-unfold="${esc(x.id)}" aria-expanded="false">Benoten ▾</button></div>`}
+${x.covered&&x.covered.url?`<div class="cov">↗ Unser Artikel: <a href="${esc(safeUrl(x.covered.url))}" target="_blank" rel="noopener">${esc(x.covered.title)}</a></div>`:''}
+${openSet.has(x.id)?`<div class="fbrow"><span>Relevanz:</span><span class="grades" role="group" aria-label="Note von 1 sehr relevant bis 6 nicht relevant">${[1,2,3,4,5,6].map(n=>`<button data-grade="${n}" data-id="${esc(x.id)}" aria-pressed="${f.grade===n}" title="${n===1?'sehr relevant':n===6?'überhaupt nicht relevant':'Note '+n}">${n}</button>`).join('')}</span><button data-merk="${esc(x.id)}" aria-pressed="${!!merk[x.id]}">${merk[x.id]?'★ Gemerkt':'☆ Merken'}</button><button class="donebtn" data-done="${esc(x.id)}" aria-pressed="${isDone(x.id)}">${isDone(x.id)?'✓ Umgesetzt':'Umgesetzt?'}</button><button data-cmt="${esc(x.id)}">${f.comment?'Kommentar ändern':'Kommentar'}</button>${f.comment?`<span class="mycmt">„${esc(f.comment)}“</span>`:''}
+<form class="cmt" id="c-${esc(x.id)}" data-cform="${esc(x.id)}" hidden><input type="text" maxlength="400" placeholder="z. B. wenig relevant, bei den Nets zählt vor allem Moritz Wagner" value="${esc(f.comment||'')}" aria-label="Kommentar"><button>Senden</button></form></div>`:`<div class="foldrow">${merk[x.id]?'<span class="mm">★ gemerkt</span>':''}<button class="donebtn" data-done="${esc(x.id)}" aria-pressed="${isDone(x.id)}">${isDone(x.id)?'✓ Umgesetzt':'Umgesetzt?'}</button><button class="unfold" data-unfold="${esc(x.id)}" aria-expanded="false">Benoten ▾</button></div>`}
 <details class="why"><summary>Warum dieser Score</summary><div class="parts">${parts}</div>
 <ol class="srcs">${x.sources.map(s=>`<li><a href="${esc(safeUrl(s.link))}" target="_blank" rel="noopener">${esc(s.title)}</a> · ${esc(s.name)} · ${esc(ago(new Date(s.time)))}</li>`).join('')}</ol></details>${openSet.has(x.id)?`<button class="unfold" data-fold="${esc(x.id)}" aria-expanded="true">Einklappen ▴</button>`:''}`}
 </div></article>`}).join(''):'<p class="empty">Keine Meldungen für diese Filter.</p>';
