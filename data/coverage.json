@@ -228,5 +228,25 @@
 "Q": 8,
 "C": 6
 }
+},
+{
+"id": "e4ada8fb10",
+"t": "2026-12-06T21:48:46.805979+00:00",
+"title": "Ja Morant, Trail Blazers make unwanted NBA Cup history against Grizzlies",
+"bbw": "NBA - Cam Spencer überragt von der Bank: Memphis Grizzlies werfen Portland Trail Blazers aus dem NBA Cup",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:BasketNews.com",
+"star:Ja Morant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 7,
+"Q": 8,
+"C": 0
+}
 }
 ]
