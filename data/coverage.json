@@ -248,5 +248,46 @@
 "Q": 8,
 "C": 0
 }
+},
+{
+"id": "6da346b8da",
+"t": "2026-12-06T21:56:51.453168+00:00",
+"title": "Steph Curry Set to Return from Oblique Injury, Latest Rumors on Warriors Star's Status",
+"bbw": "NBA - Golden State Warriors hoffen auf Rückkehr von Stephen Curry gegen die New Orleans Pelicans",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Bleacher Report",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 7,
+"C": 15
+}
+},
+{
+"id": "05eb240d39",
+"t": "2026-12-06T21:56:51.453168+00:00",
+"title": "Klay Thompson sends message to Stephen Curry about breaking NBA 3-Point record",
+"bbw": "Nach Gratulation zu Dreier-Meilenstein: Curry verrät kuriose Antwort von Thompson",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:BasketNews.com",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 8,
+"C": 10
+}
 }
 ]
