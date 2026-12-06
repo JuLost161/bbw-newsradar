@@ -158,7 +158,15 @@ label.chk input{width:16px;height:16px;accent-color:var(--or)}
 .briefcard li .m{display:block;font-size:12.5px;color:var(--mute);font-weight:400}
 .briefcard li .de{color:var(--or);font-weight:700}
 .briefgo{display:block;width:100%;margin-top:18px;min-height:40px;font-weight:700;background:var(--ink);color:var(--bg);border-color:var(--ink)}
-#briefbtn{margin-left:auto}#briefbtn:not([hidden])+#reload{margin-left:6px}
+#aibtn{margin-left:auto;position:relative;display:inline-flex;align-items:center;justify-content:center;min-width:34px;padding:0 8px}
+#aibtn~#briefbtn,#aibtn~#reload{margin-left:6px}
+@media(max-width:760px){#aibtn{min-height:30px}}
+.ainew{position:absolute;top:3px;right:3px;width:8px;height:8px;border-radius:50%;background:var(--or)}
+.aicard li{display:block}.aicard .pt{font:700 17px/1 "Barlow Condensed",sans-serif;display:inline-block;min-width:34px}
+.aicard .pt.up{color:#43a047}.aicard .pt.dn{color:#e53935}
+.aicard .wg{display:grid;grid-template-columns:auto 1fr auto;gap:6px 10px;align-items:center;font-size:14px;margin-top:6px}
+.aicard .wg .bar{height:6px;background:var(--rule);border-radius:3px;position:relative}.aicard .wg .bar span{position:absolute;top:0;bottom:0;background:var(--or);border-radius:3px}
+.aicard details{margin-top:12px;font-size:13.5px}.aicard summary{cursor:pointer;color:var(--mute)}
 @media(max-width:760px){.briefbg{padding:0}.briefcard{border-radius:0;min-height:100%;padding:18px 16px calc(18px + env(safe-area-inset-bottom))}#briefbtn{min-height:30px;padding:0 8px;font-size:12px}}
 .h24{font-size:13px;color:var(--mute);margin:8px 0 0}
 .pgrp{font:700 12px Inter,sans-serif;letter-spacing:.08em;color:var(--mute);margin:14px 0 2px;text-transform:uppercase}
@@ -265,7 +273,7 @@ td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 <header>
 <h1>BBW Newsradar</h1>
 <div class="status" id="status"><span>Lade Daten …</span></div>
-<button id="briefbtn" title="Morgen-Briefing öffnen" hidden>Briefing</button><button id="reload" title="Neuen Datenlauf starten"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>Aktualisieren</button>
+<button id="aibtn" class="iconbtn" title="KI-Erkenntnisse aus Noten und Kommentaren" aria-label="KI-Erkenntnisse aus Noten und Kommentaren"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1 2V16h5.2v-.2c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></svg><i class="ainew" id="ainew" hidden></i></button><button id="briefbtn" title="Morgen-Briefing öffnen" hidden>Briefing</button><button id="reload" title="Neuen Datenlauf starten"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>Aktualisieren</button>
 </header>
 <nav class="mtabs" aria-label="Bereiche"><button data-p="0" aria-current="true">News</button><button data-p="1">Ergebnisse</button></nav>
 
@@ -370,6 +378,7 @@ td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 <div class="mdots" aria-hidden="true"><i class="on"></i><i></i></div>
 <div class="sheetbg" id="sheetbg" hidden></div>
 <div class="briefbg" id="brief" hidden><div class="briefcard" role="dialog" aria-modal="true" aria-labelledby="brief-h"><div id="brief-body"></div><button class="briefgo" id="brief-go">Zum Radar</button></div></div>
+<div class="briefbg" id="ai" hidden><div class="briefcard aicard" role="dialog" aria-modal="true" aria-labelledby="ai-h"><div id="ai-body"></div><button class="briefgo" id="ai-close">Schließen</button></div></div>
 <div class="toast" id="toast" role="status"></div>
 
 <script>
@@ -400,6 +409,29 @@ try{fb=JSON.parse(localStorage.getItem('bbw-grade')||'{}')}catch(e){}
 // merk.py speichert den Stand bei jedem Lauf dauerhaft (merk.json). Die Seite verbindet beides, neueste Änderung gewinnt.
 // Morgen-Briefing: briefing.py baut es ab 6 Uhr aus der vergangenen Nacht (22–6 Uhr). Beim ersten Öffnen des Tages
 // erscheint es als Startbildschirm, danach über den Knopf „Briefing“ oben.
+// KI-Erkenntnisse: Tagesanalyse von rules.py (Erkenntnisse, Regeländerungen) plus aktive Regeln und gelernte Gewichte.
+const WN={G:'Deutscher Bezug',K:'Wettbewerb',T:'Nachrichtentyp',S:'Star',Q:'Quelle',C:'Bestätigung durch mehrere Quellen'};
+function showAI(){
+  const L=D.learning||{},I=L.insights||[],h=I[0],W=L.weights||{},R=[...(L.rules||[])].sort((a,b)=>b.points-a.points);
+  const day=iso=>new Date(iso).toLocaleString('de-DE',{weekday:'short',day:'numeric',month:'numeric',hour:'2-digit',minute:'2-digit'})+' Uhr';
+  const pt=p=>`<span class="pt ${p>0?'up':'dn'}">${p>0?'+':''}${Math.round(p)}</span>`;
+  const findings=x=>x.findings&&x.findings.length?`<ul>${x.findings.map(f=>`<li>${esc(f)}</li>`).join('')}</ul>`:'<p class="bd">Keine neuen Erkenntnisse an diesem Tag.</p>';
+  const changes=x=>{const c=[...(x.added||[]).map(r=>`<li>${pt(r.points)}<b>Neu:</b> ${esc(r.reason)}</li>`),...(x.changed||[]).map(r=>`<li>${pt(r.points)}<b>Angepasst</b> (vorher ${r.from>0?'+':''}${Math.round(r.from)}): ${esc(r.reason)}</li>`),...(x.removed||[]).map(r=>`<li><span class="pt">–</span><b>Entfernt:</b> ${esc(r.reason)}</li>`)];return c.length?`<h3>Änderungen am Score</h3><ul>${c.join('')}</ul>`:''};
+  $('ai-body').innerHTML=`<h2 id="ai-h">Was die KI gelernt hat</h2>
+<div class="bd">${h?`Letzte Analyse ${esc(day(h.at))} · ${h.comments} Kommentare · ${h.grades} Noten ohne Kommentar · ${h.covered} umgesetzte Themen`:`Bisher ${L.graded||0} benotete Themen und ${L.comments||0} Kommentare. Die nächste Tagesanalyse läuft ab 5 Uhr.`}</div>
+${h?`<h3>Erkenntnisse</h3>${findings(h)}${changes(h)}`:''}
+<h3>Aktive Regeln (${R.length})</h3>${R.length?`<ul>${R.map(r=>`<li>${pt(r.points)}${esc(r.reason)}</li>`).join('')}</ul>`:'<p class="bd">Noch keine Regeln.</p>'}
+<h3>Gewichtung der Bausteine</h3><p class="bd">1,00 = Standard. Gelernt aus ${L.graded||0} Noten${L.covered?' und '+L.covered+' umgesetzten Themen':''}${(L.graded||0)<8?'; die Gewichte passen sich ab 8 Noten an':''}.</p>
+<div class="wg">${Object.keys(WN).filter(k=>W[k]!==undefined).map(k=>`<span>${WN[k]}</span><div class="bar"><span style="left:${Math.min(50,W[k]/1.6*50)}%;right:${100-Math.max(50,W[k]/1.6*50)}%"></span></div><b>×${fmtW(W[k])}</b>`).join('')}</div>
+${I.length>1?`<details><summary>Frühere Analysen</summary>${I.slice(1).map(x=>`<h3>${esc(day(x.at))}</h3>${findings(x)}${changes(x)}`).join('')}</details>`:''}`;
+  $('ai').hidden=false;$('ai').scrollTop=0;$('ai-close').focus({preventScroll:true});
+  if(h)localStorage.setItem('bbw-ai-seen',h.at);$('ainew').hidden=true;
+}
+function markAI(){const h=((D.learning||{}).insights||[])[0];$('ainew').hidden=!h||localStorage.getItem('bbw-ai-seen')===h.at}
+$('aibtn').addEventListener('click',showAI);
+$('ai-close').addEventListener('click',()=>{$('ai').hidden=true});
+$('ai').addEventListener('click',e=>{if(e.target.id==='ai')$('ai').hidden=true});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')$('ai').hidden=true});
 let BR=null;
 function showBrief(){
   const b=BR;if(!b)return;
@@ -549,7 +581,7 @@ function renderStatus(){
   if(!D)return;
   const gen=new Date(D.generated),age=(Date.now()-gen)/60000,hm=d=>d.toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'});
   const next=new Date(gen.getTime()+20*60000),late=Date.now()>next.getTime();
-  $('status').innerHTML=`<span><i class="dot${age>60?' old':''}"></i>Daten von <b>${esc(hm(gen))} Uhr</b> (${esc(ago(gen))})</span><span>Nächstes Update: <b>${late?'jeden Moment':'gegen '+esc(hm(next))+' Uhr'}</b></span><span><b>${D.articlesScanned}</b> Artikel aus <b>${D.sourcesOk.length}</b> Quellen</span>`;
+  $('status').innerHTML=`<span><i class="dot${age>60?' old':''}"></i>Daten von <b>${esc(hm(gen))} Uhr</b> (${esc(ago(gen))})</span><span>Nächstes Update: <b>${late?'jeden Moment':'gegen '+esc(hm(next))+' Uhr'}</b></span>`;
 }
 setInterval(renderStatus,30000);
 // Vorschau: Spiele der nächsten 24 Stunden, gruppiert nach Tageszeit (deutsche Zeit)
@@ -667,7 +699,7 @@ async function load(manual){
     $('n-res').textContent=D.results.length+' Spiele'+(D.results.some(g=>g.state==='live')?' · live':'');
     fill('fComp',[...new Set(D.items.map(x=>x.comp))].sort());
     fill('rComp',[...new Set(D.results.map(x=>x.comp))].sort());
-    renderNews();renderDays();renderRes();renderLearned();syncMerk();loadBrief();
+    renderNews();renderDays();renderRes();renderLearned();syncMerk();loadBrief();markAI();
     if(manual)toast(prev===D.generated?'Schon aktuell, der nächste Datenlauf kommt in Kürze':'Neue Daten geladen');
   }catch(e){$('status').textContent='Die Daten konnten nicht geladen werden. Bitte später erneut versuchen.'}
   btn.classList.remove('spin');

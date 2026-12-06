@@ -282,6 +282,14 @@ def freshness(hours):
 
 BBL_GAME = re.compile(r"deklass|besieg|schläg|schlag|bezwing|unterl[ie]|verlier|gewinn|sieg|niederlage|pleite|triumph|krimi|\bgegen\b|\bvs\.?\b|\d{2,3}\s*[:\-]\s*\d{2,3}|spielbericht|nachbericht|vorbericht", re.I)
 
+def insights_recent():
+    """Letzte Tagesanalysen der KI (rules.py) für den Knopf „KI-Erkenntnisse“ auf der Website."""
+    try:
+        return json.load(open(os.path.join(HERE, "data", "insights.json"), encoding="utf-8"))[-7:][::-1]
+    except Exception:
+        return []
+
+
 def main():
     global LEARN
     import feedback
@@ -430,7 +438,7 @@ def main():
     for x in out:
         x.pop("articleDesc", None)
     res = {"generated": NOW.isoformat(), "runtimeSec": round(time.time() - t0, 1), "articlesScanned": len(items),
-           "sourcesOk": ok, "sourcesFailed": failed, "bbwChecked": len(bbw), "feedbackTopic": CFG["feedback"]["topic"], "learning": {"graded": LEARN.n, "covered": LEARN.covered, "weights": LEARN.weights, "rules": [{k: r[k] for k in ("if", "unless", "points", "reason")} for r in LEARN.rules]}, "dateCheck": vstat, "summaryStatus": sstat, "dedupeStatus": dstat, "coverageCheck": cstat, "items": out[:160]}
+           "sourcesOk": ok, "sourcesFailed": failed, "bbwChecked": len(bbw), "feedbackTopic": CFG["feedback"]["topic"], "learning": {"graded": LEARN.n, "covered": LEARN.covered, "weights": LEARN.weights, "insights": insights_recent(), "comments": sum(1 for e in __import__("feedback").latest().values() if e["comment"]), "rules": [{k: r[k] for k in ("if", "unless", "points", "reason")} for r in LEARN.rules]}, "dateCheck": vstat, "summaryStatus": sstat, "dedupeStatus": dstat, "coverageCheck": cstat, "items": out[:160]}
     try:
         import results
         res.update(results.run(CFG))

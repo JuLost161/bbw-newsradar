@@ -13,6 +13,7 @@ import feedback
 HERE = os.path.dirname(os.path.abspath(__file__))
 RULES = feedback.RULES
 PENDING = os.path.join(HERE, "data", "rules_pending.json")
+INSIGHTS = os.path.join(HERE, "data", "insights.json")  # Verlauf der Tagesanalysen für die Website (KI-Erkenntnisse)
 
 SYSTEM = """Du pflegst den Bewertungsalgorithmus eines Newsradars für basketball-world.news (deutsches Basketball-Portal).
 Jedes Thema hat Merkmale: comp:<Wettbewerb>, type:<Nachrichtentyp>, src:<Quelle>, ger:<deutscher Spieler/Klub/Team mit Deutschland-Bezug>, star:<Star>.
@@ -27,7 +28,9 @@ Regeln:
 - Ausdrückliche Kommentare der Redaktion wiegen schwerer als Muster aus Schlagzeilen.
 - Bestehende Regeln behalten, außer ein neuer Kommentar widerspricht ihnen; dann anpassen oder entfernen.
 - Merkmale möglichst aus den mitgelieferten Themen übernehmen (exakte Schreibweise).
-- Gib die vollständige neue Regelliste zurück (alte und neue)."""
+- Gib die vollständige neue Regelliste zurück (alte und neue).
+Zusätzlich: erkenntnisse = 2 bis 5 kurze deutsche Sätze für die Redaktion, was die heutige Auswertung über ihre Vorlieben zeigt
+(z. B. „Highlight-Videos werden durchweg schlecht benotet“). Konkret, belegt durch die Daten, ohne Technik-Begriffe."""
 
 SCHEMA = {
     "type": "object",
@@ -36,8 +39,9 @@ SCHEMA = {
         "properties": {"if": {"type": "array", "items": {"type": "string"}},
                        "unless": {"type": "array", "items": {"type": "string"}},
                        "points": {"type": "number"}, "reason": {"type": "string"}},
-        "required": ["if", "unless", "points", "reason"], "additionalProperties": False}}},
-    "required": ["rules"], "additionalProperties": False,
+        "required": ["if", "unless", "points", "reason"], "additionalProperties": False}},
+        "erkenntnisse": {"type": "array", "items": {"type": "string"}}},
+    "required": ["rules", "erkenntnisse"], "additionalProperties": False,
 }
 
 
@@ -81,6 +85,20 @@ def run(force=False):
             out.append({"if": [str(c)[:80] for c in r["if"]][:5], "unless": [str(c)[:80] for c in r.get("unless", [])][:5],
                         "points": max(-20, min(20, float(r.get("points", 0)))), "reason": str(r["reason"])[:160], "kind": "news"})
     json.dump(out, open(RULES, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    # Was hat sich gegenüber gestern geändert? (Regeln gleich, wenn Bedingungen gleich sind)
+    key = lambda r: (tuple(sorted(r["if"])), tuple(sorted(r.get("unless", []))))
+    old = {key(r): r for r in rules}
+    new = {key(r): r for r in out}
+    brief = lambda r: {"points": r["points"], "reason": r["reason"]}
+    hist = load(INSIGHTS, [])
+    hist = [h for h in hist if h.get("day") != today] + [{
+        "day": today, "at": now.isoformat(timespec="minutes"), "comments": len(comments), "grades": len(grades), "covered": len(covered),
+        "findings": [str(x)[:220] for x in data.get("erkenntnisse", [])][:5],
+        "added": [brief(r) for k, r in new.items() if k not in old],
+        "removed": [brief(r) for k, r in old.items() if k not in new],
+        "changed": [{"reason": r["reason"], "from": old[k]["points"], "points": r["points"]} for k, r in new.items()
+                    if k in old and old[k]["points"] != r["points"]]}]
+    json.dump(hist[-30:], open(INSIGHTS, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump({"day": today, "at": now.isoformat(timespec="minutes"), "comments": len(comments), "grades": len(grades),
                "covered": len(covered), "open": []}, open(PENDING, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("Tagesanalyse:", len(comments), "Kommentare,", len(grades), "Noten,", len(covered), "umgesetzte Themen ->", len(out), "Regeln")
