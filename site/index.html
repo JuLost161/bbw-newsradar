@@ -371,7 +371,7 @@ function renderDays(){
   for(let i=0;i<7;i++){const d=new Date(today.getTime()-i*864e5);days.push([d.toLocaleDateString('sv-SE',{timeZone:'Europe/Berlin'}),i===0?'Heute':i===1?'Gestern':d.toLocaleDateString('de-DE',{weekday:'short',day:'2-digit',month:'2-digit',timeZone:'Europe/Berlin'})])}
   const nLive=(D.results||[]).filter(g=>g.state==='live').length;
   if(dayAuto||daySel===null||(daySel==='live'&&!nLive))daySel=nLive?'live':days[0][0];
-  const cnt=k=>(D.results||[]).filter(g=>dayKey(g.start)===k).length;
+  const cnt=k=>(D.results||[]).filter(g=>g.state!=='live'&&dayKey(g.start)===k).length;  // laufende Spiele stehen nur unter „Live“
   $('days').innerHTML=`<button class="chip" data-day="next" aria-pressed="${daySel==='next'}"><b>${(D.upcoming||[]).length}</b>Nächste 24 Std.</button>`
     +`<button class="chip lvchip" data-day="live" aria-pressed="${daySel==='live'}"${nLive?'':' disabled style="opacity:.4"'}><b>${nLive}</b><i class="ldot"></i>Live</button>`
     +days.map(([k,l])=>`<button class="chip" data-day="${k}" aria-pressed="${daySel===k}"${cnt(k)||daySel===k?'':' disabled style="opacity:.4"'}><b>${cnt(k)}</b>${esc(l)}</button>`).join('')
@@ -382,13 +382,13 @@ try{fb=JSON.parse(localStorage.getItem('bbw-grade')||'{}')}catch(e){}
 let merk={};try{merk=JSON.parse(localStorage.getItem('bbw-merk')||'{}')}catch(e){}
 function toggleMerk(id){
   if(merk[id])delete merk[id];
-  else{const x=(D.items||[]).find(i=>i.id===id);if(!x)return;merk[id]={title:x.title,link:x.link,source:x.source,t:Date.now()}}
+  else{const x=(D.items||[]).find(i=>i.id===id);if(!x)return;merk[id]={title:x.title,link:realLink(x),source:x.source,t:Date.now()}}
   localStorage.setItem('bbw-merk',JSON.stringify(merk));renderNews();
 }
 function renderMerk(){
   const E=Object.entries(merk).sort((a,b)=>b[1].t-a[1].t);
   $('n-merk').textContent=E.length;$('merk').hidden=!E.length;$('merk-n').textContent='('+E.length+')';
-  $('merk-list').innerHTML=E.map(([id,m])=>`<li><div><a class="mt" href="${esc(safeUrl(m.link))}" target="_blank" rel="noopener">${esc(m.title)}</a><span class="mm">${esc(m.source)} · gemerkt ${esc(knownAt(new Date(m.t).toISOString()))}${(D.items||[]).some(i=>i.id===id)?'':' · nicht mehr im Radar'}</span></div><a class="write" href="${esc(claudeUrl(m))}">News schreiben ↗</a><button class="rm" data-merk="${esc(id)}" aria-label="Von der Merkliste entfernen">×</button></li>`).join('');
+  $('merk-list').innerHTML=E.map(([id,m])=>`<li><div><a class="mt" href="${esc(safeUrl(m.link))}" target="_blank" rel="noopener">${esc(m.title)}</a><span class="mm">${esc(m.source)} · gemerkt ${esc(knownAt(new Date(m.t).toISOString()))}${(D.items||[]).some(i=>i.id===id)?'':' · nicht mehr im Radar'}</span></div><a class="write" href="${esc(claudeUrl(m))}" data-cmd="${esc('/news '+(m.link||''))}">News schreiben ↗</a><button class="rm" data-merk="${esc(id)}" aria-label="Von der Merkliste entfernen">×</button></li>`).join('');
 }
 
 // ---------- Feedback: Note 1–6 + Kommentar ----------
@@ -415,9 +415,15 @@ document.addEventListener('submit',e=>{const f=e.target.closest('[data-cform]');
 
 // ---------- News ----------
 const knownAt=iso=>{const d=new Date(iso),hm=d.toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'})+' Uhr';return dayKey(iso)===dayKey(new Date().toISOString())?hm:d.toLocaleDateString('de-DE',{weekday:'short',day:'2-digit',month:'2-digit'})+', '+hm};
-// Öffnet den normalen Claude-Chat in der App mit Auftrag für den News-Skill und dem Link.
-// (Die App nimmt Anfragen, die mit „/“ beginnen, über Links nicht an, daher der kurze Satz davor.)
-const claudeUrl=x=>'claude://claude.ai/new?q='+encodeURIComponent('Nutze den News-Skill: '+x.link);
+// „News schreiben“: kopiert „/news <Artikel-Link>“ in die Zwischenablage und öffnet einen neuen Claude-Chat.
+// Die Claude-App lässt Befehle mit „/“ aus Links bewusst nicht vorausfüllen, darum der Weg über die Zwischenablage.
+// Link: wenn möglich der direkte Link einer Quelle statt des verschlüsselten Google-News-Links.
+const realLink=x=>((x.sources||[]).find(s=>s.link&&!/news\.google\./.test(s.link))||{}).link||x.link;
+const claudeUrl=()=>'claude://claude.ai/new';
+document.addEventListener('click',e=>{const a=e.target.closest('a.write[data-cmd]');if(!a)return;
+  const t=a.dataset.cmd,old=()=>{const ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand('copy')}catch(_){}ta.remove()};
+  try{navigator.clipboard.writeText(t).catch(old)}catch(_){old()}
+  toast('„/news …“ kopiert – im Chat mit ⌘V einfügen');});
 function renderNews(){
   if(!D)return;
   const fc=$('fComp').value,q=$('fQ').value.trim().toLowerCase(),de=$('fDe').checked,nw=$('fNew').checked,hg=$('fGraded').checked;
@@ -442,7 +448,7 @@ function renderNews(){
 ${x.summary?`<p class="sum">${esc(x.summary)}</p>`:''}
 <div class="tags"><span class="tag">${esc(x.comp)}</span><span class="tag">${esc(x.type)}</span>${x.german.slice(0,4).map(g=>`<span class="tag de">${esc(g)}</span>`).join('')}</div>
 ${x.covered?`<div class="cov">↗ Unser Artikel: <a href="${esc(safeUrl(x.covered.url))}" target="_blank" rel="noopener">${esc(x.covered.title)}</a></div>`:''}
-<div class="fbrow"><span>Relevanz:</span><span class="grades" role="group" aria-label="Note von 1 sehr relevant bis 6 nicht relevant">${[1,2,3,4,5,6].map(n=>`<button data-grade="${n}" data-id="${esc(x.id)}" aria-pressed="${f.grade===n}" title="${n===1?'sehr relevant':n===6?'überhaupt nicht relevant':'Note '+n}">${n}</button>`).join('')}</span><button data-merk="${esc(x.id)}" aria-pressed="${!!merk[x.id]}">${merk[x.id]?'★ Gemerkt':'☆ Merken'}</button><a class="write" href="${esc(claudeUrl(x))}" title="Öffnet den Claude-Chat mit dem News-Skill und dem Link">News schreiben ↗</a><button data-cmt="${esc(x.id)}">${f.comment?'Kommentar ändern':'Kommentar'}</button>${f.comment?`<span class="mycmt">„${esc(f.comment)}“</span>`:''}
+<div class="fbrow"><span>Relevanz:</span><span class="grades" role="group" aria-label="Note von 1 sehr relevant bis 6 nicht relevant">${[1,2,3,4,5,6].map(n=>`<button data-grade="${n}" data-id="${esc(x.id)}" aria-pressed="${f.grade===n}" title="${n===1?'sehr relevant':n===6?'überhaupt nicht relevant':'Note '+n}">${n}</button>`).join('')}</span><button data-merk="${esc(x.id)}" aria-pressed="${!!merk[x.id]}">${merk[x.id]?'★ Gemerkt':'☆ Merken'}</button><a class="write" href="${esc(claudeUrl(x))}" data-cmd="${esc('/news '+realLink(x))}" title="Kopiert „/news“ + Artikel-Link und öffnet einen neuen Claude-Chat">News schreiben ↗</a><button data-cmt="${esc(x.id)}">${f.comment?'Kommentar ändern':'Kommentar'}</button>${f.comment?`<span class="mycmt">„${esc(f.comment)}“</span>`:''}
 <form class="cmt" id="c-${esc(x.id)}" data-cform="${esc(x.id)}" hidden><input type="text" maxlength="400" placeholder="z. B. wenig relevant, bei den Nets zählt vor allem Moritz Wagner" value="${esc(f.comment||'')}" aria-label="Kommentar"><button>Senden</button></form></div>
 <details class="why"><summary>Warum dieser Score</summary><div class="parts">${parts}</div>
 <ol class="srcs">${x.sources.map(s=>`<li><a href="${esc(safeUrl(s.link))}" target="_blank" rel="noopener">${esc(s.title)}</a> · ${esc(s.name)} · ${esc(ago(new Date(s.time)))}</li>`).join('')}</ol></details>
@@ -499,7 +505,7 @@ function renderRes(){
   $('days').hidden=!flt;$('rfilters').hidden=!flt;$('h24').hidden=flt;$('rfbtn').hidden=!flt;
   if(flt&&daySel==='next'){renderPreview($('rlist'),false);return}
   if(rview==='games'){
-    let L=R.filter(g=>(!daySel||(daySel==='live'?g.state==='live':dayKey(g.start)===daySel))&&(!fc||g.comp===fc)&&(!de||g.parts.D>0||g.germans.length)&&match(g.home.name+' '+g.away.name+' '+g.reasons.join(' ')+' '+g.germans.map(x=>x.name).join(' ')));
+    let L=R.filter(g=>(!daySel||(daySel==='live'?g.state==='live':g.state!=='live'&&dayKey(g.start)===daySel))&&(!fc||g.comp===fc)&&(!de||g.parts.D>0||g.germans.length)&&match(g.home.name+' '+g.away.name+' '+g.reasons.join(' ')+' '+g.germans.map(x=>x.name).join(' ')));
     if($('rSort').value)L=[...L].sort((a,b)=>gEnd(b)-gEnd(a));
     $('rlist').innerHTML=L.length?L.map(g=>{
       const hw=g.home.score>g.away.score,fin=g.state==='final';
