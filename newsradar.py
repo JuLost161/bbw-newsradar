@@ -351,11 +351,21 @@ def main():
             x["parts"]["C"] = C
             th = CFG["thresholds"]
             x["tier"] = "top" if x["score"] >= th["top"] else "wichtig" if x["score"] >= th["wichtig"] else "beobachten" if x["score"] >= th["beobachten"] else "rest"
+    # Breaking News: Score ab 80 oder ein NBA-Trade (keine Trade-Ideen oder -Gerüchte); „known“ = erste Meldung
+    TRADE = re.compile(r"\btrad(e|es|ed|ing)\b.*\bto\b|\btraded\b|\bacquir(e|es|ed|ing)\b|\bswap\b|deal (sends|that sends)|agree(d|s)? to (a )?trade|getauscht|Trade perfekt", re.I)
+    NOT_TRADE = re.compile(r"trade (idea|package|target|candidate|market|talks|rumou?rs?|proposal|machine|value|request|deadline)|mock|could|should|would|might|possible|potential|eye|interest|explor|ideas?\b|grade|winners|losers|\?", re.I)
+    def mark_breaking(x):
+        trade = x["comp"] == "NBA" and x["type"] != "Meinung" and any(TRADE.search(t) and not NOT_TRADE.search(t) for t in [x["title"]] + [s["title"] for s in x["sources"][:4]])
+        x["breaking"] = "Trade" if trade else ("Score" if x["score"] >= 80 else None)
+        if x["breaking"]:
+            x["known"] = min(s["time"] for s in x["sources"])
     try:  # Doppelungen, die die Wortähnlichkeit nicht erkennt, prüft Claude
         import dedupe
         out, dstat = dedupe.merge(out, rescore)
     except Exception as e:
         dstat = {"fehler": str(e)[:100]}
+    for x in out:
+        mark_breaking(x)
     remember_coverage(out, bbw)
     try:  # echtes Erscheinungsdatum prüfen (Google News meldet Altartikel teils als neu)
         import verify

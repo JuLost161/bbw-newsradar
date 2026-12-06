@@ -68,6 +68,36 @@ def game_score(s):
             + 0.3 * s["dreb"] + s["stl"] + 0.7 * s["ast"] + 0.7 * s["blk"] - 0.4 * s["pf"] - s["to"])
 
 
+PERF_COMP = {"NBA": 1.0, "EuroLeague": 0.9, "Nationalteams": 0.85, "EuroCup": 0.75, "BBL": 0.75, "BBL-Pokal": 0.75, "BCL": 0.7, "WNBA": 0.6}
+STAT_KEYS = ("min", "pts", "reb", "ast", "stl", "blk", "to", "fgm", "fga", "tpm", "tpa", "ftm", "fta")
+
+
+def performance(gs, st, comp, star=False):
+    """Rang einer Einzelleistung: Game Score plus Bonus für besondere Werte, gewichtet nach Wettbewerb und Starstatus.
+    Gibt (Wert, Etikett) zurück, z. B. (52.3, "Triple-Double") oder (41.0, "42 PTS")."""
+    pts, reb, ast, stl, blk, tpm = (st.get(k, 0) for k in ("pts", "reb", "ast", "stl", "blk", "tpm"))
+    tens = sum(v >= 10 for v in (pts, reb, ast, stl, blk))
+    bonus, tags = 0, []
+    if tens >= 3: bonus += 10; tags.append("Triple-Double")
+    if pts >= 50: bonus += 15
+    elif pts >= 40: bonus += 8
+    elif pts >= 30: bonus += 3
+    if pts >= 20 and reb >= 20: bonus += 6; tags.append("20/20")
+    if ast >= 15: bonus += 5; tags.append("%d AST" % ast)
+    if reb >= 18 and "20/20" not in tags: bonus += 4; tags.append("%d REB" % reb)
+    if blk >= 7: bonus += 5; tags.append("%d BLK" % blk)
+    if stl >= 6: bonus += 4; tags.append("%d STL" % stl)
+    if tpm >= 9: bonus += 5; tags.append("%d Dreier" % tpm)
+    if pts >= 30 or not tags:
+        tags.insert(0 if pts >= 40 else len(tags), "%d PTS" % pts)
+    if tens == 2 and "Triple-Double" not in tags:
+        tags.append("Double-Double")
+    val = (gs + bonus) * PERF_COMP.get(comp, 0.6) * (1.15 if star else 1.0)
+    if "Triple-Double" in tags and pts >= 30:  # „45 PTS · Triple-Double“
+        tags.remove("%d PTS" % pts); tags.insert(0, "%d PTS" % pts)
+    return round(val, 1), " · ".join(tags[:2])
+
+
 def line_text(s):
     parts = ["%d Pkt" % s["pts"], "%d Reb" % s["reb"], "%d Ast" % s["ast"]]
     if s["stl"] >= 3: parts.append("%d Stl" % s["stl"])
@@ -426,7 +456,8 @@ def run(cfg):
                       "covered": c["tab"] == "bericht", "players": []})
     global HOME_CLUBS
     HOME_CLUBS = [norm(k) for k in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "config.json"), encoding="utf-8"))["german_clubs"] if len(norm(k)) >= 5]
-    out, germans = [], []
+    out, germans, perfs = [], [], []
+    STARS = [k for k in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "config.json"), encoding="utf-8"))["stars"] if len(k) > 4]
     for g in games:
         try:
             start = datetime.fromisoformat(g["start"].replace("Z", "+00:00"))
@@ -464,6 +495,23 @@ def run(cfg):
                 "note": g.get("note", ""), "link": g.get("link") or g.get("bbw") or "", "bbw": g.get("bbw"), "covered": bool(g.get("covered")),
                 "boxscore": bool(g.get("players")), "top": top_lines(g), **a}
         out.append(item)
+        # Besondere Leistungen nicht-deutscher Spieler (nur in Wettbewerben, in denen das ganze Spiel zählt)
+        if g["comp"] not in ONLY_GERMANS and g["state"] in ("final", "live"):
+            gnames = {norm(l["name"]) for l in a["germans"]}
+            for pl in g.get("players") or []:
+                if pl.get("dnp") or norm(pl["name"]) in gnames or not pl.get("s"):
+                    continue
+                st = {k: pl["s"].get(k, 0) for k in STAT_KEYS}
+                star = any(k.lower() in pl["name"].lower() for k in STARS)
+                val, tag = performance(game_score(pl["s"]), st, g["comp"], star)
+                if val < 22:
+                    continue
+                home = norm(pl["team"])[:5] in norm(g["home"]["name"]) or norm(g["home"]["short"])[:5] in norm(pl["team"])
+                perfs.append({"name": pl["name"], "team": pl["team"], "comp": g["comp"], "st": st, "gs": round(game_score(pl["s"]), 1),
+                              "text": line_text(pl["s"]), "perf": val, "tag": tag, "star": star, "de": False,
+                              "opp": g["away"]["short"] if home else g["home"]["short"],
+                              "won": ((g["home"]["score"] > g["away"]["score"]) == home) if g["state"] == "final" else None,
+                              "result": "%d:%d" % (g["home"]["score"], g["away"]["score"]), "start": g["start"], "key": g["key"], "link": item["link"]})
         for l in a["germans"]:
             if g["comp"] in DOMESTIC or l["team"] == "Germany" or any(c in norm(l["team"]) for c in HOME_CLUBS):
                 continue  # nur Deutsche im Ausland
@@ -475,7 +523,18 @@ def run(cfg):
                             "result": "%d:%d" % (g["home"]["score"], g["away"]["score"]), "start": g["start"], "key": g["key"], "link": item["link"]})
     out.sort(key=lambda x: -x["score"])
     germans.sort(key=lambda l: (l["dnp"], -l["gs"]))
-    return {"results": out[: rc["max_games"]], "germanLines": germans, "resultSources": status}
+    for l in germans:
+        if not l["dnp"] and l.get("st"):
+            l["perf"], l["tag"] = performance(l["gs"], l["st"], l["comp"])
+            l["de"] = True
+    # je Tag (deutsche Zeit) die 12 besten Leistungen behalten; die Seite zeigt davon die Top 10 plus alle Deutschen
+    by_day = {}
+    for p in sorted(perfs, key=lambda p: -p["perf"]):
+        d = datetime.fromisoformat(p["start"].replace("Z", "+00:00")).astimezone(BERLIN).date().isoformat()
+        if len(by_day.setdefault(d, [])) < 12:
+            by_day[d].append(p)
+    tops = sorted((p for v in by_day.values() for p in v), key=lambda p: -p["perf"])
+    return {"results": out[: rc["max_games"]], "germanLines": germans, "topLines": tops, "resultSources": status}
 
 
 if __name__ == "__main__":

@@ -123,6 +123,19 @@ label.chk input{width:16px;height:16px;accent-color:var(--or)}
 .live{display:inline-block;font:700 10.5px Inter,sans-serif;letter-spacing:.06em;background:#c62828;color:#fff;padding:2px 5px;border-radius:3px;vertical-align:3px;margin-right:7px}
 .meta{font-size:13px;color:var(--mute);margin-top:2px}
 .ok{color:var(--good)}
+.tlist{list-style:none;margin:0;padding:0}
+.trow{display:grid;grid-template-columns:26px 34px minmax(0,1fr) auto;gap:4px 10px;align-items:center;padding:9px 2px;border-bottom:1px solid var(--rule)}
+.trow .rk{font:700 20px/1 "Barlow Condensed",sans-serif;color:var(--mute);text-align:right}
+.trow .nm{font-weight:700;font-size:15.5px}.trow .nm.de{color:var(--or)}
+.ttag{display:inline-block;font:700 12px Inter,sans-serif;padding:1px 7px;border-radius:4px;background:var(--panel);border:1px solid var(--rule);margin-left:6px;white-space:nowrap}
+.trow.de .ttag{background:color-mix(in srgb,var(--or) 16%,transparent);border-color:transparent}
+.trow .meta{font-size:12.5px;color:var(--mute);margin-top:2px}
+.trow a.bx{font-size:12px;white-space:nowrap}
+.brk{display:inline-flex;align-items:center;gap:5px;font:700 11px Inter,sans-serif;letter-spacing:.06em;background:#d81b1b;color:#fff;padding:2px 7px;border-radius:4px}
+.brk i{width:7px;height:7px;border-radius:50%;background:#fff;animation:pulse 1.2s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.25}}
+.item.breaking .sc{color:#e53935!important}
+.known{font-size:12px;font-weight:700;color:#e53935}
 .tops{margin:5px 0 0;font-size:13.5px;color:var(--mute)}
 .tops b{color:var(--ink);font-weight:600}
 .glines{margin:6px 0 0;padding:0;list-style:none;font-size:14px}
@@ -191,7 +204,7 @@ td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 <section class="col" aria-labelledby="h-res">
 <div class="colhead">
 <h2 id="h-res">Ergebnisse <small id="n-res"></small></h2>
-<div class="sub" role="tablist"><button role="tab" data-v="games" aria-selected="true">Spiele</button><button role="tab" data-v="ger" aria-selected="false">Deutsche im Einsatz</button></div>
+<div class="sub" role="tablist"><button role="tab" data-v="top" aria-selected="true">Top-Leistungen</button><button role="tab" data-v="games" aria-selected="false">Spiele</button><button role="tab" data-v="ger" aria-selected="false">Deutsche im Einsatz</button></div>
 <div class="chips" id="days" role="group" aria-label="Tag"></div>
 <div class="filters" id="rfilters">
 <select id="rSort" aria-label="Sortierung"><option value="">Nach Score</option><option value="t">Zuletzt beendet zuerst</option></select>
@@ -202,7 +215,8 @@ td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 </div>
 <p class="warn" id="rwarn" hidden></p>
 </div>
-<div id="rlist"></div>
+<ul id="tlist" class="tlist"></ul>
+<div id="rlist" hidden></div>
 <div id="glist" hidden></div>
 </section>
 </main>
@@ -272,7 +286,7 @@ const ago=t=>{const m=Math.round((Date.now()-t)/60000);if(m<1)return 'gerade ebe
 const toast=t=>{const e=$('toast');e.textContent=t;e.classList.add('on');setTimeout(()=>e.classList.remove('on'),2000)};
 const tierOf=s=>s>=70?'top':s>=50?'wichtig':s>=35?'beobachten':'rest';
 const PART=[['G','Deutscher Bezug',40],['K','Wettbewerb',15],['T','Nachrichtentyp',20],['S','Starfaktor',10],['Q','Quelle',10],['C','Bestätigung',15]];
-let D=null,tierSel='',rview='games',fb={},daySel='';
+let D=null,tierSel='',rview='top',fb={},daySel='';
 const dayKey=iso=>new Date(iso).toLocaleDateString('sv-SE',{timeZone:'Europe/Berlin'});
 function renderDays(){
   const today=new Date(),days=[];
@@ -304,6 +318,7 @@ document.addEventListener('click',e=>{
 document.addEventListener('submit',e=>{const f=e.target.closest('[data-cform]');if(!f)return;e.preventDefault();const v=f.querySelector('input').value.trim();if(!v)return;sendFb(f.dataset.cform,undefined,v);});
 
 // ---------- News ----------
+const knownAt=iso=>{const d=new Date(iso),hm=d.toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'})+' Uhr';return dayKey(iso)===dayKey(new Date().toISOString())?hm:d.toLocaleDateString('de-DE',{weekday:'short',day:'2-digit',month:'2-digit'})+', '+hm};
 // Öffnet die Claude-App (Code-Bereich, wo die Redaktions-Skills liegen) mit „/news <Link>“
 const claudeUrl=x=>'claude://code/new?q='+encodeURIComponent('/news '+x.link);
 function renderNews(){
@@ -313,6 +328,7 @@ function renderNews(){
   for(const t of ['top','wichtig','beobachten','rest'])$('n-'+t).textContent=base.filter(x=>x.tier===t).length;
   let L=tierSel?base.filter(x=>x.tier===tierSel):base;
   if($('fSort').value)L=[...L].sort((a,b)=>new Date(b.published||b.time)-new Date(a.published||a.time));
+  L=[...L.filter(x=>x.breaking),...L.filter(x=>!x.breaking)];  // Breaking News immer oben
   $('list').innerHTML=L.length?L.map(x=>{
     const f=fbOf(x)||{},others=[...new Set(x.sources.map(s=>s.name).filter(n=>n!==x.source))];
     const W=(D.learning||{}).weights||{};
@@ -320,10 +336,10 @@ function renderNews(){
       +((x.parts.L||(x.learn||[]).length)?`<span>Gelernt</span><div class="pbar"><span style="width:${Math.min(100,Math.abs(x.parts.L)/15*100)}%;background:${x.parts.L<0?'var(--bad)':'var(--good)'}"></span></div><span class="pv">${x.parts.L>0?'+':''}${x.parts.L}</span>${(x.learn||[]).length?`<span style="grid-column:1/-1;color:var(--mute)">Gründe: ${x.learn.map(([n,d])=>esc(n.replace(/^[a-z]+:/,''))+' '+(d>0?'+':'')+d).join(' · ')}</span>`:''}`:'')
       +`<span>Frische</span><div class="pbar"><span style="width:${x.parts.F*100}%;background:var(--navy)"></span></div><span class="pv">×${x.parts.F.toFixed(2)}</span>`
       +(x.parts.P<1?`<span>Abzug</span><div class="pbar"><span style="width:${x.parts.P*100}%;background:var(--grey)"></span></div><span class="pv">×${x.parts.P.toFixed(2)}</span>`:'');
-    return `<article class="item ${esc(x.tier)}${f.grade?' graded':''}${x.covered?' done':''}">
+    return `<article class="item ${esc(x.tier)}${f.grade?' graded':''}${x.covered?' done':''}${x.breaking?' breaking':''}">
 <div class="sc">${x.score}<small>${esc(ago(Date.now()-x.newestH*3600000))}</small></div>
 <div>
-<div class="srcline">${x.covered?`<span class="okb">✓ Bei uns online${x.covered.time?' · '+esc(new Date(x.covered.time).toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'})):''}</span>`:''}<a class="srcb" href="${esc(safeUrl(x.link))}" target="_blank" rel="noopener">${esc(x.source)}</a>${others.length?`<span>+ ${esc(others.slice(0,3).join(', '))}</span>`:''}${x.published?`<span>erschienen ${esc(new Date(x.published).toLocaleString('de-DE',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}))}</span>`:''}</div>
+<div class="srcline">${x.breaking?`<span class="brk"><i></i>BREAKING${x.breaking==='Trade'?' · TRADE':''}</span><span class="known">bekannt seit ${esc(knownAt(x.known))}</span>`:''}${x.covered?`<span class="okb">✓ Bei uns online${x.covered.time?' · '+esc(new Date(x.covered.time).toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'})):''}</span>`:''}<a class="srcb" href="${esc(safeUrl(x.link))}" target="_blank" rel="noopener">${esc(x.source)}</a>${others.length?`<span>+ ${esc(others.slice(0,3).join(', '))}</span>`:''}${x.published?`<span>erschienen ${esc(new Date(x.published).toLocaleString('de-DE',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}))}</span>`:''}</div>
 <a class="ttl" href="${esc(safeUrl(x.link))}" target="_blank" rel="noopener">${esc(x.title)}</a>
 ${x.summary?`<p class="sum">${esc(x.summary)}</p>`:''}
 <div class="tags"><span class="tag">${esc(x.comp)}</span><span class="tag">${esc(x.type)}</span>${x.german.slice(0,4).map(g=>`<span class="tag de">${esc(g)}</span>`).join('')}</div>
@@ -355,7 +371,19 @@ function renderRes(){
   const R=D.results||[];
   const fc=$('rComp').value,q=$('rQ').value.trim().toLowerCase(),de=$('rDe').checked,lv=$('rLive').checked;
   const match=(txt)=>!q||txt.toLowerCase().includes(q);
-  if(rview==='games'){
+  $('rDe').parentElement.hidden=rview!=='games';
+  if(rview==='top'){
+    // Top 10 Leistungen nicht-deutscher Spieler plus alle Deutschen, gemeinsam nach Klasse der Leistung sortiert
+    const ok=l=>!l.dnp&&l.perf!=null&&(!daySel||dayKey(l.start)===daySel)&&(!fc||l.comp===fc)&&(!lv||l.won===null)&&match(l.name+' '+l.team+' '+l.opp);
+    const others=(D.topLines||[]).filter(ok).sort((a,b)=>b.perf-a.perf).slice(0,10);
+    let T=[...others,...(D.germanLines||[]).filter(ok)];
+    T=$('rSort').value?T.sort((a,b)=>new Date(b.start)-new Date(a.start)):T.sort((a,b)=>b.perf-a.perf);
+    $('tlist').innerHTML=T.length?T.map((l,i)=>{
+      const t=new Date(l.start).getTime()+2*3600000;
+      return `<li class="trow${l.de?' de':''}"><span class="rk">${i+1}</span>${logo(l)}<div><span class="nm${l.de?' de':''}">${l.star?'★ ':''}${esc(l.name)}</span><span class="ttag">${esc(l.tag)}</span>
+<div class="meta">${esc(l.text)} · ${esc(l.team)} ${l.won===null?'<span class="live">LIVE</span>':l.won?'Sieg':'Niederlage'} gegen ${esc(l.opp)} ${esc(l.result)} · ${l.won===null?'läuft':esc(ago(t))}</div></div>
+${l.link?`<a class="bx" href="${esc(safeUrl(l.link))}" target="_blank" rel="noopener">Boxscore ↗</a>`:'<span></span>'}</li>`}).join(''):'<p class="empty">Keine besonderen Leistungen für diese Filter.</p>';
+  } else if(rview==='games'){
     let L=R.filter(g=>(!daySel||dayKey(g.start)===daySel)&&(!fc||g.comp===fc)&&(!de||g.parts.D>0||g.germans.length)&&(!lv||g.state==='live')&&match(g.home.name+' '+g.away.name+' '+g.reasons.join(' ')+' '+g.germans.map(x=>x.name).join(' ')));
     if($('rSort').value)L=[...L].sort((a,b)=>gEnd(b)-gEnd(a));
     $('rlist').innerHTML=L.length?L.map(g=>{
@@ -389,7 +417,7 @@ ${tops.length?`<p class="tops">Topscorer: ${tops.slice(0,4).map(p=>`<b>${esc(p.n
   const bad=Object.entries(D.resultSources||{}).filter(([k,v])=>typeof v==='string'&&k!=='bbw');
   $('rwarn').hidden=!bad.length;$('rwarn').textContent=bad.length?'Gerade nicht erreichbar: '+bad.map(([k])=>k).join(', '):'';
 }
-document.querySelector('.sub').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;rview=b.dataset.v;document.querySelectorAll('.sub button').forEach(x=>x.setAttribute('aria-selected',x===b));$('rlist').hidden=rview!=='games';$('glist').hidden=rview!=='ger';$('rDe').parentElement.hidden=rview!=='games';renderRes()});
+document.querySelector('.sub').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;rview=b.dataset.v;document.querySelectorAll('.sub button').forEach(x=>x.setAttribute('aria-selected',x===b));$('tlist').hidden=rview!=='top';$('rlist').hidden=rview!=='games';$('glist').hidden=rview!=='ger';$('rDe').parentElement.hidden=rview!=='games';renderRes()});
 $('days').addEventListener('click',e=>{const b=e.target.closest('[data-day]');if(!b)return;daySel=b.dataset.day;renderDays();renderRes()});
 $('tiers').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;tierSel=tierSel===b.dataset.t?'':b.dataset.t;document.querySelectorAll('#tiers .chip').forEach(x=>x.setAttribute('aria-pressed',x.dataset.t===tierSel));renderNews()});
 ['fSort','fComp','fQ','fDe','fNew','fGraded'].forEach(id=>$(id).addEventListener('input',renderNews));
