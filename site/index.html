@@ -342,6 +342,14 @@ const logo=g=>{const l=LOGO[g.comp];return l?`<span class="lg lg-${l[0]}" title=
 const when=g=>new Date(g.start).toLocaleString('de-DE',{weekday:'short',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})+' Uhr';
 // Spielende: laufende Spiele ganz oben, beendete nach geschätztem Ende (Beginn + 2 Std.), angesetzte unten
 const gEnd=g=>g.state==='live'?9e15:g.state==='final'?new Date(g.start).getTime()+72e5:-new Date(g.start).getTime();
+// Kopfzeile: Datenstand und voraussichtlich nächstes Update (GitHub-Lauf alle 20 Minuten, oft einige Minuten später)
+function renderStatus(){
+  if(!D)return;
+  const gen=new Date(D.generated),age=(Date.now()-gen)/60000,hm=d=>d.toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'});
+  const next=new Date(gen.getTime()+20*60000),late=Date.now()>next.getTime();
+  $('status').innerHTML=`<span><i class="dot${age>60?' old':''}"></i>Daten von <b>${esc(hm(gen))} Uhr</b> (${esc(ago(gen))})</span><span>Nächstes Update: <b>${late?'jeden Moment':'gegen '+esc(hm(next))+' Uhr'}</b></span><span><b>${D.articlesScanned}</b> Artikel aus <b>${D.sourcesOk.length}</b> Quellen</span>`;
+}
+setInterval(renderStatus,30000);
 function renderRes(){
   if(!D)return;
   const R=D.results||[];
@@ -398,8 +406,7 @@ async function load(manual){
   try{
     const r=await fetch('feed.json?t='+Date.now(),{cache:'no-store'});
     const prev=D&&D.generated;D=await r.json();D.results=D.results||[];
-    const gen=new Date(D.generated),age=(Date.now()-gen)/60000;
-    $('status').innerHTML=`<span><i class="dot${age>60?' old':''}"></i>Daten von <b>${esc(gen.toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'}))} Uhr</b> (${esc(ago(gen))})</span><span><b>${D.articlesScanned}</b> Artikel aus <b>${D.sourcesOk.length}</b> Quellen</span><span>Neue Daten etwa alle 20 Minuten, die Seite lädt sie alle 5 Minuten selbst</span>`;
+    renderStatus();
     $('n-news').textContent=D.items.length+' Themen';
     $('n-res').textContent=D.results.length+' Spiele'+(D.results.some(g=>g.state==='live')?' · live':'');
     fill('fComp',[...new Set(D.items.map(x=>x.comp))].sort());
