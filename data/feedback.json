@@ -1,5 +1,5 @@
 {
-"since": 1796589430,
+"since": 1796592290,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -1160,6 +1160,103 @@
 },
 "title": "Philadelphia 76ers main trade target revealed by NBA Insider",
 "score": 55
+},
+{
+"mid": "Uc6MKRhFKbo3",
+"t": 1796592258,
+"id": "fdb912d1fd",
+"kind": "news",
+"grade": 4,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:HoopsHype",
+"star:Giannis"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 4.0,
+"S": 10.0,
+"Q": 8.0,
+"C": 6.0
+},
+"title": "The Heat have listed Giannis Antetokounmpo (left toe …",
+"score": 54
+},
+{
+"mid": "9kOcyWPcUoee",
+"t": 1796592265,
+"id": "f1dd1e4825",
+"kind": "news",
+"grade": 5,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:HoopsHype"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 16.0,
+"S": 0.0,
+"Q": 8.0,
+"C": 0.0
+},
+"title": "Johnny Furphy returns in G League game after 10-month injury absence",
+"score": 44
+},
+{
+"mid": "5JboAGTqxFRO",
+"t": 1796592278,
+"id": "f76b8f7836",
+"kind": "news",
+"grade": 6,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:TalkBasket"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 8.0,
+"S": 0.0,
+"Q": 5.0,
+"C": 0.0
+},
+"title": "2026-27 NBA Early-Season Observations",
+"score": 33
+},
+{
+"mid": "tetLyVOhAQcf",
+"t": 1796592290,
+"id": "f76b8f7836",
+"kind": "news",
+"grade": 6,
+"label": null,
+"comment": "das ist keine news",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:TalkBasket"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 8.0,
+"S": 0.0,
+"Q": 5.0,
+"C": 0.0
+},
+"title": "2026-27 NBA Early-Season Observations",
+"score": 33
 }
 ]
 }
