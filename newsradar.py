@@ -402,7 +402,7 @@ def main():
     TRADE = re.compile(r"\btrad(e|es|ed|ing)\b.*\bto\b|\btraded\b|\bacquir(e|es|ed|ing)\b|\bswap\b|deal (sends|that sends)|agree(d|s)? to (a )?trade|getauscht|Trade perfekt", re.I)
     NOT_TRADE = re.compile(r"trade (idea|package|target|candidate|market|talks|rumou?rs?|proposal|machine|value|request|deadline)|mock|could|should|would|might|possible|potential|eye|interest|explor|ideas?\b|grade|winners|losers|\?|after (the |his |being )?trad|since (the |his |being )?trad|post-trade|following (the |his )?trade|debut|first game|reunion|return(s|ing)? to|revisit|look back|rumou?rs? about", re.I)
     # Die Note der Redaktion setzt den Score direkt in einen festen Bereich (z. B. Note 2 -> mindestens 60).
-    BAND = {1: (80, 100), 2: (60, 79), 3: (45, 64), 4: (30, 49), 5: (15, 34), 6: (0, 19)}
+    BAND = {1: (80, 100), 2: (60, 79), 3: (50, 59), 4: (35, 49), 5: (20, 34), 6: (0, 19)}
     def apply_grade(x):
         g = (x.get("fb") or {}).get("grade")
         if g not in BAND: return

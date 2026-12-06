@@ -82,7 +82,7 @@ def latest(db=None):
             s["grade"] = OLD[e["label"]]
         if e.get("comment"):
             s["comment"], s["ct"] = e["comment"], e["t"]
-        for k in ("feat", "parts", "title"):
+        for k in ("feat", "parts", "title", "score"):
             if e.get(k):
                 s[k] = e[k]
         s["t"] = e["t"]

@@ -21,6 +21,11 @@ Zusätzlich kann eine Bedingung title:<Wort> prüfen, ob ein Wort in der Schlagz
 Die Redaktion benotet Themen (1 = sehr relevant, 6 = überhaupt nicht relevant) und begründet das manchmal in Kommentaren.
 Einmal am Tag bekommst du gebündelt: alle Kommentare mit Noten, Noten ohne Kommentar, die Radar-Themen, die die Redaktion tatsächlich umgesetzt hat, und die eigenen Schlagzeilen von basketball-world.news der letzten 14 Tage.
 Deine Aufgabe: Erkenne Muster über alle diese Signale hinweg und leite daraus allgemeine Regeln ab, die künftige ähnliche Themen besser bewerten.
+Wichtigster Hinweis: Bei benoteten Themen steht oft system_score (was das Radar vergeben hatte), ziel (der Score-Bereich, der zur Note passt)
+und abweichung (positiv = das Radar lag zu niedrig, negativ = zu hoch). Die Liste ist nach der Größe der Abweichung sortiert.
+Entschlüssle für die großen Abweichungen, WARUM die Redaktion anders eingeordnet hat (Thema, Spieler, Team, Quelle, Nachrichtentyp, Wörter
+in der Schlagzeile) und formuliere Regeln, deren Punkte die Abweichung bei ähnlichen künftigen Themen ungefähr ausgleichen.
+Bausteine: G = Deutschland-Bezug, K = Wettbewerb, T = Nachrichtentyp, S = Star, Q = Quelle, C = Bestätigung durch mehrere Quellen.
 Umgesetzte Themen und eigene Schlagzeilen zeigen, was die Redaktion wirklich aufgreift. Nicht umgesetzte Themen sind KEIN Zeichen fehlender Relevanz (oft fehlt nur Zeit).
 Eine Regel: if = Liste von Bedingungen, die alle zutreffen müssen; unless = Liste, von denen keine zutreffen darf; points = Punkte von -20 bis +20; reason = kurze deutsche Begründung.
 Regeln:
@@ -30,7 +35,7 @@ Regeln:
 - Merkmale möglichst aus den mitgelieferten Themen übernehmen (exakte Schreibweise).
 - Gib die vollständige neue Regelliste zurück (alte und neue).
 Zusätzlich: erkenntnisse = 2 bis 5 kurze deutsche Sätze für die Redaktion, was die heutige Auswertung über ihre Vorlieben zeigt
-(z. B. „Highlight-Videos werden durchweg schlecht benotet“). Konkret, belegt durch die Daten, ohne Technik-Begriffe."""
+(z. B. „Highlight-Videos werden durchweg schlecht benotet“, „Trade-Ideen zu Stars lagen 20 Punkte zu niedrig“). Konkret, belegt durch die Daten, ohne Technik-Begriffe."""
 
 SCHEMA = {
     "type": "object",
@@ -61,12 +66,31 @@ def run(force=False):
     today = now.date().isoformat()
     rules = load(RULES, [])
     done = load(PENDING, {})
-    if not force and (done.get("day") == today or now.hour < 5):
-        print("Regelanalyse läuft einmal täglich ab 5 Uhr, zuletzt:", done.get("day")); return
     state = feedback.latest()
-    comments = [{"title": e["title"], "grade": e["grade"], "comment": e["comment"], "features": e["feat"]}
-                for e in state.values() if e["comment"]]
-    grades = [{"title": e["title"], "grade": e["grade"], "features": e["feat"]} for e in state.values() if e["grade"] and not e["comment"]]
+    # Zusätzlich zum Tageslauf: sobald 5 neue Noten/Kommentare da sind (frühestens 2 Stunden nach der letzten Analyse),
+    # damit der Score schon bei den nächsten ähnlichen Themen in die Richtung der Redaktion geht
+    last = datetime.fromisoformat(done["at"]).timestamp() if done.get("at") else 0
+    fresh = sum(1 for e in state.values() if e["t"] > last)
+    due_day = done.get("day") != today and now.hour >= 5
+    due_new = fresh >= 5 and now.timestamp() - last > 2 * 3600
+    if not (force or due_day or due_new):
+        print("Regelanalyse: zuletzt", done.get("at"), "·", fresh, "neue Rückmeldungen (ab 5 neu startet sie)"); return
+    # Ziel-Score je Note (wie newsradar.py) und Abweichung des Systems: Daran sieht Claude, wo die Bewertung danebenlag
+    BAND = {1: (80, 100), 2: (60, 79), 3: (50, 59), 4: (35, 49), 5: (20, 34), 6: (0, 19)}
+    def gap(e):
+        if not e.get("grade") or e.get("score") is None: return None
+        lo, hi = BAND[e["grade"]]
+        return lo - e["score"] if e["score"] < lo else hi - e["score"] if e["score"] > hi else 0
+    def row(e):
+        r = {"title": e["title"], "grade": e["grade"], "features": e["feat"]}
+        if e.get("score") is not None:
+            r.update({"system_score": e["score"], "ziel": "%d-%d" % BAND[e["grade"]] if e.get("grade") else None, "abweichung": gap(e),
+                      "bausteine": e.get("parts", {})})
+        if e["comment"]: r["comment"] = e["comment"]
+        return r
+    order = lambda e: -abs(gap(e) or 0)
+    comments = [row(e) for e in sorted(state.values(), key=order) if e["comment"]]
+    grades = [row(e) for e in sorted(state.values(), key=order) if e["grade"] and not e["comment"]]
     cov = load(os.path.join(HERE, "data", "coverage.json"), [])[-150:]
     covered = [{"radar": c["title"], "unser_artikel": c["bbw"], "features": c["feat"]} for c in cov]
     headlines = [h["title"] for h in load(os.path.join(HERE, "data", "bbw_headlines.json"), [])][-200:]

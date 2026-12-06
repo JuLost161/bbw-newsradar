@@ -521,7 +521,7 @@ function sendFb(id,grade,comment){
   if(x._s0===undefined)x._s0=x.scoreRaw??x.score;
   const evt={id,kind:'news',grade:g,comment:comment!==undefined?comment:'',feat:x.feat||[],parts,title:x.title,score:x._s0};
   // Note sofort in den Score übersetzen (gleiche Bereiche wie newsradar.py, z. B. Note 2 -> mindestens 60)
-  const B={1:[80,100],2:[60,79],3:[45,64],4:[30,49],5:[15,34],6:[0,19]}[g];
+  const B={1:[80,100],2:[60,79],3:[50,59],4:[35,49],5:[20,34],6:[0,19]}[g];
   x.score=B?Math.min(B[1],Math.max(B[0],x._s0)):x._s0;
   x.tier=x.score>=70?'top':x.score>=50?'wichtig':x.score>=35?'beobachten':'rest';
   D.items.sort((a,b)=>b.score-a.score);
