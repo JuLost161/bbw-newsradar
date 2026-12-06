@@ -90,3 +90,45 @@ def merge(out, rescore):
     merged.sort(key=lambda x: -x["score"])
     status["zusammengefuehrt"] = dropped
     return merged, status
+
+
+COVER_CACHE = os.path.join(HERE, ".cache", "coverage_checks.json")
+COVER_SYSTEM = """Du prüfst, ob basketball-world.news eine Nachricht bereits selbst umgesetzt hat.
+Du bekommst Paare aus einem Radar-Thema (meist englische Schlagzeilen) und einem Artikel von basketball-world.news (deutsch).
+Antworte je Paar mit true nur, wenn der deutsche Artikel dieselbe Nachricht behandelt (dasselbe Ereignis, dieselbe Aussage, derselbe Transfer).
+Derselbe Spieler oder dasselbe Team allein reicht nicht: Curry-Rückkehr gegen die Pelicans ist NICHT dasselbe wie eine Anekdote über Currys Sohn."""
+COVER_SCHEMA = {"type": "object", "properties": {"checks": {"type": "array", "items": {
+    "type": "object", "properties": {"key": {"type": "string"}, "same": {"type": "boolean"}},
+    "required": ["key", "same"], "additionalProperties": False}}}, "required": ["checks"], "additionalProperties": False}
+
+
+def verify_coverage(out, uncover):
+    """Lässt Claude jede vermutete Umsetzung bestätigen; falsche Treffer werden mit uncover(item) zurückgenommen."""
+    try:
+        cache = json.load(open(COVER_CACHE, encoding="utf-8"))
+    except Exception:
+        cache = {}
+    cands = [x for x in out if x.get("covered")]
+    key = lambda x: x["id"] + "|" + x["covered"]["url"]
+    todo = [x for x in cands if key(x) not in cache]
+    status = {"geprueft": len(todo)}
+    if todo:
+        import llm
+        if not llm.available():
+            return {"hinweis": "kein Claude-Zugang, Wortvergleich gilt"}
+        payload = [{"key": key(x), "radar": [x["title"]] + [s["title"] for s in x["sources"][:2] if s["title"] != x["title"]],
+                    "unser_artikel": x["covered"]["title"]} for x in todo]
+        try:
+            data = llm.ask_json(COVER_SYSTEM, json.dumps(payload, ensure_ascii=False), COVER_SCHEMA)
+            for c in data.get("checks", []):
+                cache[c["key"]] = bool(c["same"])
+        except Exception as e:
+            status["fehler"] = str(e)[:120]
+        os.makedirs(os.path.dirname(COVER_CACHE), exist_ok=True)
+        json.dump(dict(list(cache.items())[-5000:]), open(COVER_CACHE, "w", encoding="utf-8"))
+    wrong = 0
+    for x in cands:
+        if cache.get(key(x)) is False:
+            uncover(x); wrong += 1
+    status["verworfen"] = wrong
+    return status

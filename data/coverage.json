@@ -63,90 +63,6 @@
 }
 },
 {
-"id": "5a101f0e9f",
-"t": "2026-12-06T19:54:52.116512+00:00",
-"title": "Stephen Curry names the positive side of his recent injury absence",
-"bbw": "NBA - Golden State Warriors hoffen auf Rückkehr von Stephen Curry gegen die New Orleans Pelicans",
-"feat": [
-"comp:NBA",
-"type:Verletzung",
-"src:BasketNews.com",
-"star:Stephen Curry",
-"star:Curry"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 16,
-"S": 10,
-"Q": 8,
-"C": 0
-}
-},
-{
-"id": "e06cc6a73c",
-"t": "2026-12-06T19:54:52.116512+00:00",
-"title": "Warriors provide injury update on Steph Curry",
-"bbw": "NBA - Golden State Warriors hoffen auf Rückkehr von Stephen Curry gegen die New Orleans Pelicans",
-"feat": [
-"comp:NBA",
-"type:Verletzung",
-"src:TalkBasket",
-"star:Stephen Curry",
-"star:Curry"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 16,
-"S": 10,
-"Q": 5,
-"C": 0
-}
-},
-{
-"id": "606560db9a",
-"t": "2026-12-06T19:54:52.116512+00:00",
-"title": "Stephen Curry Reveals Surprising Artists That Topped His 2026 'Spotify Wrapped'",
-"bbw": "NBA - Golden State Warriors hoffen auf Rückkehr von Stephen Curry gegen die New Orleans Pelicans",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Bleacher Report",
-"star:Stephen Curry",
-"star:Curry"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 10,
-"Q": 7,
-"C": 6
-}
-},
-{
-"id": "05eb240d39",
-"t": "2026-12-06T19:54:52.116512+00:00",
-"title": "Klay Thompson sends message to Stephen Curry about breaking NBA 3-Point record",
-"bbw": "NBA - Golden State Warriors hoffen auf Rückkehr von Stephen Curry gegen die New Orleans Pelicans",
-"feat": [
-"comp:NBA",
-"type:Rekord",
-"src:BasketNews.com",
-"star:Stephen Curry",
-"star:Curry"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 12,
-"S": 10,
-"Q": 8,
-"C": 6
-}
-},
-{
 "id": "efc6f68509",
 "t": "2026-12-06T19:54:52.116512+00:00",
 "title": "Bayern empfängt Bonn zum BBL-Spitzenspiel in München",
@@ -230,26 +146,6 @@
 "S": 10,
 "Q": 7,
 "C": 6
-}
-},
-{
-"id": "75763eeb79",
-"t": "2026-12-06T20:19:17.734366+00:00",
-"title": "Curry's Son Idolizes Magic's Jamal Cain",
-"bbw": "NBA - Golden State Warriors hoffen auf Rückkehr von Stephen Curry gegen die New Orleans Pelicans",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Wisevoter",
-"star:Curry"
-],
-"parts": {
-"G": 14,
-"K": 15,
-"T": 4,
-"S": 8,
-"Q": 4,
-"C": 15
 }
 }
 ]

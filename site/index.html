@@ -115,7 +115,8 @@ label.chk input{width:16px;height:16px;accent-color:var(--or)}
 .lg-ec{background:#004b9b}
 .lg-bcl{background:#0b1f4d;border:2px solid #f5c518}
 .lg-fec{background:#4a2c84}
-.lg-nat{background:linear-gradient(180deg,#111 33%,#dd0000 33% 66%,#ffce00 66%);color:#fff;text-shadow:0 1px 2px #000}
+.lg-nat{background:#1d3c8f;color:#fff}
+.lg-nat.ger{background:linear-gradient(180deg,#111 33%,#dd0000 33% 66%,#ffce00 66%);text-shadow:0 1px 2px #000}
 .lg-ncaa{background:#0a5ea8}
 .lg-gl{background:#111;border:2px solid #c8102e}
 .lg-wnba{background:#ff6f20}
@@ -356,7 +357,8 @@ ${x.covered?`<div class="cov">↗ Unser Artikel: <a href="${esc(safeUrl(x.covere
 // ---------- Ergebnisse ----------
 const BALL='<svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.5" fill="#e2571c" stroke="#7a2b08" stroke-width="1.2"/><path d="M1.5 12h21M12 1.5v21M4.6 4.6c3.2 3.2 3.2 11.6 0 14.8M19.4 4.6c-3.2 3.2-3.2 11.6 0 14.8" fill="none" stroke="#7a2b08" stroke-width="1.2"/></svg>';
 const LOGO={'NBA':['nba','NBA'],'BBL':['bbl','BBL'],'BBL-Pokal':['pokal','BBL<small>POKAL</small>'],'EuroLeague':['el','EL'],'EuroCup':['ec','EC'],'Champions League':['bcl','BCL'],'FIBA Europe Cup':['fec','FEC'],'Nationalteams':['nat','FIBA'],'NCAA':['ncaa','NCAA'],'G League':['gl','G-L'],'WNBA':['wnba','WNBA'],'DBBL':['dbbl','DBBL']};
-const logo=g=>{const l=LOGO[g.comp];return l?`<span class="lg lg-${l[0]}" title="${esc(g.comp)}" aria-label="${esc(g.comp)}">${l[1]}</span>`:`<span class="lg lg-ball" title="${esc(g.note||g.comp)}" aria-label="${esc(g.note||g.comp)}">${BALL}</span>`};
+const isGer=g=>/Germany|Deutschland|DBB/i.test([g.home&&g.home.name,g.away&&g.away.name,g.team,g.opp].join(' '));  // Flaggenfarben nur bei Spielen der deutschen Teams
+const logo=g=>{const l=LOGO[g.comp];return l?`<span class="lg lg-${l[0]}${l[0]==='nat'&&isGer(g)?' ger':''}" title="${esc(g.comp)}" aria-label="${esc(g.comp)}">${l[1]}</span>`:`<span class="lg lg-ball" title="${esc(g.note||g.comp)}" aria-label="${esc(g.note||g.comp)}">${BALL}</span>`};
 const when=g=>new Date(g.start).toLocaleString('de-DE',{weekday:'short',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})+' Uhr';
 // Spielende: laufende Spiele ganz oben, beendete nach geschätztem Ende (Beginn + 2 Std.), angesetzte unten
 const gEnd=g=>g.state==='live'?9e15:g.state==='final'?new Date(g.start).getTime()+72e5:-new Date(g.start).getTime();

@@ -361,6 +361,18 @@ def main():
         x["breaking"] = ("Trade" if trade else ("Score" if x["score"] >= 80 else None)) if fresh else None
         if x["breaking"]:
             x["known"] = known
+    def uncover(x):  # vermutete Umsetzung war falsch: Abzug und Markierung zurücknehmen
+        x["covered"] = None
+        if x["parts"]["P"] < 1:
+            x["score"] = int(min(100, round(x["score"] / 0.6)))
+            x["parts"]["P"] = round(x["parts"]["P"] / 0.6, 2)
+            th = CFG["thresholds"]
+            x["tier"] = "top" if x["score"] >= th["top"] else "wichtig" if x["score"] >= th["wichtig"] else "beobachten" if x["score"] >= th["beobachten"] else "rest"
+    try:  # vermutete Umsetzungen von Claude bestätigen lassen (Wortvergleich allein verwechselt Themen zum selben Spieler)
+        import dedupe
+        cstat = dedupe.verify_coverage(out, uncover)
+    except Exception as e:
+        cstat = {"fehler": str(e)[:100]}
     try:  # Doppelungen, die die Wortähnlichkeit nicht erkennt, prüft Claude
         import dedupe
         out, dstat = dedupe.merge(out, rescore)
@@ -384,7 +396,7 @@ def main():
     for x in out:
         x.pop("articleDesc", None)
     res = {"generated": NOW.isoformat(), "runtimeSec": round(time.time() - t0, 1), "articlesScanned": len(items),
-           "sourcesOk": ok, "sourcesFailed": failed, "bbwChecked": len(bbw), "feedbackTopic": CFG["feedback"]["topic"], "learning": {"graded": LEARN.n, "covered": LEARN.covered, "weights": LEARN.weights, "rules": [{k: r[k] for k in ("if", "unless", "points", "reason")} for r in LEARN.rules]}, "dateCheck": vstat, "summaryStatus": sstat, "dedupeStatus": dstat, "items": out[:160]}
+           "sourcesOk": ok, "sourcesFailed": failed, "bbwChecked": len(bbw), "feedbackTopic": CFG["feedback"]["topic"], "learning": {"graded": LEARN.n, "covered": LEARN.covered, "weights": LEARN.weights, "rules": [{k: r[k] for k in ("if", "unless", "points", "reason")} for r in LEARN.rules]}, "dateCheck": vstat, "summaryStatus": sstat, "dedupeStatus": dstat, "coverageCheck": cstat, "items": out[:160]}
     try:
         import results
         res.update(results.run(CFG))
