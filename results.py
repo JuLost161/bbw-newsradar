@@ -6,6 +6,7 @@ Spielkalender von basketball-world.news (BBL, ProA, ProB, BCL, FEC, Auslandslige
 """
 import json, os, re, html, time, unicodedata, urllib.request
 import concurrent.futures as cf
+import upcoming
 from datetime import datetime, timezone, timedelta
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -149,6 +150,9 @@ def espn(sport, comp, dates, team_filter=None):
                 continue
             state = e["status"]["type"]["state"]
             if state == "pre":
+                upcoming.add("espn-%s-%s" % (sport, e["id"]), comp, e["date"], teams["home"]["team"]["displayName"], teams["away"]["team"]["displayName"],
+                             " · ".join(n.get("headline", "") for n in c.get("notes", []) if n.get("headline")),
+                             next((l["href"] for l in e.get("links", []) if "summary" in l.get("rel", []) or "gamecast" in l.get("rel", [])), ""))
                 continue
             side = lambda t: {"name": t["team"]["displayName"], "short": t["team"].get("shortDisplayName") or t["team"]["displayName"],
                               "score": int(t.get("score") or 0), "record": (t.get("records") or [{}])[0].get("summary", "")}
@@ -184,6 +188,8 @@ def euroleague(code, comp, season_year, since, until):
         except Exception:
             continue
         if t.tzinfo is None: t = t.replace(tzinfo=timezone.utc)
+        if t > datetime.now(timezone.utc) and not d.get("played"):
+            upcoming.add("el-%s-%s" % (season, d["gameCode"]), comp, t, d["local"]["club"]["name"], d["road"]["club"]["name"], d.get("roundName") or "")
         if not (since <= t <= until) or t > datetime.now(timezone.utc):
             continue
         side = lambda x: {"name": x["club"]["name"], "short": x["club"].get("abbreviatedName") or x["club"]["name"], "score": int(x.get("score") or 0), "record": ""}
@@ -398,7 +404,7 @@ def run(cfg):
     rc = cfg["results"]
     G = Germans(rc)
     now = datetime.now(timezone.utc)
-    us_days = [(now - timedelta(days=k)).astimezone(timezone(timedelta(hours=-5))).strftime("%Y%m%d") for k in range(8, -1, -1)]
+    us_days = [(now - timedelta(days=k)).astimezone(timezone(timedelta(hours=-5))).strftime("%Y%m%d") for k in range(8, -2, -1)]  # bis morgen (US-Zeit), für die Vorschau
     us_days = list(dict.fromkeys(us_days))
     de_days = [(now - timedelta(days=k)).astimezone(BERLIN).date() for k in range(7, -1, -1)]
     since = now - timedelta(hours=rc["window_hours"])
@@ -456,7 +462,7 @@ def run(cfg):
                       "covered": c["tab"] == "bericht", "players": []})
     global HOME_CLUBS
     HOME_CLUBS = [norm(k) for k in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "config.json"), encoding="utf-8"))["german_clubs"] if len(norm(k)) >= 5]
-    out, germans, perfs = [], [], []
+    out, germans, perfs, ger_team, star_team = [], [], [], {}, {}
     STARS = [k for k in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "config.json"), encoding="utf-8"))["stars"] if len(k) > 4]
     for g in games:
         try:
@@ -495,6 +501,12 @@ def run(cfg):
                 "note": g.get("note", ""), "link": g.get("link") or g.get("bbw") or "", "bbw": g.get("bbw"), "covered": bool(g.get("covered")),
                 "boxscore": bool(g.get("players")), "top": top_lines(g), **a}
         out.append(item)
+        for l in a["germans"]:  # wer zuletzt für welches Team gespielt hat -> erwartete Deutsche in der Vorschau
+            if not l["dnp"]:
+                ger_team.setdefault(norm(l["team"]), set()).add(l["name"])
+        for pl in g.get("players") or []:
+            if not pl.get("dnp") and any(k.lower() in pl["name"].lower() for k in STARS):
+                star_team.setdefault(norm(pl["team"]), set()).add(pl["name"])
         # Besondere Leistungen nicht-deutscher Spieler (nur in Wettbewerben, in denen das ganze Spiel zählt)
         if g["comp"] not in ONLY_GERMANS and g["state"] in ("final", "live"):
             gnames = {norm(l["name"]) for l in a["germans"]}
@@ -534,7 +546,30 @@ def run(cfg):
         if len(by_day.setdefault(d, [])) < 12:
             by_day[d].append(p)
     tops = sorted((p for v in by_day.values() for p in v), key=lambda p: -p["perf"])
-    return {"results": out[: rc["max_games"]], "germanLines": germans, "topLines": tops, "resultSources": status}
+    return {"results": out[: rc["max_games"]], "germanLines": germans, "topLines": tops, "upcoming": preview(rc, ger_team, star_team),
+            "resultSources": status}
+
+
+def preview(rc, ger_team, star_team):
+    """Spiele der nächsten 24 Stunden mit erwarteten Deutschen/Stars (aus den Einsätzen der letzten 7 Tage) und Vorschau-Score."""
+    clubs = {norm(k): v for k, v in json.load(open(os.path.join(HERE, "config.json"), encoding="utf-8"))["german_clubs"].items() if len(norm(k)) >= 5}
+    def who(team, m):
+        t = norm(team)
+        return sorted({n for k, names in m.items() if k and (k[:6] in t or t[:6] in k) for n in names})
+    out = []
+    for u in upcoming.UP.values():
+        if u["comp"] in ("ProA", "ProB"):
+            continue
+        hg, ag = who(u["home"], ger_team), who(u["away"], ger_team)
+        stars = who(u["home"], star_team) + who(u["away"], star_team)
+        if u["comp"] in ONLY_GERMANS and not (hg or ag):
+            continue
+        names = norm(u["home"] + " " + u["away"])
+        W = rc["comp_weights"].get(u["comp"], rc["comp_weights"]["Ausland"])
+        D = 25 if "germany" in names or "deutschland" in names else round(max([v for k, v in clubs.items() if k in names] or [0]) * 0.6)
+        score = min(100, round((W + D + min(24, 8 * len(hg + ag)) + min(10, 5 * len(stars))) * 1.5))
+        out.append({**u, "germans": {"home": hg[:3], "away": ag[:3]}, "stars": stars[:3], "score": score})
+    return sorted(out, key=lambda x: x["start"])
 
 
 if __name__ == "__main__":

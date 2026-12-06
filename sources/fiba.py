@@ -8,6 +8,7 @@ in den RSC-Payload (self.__next_f.push). Keine API-Keys, kein Bot-Schutz.
 G League: ESPN-API (scoreboard pro Tag + summary mit Boxscore).
 """
 import json, re, urllib.request
+import upcoming
 import concurrent.futures as cf
 from datetime import datetime, timezone, timedelta
 
@@ -70,6 +71,9 @@ def _fiba_schedule(url, comp, link_base, since, until, note_prefix=""):
         if not isinstance(g.get("teamA"), dict) or not isinstance(g.get("teamB"), dict):
             continue
         start = _dt(g.get("gameDateTimeUTC") or "")
+        if start and start > until and not g.get("isLive") and isinstance(g.get("teamA"), dict):
+            upcoming.add("fiba-%s" % g["gameId"], comp, start, g["teamA"].get("shortName") or g["teamA"].get("officialName", ""),
+                         g["teamB"].get("shortName") or g["teamB"].get("officialName", ""), (g.get("round") or {}).get("roundName") or "")
         if not start or not (since <= start <= until):
             continue
         a, b = _i(g.get("teamAScore")), _i(g.get("teamBScore"))
@@ -204,7 +208,7 @@ def _espn_box(g):
 
 def _gleague(since, until):
     days, d = [], (since - timedelta(hours=12)).astimezone(timezone(timedelta(hours=-5))).date()
-    end = until.astimezone(timezone(timedelta(hours=-5))).date()
+    end = (until + timedelta(hours=24)).astimezone(timezone(timedelta(hours=-5))).date()  # auch morgen, für die Vorschau
     while d <= end:
         days.append(d.strftime("%Y%m%d")); d += timedelta(days=1)
 
@@ -219,6 +223,9 @@ def _gleague(since, until):
     for e in evs:
         start = _dt(e.get("date") or "")
         state = e.get("status", {}).get("type", {}).get("state")
+        if start and state == "pre":
+            t = {x["homeAway"]: x for x in e["competitions"][0]["competitors"]}
+            upcoming.add("gleague-%s" % e["id"], "G League", start, t["home"]["team"]["displayName"], t["away"]["team"]["displayName"])
         if not start or not (since <= start <= until) or state not in ("in", "post"):
             continue
         c = e["competitions"][0]

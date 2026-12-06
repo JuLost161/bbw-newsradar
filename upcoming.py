@@ -1,0 +1,25 @@
+"""Sammelstelle für angesetzte Spiele der nächsten 24 Stunden (Vorschau im Reiter „Spiele“).
+
+Die einzelnen Quellen (results.espn/euroleague, sources.bbl, sources.fiba) melden Spiele, die noch nicht begonnen
+haben, über add(); results.run() baut daraus die Vorschauliste mit erwarteten Deutschen und Vorschau-Score.
+"""
+from datetime import datetime, timedelta, timezone
+
+UP = {}
+HOURS = 24
+
+
+def window():
+    now = datetime.now(timezone.utc)
+    return now, now + timedelta(hours=HOURS)
+
+
+def add(key, comp, start, home, away, note="", link=""):
+    """start: datetime (mit Zeitzone) oder ISO-Text; home/away: Teamnamen."""
+    if isinstance(start, str):
+        start = datetime.fromisoformat(start.replace("Z", "+00:00"))
+    if start.tzinfo is None:
+        start = start.replace(tzinfo=timezone.utc)
+    now, until = window()
+    if now < start <= until and home and away:
+        UP[key] = {"key": key, "comp": comp, "start": start.isoformat(), "home": home, "away": away, "note": note or "", "link": link or ""}

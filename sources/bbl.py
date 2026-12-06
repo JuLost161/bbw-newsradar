@@ -12,6 +12,7 @@ Sources (all plain, server-rendered HTML, no auth):
 The JSON API (api.basketball-bundesliga.de) needs a client key header and is NOT used.
 """
 import json
+import upcoming
 import re
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -73,6 +74,11 @@ def _bbl_candidates():
         if g.get("competition") not in ("BBL", "BBL_CUP"):
             continue
         out[gid] = (comp, "", g["scheduledTime"])
+        try:
+            upcoming.add("bbl-%s" % gid, comp, _dt(g["scheduledTime"]), (g.get("homeTeam") or {}).get("name", ""),
+                         (g.get("guestTeam") or {}).get("name", ""), "", BBL_GAME.format(gid))
+        except Exception:
+            pass
     return out
 
 

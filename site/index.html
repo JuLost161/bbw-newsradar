@@ -127,6 +127,13 @@ label.chk input{width:16px;height:16px;accent-color:var(--or)}
 .meta{font-size:13px;color:var(--mute);margin-top:2px}
 .ok{color:var(--good)}
 .tlist{list-style:none;margin:0;padding:0}
+.pgrp{font:700 12px Inter,sans-serif;letter-spacing:.08em;color:var(--mute);margin:14px 0 2px;text-transform:uppercase}
+.prow{display:grid;grid-template-columns:46px 34px minmax(0,1fr) auto;gap:4px 10px;align-items:center;padding:8px 2px;border-bottom:1px solid var(--rule)}
+.prow .pt{font:700 19px/1 "Barlow Condensed",sans-serif;font-variant-numeric:tabular-nums}
+.prow .pm{font-weight:600;font-size:15px}.prow .pm a{color:inherit}
+.prow .pd{font-size:12.5px;color:var(--mute);margin-top:2px}.prow .pd .de{color:var(--or);font-weight:600}
+.prow .ps{font:700 22px/1 "Barlow Condensed",sans-serif;color:var(--grey);text-align:right}
+.prow .ps small{display:block;font:400 10.5px Inter,sans-serif;color:var(--mute)}
 .trow{display:grid;grid-template-columns:26px 34px minmax(0,1fr) auto;gap:4px 10px;align-items:center;padding:9px 2px;border-bottom:1px solid var(--rule)}
 .trow .rk{font:700 20px/1 "Barlow Condensed",sans-serif;color:var(--mute);text-align:right}
 .trow .nm{font-weight:700;font-size:15.5px}.trow .nm.de{color:var(--or)}
@@ -289,13 +296,16 @@ const ago=t=>{const m=Math.round((Date.now()-t)/60000);if(m<1)return 'gerade ebe
 const toast=t=>{const e=$('toast');e.textContent=t;e.classList.add('on');setTimeout(()=>e.classList.remove('on'),2000)};
 const tierOf=s=>s>=70?'top':s>=50?'wichtig':s>=35?'beobachten':'rest';
 const PART=[['G','Deutscher Bezug',40],['K','Wettbewerb',15],['T','Nachrichtentyp',20],['S','Starfaktor',10],['Q','Quelle',10],['C','Bestätigung',15]];
-let D=null,tierSel='',rview='top',fb={},daySel='';
+let D=null,tierSel='',rview='top',fb={},daySel=null;  // null -> beim ersten Aufbau „Heute“
 const dayKey=iso=>new Date(iso).toLocaleDateString('sv-SE',{timeZone:'Europe/Berlin'});
 function renderDays(){
   const today=new Date(),days=[];
   for(let i=0;i<7;i++){const d=new Date(today.getTime()-i*864e5);days.push([d.toLocaleDateString('sv-SE',{timeZone:'Europe/Berlin'}),i===0?'Heute':i===1?'Gestern':d.toLocaleDateString('de-DE',{weekday:'short',day:'2-digit',month:'2-digit',timeZone:'Europe/Berlin'})])}
+  if(daySel===null)daySel=days[0][0];
   const cnt=k=>(D.results||[]).filter(g=>dayKey(g.start)===k).length;
-  $('days').innerHTML=`<button class="chip" data-day="" aria-pressed="${!daySel}">Alle 7 Tage</button>`+days.map(([k,l])=>`<button class="chip" data-day="${k}" aria-pressed="${daySel===k}"${cnt(k)?'':' disabled style="opacity:.4"'}><b>${cnt(k)}</b>${esc(l)}</button>`).join('');
+  $('days').innerHTML=`<button class="chip" data-day="next" aria-pressed="${daySel==='next'}"><b>${(D.upcoming||[]).length}</b>Nächste 24 Std.</button>`
+    +days.map(([k,l])=>`<button class="chip" data-day="${k}" aria-pressed="${daySel===k}"${cnt(k)||daySel===k?'':' disabled style="opacity:.4"'}><b>${cnt(k)}</b>${esc(l)}</button>`).join('')
+    +`<button class="chip" data-day="" aria-pressed="${!daySel}">Alle 7 Tage</button>`;
 }
 try{fb=JSON.parse(localStorage.getItem('bbw-grade')||'{}')}catch(e){}
 
@@ -370,12 +380,40 @@ function renderStatus(){
   $('status').innerHTML=`<span><i class="dot${age>60?' old':''}"></i>Daten von <b>${esc(hm(gen))} Uhr</b> (${esc(ago(gen))})</span><span>Nächstes Update: <b>${late?'jeden Moment':'gegen '+esc(hm(next))+' Uhr'}</b></span><span><b>${D.articlesScanned}</b> Artikel aus <b>${D.sourcesOk.length}</b> Quellen</span>`;
 }
 setInterval(renderStatus,30000);
+// Vorschau: Spiele der nächsten 24 Stunden, gruppiert nach Tageszeit (deutsche Zeit)
+function previewGroup(iso){
+  const today=dayKey(new Date().toISOString()),k=dayKey(iso),h=parseInt(new Intl.DateTimeFormat('en-GB',{hour:'2-digit',hourCycle:'h23',timeZone:'Europe/Berlin'}).format(new Date(iso)),10);
+  if(k===today)return h<17?'Heute':'Heute Abend';
+  return h<8?'Diese Nacht':'Morgen';
+}
+function renderPreview(el,onlyGer){
+  const fc=$('rComp').value,q=$('rQ').value.trim().toLowerCase();
+  const U=(D.upcoming||[]).filter(u=>(!fc||u.comp===fc)&&(!onlyGer||u.germans.home.length||u.germans.away.length)&&(!q||(u.home+' '+u.away+' '+u.germans.home.join(' ')+' '+u.germans.away.join(' ')).toLowerCase().includes(q)))
+    .sort((a,b)=>new Date(a.start)-new Date(b.start));
+  let last='',html='';
+  for(const u of U){
+    const grp=previewGroup(u.start);
+    if(grp!==last){html+=`<p class="pgrp">${esc(grp)}</p>`;last=grp}
+    const ger=[...u.germans.home,...u.germans.away];
+    const t=new Date(u.start).toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/Berlin'});
+    const title=`${esc(u.home)} – ${esc(u.away)}`;
+    html+=`<div class="prow"><span class="pt">${esc(t)}</span>${logo({comp:u.comp,home:{name:u.home},away:{name:u.away}})}<div><div class="pm">${u.link?`<a href="${esc(safeUrl(u.link))}" target="_blank" rel="noopener">${title}</a>`:title}</div>
+<div class="pd">${ger.length?`<span class="de">${esc(ger.join(', '))}</span>`:''}${ger.length&&u.stars.length?' · ':''}${u.stars.length?'★ '+esc(u.stars.join(', ')):''}${(ger.length||u.stars.length)&&u.note?' · ':''}${esc(u.note||'')}</div></div>
+<span class="ps">${u.score}<small>Vorschau</small></span></div>`;
+  }
+  el.innerHTML=html||`<p class="empty">${onlyGer?'Keine Spiele mit deutscher Beteiligung in den nächsten 24 Stunden.':'Keine angesetzten Spiele in den nächsten 24 Stunden.'}</p>`;
+}
 function renderRes(){
   if(!D)return;
   const R=D.results||[];
   const fc=$('rComp').value,q=$('rQ').value.trim().toLowerCase(),de=$('rDe').checked,lv=$('rLive').checked;
   const match=(txt)=>!q||txt.toLowerCase().includes(q);
   $('rDe').parentElement.hidden=rview!=='games';
+  if(daySel==='next'){  // kommende Spiele statt Ergebnisse
+    if(rview==='top')$('tlist').innerHTML='<p class="empty">Leistungen gibt es erst nach den Spielen. Die kommenden Partien stehen im Reiter „Spiele“.</p>';
+    else renderPreview(rview==='games'?$('rlist'):$('glist'),rview==='ger');
+    return;
+  }
   if(rview==='top'){
     // Top 10 Leistungen nicht-deutscher Spieler plus alle Deutschen, gemeinsam nach Klasse der Leistung sortiert
     const ok=l=>!l.dnp&&l.perf!=null&&(!daySel||dayKey(l.start)===daySel)&&(!fc||l.comp===fc)&&(!lv||l.won===null)&&match(l.name+' '+l.team+' '+l.opp);
