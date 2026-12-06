@@ -1,0 +1,54 @@
+[
+ {
+  "day": "2026-12-06",
+  "at": "2026-12-06T23:25+01:00",
+  "comments": 22,
+  "grades": 19,
+  "covered": 15,
+  "findings": [
+   "BBL-Spielberichte und Live-Scores will die Redaktion gar nicht im Radar sehen, weil sie diese selbst abdeckt oder sie keinen Nachrichtenwert haben.",
+   "Stephen Curry ist der klar wichtigste Star: Seine Rückkehr nach der Verletzung wurde aus sechs verschiedenen Meldungen zu einem Artikel verarbeitet, nur Themen ohne Basketball-Bezug wie seine Spotify-Liste fallen durch.",
+   "Alte Inhalte werden konsequent abgewertet: ein Monat alter Clip, ein zwei Tage zurückliegendes Spiel oder ein zehn Jahre alter Rückblick bekommen schlechte Noten, selbst mit deutschem Spieler.",
+   "Bei mittelmäßig bekannten Stars zählt die Stärke des Zitats: Klare, emotionale Aussagen wie die von Dejounte Murray werden gut benotet, durchschnittliche Zitate nicht.",
+   "Rekorde, historische Meilensteine und Trade-Gerüchte werden besonders oft selbst aufgegriffen und gut benotet."
+  ],
+  "added": [
+   {
+    "points": -10.0,
+    "reason": "Meldungen der Liga sind meist BBL-Spielberichte, die die Redaktion selbst abdeckt"
+   },
+   {
+    "points": -10.0,
+    "reason": "BBL-Meldungen der Sportschau sind meist Spielberichte, die die Redaktion selbst abdeckt und nicht im Newsfeed haben will"
+   },
+   {
+    "points": -20,
+    "reason": "Live-Scores haben keinen News-Charakter und sollen komplett ausgelassen werden"
+   },
+   {
+    "points": 4.0,
+    "reason": "Deutsche Youngster wie Steinbach sind für die Redaktion sehr relevant, sofern die Meldung aktuell ist"
+   },
+   {
+    "points": 4.0,
+    "reason": "Rekorde und historische Meilensteine werden regelmäßig umgesetzt und sind ein Schwerpunkt der eigenen Schlagzeilen"
+   },
+   {
+    "points": 3.0,
+    "reason": "Trade-Gerüchte und starke Aussagen zu Gerüchten werden gut benotet und häufig selbst aufgegriffen"
+   },
+   {
+    "points": 3.0,
+    "reason": "Tatum-Themen werden mehrfach umgesetzt, auch rund um sein Comeback"
+   }
+  ],
+  "removed": [],
+  "changed": [
+   {
+    "reason": "Curry steht im Fokus, wird durchweg gut benotet und häufig umgesetzt, besonders zu seiner Rückkehr",
+    "from": 6.0,
+    "points": 8.0
+   }
+  ]
+ }
+]

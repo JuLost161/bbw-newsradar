@@ -32,6 +32,25 @@
  },
  {
   "if": [
+   "src:easyCredit BBL"
+  ],
+  "unless": [],
+  "points": -10.0,
+  "reason": "Meldungen der Liga sind meist BBL-Spielberichte, die die Redaktion selbst abdeckt",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "comp:BBL",
+   "src:Sportschau"
+  ],
+  "unless": [],
+  "points": -10.0,
+  "reason": "BBL-Meldungen der Sportschau sind meist Spielberichte, die die Redaktion selbst abdeckt und nicht im Newsfeed haben will",
+  "kind": "news"
+ },
+ {
+  "if": [
    "title:Highlight"
   ],
   "unless": [],
@@ -50,6 +69,16 @@
  },
  {
   "if": [
+   "title:Live",
+   "title:Score"
+  ],
+  "unless": [],
+  "points": -20,
+  "reason": "Live-Scores haben keinen News-Charakter und sollen komplett ausgelassen werden",
+  "kind": "news"
+ },
+ {
+  "if": [
    "ger:Nowitzki"
   ],
   "unless": [],
@@ -62,8 +91,8 @@
    "star:Curry"
   ],
   "unless": [],
-  "points": 6.0,
-  "reason": "Curry steht im Fokus und ist für das deutsche Publikum sehr relevant",
+  "points": 8.0,
+  "reason": "Curry steht im Fokus, wird durchweg gut benotet und häufig umgesetzt, besonders zu seiner Rückkehr",
   "kind": "news"
  },
  {
@@ -118,6 +147,44 @@
   "unless": [],
   "points": 3.0,
   "reason": "Banchero-Themen werden von der Redaktion durchweg als mittel relevant eingestuft",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "ger:Steinbach"
+  ],
+  "unless": [],
+  "points": 4.0,
+  "reason": "Deutsche Youngster wie Steinbach sind für die Redaktion sehr relevant, sofern die Meldung aktuell ist",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "comp:NBA",
+   "type:Rekord"
+  ],
+  "unless": [],
+  "points": 4.0,
+  "reason": "Rekorde und historische Meilensteine werden regelmäßig umgesetzt und sind ein Schwerpunkt der eigenen Schlagzeilen",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "comp:NBA",
+   "type:Gerücht"
+  ],
+  "unless": [],
+  "points": 3.0,
+  "reason": "Trade-Gerüchte und starke Aussagen zu Gerüchten werden gut benotet und häufig selbst aufgegriffen",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "star:Jayson Tatum"
+  ],
+  "unless": [],
+  "points": 3.0,
+  "reason": "Tatum-Themen werden mehrfach umgesetzt, auch rund um sein Comeback",
   "kind": "news"
  }
 ]
