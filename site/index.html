@@ -74,7 +74,16 @@ label.chk input{width:16px;height:16px;accent-color:var(--or)}
 .grades button{width:32px;padding:0;border-radius:0;border-left-width:0;font-family:"Barlow Condensed",sans-serif;font-size:17px}
 .grades button:first-child{border-left-width:1px;border-radius:4px 0 0 4px}
 .grades button:last-child{border-radius:0 4px 4px 0}
-.grades button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grades button{color:#fff;border-color:transparent;text-shadow:0 1px 1px rgba(0,0,0,.25)}
+.grades button[data-grade="1"]{background:#12b347}
+.grades button[data-grade="2"]{background:#6cc32b}
+.grades button[data-grade="3"]{background:#c9cc12;color:#1d1d00;text-shadow:none}
+.grades button[data-grade="4"]{background:#ffb300;color:#2a1a00;text-shadow:none}
+.grades button[data-grade="5"]{background:#ff6a1a}
+.grades button[data-grade="6"]{background:#ec1c24}
+.grades button:hover{filter:brightness(1.1)}
+.grades:has([aria-pressed=true]) button:not([aria-pressed=true]){opacity:.35}
+.grades button[aria-pressed=true]{position:relative;z-index:1;box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--ink);transform:scale(1.08)}
 .cmt{display:flex;gap:6px;flex:1 1 16em}
 .cmt input{flex:1}
 [hidden]{display:none!important}
