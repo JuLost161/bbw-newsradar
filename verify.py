@@ -26,13 +26,17 @@ def gn_decode(link):
     if not m:
         return None
     gid = m.group(1)
-    final, page = _get("https://news.google.com/rss/articles/%s" % gid)
-    if "consent.google" in final:
-        return None
-    sg = re.search(r'data-n-a-sg="([^"]+)"', page)
-    ts = re.search(r'data-n-a-ts="([^"]+)"', page)
+    sg = ts = None
+    for base in ("https://news.google.com/articles/%s", "https://news.google.com/rss/articles/%s"):
+        final, page = _get(base % gid)
+        if "consent.google" in final:
+            raise RuntimeError("Consent-Seite")
+        sg = re.search(r'data-n-a-sg="([^"]+)"', page)
+        ts = re.search(r'data-n-a-ts="([^"]+)"', page)
+        if sg and ts:
+            break
     if not (sg and ts):
-        return None
+        raise RuntimeError("keine Signatur, %d Bytes, %s" % (len(page), re.sub(r"\s+", " ", page[:80])))
     inner = ('["garturlreq",[["X","X",["X","X"],null,null,1,1,"US:en",null,1,null,null,null,null,null,0,1],"X","X",1,[1,1,1],1,1,null,0,0,null,0],'
              '"%s",%s,"%s"]' % (gid, ts.group(1), sg.group(1)))
     body = urllib.parse.urlencode({"f.req": json.dumps([[["Fbv4je", inner, None, "generic"]]])}).encode()
