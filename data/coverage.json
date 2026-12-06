@@ -189,5 +189,47 @@
 "Q": 5,
 "C": 0
 }
+},
+{
+"id": "f7bb7c7805",
+"t": "2026-12-06T19:56:33.370530+00:00",
+"title": "Golden State's Stephen Curry is expected to return to action on Monday against the New Orleans Pelicans after missing nearly one month due to an oblique abdominal tear, sources …",
+"bbw": "NBA - Golden State Warriors hoffen auf Rückkehr von Stephen Curry gegen die New Orleans Pelicans",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Shams Charania (via Bluesky)",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 10,
+"C": 6
+}
+},
+{
+"id": "97f022e216",
+"t": "2026-12-06T19:56:33.370530+00:00",
+"title": "Stephen Curry expected to return Monday: Warriors' struggles during his absence show how much they need him",
+"bbw": "NBA - Golden State Warriors hoffen auf Rückkehr von Stephen Curry gegen die New Orleans Pelicans",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:CBS Sports NBA",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 10,
+"Q": 7,
+"C": 6
+}
 }
 ]
