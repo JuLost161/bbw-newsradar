@@ -295,7 +295,7 @@ def main():
         for b in bbw:
             if abs((b["time"] - lead["time"]).total_seconds()) > 40 * 3600: continue
             if len(b["caps"] & c["caps"]) >= 2 or (len(b["caps"] & c["caps"]) >= 1 and len(b["tok"] & c["tok"]) >= 2):
-                covered = {"title": b["title"], "url": b["url"]}; break
+                covered = {"title": b["title"], "url": b["url"], "time": b["time"].isoformat() if b.get("time") else None}; break
         P = 0.6 if covered else 1.0
         if lead["s"]["noise"]: P *= 0.45
         score = int(round(min(100, raw_score) * F * P))

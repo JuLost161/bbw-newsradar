@@ -67,7 +67,10 @@ label.chk input{width:16px;height:16px;accent-color:var(--or)}
 .tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}
 .tag{font-size:12px;padding:1px 7px;border-radius:3px;background:var(--panel);white-space:nowrap}
 .tag.de{background:color-mix(in srgb,var(--or) 16%,transparent)}
-.cov{font-size:13px;color:var(--warn);margin-top:6px}
+.cov{font-size:13px;color:var(--mute);margin-top:6px}.cov a{color:inherit}
+.item.done{opacity:.5;transition:opacity .15s}.item.done:hover,.item.done:focus-within{opacity:1}
+.item.done .sc{text-decoration:line-through;text-decoration-thickness:3px}
+.okb{display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:700;padding:1px 8px;border-radius:5px;background:#12b347;color:#fff}
 .fbrow{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin-top:7px}
 .fbrow .write{min-height:22px;height:22px;font-size:11.5px;padding:0 8px;display:inline-flex;align-items:center;border-radius:6px;background:#d97757;color:#fff;font-weight:600;text-decoration:none}
 .fbrow .write:hover{background:#c4623f}
@@ -319,14 +322,14 @@ function renderNews(){
       +((x.parts.L||(x.learn||[]).length)?`<span>Gelernt</span><div class="pbar"><span style="width:${Math.min(100,Math.abs(x.parts.L)/15*100)}%;background:${x.parts.L<0?'var(--bad)':'var(--good)'}"></span></div><span class="pv">${x.parts.L>0?'+':''}${x.parts.L}</span>${(x.learn||[]).length?`<span style="grid-column:1/-1;color:var(--mute)">Gründe: ${x.learn.map(([n,d])=>esc(n.replace(/^[a-z]+:/,''))+' '+(d>0?'+':'')+d).join(' · ')}</span>`:''}`:'')
       +`<span>Frische</span><div class="pbar"><span style="width:${x.parts.F*100}%;background:var(--navy)"></span></div><span class="pv">×${x.parts.F.toFixed(2)}</span>`
       +(x.parts.P<1?`<span>Abzug</span><div class="pbar"><span style="width:${x.parts.P*100}%;background:var(--grey)"></span></div><span class="pv">×${x.parts.P.toFixed(2)}</span>`:'');
-    return `<article class="item ${esc(x.tier)}${f.grade?' graded':''}">
+    return `<article class="item ${esc(x.tier)}${f.grade?' graded':''}${x.covered?' done':''}">
 <div class="sc">${x.score}<small>${esc(ago(Date.now()-x.newestH*3600000))}</small></div>
 <div>
-<div class="srcline"><a class="srcb" href="${esc(safeUrl(x.link))}" target="_blank" rel="noopener">${esc(x.source)}</a>${others.length?`<span>+ ${esc(others.slice(0,3).join(', '))}</span>`:''}${x.published?`<span>erschienen ${esc(new Date(x.published).toLocaleString('de-DE',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}))}</span>`:''}</div>
+<div class="srcline">${x.covered?`<span class="okb">✓ Bei uns online${x.covered.time?' · '+esc(new Date(x.covered.time).toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'})):''}</span>`:''}<a class="srcb" href="${esc(safeUrl(x.link))}" target="_blank" rel="noopener">${esc(x.source)}</a>${others.length?`<span>+ ${esc(others.slice(0,3).join(', '))}</span>`:''}${x.published?`<span>erschienen ${esc(new Date(x.published).toLocaleString('de-DE',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}))}</span>`:''}</div>
 <a class="ttl" href="${esc(safeUrl(x.link))}" target="_blank" rel="noopener">${esc(x.title)}</a>
 ${x.summary?`<p class="sum">${esc(x.summary)}</p>`:''}
 <div class="tags"><span class="tag">${esc(x.comp)}</span><span class="tag">${esc(x.type)}</span>${x.german.slice(0,4).map(g=>`<span class="tag de">${esc(g)}</span>`).join('')}</div>
-${x.covered?`<div class="cov">Möglicherweise schon bei uns: <a href="${esc(safeUrl(x.covered.url))}" target="_blank" rel="noopener">${esc(x.covered.title)}</a></div>`:''}
+${x.covered?`<div class="cov">↗ Unser Artikel: <a href="${esc(safeUrl(x.covered.url))}" target="_blank" rel="noopener">${esc(x.covered.title)}</a></div>`:''}
 <div class="fbrow"><span>Relevanz:</span><span class="grades" role="group" aria-label="Note von 1 sehr relevant bis 6 nicht relevant">${[1,2,3,4,5,6].map(n=>`<button data-grade="${n}" data-id="${esc(x.id)}" aria-pressed="${f.grade===n}" title="${n===1?'sehr relevant':n===6?'überhaupt nicht relevant':'Note '+n}">${n}</button>`).join('')}</span><a class="write" href="${esc(claudeUrl(x))}" target="_blank" rel="noopener" title="Öffnet Claude mit fertiger Anfrage für den News-Skill">News schreiben ↗</a><button data-cmt="${esc(x.id)}">${f.comment?'Kommentar ändern':'Kommentar'}</button>${f.comment?`<span class="mycmt">„${esc(f.comment)}“</span>`:''}
 <form class="cmt" id="c-${esc(x.id)}" data-cform="${esc(x.id)}" hidden><input type="text" maxlength="400" placeholder="z. B. wenig relevant, bei den Nets zählt vor allem Moritz Wagner" value="${esc(f.comment||'')}" aria-label="Kommentar"><button>Senden</button></form></div>
 <details class="why"><summary>Warum dieser Score</summary><div class="parts">${parts}</div>
