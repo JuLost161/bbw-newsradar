@@ -20,6 +20,8 @@ from collections import defaultdict
 HERE = os.path.dirname(os.path.abspath(__file__))
 PATH = os.path.join(HERE, "data", "feedback.json")
 RULES = os.path.join(HERE, "data", "rules.json")
+COVER = os.path.join(HERE, "data", "coverage.json")  # Themen, die basketball-world.news tatsächlich umgesetzt hat
+IMPLICIT = 0.5  # ein umgesetztes Thema zählt halb so viel wie eine Redaktionsnote
 CFG = json.load(open(os.path.join(HERE, "config.json"), encoding="utf-8"))
 TOPIC = CFG["feedback"]["topic"]
 OLD = {"done": 2, "later": 2, "no": 5}  # alte Knöpfe -> Note
@@ -110,12 +112,23 @@ def _solve(A, b):
 class Learner:
     def __init__(self, kind):
         self.state = {k: v for k, v in latest().items() if v.get("kind", "news") == kind}
-        graded = [e for e in self.state.values() if e["grade"]]
+        graded = [dict(e, w=1.0) for e in self.state.values() if e["grade"]]
         self.n = len(graded)
+        # Umgesetzte Artikel als stilles Signal „relevant“ (Note 2), sofern die Redaktion das Thema nicht selbst benotet hat.
+        # Nicht umgesetzte Themen zählen bewusst nicht negativ, weil oft nur die Kapazität fehlt.
+        self.covered = 0
+        if kind == "news":
+            try:
+                for e in json.load(open(COVER, encoding="utf-8")):
+                    if e["id"] not in self.state:
+                        graded.append({"grade": 2, "feat": e.get("feat", []), "parts": e.get("parts", {}), "w": IMPLICIT})
+                        self.covered += 1
+            except Exception:
+                pass
         self.f = defaultdict(lambda: [0.0, 0.0])
         pos = neg = 0.0
         for e in graded:
-            w = relevance(e["grade"])
+            w = relevance(e["grade"]) * e["w"]
             for ft in set(e["feat"]):
                 self.f[ft][0 if w > 0 else 1] += abs(w)
             pos += max(w, 0); neg += max(-w, 0)
@@ -129,14 +142,15 @@ class Learner:
     def _fit(self, rows, prior=20.0):
         """Gewichte der Bausteine aus den Noten (Ridge-Regression mit Vorwissen w = 1)."""
         w = {k: 1.0 for k in COMPONENTS}
-        if len(rows) < 8:
+        if sum(r.get("w", 1) for r in rows) < 8:
             return w
         X = [[r["parts"].get(k, 0.0) for k in COMPONENTS] for r in rows]
         T = [20 + 70 * (6 - r["grade"]) / 5 for r in rows]  # Note 1 -> 90 Punkte Rohwert, Note 6 -> 20
+        R = [r.get("w", 1.0) for r in rows]
         n = len(COMPONENTS)
         lam = [prior * max(1e-6, sum(x[k] ** 2 for x in X) / len(X)) for k in range(n)]
-        A = [[sum(x[i] * x[j] for x in X) + (lam[i] if i == j else 0) for j in range(n)] for i in range(n)]
-        b = [sum(x[i] * t for x, t in zip(X, T)) + lam[i] for i in range(n)]
+        A = [[sum(r * x[i] * x[j] for x, r in zip(X, R)) + (lam[i] if i == j else 0) for j in range(n)] for i in range(n)]
+        b = [sum(r * x[i] * t for x, t, r in zip(X, T, R)) + lam[i] for i in range(n)]
         sol = _solve(A, b)
         if sol:
             w = {k: round(min(1.6, max(0.5, v)), 2) for k, v in zip(COMPONENTS, sol)}
@@ -145,7 +159,7 @@ class Learner:
     def adjust(self, feats, title=""):
         """Lernwert in Punkten (Merkmale ±15, Regeln zusätzlich) und die stärksten Gründe."""
         out = []
-        if self.n >= 3:
+        if self.n + self.covered * IMPLICIT >= 3:
             m = 4.0
             for ft in set(feats):
                 p, n = self.f.get(ft, (0, 0))

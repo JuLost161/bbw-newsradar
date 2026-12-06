@@ -3,11 +3,11 @@
 Beispiel: Kommentar „wenig relevant, weil bei den Nets primär Moritz Wagner relevant ist“ ->
 Regel {"if": ["ger:Nets"], "unless": ["ger:Moritz Wagner"], "points": -8, "reason": "..."}.
 
-Läuft automatisch, wenn ein Claude-Zugang hinterlegt ist (siehe llm.py). Ohne Zugang bleiben
-neue Kommentare in data/rules_pending.json liegen und können per Hand oder im Chat mit Claude
-in Regeln übersetzt werden. Vorhandene Regeln wirken in jedem Fall.
+Läuft einmal täglich ab 5 Uhr (erster GitHub-Lauf des Tages) mit dem Claude-Zugang aus llm.py und wertet
+dann alle Signale gebündelt aus: Kommentare, Noten, umgesetzte Themen (data/coverage.json) und die
+BBW-Schlagzeilen der letzten 14 Tage (data/bbw_headlines.json). Sofort auslösen: python rules.py --jetzt
 """
-import json, os
+import json, os, sys
 import feedback
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -18,10 +18,13 @@ SYSTEM = """Du pflegst den Bewertungsalgorithmus eines Newsradars für basketbal
 Jedes Thema hat Merkmale: comp:<Wettbewerb>, type:<Nachrichtentyp>, src:<Quelle>, ger:<deutscher Spieler/Klub/Team mit Deutschland-Bezug>, star:<Star>.
 Zusätzlich kann eine Bedingung title:<Wort> prüfen, ob ein Wort in der Schlagzeile steht.
 Die Redaktion benotet Themen (1 = sehr relevant, 6 = überhaupt nicht relevant) und begründet das manchmal in Kommentaren.
-Deine Aufgabe: Leite aus den neuen Kommentaren allgemeine Regeln ab, die künftige ähnliche Themen besser bewerten.
+Einmal am Tag bekommst du gebündelt: alle Kommentare mit Noten, Noten ohne Kommentar, die Radar-Themen, die die Redaktion tatsächlich umgesetzt hat, und die eigenen Schlagzeilen von basketball-world.news der letzten 14 Tage.
+Deine Aufgabe: Erkenne Muster über alle diese Signale hinweg und leite daraus allgemeine Regeln ab, die künftige ähnliche Themen besser bewerten.
+Umgesetzte Themen und eigene Schlagzeilen zeigen, was die Redaktion wirklich aufgreift. Nicht umgesetzte Themen sind KEIN Zeichen fehlender Relevanz (oft fehlt nur Zeit).
 Eine Regel: if = Liste von Bedingungen, die alle zutreffen müssen; unless = Liste, von denen keine zutreffen darf; points = Punkte von -20 bis +20; reason = kurze deutsche Begründung.
 Regeln:
-- Nur ableiten, was der Kommentar wirklich hergibt. Kommentare ohne verallgemeinerbare Aussage ignorieren.
+- Nur ableiten, was die Daten wirklich hergeben. Einzelfälle ohne verallgemeinerbare Aussage ignorieren; lieber wenige, gut belegte Regeln.
+- Ausdrückliche Kommentare der Redaktion wiegen schwerer als Muster aus Schlagzeilen.
 - Bestehende Regeln behalten, außer ein neuer Kommentar widerspricht ihnen; dann anpassen oder entfernen.
 - Merkmale möglichst aus den mitgelieferten Themen übernehmen (exakte Schreibweise).
 - Gib die vollständige neue Regelliste zurück (alte und neue)."""
@@ -45,31 +48,46 @@ def load(path, default):
         return default
 
 
-def run():
+def run(force=False):
+    """Einmal am Tag (ab 5 Uhr deutscher Zeit, erster Lauf des Tages) werden ALLE Kommentare, Noten und die
+    tatsächlich umgesetzten Themen gebündelt ausgewertet und die Regelliste neu aufgebaut."""
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    now = datetime.now(ZoneInfo("Europe/Berlin"))
+    today = now.date().isoformat()
     rules = load(RULES, [])
-    done = load(PENDING, {"processed": 0})
-    new = [e for e in feedback.latest().values() if e["comment"] and e["ct"] > done.get("processed", 0)]
-    if not new:
-        print("keine neuen Kommentare"); return
+    done = load(PENDING, {})
+    if not force and (done.get("day") == today or now.hour < 5):
+        print("Regelanalyse läuft einmal täglich ab 5 Uhr, zuletzt:", done.get("day")); return
+    state = feedback.latest()
+    comments = [{"title": e["title"], "grade": e["grade"], "comment": e["comment"], "features": e["feat"]}
+                for e in state.values() if e["comment"]]
+    grades = [{"title": e["title"], "grade": e["grade"], "features": e["feat"]} for e in state.values() if e["grade"] and not e["comment"]]
+    cov = load(os.path.join(HERE, "data", "coverage.json"), [])[-150:]
+    covered = [{"radar": c["title"], "unser_artikel": c["bbw"], "features": c["feat"]} for c in cov]
+    headlines = [h["title"] for h in load(os.path.join(HERE, "data", "bbw_headlines.json"), [])][-200:]
+    if not (comments or grades or covered):
+        print("noch keine Daten"); return
     import llm
-    pending = [{"title": e["title"], "grade": e["grade"], "comment": e["comment"], "features": e["feat"]} for e in new]
     if not llm.available():
-        done["open"] = pending
-        json.dump(done, open(PENDING, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-        print(len(new), "Kommentare warten auf Auswertung (kein Claude-Zugang)"); return
-    data = llm.ask_json(SYSTEM, json.dumps({"bestehende_regeln": rules, "neue_kommentare": pending}, ensure_ascii=False), SCHEMA)
+        done.update({"open": comments}); json.dump(done, open(PENDING, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        print("kein Claude-Zugang, Analyse wartet"); return
+    payload = {"bestehende_regeln": rules, "kommentare": comments, "noten_ohne_kommentar": grades[-150:],
+               "von_uns_umgesetzte_radar_themen": covered, "unsere_schlagzeilen_14_tage": headlines}
+    data = llm.ask_json(SYSTEM, json.dumps(payload, ensure_ascii=False), SCHEMA)
     out = []
     for r in data.get("rules", [])[:60]:
         if r.get("if") and r.get("reason"):
             out.append({"if": [str(c)[:80] for c in r["if"]][:5], "unless": [str(c)[:80] for c in r.get("unless", [])][:5],
                         "points": max(-20, min(20, float(r.get("points", 0)))), "reason": str(r["reason"])[:160], "kind": "news"})
     json.dump(out, open(RULES, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    json.dump({"processed": max(e["ct"] for e in new), "open": []}, open(PENDING, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    print(len(new), "Kommentare ausgewertet,", len(out), "Regeln aktiv")
+    json.dump({"day": today, "at": now.isoformat(timespec="minutes"), "comments": len(comments), "grades": len(grades),
+               "covered": len(covered), "open": []}, open(PENDING, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print("Tagesanalyse:", len(comments), "Kommentare,", len(grades), "Noten,", len(covered), "umgesetzte Themen ->", len(out), "Regeln")
 
 
 if __name__ == "__main__":
     try:
-        run()
+        run(force="--jetzt" in sys.argv)
     except Exception as e:
         print("Regelableitung fehlgeschlagen:", e)

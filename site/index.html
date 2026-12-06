@@ -227,7 +227,8 @@ td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 <li><b>Noten 1–6:</b> Jede Bewertung gilt für die ganze Redaktion. Drei Lernwege, alle ohne KI-Schlüssel:
   <br>1. <i>Merkmale</i> (Wettbewerb, Spieler, Klubs, Typ, Quelle) gut oder schlecht benoteter Themen verschieben ähnliche Themen um bis zu ±15 Punkte (ab 3 Noten).
   <br>2. <i>Gewichte</i> der Bausteine werden per Ausgleichsrechnung an die Noten angepasst (0,5 bis 1,6, ab 8 Noten; siehe Spalte „Gewicht“).
-  <br>3. <i>Regeln</i> aus Kommentaren, z. B. „Nets nur mit Moritz Wagner relevant“, bis ±20 Punkte. Mit hinterlegtem Claude-Zugang leitet das System sie automatisch ab, sonst übersetzt Claude sie auf Zuruf im Chat.</li>
+  <br>3. <i>Regeln</i>, z. B. „Nets nur mit Moritz Wagner relevant“, bis ±20 Punkte. Claude wertet einmal täglich ab 5 Uhr alle Kommentare, Noten, umgesetzten Themen und unsere Schlagzeilen der letzten 14 Tage gebündelt aus und baut die Regelliste neu auf.</li>
+<li><b>Was wir umsetzen:</b> Erscheint zu einem Radar-Thema ein Artikel auf basketball-world.news, zählt das als stille Note 2 (halbes Gewicht einer echten Note). Nicht umgesetzte Themen zählen nicht negativ, weil oft nur die Zeit fehlt.</li>
 <li><b>Frische:</b> halbiert sich etwa alle 30 Stunden, nie unter 40 Prozent.</li>
 <li><b>Schon bei uns:</b> Steht ein passender Artikel auf basketball-world.news oder kicker, gilt × 0,6. Fantasy, Wetten, TV-Hinweise, Spielpläne: × 0,45.</li>
 <li><b>Datumsprüfung:</b> Google-News-Treffer werden mit dem echten Erscheinungsdatum des Artikels abgeglichen. Älter als 4 Tage fliegt raus.</li>
@@ -390,7 +391,7 @@ function fill(id,vals){const s=$(id),cur=s.value;s.innerHTML=s.options[0].outerH
 function renderLearned(){
   const L=D.learning||{};const W=L.weights||{};
   for(const k of ['G','K','T','S','Q','C'])if(W[k]!==undefined)$('w-'+k).textContent=fmtW(W[k]);
-  $('learned').innerHTML=`<p><b>Stand:</b> ${L.graded||0} benotete Themen.${(L.graded||0)<8?' Die Gewichte passen sich ab 8 Noten an.':''}</p>`+((L.rules||[]).length?`<p><b>Aktive Regeln aus Kommentaren:</b></p><ul>${L.rules.map(r=>`<li>${r.points>0?'+':''}${r.points} Punkte: ${esc(r.reason)}</li>`).join('')}</ul>`:'');
+  $('learned').innerHTML=`<p><b>Stand:</b> ${L.graded||0} benotete Themen, ${L.covered||0} von uns umgesetzte Themen.${(L.graded||0)<8?' Die Gewichte passen sich ab 8 Noten an.':''}</p>`+((L.rules||[]).length?`<p><b>Aktive Regeln (tägliche Analyse):</b></p><ul>${L.rules.map(r=>`<li>${r.points>0?'+':''}${r.points} Punkte: ${esc(r.reason)}</li>`).join('')}</ul>`:'');
 }
 async function load(manual){
   const btn=$('reload');btn.classList.add('spin');

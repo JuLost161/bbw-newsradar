@@ -7,7 +7,7 @@ Nur Python-Standardbibliothek, läuft ab Python 3.8.
 """
 import json, re, time, hashlib, html, unicodedata, urllib.request, urllib.parse, sys, os
 import concurrent.futures as cf
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -187,6 +187,34 @@ def bbw_recent():
             out.append({"title": h["title"], "time": dt, "url": url, "caps": caps(h["title"]), "tok": tokens(h["title"])})
     return out
 
+def remember_coverage(out, bbw):
+    """Merkt sich dauerhaft, welche Radar-Themen basketball-world.news umgesetzt hat (Lernsignal), und die
+    BBW-Schlagzeilen der letzten 14 Tage (Grundlage der täglichen Analyse in rules.py)."""
+    base = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
+    os.makedirs(base, exist_ok=True)
+    try:
+        cov = json.load(open(os.path.join(base, "coverage.json"), encoding="utf-8"))
+    except Exception:
+        cov = []
+    known = {e["id"] for e in cov}
+    for x in out:
+        if x["covered"] and x["id"] not in known:
+            cov.append({"id": x["id"], "t": NOW.isoformat(), "title": x["title"], "bbw": x["covered"]["title"], "feat": x["feat"],
+                        "parts": {k: x["parts"][k] for k in ("G", "K", "T", "S", "Q", "C")}})
+    cov = cov[-1500:]
+    json.dump(cov, open(os.path.join(base, "coverage.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    try:
+        hl = json.load(open(os.path.join(base, "bbw_headlines.json"), encoding="utf-8"))
+    except Exception:
+        hl = []
+    seen = {h["url"] for h in hl}
+    for b in bbw:
+        if b["url"] not in seen and "basketball-world.news" in b["url"]:
+            hl.append({"title": b["title"], "url": b["url"], "time": b["time"].isoformat()}); seen.add(b["url"])
+    cutoff = (NOW - timedelta(days=14)).isoformat()
+    hl = sorted([h for h in hl if h["time"] >= cutoff], key=lambda h: h["time"])
+    json.dump(hl, open(os.path.join(base, "bbw_headlines.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+
 # ---------- Bewertung ----------
 def score_item(it):
     text = it["title"] + " " + it["desc"]
@@ -316,6 +344,7 @@ def main():
             "sources": [{"name": x["source"], "title": x["title"], "link": x["link"], "time": x["time"].isoformat()} for x in srcs[:8]],
         })
     out.sort(key=lambda x: -x["score"])
+    remember_coverage(out, bbw)
     try:  # echtes Erscheinungsdatum prüfen (Google News meldet Altartikel teils als neu)
         import verify
         stale, vstat = verify.check(out, NOW)
@@ -331,7 +360,7 @@ def main():
     for x in out:
         x.pop("articleDesc", None)
     res = {"generated": NOW.isoformat(), "runtimeSec": round(time.time() - t0, 1), "articlesScanned": len(items),
-           "sourcesOk": ok, "sourcesFailed": failed, "bbwChecked": len(bbw), "feedbackTopic": CFG["feedback"]["topic"], "learning": {"graded": LEARN.n, "weights": LEARN.weights, "rules": [{k: r[k] for k in ("if", "unless", "points", "reason")} for r in LEARN.rules]}, "dateCheck": vstat, "summaryStatus": sstat, "items": out[:160]}
+           "sourcesOk": ok, "sourcesFailed": failed, "bbwChecked": len(bbw), "feedbackTopic": CFG["feedback"]["topic"], "learning": {"graded": LEARN.n, "covered": LEARN.covered, "weights": LEARN.weights, "rules": [{k: r[k] for k in ("if", "unless", "points", "reason")} for r in LEARN.rules]}, "dateCheck": vstat, "summaryStatus": sstat, "items": out[:160]}
     try:
         import results
         res.update(results.run(CFG))
