@@ -186,6 +186,7 @@ td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 <div class="colhead">
 <h2 id="h-res">Ergebnisse <small id="n-res"></small></h2>
 <div class="sub" role="tablist"><button role="tab" data-v="games" aria-selected="true">Spiele</button><button role="tab" data-v="ger" aria-selected="false">Deutsche im Einsatz</button></div>
+<div class="chips" id="days" role="group" aria-label="Tag"></div>
 <div class="filters" id="rfilters">
 <select id="rComp" aria-label="Wettbewerb"><option value="">Alle Wettbewerbe</option></select>
 <input type="search" id="rQ" placeholder="Suche: Bayern, Bonga, Magic …" aria-label="Suche in Ergebnissen">
@@ -263,7 +264,14 @@ const ago=t=>{const m=Math.round((Date.now()-t)/60000);if(m<1)return 'gerade ebe
 const toast=t=>{const e=$('toast');e.textContent=t;e.classList.add('on');setTimeout(()=>e.classList.remove('on'),2000)};
 const tierOf=s=>s>=70?'top':s>=50?'wichtig':s>=35?'beobachten':'rest';
 const PART=[['G','Deutscher Bezug',40],['K','Wettbewerb',15],['T','Nachrichtentyp',20],['S','Starfaktor',10],['Q','Quelle',10],['C','Bestätigung',15]];
-let D=null,tierSel='',rview='games',fb={};
+let D=null,tierSel='',rview='games',fb={},daySel='';
+const dayKey=iso=>new Date(iso).toLocaleDateString('sv-SE',{timeZone:'Europe/Berlin'});
+function renderDays(){
+  const today=new Date(),days=[];
+  for(let i=0;i<7;i++){const d=new Date(today.getTime()-i*864e5);days.push([d.toLocaleDateString('sv-SE',{timeZone:'Europe/Berlin'}),i===0?'Heute':i===1?'Gestern':d.toLocaleDateString('de-DE',{weekday:'short',day:'2-digit',month:'2-digit',timeZone:'Europe/Berlin'})])}
+  const cnt=k=>(D.results||[]).filter(g=>dayKey(g.start)===k).length;
+  $('days').innerHTML=`<button class="chip" data-day="" aria-pressed="${!daySel}">Alle 7 Tage</button>`+days.map(([k,l])=>`<button class="chip" data-day="${k}" aria-pressed="${daySel===k}"${cnt(k)?'':' disabled style="opacity:.4"'}><b>${cnt(k)}</b>${esc(l)}</button>`).join('');
+}
 try{fb=JSON.parse(localStorage.getItem('bbw-grade')||'{}')}catch(e){}
 
 // ---------- Feedback: Note 1–6 + Kommentar ----------
@@ -320,14 +328,14 @@ ${x.covered?`<div class="cov">Möglicherweise schon bei uns: <a href="${esc(safe
 const BALL='<svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.5" fill="#e2571c" stroke="#7a2b08" stroke-width="1.2"/><path d="M1.5 12h21M12 1.5v21M4.6 4.6c3.2 3.2 3.2 11.6 0 14.8M19.4 4.6c-3.2 3.2-3.2 11.6 0 14.8" fill="none" stroke="#7a2b08" stroke-width="1.2"/></svg>';
 const LOGO={'NBA':['nba','NBA'],'BBL':['bbl','BBL'],'BBL-Pokal':['pokal','BBL<small>POKAL</small>'],'EuroLeague':['el','EL'],'EuroCup':['ec','EC'],'Champions League':['bcl','BCL'],'FIBA Europe Cup':['fec','FEC'],'Nationalteams':['nat','FIBA'],'NCAA':['ncaa','NCAA'],'G League':['gl','G-L'],'WNBA':['wnba','WNBA'],'DBBL':['dbbl','DBBL']};
 const logo=g=>{const l=LOGO[g.comp];return l?`<span class="lg lg-${l[0]}" title="${esc(g.comp)}" aria-label="${esc(g.comp)}">${l[1]}</span>`:`<span class="lg lg-ball" title="${esc(g.note||g.comp)}" aria-label="${esc(g.note||g.comp)}">${BALL}</span>`};
-const when=g=>new Date(g.start).toLocaleString('de-DE',{weekday:'short',hour:'2-digit',minute:'2-digit'})+' Uhr';
+const when=g=>new Date(g.start).toLocaleString('de-DE',{weekday:'short',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})+' Uhr';
 function renderRes(){
   if(!D)return;
   const R=D.results||[];
   const fc=$('rComp').value,q=$('rQ').value.trim().toLowerCase(),de=$('rDe').checked,lv=$('rLive').checked;
   const match=(txt)=>!q||txt.toLowerCase().includes(q);
   if(rview==='games'){
-    const L=R.filter(g=>(!fc||g.comp===fc)&&(!de||g.parts.D>0||g.germans.length)&&(!lv||g.state==='live')&&match(g.home.name+' '+g.away.name+' '+g.reasons.join(' ')+' '+g.germans.map(x=>x.name).join(' ')));
+    const L=R.filter(g=>(!daySel||dayKey(g.start)===daySel)&&(!fc||g.comp===fc)&&(!de||g.parts.D>0||g.germans.length)&&(!lv||g.state==='live')&&match(g.home.name+' '+g.away.name+' '+g.reasons.join(' ')+' '+g.germans.map(x=>x.name).join(' ')));
     $('rlist').innerHTML=L.length?L.map(g=>{
       const hw=g.home.score>g.away.score,fin=g.state==='final';
       const nm=(s,w)=>`<span class="${fin&&!w?'l':''}">${esc(s.short||s.name)}</span>`;
@@ -343,7 +351,7 @@ ${ger.length?`<ul class="glines">${ger.slice(0,3).map(l=>`<li><span class="de">$
 ${tops.length?`<p class="tops">Topscorer: ${tops.slice(0,4).map(p=>`<b>${esc(p.name)}</b> ${p.pts}`).join(' · ')}</p>`:''}
 </div></article>`}).join(''):'<p class="empty">Keine Spiele für diese Filter.</p>';
   } else {
-    const G=(D.germanLines||[]).filter(l=>!l.dnp&&(!fc||l.comp===fc)&&(!lv||l.won===null)&&match(l.name+' '+l.team+' '+l.opp));
+    const G=(D.germanLines||[]).filter(l=>!l.dnp&&(!daySel||dayKey(l.start)===daySel)&&(!fc||l.comp===fc)&&(!lv||l.won===null)&&match(l.name+' '+l.team+' '+l.opp));
     $('glist').innerHTML=G.length?G.map(l=>{
       const s=l.st||{},t=new Date(l.start).getTime()+2*3600000;
       const stat=(v,lab,hi)=>`<div class="stat${hi?' hi':''}"><b>${v}</b><span>${lab}</span></div>`;
@@ -359,6 +367,7 @@ ${tops.length?`<p class="tops">Topscorer: ${tops.slice(0,4).map(p=>`<b>${esc(p.n
   $('rwarn').hidden=!bad.length;$('rwarn').textContent=bad.length?'Gerade nicht erreichbar: '+bad.map(([k])=>k).join(', '):'';
 }
 document.querySelector('.sub').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;rview=b.dataset.v;document.querySelectorAll('.sub button').forEach(x=>x.setAttribute('aria-selected',x===b));$('rlist').hidden=rview!=='games';$('glist').hidden=rview!=='ger';$('rDe').parentElement.hidden=rview!=='games';renderRes()});
+$('days').addEventListener('click',e=>{const b=e.target.closest('[data-day]');if(!b)return;daySel=b.dataset.day;renderDays();renderRes()});
 $('tiers').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;tierSel=tierSel===b.dataset.t?'':b.dataset.t;document.querySelectorAll('#tiers .chip').forEach(x=>x.setAttribute('aria-pressed',x.dataset.t===tierSel));renderNews()});
 ['fComp','fQ','fDe','fNew','fGraded'].forEach(id=>$(id).addEventListener('input',renderNews));
 ['rComp','rQ','rDe','rLive'].forEach(id=>$(id).addEventListener('input',renderRes));
@@ -380,7 +389,7 @@ async function load(manual){
     $('n-res').textContent=D.results.length+' Spiele'+(D.results.some(g=>g.state==='live')?' · live':'');
     fill('fComp',[...new Set(D.items.map(x=>x.comp))].sort());
     fill('rComp',[...new Set(D.results.map(x=>x.comp))].sort());
-    renderNews();renderRes();renderLearned();
+    renderNews();renderDays();renderRes();renderLearned();
     if(manual)toast(prev===D.generated?'Schon aktuell, der nächste Datenlauf kommt in Kürze':'Neue Daten geladen');
   }catch(e){$('status').textContent='Die Daten konnten nicht geladen werden. Bitte später erneut versuchen.'}
   btn.classList.remove('spin');

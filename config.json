@@ -525,8 +525,8 @@
   "results": {
     "_hinweis": "Relevanz der Ergebnisse. prominence 0-1 = wie stark ein Spieler für BBW zählt.",
     "season_year": 2026,
-    "window_hours": 48,
-    "max_games": 80,
+    "window_hours": 168,
+    "max_games": 300,
     "comp_weights": {
       "Nationalteams": 20,
       "BBL": 18,

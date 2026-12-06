@@ -365,9 +365,9 @@ def run(cfg):
     rc = cfg["results"]
     G = Germans(rc)
     now = datetime.now(timezone.utc)
-    us_days = [(now - timedelta(days=k)).astimezone(timezone(timedelta(hours=-5))).strftime("%Y%m%d") for k in (2, 1, 0)]
+    us_days = [(now - timedelta(days=k)).astimezone(timezone(timedelta(hours=-5))).strftime("%Y%m%d") for k in range(8, -1, -1)]
     us_days = list(dict.fromkeys(us_days))
-    de_days = list(dict.fromkeys([(now - timedelta(days=1)).astimezone(BERLIN).date(), now.astimezone(BERLIN).date()]))
+    de_days = [(now - timedelta(days=k)).astimezone(BERLIN).date() for k in range(7, -1, -1)]
     since = now - timedelta(hours=rc["window_hours"])
     status = {}
     jobs = {
