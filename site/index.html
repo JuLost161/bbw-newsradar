@@ -242,7 +242,7 @@ td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 <header>
 <h1>BBW Newsradar</h1>
 <div class="status" id="status"><span>Lade Daten …</span></div>
-<button id="reload" title="Neueste Daten laden"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>Aktualisieren</button>
+<button id="reload" title="Neuen Datenlauf starten"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>Aktualisieren</button>
 </header>
 <nav class="mtabs" aria-label="Bereiche"><button data-p="0" aria-current="true">News</button><button data-p="1">Ergebnisse</button></nav>
 
@@ -581,7 +581,21 @@ async function load(manual){
   }catch(e){$('status').textContent='Die Daten konnten nicht geladen werden. Bitte später erneut versuchen.'}
   btn.classList.remove('spin');
 }
-$('reload').addEventListener('click',()=>load(true));
+// Knopf „Aktualisieren“: lädt sofort neu und bittet über ntfy um einen neuen Datenlauf (der wartende GitHub-Job startet ihn).
+// Danach wird alle 20 Sekunden geprüft, bis die neuen Daten da sind (höchstens 8 Minuten).
+let runWatch=null;
+$('reload').addEventListener('click',async()=>{
+  if(runWatch){toast('Datenlauf läuft bereits, neue Daten kommen gleich');return}
+  try{await fetch('https://ntfy.sh/'+D.feedbackTopic+'-run',{method:'POST',body:'run'})}catch(e){}
+  const before=D&&D.generated,t0=Date.now();
+  toast('Neuer Datenlauf angestoßen, neue Daten in etwa 3 Minuten');
+  $('reload').classList.add('spin');
+  runWatch=setInterval(async()=>{
+    await load();$('reload').classList.add('spin');
+    if(D.generated!==before||Date.now()-t0>8*60000){clearInterval(runWatch);runWatch=null;$('reload').classList.remove('spin');
+      toast(D.generated!==before?'Neue Daten geladen':'Der Datenlauf braucht länger, die Seite aktualisiert sich von selbst')}
+  },20000);
+});
 load();
 setInterval(()=>load(),5*60*1000);
 }

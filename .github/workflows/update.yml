@@ -97,6 +97,8 @@ jobs:
 
   # GitHub verschleppt Zeitpläne (oft nur ein Lauf pro Stunde). Darum stößt jeder Lauf 20 Minuten nach seinem Start
   # selbst den nächsten an – aber nur, wenn es keinen neueren Lauf gibt; so bleibt es bei genau einer Kette.
+  # Während des Wartens horcht der Job auf den ntfy-Kanal "<feedback-topic>-run": Der Knopf "Aktualisieren" auf der
+  # Seite schickt dorthin eine Nachricht, dann startet der nächste Lauf sofort.
   next:
     needs: update
     if: ${{ !cancelled() && github.ref == 'refs/heads/main' }}
@@ -105,14 +107,26 @@ jobs:
     permissions:
       actions: write
     steps:
-      - name: Nächsten Lauf nach 20 Minuten anstoßen
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: config.json
+          sparse-checkout-cone-mode: false
+      - name: Nächsten Lauf anstoßen (nach 20 Minuten oder auf Knopfdruck)
         env:
           GH_TOKEN: ${{ github.token }}
           R: ${{ github.repository }}
+          ME: ${{ github.run_id }}
         run: |
-          created=$(gh run view ${{ github.run_id }} -R "$R" --json createdAt -q .createdAt)
-          wait=$(( $(date -d "$created" +%s) + 1200 - $(date +%s) ))
-          [ $wait -gt 0 ] && sleep $wait
-          newer=$(gh run list -R "$R" -w update.yml -L 20 --json databaseId,createdAt,status,conclusion \
-            -q "[.[] | select(.databaseId != ${{ github.run_id }} and .createdAt > \"$created\" and .conclusion != \"cancelled\")] | length")
-          if [ "$newer" = "0" ]; then gh workflow run update.yml -R "$R" --ref main; echo "nächster Lauf angestoßen"; else echo "neuerer Lauf übernimmt"; fi
+          topic="$(jq -r .feedback.topic config.json)-run"
+          created=$(gh run view "$ME" -R "$R" --json createdAt -q .createdAt)
+          start=$(date -d "$created" +%s); due=$(( start + 1200 ))
+          newer() { gh run list -R "$R" -w update.yml -L 20 --json databaseId,createdAt,conclusion \
+            -q "[.[] | select(.databaseId != $ME and .createdAt > \"$created\" and .conclusion != \"cancelled\")] | length"; }
+          n=0; why=""
+          while :; do
+            if [ $(date +%s) -ge $due ]; then why="20 Minuten um"; break; fi
+            if curl -sf --max-time 10 "https://ntfy.sh/$topic/json?poll=1&since=$start" | grep -q '"event":"message"'; then why="Knopf Aktualisieren"; break; fi
+            n=$((n+1)); if [ $((n % 4)) -eq 0 ] && [ "$(newer)" != "0" ]; then echo "neuerer Lauf übernimmt"; exit 0; fi
+            sleep 15
+          done
+          if [ "$(newer)" = "0" ]; then gh workflow run update.yml -R "$R" --ref main; echo "nächster Lauf angestoßen ($why)"; else echo "neuerer Lauf übernimmt"; fi
