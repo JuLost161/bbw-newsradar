@@ -1,5 +1,5 @@
 {
-"since": 1796585162,
+"since": 1796585814,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -802,6 +802,82 @@
 },
 "title": "Paul Reed (Right Ankle Sprain) will not return to …",
 "score": 25
+},
+{
+"mid": "j5nYcQ2RbzS8",
+"t": 1796585786,
+"id": "a5ceefb80c",
+"kind": "news",
+"grade": 3,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meinung",
+"src:Bleacher Report",
+"star:Paolo Banchero",
+"star:Banchero"
+],
+"parts": {
+"G": 16.0,
+"K": 15.0,
+"T": 3.0,
+"S": 8.0,
+"Q": 7.0,
+"C": 6.0
+},
+"title": "A Paolo Banchero Trade Idea That Makes Too Much Sense",
+"score": 57
+},
+{
+"mid": "YO8feLrx16lt",
+"t": 1796585813,
+"id": "29bde9c11e",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "BBL-Spielbericht. Wenig interessant, da wir das selbst abdecken. Bitte aus dem Newsfeed komplett rausnehmen",
+"feat": [
+"comp:BBL",
+"type:Meldung",
+"src:Sportschau",
+"ger:Skyliners"
+],
+"parts": {
+"G": 25.0,
+"K": 14.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 8.0,
+"C": 0.0
+},
+"title": "Skyliners Frankfurt ziehen Braunschweig früh den Stecker",
+"score": 46
+},
+{
+"mid": "hMj0glF9sixU",
+"t": 1796585814,
+"id": "29bde9c11e",
+"kind": "news",
+"grade": 6,
+"label": null,
+"comment": "",
+"feat": [
+"comp:BBL",
+"type:Meldung",
+"src:Sportschau",
+"ger:Skyliners"
+],
+"parts": {
+"G": 25.0,
+"K": 14.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 8.0,
+"C": 0.0
+},
+"title": "Skyliners Frankfurt ziehen Braunschweig früh den Stecker",
+"score": 46
 }
 ]
 }

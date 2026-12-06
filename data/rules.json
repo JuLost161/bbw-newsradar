@@ -22,6 +22,16 @@
  },
  {
   "if": [
+   "comp:BBL",
+   "type:Spielbericht"
+  ],
+  "unless": [],
+  "points": -12.0,
+  "reason": "BBL-Spielberichte deckt die Redaktion selbst ab und sollen komplett aus dem Newsfeed raus",
+  "kind": "news"
+ },
+ {
+  "if": [
    "title:Highlight"
   ],
   "unless": [],
