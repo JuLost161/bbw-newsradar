@@ -101,14 +101,14 @@
    "type:Verletzung"
   ],
   "unless": [
-   "star:Curry",
-   "star:Jalen Brunson",
-   "star:Paolo Banchero",
-   "star:Banchero",
-   "star:LeBron"
+   "ger:Moritz Wagner",
+   "ger:Franz Wagner",
+   "ger:Wagner",
+   "ger:Hartenstein",
+   "ger:Isaiah Hartenstein"
   ],
   "points": -4.0,
-  "reason": "Normale Verletzungsupdates zu Spielern ohne Star-Status oder Deutschland-Bezug sind wenig relevant (Note 5)",
+  "reason": "Normale Verletzungsupdates zu Spielern ohne Star-Status oder deutschen Bezug sind wenig relevant (meist Note 4-5)",
   "kind": "news"
  },
  {
@@ -117,7 +117,7 @@
   ],
   "unless": [],
   "points": 3.0,
-  "reason": "Banchero-Themen wurden durchweg als mittelmäßig relevant bewertet (Note 3), auch bei Verletzungen und Trade-Ideen",
+  "reason": "Banchero-Themen werden von der Redaktion durchweg als mittel relevant eingestuft",
   "kind": "news"
  }
 ]

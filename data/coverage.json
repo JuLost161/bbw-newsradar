@@ -1,7 +1,7 @@
 [
 {
 "id": "85522c5e0c",
-"t": "2026-12-06T19:52:45.678819+00:00",
+"t": "2026-12-06T19:54:52.116512+00:00",
 "title": "Stephen Curry Injury Update, Latest on Warriors Star's Return Timeline Amid Oblique Issue",
 "bbw": "NBA - Golden State Warriors hoffen auf Rückkehr von Stephen Curry gegen die New Orleans Pelicans",
 "feat": [
@@ -22,7 +22,7 @@
 },
 {
 "id": "f4c03333b0",
-"t": "2026-12-06T19:52:45.678819+00:00",
+"t": "2026-12-06T19:54:52.116512+00:00",
 "title": "NBA, Stephen Curry set to return Monday against New Orleans",
 "bbw": "NBA - Golden State Warriors hoffen auf Rückkehr von Stephen Curry gegen die New Orleans Pelicans",
 "feat": [
@@ -42,8 +42,29 @@
 }
 },
 {
+"id": "a4d36359ae",
+"t": "2026-12-06T19:54:52.116512+00:00",
+"title": "Darum spielt Franz Wagner so gut wie noch nie!",
+"bbw": "\"Hebt das Spiel auf neues Niveau\": Tristan da Silva adelt Franz Wagner | NBA, Orlando Magic",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Sport Bild",
+"ger:Franz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 6,
+"C": 10
+}
+},
+{
 "id": "5a101f0e9f",
-"t": "2026-12-06T19:52:45.678819+00:00",
+"t": "2026-12-06T19:54:52.116512+00:00",
 "title": "Stephen Curry names the positive side of his recent injury absence",
 "bbw": "NBA - Golden State Warriors hoffen auf Rückkehr von Stephen Curry gegen die New Orleans Pelicans",
 "feat": [
@@ -64,7 +85,7 @@
 },
 {
 "id": "e06cc6a73c",
-"t": "2026-12-06T19:52:45.678819+00:00",
+"t": "2026-12-06T19:54:52.116512+00:00",
 "title": "Warriors provide injury update on Steph Curry",
 "bbw": "NBA - Golden State Warriors hoffen auf Rückkehr von Stephen Curry gegen die New Orleans Pelicans",
 "feat": [
@@ -84,29 +105,8 @@
 }
 },
 {
-"id": "a4d36359ae",
-"t": "2026-12-06T19:52:45.678819+00:00",
-"title": "Darum spielt Franz Wagner so gut wie noch nie!",
-"bbw": "\"Hebt das Spiel auf neues Niveau\": Tristan da Silva adelt Franz Wagner | NBA, Orlando Magic",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Sport Bild",
-"ger:Franz Wagner",
-"ger:Wagner"
-],
-"parts": {
-"G": 40,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 6,
-"C": 10
-}
-},
-{
 "id": "606560db9a",
-"t": "2026-12-06T19:52:45.678819+00:00",
+"t": "2026-12-06T19:54:52.116512+00:00",
 "title": "Stephen Curry Reveals Surprising Artists That Topped His 2026 'Spotify Wrapped'",
 "bbw": "NBA - Golden State Warriors hoffen auf Rückkehr von Stephen Curry gegen die New Orleans Pelicans",
 "feat": [
@@ -127,7 +127,7 @@
 },
 {
 "id": "05eb240d39",
-"t": "2026-12-06T19:52:45.678819+00:00",
+"t": "2026-12-06T19:54:52.116512+00:00",
 "title": "Klay Thompson sends message to Stephen Curry about breaking NBA 3-Point record",
 "bbw": "NBA - Golden State Warriors hoffen auf Rückkehr von Stephen Curry gegen die New Orleans Pelicans",
 "feat": [
@@ -148,7 +148,7 @@
 },
 {
 "id": "efc6f68509",
-"t": "2026-12-06T19:52:45.678819+00:00",
+"t": "2026-12-06T19:54:52.116512+00:00",
 "title": "Bayern empfängt Bonn zum BBL-Spitzenspiel in München",
 "bbw": "BBL - Niels Giffey sticht von der Bank: FC Bayern München beendet Siegesserie der Telekom Baskets Bonn",
 "feat": [
@@ -172,7 +172,7 @@
 },
 {
 "id": "ce5880e4e1",
-"t": "2026-12-06T19:52:45.678819+00:00",
+"t": "2026-12-06T19:54:52.116512+00:00",
 "title": "Mike Brown defends LeBron James’ clutch decisions",
 "bbw": "NBA - Das gelang bisher nur LeBron James: Cooper Flagg schreibt NBA-Geschichte",
 "feat": [
