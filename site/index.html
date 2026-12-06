@@ -522,7 +522,7 @@ function sendFb(id,grade,comment){
   renderNews();
 }
 document.addEventListener('click',e=>{
-  const g=e.target.closest('[data-grade]');if(g){sendFb(g.dataset.id,+g.dataset.grade);return}
+  const g=e.target.closest('[data-grade]');if(g){openSet.delete(g.dataset.id);sendFb(g.dataset.id,+g.dataset.grade);return}
   if(e.target.closest('[data-who]')){e.preventDefault();if(askWho()){for(const id in merkAll)merkAll[id].pending=true;syncMerk();renderNews()}return}
   const uf=e.target.closest('[data-unfold]');if(uf){openSet.add(uf.dataset.unfold);renderNews();return}
   const fo=e.target.closest('[data-fold]');if(fo){openSet.delete(fo.dataset.fold);renderNews();return}
@@ -536,7 +536,8 @@ const knownAt=iso=>{const d=new Date(iso),hm=d.toLocaleTimeString('de-DE',{hour:
 // Link eines Themas: wenn möglich der direkte Link einer Quelle statt des verschlüsselten Google-News-Links.
 const realLink=x=>!/news\.google\./.test(x.link||'')?x.link:((x.sources||[]).find(s=>s.link&&!/news\.google\./.test(s.link))||{}).link||x.link;
 
-// Benotete Themen werden eingeklappt (Platz sparen); erst ein Klick auf „Aufklappen“ zeigt sie wieder ganz.
+// Relevanz-Zeile (Noten, Merken, Kommentar) ist immer eingeklappt; „Benoten ▾“ klappt sie auf. Benotete Themen
+// werden ganz eingeklappt, „Aufklappen“ zeigt sie wieder; nach dem Benoten klappt alles wieder zu.
 const openSet=new Set();
 function renderNews(){
   if(!D)return;
@@ -562,10 +563,10 @@ function renderNews(){
 ${fold?`<div class="foldrow"><span class="g g${f.grade}">Note ${f.grade}</span>${merk[x.id]?'<span class="mm">★ gemerkt</span>':''}${f.comment?`<span class="mycmt">„${esc(f.comment)}“</span>`:''}<button class="unfold" data-unfold="${esc(x.id)}" aria-expanded="false">Aufklappen ▾</button></div>`:`${x.summary?`<p class="sum">${esc(x.summary)}</p>`:''}
 <div class="tags"><span class="tag">${esc(x.comp)}</span><span class="tag">${esc(x.type)}</span>${x.german.slice(0,4).map(g=>`<span class="tag de">${esc(g)}</span>`).join('')}</div>
 ${x.covered?`<div class="cov">↗ Unser Artikel: <a href="${esc(safeUrl(x.covered.url))}" target="_blank" rel="noopener">${esc(x.covered.title)}</a></div>`:''}
-<div class="fbrow"><span>Relevanz:</span><span class="grades" role="group" aria-label="Note von 1 sehr relevant bis 6 nicht relevant">${[1,2,3,4,5,6].map(n=>`<button data-grade="${n}" data-id="${esc(x.id)}" aria-pressed="${f.grade===n}" title="${n===1?'sehr relevant':n===6?'überhaupt nicht relevant':'Note '+n}">${n}</button>`).join('')}</span><button data-merk="${esc(x.id)}" aria-pressed="${!!merk[x.id]}">${merk[x.id]?'★ Gemerkt':'☆ Merken'}</button><button data-cmt="${esc(x.id)}">${f.comment?'Kommentar ändern':'Kommentar'}</button>${f.comment?`<span class="mycmt">„${esc(f.comment)}“</span>`:''}
-<form class="cmt" id="c-${esc(x.id)}" data-cform="${esc(x.id)}" hidden><input type="text" maxlength="400" placeholder="z. B. wenig relevant, bei den Nets zählt vor allem Moritz Wagner" value="${esc(f.comment||'')}" aria-label="Kommentar"><button>Senden</button></form></div>
+${openSet.has(x.id)?`<div class="fbrow"><span>Relevanz:</span><span class="grades" role="group" aria-label="Note von 1 sehr relevant bis 6 nicht relevant">${[1,2,3,4,5,6].map(n=>`<button data-grade="${n}" data-id="${esc(x.id)}" aria-pressed="${f.grade===n}" title="${n===1?'sehr relevant':n===6?'überhaupt nicht relevant':'Note '+n}">${n}</button>`).join('')}</span><button data-merk="${esc(x.id)}" aria-pressed="${!!merk[x.id]}">${merk[x.id]?'★ Gemerkt':'☆ Merken'}</button><button data-cmt="${esc(x.id)}">${f.comment?'Kommentar ändern':'Kommentar'}</button>${f.comment?`<span class="mycmt">„${esc(f.comment)}“</span>`:''}
+<form class="cmt" id="c-${esc(x.id)}" data-cform="${esc(x.id)}" hidden><input type="text" maxlength="400" placeholder="z. B. wenig relevant, bei den Nets zählt vor allem Moritz Wagner" value="${esc(f.comment||'')}" aria-label="Kommentar"><button>Senden</button></form></div>`:`<div class="foldrow">${merk[x.id]?'<span class="mm">★ gemerkt</span>':''}<button class="unfold" data-unfold="${esc(x.id)}" aria-expanded="false">Benoten ▾</button></div>`}
 <details class="why"><summary>Warum dieser Score</summary><div class="parts">${parts}</div>
-<ol class="srcs">${x.sources.map(s=>`<li><a href="${esc(safeUrl(s.link))}" target="_blank" rel="noopener">${esc(s.title)}</a> · ${esc(s.name)} · ${esc(ago(new Date(s.time)))}</li>`).join('')}</ol></details>${f.grade?`<button class="unfold" data-fold="${esc(x.id)}" aria-expanded="true">Einklappen ▴</button>`:''}`}
+<ol class="srcs">${x.sources.map(s=>`<li><a href="${esc(safeUrl(s.link))}" target="_blank" rel="noopener">${esc(s.title)}</a> · ${esc(s.name)} · ${esc(ago(new Date(s.time)))}</li>`).join('')}</ol></details>${openSet.has(x.id)?`<button class="unfold" data-fold="${esc(x.id)}" aria-expanded="true">Einklappen ▴</button>`:''}`}
 </div></article>`}).join(''):'<p class="empty">Keine Meldungen für diese Filter.</p>';
 }
 
