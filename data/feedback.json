@@ -1,5 +1,5 @@
 {
-"since": 1796598890,
+"since": 1796598989,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -2002,6 +2002,54 @@
 },
 "title": "Tony Allen criticizes Victor Wembanyama’s offensive decisions",
 "score": 46
+},
+{
+"mid": "bMUMFHwA6r5U",
+"t": 1796598973,
+"id": "1a8b97fc6a",
+"kind": "news",
+"grade": 6,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:theScore"
+],
+"parts": {
+"G": 16.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 6.0,
+"C": 15.0
+},
+"title": "Orlando Magic vs Cleveland Cavaliers | December 6, 2026 | NBA Matchup",
+"score": 51
+},
+{
+"mid": "kcCU99br5YOW",
+"t": 1796598989,
+"id": "1a8b97fc6a",
+"kind": "news",
+"grade": 6,
+"label": null,
+"comment": "irrelevant, da vorbericht und kein news-charakter",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:theScore"
+],
+"parts": {
+"G": 16.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 6.0,
+"C": 15.0
+},
+"title": "Orlando Magic vs Cleveland Cavaliers | December 6, 2026 | NBA Matchup",
+"score": 51
 }
 ]
 }

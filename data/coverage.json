@@ -331,5 +331,25 @@
 "Q": 5,
 "C": 0
 }
+},
+{
+"id": "d2e5fca906",
+"t": "2026-12-06T23:20:21.849505+00:00",
+"title": "Steph Curry sends message to Klay Thompson after Ray Allen milestone, gets hilarious reply",
+"bbw": "NBA - Stephen Curry verrät kuriose Antwort von Klay Thompson nach Rekord gegen Ray Allen",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:BasketNews.com",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 8,
+"C": 0
+}
 }
 ]
