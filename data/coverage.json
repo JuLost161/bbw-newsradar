@@ -208,5 +208,25 @@
 "Q": 9,
 "C": 6
 }
+},
+{
+"id": "eef9433f6a",
+"t": "2026-12-06T21:30:16.245572+00:00",
+"title": "Player of the Night - Jayson Tatum - December 5",
+"bbw": "NBA - Jayson Tatum und Payton Pritchard drehen das Spiel: Boston Celtics werfen Detroit Pistons aus dem NBA Cup",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NBA.com",
+"star:Jayson Tatum"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 8,
+"C": 6
+}
 }
 ]

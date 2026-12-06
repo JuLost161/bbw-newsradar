@@ -1,5 +1,5 @@
 {
-"since": 1796592290,
+"since": 1796592442,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -1256,6 +1256,206 @@
 "C": 0.0
 },
 "title": "2026-27 NBA Early-Season Observations",
+"score": 33
+},
+{
+"mid": "RhH8Dx4aw6RH",
+"t": 1796592308,
+"id": "a5a497ed95",
+"kind": "news",
+"grade": 5,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:HoopsHype"
+],
+"parts": {
+"G": 6.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 8.0,
+"C": 0.0
+},
+"title": "Landry Shamet has done it again. The Knicks star …",
+"score": 38
+},
+{
+"mid": "RvgP8VXvXq5C",
+"t": 1796592324,
+"id": "a5a497ed95",
+"kind": "news",
+"grade": 5,
+"label": null,
+"comment": "kein basketballbezug",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:HoopsHype"
+],
+"parts": {
+"G": 6.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 8.0,
+"C": 0.0
+},
+"title": "Landry Shamet has done it again. The Knicks star …",
+"score": 38
+},
+{
+"mid": "ny0yJekJMWgG",
+"t": 1796592377,
+"id": "9f730130d4",
+"kind": "news",
+"grade": 2,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:HoopsHype"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 8.0,
+"C": 0.0
+},
+"title": "In the second quarter of 2026, with the NBA rights …",
+"score": 31
+},
+{
+"mid": "Mc5oS5QOvsFW",
+"t": 1796592404,
+"id": "c0f80cd804",
+"kind": "news",
+"grade": 2,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:CBS Sports",
+"ger:Moritz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 36.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 7.0,
+"C": 6.0
+},
+"title": "Nets' Moritz Wagner: Remains out Monday",
+"score": 50
+},
+{
+"mid": "8AT4w59Q7BEM",
+"t": 1796592405,
+"id": "c0f80cd804",
+"kind": "news",
+"grade": 1,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:CBS Sports",
+"ger:Moritz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 36.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 7.0,
+"C": 6.0
+},
+"title": "Nets' Moritz Wagner: Remains out Monday",
+"score": 50
+},
+{
+"mid": "U59Qs9ve5x4g",
+"t": 1796592409,
+"id": "c0f80cd804",
+"kind": "news",
+"grade": 3,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:CBS Sports",
+"ger:Moritz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 36.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 7.0,
+"C": 6.0
+},
+"title": "Nets' Moritz Wagner: Remains out Monday",
+"score": 50
+},
+{
+"mid": "E2pqgXv0m178",
+"t": 1796592410,
+"id": "c0f80cd804",
+"kind": "news",
+"grade": 2,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:CBS Sports",
+"ger:Moritz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 36.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 7.0,
+"C": 6.0
+},
+"title": "Nets' Moritz Wagner: Remains out Monday",
+"score": 50
+},
+{
+"mid": "IJMTe141JCTj",
+"t": 1796592442,
+"id": "321909bdcd",
+"kind": "news",
+"grade": 3,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 8.0,
+"C": 0.0
+},
+"title": "Bulls' recent turnaround could impact their trade deadline plans",
 "score": 33
 }
 ]
