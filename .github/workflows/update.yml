@@ -97,6 +97,11 @@ jobs:
           path: site
       - id: deploy
         uses: actions/deploy-pages@v4
+        continue-on-error: true   # GitHub Pages meldet gelegentlich „Deployment failed, try again later“
+      - if: steps.deploy.outcome == 'failure'
+        run: sleep 45
+      - if: steps.deploy.outcome == 'failure'
+        uses: actions/deploy-pages@v4
 
   # GitHub verschleppt Zeitpläne (oft nur ein Lauf pro Stunde). Darum stößt jeder Lauf 20 Minuten nach seinem Start
   # selbst den nächsten an – aber nur, wenn es keinen neueren Lauf gibt; so bleibt es bei genau einer Kette.
