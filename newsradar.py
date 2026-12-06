@@ -242,6 +242,7 @@ def main():
         age = (NOW - it["time"]).total_seconds() / 3600
         if age > maxh or age < -2 or not it["title"]: continue
         if len(it["title"].split()) < 4: continue
+        if it["title"].startswith(("🔁", "Reposted", "RT @")): continue  # reine Reposts ohne eigenen Inhalt
         if it.get("source") in IGNORE_SRC or any(d in (it.get("link") or "") for d in IGNORE_DOM): continue  # Aggregatoren, die nur abschreiben
         key = norm(it["title"]).lower()[:90]
         if key in seen: continue

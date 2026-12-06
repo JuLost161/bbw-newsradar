@@ -96,24 +96,6 @@
    "url": "https://bsky.app/profile/mikeascotto.bsky.social/rss",
    "q": 8,
    "basket": true
-  },
-  {
-   "name": "Underdog NBA (Bluesky)",
-   "url": "https://bsky.app/profile/underdognba.bsky.social/rss",
-   "q": 6,
-   "basket": true
-  },
-  {
-   "name": "Eurohoops (Bluesky)",
-   "url": "https://bsky.app/profile/eurohoops.bsky.social/rss",
-   "q": 8,
-   "basket": true
-  },
-  {
-   "name": "BasketNews (Bluesky)",
-   "url": "https://bsky.app/profile/basketnews.bsky.social/rss",
-   "q": 8,
-   "basket": true
   }
  ],
  "google_news": [
