@@ -126,6 +126,16 @@ label.chk input{width:16px;height:16px;accent-color:var(--or)}
 .live{display:inline-block;font:700 10.5px Inter,sans-serif;letter-spacing:.06em;background:#c62828;color:#fff;padding:2px 5px;border-radius:3px;vertical-align:3px;margin-right:7px}
 .meta{font-size:13px;color:var(--mute);margin-top:2px}
 .ok{color:var(--good)}
+.merk{border:1px solid var(--rule);border-radius:8px;padding:6px 12px;margin:10px 0;background:var(--panel)}
+.merk summary{cursor:pointer;font-weight:700;font-size:14px}
+.merk ul{list-style:none;margin:4px 0 2px;padding:0}
+.merk li{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:4px 10px;align-items:center;padding:6px 0;border-top:1px solid var(--rule)}
+.merk li a.mt{font-weight:600;font-size:14px;color:inherit}
+.merk li .mm{display:block;font-size:12px;color:var(--mute)}
+.merk li button.rm{min-height:24px;height:24px;padding:0 8px;font-size:14px;color:var(--mute)}
+.fbrow [data-merk]{min-height:22px;height:22px;font-size:11.5px;padding:0 8px}
+.fbrow [data-merk][aria-pressed=true]{background:#ffb300;color:#14171c;border-color:#ffb300}
+.c-merk[aria-pressed=true]{background:#ffb300;color:#14171c;border-color:#ffb300}
 .tlist{list-style:none;margin:0;padding:0}
 .pgrp{font:700 12px Inter,sans-serif;letter-spacing:.08em;color:var(--mute);margin:14px 0 2px;text-transform:uppercase}
 .prow{display:grid;grid-template-columns:46px 34px minmax(0,1fr) auto;gap:4px 10px;align-items:center;padding:8px 2px;border-bottom:1px solid var(--rule)}
@@ -198,6 +208,7 @@ td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 <button class="chip c-wichtig" data-t="wichtig" aria-pressed="false"><b id="n-wichtig">0</b>Wichtig</button>
 <button class="chip" data-t="beobachten" aria-pressed="false"><b id="n-beobachten">0</b>Beobachten</button>
 <button class="chip" data-t="rest" aria-pressed="false"><b id="n-rest">0</b>Rand</button>
+<button class="chip c-merk" data-t="merk" aria-pressed="false"><b id="n-merk">0</b>Merkliste</button>
 </div>
 <div class="filters">
 <select id="fSort" aria-label="Sortierung"><option value="">Nach Score</option><option value="t">Neueste zuerst</option></select>
@@ -208,6 +219,7 @@ td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 <label class="chk"><input type="checkbox" id="fGraded"> Benotete ausblenden</label>
 </div>
 </div>
+<details class="merk" id="merk" hidden open><summary>Merkliste <span id="merk-n"></span></summary><ul id="merk-list"></ul></details>
 <div id="list"><p class="empty">Meldungen werden geladen.</p></div>
 </section>
 
@@ -308,6 +320,18 @@ function renderDays(){
     +`<button class="chip" data-day="" aria-pressed="${!daySel}">Alle 7 Tage</button>`;
 }
 try{fb=JSON.parse(localStorage.getItem('bbw-grade')||'{}')}catch(e){}
+// Merkliste: pro Person im eigenen Browser; Titel und Link werden mitgespeichert, damit Einträge auch nach dem Verschwinden aus dem Radar bleiben
+let merk={};try{merk=JSON.parse(localStorage.getItem('bbw-merk')||'{}')}catch(e){}
+function toggleMerk(id){
+  if(merk[id])delete merk[id];
+  else{const x=(D.items||[]).find(i=>i.id===id);if(!x)return;merk[id]={title:x.title,link:x.link,source:x.source,t:Date.now()}}
+  localStorage.setItem('bbw-merk',JSON.stringify(merk));renderNews();
+}
+function renderMerk(){
+  const E=Object.entries(merk).sort((a,b)=>b[1].t-a[1].t);
+  $('n-merk').textContent=E.length;$('merk').hidden=!E.length;$('merk-n').textContent='('+E.length+')';
+  $('merk-list').innerHTML=E.map(([id,m])=>`<li><div><a class="mt" href="${esc(safeUrl(m.link))}" target="_blank" rel="noopener">${esc(m.title)}</a><span class="mm">${esc(m.source)} · gemerkt ${esc(knownAt(new Date(m.t).toISOString()))}${(D.items||[]).some(i=>i.id===id)?'':' · nicht mehr im Radar'}</span></div><a class="write" href="${esc(claudeUrl(m))}">News schreiben ↗</a><button class="rm" data-merk="${esc(id)}" aria-label="Von der Merkliste entfernen">×</button></li>`).join('');
+}
 
 // ---------- Feedback: Note 1–6 + Kommentar ----------
 const fbOf=x=>{const l=fb[x.id],s=x.fb;if(l&&(!s||l.t>=s.t))return l;return s||null};
@@ -326,6 +350,7 @@ function sendFb(id,grade,comment){
 }
 document.addEventListener('click',e=>{
   const g=e.target.closest('[data-grade]');if(g){sendFb(g.dataset.id,+g.dataset.grade);return}
+  const mk=e.target.closest('[data-merk]');if(mk){toggleMerk(mk.dataset.merk);return}
   const o=e.target.closest('[data-cmt]');if(o){const f=$('c-'+o.dataset.cmt);f.hidden=!f.hidden;if(!f.hidden)f.querySelector('input').focus();return}
 });
 document.addEventListener('submit',e=>{const f=e.target.closest('[data-cform]');if(!f)return;e.preventDefault();const v=f.querySelector('input').value.trim();if(!v)return;sendFb(f.dataset.cform,undefined,v);});
@@ -339,7 +364,8 @@ function renderNews(){
   const fc=$('fComp').value,q=$('fQ').value.trim().toLowerCase(),de=$('fDe').checked,nw=$('fNew').checked,hg=$('fGraded').checked;
   const base=D.items.filter(x=>{const f=fbOf(x);return (!fc||x.comp===fc)&&(!de||x.german.length)&&(!nw||!x.covered)&&(!hg||!(f&&f.grade))&&(!q||(x.title+' '+(x.summary||'')+' '+x.german.join(' ')+' '+x.sources.map(s=>s.title).join(' ')).toLowerCase().includes(q))});
   for(const t of ['top','wichtig','beobachten','rest'])$('n-'+t).textContent=base.filter(x=>x.tier===t).length;
-  let L=tierSel?base.filter(x=>x.tier===tierSel):base;
+  $('n-merk')&&renderMerk();
+  let L=tierSel==='merk'?base.filter(x=>merk[x.id]):tierSel?base.filter(x=>x.tier===tierSel):base;
   if($('fSort').value)L=[...L].sort((a,b)=>new Date(b.published||b.time)-new Date(a.published||a.time));
   L=[...L.filter(x=>x.breaking),...L.filter(x=>!x.breaking)];  // Breaking News immer oben
   $('list').innerHTML=L.length?L.map(x=>{
@@ -357,7 +383,7 @@ function renderNews(){
 ${x.summary?`<p class="sum">${esc(x.summary)}</p>`:''}
 <div class="tags"><span class="tag">${esc(x.comp)}</span><span class="tag">${esc(x.type)}</span>${x.german.slice(0,4).map(g=>`<span class="tag de">${esc(g)}</span>`).join('')}</div>
 ${x.covered?`<div class="cov">↗ Unser Artikel: <a href="${esc(safeUrl(x.covered.url))}" target="_blank" rel="noopener">${esc(x.covered.title)}</a></div>`:''}
-<div class="fbrow"><span>Relevanz:</span><span class="grades" role="group" aria-label="Note von 1 sehr relevant bis 6 nicht relevant">${[1,2,3,4,5,6].map(n=>`<button data-grade="${n}" data-id="${esc(x.id)}" aria-pressed="${f.grade===n}" title="${n===1?'sehr relevant':n===6?'überhaupt nicht relevant':'Note '+n}">${n}</button>`).join('')}</span><a class="write" href="${esc(claudeUrl(x))}" title="Öffnet die Claude-App mit /news und dem Link">News schreiben ↗</a><button data-cmt="${esc(x.id)}">${f.comment?'Kommentar ändern':'Kommentar'}</button>${f.comment?`<span class="mycmt">„${esc(f.comment)}“</span>`:''}
+<div class="fbrow"><span>Relevanz:</span><span class="grades" role="group" aria-label="Note von 1 sehr relevant bis 6 nicht relevant">${[1,2,3,4,5,6].map(n=>`<button data-grade="${n}" data-id="${esc(x.id)}" aria-pressed="${f.grade===n}" title="${n===1?'sehr relevant':n===6?'überhaupt nicht relevant':'Note '+n}">${n}</button>`).join('')}</span><button data-merk="${esc(x.id)}" aria-pressed="${!!merk[x.id]}">${merk[x.id]?'★ Gemerkt':'☆ Merken'}</button><a class="write" href="${esc(claudeUrl(x))}" title="Öffnet die Claude-App mit /news und dem Link">News schreiben ↗</a><button data-cmt="${esc(x.id)}">${f.comment?'Kommentar ändern':'Kommentar'}</button>${f.comment?`<span class="mycmt">„${esc(f.comment)}“</span>`:''}
 <form class="cmt" id="c-${esc(x.id)}" data-cform="${esc(x.id)}" hidden><input type="text" maxlength="400" placeholder="z. B. wenig relevant, bei den Nets zählt vor allem Moritz Wagner" value="${esc(f.comment||'')}" aria-label="Kommentar"><button>Senden</button></form></div>
 <details class="why"><summary>Warum dieser Score</summary><div class="parts">${parts}</div>
 <ol class="srcs">${x.sources.map(s=>`<li><a href="${esc(safeUrl(s.link))}" target="_blank" rel="noopener">${esc(s.title)}</a> · ${esc(s.name)} · ${esc(ago(new Date(s.time)))}</li>`).join('')}</ol></details>
