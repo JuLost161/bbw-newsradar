@@ -168,6 +168,11 @@ label.chk input{width:16px;height:16px;accent-color:var(--or)}
 .aicard .wg .bar{height:6px;background:var(--rule);border-radius:3px;position:relative}.aicard .wg .bar span{position:absolute;top:0;bottom:0;background:var(--or);border-radius:3px}
 .aicard details{margin-top:12px;font-size:13.5px}.aicard summary{cursor:pointer;color:var(--mute)}
 @media(max-width:760px){.briefbg{padding:0}.briefcard{border-radius:0;min-height:100%;padding:18px 16px calc(18px + env(safe-area-inset-bottom))}#briefbtn{min-height:30px;padding:0 8px;font-size:12px}}
+.foldrow{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:6px;font-size:13px;color:var(--mute)}
+.foldrow .g{font-weight:700;padding:1px 8px;border-radius:4px;background:var(--panel);border:1px solid var(--rule);color:var(--ink)}
+.foldrow .mycmt{font-style:italic}
+button.unfold{min-height:24px;height:24px;padding:0 9px;font-size:12px;margin-left:auto}
+.item .fbrow~button.unfold,.item details.why~button.unfold{margin-top:6px}
 .h24{font-size:13px;color:var(--mute);margin:8px 0 0}
 .pgrp{font:700 12px Inter,sans-serif;letter-spacing:.08em;color:var(--mute);margin:14px 0 2px;text-transform:uppercase}
 .prow{display:grid;grid-template-columns:46px 34px minmax(0,1fr) auto;gap:4px 10px;align-items:center;padding:8px 2px;border-bottom:1px solid var(--rule)}
@@ -521,6 +526,8 @@ function sendFb(id,grade,comment){
 document.addEventListener('click',e=>{
   const g=e.target.closest('[data-grade]');if(g){sendFb(g.dataset.id,+g.dataset.grade);return}
   if(e.target.closest('[data-who]')){e.preventDefault();if(askWho()){for(const id in merkAll)merkAll[id].pending=true;syncMerk();renderNews()}return}
+  const uf=e.target.closest('[data-unfold]');if(uf){openSet.add(uf.dataset.unfold);renderNews();return}
+  const fo=e.target.closest('[data-fold]');if(fo){openSet.delete(fo.dataset.fold);renderNews();return}
   const mk=e.target.closest('[data-merk]');if(mk){toggleMerk(mk.dataset.merk);return}
   const o=e.target.closest('[data-cmt]');if(o){const f=$('c-'+o.dataset.cmt);f.hidden=!f.hidden;if(!f.hidden)f.querySelector('input').focus();return}
 });
@@ -537,6 +544,8 @@ document.addEventListener('click',e=>{const a=e.target.closest('a.write[data-cmd
   const t=a.dataset.cmd,old=()=>{const ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand('copy')}catch(_){}ta.remove()};
   try{navigator.clipboard.writeText(t).catch(old)}catch(_){old()}
   toast('„/news …“ kopiert – im Chat mit ⌘V einfügen');});
+// Benotete Themen werden eingeklappt (Platz sparen); erst ein Klick auf „Aufklappen“ zeigt sie wieder ganz.
+const openSet=new Set();
 function renderNews(){
   if(!D)return;
   const fc=$('fComp').value,q=$('fQ').value.trim().toLowerCase(),de=$('fDe').checked,nw=$('fNew').checked,hg=$('fGraded').checked;
@@ -547,7 +556,7 @@ function renderNews(){
   if($('fSort').value)L=[...L].sort((a,b)=>new Date(b.published||b.time)-new Date(a.published||a.time));
   L=[...L.filter(x=>x.breaking),...L.filter(x=>!x.breaking)];  // Breaking News immer oben
   $('list').innerHTML=L.length?L.map(x=>{
-    const f=fbOf(x)||{},others=[...new Set(x.sources.map(s=>s.name).filter(n=>n!==x.source))];
+    const f=fbOf(x)||{},fold=!!f.grade&&!openSet.has(x.id),others=[...new Set(x.sources.map(s=>s.name).filter(n=>n!==x.source))];
     const W=(D.learning||{}).weights||{};
     const parts=PART.map(([k,l,m])=>`<span>${l}${W[k]&&W[k]!==1?` <small>×${fmtW(W[k])}</small>`:''}</span><div class="pbar"><span style="width:${Math.max(0,x.parts[k])/m*100}%"></span></div><span class="pv">${x.parts[k]}</span>`).join('')
       +((x.parts.L||(x.learn||[]).length)?`<span>Gelernt</span><div class="pbar"><span style="width:${Math.min(100,Math.abs(x.parts.L)/15*100)}%;background:${x.parts.L<0?'var(--bad)':'var(--good)'}"></span></div><span class="pv">${x.parts.L>0?'+':''}${x.parts.L}</span>${(x.learn||[]).length?`<span style="grid-column:1/-1;color:var(--mute)">Gründe: ${x.learn.map(([n,d])=>esc(n.replace(/^[a-z]+:/,''))+' '+(d>0?'+':'')+d).join(' · ')}</span>`:''}`:'')
@@ -558,13 +567,13 @@ function renderNews(){
 <div>
 <div class="srcline">${x.breaking?`<span class="brk"><i></i>BREAKING${x.breaking==='Trade'?' · TRADE':''}</span><span class="known">bekannt seit ${esc(knownAt(x.known))}</span>`:''}${x.covered?`<span class="okb">✓ Bei uns online${x.covered.time?' · '+esc(new Date(x.covered.time).toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'})):''}</span>`:''}<a class="srcb" href="${esc(safeUrl(x.link))}" target="_blank" rel="noopener">${esc(x.source)}</a>${others.length?`<span>+ ${esc(others.slice(0,3).join(', '))}</span>`:''}${x.published?`<span>erschienen ${esc(new Date(x.published).toLocaleString('de-DE',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}))}</span>`:''}</div>
 <a class="ttl" href="${esc(safeUrl(x.link))}" target="_blank" rel="noopener">${esc(x.title)}</a>
-${x.summary?`<p class="sum">${esc(x.summary)}</p>`:''}
+${fold?`<div class="foldrow"><span class="g g${f.grade}">Note ${f.grade}</span>${merk[x.id]?'<span class="mm">★ gemerkt</span>':''}${f.comment?`<span class="mycmt">„${esc(f.comment)}“</span>`:''}<button class="unfold" data-unfold="${esc(x.id)}" aria-expanded="false">Aufklappen ▾</button></div>`:`${x.summary?`<p class="sum">${esc(x.summary)}</p>`:''}
 <div class="tags"><span class="tag">${esc(x.comp)}</span><span class="tag">${esc(x.type)}</span>${x.german.slice(0,4).map(g=>`<span class="tag de">${esc(g)}</span>`).join('')}</div>
 ${x.covered?`<div class="cov">↗ Unser Artikel: <a href="${esc(safeUrl(x.covered.url))}" target="_blank" rel="noopener">${esc(x.covered.title)}</a></div>`:''}
 <div class="fbrow"><span>Relevanz:</span><span class="grades" role="group" aria-label="Note von 1 sehr relevant bis 6 nicht relevant">${[1,2,3,4,5,6].map(n=>`<button data-grade="${n}" data-id="${esc(x.id)}" aria-pressed="${f.grade===n}" title="${n===1?'sehr relevant':n===6?'überhaupt nicht relevant':'Note '+n}">${n}</button>`).join('')}</span><button data-merk="${esc(x.id)}" aria-pressed="${!!merk[x.id]}">${merk[x.id]?'★ Gemerkt':'☆ Merken'}</button><a class="write" href="${esc(claudeUrl(x))}" data-cmd="${esc('/news '+realLink(x))}" title="Kopiert „/news“ + Artikel-Link und öffnet einen neuen Claude-Chat">News schreiben ↗</a><button data-cmt="${esc(x.id)}">${f.comment?'Kommentar ändern':'Kommentar'}</button>${f.comment?`<span class="mycmt">„${esc(f.comment)}“</span>`:''}
 <form class="cmt" id="c-${esc(x.id)}" data-cform="${esc(x.id)}" hidden><input type="text" maxlength="400" placeholder="z. B. wenig relevant, bei den Nets zählt vor allem Moritz Wagner" value="${esc(f.comment||'')}" aria-label="Kommentar"><button>Senden</button></form></div>
 <details class="why"><summary>Warum dieser Score</summary><div class="parts">${parts}</div>
-<ol class="srcs">${x.sources.map(s=>`<li><a href="${esc(safeUrl(s.link))}" target="_blank" rel="noopener">${esc(s.title)}</a> · ${esc(s.name)} · ${esc(ago(new Date(s.time)))}</li>`).join('')}</ol></details>
+<ol class="srcs">${x.sources.map(s=>`<li><a href="${esc(safeUrl(s.link))}" target="_blank" rel="noopener">${esc(s.title)}</a> · ${esc(s.name)} · ${esc(ago(new Date(s.time)))}</li>`).join('')}</ol></details>${f.grade?`<button class="unfold" data-fold="${esc(x.id)}" aria-expanded="true">Einklappen ▴</button>`:''}`}
 </div></article>`}).join(''):'<p class="empty">Keine Meldungen für diese Filter.</p>';
 }
 
