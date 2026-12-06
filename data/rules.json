@@ -37,5 +37,42 @@
   "points": -12.0,
   "reason": "Reine Highlight-Clips sind nicht relevant; Videos nur mit O-Tönen interessant",
   "kind": "news"
+ },
+ {
+  "if": [
+   "ger:Nowitzki"
+  ],
+  "unless": [],
+  "points": 20,
+  "reason": "Praktisch alles, was Dirk Nowitzki sagt, ist sehr relevant",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "star:Curry"
+  ],
+  "unless": [],
+  "points": 6.0,
+  "reason": "Curry steht im Fokus und ist für das deutsche Publikum sehr relevant",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "star:Jalen Brunson"
+  ],
+  "unless": [],
+  "points": 4.0,
+  "reason": "Brunson ist ein Superstar bei den Knicks und damit relevant",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "comp:NBA",
+   "title:Knicks"
+  ],
+  "unless": [],
+  "points": 3.0,
+  "reason": "Die Knicks sind bekannter und polarisierender als die meisten anderen Teams",
+  "kind": "news"
  }
 ]

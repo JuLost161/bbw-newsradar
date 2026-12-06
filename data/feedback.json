@@ -1,5 +1,5 @@
 {
-"since": 1796583200,
+"since": 1796585162,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -260,6 +260,548 @@
 },
 "title": "Moritz Wagner somehow gets the and-1 to fall",
 "score": 50
+},
+{
+"mid": "Pm7nXJmhD7cI",
+"t": 1796584591,
+"id": "78617beb68",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "das ist ein BBL-Spielbericht. Decken wir selbst ab.",
+"feat": [
+"comp:Sonstiges",
+"type:Meldung",
+"src:easyCredit BBL",
+"ger:Skyliners"
+],
+"parts": {
+"G": 25.0,
+"K": 3.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 9.0,
+"C": 6.0
+},
+"title": "Souveräne SKYLINERS stürzen Löwen tiefer in die Krise",
+"score": 46
+},
+{
+"mid": "8jhVTFTJXfBz",
+"t": 1796584592,
+"id": "78617beb68",
+"kind": "news",
+"grade": 6,
+"label": null,
+"comment": "",
+"feat": [
+"comp:Sonstiges",
+"type:Meldung",
+"src:easyCredit BBL",
+"ger:Skyliners"
+],
+"parts": {
+"G": 25.0,
+"K": 3.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 9.0,
+"C": 6.0
+},
+"title": "Souveräne SKYLINERS stürzen Löwen tiefer in die Krise",
+"score": 46
+},
+{
+"mid": "5ZMGHQVA6eeu",
+"t": 1796584730,
+"id": "c8c8aaa4c8",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "durchaus relevant, da Brunson ein Superstar ist und bei den Knicks spielt, die generell bekannter und polarisierender sind",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:HoopsHype",
+"star:Jalen Brunson"
+],
+"parts": {
+"G": 6.0,
+"K": 15.0,
+"T": 4.0,
+"S": 7.0,
+"Q": 8.0,
+"C": 10.0
+},
+"title": "Jalen Brunson: 'I haven't been executing like I should'",
+"score": 36
+},
+{
+"mid": "0qzhFWisELy3",
+"t": 1796584734,
+"id": "c8c8aaa4c8",
+"kind": "news",
+"grade": 3,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:HoopsHype",
+"star:Jalen Brunson"
+],
+"parts": {
+"G": 6.0,
+"K": 15.0,
+"T": 4.0,
+"S": 7.0,
+"Q": 8.0,
+"C": 10.0
+},
+"title": "Jalen Brunson: 'I haven't been executing like I should'",
+"score": 36
+},
+{
+"mid": "S239aeIo4T0v",
+"t": 1796584774,
+"id": "0abf00af5e",
+"kind": "news",
+"grade": 2,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yahoo Sports",
+"ger:Hartenstein",
+"ger:Isaiah Hartenstein"
+],
+"parts": {
+"G": 34.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 6.0,
+"C": 6.0
+},
+"title": "OKC Thunder Need More Consistent Scoring from Isaiah Hartenstein",
+"score": 35
+},
+{
+"mid": "bpLic2kfEkaL",
+"t": 1796584791,
+"id": "19840d1632",
+"kind": "news",
+"grade": 3,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Cavaliers Nation",
+"star:Paolo Banchero",
+"star:Banchero"
+],
+"parts": {
+"G": 14.0,
+"K": 15.0,
+"T": 16.0,
+"S": 8.0,
+"Q": 4.0,
+"C": 6.0
+},
+"title": "Magic rule out Paolo Banchero and Jonathan Isaac for Cavs game",
+"score": 35
+},
+{
+"mid": "fxMaPsTRLKJX",
+"t": 1796584799,
+"id": "4a02129038",
+"kind": "news",
+"grade": 4,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:HoopsHype"
+],
+"parts": {
+"G": 14.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 8.0,
+"C": 6.0
+},
+"title": "The Cavaliers have listed Jarrett Allen (right oblique …",
+"score": 41
+},
+{
+"mid": "MkmcsRt1tKts",
+"t": 1796584812,
+"id": "b8b79db124",
+"kind": "news",
+"grade": 3,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:HoopsHype"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 16.0,
+"S": 8.0,
+"Q": 8.0,
+"C": 6.0
+},
+"title": "Dejounte Murray listed as questionable to make Suns debut on Sunday",
+"score": 39
+},
+{
+"mid": "WD3FVRy789d4",
+"t": 1796584845,
+"id": "a9a9a9ec1f",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "praktisch ist alles, was dirk nowitzki sagt, sehr relevant für uns",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:TalkBasket",
+"ger:Nowitzki",
+"star:LeBron"
+],
+"parts": {
+"G": 30.0,
+"K": 15.0,
+"T": 4.0,
+"S": 10.0,
+"Q": 5.0,
+"C": 0.0
+},
+"title": "Dirk Nowitzki admits fortunate timing against Heat",
+"score": 42
+},
+{
+"mid": "kObdJak3Q6Q0",
+"t": 1796584846,
+"id": "a9a9a9ec1f",
+"kind": "news",
+"grade": 1,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:TalkBasket",
+"ger:Nowitzki",
+"star:LeBron"
+],
+"parts": {
+"G": 30.0,
+"K": 15.0,
+"T": 4.0,
+"S": 10.0,
+"Q": 5.0,
+"C": 0.0
+},
+"title": "Dirk Nowitzki admits fortunate timing against Heat",
+"score": 42
+},
+{
+"mid": "L6En9pI5Ivm4",
+"t": 1796584885,
+"id": "ffc2da4929",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "wenig relevant, da weder star noch relevantes team für uns",
+"feat": [
+"comp:NBA",
+"type:Kontroverse",
+"src:TalkBasket"
+],
+"parts": {
+"G": 16.0,
+"K": 15.0,
+"T": 12.0,
+"S": 0.0,
+"Q": 5.0,
+"C": 0.0
+},
+"title": "Cavaliers issue availability update on Meleek Thomas",
+"score": 44
+},
+{
+"mid": "8N9j8MgrKz57",
+"t": 1796584886,
+"id": "ffc2da4929",
+"kind": "news",
+"grade": 5,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Kontroverse",
+"src:TalkBasket"
+],
+"parts": {
+"G": 16.0,
+"K": 15.0,
+"T": 12.0,
+"S": 0.0,
+"Q": 5.0,
+"C": 0.0
+},
+"title": "Cavaliers issue availability update on Meleek Thomas",
+"score": 44
+},
+{
+"mid": "cBsOAWy209AL",
+"t": 1796584893,
+"id": "8f13c9eea2",
+"kind": "news",
+"grade": 4,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:The Oklahoman"
+],
+"parts": {
+"G": 8.0,
+"K": 15.0,
+"T": 16.0,
+"S": 0.0,
+"Q": 7.0,
+"C": 6.0
+},
+"title": "Ajay Mitchell injury update: Will OKC Thunder guard return vs Lakers?",
+"score": 44
+},
+{
+"mid": "Ep8MzCNuRpgg",
+"t": 1796584958,
+"id": "13bfdb62d4",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "Qualität des Zitats ist mittelmäßig. Bei einem Star wie Mitchell, der für den deutschen Markt nur so mittel relevant ist, braucht es schon sehr starke Zitate und Aussagen, um für uns in Betracht zu kommen",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:HoopsHype"
+],
+"parts": {
+"G": 14.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 8.0,
+"C": 10.0
+},
+"title": "Donovan Mitchell: “I don’t think the word complacency …",
+"score": 43
+},
+{
+"mid": "9Ttu6CUf8nwb",
+"t": 1796584959,
+"id": "13bfdb62d4",
+"kind": "news",
+"grade": 3,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:HoopsHype"
+],
+"parts": {
+"G": 14.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 8.0,
+"C": 10.0
+},
+"title": "Donovan Mitchell: “I don’t think the word complacency …",
+"score": 43
+},
+{
+"mid": "qs3eId41chiv",
+"t": 1796585003,
+"id": "cd507c5b74",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "wenig relevanter star für uns. die news ist aber etwas relevanter, da barnes vor seinem comeback steht. ein normales verletzungsupdate wäre eine note 5",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:TalkBasket"
+],
+"parts": {
+"G": 8.0,
+"K": 15.0,
+"T": 16.0,
+"S": 0.0,
+"Q": 5.0,
+"C": 0.0
+},
+"title": "Raptors provide injury update on Scottie Barnes",
+"score": 38
+},
+{
+"mid": "ClgUsT0LF2MG",
+"t": 1796585004,
+"id": "cd507c5b74",
+"kind": "news",
+"grade": 4,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:TalkBasket"
+],
+"parts": {
+"G": 8.0,
+"K": 15.0,
+"T": 16.0,
+"S": 0.0,
+"Q": 5.0,
+"C": 0.0
+},
+"title": "Raptors provide injury update on Scottie Barnes",
+"score": 38
+},
+{
+"mid": "AWukPaJ41Io8",
+"t": 1796585024,
+"id": "75763eeb79",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "eher relevant, da curry im fokus ist und die geschichte kurios ist",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Wisevoter",
+"star:Curry"
+],
+"parts": {
+"G": 14.0,
+"K": 15.0,
+"T": 4.0,
+"S": 8.0,
+"Q": 4.0,
+"C": 0.0
+},
+"title": "Curry's Son Idolizes Magic's Jamal Cain",
+"score": 35
+},
+{
+"mid": "p07NK2f0GYjQ",
+"t": 1796585025,
+"id": "75763eeb79",
+"kind": "news",
+"grade": 2,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Wisevoter",
+"star:Curry"
+],
+"parts": {
+"G": 14.0,
+"K": 15.0,
+"T": 4.0,
+"S": 8.0,
+"Q": 4.0,
+"C": 0.0
+},
+"title": "Curry's Son Idolizes Magic's Jamal Cain",
+"score": 35
+},
+{
+"mid": "TaaFs611jBZl",
+"t": 1796585155,
+"id": "f1b115a549",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "eher relevant, da das zitat sehr stark ist (er wählt sehr klare worte)",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:HoopsHype"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 12.0,
+"S": 0.0,
+"Q": 8.0,
+"C": 6.0
+},
+"title": "Dejounte Murray on rumors about him having bad character: 'That hurt me, that hurt my whole family, I take pride in being a great person'",
+"score": 25
+},
+{
+"mid": "uuKcCrbe9S54",
+"t": 1796585156,
+"id": "f1b115a549",
+"kind": "news",
+"grade": 2,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:HoopsHype"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 12.0,
+"S": 0.0,
+"Q": 8.0,
+"C": 6.0
+},
+"title": "Dejounte Murray on rumors about him having bad character: 'That hurt me, that hurt my whole family, I take pride in being a great person'",
+"score": 25
+},
+{
+"mid": "ed2u8biHIWFJ",
+"t": 1796585162,
+"id": "96edd83b40",
+"kind": "news",
+"grade": 4,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:HoopsHype"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 16.0,
+"S": 0.0,
+"Q": 8.0,
+"C": 0.0
+},
+"title": "Paul Reed (Right Ankle Sprain) will not return to …",
+"score": 25
 }
 ]
 }
