@@ -344,6 +344,18 @@ def main():
             "sources": [{"name": x["source"], "title": x["title"], "link": x["link"], "time": x["time"].isoformat()} for x in srcs[:8]],
         })
     out.sort(key=lambda x: -x["score"])
+    def rescore(x, nsrc):  # mehr Quellen nach dem Zusammenführen -> höhere Bestätigung
+        C = {1: 0, 2: 6, 3: 10}.get(nsrc, 15)
+        if C > x["parts"]["C"]:
+            x["score"] = int(min(100, x["score"] + round(LEARN.weights["C"] * (C - x["parts"]["C"]) * x["parts"]["F"] * x["parts"]["P"])))
+            x["parts"]["C"] = C
+            th = CFG["thresholds"]
+            x["tier"] = "top" if x["score"] >= th["top"] else "wichtig" if x["score"] >= th["wichtig"] else "beobachten" if x["score"] >= th["beobachten"] else "rest"
+    try:  # Doppelungen, die die Wortähnlichkeit nicht erkennt, prüft Claude
+        import dedupe
+        out, dstat = dedupe.merge(out, rescore)
+    except Exception as e:
+        dstat = {"fehler": str(e)[:100]}
     remember_coverage(out, bbw)
     try:  # echtes Erscheinungsdatum prüfen (Google News meldet Altartikel teils als neu)
         import verify
@@ -360,7 +372,7 @@ def main():
     for x in out:
         x.pop("articleDesc", None)
     res = {"generated": NOW.isoformat(), "runtimeSec": round(time.time() - t0, 1), "articlesScanned": len(items),
-           "sourcesOk": ok, "sourcesFailed": failed, "bbwChecked": len(bbw), "feedbackTopic": CFG["feedback"]["topic"], "learning": {"graded": LEARN.n, "covered": LEARN.covered, "weights": LEARN.weights, "rules": [{k: r[k] for k in ("if", "unless", "points", "reason")} for r in LEARN.rules]}, "dateCheck": vstat, "summaryStatus": sstat, "items": out[:160]}
+           "sourcesOk": ok, "sourcesFailed": failed, "bbwChecked": len(bbw), "feedbackTopic": CFG["feedback"]["topic"], "learning": {"graded": LEARN.n, "covered": LEARN.covered, "weights": LEARN.weights, "rules": [{k: r[k] for k in ("if", "unless", "points", "reason")} for r in LEARN.rules]}, "dateCheck": vstat, "summaryStatus": sstat, "dedupeStatus": dstat, "items": out[:160]}
     try:
         import results
         res.update(results.run(CFG))

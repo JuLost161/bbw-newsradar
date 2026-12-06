@@ -74,7 +74,7 @@ jobs:
           python - <<'EOF'
           import json, sys
           d = json.load(open("site/feed.json"))
-          print(len(d["items"]), "Themen,", len(d["results"]), "Spiele,", d["resultSources"], d.get("dateCheck"), d.get("summaryStatus"),  len(d["sourcesOk"]), "Quellen ok,", len(d["sourcesFailed"]), "fehlgeschlagen")
+          print(len(d["items"]), "Themen,", len(d["results"]), "Spiele,", d["resultSources"], d.get("dateCheck"), d.get("summaryStatus"), d.get("dedupeStatus"), len(d["sourcesOk"]), "Quellen ok,", len(d["sourcesFailed"]), "fehlgeschlagen")
           sys.exit(0 if d["items"] else 1)
           EOF
 
