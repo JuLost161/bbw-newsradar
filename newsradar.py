@@ -161,10 +161,12 @@ def load_sources():
 def bbw_recent():
     out = []
     for p in (1, 2, 3, 4):
-        try:
-            j = json.loads(fetch("https://www.basketball-world.news/api/headlines/%d/25" % p))
-        except Exception:
-            break
+        j = None
+        for attempt in range(2):
+            try:
+                j = json.loads(fetch("https://www.basketball-world.news/api/headlines/%d/25" % p)); break
+            except Exception:
+                time.sleep(2)
         for h in (j or {}).get("headlines", []):
             try:
                 dt = datetime.strptime(h["datePublished"][4:24], "%b %d %Y %H:%M:%S").replace(tzinfo=timezone(__import__("datetime").timedelta(hours=1)))
@@ -216,7 +218,12 @@ def score_item(it):
 def freshness(hours):
     return max(0.4, 0.5 ** (hours / 30.0))
 
+BBL_GAME = re.compile(r"deklass|besieg|schläg|schlag|bezwing|unterl[ie]|verlier|gewinn|sieg|niederlage|pleite|triumph|krimi|\bgegen\b|\bvs\.?\b|\d{2,3}\s*[:\-]\s*\d{2,3}|spielbericht|nachbericht|vorbericht", re.I)
+
 def main():
+    global LEARN
+    import feedback
+    LEARN = feedback.Learner("news")
     t0 = time.time()
     raw, ok, failed = load_sources()
     maxh = CFG["max_age_hours"]
@@ -264,7 +271,9 @@ def main():
         C = {1: 0, 2: 6, 3: 10}.get(nsrc, 15)
         newest = min(x["age"] for x in c["items"])
         F = freshness(newest)
-        raw_score = s["G"] + s["K"] + s["T"] + s["S"] + s["Q"] + C
+        feats = ["comp:" + s["comp"], "type:" + s["type"], "src:" + lead["source"]] + ["ger:" + g for g in s["ger"]] + ["star:" + x for x in s["stars"]]
+        L, why = LEARN.adjust(feats)
+        raw_score = max(0, s["G"] + s["K"] + s["T"] + s["S"] + s["Q"] + C + L)
         covered = None
         for b in bbw:
             if abs((b["time"] - lead["time"]).total_seconds()) > 40 * 3600: continue
@@ -274,22 +283,38 @@ def main():
         if lead["s"]["noise"]: P *= 0.45
         score = int(round(min(100, raw_score) * F * P))
         if score < CFG["thresholds"]["min"]: continue
+        if s["comp"] in ("BBL", "BBL-Pokal") and (s["type"] == "Spiel" or BBL_GAME.search(lead["title"])): continue  # BBL-Spielberichte deckt BBW selbst ab
         th = CFG["thresholds"]
         tier = "top" if score >= th["top"] else "wichtig" if score >= th["wichtig"] else "beobachten" if score >= th["beobachten"] else "rest"
         srcs = sorted(c["items"], key=lambda x: x["age"])
+        iid = hashlib.md5(norm(lead["title"]).lower().encode()).hexdigest()[:10]
         out.append({
-            "id": hashlib.md5(norm(lead["title"]).lower().encode()).hexdigest()[:10],
+            "id": iid, "feat": feats, "learn": why, "fb": LEARN.mark(iid),
             "score": score, "tier": tier, "title": lead["title"], "link": lead["link"], "source": lead["source"],
             "desc": lead["desc"] if lead["desc"] and not lead["desc"].startswith(lead["title"][:30]) else "",
             "time": lead["time"].isoformat(), "firstSeenH": round(max(x["age"] for x in c["items"]), 1), "newestH": round(newest, 1),
             "comp": s["comp"], "type": s["type"], "german": s["ger"], "stars": s["stars"],
-            "parts": {"G": s["G"], "K": s["K"], "T": s["T"], "S": s["S"], "Q": s["Q"], "C": C, "F": round(F, 2), "P": P},
+            "parts": {"G": s["G"], "K": s["K"], "T": s["T"], "S": s["S"], "Q": s["Q"], "C": C, "L": L, "F": round(F, 2), "P": P},
             "covered": covered, "skill": SKILL.get(s["type"], "/news"),
             "sources": [{"name": x["source"], "title": x["title"], "link": x["link"], "time": x["time"].isoformat()} for x in srcs[:8]],
         })
     out.sort(key=lambda x: -x["score"])
+    try:  # echtes Erscheinungsdatum prüfen (Google News meldet Altartikel teils als neu)
+        import verify
+        stale, vstat = verify.check(out, NOW)
+        ids = {x["id"] for x in stale}
+        out = [x for x in out if x["id"] not in ids]
+    except Exception as e:
+        vstat = {"fehler": str(e)[:100]}
+    try:
+        import summarize
+        sstat = summarize.add_summaries(out[:160])
+    except Exception as e:
+        sstat = {"fehler": str(e)[:100]}
+    for x in out:
+        x.pop("articleDesc", None)
     res = {"generated": NOW.isoformat(), "runtimeSec": round(time.time() - t0, 1), "articlesScanned": len(items),
-           "sourcesOk": ok, "sourcesFailed": failed, "bbwChecked": len(bbw), "items": out[:160]}
+           "sourcesOk": ok, "sourcesFailed": failed, "bbwChecked": len(bbw), "feedbackTopic": CFG["feedback"]["topic"], "dateCheck": vstat, "summaryStatus": sstat, "items": out[:160]}
     try:
         import results
         res.update(results.run(CFG))

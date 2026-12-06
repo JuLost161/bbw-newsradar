@@ -36,15 +36,33 @@ jobs:
           key: box-${{ github.run_id }}
           restore-keys: box-
 
+      - name: Werkzeuge installieren
+        run: pip install --quiet anthropic
+
+      - name: Redaktions-Feedback abholen
+        run: python feedback.py pull
+
       - name: Meldungen abrufen und bewerten
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python newsradar.py site/feed.json
+
+      - name: Feedback dauerhaft speichern
+        run: |
+          if [ -n "$(git status --porcelain data/)" ]; then
+            git config user.name "newsradar-bot"
+            git config user.email "newsradar-bot@users.noreply.github.com"
+            git add data/
+            git commit -m "Redaktions-Feedback"
+            git pull --rebase --quiet && git push
+          fi
 
       - name: Ergebnis prüfen
         run: |
           python - <<'EOF'
           import json, sys
           d = json.load(open("site/feed.json"))
-          print(len(d["items"]), "Themen,", len(d["results"]), "Spiele,", d["resultSources"],  len(d["sourcesOk"]), "Quellen ok,", len(d["sourcesFailed"]), "fehlgeschlagen")
+          print(len(d["items"]), "Themen,", len(d["results"]), "Spiele,", d["resultSources"], d.get("dateCheck"), d.get("summaryStatus"),  len(d["sourcesOk"]), "Quellen ok,", len(d["sourcesFailed"]), "fehlgeschlagen")
           sys.exit(0 if d["items"] else 1)
           EOF
 

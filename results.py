@@ -271,7 +271,7 @@ def assess(g, cfg, G, now):
             P, best = val, disp
     extra = sum(1 for l in ger_lines if not l["dnp"] and l["gs"] >= 10) - 1
     if extra > 0: P += 3 * extra
-    if len(sides) >= 2:
+    if len(sides) >= 2 and g["comp"] not in DOMESTIC:  # in deutschen Ligen ist das der Normalfall
         P += 6; reasons.append("deutsches Duell")
     P = min(P, 40)
     if best: reasons.insert(0, best)
@@ -329,7 +329,38 @@ def assess(g, cfg, G, now):
             "reasons": list(dict.fromkeys(r for r in reasons if r))[:6], "germans": ger_lines, "skill": skill}
 
 
+def top_lines(g, per_team=2):
+    """Topscorer je Team (ohne die Deutschen, die extra stehen) für die Ergebnisliste."""
+    out = []
+    ps = [p for p in g.get("players") or [] if not p.get("dnp") and p.get("s")]
+    for team in dict.fromkeys(p["team"] for p in ps):
+        best = sorted((p for p in ps if p["team"] == team), key=lambda p: (-p["s"]["pts"], -game_score(p["s"])))[:per_team]
+        for p in best:
+            s = p["s"]
+            n = p["name"]
+            if "," in n:
+                last, first = [x.strip() for x in n.split(",", 1)]
+                n = (first.title() + " " + last.title()).strip()
+            tag = "Triple-Double" if sum(v >= 10 for v in (s["pts"], s["reb"], s["ast"], s["stl"], s["blk"])) >= 3 else \
+                  "Double-Double" if sum(v >= 10 for v in (s["pts"], s["reb"], s["ast"], s["stl"], s["blk"])) >= 2 else ""
+            out.append({"name": n, "team": team, "pts": s["pts"], "text": line_text(s), "tag": tag, "gs": round(game_score(s), 1)})
+    return out
+
+
+# Modul -> Ligen im BBW-Kalender, die es ersetzt ("*" = alle Auslandsligen)
+OFFICIAL = {"bbl": {"bbl", "bbl-pokal"},
+            "zweite_liga": {"pro-a", "pro-b-nord", "pro-b-sued", "dbbl", "frauen-bbl"},
+            "fiba": {"basketball-champions-league", "fiba-europe-cup", "nba-g-league", "nba-g-league-showcase-cup"},
+            "europa": set()}
+
+DOMESTIC = {"BBL", "BBL-Pokal", "ProA", "ProB", "DBBL"}
+ONLY_GERMANS = {"G League", "NCAA", "Ausland"}
+
+
 def run(cfg):
+    global LEARN
+    import feedback
+    LEARN = feedback.Learner("res")
     rc = cfg["results"]
     G = Germans(rc)
     now = datetime.now(timezone.utc)
@@ -337,6 +368,7 @@ def run(cfg):
     us_days = list(dict.fromkeys(us_days))
     de_days = list(dict.fromkeys([(now - timedelta(days=1)).astimezone(BERLIN).date(), now.astimezone(BERLIN).date()]))
     since = now - timedelta(hours=rc["window_hours"])
+    status = {}
     jobs = {
         "nba": lambda: espn("nba", "NBA", us_days),
         "ncaa": lambda: espn("mens-college-basketball", "NCAA", us_days, set(rc["ncaa_teams"])),
@@ -345,8 +377,16 @@ def run(cfg):
         "ec": lambda: euroleague("U", "EuroCup", rc["season_year"], since, now),
         "bbw": lambda: bbw_calendar(de_days),
     }
-    res, status = {}, {}
-    with cf.ThreadPoolExecutor(6) as ex:
+    # Offizielle Ligaquellen (sources/*.py), jeweils mit fetch(since, until)
+    import importlib
+    for mod in OFFICIAL:
+        try:
+            m = importlib.import_module("sources." + mod)
+            jobs[mod] = (lambda m=m: m.fetch(since, now))
+        except Exception as e:
+            status[mod] = "Fehler: %s" % str(e)[:60]
+    res = {}
+    with cf.ThreadPoolExecutor(8) as ex:
         futs = {k: ex.submit(f) for k, f in jobs.items()}
         for k, f in futs.items():
             try:
@@ -354,6 +394,11 @@ def run(cfg):
             except Exception as e:
                 res[k] = []; status[k] = "Fehler: %s" % str(e)[:60]
     games = res["nba"] + res["ncaa"] + res["wnba"] + res["el"] + res["ec"]
+    official = set()
+    for mod, leagues in OFFICIAL.items():
+        if res.get(mod):
+            games += res[mod]
+            official |= leagues
     cal = res["bbw"]
     # Abdeckung: hat basketball-world.news schon einen Spielbericht (Link endet auf /bericht)?
     for g in games:
@@ -362,7 +407,7 @@ def run(cfg):
             if th & tokens(c["home"]) and ta & tokens(c["away"]):
                 g["bbw"] = c["url"]; g["covered"] = c["tab"] == "bericht"; break
     # Kalenderspiele ohne eigene Quelle (BBL, ProA, BCL, FEC, Auslandsligen)
-    own = {"nba", "euroleague", "eurocup"}
+    own = {"nba", "euroleague", "eurocup"} | official
     for c in cal:
         if c["league"] in own or not c["score"]:
             continue
@@ -384,12 +429,31 @@ def run(cfg):
         if start < since:
             continue
         a = assess(g, rc, G, now)
+        # G League, College und Auslandsligen: nur relevant, wenn ein Deutscher gespielt hat – und nur seine Leistung zählt
+        if g["comp"] in ONLY_GERMANS:
+            if not any(not l["dnp"] for l in a["germans"]):
+                continue
+            a["parts"]["W"] = a["parts"]["S"] = a["parts"]["X"] = a["parts"]["B"] = 0
+            a["reasons"] = [r for r in a["reasons"] if r not in ("knapp", "Topspiel", "Überraschung", "Verlängerung")]
+        if g["comp"] == "Nationalteams" and not a["parts"]["D"] and not a["germans"]:
+            a["parts"]["W"] = 4  # fremde Länderspiele nur am Rand
+        feats = ["comp:" + g["comp"], "team:" + g["home"]["name"], "team:" + g["away"]["name"]] + ["ger:" + l["name"] for l in a["germans"] if not l["dnp"]]
+        L, why = LEARN.adjust(feats)
+        p = a["parts"]
+        raw = p["W"] + p["D"] + p["P"] + p["S"] + p["X"] + p["B"]
+        a["score"] = int(round(min(100, max(0, raw * 1.5 + L)) * p["F"] * p["C"]))
+        p["L"] = L
+        a.update({"feat": feats, "learn": why, "fb": LEARN.mark(g["key"])})
         if g["src"] == "bbw" and g["comp"] == "BBL" and a["score"] < 1:
             continue
+        for side in ("home", "away"):  # Kürzel wie "FCB" durch den Namen ersetzen
+            sd = g[side]
+            if len(sd.get("short", "")) <= 4 and sd.get("short", "").isupper() and sd.get("name"):
+                sd["short"] = sd["name"]
         item = {"key": g["key"], "comp": g["comp"], "state": g["state"], "start": g["start"], "ot": g.get("ot", False),
                 "home": {k: g["home"][k] for k in ("name", "short", "score", "record")}, "away": {k: g["away"][k] for k in ("name", "short", "score", "record")},
                 "note": g.get("note", ""), "link": g.get("link") or g.get("bbw") or "", "bbw": g.get("bbw"), "covered": bool(g.get("covered")),
-                "boxscore": bool(g.get("players")), **a}
+                "boxscore": bool(g.get("players")), "top": top_lines(g), **a}
         out.append(item)
         for l in a["germans"]:
             if l["dnp"] and G.full.get(norm(l["name"]), ("", 0))[1] < 0.7:

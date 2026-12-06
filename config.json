@@ -299,6 +299,18 @@
       "lang": "en",
       "q_score": 9,
       "basket": true
+    },
+    {
+      "q": "site:basketball-world.news when:3d",
+      "lang": "de",
+      "q_score": 8,
+      "basket": true
+    },
+    {
+      "q": "site:kicker.de basketball when:3d",
+      "lang": "de",
+      "q_score": 8,
+      "basket": true
     }
   ],
   "german_people": {
@@ -560,5 +572,8 @@
       "Marquette Golden Eagles",
       "Arizona State Sun Devils"
     ]
+  },
+  "feedback": {
+    "topic": "bbw-radar-fb-ea69b9e4269d2ba9"
   }
 }
