@@ -1,5 +1,5 @@
 {
-"since": 1796585814,
+"since": 1796586054,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -878,6 +878,84 @@
 },
 "title": "Skyliners Frankfurt ziehen Braunschweig früh den Stecker",
 "score": 46
+},
+{
+"mid": "aaFihIOeiUvK",
+"t": 1796586002,
+"id": "a4d36359ae",
+"kind": "news",
+"grade": 5,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Sport Bild",
+"ger:Franz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 40.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 6.0,
+"C": 10.0
+},
+"title": "Darum spielt Franz Wagner so gut wie noch nie!",
+"score": 41
+},
+{
+"mid": "c3WD1mqU7dyS",
+"t": 1796586042,
+"id": "ec1b16dc7c",
+"kind": "news",
+"grade": 6,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:FanDuel",
+"ger:Tristan da Silva",
+"ger:da Silva"
+],
+"parts": {
+"G": 34.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 4.0,
+"C": 0.0
+},
+"title": "Tristan da Silva And Magic Square Off Against Cavaliers On Dec. 6",
+"score": 31
+},
+{
+"mid": "oehcu2HyB0HC",
+"t": 1796586054,
+"id": "ec1b16dc7c",
+"kind": "news",
+"grade": 6,
+"label": null,
+"comment": "wenig relevant, da es sich nur um einen vorbericht ohne neue infos handelt",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:FanDuel",
+"ger:Tristan da Silva",
+"ger:da Silva"
+],
+"parts": {
+"G": 34.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 4.0,
+"C": 0.0
+},
+"title": "Tristan da Silva And Magic Square Off Against Cavaliers On Dec. 6",
+"score": 31
 }
 ]
 }
