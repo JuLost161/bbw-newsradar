@@ -1,5 +1,5 @@
 {
-"since": 1796598989,
+"since": 1796599402,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -2050,6 +2050,78 @@
 },
 "title": "Orlando Magic vs Cleveland Cavaliers | December 6, 2026 | NBA Matchup",
 "score": 51
+},
+{
+"mid": "5diu4qHll9XO",
+"t": 1796599247,
+"id": "c9833c5743",
+"kind": "news",
+"grade": 3,
+"label": null,
+"comment": "",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:Eurohoops"
+],
+"parts": {
+"G": 0.0,
+"K": 11.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 8.0,
+"C": 6.0
+},
+"title": "Derya Yannier on NBA Europe: “The priority should be unity and clarity, not further fragmentation”",
+"score": 25
+},
+{
+"mid": "2TM9mNhtBMlv",
+"t": 1796599392,
+"id": "c9833c5743",
+"kind": "news",
+"grade": 3,
+"label": null,
+"comment": "NBA Europe Artikel sind generell mindestens eine Note 3, da gerade ein wichtiges Thema. Der Adressat dieser Aussagen ist allerdings weniger relevant. Deswegen nicht viel höher einstufen",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:Eurohoops"
+],
+"parts": {
+"G": 0.0,
+"K": 11.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 8.0,
+"C": 6.0
+},
+"title": "Derya Yannier on NBA Europe: “The priority should be unity and clarity, not further fragmentation”",
+"score": 25
+},
+{
+"mid": "Nvmviwe7ZV9n",
+"t": 1796599402,
+"id": "8ab0da5c04",
+"kind": "news",
+"grade": 5,
+"label": null,
+"comment": "",
+"feat": [
+"comp:EuroLeague",
+"type:Verletzung",
+"src:Sportando"
+],
+"parts": {
+"G": 0.0,
+"K": 11.0,
+"T": 16.0,
+"S": 0.0,
+"Q": 7.0,
+"C": 0.0
+},
+"title": "Paris Basketball, Tyson Etienne sidelined with a fracture to his right pinky finger",
+"score": 30
 }
 ]
 }
