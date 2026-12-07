@@ -3368,6 +3368,13 @@
 "text": "Die vierte Auflage des NBA Cups biegt auf die Zielgerade ein. Nach den Viertelfinals stehen mit den Atlanta Hawks, Boston Celtics, Memphis Grizzlies und San Antonio Spurs die letzten vier Teams fest. Titelverteidiger New York Knicks war bereits in der Gruppenphase ausgeschieden."
 },
 {
+"url": "https://www.basketball-world.news/artikel/larry-bird-wird-70-wie-die-celtics-legende-gegner-und-nba-in-den-wahnsinn-trieb-1246696",
+"title": "Larry Bird wird 70: Wie die Celtics-Legende Gegner und NBA in den Wahnsinn trieb",
+"datum": "2026-12-07",
+"typ": "Article",
+"text": "Larry Bird feiert an diesem Montag seinen 70. Geburtstag. Der dreimalige NBA-Champion prägte nicht nur eine ganze Ära, gemeinsam mit Magic Johnson gilt er auch als einer der Retter der Liga. Dabei sah es zwischenzeitlich nicht danach aus, als würde Bird überhaupt professionell Basketball spielen. Ei"
+},
+{
 "url": "https://www.basketball-world.news/slideshow/kein-fehlwurf-diese-nba-stars-trafen-noch-mehr-dreier-als-da-silva-1277490",
 "title": "Kein Fehlwurf! Diese NBA-Stars trafen noch mehr Dreier als da Silva",
 "datum": "2026-12-07",
@@ -3533,7 +3540,7 @@
 "title": "\"Da hatte ich Angst\": Beate Wagner über Moritz' Start bei LeBrons Lakers",
 "datum": "2026-12-07",
 "typ": "Article",
-"text": "Moritz Wagner begann seine NBA-Karriere 2018 bei einem der prominentesten Klubs der Welt. Für seine Mutter Beate war der Wechsel zu den Los Angeles Lakers allerdings nicht nur mit Stolz verbunden, wie sie im Podcast Behind the Athletes mit Marc Hartmann verriet."
+"text": "Moritz Wagner begann seine NBA-Karriere 2018 bei einem der prominentesten Klubs der Welt. Für seine Mutter Beate war der Wechsel zu den Los Angeles Lakers allerdings nicht nur mit Stolz verbunden, wie sie im Podcast Behind the Athletes mit Mark Hartmann verriet."
 },
 {
 "url": "https://www.basketball-world.news/artikel/historische-20-millionen-dollar-spende-jordan-hilft-ehemaligen-nba-profis-1279004",
@@ -3550,11 +3557,25 @@
 "text": "Die Minnesota Timberwolves können auf eine baldige Rückkehr von Donte DiVincenzo hoffen. Der seit April verletzte Guard wurde für das weitere Aufbautraining dem G-League-Team der Franchise zugeteilt."
 },
 {
+"url": "https://www.basketball-world.news/artikel/von-einem-auto-ueberfahren-worden-zwischenfall-bremst-ulm-youngster-milicic-1279025",
+"title": "\"Von einem Auto überfahren worden\": Zwischenfall bremst Ulm-Youngster Milicic",
+"datum": "2026-12-07",
+"typ": "Article",
+"text": "Teo Milicic ist auf dem Weg zurück zu alter Stärke von einem ungewöhnlichen Zwischenfall ausgebremst worden. Wie Ulms Geschäftsführer Dr. Thomas Stoll erklärte, wurde der Youngster am Montag von einem Auto erfasst. Trotz bestehender Schmerzen kann Milicic weiterhin spielen."
+},
+{
 "url": "https://www.basketball-world.news/artikel/knicks-besitzer-ueberreicht-trump-meisterring-team-bleibt-fern-1279033",
 "title": "Knicks-Besitzer überreicht Trump Meisterring - Team bleibt fern",
 "datum": "2026-12-07",
 "typ": "Article",
-"text": ""
+"text": "Die New York Knicks werden ihren NBA-Titel nicht gemeinsam mit Donald Trump im Weißen Haus feiern. Eigentümer James Dolan stattet dem US-Präsidenten dennoch einen Besuch ab und überreicht ihm einen Meisterring sowie ein personalisiertes Trikot."
+},
+{
+"url": "bbw:1279034",
+"title": "Offensivfeuerwerk und 30 Ulmer Ballverluste: Bamberg feiern deutlichen Auswärtssieg",
+"datum": "2026-12-07",
+"typ": "FixtureReport",
+"text": "Die Bamberg Baskets haben im Ligaklassiker ein deutliches Ausrufezeichen gesetzt. Das Team von Trainer Jesus Ramirez dominierte ratiopharm Ulm nahezu über die gesamte Spielzeit und feierte einen überzeugenden 105:84-Auswärtssieg."
 }
 ],
 "spiele": {
@@ -4063,7 +4084,7 @@
 },
 "Stephen Curry": {
 "2026-12-07": 27,
-"2026-12-08": 9
+"2026-12-08": 10
 },
 "Jalen Brunson": {
 "2026-12-07": 5,

@@ -2330,8 +2330,29 @@
 "score": 71
 },
 {
+"id": "31e0f85704",
+"t": "2026-12-07T23:52:22.164652+00:00",
+"title": "Steve Kerr says Steph Curry will play tonight for …",
+"bbw": "NBA - Golden State Warriors hoffen auf Rückkehr von Stephen Curry gegen die New Orleans Pelicans",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:HoopsHype",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 8,
+"Q": 8,
+"C": 15
+},
+"score": 80
+},
+{
 "id": "21b6a8bd30",
-"t": "2026-12-07T23:49:41.134229+00:00",
+"t": "2026-12-07T23:52:22.164652+00:00",
 "title": "NBA: Franz Wagner scores 21 of his 37 points in fourth quarter to lead Magic to victory",
 "bbw": "Die NBA entdeckt \"Fourth Quarter Franz\": Wagner erklärt sein Erfolgsgeheimnis",
 "feat": [
