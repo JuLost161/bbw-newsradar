@@ -53,86 +53,91 @@
  },
  {
   "day": "2026-12-07",
-  "at": "2026-12-07T10:32+01:00",
-  "comments": 36,
-  "grades": 29,
-  "covered": 60,
+  "at": "2026-12-07T12:33+01:00",
+  "comments": 41,
+  "grades": 33,
+  "covered": 77,
   "findings": [
-   "Dirk Nowitzki ist das stärkste Lesethema: Die beiden meistgelesenen Artikel des Tages (über 18.000 und 12.000 Aufrufe) drehten sich um ihn, ein Nowitzki-Zitat bekam Note 1, lag im Radar aber 38 Punkte zu niedrig.",
-   "Kurze Video-Clips (Dunk von Hartenstein, Block von Allen, Wagners And-1) wurden trotz teils hoher Radar-Werte gestrichen oder mit Note 6 bewertet; Videos sind nur mit O-Tönen interessant, etwa ein Postgame-Interview bei ",
-   "Starke, klare Zitate heben auch Spieler ohne Deutschland-Bezug auf Note 2 (Murray zu Charakter-Vorwürfen, Iverson über seine schlimmste Verletzung, Brunson); das Radar lag hier 25 bis 35 Punkte zu niedrig.",
-   "Veraltete Inhalte fallen durch: ein zehn Jahre alter Spielrückblick, ein halbes Jahr alter Transfer und ein einen Monat alter Clip wurden mit Note 6 bewertet oder gestrichen.",
-   "Reine Spielzusammenfassungen aus der NBA (Lakers gegen Thunder, NBA-Cup-Viertelfinale) bekamen Note 5 mit dem Grund „Nichts Neues“, weil die Redaktion Spiele selbst abdeckt."
+   "Alles ohne News-Charakter fällt durch: Vorberichte, Live-Scores, Szenen-Clips, Bildergalerien, Adventskalender und News-Startseiten bekamen durchweg Note 6 oder wurden gestrichen.",
+   "Starke O-Töne heben ein Thema deutlich: Die Zitate von Dejounte Murray und Allen Iverson bekamen Note 2 und lagen rund 30 Punkte zu niedrig; mittelmäßige Zitate von weniger relevanten Stars (Mitchell) reichen nur für Not",
+   "Alles rund um NBA Europe ist gerade sehr gefragt: Das Exklusivstück von The Athletic bekam Note 1, selbst eine Aussage eines Fenerbahce-Managers Note 3.",
+   "Spielzusammenfassungen ohne deutschen Bezug (Knicks-Niederlagen, Lakers in OKC) landen fast immer bei Note 5, Spiele mit Franz Wagner oder da Silva werden dagegen mehrfach umgesetzt.",
+   "Dirk Nowitzki, Schröder, die Wagners, Hartenstein und Curry bleiben die verlässlichsten Themen: Sie werden gut benotet, umgesetzt und führen die Leserzahlen an."
   ],
   "added": [
    {
     "points": -20,
-    "reason": "Dunk-Clips wie 'throws down powerful jam' sind Videos ohne Artikel und wurden gestrichen, auch bei deutschen Spielern."
+    "reason": "Spielankündigungen wie 'Match : Hornets VS Knicks' haben keinen News-Charakter und wurden gestrichen."
    },
    {
-    "points": -15.0,
-    "reason": "Dunk-Clips sind Videos ohne O-Töne und ohne News-Charakter."
-   },
-   {
-    "points": -18.0,
-    "reason": "Kurze ESPN-Szenen-Clips wie 'denies ... with block' sind Videos, keine Artikel (Note 6)."
-   },
-   {
-    "points": 12.0,
-    "reason": "Postgame-Videos enthalten O-Töne; bei für uns relevanten Teams wie den Magic wurden sie mit Note 2 bewertet."
-   },
-   {
-    "points": -10.0,
-    "reason": "Allgemeine Saison-Beobachtungen ohne konkreten Anlass sind keine News (Note 6)."
+    "points": -20,
+    "reason": "News-Startseiten von Teams (z. B. 'NEWS & MEDIA | Cleveland Cavaliers') sind keine Artikel und wurden gestrichen."
    },
    {
     "points": -6.0,
-    "reason": "Kurze Spielzusammenfassungen ('X lead Lakers past Thunder') bringen nichts Neues; Spiele deckt die Redaktion selbst ab (Note 5)."
+    "reason": "Spielzusammenfassungen ohne deutschen Bezug (z. B. Knicks-Niederlagen, Lakers in OKC) werden durchweg mit Note 5 bewertet; Spiele deckt die Redaktion selbst ab."
+   },
+   {
+    "points": -10.0,
+    "reason": "Die Klubseite des FC Bayern liefert oft Inhalte ohne Basketball-Bezug oder News-Charakter (Legends Cup gestrichen, Adventskalender Note 6)."
    },
    {
     "points": 15.0,
-    "reason": "Nowitzki-Artikel sind die mit Abstand meistgelesenen (Rang 1 und 2), ein Nowitzki-Zitat bekam Note 1 und lag trotzdem 38 Punkte zu niedrig."
+    "reason": "Verhandlungen zwischen NBA und EuroLeague gehören zum Thema NBA Europe; ein Artikel dazu bekam Note 1 und lag 27 Punkte zu niedrig."
    },
    {
-    "points": 12.0,
-    "reason": "Hartenstein-Artikel werden gut benotet (Analysen mit Note 2); reine Video-Clips nicht."
+    "points": 8.0,
+    "reason": "Exklusivstücke von The Athletic zu NBA Europe stuft die Redaktion als sehr relevant ein (Note 1)."
+   },
+   {
+    "points": 10.0,
+    "reason": "Die Magic sind durch Franz Wagner und da Silva ein Kernteam. Ihre Ausfallmeldungen (z. B. Banchero) bekamen Note 3 und lagen 15 Punkte zu niedrig."
    },
    {
     "points": 6.0,
-    "reason": "Da Silvas Rekordabend war der dritthäufigst gelesene Artikel, seine Aussagen zu Franz Wagner wurden umgesetzt."
+    "reason": "Debüts neu getradeter Spieler (Dejounte Murray, Jalen Green) bekamen Note 3 und lagen zu niedrig."
    },
    {
     "points": 8.0,
-    "reason": "Curry steht im Fokus, wird durchweg gut benotet und häufig umgesetzt, auch kuriose Geschichten wie über seinen Sohn."
-   },
-   {
-    "points": 5.0,
-    "reason": "Flagg-Meilensteine werden umgesetzt und gehören zu den meistgelesenen Artikeln."
-   },
-   {
-    "points": 5.0,
-    "reason": "Flagg-Meilensteine werden umgesetzt und gehören zu den meistgelesenen Artikeln (Kurzform)."
-   },
-   {
-    "points": 8.0,
-    "reason": "Der Wettskandal um Jontay Porter bekam Note 2 und wurde gleich mehrfach umgesetzt."
+    "reason": "Außergewöhnliche Vorfälle mit Fans (Sturz in der Halle, Paul Georges Streit mit einem Fan) bekamen Note 2 oder wurden umgesetzt."
    }
   ],
-  "removed": [
-   {
-    "points": 12.0,
-    "reason": "Hartenstein-Themen werden gut benotet (zuletzt Note 2 bei einer Analyse) und tauchen in eigenen Schlagzeilen auf."
-   },
-   {
-    "points": 8.0,
-    "reason": "Curry steht im Fokus, wird durchweg gut benotet und häufig umgesetzt, besonders rund um seine Rückkehr."
-   }
-  ],
+  "removed": [],
   "changed": [
    {
-    "reason": "Deutsche Youngster wie Steinbach sind sehr relevant und werden viel gelesen (Rang 5), sofern die Meldung aktuell ist.",
-    "from": 4.0,
-    "points": 6.0
+    "reason": "Bei den Nets zählt vor allem Moritz Wagner. Nets-Themen ohne ihn, etwa zu Nolan Traore, haben kaum deutschen Bezug und lagen zuletzt über 20 Punkte zu hoch.",
+    "from": -8.0,
+    "points": -12.0
+   },
+   {
+    "reason": "Postgame-Videos enthalten O-Töne. Bei für uns relevanten Teams wie den Magic (Sean Sweeney) bekamen sie Note 2 und lagen rund 30 Punkte zu niedrig.",
+    "from": 12.0,
+    "points": 15.0
+   },
+   {
+    "reason": "Matchup-Vorberichte ohne neue Infos haben keinen News-Charakter (Note 6, lagen über 30 Punkte zu hoch).",
+    "from": -15.0,
+    "points": -20
+   },
+   {
+    "reason": "Allgemeine Saison-Beobachtungen ohne konkreten Anlass sind keine News (Note 6).",
+    "from": -10.0,
+    "points": -15.0
+   },
+   {
+    "reason": "Hartenstein-Analysen bekommen Note 2 und lagen zuletzt 25 Punkte zu niedrig; reine Video-Clips sind nicht gemeint.",
+    "from": 12.0,
+    "points": 15.0
+   },
+   {
+    "reason": "Meldungen zu Moritz Wagner, auch kurze Verletzungsupdates ('Remains out'), bekommen Note 2 und lagen zu niedrig.",
+    "from": 6.0,
+    "points": 10.0
+   },
+   {
+    "reason": "Trade-Planungen und Trade-Ziele von Teams (Bulls, 76ers, Warriors) bekommen Note 2-3, lagen teils deutlich zu niedrig und werden regelmäßig umgesetzt.",
+    "from": 5.0,
+    "points": 7.0
    }
   ]
  }
