@@ -492,7 +492,7 @@ td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .pfmw{position:relative;display:inline-block;cursor:pointer}
 .pfmenu{display:none;position:absolute;left:0;top:100%;z-index:20;background:var(--bg);border:1px solid var(--rule);border-radius:6px;padding:4px;box-shadow:0 6px 18px rgba(0,0,0,.18);min-width:130px}
 .pfmw:hover .pfmenu,.pfmw:focus-within .pfmenu{display:grid}
-.pfmenu button{border:0;background:none;text-align:left;min-height:26px;height:26px;font-size:12.5px;padding:0 8px;border-radius:4px}
+.pfmenu button{white-space:nowrap;border:0;background:none;text-align:left;min-height:26px;height:26px;font-size:12.5px;padding:0 8px;border-radius:4px}
 .pfmenu button:hover{background:var(--panel)}.pfmenu button[aria-current=true]{color:var(--or)}
 .pfmw:hover .pfm{outline:1px solid var(--or)}
 .plsugs{margin-top:16px;border:1px solid var(--rule);border-radius:6px;padding:0 10px}
@@ -1415,7 +1415,7 @@ function plEntryRow(e,today){
     +`<span class="pac"><button class="psp" data-plsp="${esc(e.id)}" aria-label="In die Themenfindung" title="In die Themenfindung (ohne Termin)">⤓</button><button class="pdel" data-pldel="${esc(e.id)}" aria-label="Löschen" title="Löschen">×</button></span>`
     +`</div>`;
 }
-const PLST={'':'Status',idee:'Idee',recherche:'in Recherche',angefragt:'angefragt',termin:'Termin gesucht',gefuehrt:'geführt',schreiben:'wird geschrieben',fertig:'fertig'},PLSTN={'':'angefragt',angefragt:'termin',termin:'gefuehrt',gefuehrt:''};
+const PLST={'':'Status',idee:'Idee',recherche:'in Recherche',angefragt:'angefragt',termin:'Termin gesucht',gefuehrt:'geführt',schreiben:'wird geschrieben',fertig:'fertig',unautorisiert:'unautorisiert',autorisiert:'autorisiert'},PLSTN={'':'angefragt',angefragt:'termin',termin:'gefuehrt',gefuehrt:''};
 const plStSel=e=>`<select class="pstsel st-${esc(e.status||'none')}" data-plstsel="${esc(e.id)}" aria-label="Aktueller Stand">${Object.entries(PLST).map(([k,v])=>`<option value="${k}"${k===(e.status||'')?' selected':''}>${k?esc(v):'Stand …'}</option>`).join('')}</select>`;
 const plStHtml=e=>(e.format==='Interview'||e.status)?`<button class="pstat st-${esc(e.status||'none')}" data-plst="${esc(e.id)}" title="Interview-Stand weiterschalten: angefragt → Termin gesucht → geführt">${esc(PLST[e.status||''])}</button>`:'';
 // Wochenziel (Loop „Themenideen“): je Woche mindestens ein BBL-Exklusiv und eine EuroLeague-Story
@@ -1460,8 +1460,13 @@ const plStand=e=>e.online?['online','ok','✓']:e.status?[PLST[e.status],/fertig
 function plPill(e){return `<span class="pfmw" tabindex="0"><span class="ppill" style="--fc:${plFC(e.format)}">${esc(e.format)}</span><span class="pfmenu" role="menu">${(PL.formate||[]).map(f=>`<button role="menuitem" data-plfmt="${esc(e.id)}" data-f="${esc(f)}"${f===e.format?' aria-current="true"':''}><i class="pdot" style="--fc:${plFC(f)}"></i>${esc(f)}</button>`).join('')}</span></span>`}
 function plAutMenu(e){const a=[...(PL.autoren||[])].sort((x,y)=>x.localeCompare(y,'de'));
   return `<span class="pfmw paw" tabindex="0"><span class="vav${e.autor?'':' none'}" title="${esc(e.autor||'Autor wählen')}">${e.autor?plIni(e.autor):'+'}</span><span class="pfmenu" role="menu">${a.map(x=>`<button role="menuitem" data-plautset="${esc(e.id)}" data-a="${esc(x)}"${x===e.autor?' aria-current="true"':''}>${esc(x)}</button>`).join('')}${e.autor?`<button role="menuitem" data-plautset="${esc(e.id)}" data-a="" class="sub">ohne Autor</button>`:''}</span></span>`}
-function plStMenu(e,today){if(e.online)return `<span class="pst2 ok">✓ online</span>`;const[s,c,sy]=plStand(e),ov=today&&e.datum<today;
-  return `<span class="pfmw psw" tabindex="0"><span class="pst2 ${ov&&!e.status?'late':c}">${sy} ${ov&&!e.status?'seit '+esc(plDayName(e.datum)):esc(s)}</span><span class="pfmenu" role="menu">${Object.entries(PLST).map(([k,v])=>`<button role="menuitem" data-plstset="${esc(e.id)}" data-s="${k}"${k===(e.status||'')?' aria-current="true"':''}>${k?esc(v):'offen'}</button>`).join('')}</span></span>`}
+// Themenfindung: eigene, kurze Stand-Liste (leer = Idee)
+const PLST_SP=[['','Idee'],['angefragt','angefragt'],['unautorisiert','unautorisiert'],['autorisiert','autorisiert']];
+function plStMenu(e,today){if(e.online)return `<span class="pst2 ok">✓ online</span>`;
+  if(e.datum==='speicher'){const k=({termin:'angefragt',recherche:'angefragt',gefuehrt:'unautorisiert',schreiben:'unautorisiert',fertig:'autorisiert'})[e.status]||(PLST_SP.some(([x])=>x===(e.status||''))?(e.status||''):''),l=PLST_SP.find(([x])=>x===k)[1],c=k==='autorisiert'?'ok':k==='angefragt'?'wait':k==='unautorisiert'?'work':'none';
+    return `<span class="pfmw psw" tabindex="0"><span class="pst2 ${c}">${k?'●':'○'} ${esc(l)}</span><span class="pfmenu" role="menu">${PLST_SP.map(([x,v])=>`<button role="menuitem" data-plstset="${esc(e.id)}" data-s="${x}"${x===k?' aria-current="true"':''}>${esc(v)}</button>`).join('')}</span></span>`}
+  const[s,c,sy]=plStand(e),ov=today&&e.datum<today;
+  return `<span class="pfmw psw" tabindex="0"><span class="pst2 ${ov&&!e.status?'late':c}">${sy} ${ov&&!e.status?'seit '+esc(plDayName(e.datum)):esc(s)}</span><span class="pfmenu" role="menu">${Object.entries(PLST).filter(([k])=>!/autorisiert/.test(k)).map(([k,v])=>`<button role="menuitem" data-plstset="${esc(e.id)}" data-s="${k}"${k===(e.status||'')?' aria-current="true"':''}>${k?esc(v):'offen'}</button>`).join('')}</span></span>`}
 function plRowC(e,today){const push=!e.online&&(e.verschoben>=2||e.datum<plAdd(today,-3));
   return `<div class="prow" draggable="true" data-pldrag="${esc(e.id)}"><span class="grip" aria-hidden="true">⋮⋮</span>${plPill(e)}<span class="ptc">${plTitleHtml(e)}</span>${plAutMenu(e)}`
     +`<input class="pid2${e.artikel?'':' none'}" data-plidin="${esc(e.id)}" value="${esc(e.artikel||'')}" placeholder="ID" inputmode="numeric" maxlength="9" aria-label="Artikel-ID">${plStMenu(e,today)}`
@@ -1554,7 +1559,7 @@ document.addEventListener('click',e=>{
   const so=e.target.closest('[data-plspsort]');if(so){plSpSort=so.dataset.plspsort;renderPlan();return}
   const tb=e.target.closest('[data-pltab]');if(tb){plTab=plTab===tb.dataset.pltab?'':tb.dataset.pltab;renderPlan();return}
   const as=e.target.closest('[data-plautset]');if(as){const x=plEntries().find(z=>z.id===as.dataset.plautset);if(x){plSend(Object.assign({},x,{op:'set',autor:as.dataset.a}));toast(as.dataset.a?'Autor: '+as.dataset.a:'Autor entfernt')}document.activeElement&&document.activeElement.blur();return}
-  const sx=e.target.closest('[data-plstset]');if(sx){const x=plEntries().find(z=>z.id===sx.dataset.plstset);if(x){plSend(Object.assign({},x,{op:'set',status:sx.dataset.s}));toast(sx.dataset.s?'Stand: '+PLST[sx.dataset.s]:'Stand: offen')}document.activeElement&&document.activeElement.blur();return}
+  const sx=e.target.closest('[data-plstset]');if(sx){const x=plEntries().find(z=>z.id===sx.dataset.plstset);if(x){plSend(Object.assign({},x,{op:'set',status:sx.dataset.s}));toast('Stand: '+(sx.dataset.s?PLST[sx.dataset.s]:(x&&x.datum==='speicher'?'Idee':'offen')))}document.activeElement&&document.activeElement.blur();return}
   const w=e.target.closest('[data-plw]');if(w){plWeek=plAdd(plWeek,+w.dataset.plw);plSel=plAdd(plSel,+w.dataset.plw);plEdit='';renderPlan();return}
   const d=e.target.closest('[data-pld]');if(d){if(e.target.closest('.pfmw,input,select,form'))return;plSel=d.dataset.pld;plWeek=plMon(plSel);plEdit='';plMode='tag';renderPlan();if(d.dataset.pladdfocus)setTimeout(()=>{const i=document.querySelector('#pladd input');i&&i.focus()},30);if(d.classList.contains('plnext')||d.dataset.plgo)$('sec-plan').scrollIntoView({block:'start',behavior:'smooth'});return}
   const pm=e.target.closest('[data-plmode]');if(pm){plMode=pm.dataset.plmode;if(plMode==='monat'){const x=new Date(plSel+'T12:00');plMonth=new Date(x.getFullYear(),x.getMonth(),1)}renderPlan();return}
