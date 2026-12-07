@@ -454,7 +454,7 @@ td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .pmv{display:flex;align-items:center;gap:1px;color:var(--mute)}.pmv button{min-height:20px;height:20px;width:18px;padding:0;font-size:13px;border:0;background:none;color:inherit}
 .pdt{position:relative;font-size:11.5px;white-space:nowrap;padding:1px 4px;border-radius:4px;cursor:pointer}.pdt:hover{background:var(--panel);color:var(--ink)}
 .pdtw:hover:not(:focus-within) .pfmenu{display:none}.pdtw:focus-within .pdt{background:var(--panel);color:var(--ink)}
-.pdtw .pdtmenu{left:auto;right:0;grid-template-columns:1fr 1fr;gap:1px 4px;min-width:250px}
+.pdtw .pdtmenu{left:auto;right:0;min-width:0;width:max-content;padding:6px 4px}.pdtw .pdtother{white-space:nowrap}.pdtw .pdtother input{width:140px}
 .pdtw .pdtmenu button{display:flex;justify-content:space-between;gap:6px;font-size:12px;white-space:nowrap}.pdtmenu button small{color:var(--mute)}.pdtmenu button.we span{color:var(--mute)}
 .pdtmenu button.sp{grid-column:1/-1;border-top:1px solid var(--rule);border-radius:0;margin-top:3px}
 .pdtother{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:6px;font-size:12px;color:var(--mute);padding:2px 8px}.pdtother input{height:22px;min-height:22px;font-size:11.5px;padding:0 4px;width:auto}
@@ -1345,11 +1345,9 @@ function plTitleHtml(e){
     :`<button class="ptt" data-plrn="${esc(e.id)}" title="Klicken zum Umbenennen">${esc(e.titel)}</button>`}
 function plAutHtml(e){const a=[...(PL.autoren||[])].sort((x,y)=>x.localeCompare(y,'de'));if(e.autor&&!a.includes(e.autor))a.unshift(e.autor);
   return `<select class="paut${e.autor?'':' none'}" data-plaut="${esc(e.id)}" aria-label="Autor"><option value="">Autor wählen</option>${a.map(x=>`<option${x===e.autor?' selected':''}>${esc(x)}</option>`).join('')}</select>`}
-// Klick aufs Datum: kleine Tagesübersicht (diese und nächste Woche) wie das Textart-Menü
-function plDayMenu(e){const st=plMon(e.datum<plWeek?e.datum:plWeek),ds=[...Array(14)].map((_,i)=>plAdd(st,i)),cnt=d=>plEntries().filter(x=>x.datum===d).length;
-  return `<span class="pfmw pdtw" tabindex="0" title="Tag wählen"><span class="pdt">${esc(plDayName(e.datum))}</span><span class="pfmenu pdtmenu" role="menu">`
-    +ds.map(d=>`<button role="menuitem" data-plmvto="${esc(e.id)}" data-d="${d}"${d===e.datum?' aria-current="true"':''}${plWE(d)?' class="we"':''}><span>${esc(plDayName(d))}</span><small>${cnt(d)||''}</small></button>`).join('')
-    +`<button role="menuitem" data-plmvto="${esc(e.id)}" data-d="speicher" class="sp">⤓ Themenfindung</button><label class="pdtother">anderes Datum <input type="date" data-pldate="${esc(e.id)}" value="${esc(e.datum)}" aria-label="Anderes Datum"></label></span></span>`}
+// Klick aufs Datum: kleines Feld mit Datumswahl wie das Textart-Menü
+function plDayMenu(e){
+  return `<span class="pfmw pdtw" tabindex="0" title="Datum ändern"><span class="pdt">${esc(plDayName(e.datum))}</span><span class="pfmenu pdtmenu"><label class="pdtother">anderes Datum <input type="date" data-pldate="${esc(e.id)}" value="${esc(e.datum)}" aria-label="Anderes Datum"></label></span></span>`}
 function plEntryRow(e,today){
   const ov=e.datum<today&&!e.online;
   return `<div class="ple${ov?' ov':''}" draggable="true" data-pldrag="${esc(e.id)}"><span class="grip" aria-hidden="true">⋮⋮</span>`
