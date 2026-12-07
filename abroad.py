@@ -16,7 +16,8 @@ SYSTEM = """Du kennst den deutschen Basketball sehr gut. Nenne die deutschen Bas
 oder für den DBB spielberechtigt), die aktuell als Profis oder am College AUSSERHALB Deutschlands spielen und für eine deutsche
 Basketball-Redaktion interessant sind: EuroLeague, EuroCup, BCL, starke europäische Ligen (Spanien, Italien, Frankreich, Türkei, Griechenland …),
 G League, NCAA Division I (nur relevante Spieler), WNBA und Europas Frauen-Topligen. NICHT die NBA-Spieler (die sind schon bekannt).
-Höchstens 60 Namen, die relevantesten zuerst. club = aktueller Verein nach deinem Wissen, liga = Wettbewerb.
+Nenne ALLE, die dir einfallen, auch wenn sie in der mitgelieferten Liste bekannter Namen schon stehen (die Liste ist nur eine Gedächtnisstütze).
+Höchstens 60 Namen, die relevantesten zuerst. club = letzter bekannter Verein nach deinem Wissen (leer lassen, wenn unsicher), liga = Wettbewerb.
 gewicht: 30 = Nationalspieler/EuroLeague, 24 = solide Profis in starken Ligen oder G League, 18 = Talente/College/Randfiguren."""
 SCHEMA = {"type": "object", "properties": {"spieler": {"type": "array", "items": {"type": "object", "properties": {
     "name": {"type": "string"}, "club": {"type": "string"}, "liga": {"type": "string"}, "gewicht": {"type": "integer"}},
@@ -51,13 +52,13 @@ def run(force=False):
     now = datetime.now(ZoneInfo("Europe/Berlin"))
     week = "%d-W%02d" % now.isocalendar()[:2]
     a = load(PATH, {})
-    if not force and a.get("players") and (a.get("week") == week or now.weekday() != 0 or now.hour < 6):
+    if not force and len(a.get("players", [])) >= 15 and (a.get("week") == week or now.weekday() != 0 or now.hour < 6):
         print("Auslandsliste: Stand", a.get("week"), len(a.get("players", [])), "Namen"); return
     import llm
     if not llm.available():
         print("kein Claude-Zugang, Auslandsliste bleibt"); return
     cfg = load(os.path.join(HERE, "config.json"), {})
-    data = llm.ask_json(SYSTEM, json.dumps({"bereits_bekannte_namen": sorted(cfg.get("german_people", {}))}, ensure_ascii=False), SCHEMA)
+    data = llm.ask_json(SYSTEM, json.dumps({"bekannte_namen_gedaechtnisstuetze": sorted(cfg.get("german_people", {}))}, ensure_ascii=False), SCHEMA)
     out, dropped = [], []
     for p in data.get("spieler", [])[:60]:
         name = re.sub(r"\s+", " ", str(p.get("name", ""))).strip()
@@ -67,7 +68,9 @@ def run(force=False):
         time.sleep(0.7)
         if ok is False:
             dropped.append(name); continue
-        out.append({"name": name, "club": str(p.get("club", ""))[:60], "liga": str(p.get("liga", ""))[:40],
+        club = str(p.get("club", "")).strip()
+        club = "" if re.search(r"unbekannt|unknown|\?", club, re.I) else club
+        out.append({"name": name, "club": club[:60], "liga": str(p.get("liga", ""))[:40],
                     "gewicht": max(15, min(30, int(p.get("gewicht", 20))))})
         if len(out) >= MAX:
             break

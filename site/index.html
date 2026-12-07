@@ -477,7 +477,7 @@ ${c.relevant?`<li>Von ${c.relevant} eigenen Artikeln (ohne eigene Formate) hatte
 }
 function abroadHtml(){
   const a=D.abroad||{},P=a.players||[];if(!P.length)return '';
-  return `<details><summary>Deutsche Profis im Ausland: ${P.length} Namen werden automatisch verfolgt</summary><ul>${P.map(p=>`<li>${esc(p.name)} <small>· ${esc(p.club)}${p.liga?' ('+esc(p.liga)+')':''}</small></li>`).join('')}</ul><p class="bd">Wöchentlich von der KI zusammengestellt; nur Namen, zu denen es in den letzten 30 Tagen Meldungen gab. Vereinsangaben nach KI-Wissen, bitte nicht ungeprüft übernehmen.</p></details>`;
+  return `<details><summary>Deutsche Profis im Ausland: ${P.length} Namen werden automatisch verfolgt</summary><ul>${P.map(p=>`<li>${esc(p.name)} <small>${[p.club,p.liga].filter(Boolean).map(esc).join(' · ')}</small></li>`).join('')}</ul><p class="bd">Wöchentlich von der KI zusammengestellt; nur Namen, zu denen es in den letzten 30 Tagen Meldungen gab. Vereinsangaben nach KI-Wissen, bitte nicht ungeprüft übernehmen.</p></details>`;
 }
 function balHtml(){
   const B=Object.entries(D.sourceBalance||{}).filter(([,v])=>v.punkte||v.aus).sort((a,b)=>b[1].punkte-a[1].punkte);

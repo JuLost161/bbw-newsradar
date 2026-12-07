@@ -214,6 +214,7 @@ def load_sources():
                 items.append({**it, "title": title, "source": src, "q": qq, "basket": basket, "feed": name, "own": own})
     return items, ok, failed
 
+BBW_API = {}  # Zustand der Schlagzeilen-Schnittstelle (für feed.json, zur Fehlersuche)
 def bbw_recent():
     out = []
     for p in (1, 2, 3, 4):
@@ -221,7 +222,8 @@ def bbw_recent():
         for attempt in range(2):
             try:
                 j = json.loads(fetch("https://www.basketball-world.news/api/headlines/%d/25" % p)); break
-            except Exception:
+            except Exception as e:
+                BBW_API["fehler"] = str(e)[:120]
                 time.sleep(2)
         for h in (j or {}).get("headlines", []):
             try:
@@ -231,6 +233,9 @@ def bbw_recent():
             path = {"Article": "artikel", "Slideshow": "slideshow", "VideoTeaser": "videos"}.get(h["type"])
             url = ("https://www.basketball-world.news/%s/%s-%s" % (path, h["urlFriendly"], h["id"])) if path else (h.get("teaserLink") or "https://www.basketball-world.news/schlagzeilen")
             out.append({"title": h["title"], "time": dt, "url": url, "caps": caps(h["title"]), "tok": tokens(h["title"])})
+    BBW_API["schlagzeilen"] = len(out)
+    if out:
+        BBW_API["neueste"] = max(x["time"] for x in out).isoformat()
     return out
 
 def remember_coverage(out, bbw):
@@ -256,7 +261,7 @@ def remember_coverage(out, bbw):
         hl = []
     seen = {h["url"] for h in hl}
     for b in bbw:
-        if b["url"] not in seen and "basketball-world.news" in b["url"]:
+        if b["url"] not in seen and b["title"] not in {h["title"] for h in hl} and ("basketball-world.news" in b["url"] or b.get("own")):
             hl.append({"title": b["title"], "url": b["url"], "time": b["time"].isoformat()}); seen.add(b["url"])
     cutoff = (NOW - timedelta(days=14)).isoformat()
     hl = sorted([h for h in hl if h["time"] >= cutoff], key=lambda h: h["time"])
@@ -362,7 +367,7 @@ def main():
         if key in seen: continue
         seen.add(key)
         if it.get("own"):
-            own_items.append({"title": it["title"], "time": it["time"], "url": it["link"], "caps": caps(it["title"]), "tok": tokens(it["title"])}); continue
+            own_items.append({"title": it["title"], "time": it["time"], "url": it["link"], "caps": caps(it["title"]), "tok": tokens(it["title"]), "own": True}); continue
         it["age"] = max(age, 0)
         it["s"] = score_item(it)
         if not it["s"]["basket"]: continue
@@ -591,7 +596,7 @@ def main():
         x.pop("articleDesc", None)
         x.pop("_text", None)  # Artikeltexte bleiben intern
     res = {"generated": NOW.isoformat(), "runtimeSec": round(time.time() - t0, 1), "articlesScanned": len(items),
-           "sourcesOk": ok, "sourcesFailed": failed, "bbwChecked": len(bbw), "feedbackTopic": CFG["feedback"]["topic"], "learning": {"graded": LEARN.n, "covered": LEARN.covered, "weights": LEARN.weights, "insights": insights_recent(), "weekly": (__import__("weekly").load(os.path.join(HERE, "data", "weekly.json"), []))[-4:][::-1], "comments": sum(1 for e in __import__("feedback").latest().values() if e["comment"]), "rules": [{k: r[k] for k in ("if", "unless", "points", "reason")} for r in LEARN.rules]}, "dateCheck": vstat, "summaryStatus": sstat, "dedupeStatus": dstat, "clusterCheck": kstat, "breakingCheck": bstat, "articleText": astat, "judgeStatus": jstat, "abroad": {"week": ABROAD.get("week"), "players": [{k: p[k] for k in ("name", "club", "liga")} for p in ABROAD.get("players", [])]}, "sourceBalance": BAL, "gaps": {k: GAPS.get(k) for k in ("day", "at", "stats", "missed", "hints", "added")}, "coverageCheck": cstat, "items": out[:160]}
+           "sourcesOk": ok, "sourcesFailed": failed, "bbwChecked": len(bbw), "bbwApi": BBW_API, "feedbackTopic": CFG["feedback"]["topic"], "learning": {"graded": LEARN.n, "covered": LEARN.covered, "weights": LEARN.weights, "insights": insights_recent(), "weekly": (__import__("weekly").load(os.path.join(HERE, "data", "weekly.json"), []))[-4:][::-1], "comments": sum(1 for e in __import__("feedback").latest().values() if e["comment"]), "rules": [{k: r[k] for k in ("if", "unless", "points", "reason")} for r in LEARN.rules]}, "dateCheck": vstat, "summaryStatus": sstat, "dedupeStatus": dstat, "clusterCheck": kstat, "breakingCheck": bstat, "articleText": astat, "judgeStatus": jstat, "abroad": {"week": ABROAD.get("week"), "players": [{k: p[k] for k in ("name", "club", "liga")} for p in ABROAD.get("players", [])]}, "sourceBalance": BAL, "gaps": {k: GAPS.get(k) for k in ("day", "at", "stats", "missed", "hints", "added")}, "coverageCheck": cstat, "items": out[:160]}
     try:
         import results
         res.update(results.run(CFG))
