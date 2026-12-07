@@ -529,6 +529,7 @@ td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .wdh span{display:flex;gap:4px;align-items:center}.wthin,.wev{font-style:normal;font-size:10.5px;font-weight:700;border-radius:8px;padding:0 5px;line-height:15px}.wthin{background:var(--or);color:#fff}.wev{border:1px solid var(--rule)}
 .wcard{background:color-mix(in srgb,var(--fc) 15%,var(--bg));border-left:3px solid var(--fc);border-radius:0 6px 6px 0;padding:6px 7px;font-size:12.5px;line-height:1.25;cursor:pointer}
 .wcard:hover{background:color-mix(in srgb,var(--fc) 24%,var(--bg))}.wcard.drag{opacity:.4}.wcard b{display:block;font-weight:600}
+.wcard.wghost{background:none;border:1px dashed color-mix(in srgb,var(--fc) 55%,var(--rule));border-left-width:3px;border-radius:0 6px 6px 0}.wcard.wghost b{font-weight:500;font-style:italic;color:var(--mute)}.wcard.wghost em{color:var(--or);font-size:10px;letter-spacing:.04em}
 .wcard span{display:flex;justify-content:space-between;color:var(--mute);font-size:11px;margin-top:3px}.wcard em{font-style:normal}
 em.ok,.pst2.ok{color:var(--good)}em.wait,.pst2.wait{color:#d9a400}em.work,.pst2.work{color:var(--or)}em.none,.pst2.none{color:var(--mute)}.pst2.late{color:var(--warn)}
 .wadd{margin-top:auto;min-height:24px;height:24px;border:1px dashed var(--rule);background:none;color:var(--mute);font-size:15px;padding:0;opacity:0;transition:opacity .15s}.wcol:hover .wadd,.wadd:focus{opacity:1}
@@ -1473,11 +1474,12 @@ function plAddForm(sp){const d=plSel;
 const plFmtLeg=()=>`<div class="pleg">${['Analyse','Story','Slide','Interview','Porträt','Nachdreh','Kommentar','SEO'].map(f=>`<span><i class="pdot" style="--fc:${plFC(f)}"></i>${f}</span>`).join('')}</div>`;
 function plKW(iso){const t=new Date(iso+'T12:00');t.setDate(t.getDate()+3-((t.getDay()+6)%7));const y=new Date(t.getFullYear(),0,4);return 1+Math.round(((t-y)/864e5-3+((y.getDay()+6)%7))/7)}
 const plShort=iso=>new Date(iso+'T12:00').toLocaleDateString('de-DE',{day:'numeric',month:'numeric'});
-function plWeekHtml(byDay,today){
+function plWeekHtml(byDay,today,taken){
   let h=`<div class="plwk">`;
   for(let i=0;i<7;i++){const d=plAdd(plWeek,i),l=(byDay[d]||[]).slice().sort((a,b)=>(a.c||a.t)-(b.c||b.t)),thin=plThin(d,l),ev=plEvs(d);
     h+=`<div class="wcol${d===today?' today':''}${plWE(d)?' we':''}${d<today?' past':''}" data-pldrop="${d}"><button class="wdh" data-pld="${d}" title="Tagesansicht"><b>${esc(plDayName(d))}</b><span>${thin?`<i class="wthin" title="${plWE(d)?'Slide fehlt':'Wenig geplant'}">!</i>`:''}${ev.length?`<i class="wev" title="Anlass: ${esc(ev.map(x=>x.titel).join('\n'))}">★</i>`:''}${l.length}</span></button>`
      +l.map(e=>{const[s,c,sy]=plStand(e);return `<div class="wcard" style="--fc:${plFC(e.format)}" draggable="true" data-pldrag="${esc(e.id)}" data-pld="${d}" title="${esc(e.format)}${e.autor?' · '+esc(e.autor):''} · ${esc(s)}"><b>${esc(e.titel)}</b><span><em>${e.autor?plIni(e.autor):''}</em><em class="${c}">${sy}</em></span></div>`}).join('')
+     +(d>=today?plFest(d,l,taken).map(x=>`<div class="wcard wghost" style="--fc:${plFC(String(x.format).replace('-Update',''))}" data-pld="${d}" title="${esc((x.warum||[]).join(' · '))}"><b>${esc(x.titel)}</b><span><em>✦ ${PLROLLE[x.fest]||''}</em></span></div>`).join(''):'')
      +`<button class="wadd" data-pld="${d}" data-pladdfocus="1" aria-label="Thema für ${esc(plDayName(d))}">+</button></div>`}
   return h+`</div>`}
 function plPanelHtml(byDay,taken){
@@ -1509,7 +1511,7 @@ function renderPlan(){
     +`${plMode==='monat'?'':plZielHtml(ents)}<span class="plmode" role="group" aria-label="Ansicht">${[['tag','Tag'],['woche','Woche'],['monat','Monat']].map(([k,l])=>`<button data-plmode="${k}" aria-pressed="${plMode===k}">${l}</button>`).join('')}</span></div>`;
   $('n-plan').textContent=`${ents.filter(e=>e.datum>=plWeek&&e.datum<plAdd(plWeek,7)).length} Themen diese Woche`;
   if(plMode==='monat'){$('plbody').innerHTML=h+plMonthHtml(byDay)+plLegend();return}
-  if(plMode==='woche'){$('plbody').innerHTML=h+plWeekHtml(byDay,today)+plFmtLeg()+plPanelHtml(byDay,taken);return}
+  if(plMode==='woche'){$('plbody').innerHTML=h+plWeekHtml(byDay,today,taken)+plFmtLeg()+plPanelHtml(byDay,taken);return}
   // Tag: Wochenleiste zum Springen und Ablegen, links Tabelle, rechts Anlässe und Spiele
   h+=`<div class="plweek plweek7">`;
   for(let i=0;i<7;i++){const d=plAdd(plWeek,i),list=byDay[d]||[],thin=plThin(d,list);
