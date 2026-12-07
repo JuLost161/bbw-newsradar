@@ -555,7 +555,13 @@ async function syncMerk(){
   saveMerk();if(ch)renderNews();
 }
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)syncMerk()});
+// Umgesetzte Artikel verschwinden automatisch von der Merkliste (für alle Geräte)
+function unmerkDone(id){
+  const c=merkAll[id];if(!c||!c.on)return false;
+  merkAll[id]={...c,on:false,t:Date.now()};sendMerk(id);saveMerk();return true;
+}
 function renderMerk(){
+  for(const id of Object.keys(merk))if(isDone(id)&&unmerkDone(id))delete merk[id];  // früher als umgesetzt Markierte aufräumen
   const sc=(id,m)=>{const x=(D.items||[]).find(i=>i.id===id);return x?x.score:(m.score??-1)};  // aktueller Score, sonst der beim Merken
   const dn=id=>{const x=(D.items||[]).find(i=>i.id===id);return x?covd(x):isDone(id)};
   const E=Object.entries(merk).sort((a,b)=>dn(a[0])-dn(b[0])||sc(b[0],b[1])-sc(a[0],a[1])||b[1].t-a[1].t);
@@ -577,9 +583,10 @@ function toggleDone(id){
   doneLoc[id]={on,t:Date.now()};
   for(const k in doneLoc)if(Date.now()-doneLoc[k].t>7*864e5)delete doneLoc[k];
   localStorage.setItem('bbw-done',JSON.stringify(doneLoc));
+  const wasMerk=on&&unmerkDone(id);
   const parts={};if(x)PART.forEach(([k])=>parts[k]=x.parts[k]);
   fetch('https://ntfy.sh/'+D.feedbackTopic,{method:'POST',body:JSON.stringify({id,kind:'news',done:on,feat:x?x.feat||[]:[],parts,title:x?x.title:(m.title||''),score:x?(x._s0??x.scoreRaw??x.score):m.score})})
-    .then(r=>toast(r.ok?(on?($('fNew').checked&&!merk[id]?'Als umgesetzt markiert, ausgeblendet („Noch nicht bei uns“)':'Als umgesetzt markiert'):'Markierung zurückgenommen'):'Nicht gespeichert, bitte erneut versuchen'))
+    .then(r=>toast(r.ok?(on?(wasMerk?'Als umgesetzt markiert und von der Merkliste genommen':$('fNew').checked&&!merk[id]?'Als umgesetzt markiert, ausgeblendet („Noch nicht bei uns“)':'Als umgesetzt markiert'):'Markierung zurückgenommen'):'Nicht gespeichert, bitte erneut versuchen'))
     .catch(()=>toast('Nicht gespeichert, bitte erneut versuchen'));
   renderNews();
 }
