@@ -250,6 +250,7 @@ def pull_entries(cfg, db):
                             "feat": [str(f)[:80] for f in (e.get("feat") or [])][:12], "verschoben": min(99, int(e.get("verschoben") or 0)),
                             "status": e.get("status") if e.get("status") in ("idee", "recherche", "angefragt", "termin", "gefuehrt", "schreiben", "fertig", "unautorisiert", "autorisiert") else "",
                             "autor": str(e.get("autor") or "")[:60],
+                            "prio": bool(e.get("prio")), "seit": int(e.get("seit") or (ent.get(eid) or {}).get("seit") or 0),
                             "notiz": str(e.get("notiz") or "")[:1000], "links": str(e.get("links") or "")[:600], "kontakt": str(e.get("kontakt") or "")[:200],
                             "c": int(e.get("c") or (ent.get(eid) or {}).get("c") or (ent.get(eid) or {}).get("t") or t)}
             db["since"] = max(int(db.get("since") or 0), int(m["time"]))
@@ -518,6 +519,29 @@ VSCHEMA = {"type": "object", "properties": {"themen": {"type": "array", "items":
     "additionalProperties": False}}}, "required": ["themen"], "additionalProperties": False}
 
 
+COMP_WORT = [(r"pokal", "Pokal"), (r"euroleague", "EuroLeague"), (r"eurocup", "EuroCup"), (r"\bnba\b", "NBA"), (r"\bncaa|college", "NCAA"),
+             (r"\bbbl\b|bundesliga", "BBL"), (r"champions league|\bbcl\b", "BCL"), (r"europe cup|\bfec\b", "FEC"), (r"playoff", "Playoff"), (r"länderspiel|nationalteam|dbb", "Nationalteam")]
+
+
+def titel_ok(h, ctx, meldungen):
+    """Faktencheck für KI-Arbeitstitel: Wettbewerb, Zahlen und Spielort müssen zu Spielplan und Meldungen passen."""
+    hl = h.lower()
+    basis = " ".join([ctx.get("wettbewerb", ""), ctx.get("runde", "")]).lower()
+    quellen = (basis + " " + " ".join(meldungen)).lower()
+    for rx, name in COMP_WORT:
+        if re.search(rx, hl) and not re.search(rx, quellen) and not (name == "BBL" and "bbl" in basis):
+            return "Wettbewerb „%s“ passt nicht zum Spiel (%s)" % (name, ctx.get("wettbewerb"))
+    for z in re.findall(r"\d+", h):
+        if z not in quellen and z not in ctx.get("wann", ""):
+            return "Zahl %s steht in keiner Quelle" % z
+    m = re.search(r"\b(?:in|bei)\s+([A-ZÄÖÜ][\wäöüß-]+)", h)
+    if m and ctx.get("heim") and ctx.get("gast"):
+        ort = m.group(1).lower()[:4]
+        if ort and ort == ctx["gast"].lower()[:4] and ort != ctx["heim"].lower()[:4]:
+            return "Spielort falsch: %s spielt auswärts in %s" % (ctx["gast"], ctx["heim"])
+    return ""
+
+
 def vorlauf_titel(out, feed):
     """Vorlauf-Vorschläge bekommen eine echte Arbeits-Headline (Claude, zwischengespeichert je Vorschlag)."""
     cache = load(VTITEL, {})
@@ -533,9 +557,10 @@ def vorlauf_titel(out, feed):
                     ln = x["_ctx"]["spieler"].split()[-1].lower()
                     payload.append(dict(x["_ctx"], id=x["id"], meldungen=[i["title"] for i in items if ln in i.get("title", "").lower()][:3]))
                 res = llm.ask_json(VSYS, json.dumps(payload, ensure_ascii=False), VSCHEMA)
+                mld = {x["id"]: x["meldungen"] for x in payload}
                 for r in res.get("themen", []):
                     if r.get("headline"):
-                        cache[r["id"]] = {"headline": r["headline"][:120], "aufhaenger": r.get("aufhaenger", "")[:200]}
+                        cache[r["id"]] = {"headline": r["headline"][:120], "aufhaenger": r.get("aufhaenger", "")[:200], "meldungen": mld.get(r["id"], [])}
                 os.makedirs(os.path.dirname(VTITEL), exist_ok=True)
                 json.dump(cache, open(VTITEL, "w", encoding="utf-8"), ensure_ascii=False)
         except Exception as e:
@@ -543,7 +568,12 @@ def vorlauf_titel(out, feed):
     for x in xs:
         c = cache.get(x["id"])
         if c:
-            x["titel"], x["blickwinkel"] = c["headline"], c.get("aufhaenger", "")
+            fehler = titel_ok(c["headline"], x["_ctx"], c.get("meldungen", []))
+            if fehler:  # Vorlage bleibt stehen, der Grund wandert in die Begründung
+                print("KI-Titel verworfen:", c["headline"][:60], "–", fehler)
+                x["warum"] = x["warum"] + ["KI-Titel verworfen: " + fehler]
+            else:
+                x["titel"], x["blickwinkel"], x["ki_titel"] = c["headline"], c.get("aufhaenger", ""), True
         x.pop("_ctx", None)
 
 
@@ -624,7 +654,8 @@ def suggestions(cfg, days, games, feed, ereig, themen, L):
                                   "warum": ["Spiel %s (%s)" % (when, g["comp"]), "Story am Spieltag statt nur Nachdreh danach"],
                                   "score": sc, "link": g.get("link", ""),
                                   "_ctx": {"spieler": p, "team": team, "gegner": gegner, "spiel": "%s – %s" % (de_name(g["home"]), de_name(g["away"])),
-                                           "wettbewerb": g["comp"], "wann": when},
+                                           "wettbewerb": g["comp"], "runde": g.get("note", ""), "wann": when,
+                                           "heim": kurzname(g["home"]), "gast": kurzname(g["away"])},
                                   "feat": ["typ:person", "fmt:Story", "ger:" + p, "comp:" + g["comp"], "anlass:spiel"]}))
     seen = defaultdict(list)
     adj = lambda x: x["score"] + (L.adjust(x["feat"], x["titel"])[0] if L else 0)  # Auswahl schon mit dem Gelernten
@@ -1060,7 +1091,14 @@ def run():
            # eigene Schlagzeilen (nur Titel, Datum, ID) für die Doppel-Warnung beim Eintragen
            "eigene": [{"t": h["title"][:160], "d": h["datum"], "id": (re.search(r"(\d{6,})$", h["url"]) or [None, ""])[1]}
                       for h in sorted(load(TSTATE, {}).get("eigene", []), key=lambda h: h["datum"], reverse=True) if h.get("typ") != "VideoTeaser"][:400]}
-    json.dump(out, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    # schnell laden: plan.json enthält nur diese und die nächste Woche, der Rest (übrige Tage, eigene Schlagzeilen) kommt aus plan_rest.json nach
+    von = (TODAY - timedelta(days=TODAY.weekday())).isoformat()
+    bis = (TODAY - timedelta(days=TODAY.weekday()) + timedelta(days=13)).isoformat()
+    rest = {"stand": out["stand"], "tage": {d: t for d, t in tage.items() if not von <= d <= bis}, "eigene": out.pop("eigene")}
+    out["tage"] = {d: t for d, t in tage.items() if von <= d <= bis}
+    out["rest"] = True
+    json.dump(out, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    json.dump(rest, open(OUT.replace("plan.json", "plan_rest.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     print("Themenplan:", auto, "Routine-Einträge automatisch,", new, "neue Einträge,", len(out["eintraege"]), "insgesamt,", gelernt, "gelernt ·",
           sum(len(v["spiele"]) for v in tage.values()), "Spiele ·", sum(len(v["vorschlaege"]) for v in tage.values()), "Vorschläge")
 

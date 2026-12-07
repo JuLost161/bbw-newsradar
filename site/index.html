@@ -296,7 +296,7 @@ td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
   .prow{grid-template-columns:40px 30px minmax(0,1fr) auto}
 }
 .toast{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:9px 15px;border-radius:6px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:9}
-.toast.on{opacity:1}
+.toast.on{opacity:1}.toast.undo{pointer-events:auto;display:flex;gap:12px;align-items:center;z-index:70}.toast #plundo{background:none;border:0;color:var(--or);font:700 14px Inter,sans-serif;cursor:pointer;padding:0}
 @media(max-width:1000px){body{display:block}main{display:block}.col{overflow:visible}.col+.col{border-left:0;border-top:2px solid var(--ink)}.colhead{top:0}.mwrap{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:560px){.item{grid-template-columns:minmax(0,1fr)}.sc{text-align:left;display:flex;align-items:baseline;gap:8px;font-size:30px}.sc small{display:inline;margin:0}}
 .dtabs,.rail{display:none}
@@ -558,8 +558,11 @@ body[data-view=plan] #methodik{display:none}
 .pldrw .warn{font-size:11.5px;color:var(--warn);margin-top:4px}.pldrw .acts{display:flex;gap:8px;margin-top:18px;flex-wrap:wrap}
 .pldrw .acts button{padding:8px 14px;border-radius:6px;border:1px solid var(--rule);background:var(--panel);color:var(--ink);cursor:pointer;font:600 13.5px Inter,sans-serif}.pldrw .acts .pri{background:var(--or);border-color:var(--or);color:#fff}
 .pldrw .lnk a{display:block;font-size:13px;margin:3px 0;word-break:break-all}.pldrwbg{position:fixed;inset:0;background:rgba(0,0,0,.25);z-index:59}
+.plquick{margin:10px 0 4px;font-size:13px}.plquick summary{cursor:pointer;color:var(--mute)}.plquick textarea{width:100%;box-sizing:border-box;margin-top:6px;font:13.5px/1.45 Inter,sans-serif;padding:8px 10px;border:1px solid var(--rule);border-radius:6px;background:var(--panel);color:var(--ink)}
+#plqp{margin:6px 0;line-height:1.5}#plqp b{color:var(--ink)}.plqgo{padding:6px 14px;border-radius:6px;border:1px solid var(--or);background:var(--or);color:#fff;font-weight:600;cursor:pointer}
 .pacts .pic.pmv2{display:none}@media(pointer:coarse){.pacts .pic.pmv2{display:inline-flex}}.prow.dbefore,.wcard.dbefore{box-shadow:inset 0 3px 0 var(--or)}.prow.dafter,.wcard.dafter{box-shadow:inset 0 -3px 0 var(--or)}.prow .grip:hover{color:var(--or)}.prow .grip{cursor:grab;color:var(--mute);font-size:12px;letter-spacing:-2px;user-select:none}
-.prow.sp{grid-template-columns:12px 84px minmax(0,1fr) 28px 104px 76px}
+.prow.sp{grid-template-columns:12px 84px minmax(0,1fr) 28px 104px 76px}.prow.sp .ptc{display:flex;align-items:baseline;gap:6px}.pstar{background:none;border:0;padding:0;cursor:pointer;color:var(--mute);font-size:15px;line-height:1}.pstar.on{color:#d9a400}
+.page{font-size:11.5px;color:var(--mute);white-space:nowrap;margin-left:auto}.page.old{color:var(--warn)}.plarch{display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:12.5px;color:var(--mute);margin:10px 0;padding:8px 10px;border:1px dashed var(--rule);border-radius:6px}.plarch button{font-size:12.5px}
 .ppill{display:block;text-align:center;font-size:11px;font-weight:700;padding:3px 6px;border-radius:999px;color:var(--fc);background:color-mix(in srgb,var(--fc) 16%,transparent);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .pfmw:hover .ppill{outline:1px solid var(--fc)}
 .ptc .ptt{font-size:17px}.ptc .plren input{font-size:15px}.prow:not(.ghost){padding-top:10px;padding-bottom:10px}.prow.ghost .gt{font-size:15.5px}
@@ -1310,7 +1313,9 @@ const plMon=iso=>{const d=new Date(iso+'T12:00:00');d.setDate(d.getDate()-((d.ge
 const plDayName=(iso,long)=>new Date(iso+'T12:00:00').toLocaleDateString('de-DE',long?{weekday:'long',day:'numeric',month:'long'}:{weekday:'short',day:'numeric',month:'numeric'});
 async function loadPlan(){
   try{const [p,t]=await Promise.all([fetch('plan.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()),fetch('themen.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).catch(()=>null)]);PL=p;TH=t;
-    if(!plSel)plSel=plToday();if(!plWeek)plWeek=plMon(plSel);await syncPlan(true);renderPlan()}
+    if(!plSel)plSel=plToday();if(!plWeek)plWeek=plMon(plSel);await syncPlan(true);renderPlan();
+    // übrige Tage und eigene Schlagzeilen (für die Doppel-Warnung) kommen im Hintergrund nach
+    if(p.rest)fetch('plan_rest.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(r=>{if(PL!==p)return;Object.assign(p.tage,r.tage||{});p.eigene=r.eigene||[];if(!document.querySelector('#plbody input:focus,#plbody textarea:focus'))renderPlan()}).catch(()=>{})}
   catch(e){$('plbody').innerHTML='<p class="empty">Der Themenplan konnte nicht geladen werden.</p>'}
 }
 // Einträge: Stand aus plan.json plus frische Änderungen aus ntfy (letzte 12 Stunden), neueste Fassung je Eintrag gewinnt
@@ -1333,15 +1338,30 @@ function plSend(e){
   fetch('https://ntfy.sh/'+PLT(),{method:'POST',body:JSON.stringify(e)}).then(r=>{if(!r.ok)toast('Nicht gespeichert, bitte erneut versuchen')}).catch(()=>toast('Nicht gespeichert, bitte erneut versuchen'));
 }
 function plSave(fields){const id=fields.id||('p'+Date.now().toString(36)+Math.random().toString(36).slice(2,5));const old=plEntries().find(e=>e.id===id)||{};
-  plSend(Object.assign({op:'set',datum:plSel,titel:'',format:'',artikel:'',ki:'',feat:[],c:old.c||old.t||Date.now()},old,fields,{id,op:'set'}));return id}
+  plSend(Object.assign({op:'set',datum:plSel,titel:'',format:'',artikel:'',ki:'',feat:[],c:old.c||old.t||Date.now(),seit:old.seit||Date.now()},old,fields,{id,op:'set'}));return id}
 // Bewertung der Vorschläge: wie in den anderen Reitern (Feedback-Art „thema“)
 const plMark=x=>{const l=plTg[x.id],s=x.mark;if(l&&(!s||l.t>=s.t))return l;return s||{}};
+// Rückgängig: letzte Änderung im Themenplan (Löschen, Verschieben, Übernehmen, Verwerfen, Archivieren) 8 Sekunden lang umkehrbar
+let plUndo=null,plTT=0;
+function plUndoSet(old,neu,fb){plUndo={old:(old||[]).map(x=>Object.assign({},x)),neu:neu||[],fb:fb||null,at:Date.now()}}
+function plToast(msg,undo){const e=$('toast');clearTimeout(plTT);e.textContent=msg;e.classList.toggle('undo',!!undo);
+  if(undo){const b=document.createElement('button');b.id='plundo';b.textContent='Rückgängig';e.appendChild(b)}
+  e.classList.add('on');plTT=setTimeout(()=>{e.classList.remove('on','undo');if(undo)plUndo=null},undo?8000:2000)}
+function plUndoRun(){const u=plUndo;plUndo=null;$('toast').classList.remove('on','undo');if(!u)return;
+  u.neu.forEach(id=>plSend({op:'del',id}));u.old.forEach(x=>plSend(Object.assign({},x,{op:'set'})));
+  if(u.fb){const[s,patch]=u.fb;plTg[s.id]=Object.assign({},plMark(s),patch);try{localStorage.setItem('bbw-thgrade',JSON.stringify(plTg))}catch(_){}
+    fetch('https://ntfy.sh/'+D.feedbackTopic,{method:'POST',body:JSON.stringify(Object.assign({id:s.id,kind:'thema',feat:s.feat||[],title:s.titel,score:s.score??null},patch))}).catch(()=>{});renderPlan()}
+  toast('Rückgängig gemacht')}
+document.addEventListener('click',e=>{if(e.target.id==='plundo'){e.preventDefault();plUndoRun()}});
 function plFb(x,patch,msg){
   const cur=plMark(x);let g=patch.grade!==undefined?(cur.grade===patch.grade?0:patch.grade):undefined;
   plTg[x.id]=Object.assign({},cur,patch,g!==undefined?{grade:g}:{}, {t:Math.floor(Date.now()/1000)});try{localStorage.setItem('bbw-thgrade',JSON.stringify(plTg))}catch(e){}
   const body={id:x.id,kind:'thema',feat:x.feat||[],title:x.titel,score:x.score??null};
   if(g!==undefined)body.grade=g;if(patch.comment!==undefined)body.comment=patch.comment;if(patch.done!==undefined)body.done=patch.done;if(patch.removed!==undefined)body.removed=patch.removed;
-  fetch('https://ntfy.sh/'+D.feedbackTopic,{method:'POST',body:JSON.stringify(body)}).then(r=>toast(r.ok?msg:'Nicht gespeichert, bitte erneut versuchen')).catch(()=>toast('Nicht gespeichert, bitte erneut versuchen'));
+  if((patch.done===true||patch.removed===true)&&!(plUndo&&Date.now()-plUndo.at<1000))plUndoSet([],[],[x,patch.done===true?{done:false}:{removed:false}]);
+  else if(plUndo&&(patch.done===true||patch.removed===true))plUndo.fb=[x,patch.done===true?{done:false}:{removed:false}];
+  const und=(patch.done===true||patch.removed===true)&&!!plUndo;
+  fetch('https://ntfy.sh/'+D.feedbackTopic,{method:'POST',body:JSON.stringify(body)}).then(r=>r.ok?plToast(msg,und):toast('Nicht gespeichert, bitte erneut versuchen')).catch(()=>toast('Nicht gespeichert, bitte erneut versuchen'));
   renderPlan();
 }
 function plGrade(x,f){return `<div class="fbrow"><span>Note:</span><span class="grades" role="group" aria-label="Note von 1 sofort umsetzen bis 6 unpassend">${[1,2,3,4,5,6].map(n=>`<button data-plg="${n}" data-id="${esc(x.id)}" aria-pressed="${f.grade===n}" title="${n===1?'sofort umsetzen':n===6?'unpassend':'Note '+n}">${n}</button>`).join('')}</span><button data-plc="${esc(x.id)}">${f.comment?'Kommentar ändern':'Kommentar'}</button>${f.comment?`<span class="mycmt">„${esc(f.comment)}“</span>`:''}</div>
@@ -1508,15 +1528,17 @@ function plRowC(e,today){const push=!e.online&&(e.verschoben>=2||e.datum<plAdd(t
   return `<div class="prow${rc==='ok'||rc==='work'?' r-'+rc:''}" draggable="true" data-pldrag="${esc(e.id)}" data-plgk="${esc(e.datum)}" data-plord="a"><span class="grip" aria-hidden="true">⋮⋮</span>${plPill(e)}<span class="ptc">${plTitleHtml(e)}</span>${plAutMenu(e)}`
     +`<input class="pid2${e.artikel?'':' none'}" data-plidin="${esc(e.id)}" value="${esc(e.artikel||'')}" placeholder="ID" inputmode="numeric" maxlength="9" aria-label="Artikel-ID">${plStMenu(e,today)}`
     +`<span class="pacts"><button class="pic pmv2" data-plmv="${esc(e.id)}" data-dir="-1" title="Nach oben">↑</button><button class="pic pmv2" data-plmv="${esc(e.id)}" data-dir="1" title="Nach unten">↓</button><button class="pic${e.notiz||e.links||e.kontakt?' has':''}" data-pldet="${esc(e.id)}" title="Details: Aufhänger, Quellen, Ansprechpartner">✎</button><label class="pic" title="Datum ändern">📅<input type="date" data-pldate="${esc(e.id)}" value="${esc(e.datum)}" tabindex="-1"></label><button class="pic${push?' warn':''}" data-plsp="${esc(e.id)}" title="${push?(e.verschoben>=2?e.verschoben+'× verschoben · ':'lange offen · '):''}In die Themenfindung">⤓</button><button class="pic" data-pldel="${esc(e.id)}" title="Löschen">×</button></span></div>`}
+const plAlter=e=>{const ms=Date.now()-(e.seit||Math.min(e.t,e.c||e.t)),d=Math.floor(ms/864e5);return d<1?'neu':d<14?'seit '+d+' T.':'seit '+Math.round(d/7)+' Wo.'};
+const plStill=e=>Date.now()-e.t>42*864e5&&!e.prio;  // sechs Wochen ohne jede Änderung
 function plRowSp(e,gk){
-  return `<div class="prow sp" draggable="true" data-pldrag="${esc(e.id)}" data-plgk="sp:${esc(gk||'')}" data-plord="d"><span class="grip" aria-hidden="true">⋮⋮</span>${plPill(e)}<span class="ptc">${plTitleHtml(e)}</span>${plAutMenu(e)}${plStMenu(e)}`
+  return `<div class="prow sp${e.prio?' prio':''}" draggable="true" data-pldrag="${esc(e.id)}" data-plgk="sp:${esc(gk||'')}" data-plord="d"><span class="grip" aria-hidden="true">⋮⋮</span>${plPill(e)}<span class="ptc"><button class="pstar${e.prio?' on':''}" data-plprio="${esc(e.id)}" title="${e.prio?'Markierung entfernen':'Als wichtig markieren'}" aria-pressed="${!!e.prio}">${e.prio?'★':'☆'}</button>${plTitleHtml(e)}<small class="page${plStill(e)?' old':''}" title="angelegt ${esc(new Date(e.seit||Math.min(e.t,e.c||e.t)).toLocaleDateString('de-DE'))}">${plAlter(e)}</small></span>${plAutMenu(e)}${plStMenu(e)}`
     +`<span class="pacts"><button class="pic pmv2" data-plmv="${esc(e.id)}" data-dir="-1" title="Nach oben">↑</button><button class="pic pmv2" data-plmv="${esc(e.id)}" data-dir="1" title="Nach unten">↓</button><button class="pic${e.notiz||e.links||e.kontakt?' has':''}" data-pldet="${esc(e.id)}" title="Details">✎</button><button class="pic" data-plto="${esc(e.id)}" title="Auf ${esc(plDayName(plSel,true))} legen">→</button><button class="pic" data-pldel="${esc(e.id)}" title="Löschen">×</button></span></div>`}
 // Doppel-Warnung beim Eintragen: ähnliche eigene Artikel (letzte Wochen) und schon geplante Themen, gewichtet nach Seltenheit der Wörter
 const PLSTOP=new Set('der die das und oder mit fuer von vor nach bei aus ein eine einer einem einen den dem des ist sind wird werden wie was wer warum nicht nur auch noch ueber zum zur gegen sich hat haben sein ihre seine diese dieser dieses heute live stream jetzt alle neue neuen mehr beim erste ersten letzte gibt kann muss zeigt'.split(' '));
 const plNorm=t=>(t||'').toLowerCase().replace(/ä/g,'ae').replace(/ö/g,'oe').replace(/ü/g,'ue').replace(/ß/g,'ss').normalize('NFKD').replace(/[\u0300-\u036f]/g,'');
 const plTok=t=>[...new Set(plNorm(t).split(/[^a-z0-9]+/).filter(w=>w.length>=4&&!PLSTOP.has(w)))];
 function plDups(title){const q=plTok(title);if(!q.length)return [];
-  const items=(PL.eigene||[]).map(x=>({t:x.t,lab:'online '+plShort(x.d)+(x.id?' · ID '+x.id:'')})).concat(plEntries().filter(e=>e.titel).map(e=>({t:e.titel,lab:e.datum==='speicher'?'in der Themenfindung':'geplant '+plDayName(e.datum)})));
+  const items=(PL.eigene||[]).map(x=>({t:x.t,lab:'online '+plShort(x.d)+(x.id?' · ID '+x.id:'')})).concat(plEntries().filter(e=>e.titel).map(e=>({t:e.titel,lab:e.datum==='speicher'?'in der Themenfindung':e.datum==='archiv'?'im Archiv':'geplant '+plDayName(e.datum)})));
   const tk=items.map(x=>plTok(x.t)),df={};tk.forEach(ws=>ws.forEach(w=>df[w]=(df[w]||0)+1));const N=items.length+1,W=w=>Math.log(N/((df[w]||0)+1));
   const qw=q.reduce((a,w)=>a+W(w),0);
   return items.map((x,i)=>{const sh=q.filter(w=>tk[i].includes(w));if(!sh.length)return null;const sw=sh.reduce((a,w)=>a+W(w),0),sim=sw/Math.min(qw,tk[i].reduce((a,w)=>a+W(w),0)||1);
@@ -1527,6 +1549,24 @@ document.addEventListener('input',e=>{const f=e.target.closest&&e.target.closest
   box.innerHTML=d.length?`<b>Ähnlich:</b>`+d.map(x=>`<div>„${esc(x.t)}“ <small>${esc(x.lab)}</small></div>`).join(''):''});
 function plAddForm(sp){const d=plSel;
   return `<form class="pladd2" id="${sp?'plspadd':'pladd'}"><input name="titel" type="text" maxlength="200" placeholder="${sp?'Neue Idee':'Neues Thema'}" required><select name="format" aria-label="Textart"><option value="">Textart</option>${(PL.formate||[]).map(f=>`<option${!sp&&plWE(d)&&f==='Slide'?' selected':''}>${esc(f)}</option>`).join('')}</select>${sp?'':'<input name="artikel" type="text" inputmode="numeric" maxlength="9" placeholder="ID" aria-label="Artikel-ID">'}${plAutHtml({id:'',autor:''}).replace(' data-plaut=""',' name="autor"')}<button aria-label="Hinzufügen">+</button></form>`}
+// Schnell-Eintrag: „Fr Analyse: Bayerns Dreierquote @Julius #1234567“, auch mehrere Zeilen auf einmal
+const PLWD={mo:0,di:1,mi:2,do:3,fr:4,sa:5,so:6};
+function plParse(line){let t=line.trim().replace(/^[-–•*]\s*/,''),datum=plSel,dl='',format='',autor='',artikel='';if(!t)return null;let m;
+  if(m=t.match(/^(heute|morgen|übermorgen)\b[,:]?\s*/i)){datum=plAdd(plToday(),{heute:0,morgen:1,'übermorgen':2}[m[1].toLowerCase()]);t=t.slice(m[0].length)}
+  // Wochentag nur, wenn eindeutig: ausgeschrieben, mit Punkt/Komma/Doppelpunkt oder direkt gefolgt von „Textart:“ (sonst wäre „Mo Wagner“ ein Montag)
+  else if((m=t.match(/^(mo|di|mi|do|fr|sa|so)(ntag|nstag|ttwoch|nnerstag|eitag|mstag|nnabend|nntag)?(\.?)(?=[\s,:]|$)([,:]?)\s*/i))&&(m[2]||m[3]||m[4]||/^[A-Za-zÄÖÜäöü-]+\s*:/.test(t.slice(m[0].length))&&(PL.formate||[]).some(f=>t.slice(m[0].length).toLowerCase().startsWith(f.toLowerCase())))){datum=plAdd(plWeek,PLWD[m[1].toLowerCase()]);if(datum<plToday())datum=plAdd(datum,7);t=t.slice(m[0].length)}
+  else if(m=t.match(/^(\d{1,2})\.(\d{1,2})\.?(\d{2,4})?(?=[\s,:]|$)[,:]?\s*/)){const y=m[3]?(m[3].length===2?'20'+m[3]:m[3]):plToday().slice(0,4);datum=`${y}-${m[2].padStart(2,'0')}-${m[1].padStart(2,'0')}`;if(!m[3]&&datum<plAdd(plToday(),-60))datum=(+y+1)+datum.slice(4);t=t.slice(m[0].length)}
+  else if(m=t.match(/^(ideen?|tf|themenfindung)\b[,:]?\s*/i)){datum='speicher';t=t.slice(m[0].length)}
+  if(m=t.match(/^([A-Za-zÄÖÜäöü-]+)\s*:\s*/)){const f=(PL.formate||[]).find(x=>x.toLowerCase()===m[1].toLowerCase())||plFN(m[1].charAt(0).toUpperCase()+m[1].slice(1).toLowerCase());if(f&&(PL.formate||[]).includes(f)){format=f;t=t.slice(m[0].length)}}
+  if(m=t.match(/\s*#(\d{5,9})\b/)){artikel=m[1];t=t.replace(m[0],'')}
+  if(m=t.match(/\s*@([\wÄÖÜäöüß-]+)(?:\s+([\wÄÖÜäöüß-]+))?/)){const AU=PL.autoren||[],w=m[1].toLowerCase(),parts=a=>a.toLowerCase().split(/\s+/);
+    let c=AU.filter(a=>parts(a).some(p=>p.startsWith(w))),used=m[0];const c2=m[2]?c.filter(a=>parts(a).some(p=>p!==parts(a).find(q=>q.startsWith(w))&&p.startsWith(m[2].toLowerCase()))):[];
+    if(c2.length)c=c2;else if(m[2])used=m[0].replace(/\s+\S+$/,'');
+    if(c.length===1){autor=c[0];t=t.replace(used,'')}}
+  t=t.trim();if(!t)return null;return {titel:t,datum,format,autor,artikel}}
+const plQuickHtml=()=>`<details class="plquick" data-plgc="q"${plMore.has('g:q')?' open':''}><summary>Mehrere Themen auf einmal eintragen</summary><textarea id="plqt" rows="4" placeholder="Eine Zeile pro Thema, z. B.\nFr Analyse: Bayerns Dreierquote @Julius\nmorgen Slide: Die besten Rookies\nIdeen Interview: Bent Leuchten"></textarea><div id="plqp" class="hint">Tag (heute, morgen, Mo–So, 12.12.) oder „Ideen“ · Textart mit Doppelpunkt · @Autor · #Artikel-ID</div><button type="button" data-plqgo="1" class="plqgo">Eintragen</button></details>`;
+document.addEventListener('input',e=>{if(e.target.id!=='plqt')return;const xs=e.target.value.split('\n').map(plParse).filter(Boolean);
+  $('plqp').innerHTML=xs.length?xs.map(x=>`<div><b>${esc(x.datum==='speicher'?'Themenfindung':plDayName(x.datum))}</b> · ${esc(x.format||'Textart?')} · ${esc(x.titel)}${x.autor?' · '+esc(x.autor):''}${x.artikel?' · ID '+esc(x.artikel):''}</div>`).join(''):''});
 const plFmtLeg=()=>`<div class="pleg">${['Nachdreh','Feature','Analyse','Interview','Kommentar','Slide','SEO'].map(f=>`<span><i class="pdot" style="--fc:${plFC(f)}"></i>${f}</span>`).join('')}</div>`;
 function plKW(iso){const t=new Date(iso+'T12:00');t.setDate(t.getDate()+3-((t.getDay()+6)%7));const y=new Date(t.getFullYear(),0,4);return 1+Math.round(((t-y)/864e5-3+((y.getDay()+6)%7))/7)}
 const plShort=iso=>new Date(iso+'T12:00').toLocaleDateString('de-DE',{day:'numeric',month:'numeric'});
@@ -1567,9 +1607,12 @@ function plPanelHtml(byDay,taken){
   if(plTab==='ideen'){const byA=plSpSort!=='stand',AU=PL.autoren||[],ai=a=>!a?9999:AU.includes(a)?AU.indexOf(a):1000,
       stk=e=>({termin:'angefragt',recherche:'angefragt',gefuehrt:'unautorisiert',schreiben:'unautorisiert',fertig:'autorisiert'})[e.status]||(PLST_SP.some(([x])=>x===(e.status||''))?(e.status||''):''),
       si=e=>PLST_SP.findIndex(([x])=>x===stk(e)),key=e=>byA?(e.autor||''):stk(e),lab=e=>byA?(e.autor||'Ohne Autor'):PLST_SP[si(e)][1];
-    const srt=sp.slice().sort((a,b)=>(byA?(ai(a.autor)-ai(b.autor)||(a.autor||'').localeCompare(b.autor||'','de')):(si(a)-si(b)))||(b.c||b.t)-(a.c||a.t));let last=null;
+    const srt=sp.slice().sort((a,b)=>(byA?(ai(a.autor)-ai(b.autor)||(a.autor||'').localeCompare(b.autor||'','de')):(si(a)-si(b)))||(!!b.prio-!!a.prio)||(b.c||b.t)-(a.c||a.t));let last=null;
     h+=plAddForm(true)+`<div class="plsort"><span>Ordnen:</span><button data-plspsort="autor" aria-pressed="${byA}">Autor</button><button data-plspsort="stand" aria-pressed="${!byA}">Zustand</button></div><div data-pldrop="speicher">`
-     +srt.map(e=>{let g='';if(key(e)!==last){last=key(e);g=`<h5 class="plh5">${esc(lab(e))} <b>${sp.filter(x=>key(x)===last).length}</b></h5>`}return g+plRowSp(e,key(e))}).join('')+`</div>`}
+     +srt.map(e=>{let g='';if(key(e)!==last){last=key(e);g=`<h5 class="plh5">${esc(lab(e))} <b>${sp.filter(x=>key(x)===last).length}</b></h5>`}return g+plRowSp(e,key(e))}).join('')+`</div>`;
+    const still=sp.filter(plStill),ar=(byDay.archiv||[]).sort((a,b)=>b.t-a.t),aro=plMore.has('archiv');
+    if(still.length||ar.length)h+=`<div class="plarch">${still.length?`<span>${still.length} ${still.length===1?'Idee liegt':'Ideen liegen'} seit über 6 Wochen unverändert.</span><button data-plarchall="1">Ins Archiv</button>`:''}${ar.length?`<button data-plmore="archiv">${aro?'Archiv schließen':'Archiv ('+ar.length+')'}</button>`:''}</div>`
+      +(aro?ar.map(e=>`<div class="psug"><span class="ppill" style="--fc:${plFC(e.format)}">${esc(plFN(e.format)||'Idee')}</span><span class="tt">${esc(e.titel)}${e.autor?` <small>${esc(e.autor)}</small>`:''}</span><span></span><span class="sacts"><button class="pic ok" data-plunarch="${esc(e.id)}" title="Zurück in die Themenfindung">↩</button><button class="pic" data-pldel="${esc(e.id)}" title="Endgültig löschen">×</button></span></div>`).join(''):'')}
   if(plTab==='ueb'&&TH&&TH.ueberblick){const u=TH.ueberblick,fm=u.formate||{},today=plToday(),ago=d=>d?Math.round((new Date(today+'T12:00')-new Date(d+'T12:00'))/864e5):null;
     h+=`<div class="cols"><div><h5>Abdeckung</h5>${(u.abdeckung||[]).map(c=>`<div class="plcov" title="Grau: unsere Artikel · Orange: Radar-Themen"><span>${esc(c.liga)}</span><i><b style="width:${c.wir}%"></b><u style="left:${Math.min(99,c.lage)}%"></u></i><span class="hint">${c.wir}%</span></div>`).join('')}</div>
 <div><h5>Blinde Flecken</h5>${(TH.blinde_flecken||[]).length?(TH.blinde_flecken||[]).map(b=>`<div class="plcov" style="grid-template-columns:minmax(0,1fr) auto"><span>${esc(b.name)} <span class="hint">${esc(b.team)}</span></span><span class="hint">${b.artikel}</span></div>`).join(''):'<p class="hint">Keine</p>'}</div>
@@ -1601,7 +1644,7 @@ function renderPlan(){
     +`${plMode==='monat'?'':plZielHtml(ents)}<span class="plmode" role="group" aria-label="Ansicht">${[['tag','Tag'],['woche','Woche'],['monat','Monat']].map(([k,l])=>`<button data-plmode="${k}" aria-pressed="${plMode===k}">${l}</button>`).join('')}</span></div>`;
   $('n-plan').textContent=`${ents.filter(e=>e.datum>=plWeek&&e.datum<plAdd(plWeek,7)).length} Themen diese Woche`;
   if(plMode==='monat'){$('plbody').innerHTML=h+plMonthHtml(byDay)+plLegend()+plDrawer();return}
-  if(plMode==='woche'){$('plbody').innerHTML=h+plWeekHtml(byDay,today,taken)+plFmtLeg()+plPanelHtml(byDay,taken)+plDrawer();return}
+  if(plMode==='woche'){$('plbody').innerHTML=h+plWeekHtml(byDay,today,taken)+plFmtLeg()+plQuickHtml()+plPanelHtml(byDay,taken)+plDrawer();return}
   // Tag: Wochenleiste zum Springen und Ablegen, links Tabelle, rechts Anlässe und Spiele
   h+=`<div class="plweek plweek7">`;
   for(let i=0;i<7;i++){const d=plAdd(plWeek,i),list=byDay[d]||[],thin=plThin(d,list);
@@ -1610,7 +1653,7 @@ function renderPlan(){
   const T=(PL.tage||{})[plSel]||{spiele:[],vorschlaege:[]},next=plAdd(plSel,1);
   const mine=(byDay[plSel]||[]).sort((a,b)=>(a.c||a.t)-(b.c||b.t));
   const fx=plFest(plSel,mine,taken);
-  let th=`<div class="ptab" data-pldrop="${plSel}">${mine.map(e=>plRowC(e,today)).join('')}${fx.map(plGhostRow).join('')}${mine.length||fx.length?'':'<p class="empty">Noch nichts geplant.</p>'}</div>`+plAddForm(false);
+  let th=`<div class="ptab" data-pldrop="${plSel}">${mine.map(e=>plRowC(e,today)).join('')}${fx.map(plGhostRow).join('')}${mine.length||fx.length?'':'<p class="empty">Noch nichts geplant.</p>'}</div>`+plAddForm(false)+plQuickHtml();
   const gs=(T.spiele||[]).slice().sort((a,b)=>(a.zeit||'99').localeCompare(b.zeit||'99'));
   let tm=plAnlHtml(ents)+`<div class="plhd"><h3>Spiele</h3><span class="hint">${gs.length}</span></div>`+plGamesHtml(gs,ents,next);
   h+=`<div class="plgrid"><div class="plcol">${th}</div><div class="plcol pltm">${tm}</div></div>`+plPanelHtml(byDay,taken)+plDrawer();
@@ -1618,12 +1661,12 @@ function renderPlan(){
 }
 // Vorschlag übernehmen (Knopf oder auf einen Tag gezogen); Aufhänger und Beleg wandern mit
 function plTakeSug(id,datum){const s=plSugs()[id];if(!s||!datum)return;
-  plSave({titel:s.titel,format:s.format==='Slide-Update'?'Slide':s.format,ki:s.id,feat:s.feat||[],artikel:s.artikel||'',datum,links:s.link||'',notiz:s.blickwinkel||''});
+  plUndoSet([],[]);plUndo.neu.push(plSave({titel:s.titel,format:s.format==='Slide-Update'?'Slide':s.format,ki:s.id,feat:s.feat||[],artikel:s.artikel||'',datum,links:s.link||'',notiz:s.blickwinkel||''}));
   plFb(s,{done:true},datum===plSel?'Übernommen, zählt im Lernen als relevant':datum==='speicher'?'In die Themenfindung gelegt':'Auf '+plDayName(datum)+' gelegt')}
-function plMove(id,to){const x=plEntries().find(z=>z.id===id);if(!x||!to||x.datum===to)return;
+function plMove(id,to){const x=plEntries().find(z=>z.id===id);if(!x||!to||x.datum===to)return;plUndoSet([x]);
   const later=x.datum!=='speicher'&&(to==='speicher'||to>x.datum);  // nach hinten schieben zählt, damit Dauerschieber im Speicher landen
   plSend(Object.assign({},x,{op:'set',datum:to,verschoben:to==='speicher'?(x.verschoben||0):(x.verschoben||0)+(later?1:0)}));
-  toast(to==='speicher'?'In die Themenfindung gelegt':x.datum==='speicher'?'Aus der Themenfindung auf '+plDayName(to)+' gelegt':'Verschoben auf '+plDayName(to))}
+  plToast(to==='speicher'?(x.datum==='archiv'?'Zurück in die Themenfindung':'In die Themenfindung gelegt'):to==='archiv'?'Archiviert':x.datum==='speicher'?'Aus der Themenfindung auf '+plDayName(to)+' gelegt':'Verschoben auf '+plDayName(to),true)}
 document.addEventListener('dragstart',e=>{const sg=e.target.closest&&e.target.closest('[data-plsugdrag]');if(sg){e.dataTransfer.setData('text/plain','sug:'+sg.dataset.plsugdrag);plDragId='';e.dataTransfer.effectAllowed='copy';sg.classList.add('drag');return}
   const r=e.target.closest&&e.target.closest('[data-pldrag]');if(!r)return;e.dataTransfer.setData('text/plain',r.dataset.pldrag);plDragId=r.dataset.pldrag;e.dataTransfer.effectAllowed='move';r.classList.add('drag')});
 // Reihenfolge: Zeile am Griff auf eine andere Zeile ziehen (obere Hälfte = davor). Gespeichert über das Sortierfeld c.
@@ -1659,19 +1702,24 @@ document.addEventListener('change',e=>{if(e.target.matches&&e.target.matches('se
 document.addEventListener('toggle',e=>{const g=e.target.closest&&e.target.closest('[data-plgc]');if(g){const k='g:'+g.dataset.plgc;g.open?plMore.add(k):plMore.delete(k)}},true);
 document.addEventListener('click',e=>{
   if(!EV||!e.target.closest('#sec-plan'))return;
+  const qg=e.target.closest('[data-plqgo]');if(qg){const xs=$('plqt').value.split('\n').map(plParse).filter(Boolean);if(!xs.length)return;
+    const ids=xs.map(x=>plSave({titel:x.titel,datum:x.datum,format:x.format,autor:x.autor,artikel:x.artikel}));plUndoSet([],ids);plToast(xs.length===1?'1 Thema eingetragen':xs.length+' Themen eingetragen',true);return}
+  const pr=e.target.closest('[data-plprio]');if(pr){const x=plEntries().find(z=>z.id===pr.dataset.plprio);if(x){plSend(Object.assign({},x,{op:'set',prio:!x.prio}));toast(x.prio?'Markierung entfernt':'Als wichtig markiert')}return}
+  const aa=e.target.closest('[data-plarchall]');if(aa){const xs=plEntries().filter(z=>z.datum==='speicher'&&plStill(z));plUndoSet(xs);xs.forEach(x=>plSend(Object.assign({},x,{op:'set',datum:'archiv'})));plToast(xs.length+' Ideen archiviert',true);return}
+  const ua=e.target.closest('[data-plunarch]');if(ua){plMove(ua.dataset.plunarch,'speicher');return}
   const dx=e.target.closest('[data-pldetx]');if(dx){plDet='';if(!dx.dataset.pld){renderPlan();return}}
   const dt=e.target.closest('[data-pldet]');if(dt&&!e.target.closest('a,.pfmw,input,select')){plDet=dt.dataset.pldet;renderPlan();setTimeout(()=>{const i=document.querySelector('#pldetf textarea');i&&!i.value&&i.focus()},30);return}
   const ps=e.target.closest('[data-plstep]');if(ps){const n=+ps.dataset.plstep;plSel=plAdd(plSel,n);plWeek=plMon(plSel);plEdit='';renderPlan();return}
   const pn=e.target.closest('[data-plnow]');if(pn){plSel=plToday();plWeek=plMon(plSel);renderPlan();return}
   const fxb=e.target.closest('[data-plfix]');if(fxb){const s=(((PL.tage||{})[plSel]||{}).fest||[]).find(x=>x.id===fxb.dataset.plfix);if(!s)return;
     if(s.platzhalter){const f=document.querySelector('#pladd');if(f){f.format.value=s.format;f.titel.placeholder=s.titel+' für '+plDayName(plSel);f.titel.focus()}return}
-    plSave({titel:s.arbeitstitel||s.titel,format:s.format==='Slide-Update'?'Slide':s.format,ki:s.id,feat:s.feat||[],artikel:s.artikel||''});plFb(s,{done:true},'Übernommen');return}
+    plUndoSet([],[plSave({titel:s.arbeitstitel||s.titel,format:s.format==='Slide-Update'?'Slide':s.format,ki:s.id,feat:s.feat||[],artikel:s.artikel||'',links:s.link||''})]);plFb(s,{done:true},'Übernommen');return}
   const fxn=e.target.closest('[data-plfixno]');if(fxn){const s=(((PL.tage||{})[plSel]||{}).fest||[]).find(x=>x.id===fxn.dataset.plfixno);if(!s)return;
     if(s.platzhalter){plFixNo.add(s.id);try{localStorage.setItem('bbw-fixno',JSON.stringify([...plFixNo].slice(-200)))}catch(_){}renderPlan()}else plFb(s,{removed:true},'Verworfen');return}
   const mvb=e.target.closest('[data-plmv]');if(mvb){const r=mvb.closest('[data-plgk]');if(!r)return;const rows=[...r.parentElement.querySelectorAll(`[data-plgk="${CSS.escape(r.dataset.plgk)}"]`)],i=rows.indexOf(r),d=+mvb.dataset.dir,t=rows[i+d];
     if(t)plReorder(r.dataset.pldrag,t,d<0);return}
   const idb=e.target.closest('[data-plidea]');if(idb){const s=(((PL.tage||{})[plSel]||{}).fest||[]).find(x=>x.id===idb.dataset.plidea),x=s&&(s.ideen||[])[+idb.dataset.i];if(!x)return;
-    plSave({titel:x.titel,format:x.format,ki:x.id,feat:x.feat||[]});plGhOpen.delete(s.id);plFb(x,{done:true},'Auf '+plDayName(plSel)+' gelegt');return}
+    plUndoSet([],[plSave({titel:x.titel,format:x.format,ki:x.id,feat:x.feat||[]})]);plGhOpen.delete(s.id);plFb(x,{done:true},'Auf '+plDayName(plSel)+' gelegt');return}
   const gho=e.target.closest('[data-plghopen]');if(gho&&!e.target.closest('button,.pfmw')){const id=gho.dataset.plghopen;
     if(gho.dataset.pld){plGhOpen.add(id)}else{plGhOpen.has(id)?plGhOpen.delete(id):plGhOpen.add(id);renderPlan();return}}
   const slu=e.target.closest('[data-plslu]');if(slu){const l=((E&&E.bestand&&E.bestand.luecken)||[])[+slu.dataset.plslu];if(l){plSave({titel:l.titel,format:'Slide',feat:['fmt:Slide']});toast('Slide auf '+plDayName(plSel)+' gelegt')}return}
@@ -1698,7 +1746,7 @@ document.addEventListener('click',e=>{
   const sp=e.target.closest('[data-plsp]');if(sp){plMove(sp.dataset.plsp,'speicher');return}
   const to=e.target.closest('[data-plto]');if(to){plMove(to.dataset.plto,plSel);return}
   const mv=e.target.closest('[data-plmv]');if(mv){const x=plEntries().find(z=>z.id===mv.dataset.plmv);if(!x)return;plMove(x.id,plAdd(x.datum,+mv.dataset.n));return}
-  const del=e.target.closest('[data-pldel]');if(del){if(confirm('Eintrag löschen?'))plSend({op:'del',id:del.dataset.pldel});return}
+  const del=e.target.closest('[data-pldel]');if(del){const x=plEntries().find(z=>z.id===del.dataset.pldel);if(!x)return;plUndoSet([x]);plSend({op:'del',id:x.id});plToast('Gelöscht',true);return}
   const ok=e.target.closest('[data-plok]');if(ok){plTakeSug(ok.dataset.plok,ok.dataset.plokd||plSel);return}
   const no=e.target.closest('[data-plno]');if(no){const s=plSugs()[no.dataset.plno];if(s)plFb(s,{removed:true},'Verworfen, zählt im Lernen als nicht relevant');return}
   const op=e.target.closest('[data-plopen]');if(op){const k=op.dataset.plopen;plOpen.has(k)?plOpen.delete(k):plOpen.add(k);renderPlan();return}
@@ -1709,9 +1757,9 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&plDet){plDet='';ren
 document.addEventListener('submit',e=>{
   const df=e.target.closest('#pldetf');if(df){e.preventDefault();const x=plEntries().find(z=>z.id===df.dataset.id);if(!x)return;const f=new FormData(df),g=k=>String(f.get(k)||'').trim();
     const ch={titel:g('titel')||x.titel,format:g('format'),status:g('status'),autor:g('autor'),artikel:g('artikel').replace(/\D/g,''),notiz:g('notiz'),links:g('links'),kontakt:g('kontakt')};
-    if(g('datum')&&g('datum')!==x.datum)ch.datum=g('datum');plDet='';plSend(Object.assign({},x,{op:'set'},ch));toast('Gespeichert');return}
+    if(g('datum')&&g('datum')!==x.datum)ch.datum=g('datum');plDet='';plUndoSet([x]);plSend(Object.assign({},x,{op:'set'},ch));plToast('Gespeichert',true);return}
   const a=e.target.closest('#pladd');if(a){e.preventDefault();const f=new FormData(a),t=String(f.get('titel')||'').trim();if(!t)return;
-    plSave({titel:t,format:f.get('format')||'',artikel:String(f.get('artikel')||'').replace(/\D/g,''),autor:String(f.get('autor')||'')});toast('Eingetragen');setTimeout(()=>{const i=document.querySelector('#pladd input');i&&i.focus()},50);return}
+    const q=plParse(t)||{titel:t,datum:plSel};const id=plSave({titel:q.titel,datum:q.datum,format:f.get('format')||q.format||'',artikel:String(f.get('artikel')||'').replace(/\D/g,'')||q.artikel||'',autor:String(f.get('autor')||'')||q.autor||''});plUndoSet([],[id]);plToast(q.datum===plSel?'Eingetragen':'Eingetragen: '+(q.datum==='speicher'?'Themenfindung':plDayName(q.datum)),true);setTimeout(()=>{const i=document.querySelector('#pladd input');i&&i.focus()},50);return}
   const sa=e.target.closest('#plspadd');if(sa){e.preventDefault();const f=new FormData(sa),t=String(f.get('titel')||'').trim();if(!t)return;
     plSave({titel:t,format:f.get('format')||'',autor:String(f.get('autor')||''),datum:'speicher'});toast('Zur Themenfindung hinzugefügt');return}
   const rf=e.target.closest('[data-plren]');if(rf){e.preventDefault();const x=plEntries().find(z=>z.id===rf.dataset.plren),v=rf.querySelector('input').value.trim();plEdit='';
