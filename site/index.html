@@ -515,6 +515,54 @@ td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .plsug .sh{display:grid;grid-template-columns:auto minmax(0,1fr) 30px;gap:8px;align-items:baseline}
 .plsug .tt small{display:block;font-weight:400;color:var(--mute);font-size:12px}
 .plsug .sd{margin-top:6px}.plsug .sd .why{padding-left:16px}
+
+.plbar2{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:6px 0 10px}.plbar2 .plmode{margin-left:auto}
+.plnav{display:flex;align-items:center;gap:6px}.plnav b{font:700 20px "Barlow Condensed",sans-serif;min-width:150px;text-align:center}.plnav b small{font:12px Inter,sans-serif;color:var(--mute);margin-left:4px}
+.plnav button{min-height:28px;height:28px;width:28px;padding:0;font-size:15px}.plnav .plnow{width:auto;padding:0 10px;font-size:12px}
+.plbar2 .plziel{margin:0;font-size:12.5px;gap:4px 12px}
+.pdot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--fc);margin-right:6px;vertical-align:0}
+.pleg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:11.5px;color:var(--mute);margin:8px 0 4px}
+.plwk{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px}
+.wcol{border:1px solid var(--rule);border-radius:8px;padding:6px;min-height:200px;display:flex;flex-direction:column;gap:5px}
+.wcol.we{background:color-mix(in srgb,var(--panel) 70%,transparent)}.wcol.today{border-color:var(--or)}.wcol.past{opacity:.72}.wcol.dropok{outline:2px dashed var(--or);outline-offset:2px}
+.wdh{all:unset;cursor:pointer;display:flex;justify-content:space-between;align-items:baseline;padding:0 2px 4px;font-size:12px;color:var(--mute)}.wdh b{font:700 15px "Barlow Condensed",sans-serif;color:var(--ink)}.wcol.today .wdh b{color:var(--or)}.wdh:hover b{text-decoration:underline}
+.wdh span{display:flex;gap:4px;align-items:center}.wthin,.wev{font-style:normal;font-size:10.5px;font-weight:700;border-radius:8px;padding:0 5px;line-height:15px}.wthin{background:var(--or);color:#fff}.wev{border:1px solid var(--rule)}
+.wcard{background:color-mix(in srgb,var(--fc) 15%,var(--bg));border-left:3px solid var(--fc);border-radius:0 6px 6px 0;padding:6px 7px;font-size:12.5px;line-height:1.25;cursor:pointer}
+.wcard:hover{background:color-mix(in srgb,var(--fc) 24%,var(--bg))}.wcard.drag{opacity:.4}.wcard b{display:block;font-weight:600}
+.wcard span{display:flex;justify-content:space-between;color:var(--mute);font-size:11px;margin-top:3px}.wcard em{font-style:normal}
+em.ok,.pst2.ok{color:var(--good)}em.wait,.pst2.wait{color:#d9a400}em.work,.pst2.work{color:var(--or)}em.none,.pst2.none{color:var(--mute)}.pst2.late{color:var(--warn)}
+.wadd{margin-top:auto;min-height:24px;height:24px;border:1px dashed var(--rule);background:none;color:var(--mute);font-size:15px;padding:0;opacity:0;transition:opacity .15s}.wcol:hover .wadd,.wadd:focus{opacity:1}
+.ptab{border:1px solid var(--rule);border-radius:8px;min-height:44px}.ptab.dropok{outline:2px dashed var(--or);outline-offset:2px}.ptab .empty{padding:12px;margin:0}
+.prow{display:grid;grid-template-columns:12px 84px minmax(0,1fr) 28px 72px 104px 66px;gap:8px;align-items:center;padding:7px 8px;border-bottom:1px solid var(--rule)}
+.prow:last-child{border-bottom:0}.prow.drag{opacity:.4}.prow .grip{cursor:grab;color:var(--mute);font-size:12px;letter-spacing:-2px;user-select:none}
+.prow.sp{grid-template-columns:12px 84px minmax(0,1fr) 28px 104px 50px}
+.ppill{display:block;text-align:center;font-size:11px;font-weight:700;padding:3px 6px;border-radius:999px;color:var(--fc);background:color-mix(in srgb,var(--fc) 16%,transparent);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pfmw:hover .ppill{outline:1px solid var(--fc)}
+.ptc .ptt{font-size:15.5px}.ptc .plren input{font-size:14px}
+.vav{width:26px;height:26px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:10.5px;font-weight:700;background:var(--panel);border:1px solid var(--rule);color:var(--ink)}.vav.none{border-style:dashed;color:var(--mute);background:none}
+.paw .pfmenu,.psw .pfmenu{left:auto;right:0;max-height:300px;overflow:auto}.pfmenu button.sub{color:var(--mute);border-top:1px solid var(--rule);border-radius:0}
+.pid2{height:24px;min-height:24px;padding:0 4px;font:12px ui-monospace,Menlo,monospace;border:1px solid transparent;border-radius:4px;background:none;color:var(--mute);width:100%}.pid2:hover,.pid2:focus{border-color:var(--rule);color:var(--ink);outline:0}.pid2.none::placeholder{color:var(--bad)}
+.pst2{font-size:12px;white-space:nowrap;cursor:pointer}
+.pacts{display:flex;justify-content:flex-end;gap:2px;opacity:0;transition:opacity .15s}.prow:hover .pacts,.prow:focus-within .pacts{opacity:1}
+.pic{position:relative;min-height:22px;height:22px;width:22px;padding:0;border:0;background:none;color:var(--mute);font-size:13px;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;border-radius:4px}.pic:hover{background:var(--panel);color:var(--ink)}
+.pic.warn{color:var(--or)}.prow .pacts:has(.warn){opacity:1}
+.pic input{position:absolute;left:0;bottom:0;width:100%;height:1px;opacity:0;pointer-events:none;border:0;padding:0;min-height:0}
+.pladd2{display:grid;grid-template-columns:minmax(0,1fr) 110px 80px 150px 32px;gap:6px;margin-top:8px}.pladd2#plspadd{grid-template-columns:minmax(0,1fr) 110px 150px 32px}.pladd2 button{padding:0;font-size:17px}
+.pltabs{display:flex;gap:2px;border-bottom:1px solid var(--rule);margin-top:22px;overflow-x:auto;scrollbar-width:none}.pltabs button{white-space:nowrap;flex:none}
+.pltabs button{border:0;border-bottom:3px solid transparent;border-radius:0;background:none;min-height:34px;padding:0 12px;font:600 13.5px Inter,sans-serif;color:var(--mute)}
+.pltabs button b{font-weight:700;color:var(--ink);margin-left:3px}.pltabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--or)}.pltabs button.dropok{outline:2px dashed var(--or)}
+.plweek.plweek7{grid-template-columns:repeat(7,minmax(0,1fr));margin:0 0 12px}.plweek7 .plday{min-height:44px;justify-content:center}
+.wev{border:0!important;color:var(--or);padding:0!important}
+.psug{display:grid;grid-template-columns:84px minmax(0,1fr) 30px 76px;gap:8px;align-items:center;padding:7px 0;border-bottom:1px solid var(--rule)}
+.psug .tt{font-weight:600;font-size:14px;line-height:1.3}.psug .sc{font:700 17px "Barlow Condensed",sans-serif;color:var(--mute);text-align:right}
+.sacts{display:flex;gap:2px;justify-content:flex-end}.pic.ok{color:var(--good);font-size:16px}
+.psug .sd{grid-column:2/-1;font-size:12.5px}
+.plpanel{padding:10px 0 4px}.plpsub{font-size:12px;color:var(--mute);margin:0 0 6px}
+.plpanel .cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.plpanel h5{margin:0 0 4px;font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--mute)}.plpanel ul{margin:0;padding-left:18px;font-size:13px}
+@media(max-width:1000px){.plwk{grid-template-columns:repeat(7,minmax(150px,1fr));overflow-x:auto;padding-bottom:6px}
+ .prow{grid-template-columns:76px minmax(0,1fr) 28px 96px;row-gap:4px}.prow .grip,.prow .pid2,.prow.sp .grip{display:none}.prow .pacts{opacity:1;grid-column:1/-1;justify-content:flex-start}
+ .prow.sp{grid-template-columns:76px minmax(0,1fr) 28px 96px}.pladd2,.pladd2#plspadd{grid-template-columns:minmax(0,1fr) 32px}.pladd2 select,.pladd2 input[name=artikel]{display:none}
+ .plpanel .cols{grid-template-columns:1fr}.plnav b{min-width:0}.plbar2 .plmode{margin-left:0}}
 @media(max-width:1000px){body.ev-on #sec-plan{display:block}.ple{grid-template-columns:66px auto minmax(0,1fr) 54px}.ple .grip,.plspr .grip{display:none}.plspr{grid-template-columns:66px auto minmax(0,1fr) auto 26px}.ple .pmv{grid-column:2/4;grid-row:2}.pltm{padding:10px}.plmonth .evcell{min-height:52px}.plmn{font-size:10px}.plgrid{grid-template-columns:minmax(0,1fr)}.plweek{grid-template-columns:24px repeat(7,minmax(0,1fr)) 24px;gap:3px}.plday b{font-size:13px}.plday span{font-size:13px}.plday .plt{display:none}.pladd{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.plov .cols{grid-template-columns:minmax(0,1fr)}}
 @media(min-width:1001px){body[data-view=plan] main{grid-template-columns:minmax(0,1fr)}body[data-view=plan] #sec-news,body[data-view=plan] #sec-res,body[data-view=plan] #sec-ev{display:none}body[data-view=plan] #sec-plan{display:block}body[data-view=plan] #sec-plan>*{max-width:1250px}}
 </style>
@@ -1218,7 +1266,7 @@ document.addEventListener('click',e=>{
 });
 document.addEventListener('submit',e=>{const f=e.target.closest('[data-evcform]');if(!f)return;e.preventDefault();const v=f.querySelector('input').value.trim();if(v)evFb(f.dataset.evcform,undefined,v)});
 // ---------- Themenplan: Woche, Spiele je Tag, eigene Einträge (ntfy <topic>-plan) und KI-Vorschläge ----------
-let PL=null,TH=null,plSel='',plWeek=null,plMode='woche',plMonth=null,plLocal={},plOpen=new Set(),plMore=new Set(),plEdit='',plTg={};
+let PL=null,TH=null,plSel='',plWeek=null,plMode='woche',plTab='vor',plMonth=null,plLocal={},plOpen=new Set(),plMore=new Set(),plEdit='',plTg={};
 try{plTg=JSON.parse(localStorage.getItem('bbw-thgrade')||'{}')}catch(e){}
 const PLT=()=>D&&D.feedbackTopic?D.feedbackTopic+'-plan':null;
 const plToday=()=>evISO(new Date());
@@ -1272,7 +1320,8 @@ function plStatus(e){
 // Anlässe aus dem Ereignis-Radar (früher eigener Reiter): Punkte in Woche/Monat, Liste links über den Spielen
 const plEvs=d=>E?E.ereignisse.filter(x=>x.datum===d).sort((a,b)=>(b.jetzt?1:0)-(a.jetzt?1:0)||b.score-a.score):[];
 const plDots=d=>{const t=[...new Set(plEvs(d).map(evTyp))];return t.length?`<span class="evdots">${t.map(x=>`<i class="c-${esc(x)}"></i>`).join('')}</span>`:''};
-const PLFC={Analyse:'var(--navy)',Story:'#3a8fd6',Nachdreh:'var(--grey)',Slide:'var(--or)',Interview:'#7a4fb5',Porträt:'#b07ad6',Kommentar:'var(--warn)',SEO:'var(--good)',Sonstiges:'var(--mute)'};
+const PLFC={Analyse:'#5b8fd0',Story:'#2fa595',Nachdreh:'#8d8f96',Slide:'#e2571c',Interview:'#9a7bd6',Porträt:'#c08ad8',Kommentar:'#d9a400',SEO:'#4caf6a',Sonstiges:'#a8a29a'};
+const plFC=f=>PLFC[f]||PLFC.Sonstiges;
 const plFmtDots=d=>{const xs=plEntries().filter(e=>e.datum===d).sort((a,b)=>(PL.formate||[]).indexOf(a.format)-(PL.formate||[]).indexOf(b.format));
   return `<span class="evdots" title="${esc(xs.map(e=>e.format).join(', '))}">${xs.map(e=>`<i style="--c:${PLFC[e.format]||'var(--mute)'}"></i>`).join('')}</span>`};
 const plAnlCount=()=>{if(!E)return 0;const a=plToday(),b=plAdd(a,7);return E.ereignisse.filter(x=>x.datum&&x.datum>=a&&x.datum<b).length};
@@ -1365,8 +1414,8 @@ const plStHtml=e=>(e.format==='Interview'||e.status)?`<button class="pstat st-${
 function plZiel(e){const z=PL&&PL.ziel_regex;if(!z||(z.ohne||[]).includes(e.format))return null;const t=(e.titel||'').toLowerCase(),f=e.feat||[];
   try{if(f.includes('comp:EuroLeague')||new RegExp(z.el,'i').test(t))return'el';if(f.includes('comp:BBL')||new RegExp(z.bbl,'i').test(t))return'bbl'}catch(_){}return null}
 function plZielHtml(ents){const wk=ents.filter(e=>e.datum>=plWeek&&e.datum<plAdd(plWeek,7)),has=k=>wk.find(e=>plZiel(e)===k);
-  const it=(k,l)=>{const x=has(k);return `<span class="${x?'ok':'miss'}">${x?'✓':'✗'} ${l}${x?` <small>${esc(x.titel)}</small>`:''}</span>`};
-  return `<p class="plziel"><b>Wochenziel</b>${it('bbl','BBL-Exklusiv')}${it('el','EuroLeague-Story')}</p>`}
+  const it=(k,l)=>{const x=has(k);return `<span class="${x?'ok':'miss'}" title="${x?esc(x.titel):'Fehlt noch diese Woche'}">${x?'✓':'✗'} ${l}</span>`};
+  return `<span class="plziel">${it('bbl','BBL-Exklusiv')}${it('el','EuroLeague-Story')}</span>`}
 function plSpRow(e){
   return `<div class="plspr" draggable="true" data-pldrag="${esc(e.id)}"><span class="grip" aria-hidden="true">⋮⋮</span>`+plFmtHtml(e)
     +`<div class="tt">${plTitleHtml(e)}<div class="psub">${plAutHtml(e)}${plStSel(e)}${e.verschoben?`<span class="pst">${e.verschoben}× verschoben</span>`:''}</div></div>`
@@ -1384,43 +1433,74 @@ function plSugRow(s){
     +(open?`<div class="sd"><ul class="why">${(s.warum||[]).slice(1,4).map(w=>`<li>${esc(w)}</li>`).join('')}</ul>${s.blickwinkel?`<div class="ang">${esc(s.blickwinkel)}</div>`:''}`
       +(s.parts?`<div class="plbars">${[['daten','Daten'],['nachrichten','Nachrichten'],['luecke','Lücke bei uns'],['timing','Timing']].map(([k,l])=>`<div><span>${l}</span><i><b style="width:${Math.max(0,Math.min(100,s.parts[k]||0))}%"></b></i></div>`).join('')}</div>`:'')+plGrade(s,f)+`</div>`:'')+`</div>`;
 }
+// Vorschlag als schlanke Zeile: Textart, Titel (Begründung im Tooltip), Score, Übernehmen/Verwerfen/Details
+function plSugRowC(s){const open=plOpen.has(s.id),o=open?plSugRow(s):'',k=o.indexOf('<div class="sd">');
+  return `<div class="psug${open?' open':''}"><span class="ppill" style="--fc:${plFC(String(s.format).replace('-Update',''))}">${esc(s.format)}</span><span class="tt" title="${esc([s.typ].concat(s.warum||[]).join(' · '))}">${esc(s.titel)}</span><span class="sc">${s.score}</span>`
+    +`<span class="sacts"><button class="pic ok" data-plok="${esc(s.id)}" title="Übernehmen">+</button><button class="pic" data-plno="${esc(s.id)}" title="Verwerfen">×</button><button class="pic" data-plopen="${esc(s.id)}" title="Details und Note">${open?'▴':'▾'}</button></span>`
+    +(k>=0?o.slice(k,o.length-6):'')+`</div>`}
+// ---- Ansichten: Tag (Tabelle), Woche (Karten), Monat (Kalender) ----
+const plIni=a=>a?a.split(/\s+/).map(x=>x[0]).join('').slice(0,2).toUpperCase():'';
+const plStand=e=>e.online?['online','ok','✓']:e.status?[PLST[e.status],/fertig|gefuehrt/.test(e.status)?'ok':e.status==='angefragt'?'wait':'work','●']:['offen','none','○'];
+function plPill(e){return `<span class="pfmw" tabindex="0"><span class="ppill" style="--fc:${plFC(e.format)}">${esc(e.format)}</span><span class="pfmenu" role="menu">${(PL.formate||[]).map(f=>`<button role="menuitem" data-plfmt="${esc(e.id)}" data-f="${esc(f)}"${f===e.format?' aria-current="true"':''}><i class="pdot" style="--fc:${plFC(f)}"></i>${esc(f)}</button>`).join('')}</span></span>`}
+function plAutMenu(e){const a=[...(PL.autoren||[])].sort((x,y)=>x.localeCompare(y,'de'));
+  return `<span class="pfmw paw" tabindex="0"><span class="vav${e.autor?'':' none'}" title="${esc(e.autor||'Autor wählen')}">${e.autor?plIni(e.autor):'+'}</span><span class="pfmenu" role="menu">${a.map(x=>`<button role="menuitem" data-plautset="${esc(e.id)}" data-a="${esc(x)}"${x===e.autor?' aria-current="true"':''}>${esc(x)}</button>`).join('')}${e.autor?`<button role="menuitem" data-plautset="${esc(e.id)}" data-a="" class="sub">ohne Autor</button>`:''}</span></span>`}
+function plStMenu(e,today){if(e.online)return `<span class="pst2 ok">✓ online</span>`;const[s,c,sy]=plStand(e),ov=today&&e.datum<today;
+  return `<span class="pfmw psw" tabindex="0"><span class="pst2 ${ov&&!e.status?'late':c}">${sy} ${ov&&!e.status?'seit '+esc(plDayName(e.datum)):esc(s)}</span><span class="pfmenu" role="menu">${Object.entries(PLST).map(([k,v])=>`<button role="menuitem" data-plstset="${esc(e.id)}" data-s="${k}"${k===(e.status||'')?' aria-current="true"':''}>${k?esc(v):'offen'}</button>`).join('')}</span></span>`}
+function plRowC(e,today){const push=!e.online&&(e.verschoben>=2||e.datum<plAdd(today,-3));
+  return `<div class="prow" draggable="true" data-pldrag="${esc(e.id)}"><span class="grip" aria-hidden="true">⋮⋮</span>${plPill(e)}<span class="ptc">${plTitleHtml(e)}</span>${plAutMenu(e)}`
+    +`<input class="pid2${e.artikel?'':' none'}" data-plidin="${esc(e.id)}" value="${esc(e.artikel||'')}" placeholder="ID" inputmode="numeric" maxlength="9" aria-label="Artikel-ID">${plStMenu(e,today)}`
+    +`<span class="pacts"><label class="pic" title="Datum ändern">📅<input type="date" data-pldate="${esc(e.id)}" value="${esc(e.datum)}" tabindex="-1"></label><button class="pic${push?' warn':''}" data-plsp="${esc(e.id)}" title="${push?(e.verschoben>=2?e.verschoben+'× verschoben · ':'lange offen · '):''}In die Themenfindung">⤓</button><button class="pic" data-pldel="${esc(e.id)}" title="Löschen">×</button></span></div>`}
+function plRowSp(e){
+  return `<div class="prow sp" draggable="true" data-pldrag="${esc(e.id)}"><span class="grip" aria-hidden="true">⋮⋮</span>${plPill(e)}<span class="ptc">${plTitleHtml(e)}</span>${plAutMenu(e)}${plStMenu(e)}`
+    +`<span class="pacts"><button class="pic" data-plto="${esc(e.id)}" title="Auf ${esc(plDayName(plSel,true))} legen">→</button><button class="pic" data-pldel="${esc(e.id)}" title="Löschen">×</button></span></div>`}
+function plAddForm(sp){const d=plSel;
+  return `<form class="pladd2" id="${sp?'plspadd':'pladd'}"><input name="titel" type="text" maxlength="200" placeholder="${sp?'Neue Idee':'Neues Thema'}" required><select name="format" aria-label="Textart"><option value="">Textart</option>${(PL.formate||[]).map(f=>`<option${!sp&&plWE(d)&&f==='Slide'?' selected':''}>${esc(f)}</option>`).join('')}</select>${sp?'':'<input name="artikel" type="text" inputmode="numeric" maxlength="9" placeholder="ID" aria-label="Artikel-ID">'}${plAutHtml({id:'',autor:''}).replace(' data-plaut=""',' name="autor"')}<button aria-label="Hinzufügen">+</button></form>`}
+const plFmtLeg=()=>`<div class="pleg">${['Analyse','Story','Slide','Interview','Porträt','Nachdreh','Kommentar','SEO'].map(f=>`<span><i class="pdot" style="--fc:${plFC(f)}"></i>${f}</span>`).join('')}</div>`;
+function plKW(iso){const t=new Date(iso+'T12:00');t.setDate(t.getDate()+3-((t.getDay()+6)%7));const y=new Date(t.getFullYear(),0,4);return 1+Math.round(((t-y)/864e5-3+((y.getDay()+6)%7))/7)}
+const plShort=iso=>new Date(iso+'T12:00').toLocaleDateString('de-DE',{day:'numeric',month:'numeric'});
+function plWeekHtml(byDay,today){
+  let h=`<div class="plwk">`;
+  for(let i=0;i<7;i++){const d=plAdd(plWeek,i),l=(byDay[d]||[]).slice().sort((a,b)=>(a.c||a.t)-(b.c||b.t)),thin=plThin(d,l),ev=plEvs(d);
+    h+=`<div class="wcol${d===today?' today':''}${plWE(d)?' we':''}${d<today?' past':''}" data-pldrop="${d}"><button class="wdh" data-pld="${d}" title="Tagesansicht"><b>${esc(plDayName(d))}</b><span>${thin?`<i class="wthin" title="${plWE(d)?'Slide fehlt':'Wenig geplant'}">!</i>`:''}${ev.length?`<i class="wev" title="Anlass: ${esc(ev.map(x=>x.titel).join('\n'))}">★</i>`:''}${l.length}</span></button>`
+     +l.map(e=>{const[s,c,sy]=plStand(e);return `<div class="wcard" style="--fc:${plFC(e.format)}" draggable="true" data-pldrag="${esc(e.id)}" data-pld="${d}" title="${esc(e.format)}${e.autor?' · '+esc(e.autor):''} · ${esc(s)}"><b>${esc(e.titel)}</b><span><em>${e.autor?plIni(e.autor):''}</em><em class="${c}">${sy}</em></span></div>`}).join('')
+     +`<button class="wadd" data-pld="${d}" data-pladdfocus="1" aria-label="Thema für ${esc(plDayName(d))}">+</button></div>`}
+  return h+`</div>`}
+function plPanelHtml(byDay,taken){
+  const T=(PL.tage||{})[plSel]||{vorschlaege:[]},sugs=(T.vorschlaege||[]).filter(s=>!taken.has(s.id)&&!plMark(s).removed&&!plMark(s).done).slice(0,5),sp=(byDay.speicher||[]).sort((a,b)=>(b.c||b.t)-(a.c||a.t));
+  const tabs=[['vor','Vorschläge',sugs.length],['ideen','Themenfindung',sp.length],['ueb','Überblick',''],['slides','Slides',E&&E.bestand?(E.bestand.luecken||[]).length||'':'']];
+  let h=`<div class="pltabs" role="tablist">${tabs.map(([k,l,n])=>`<button role="tab" data-pltab="${k}" aria-selected="${plTab===k}"${k==='ideen'?' data-pldrop="speicher"':''}>${l}${n!==''?` <b>${n}</b>`:''}</button>`).join('')}</div>`;
+  if(!plTab)return h;
+  h+=`<div class="plpanel">`;
+  if(plTab==='vor')h+=`<p class="plpsub">für ${esc(plDayName(plSel,true))}</p>`+(sugs.length?sugs.map(plSugRowC).join(''):'<p class="hint">Keine offenen Vorschläge.</p>');
+  if(plTab==='ideen')h+=`<div data-pldrop="speicher">${sp.map(plRowSp).join('')}</div>`+plAddForm(true);
+  if(plTab==='ueb'&&TH&&TH.ueberblick){const u=TH.ueberblick,fm=u.formate||{},today=plToday(),ago=d=>d?Math.round((new Date(today+'T12:00')-new Date(d+'T12:00'))/864e5):null;
+    h+=`<div class="cols"><div><h5>Abdeckung</h5>${(u.abdeckung||[]).map(c=>`<div class="plcov" title="Grau: unsere Artikel · Orange: Radar-Themen"><span>${esc(c.liga)}</span><i><b style="width:${c.wir}%"></b><u style="left:${Math.min(99,c.lage)}%"></u></i><span class="hint">${c.wir}%</span></div>`).join('')}</div>
+<div><h5>Blinde Flecken</h5>${(TH.blinde_flecken||[]).length?(TH.blinde_flecken||[]).map(b=>`<div class="plcov" style="grid-template-columns:minmax(0,1fr) auto"><span>${esc(b.name)} <span class="hint">${esc(b.team)}</span></span><span class="hint">${b.artikel}</span></div>`).join(''):'<p class="hint">Keine</p>'}</div>
+<div><h5>Formate</h5>${Object.entries(fm).map(([k,v])=>`<div class="plcov" style="grid-template-columns:minmax(0,1fr) auto"><span><i class="pdot" style="--fc:${plFC(k)}"></i>${esc(k)}</span><span class="hint">${v.n} · ${v.zuletzt?(ago(v.zuletzt)===0?'heute':'vor '+ago(v.zuletzt)+' T.'):'–'}</span></div>`).join('')}</div></div>`}
+  if(plTab==='slides'&&E&&E.bestand){const b=E.bestand,byCat={};(b.luecken||[]).forEach(l=>(byCat[l.kategorie]=byCat[l.kategorie]||[]).push(l.titel));
+    h+=`<p class="plpsub">${b.slides||0} Slides · ${(b.luecken||[]).length} geplant ohne ID · ${b.legenden||0} Legenden</p><div class="cols">${Object.entries(byCat).map(([k,v])=>`<div><h5>${esc(k)}</h5><ul>${v.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>`).join('')}</div>`}
+  return h+`</div>`}
 function renderPlan(){
   if(!PL)return;
   const today=plToday(),ents=plEntries(),byDay={};for(const e of ents)(byDay[e.datum]=byDay[e.datum]||[]).push(e);
   const taken=new Set(ents.filter(e=>e.ki).map(e=>e.ki));
-  let h=`<div class="plbar"><span class="hint">Themen per Ziehen auf einen Tag verschieben · ${plAnlCount()} Anlässe in den nächsten 7 Tagen</span><span class="plmode" role="group" aria-label="Ansicht"><button data-plmode="woche" aria-pressed="${plMode==='woche'}">Woche</button><button data-plmode="monat" aria-pressed="${plMode==='monat'}">Monat</button></span></div>`;
+  const step=plMode==='tag'?1:7,lbl=plMode==='tag'?plDayName(plSel,true):plMode==='woche'?`KW ${plKW(plWeek)} <small>${plShort(plWeek)}–${plShort(plAdd(plWeek,6))}</small>`:'';
+  let h=`<div class="plbar2">${plMode==='monat'?'<span></span>':`<span class="plnav"><button data-plstep="-${step}" aria-label="Zurück">‹</button><b>${lbl}</b><button data-plstep="${step}" aria-label="Weiter">›</button>${plMode==='tag'&&plSel!==today||plMode==='woche'&&plWeek!==plMon(today)?`<button class="plnow" data-plnow="1">Heute</button>`:''}</span>`}`
+    +`${plMode==='monat'?'':plZielHtml(ents)}<span class="plmode" role="group" aria-label="Ansicht">${[['tag','Tag'],['woche','Woche'],['monat','Monat']].map(([k,l])=>`<button data-plmode="${k}" aria-pressed="${plMode===k}">${l}</button>`).join('')}</span></div>`;
   $('n-plan').textContent=`${ents.filter(e=>e.datum>=plWeek&&e.datum<plAdd(plWeek,7)).length} Themen diese Woche`;
   if(plMode==='monat'){$('plbody').innerHTML=h+plMonthHtml(byDay)+plLegend();return}
-  h+=`<div class="plweek"><button data-plw="-7" aria-label="Vorige Woche">‹</button>`;
-  for(let i=0;i<7;i++){const d=plAdd(plWeek,i),list=byDay[d]||[],n=list.length,thin=plThin(d,list);
-    h+=`<button class="plday${d===today?' today':''}${thin?' thin':''}${plWE(d)?' we':''}" data-pld="${d}" data-pldrop="${d}" aria-pressed="${d===plSel}"><b>${esc(plDayName(d))}</b><span>${n}<i class="plt">${n===1?' Thema':' Themen'}${thin?(plWE(d)?' · Slide fehlt':' · dünn'):''}</i></span>${plFmtDots(d)}</button>`}
-  h+=`<button data-plw="7" aria-label="Nächste Woche">›</button></div>`;
-  h+=plZielHtml(ents);
-  // links: Themen
+  if(plMode==='woche'){$('plbody').innerHTML=h+plWeekHtml(byDay,today)+plFmtLeg()+plPanelHtml(byDay,taken);return}
+  // Tag: Wochenleiste zum Springen und Ablegen, links Tabelle, rechts Anlässe und Spiele
+  h+=`<div class="plweek plweek7">`;
+  for(let i=0;i<7;i++){const d=plAdd(plWeek,i),list=byDay[d]||[],thin=plThin(d,list);
+    h+=`<button class="plday${d===today?' today':''}${thin?' thin':''}${plWE(d)?' we':''}" data-pld="${d}" data-pldrop="${d}" aria-pressed="${d===plSel}"><b>${esc(plDayName(d))}</b>${plFmtDots(d)}</button>`}
+  h+=`</div>`;
   const T=(PL.tage||{})[plSel]||{spiele:[],vorschlaege:[]},next=plAdd(plSel,1);
-  const mine=(byDay[plSel]||[]).sort((a,b)=>(a.c||a.t)-(b.c||b.t));  // c = angelegt; Umbenennen/Autor ändern verschiebt nicht
-  let th=`<div class="plhd"><h3>Themen · ${esc(plDayName(plSel,true))}</h3><span class="hint">${mine.length} ${mine.length===1?'Thema':'Themen'}</span></div>`
-    +(plWE(plSel)?`<p class="plwe">Wochenende: in der Regel eine Slide pro Tag${mine.some(e=>e.format==='Slide')?' ✓':''}</p>`:'')
-    +`<div class="plents" data-pldrop="${plSel}">${mine.length?mine.map(e=>plEntryRow(e,today)).join(''):'<p class="empty">Noch nichts eingetragen.</p>'}</div>`
-    +`<form class="pladd" id="pladd"><input name="titel" type="text" maxlength="200" placeholder="Neues Thema für ${esc(plDayName(plSel))}" aria-label="Thema" required><select name="format" aria-label="Textart"><option value=""${plWE(plSel)?'':' selected'}>Textart</option>${(PL.formate||[]).map(f=>`<option${plWE(plSel)&&f==='Slide'?' selected':''}>${esc(f)}</option>`).join('')}</select><input name="artikel" type="text" inputmode="numeric" maxlength="9" placeholder="ID" aria-label="Artikel-ID">${plAutHtml({id:'',autor:''}).replace(' data-plaut=""',' name="autor"')}<button>Eintragen</button></form>`;
-  const sugs=(T.vorschlaege||[]).filter(s=>!taken.has(s.id)&&!plMark(s).removed&&!plMark(s).done);
-  const vis=sugs.slice(0,5);  // höchstens 5 Vorschläge je Tag; verworfene rücken nach
-  th+=`<details class="plsugs" data-plgc="__sug"${plMore.has('g:__sug')?' open':''}><summary><span>Vorschläge</span> <b>${vis.length}</b>${sugs[0]?`<small>Top: ${esc(sugs[0].titel)}</small>`:''}</summary>`
-    +(sugs.length?'':'<p class="hint">Keine offenen Vorschläge.</p>')+vis.map(plSugRow).join('')
-+`</details>`;
-  th+=plSpHtml(byDay.speicher||[]);
-  // rechts: Termine
+  const mine=(byDay[plSel]||[]).sort((a,b)=>(a.c||a.t)-(b.c||b.t));
+  let th=`<div class="ptab" data-pldrop="${plSel}">${mine.length?mine.map(e=>plRowC(e,today)).join(''):'<p class="empty">Noch nichts geplant.</p>'}</div>`+plAddForm(false);
   const gs=(T.spiele||[]).slice().sort((a,b)=>(a.zeit||'99').localeCompare(b.zeit||'99'));
   let tm=plAnlHtml(ents)+`<div class="plhd"><h3>Spiele</h3><span class="hint">${gs.length}</span></div>`+plGamesHtml(gs,ents,next);
-  h+=`<div class="plgrid"><div class="plcol">${th}</div><div class="plcol pltm">${tm}</div></div>`+plLegend();
-  // Überblick aus themen.json
-  if(TH&&TH.ueberblick){const u=TH.ueberblick,fm=u.formate||{},ago=d=>d?Math.round((new Date(today+'T12:00')-new Date(d+'T12:00'))/864e5):null;
-    h+=`<details class="plov"><summary>Überblick: Abdeckung, blinde Flecken, Formate (letzte 3 Wochen)</summary><div class="cols">
-<div><h5>Unsere Abdeckung</h5>${(u.abdeckung||[]).map(c=>`<div class="plcov"><span>${esc(c.liga)}</span><i><b style="width:${c.wir}%"></b><u style="left:${Math.min(99,c.lage)}%"></u></i><span class="hint">${c.wir}%</span></div>`).join('')}<p class="hint">Grau: Anteil unserer Artikel. Orange: Anteil an den Radar-Themen.</p></div>
-<div><h5>Blinde Flecken</h5>${(TH.blinde_flecken||[]).length?(TH.blinde_flecken||[]).map(b=>`<div class="plcov" style="grid-template-columns:minmax(0,1fr) auto"><span>${esc(b.name)} <span class="hint">${esc(b.team)}</span></span><span class="hint">${b.artikel} Artikel</span></div>`).join(''):'<p class="hint">Keine: Alle Deutschen in Form hatten zuletzt Artikel.</p>'}</div>
-<div><h5>Formate</h5>${Object.entries(fm).map(([k,v])=>`<div class="plcov" style="grid-template-columns:minmax(0,1fr) auto"><span>${esc(k)}</span><span class="hint">${v.n} · ${v.zuletzt?(ago(v.zuletzt)===0?'zuletzt heute':'zuletzt vor '+ago(v.zuletzt)+' Tagen'):'keine'}</span></div>`).join('')}</div></div></details>`}
-  if(E&&E.bestand){const b=E.bestand,byCat={};(b.luecken||[]).forEach(l=>(byCat[l.kategorie]=byCat[l.kategorie]||[]).push(l.titel));
-    h+=`<details class="plov"><summary>Slide-Bestand: ${b.slides||0} Slides · ${(b.luecken||[]).length} geplant ohne ID · ${b.legenden||0} Legenden</summary>${Object.entries(byCat).map(([k,v])=>`<p><b>${esc(k)}</b></p><ul>${v.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`).join('')}</details>`}
+  h+=`<div class="plgrid"><div class="plcol">${th}</div><div class="plcol pltm">${tm}</div></div>`+plPanelHtml(byDay,taken);
   $('plbody').innerHTML=h;
 }
 function plMove(id,to){const x=plEntries().find(z=>z.id===id);if(!x||!to||x.datum===to)return;
@@ -1440,8 +1520,13 @@ document.addEventListener('change',e=>{const d=e.target.closest&&e.target.closes
 document.addEventListener('toggle',e=>{const g=e.target.closest&&e.target.closest('[data-plgc]');if(g){const k='g:'+g.dataset.plgc;g.open?plMore.add(k):plMore.delete(k)}},true);
 document.addEventListener('click',e=>{
   if(!EV||!e.target.closest('#sec-plan'))return;
+  const ps=e.target.closest('[data-plstep]');if(ps){const n=+ps.dataset.plstep;plSel=plAdd(plSel,n);plWeek=plMon(plSel);plEdit='';renderPlan();return}
+  const pn=e.target.closest('[data-plnow]');if(pn){plSel=plToday();plWeek=plMon(plSel);renderPlan();return}
+  const tb=e.target.closest('[data-pltab]');if(tb){plTab=plTab===tb.dataset.pltab?'':tb.dataset.pltab;renderPlan();return}
+  const as=e.target.closest('[data-plautset]');if(as){const x=plEntries().find(z=>z.id===as.dataset.plautset);if(x){plSend(Object.assign({},x,{op:'set',autor:as.dataset.a}));toast(as.dataset.a?'Autor: '+as.dataset.a:'Autor entfernt')}document.activeElement&&document.activeElement.blur();return}
+  const sx=e.target.closest('[data-plstset]');if(sx){const x=plEntries().find(z=>z.id===sx.dataset.plstset);if(x){plSend(Object.assign({},x,{op:'set',status:sx.dataset.s}));toast(sx.dataset.s?'Stand: '+PLST[sx.dataset.s]:'Stand: offen')}document.activeElement&&document.activeElement.blur();return}
   const w=e.target.closest('[data-plw]');if(w){plWeek=plAdd(plWeek,+w.dataset.plw);plSel=plAdd(plSel,+w.dataset.plw);plEdit='';renderPlan();return}
-  const d=e.target.closest('[data-pld]');if(d){plSel=d.dataset.pld;plWeek=plMon(plSel);plEdit='';plMode='woche';renderPlan();if(d.classList.contains('plnext')||d.dataset.plgo)$('sec-plan').scrollIntoView({block:'start',behavior:'smooth'});return}
+  const d=e.target.closest('[data-pld]');if(d){if(e.target.closest('.pfmw,input,select,form'))return;plSel=d.dataset.pld;plWeek=plMon(plSel);plEdit='';plMode='tag';renderPlan();if(d.dataset.pladdfocus)setTimeout(()=>{const i=document.querySelector('#pladd input');i&&i.focus()},30);if(d.classList.contains('plnext')||d.dataset.plgo)$('sec-plan').scrollIntoView({block:'start',behavior:'smooth'});return}
   const pm=e.target.closest('[data-plmode]');if(pm){plMode=pm.dataset.plmode;if(plMode==='monat'){const x=new Date(plSel+'T12:00');plMonth=new Date(x.getFullYear(),x.getMonth(),1)}renderPlan();return}
   const mn=e.target.closest('[data-plmon]');if(mn){plMonth=new Date(plMonth.getFullYear(),plMonth.getMonth()+(+mn.dataset.plmon),1);renderPlan();return}
   const an=e.target.closest('[data-planl]');if(an){const x=E&&E.ereignisse.find(z=>z.id===an.dataset.planl);if(!x)return;
@@ -1454,7 +1539,7 @@ document.addEventListener('click',e=>{
   const rn=e.target.closest('[data-plrn]');if(rn){plEdit='t:'+rn.dataset.plrn;renderPlan();const i=document.querySelector('[data-plren] input');if(i){i.focus();i.select()}return}
   const fm=e.target.closest('[data-plfmt]');if(fm){const x=plEntries().find(z=>z.id===fm.dataset.plfmt);if(x&&x.format!==fm.dataset.f){plSend(Object.assign({},x,{op:'set',format:fm.dataset.f}));toast('Format: '+fm.dataset.f)}document.activeElement&&document.activeElement.blur();return}
   const st=e.target.closest('[data-plst]');if(st){const x=plEntries().find(z=>z.id===st.dataset.plst);if(!x)return;const n=PLSTN[x.status||'']??'';plSend(Object.assign({},x,{op:'set',status:n}));toast(n?'Interview: '+PLST[n]:'Status entfernt');return}
-  const pk=e.target.closest('.pdt');if(pk){const i=pk.querySelector('input');try{e.preventDefault();i.showPicker()}catch(_){i.focus();i.click()}return}
+  const pk=e.target.closest('.pdt,.pacts label.pic');if(pk){const i=pk.querySelector('input');try{e.preventDefault();i.showPicker()}catch(_){i.focus();i.click()}return}
   const mt=e.target.closest('[data-plmvto]');if(mt){document.activeElement&&document.activeElement.blur();plMove(mt.dataset.plmvto,mt.dataset.d);return}
   const sp=e.target.closest('[data-plsp]');if(sp){plMove(sp.dataset.plsp,'speicher');return}
   const to=e.target.closest('[data-plto]');if(to){plMove(to.dataset.plto,plSel);return}
