@@ -1606,5 +1606,68 @@
 "C": 0
 },
 "score": 35
+},
+{
+"id": "665b9074f4",
+"t": "2026-12-07T12:14:03.527457+00:00",
+"title": "Two big names emerge as Raptors' trade targets alongside Anthony Davis",
+"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:BasketNews.com",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 8,
+"C": 0
+},
+"score": 54
+},
+{
+"id": "7640faa56b",
+"t": "2026-12-07T12:14:03.527457+00:00",
+"title": "Kevin Love emerges as a potential target for the Philadelphia 76ers",
+"bbw": "NBA - Kevin Love bei den Philadelphia 76ers im Gespräch: Wackelt Ariel Hukportis Kaderplatz?",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Eurohoops",
+"star:LeBron"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 8,
+"C": 15
+},
+"score": 53
+},
+{
+"id": "b84f26ea17",
+"t": "2026-12-07T12:14:03.527457+00:00",
+"title": "Franz Wagner with the big dunk, 12/06/2026",
+"bbw": "Die NBA entdeckt \"Fourth Quarter Franz\": Wagner erklärt sein Erfolgsgeheimnis",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yahoo Sports",
+"ger:Franz Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 6,
+"C": 0
+},
+"score": 26
 }
 ]

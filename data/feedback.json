@@ -1,5 +1,5 @@
 {
-"since": 1796641940,
+"since": 1796645486,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -3514,6 +3514,37 @@
 "removed": null,
 "reasons": null,
 "ki": 2
+},
+{
+"mid": "mMqw9Fj8cLMM",
+"t": 1796645486,
+"id": "c5365f6256",
+"kind": "news",
+"grade": 4,
+"label": null,
+"comment": "",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:Eurohoops",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0.0,
+"K": 11.0,
+"T": 4.0,
+"S": 10.0,
+"Q": 8.0,
+"C": 0.0,
+"R": -12.0
+},
+"title": "Horton-Tucker on Bogdan Bogdanovic: “I was matched up against him in my first NBA start – he scored 25 points”",
+"score": 45,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": 5
 }
 ]
 }
