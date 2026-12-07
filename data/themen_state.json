@@ -3527,6 +3527,27 @@
 "datum": "2026-12-07",
 "typ": "Article",
 "text": "Dirk Nowitzki hat rückblickend einen entscheidenden Vorteil der Dallas Mavericks in den NBA Finals 2011 hervorgehoben. Der Deutsche glaubt, dass sein Team davon profitierte, bereits im ersten gemeinsamen Jahr auf das Star-Trio der Miami Heat um LeBron James, Dwyane Wade und Chris Bosh zu treffen."
+},
+{
+"url": "https://www.basketball-world.news/artikel/da-hatte-ich-angst-beate-wagner-ueber-moritz-start-bei-lebrons-lakers-1278989",
+"title": "\"Da hatte ich Angst\": Beate Wagner über Moritz' Start bei LeBrons Lakers",
+"datum": "2026-12-07",
+"typ": "Article",
+"text": "Moritz Wagner begann seine NBA-Karriere 2018 bei einem der prominentesten Klubs der Welt. Für seine Mutter Beate war der Wechsel zu den Los Angeles Lakers allerdings nicht nur mit Stolz verbunden, wie sie im Podcast Behind the Athletes mit Marc Hartmann verriet."
+},
+{
+"url": "https://www.basketball-world.news/artikel/historische-20-millionen-dollar-spende-jordan-hilft-ehemaligen-nba-profis-1279004",
+"title": "Historische 20-Millionen-Dollar-Spende: Jordan hilft ehemaligen NBA-Profis",
+"datum": "2026-12-07",
+"typ": "Article",
+"text": "Michael Jordan unterstützt frühere NBA- und ABA-Spieler mit einer außergewöhnlichen Spende. Die Basketball-Legende stellt dem NBA Players Legacy Fund 20 Millionen Dollar zur Verfügung und ermöglicht damit den Ausbau zahlreicher Hilfsangebote."
+},
+{
+"url": "https://www.basketball-world.news/artikel/divincenzo-vor-comeback-timberwolves-schicken-guard-in-die-g-league-1279009",
+"title": "DiVincenzo vor Comeback? Timberwolves schicken Guard in die G League",
+"datum": "2026-12-07",
+"typ": "Article",
+"text": ""
 }
 ],
 "spiele": {
@@ -4106,7 +4127,7 @@
 "2026-12-07": 1
 },
 "NBA Europe": {
-"2026-12-07": 4
+"2026-12-07": 12
 },
 "Tristan da Silva": {
 "2026-12-07": 2
@@ -4130,6 +4151,9 @@
 "2026-12-07": 1
 },
 "Flagg": {
+"2026-12-07": 1
+},
+"Final Four": {
 "2026-12-07": 1
 }
 },

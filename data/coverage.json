@@ -1983,5 +1983,85 @@
 "C": 0
 },
 "score": 32
+},
+{
+"id": "2c4b95053a",
+"t": "2026-12-07T19:00:21.386685+00:00",
+"title": "NBA, EuroLeague negotiations are reportedly on a 'knife's edge': Here's what it means for NBA Europe",
+"bbw": "NBA-Europe-Verhandlungen vor dem Ende - kommt jetzt der Alleingang?",
+"feat": [
+"comp:EuroLeague",
+"type:Gerücht",
+"src:CBS Sports"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 12,
+"S": 0,
+"Q": 7,
+"C": 15
+},
+"score": 89
+},
+{
+"id": "b9d566c141",
+"t": "2026-12-07T19:00:21.386685+00:00",
+"title": "Michael Jordan donates staggering eight-digit sum to support retired NBA players",
+"bbw": "Historische 20-Millionen-Dollar-Spende: Jordan hilft ehemaligen NBA-Profis",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 15
+},
+"score": 57
+},
+{
+"id": "af095b96a8",
+"t": "2026-12-07T19:00:21.386685+00:00",
+"title": "Fan hospitalized after falling to lower section of Rocket Arena during Cavaliers game",
+"bbw": "Bange Minuten in Cleveland: Zuschauer stürzt von einer Tribüne",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:New York Post"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 6,
+"C": 10
+},
+"score": 57
+},
+{
+"id": "47d156426e",
+"t": "2026-12-07T19:00:21.386685+00:00",
+"title": "Timberwolves assign Donte DiVincenzo to G League",
+"bbw": "DiVincenzo vor Comeback? Timberwolves schicken Guard in die G League",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:HoopsHype"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 0
+},
+"score": 27
 }
 ]
