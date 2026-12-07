@@ -435,5 +435,46 @@
 "Q": 8,
 "C": 15
 }
+},
+{
+"id": "7b6fee95f8",
+"t": "2026-12-07T02:52:15.345226+00:00",
+"title": "Magic Beat Cavaliers 118-105 Behind Wagner's 37",
+"bbw": "\"Hebt das Spiel auf neues Niveau\": Tristan da Silva adelt Franz Wagner | NBA, Orlando Magic",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:Wisevoter",
+"ger:Wagner"
+],
+"parts": {
+"G": 36,
+"K": 15,
+"T": 8,
+"S": 0,
+"Q": 4,
+"C": 15
+}
+},
+{
+"id": "dff3ab3dd6",
+"t": "2026-12-07T02:52:15.345226+00:00",
+"title": "Magic’s Franz Wagner reflects on ‘Fourth Quarter Franz’ hype after taking down Cavs",
+"bbw": "\"Hebt das Spiel auf neues Niveau\": Tristan da Silva adelt Franz Wagner | NBA, Orlando Magic",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ClutchPoints",
+"ger:Franz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+}
 }
 ]
