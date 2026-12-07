@@ -870,5 +870,89 @@
 "C": 0
 },
 "score": 26
+},
+{
+"id": "ac7647dd82",
+"t": "2026-12-07T08:44:27.044341+00:00",
+"title": "76ers denken über Verpflichtung von NBA-Champion und LeBron-Kumpel nach",
+"bbw": "NBA - Kevin Love bei den Philadelphia 76ers im Gespräch: Wackelt Ariel Hukportis Kaderplatz?",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:SPOX",
+"star:LeBron"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 15
+},
+"score": 61
+},
+{
+"id": "b3e2532fc3",
+"t": "2026-12-07T08:44:27.044341+00:00",
+"title": "Nikola Jokic says Nuggets need to stop talking and start doing",
+"bbw": "NBA - Denver Nuggets in der Krise: Wächst bei Nikola Jokic der Frust?",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:TalkBasket",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 10,
+"Q": 5,
+"C": 0
+},
+"score": 32
+},
+{
+"id": "8871e05b03",
+"t": "2026-12-07T08:44:27.044341+00:00",
+"title": "Sixers continue to consider signing Kevin Love",
+"bbw": "NBA - Kevin Love bei den Philadelphia 76ers im Gespräch: Wackelt Ariel Hukportis Kaderplatz?",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:TalkBasket"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 20,
+"S": 0,
+"Q": 5,
+"C": 0
+},
+"score": 29
+},
+{
+"id": "0fb8962cac",
+"t": "2026-12-07T08:44:27.044341+00:00",
+"title": "New 76ers Rumors on 'Veteran Big Man' Search to Add Depth Behind Joel Embiid",
+"bbw": "NBA - Die Center-Suche der Sixers: Warum es so kompliziert ist - und mögliche Kandidaten",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Bleacher Report",
+"star:Joel Embiid"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 7,
+"Q": 7,
+"C": 6
+},
+"score": 18
 }
 ]
