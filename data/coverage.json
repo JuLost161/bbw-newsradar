@@ -2267,5 +2267,25 @@
 "C": 0
 },
 "score": 39
+},
+{
+"id": "cc4340862f",
+"t": "2026-12-07T22:28:15.980337+00:00",
+"title": "Michael Jordan's $20 million assist aims to help former NBA players navigate life after hoops",
+"bbw": "Historische 20-Millionen-Dollar-Spende: Michael Jordan hilft ehemaligen NBA-Profis",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Athletic"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 10,
+"C": 15
+},
+"score": 32
 }
 ]
