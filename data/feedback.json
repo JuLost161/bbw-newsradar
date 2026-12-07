@@ -1,5 +1,5 @@
 {
-"since": 1796660878,
+"since": 1796664877,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -3749,6 +3749,30 @@
 "removed": null,
 "reasons": null,
 "ki": 3
+},
+{
+"mid": "BIvfIGD1lRgs",
+"t": 1796664877,
+"id": "lg-larry_bird-2026",
+"kind": "event",
+"grade": 5,
+"label": null,
+"comment": "",
+"feat": [
+"typ:Legende",
+"liga:NBA",
+"rund",
+"slide:neu",
+"art:neu",
+"idee:neu"
+],
+"parts": {},
+"title": "Larry Bird wird 70 | Bird wird 70: Die größten Momente der Celtics-Legende",
+"score": 70,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
 }
 ]
 }
