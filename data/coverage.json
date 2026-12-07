@@ -2287,5 +2287,25 @@
 "C": 15
 },
 "score": 32
+},
+{
+"id": "4a5b6132dc",
+"t": "2026-12-07T23:00:01.638579+00:00",
+"title": "Knicks owner Dolan visits Trump without team, gives him ring",
+"bbw": "NBA: Knicks-Besitzer James Dolan überreicht Donald Trump Meisterring - Team bleibt fern",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ESPN"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 9,
+"C": 10
+},
+"score": 33
 }
 ]
