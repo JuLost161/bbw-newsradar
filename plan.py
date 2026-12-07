@@ -64,7 +64,7 @@ def month_end(d, plus=0):
 
 def schedule(cfg):
     cache = load(SCHED, {})
-    if cache.get("t", 0) > time.time() - 3 * 3600 and cache.get("tag") == TODAY.isoformat() and os.path.exists(LOGOS):
+    if cache.get("t", 0) > time.time() - 3 * 3600 and cache.get("tag") == TODAY.isoformat() and os.path.exists(LOGOS) and cache.get("v") == 2:
         return cache["spiele"]
     import importlib, upcoming, results, ncaa_scan
     horizon = (month_end(TODAY, 1) - TODAY).days + 1  # bis Ende des nächsten Monats vorladen
@@ -91,7 +91,7 @@ def schedule(cfg):
     for u in pv:
         d = berlin_day(u["start"])
         out[d.date().isoformat()].append({"key": u["key"], "comp": u["comp"], "zeit": d.strftime("%H:%M"), "home": u["home"], "away": u["away"],
-                                          "deutsche": u["germans"]["home"] + u["germans"]["away"], "score": u["score"], "link": u.get("link", ""), "note": u.get("note", "")})
+                                          "deutsche": u["germans"]["home"] + u["germans"]["away"], "de_seite": [x for x in ("home", "away") if u["germans"][x]], "score": u["score"], "link": u.get("link", ""), "note": u.get("note", "")})
         seen.append((d.date().isoformat(), results.tokens(u["home"]), results.tokens(u["away"])))
     try:  # BBL, Pokal, DBBL der ganzen Woche aus dem BBW-Spielkalender
         cal = results.bbw_calendar([TODAY + timedelta(days=k) for k in range(0, horizon)])
@@ -113,7 +113,7 @@ def schedule(cfg):
         out[d].sort(key=lambda g: (g["zeit"] or "99", -g["score"]))
     save_logos(results, rc)
     os.makedirs(os.path.dirname(SCHED), exist_ok=True)
-    json.dump({"t": time.time(), "tag": TODAY.isoformat(), "spiele": out}, open(SCHED, "w", encoding="utf-8"), ensure_ascii=False)
+    json.dump({"t": time.time(), "v": 2, "tag": TODAY.isoformat(), "spiele": out}, open(SCHED, "w", encoding="utf-8"), ensure_ascii=False)
     return out
 
 
@@ -596,7 +596,7 @@ def ziel(e, feat=()):
     return None
 
 
-def routine(cfg, vor):
+def routine(cfg, vor, themen=None, games=None):
     """Artikel, die wir immer machen, wandern als feste Vorschläge in die Tagesliste (Feld „fest“ je Tag):
     SEO zu Spielen von Bayern/DBB (und deutschen EuroLeague-Klubs), Nachdreh nach Bayern in der EuroLeague und nach DBB-Spielen,
     BBL-Thema am Montag und Freitag, die tägliche Slide und Mo–Fr ein NBA-Thema. Gibt es kein passendes Thema, steht ein Platzhalter da.
@@ -604,6 +604,44 @@ def routine(cfg, vor):
     rt = cfg.get("routine", {})
     tre = rt.get("teams", r"bayern|m(ü|ue|u)nchen|munich")
     comp = lambda s: next((f[5:] for f in s.get("feat", []) if f.startswith("comp:")), "")
+    # Ideen-Pool für den Klick auf einen Routine-Vorschlag: alle Vorschläge der nächsten zwei Wochen plus Radar-Themen
+    pool, seen = [], set()
+    bis = (TODAY + timedelta(days=14)).isoformat()
+    for d in sorted(vor):
+        for s in vor[d] if d <= bis else []:
+            pool.append(dict(s, _d=d))
+    for t in (themen or {}).get("themen", []):
+        pool.append({"id": t["id"], "typ": "KI-Thema", "format": t["format"], "titel": t.get("headline") or t["titel"], "warum": t.get("warum", [])[:2],
+                     "score": t.get("score", 0), "feat": t.get("feat", [])})
+    pool = [x for x in sorted(pool, key=lambda x: -x.get("score", 0)) if not (x["titel"] in seen or seen.add(x["titel"]))]
+    TEXT = ("Feature", "Analyse", "Story", "Porträt", "Interview", "Kommentar")
+    passt = {"nba": lambda s: comp(s) == "NBA" and s["format"] in TEXT,
+             "bbl": lambda s: (comp(s) == "BBL" or not comp(s) and re.search(DE_KLUBS, s["titel"], re.I)) and s["format"] in TEXT,
+             "bbl2": lambda s: (comp(s) in ("BBL", "BBL-Pokal") or re.search(DE_KLUBS, s["titel"], re.I)) and s["format"] in TEXT,
+             "slide": lambda s: s["format"] in ("Slide", "Slide-Update")}
+    def ideen(rolle, ohne, d):
+        out, wer = [], set()
+        for x in pool:
+            if x["id"] == ohne or not passt[rolle](x) or x.get("typ") == "Vorlauf" and x.get("_d") != d:  # Vorlauf-Storys nur am Spieltag
+                continue
+            p = next((f for f in x.get("feat", []) if f.startswith("ger:")), "")
+            if p and p in wer:
+                continue
+            wer.add(p)
+            out.append({"id": x["id"], "titel": x["titel"], "format": fmt_norm(x["format"]) or "Feature", "warum": (x.get("warum") or [""])[:1],
+                        "score": x.get("score", 0), "feat": x.get("feat", [])[:12]})
+            if len(out) == 4:
+                break
+        if rolle == "bbl" and not out:
+            out = ideen("bbl2", ohne, d)
+        if rolle == "bbl" and len(out) < 4:  # Spitzenspiele der nächsten Tage als Vorschau-Idee
+            nah = [(k, g) for k in sorted(games or {}) if d <= k <= (date.fromisoformat(d) + timedelta(days=4)).isoformat()
+                   for g in games[k] if g.get("comp") in ("BBL", "BBL-Pokal")]
+            for k, g in sorted(nah, key=lambda kg: -kg[1].get("score", 0))[:4 - len(out)]:
+                out.append({"id": ("bv-" + g["key"])[:40], "titel": "Vorschau: %s – %s" % (de_name(g["home"]), de_name(g["away"])), "format": "Analyse",
+                            "warum": ["%s am %s" % (g["comp"], date.fromisoformat(k).strftime("%d.%m."))], "score": g.get("score", 0),
+                            "feat": ["typ:team", "fmt:Analyse", "comp:" + g["comp"], "anlass:spiel"]})
+        return out
     fest = {}
     for d, xs in vor.items():
         wd = date.fromisoformat(d).weekday()
@@ -630,6 +668,9 @@ def routine(cfg, vor):
             else:
                 fx.append({"id": "fix-%s-%s" % (rolle, d), "typ": "Routine", "format": fmt, "titel": name, "platzhalter": True, "fest": rolle,
                            "warum": ["Routine: " + name], "score": 0, "feat": []})
+        for x in fx:
+            if x["fest"] in passt:
+                x["ideen"] = ideen(x["fest"], x["id"], d)
         fest[d] = fx
         vor[d] = [s for s in xs if s["id"] not in used][:8]  # die Seite zeigt höchstens 5 offene, der Rest rückt nach
     return fest
@@ -683,7 +724,7 @@ def run():
     tage = {d: {"spiele": games.get(d) or past.get(d) or [], "vorschlaege": vor.get(d, []), "wochenende": date.fromisoformat(d).weekday() >= 5} for d in days}
     top = nba_top(cfg, db, games)
     zr = wochenziel(cfg, db, vor)
-    fest = routine(cfg, vor)
+    fest = routine(cfg, vor, load(THEMEN, {}), games)
     for d in days:
         tage[d]["vorschlaege"] = vor.get(d, [])
         tage[d]["fest"] = fest.get(d, [])
