@@ -2166,5 +2166,46 @@
 "C": 15
 },
 "score": 36
+},
+{
+"id": "bd48760638",
+"t": "2026-12-07T21:19:23.678731+00:00",
+"title": "AJ Dybantsa Reacts to Passing LeBron, Carmelo Anthony & Making NBA History in Wizards' Win vs Knicks",
+"bbw": "NBA - Was selbst Cooper Flagg nicht gelang: AJ Dybantsa knackt LeBron-James-Rekord",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:Bleacher Report",
+"star:LeBron"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 7,
+"C": 10
+},
+"score": 56
+},
+{
+"id": "68b064c7eb",
+"t": "2026-12-07T21:19:23.678731+00:00",
+"title": "Knicks Present an NBA Championship Ring and Jersey to President Donald Trump",
+"bbw": "NBA: Knicks-Besitzer James Dolan überreicht Donald Trump Meisterring - Team bleibt fern",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Bleacher Report"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 0
+},
+"score": 29
 }
 ]
