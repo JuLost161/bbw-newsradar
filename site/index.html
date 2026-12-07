@@ -178,6 +178,9 @@ label.chk input{width:16px;height:16px;accent-color:var(--or)}
 /* Note farbig: 1 dunkelgrün … 6 rot */
 .foldrow .g1{background:#1b7f3b;border-color:#1b7f3b;color:#fff}.foldrow .g2{background:#4caf50;border-color:#4caf50;color:#fff}.foldrow .g3{background:#a5c93a;border-color:#a5c93a;color:#14171c}.foldrow .g4{background:#f2c230;border-color:#f2c230;color:#14171c}.foldrow .g5{background:#ef8a2c;border-color:#ef8a2c;color:#14171c}.foldrow .g6{background:#d63b30;border-color:#d63b30;color:#fff}
 .foldrow .mycmt{font-style:italic}
+button.rmvbtn{min-height:24px;height:24px;padding:0 9px;font-size:12px;color:var(--mute)}
+button.rmvbtn:hover{color:var(--bad);border-color:var(--bad)}
+.rmvform{display:flex;gap:6px;margin-top:6px}.rmvform input{flex:1;min-width:0}
 button.donebtn{min-height:24px;height:24px;padding:0 9px;font-size:12px}
 button.donebtn[aria-pressed=true]{background:#12b347;border-color:#12b347;color:#fff}
 .foldrow button.donebtn+button.unfold{margin-left:0}
@@ -538,6 +541,22 @@ function toggleDone(id){
   renderNews();
 }
 
+// ---------- Streichen: Artikel aus den Vorschlägen entfernen, mit Begründung (Lernsignal wie Note 6) ----------
+let rmvLoc={};try{rmvLoc=JSON.parse(localStorage.getItem('bbw-rmv')||'{}')}catch(e){}
+const rmvOpen=new Set();
+const isRemoved=x=>{const l=rmvLoc[x.id];return l?l.on:!!(x.fb&&x.fb.removed)};
+function removeItem(id,reason){
+  const x=(D.items||[]).find(i=>i.id===id);if(!x)return;
+  rmvLoc[id]={on:true,t:Date.now()};
+  for(const k in rmvLoc)if(Date.now()-rmvLoc[k].t>7*864e5)delete rmvLoc[k];
+  localStorage.setItem('bbw-rmv',JSON.stringify(rmvLoc));rmvOpen.delete(id);
+  const parts={};PART.forEach(([k])=>parts[k]=x.parts[k]);
+  fetch('https://ntfy.sh/'+D.feedbackTopic,{method:'POST',body:JSON.stringify({id,kind:'news',removed:true,comment:reason?'Gestrichen: '+reason:'',feat:x.feat||[],parts,title:x.title,score:x._s0??x.scoreRaw??x.score})})
+    .then(r=>toast(r.ok?'Gestrichen'+(reason?', Begründung fließt in die Analyse ein':''):'Nicht gespeichert, bitte erneut versuchen'))
+    .catch(()=>toast('Nicht gespeichert, bitte erneut versuchen'));
+  renderNews();
+}
+
 // ---------- Feedback: Note 1–6 + Kommentar ----------
 const fbOf=x=>{const l=fb[x.id],s=x.fb;if(l&&(!s||l.t>=s.t))return l;return s||null};
 function sendFb(id,grade,comment){
@@ -563,12 +582,14 @@ document.addEventListener('click',e=>{
   const g=e.target.closest('[data-grade]');if(g){openSet.delete(g.dataset.id);sendFb(g.dataset.id,+g.dataset.grade);return}
   const uf=e.target.closest('[data-unfold]');if(uf){openSet.add(uf.dataset.unfold);renderNews();return}
   const fo=e.target.closest('[data-fold]');if(fo){openSet.delete(fo.dataset.fold);renderNews();return}
+  const rv=e.target.closest('[data-rmv]');if(rv){rmvOpen.has(rv.dataset.rmv)?rmvOpen.delete(rv.dataset.rmv):rmvOpen.add(rv.dataset.rmv);renderNews();const i=document.querySelector(`[data-rmvform="${CSS.escape(rv.dataset.rmv)}"] input`);i&&i.focus();return}
+  const rc=e.target.closest('[data-rmvcancel]');if(rc){rmvOpen.delete(rc.dataset.rmvcancel);renderNews();return}
   const dk=e.target.closest('[data-done]');if(dk){toggleDone(dk.dataset.done);return}
   const mk=e.target.closest('[data-merk]');if(mk){toggleMerk(mk.dataset.merk);return}
   const pk=e.target.closest('#list [data-peek]');if(pk&&matchMedia('(hover:none)').matches&&!e.target.closest('a,button,form,details,input')){const id=pk.dataset.peek;peekSet.has(id)?peekSet.delete(id):peekSet.add(id);pk.classList.toggle('peek');return}
   const o=e.target.closest('[data-cmt]');if(o){const f=$('c-'+o.dataset.cmt);f.hidden=!f.hidden;if(!f.hidden)f.querySelector('input').focus();return}
 });
-document.addEventListener('submit',e=>{const f=e.target.closest('[data-cform]');if(!f)return;e.preventDefault();const v=f.querySelector('input').value.trim();if(!v)return;sendFb(f.dataset.cform,undefined,v);});
+document.addEventListener('submit',e=>{const r=e.target.closest('[data-rmvform]');if(r){e.preventDefault();removeItem(r.dataset.rmvform,r.querySelector('input').value.trim());return}const f=e.target.closest('[data-cform]');if(!f)return;e.preventDefault();const v=f.querySelector('input').value.trim();if(!v)return;sendFb(f.dataset.cform,undefined,v);});
 
 // ---------- News ----------
 const knownAt=iso=>{const d=new Date(iso),hm=d.toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'})+' Uhr';return dayKey(iso)===dayKey(new Date().toISOString())?hm:d.toLocaleDateString('de-DE',{weekday:'short',day:'2-digit',month:'2-digit'})+', '+hm};
@@ -582,7 +603,7 @@ $('merk').addEventListener('toggle',()=>$('tiers').querySelector('[data-t=merk]'
 function renderNews(){
   if(!D)return;
   const fc=$('fComp').value,q=$('fQ').value.trim().toLowerCase(),de=$('fDe').checked,nw=$('fNew').checked,hg=$('fGraded').checked;
-  const base=D.items.filter(x=>{const f=fbOf(x);return !merk[x.id]&&(!fc||x.comp===fc)&&(!de||x.german.length)&&(!nw||!covd(x))&&(!hg||!(f&&f.grade))&&(!q||(x.title+' '+(x.aiTitle||'')+' '+(x.summary||'')+' '+x.german.join(' ')+' '+x.sources.map(s=>s.title).join(' ')).toLowerCase().includes(q))});
+  const base=D.items.filter(x=>{const f=fbOf(x);return !merk[x.id]&&!isRemoved(x)&&(!fc||x.comp===fc)&&(!de||x.german.length)&&(!nw||!covd(x))&&(!hg||!(f&&f.grade))&&(!q||(x.title+' '+(x.aiTitle||'')+' '+(x.summary||'')+' '+x.german.join(' ')+' '+x.sources.map(s=>s.title).join(' ')).toLowerCase().includes(q))});
   for(const t of ['top','wichtig','beobachten','rest'])$('n-'+t).textContent=base.filter(x=>x.tier===t).length;
   $('n-merk')&&renderMerk();
   let L=tierSel?base.filter(x=>x.tier===tierSel):base;
@@ -600,11 +621,11 @@ function renderNews(){
 <div>
 <div class="srcline">${x.breaking?`<span class="brk"><i></i>BREAKING${x.breaking&&x.breaking!=='Score'?' · '+esc(String(x.breaking).toUpperCase()):''}</span><span class="known">bekannt seit ${esc(knownAt(x.known))}</span>`:''}${isDone(x.id)&&!(x.covered&&!x.covered.manual)?'<span class="okb">✓ Von uns umgesetzt</span>':''}${x.covered&&!x.covered.manual?`<span class="okb">✓ Bei uns online${x.covered.time?' · '+esc(new Date(x.covered.time).toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'})):''}</span>`:''}<a class="srcb" href="${esc(safeUrl(x.link))}" target="_blank" rel="noopener">${esc(x.source)}</a>${others.length?`<span>+ ${esc(others.slice(0,3).join(', '))}</span>`:''}${x.published?`<span>erschienen ${esc(new Date(x.published).toLocaleString('de-DE',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}))}</span>`:''}</div>
 <a class="ttl" href="${esc(safeUrl(x.link))}" target="_blank" rel="noopener"${x.aiTitle?` title="Original: ${esc(x.title)}"`:''}>${esc(x.aiTitle||x.title)}</a>
-${fold?`<div class="foldrow"><span class="g g${f.grade}">Note ${f.grade}</span>${merk[x.id]?'<span class="mm">★ gemerkt</span>':''}${f.comment?`<span class="mycmt">„${esc(f.comment)}“</span>`:''}<button class="donebtn" data-done="${esc(x.id)}" aria-pressed="${isDone(x.id)}">${isDone(x.id)?'✓ Umgesetzt':'Umgesetzt?'}</button><button class="unfold" data-unfold="${esc(x.id)}" aria-expanded="false">Aufklappen ▾</button></div>`:`${x.summary?`<p class="sum">${esc(x.summary)}</p>`:''}
+${fold?`<div class="foldrow"><span class="g g${f.grade}">Note ${f.grade}</span>${merk[x.id]?'<span class="mm">★ gemerkt</span>':''}${f.comment?`<span class="mycmt">„${esc(f.comment)}“</span>`:''}<button class="donebtn" data-done="${esc(x.id)}" aria-pressed="${isDone(x.id)}">${isDone(x.id)?'✓ Umgesetzt':'Umgesetzt?'}</button><button class="unfold" data-unfold="${esc(x.id)}" aria-expanded="false">Aufklappen ▾</button><button class="rmvbtn" data-rmv="${esc(x.id)}" title="Aus den Vorschlägen streichen">✕ Streichen</button></div>${rmvOpen.has(x.id)?`<form class="rmvform" data-rmvform="${esc(x.id)}"><input type="text" maxlength="400" placeholder="Warum streichen? z. B. Gerücht ohne Quelle, nur Wettquoten, kein News-Charakter" aria-label="Grund für das Streichen"><button>Streichen</button><button type="button" data-rmvcancel="${esc(x.id)}">Abbrechen</button></form>`:''}`:`${x.summary?`<p class="sum">${esc(x.summary)}</p>`:''}
 <div class="tags"><span class="tag">${esc(x.comp)}</span><span class="tag">${esc(x.type)}</span>${x.german.slice(0,4).map(g=>`<span class="tag de">${esc(g)}</span>`).join('')}</div>
 ${x.covered&&x.covered.url?`<div class="cov">↗ Unser Artikel: <a href="${esc(safeUrl(x.covered.url))}" target="_blank" rel="noopener">${esc(x.covered.title)}</a></div>`:''}
-${openSet.has(x.id)?`<div class="fbrow"><span>Relevanz:</span><span class="grades" role="group" aria-label="Note von 1 sehr relevant bis 6 nicht relevant">${[1,2,3,4,5,6].map(n=>`<button data-grade="${n}" data-id="${esc(x.id)}" aria-pressed="${f.grade===n}" title="${n===1?'sehr relevant':n===6?'überhaupt nicht relevant':'Note '+n}">${n}</button>`).join('')}</span><button data-merk="${esc(x.id)}" aria-pressed="${!!merk[x.id]}">${merk[x.id]?'★ Gemerkt':'☆ Merken'}</button><button class="donebtn" data-done="${esc(x.id)}" aria-pressed="${isDone(x.id)}">${isDone(x.id)?'✓ Umgesetzt':'Umgesetzt?'}</button><button data-cmt="${esc(x.id)}">${f.comment?'Kommentar ändern':'Kommentar'}</button>${f.comment?`<span class="mycmt">„${esc(f.comment)}“</span>`:''}
-<form class="cmt" id="c-${esc(x.id)}" data-cform="${esc(x.id)}" hidden><input type="text" maxlength="400" placeholder="z. B. wenig relevant, bei den Nets zählt vor allem Moritz Wagner" value="${esc(f.comment||'')}" aria-label="Kommentar"><button>Senden</button></form></div>`:`<div class="foldrow">${merk[x.id]?'<span class="mm">★ gemerkt</span>':''}<button class="donebtn" data-done="${esc(x.id)}" aria-pressed="${isDone(x.id)}">${isDone(x.id)?'✓ Umgesetzt':'Umgesetzt?'}</button><button class="unfold" data-unfold="${esc(x.id)}" aria-expanded="false">Benoten ▾</button></div>`}
+${openSet.has(x.id)?`<div class="fbrow"><span>Relevanz:</span><span class="grades" role="group" aria-label="Note von 1 sehr relevant bis 6 nicht relevant">${[1,2,3,4,5,6].map(n=>`<button data-grade="${n}" data-id="${esc(x.id)}" aria-pressed="${f.grade===n}" title="${n===1?'sehr relevant':n===6?'überhaupt nicht relevant':'Note '+n}">${n}</button>`).join('')}</span><button data-merk="${esc(x.id)}" aria-pressed="${!!merk[x.id]}">${merk[x.id]?'★ Gemerkt':'☆ Merken'}</button><button class="donebtn" data-done="${esc(x.id)}" aria-pressed="${isDone(x.id)}">${isDone(x.id)?'✓ Umgesetzt':'Umgesetzt?'}</button><button class="rmvbtn" data-rmv="${esc(x.id)}" title="Aus den Vorschlägen streichen">✕ Streichen</button><button data-cmt="${esc(x.id)}">${f.comment?'Kommentar ändern':'Kommentar'}</button>${f.comment?`<span class="mycmt">„${esc(f.comment)}“</span>`:''}
+<form class="cmt" id="c-${esc(x.id)}" data-cform="${esc(x.id)}" hidden><input type="text" maxlength="400" placeholder="z. B. wenig relevant, bei den Nets zählt vor allem Moritz Wagner" value="${esc(f.comment||'')}" aria-label="Kommentar"><button>Senden</button></form>${rmvOpen.has(x.id)?`<form class="rmvform" data-rmvform="${esc(x.id)}"><input type="text" maxlength="400" placeholder="Warum streichen? z. B. Gerücht ohne Quelle, nur Wettquoten, kein News-Charakter" aria-label="Grund für das Streichen"><button>Streichen</button><button type="button" data-rmvcancel="${esc(x.id)}">Abbrechen</button></form>`:''}</div>`:`<div class="foldrow">${merk[x.id]?'<span class="mm">★ gemerkt</span>':''}<button class="donebtn" data-done="${esc(x.id)}" aria-pressed="${isDone(x.id)}">${isDone(x.id)?'✓ Umgesetzt':'Umgesetzt?'}</button><button class="unfold" data-unfold="${esc(x.id)}" aria-expanded="false">Benoten ▾</button><button class="rmvbtn" data-rmv="${esc(x.id)}" title="Aus den Vorschlägen streichen">✕ Streichen</button></div>${rmvOpen.has(x.id)?`<form class="rmvform" data-rmvform="${esc(x.id)}"><input type="text" maxlength="400" placeholder="Warum streichen? z. B. Gerücht ohne Quelle, nur Wettquoten, kein News-Charakter" aria-label="Grund für das Streichen"><button>Streichen</button><button type="button" data-rmvcancel="${esc(x.id)}">Abbrechen</button></form>`:''}`}
 <details class="why"><summary>Warum dieser Score</summary><div class="parts">${parts}</div>
 <ol class="srcs">${x.sources.map(s=>`<li><a href="${esc(safeUrl(s.link))}" target="_blank" rel="noopener">${esc(s.title)}</a> · ${esc(s.name)} · ${esc(ago(new Date(s.time)))}</li>`).join('')}</ol></details>${openSet.has(x.id)?`<button class="unfold" data-fold="${esc(x.id)}" aria-expanded="true">Einklappen ▴</button>`:''}`}
 </div></article>`}).join(''):'<p class="empty">Keine Meldungen für diese Filter.</p>';

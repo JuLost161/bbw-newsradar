@@ -26,6 +26,8 @@ und abweichung (positiv = das Radar lag zu niedrig, negativ = zu hoch). Die List
 Wo artikel_anfang mitgeliefert ist, lies den Inhalt mit: Er zeigt oft besser als die Schlagzeile, worum es geht.
 Entschlüssle für die großen Abweichungen, WARUM die Redaktion anders eingeordnet hat (Thema, Spieler, Team, Quelle, Nachrichtentyp, Wörter
 in der Schlagzeile) und formuliere Regeln, deren Punkte die Abweichung bei ähnlichen künftigen Themen ungefähr ausgleichen.
+gestrichen = true heißt: Die Redaktion hat das Thema ganz aus den Vorschlägen entfernt (wie Note 6), der Kommentar nennt dann den Grund.
+Solche Themen sollen künftig gar nicht mehr oder nur ganz unten auftauchen; leite dafür deutliche Abzüge ab.
 Bausteine: G = Deutschland-Bezug, K = Wettbewerb, T = Nachrichtentyp, S = Star, Q = Quelle, C = Bestätigung durch mehrere Quellen.
 Umgesetzte Themen und eigene Schlagzeilen zeigen, was die Redaktion wirklich aufgreift. Nicht umgesetzte Themen sind KEIN Zeichen fehlender Relevanz (oft fehlt nur Zeit).
 Eine Regel: if = Liste von Bedingungen, die alle zutreffen müssen; unless = Liste, von denen keine zutreffen darf; points = Punkte von -20 bis +20; reason = kurze deutsche Begründung.
@@ -79,8 +81,9 @@ def run(force=False):
     # Ziel-Score je Note (wie newsradar.py) und Abweichung des Systems: Daran sieht Claude, wo die Bewertung danebenlag
     BAND = {1: (80, 100), 2: (60, 79), 3: (50, 59), 4: (35, 49), 5: (20, 34), 6: (0, 19)}
     def gap(e):
-        if not e.get("grade") or e.get("score") is None: return None
-        lo, hi = BAND[e["grade"]]
+        g = e.get("grade") or (6 if e.get("removed") else None)
+        if not g or e.get("score") is None: return None
+        lo, hi = BAND[g]
         return lo - e["score"] if e["score"] < lo else hi - e["score"] if e["score"] > hi else 0
     try:
         import articles
@@ -93,12 +96,13 @@ def run(force=False):
             r.update({"system_score": e["score"], "ziel": "%d-%d" % BAND[e["grade"]] if e.get("grade") else None, "abweichung": gap(e),
                       "bausteine": e.get("parts", {})})
         if e["comment"]: r["comment"] = e["comment"]
+        if e.get("removed"): r["gestrichen"] = True
         t = text_of(e["id"])
         if t: r["artikel_anfang"] = t[:800]  # Inhalt statt nur Schlagzeile: z. B. „keine neuen Infos“ oder „starker O-Ton“ erkennbar
         return r
     order = lambda e: -abs(gap(e) or 0)
     comments = [row(e) for e in sorted(state.values(), key=order) if e["comment"]]
-    grades = [row(e) for e in sorted(state.values(), key=order) if e["grade"] and not e["comment"]]
+    grades = [row(e) for e in sorted(state.values(), key=order) if (e["grade"] or e.get("removed")) and not e["comment"]]
     cov = load(os.path.join(HERE, "data", "coverage.json"), [])[-150:]
     covered = [{"radar": c["title"], "unser_artikel": c["bbw"], "features": c["feat"]} for c in cov]
     covered += [{"radar": e["title"], "unser_artikel": "(von der Redaktion als umgesetzt markiert)", "features": e["feat"]}

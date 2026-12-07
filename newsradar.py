@@ -441,6 +441,7 @@ def main():
         astat = articles.fetch(text_targets(out))
     except Exception as e:
         astat = {"fehler": str(e)[:100]}
+    out = [x for x in out if not (x.get("fb") or {}).get("removed")]  # von der Redaktion gestrichen
     for x in out:  # von der Redaktion selbst als umgesetzt markiert
         if (x.get("fb") or {}).get("done") and not x.get("covered"):
             x["covered"] = {"title": "Von der Redaktion als umgesetzt markiert", "url": None, "manual": True,
