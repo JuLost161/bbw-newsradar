@@ -1,5 +1,5 @@
 {
-"since": 1796667034,
+"since": 1796668102,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -4516,6 +4516,29 @@
 "parts": {},
 "title": "Meiste Punkte in einem Spiel für jede Franchise",
 "score": null,
+"done": true,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "MEQfe8SgzF8j",
+"t": 1796668102,
+"id": "nd-espn-nba-401910092",
+"kind": "thema",
+"grade": null,
+"label": null,
+"comment": "",
+"feat": [
+"typ:nachdreh",
+"fmt:Nachdreh",
+"comp:NBA",
+"ger:Franz Wagner",
+"ger:Tristan da Silva"
+],
+"parts": {},
+"title": "Nachdreh: Philadelphia 76ers – Orlando Magic",
+"score": 74,
 "done": true,
 "removed": null,
 "reasons": null,

@@ -284,7 +284,24 @@
 "typ:Geburtstag",
 "quelle:DBB"
 ]
+},
+"pmxdlss0tpqu": {
+"id": "pmxdlss0tpqu",
+"t": 1796668102109,
+"datum": "2026-12-14",
+"titel": "Nachdreh: Philadelphia 76ers – Orlando Magic",
+"format": "Nachdreh",
+"artikel": "",
+"ki": "nd-espn-nba-401910092",
+"feat": [
+"typ:nachdreh",
+"fmt:Nachdreh",
+"comp:NBA",
+"ger:Franz Wagner",
+"ger:Tristan da Silva"
+],
+"verschoben": 0
 }
 },
-"since": 1796667631
+"since": 1796668102
 }
