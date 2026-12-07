@@ -1751,5 +1751,45 @@
 "C": 15
 },
 "score": 61
+},
+{
+"id": "2c8055178d",
+"t": "2026-12-07T15:07:26.444495+00:00",
+"title": "Potential deal between NBA, EuroLeague teeters on 'knife's edge'",
+"bbw": "NBA-Europe-Verhandlungen vor dem Ende - kommt jetzt der Alleingang?",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:The Athletic"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 10,
+"C": 15
+},
+"score": 69
+},
+{
+"id": "308c93937e",
+"t": "2026-12-07T15:07:26.444495+00:00",
+"title": "Cavaliers fan taken to hospital after falling from club level to lower bowl",
+"bbw": "Bange Minuten in Cleveland: Zuschauer stürzt von einer Tribüne",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Sportsnet.ca"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 6
+},
+"score": 22
 }
 ]
