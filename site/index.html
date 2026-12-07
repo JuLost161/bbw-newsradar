@@ -453,6 +453,7 @@ td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .ple .tt{font-weight:600;font-size:14px;line-height:1.3}.ple .tt small{display:block;font-weight:400;color:var(--mute);font-size:12px;margin-top:1px}
 .pmv{display:flex;align-items:center;gap:1px;color:var(--mute)}.pmv button{min-height:20px;height:20px;width:18px;padding:0;font-size:13px;border:0;background:none;color:inherit}
 .pdt{position:relative;font-size:11.5px;white-space:nowrap;padding:1px 4px;border-radius:4px;cursor:pointer}.pdt:hover{background:var(--panel);color:var(--ink)}
+.pdt input{position:absolute;left:0;bottom:0;width:100%;height:1px;opacity:0;pointer-events:none;border:0;padding:0;min-height:0}
 .pdtw:hover:not(:focus-within) .pfmenu{display:none}.pdtw:focus-within .pdt{background:var(--panel);color:var(--ink)}
 .pdtw .pdtmenu{left:auto;right:0;min-width:0;width:max-content;padding:6px 4px}.pdtw .pdtother{white-space:nowrap}.pdtw .pdtother input{width:140px}
 .pdtw .pdtmenu button{display:flex;justify-content:space-between;gap:6px;font-size:12px;white-space:nowrap}.pdtmenu button small{color:var(--mute)}.pdtmenu button.we span{color:var(--mute)}
@@ -1345,9 +1346,9 @@ function plTitleHtml(e){
     :`<button class="ptt" data-plrn="${esc(e.id)}" title="Klicken zum Umbenennen">${esc(e.titel)}</button>`}
 function plAutHtml(e){const a=[...(PL.autoren||[])].sort((x,y)=>x.localeCompare(y,'de'));if(e.autor&&!a.includes(e.autor))a.unshift(e.autor);
   return `<select class="paut${e.autor?'':' none'}" data-plaut="${esc(e.id)}" aria-label="Autor"><option value="">Autor wählen</option>${a.map(x=>`<option${x===e.autor?' selected':''}>${esc(x)}</option>`).join('')}</select>`}
-// Klick aufs Datum: kleines Feld mit Datumswahl wie das Textart-Menü
+// Klick aufs Datum öffnet direkt den Kalender (unsichtbares Datumsfeld unter dem Text)
 function plDayMenu(e){
-  return `<span class="pfmw pdtw" tabindex="0" title="Datum ändern"><span class="pdt">${esc(plDayName(e.datum))}</span><span class="pfmenu pdtmenu"><label class="pdtother">anderes Datum <input type="date" data-pldate="${esc(e.id)}" value="${esc(e.datum)}" aria-label="Anderes Datum"></label></span></span>`}
+  return `<label class="pdt" title="Datum ändern">${esc(plDayName(e.datum))}<input type="date" data-pldate="${esc(e.id)}" value="${esc(e.datum)}" aria-label="Datum ändern" tabindex="-1"></label>`}
 function plEntryRow(e,today){
   const ov=e.datum<today&&!e.online;
   return `<div class="ple${ov?' ov':''}" draggable="true" data-pldrag="${esc(e.id)}"><span class="grip" aria-hidden="true">⋮⋮</span>`
@@ -1453,6 +1454,7 @@ document.addEventListener('click',e=>{
   const rn=e.target.closest('[data-plrn]');if(rn){plEdit='t:'+rn.dataset.plrn;renderPlan();const i=document.querySelector('[data-plren] input');if(i){i.focus();i.select()}return}
   const fm=e.target.closest('[data-plfmt]');if(fm){const x=plEntries().find(z=>z.id===fm.dataset.plfmt);if(x&&x.format!==fm.dataset.f){plSend(Object.assign({},x,{op:'set',format:fm.dataset.f}));toast('Format: '+fm.dataset.f)}document.activeElement&&document.activeElement.blur();return}
   const st=e.target.closest('[data-plst]');if(st){const x=plEntries().find(z=>z.id===st.dataset.plst);if(!x)return;const n=PLSTN[x.status||'']??'';plSend(Object.assign({},x,{op:'set',status:n}));toast(n?'Interview: '+PLST[n]:'Status entfernt');return}
+  const pk=e.target.closest('.pdt');if(pk){const i=pk.querySelector('input');try{e.preventDefault();i.showPicker()}catch(_){i.focus();i.click()}return}
   const mt=e.target.closest('[data-plmvto]');if(mt){document.activeElement&&document.activeElement.blur();plMove(mt.dataset.plmvto,mt.dataset.d);return}
   const sp=e.target.closest('[data-plsp]');if(sp){plMove(sp.dataset.plsp,'speicher');return}
   const to=e.target.closest('[data-plto]');if(to){plMove(to.dataset.plto,plSel);return}
