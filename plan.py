@@ -363,12 +363,15 @@ def suggestions(cfg, days, games, feed, ereig, themen, L):
     # SEO am Spieltag: „Wer zeigt …?“ zu jedem EuroLeague-Spiel eines deutschen Klubs (in der Redaktion Routine, ~220-mal im Plan)
     for d in days:
         for g in alle.get(d, []):
-            if g.get("ergebnis") or g["comp"] != "EuroLeague" or not re.search(DE_KLUBS, g["home"] + " " + g["away"], re.I):
+            rt = cfg.get("routine", {})
+            el = g["comp"] == "EuroLeague" and re.search(DE_KLUBS, g["home"] + " " + g["away"], re.I)
+            fix = re.search(rt.get("teams", r"bayern|m(ü|ue|u)nchen|munich"), g["home"] + " " + g["away"], re.I) or g["comp"] in rt.get("wettbewerbe", ["Nationalteam"])
+            if g.get("ergebnis") or not (el or fix):
                 continue
-            klub = next(t for t in (g["home"], g["away"]) if re.search(DE_KLUBS, t, re.I))
+            klub = next((t for t in (g["home"], g["away"]) if re.search(DE_KLUBS + "|deutschland|germany", t, re.I)), g["home"])
             out[d].append({"id": ("seo-" + g["key"])[:40], "typ": "SEO", "format": "SEO", "titel": "Wer zeigt %s – %s heute live im TV und Stream?" % (de_name(g["home"]), de_name(g["away"])),
-                           "warum": ["EuroLeague-Spiel mit %s%s" % (de_name(klub), ", " + g["zeit"] + " Uhr" if g.get("zeit") else ""), "Routine: zu jedem EuroLeague-Spiel von Bayern und Alba"],
-                           "score": 72, "feat": ["typ:seo", "fmt:SEO", "comp:EuroLeague", "team:" + klub]})
+                           "warum": ["%s-Spiel mit %s%s" % (g["comp"], de_name(klub), ", " + g["zeit"] + " Uhr" if g.get("zeit") else ""), "Routine: SEO zu Spielen von Bayern, DBB und deutschen EuroLeague-Klubs"],
+                           "score": 72, "feat": ["typ:seo", "fmt:SEO", "comp:" + g["comp"], "team:" + klub]})
     # Vorlauf-Storys: Deutsche vor ihrem Spiel (Nachtspiele schon am Vortag), je Spieler höchstens einmal in 4 Tagen
     prom = cfg.get("results", {}).get("german_players", {})
     own = load(os.path.join(HERE, "data", "themen_state.json"), {}).get("eigene", [])
@@ -427,7 +430,6 @@ def suggestions(cfg, days, games, feed, ereig, themen, L):
             if L:
                 s["mark"] = L.mark(s["id"])
         out[d].sort(key=lambda s: -s["score"])
-        out[d] = out[d][:8]  # die Seite zeigt höchstens 5 offene, der Rest rückt nach, wenn einer verworfen wird
     return out
 
 
@@ -539,6 +541,45 @@ def ziel(e, feat=()):
     return None
 
 
+def routine(cfg, vor):
+    """Artikel, die wir immer machen, wandern als feste Vorschläge in die Tagesliste (Feld „fest“ je Tag):
+    SEO zu Spielen von Bayern/DBB (und deutschen EuroLeague-Klubs), Nachdreh nach Bayern in der EuroLeague und nach DBB-Spielen,
+    BBL-Thema am Montag und Freitag, die tägliche Slide und Mo–Fr ein NBA-Thema. Gibt es kein passendes Thema, steht ein Platzhalter da.
+    Der Rest bleibt unten (höchstens 8, die Seite zeigt 5)."""
+    rt = cfg.get("routine", {})
+    tre = rt.get("teams", r"bayern|m(ü|ue|u)nchen|munich")
+    comp = lambda s: next((f[5:] for f in s.get("feat", []) if f.startswith("comp:")), "")
+    fest = {}
+    for d, xs in vor.items():
+        wd = date.fromisoformat(d).weekday()
+        fx, used = [], set()
+        def take(s, rolle):
+            s["fest"] = rolle
+            fx.append(s)
+            used.add(s["id"])
+        for s in xs:
+            if s["typ"] == "SEO":
+                take(s, "seo")
+            elif s["typ"] == "Nachdreh" and (comp(s) == "EuroLeague" and re.search(tre, s["titel"], re.I) or comp(s) in rt.get("wettbewerbe", ["Nationalteam"])):
+                take(s, "nachdreh")
+        frei = lambda: [s for s in xs if s["id"] not in used and s["format"] not in ("Nachdreh", "SEO")]
+        rollen = [("slide", "Slide", "Slide des Tages", lambda s: s["format"] in ("Slide", "Slide-Update"))]
+        if wd in rt.get("bbl_tage", [0, 4]):
+            rollen.append(("bbl", "Story", "BBL-Thema", lambda s: comp(s) == "BBL"))
+        if wd < 5:
+            rollen.append(("nba", "Analyse", "NBA-Thema", lambda s: comp(s) == "NBA" and s["format"] not in ("Slide", "Slide-Update")))
+        for rolle, fmt, name, ok in rollen:
+            c = next((s for s in frei() if ok(s)), None)
+            if c:
+                take(c, rolle)
+            else:
+                fx.append({"id": "fix-%s-%s" % (rolle, d), "typ": "Routine", "format": fmt, "titel": name, "platzhalter": True, "fest": rolle,
+                           "warum": ["Routine: " + name], "score": 0, "feat": []})
+        fest[d] = fx
+        vor[d] = [s for s in xs if s["id"] not in used][:8]  # die Seite zeigt höchstens 5 offene, der Rest rückt nach
+    return fest
+
+
 def wochenziel(cfg, db, vor):
     """Ziel der Redaktion (Loop „Themenideen“): je Woche mindestens ein BBL-Exklusiv und eine EuroLeague-Story.
     Fehlt eins, rücken passende Vorschläge der Woche nach oben."""
@@ -587,12 +628,17 @@ def run():
     tage = {d: {"spiele": games.get(d) or past.get(d) or [], "vorschlaege": vor.get(d, []), "wochenende": date.fromisoformat(d).weekday() >= 5} for d in days}
     top = nba_top(cfg, db, games)
     zr = wochenziel(cfg, db, vor)
+    fest = routine(cfg, vor)
+    for d in days:
+        tage[d]["vorschlaege"] = vor.get(d, [])
+        tage[d]["fest"] = fest.get(d, [])
+    nba_re = "|".join(sorted({re.escape(w.lower()) for t in load(os.path.join(HERE, ".cache", "teams.json"), {}).get("teams", []) if t["comp"] == "NBA" for w in [t["name"].split()[-1]]})) or "nba"
     for t in tage.values():
         for g in t["spiele"]:
             g["wichtig"] = wichtig(g, top)
     os.makedirs(os.path.dirname(DATA), exist_ok=True)
     json.dump(db, open(DATA, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
-    out = {"stand": NOW.isoformat(timespec="minutes"), "formate": FORMATE, "autoren": cfg.get("autoren", []), "tage": tage, "nba_relevant": top[2], "ziel_regex": zr,
+    out = {"stand": NOW.isoformat(timespec="minutes"), "formate": FORMATE, "autoren": cfg.get("autoren", []), "tage": tage, "nba_relevant": top[2], "ziel_regex": zr, "nba_regex": r"\bnba\b|" + nba_re,
            "eintraege": sorted([e for e in db["eintraege"].values() if not e.get("geloescht")], key=lambda e: (e["datum"], e["t"])),
            "geloescht": [e["id"] for e in db["eintraege"].values() if e.get("geloescht")]}
     json.dump(out, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=0)

@@ -602,6 +602,7 @@
   ],
   "_fahrplan_hinweis": "Jährlich wiederkehrende Termine mit den Slides, die dazu wieder laufen. Datum je Saison anpassen; 'vorlauf' = Tage vorher erinnern.",
   "_autoren_hinweis": "Vorauswahl im Themenplan (Autorenzeile). Reihenfolge = Reihenfolge im Auswahlmenü; freie Eingabe bleibt möglich.",
+  "routine": {"_hinweis": "Feste Artikel direkt in der Tagesliste: SEO zu Spielen dieser Teams/Wettbewerbe (plus deutsche EuroLeague-Klubs), Nachdreh nach Bayern in der EuroLeague und nach diesen Wettbewerben, BBL-Thema an bbl_tage (0 = Montag, 4 = Freitag), täglich eine Slide, Mo–Fr ein NBA-Thema.", "teams": "bayern|m(ü|ue|u)nchen|munich", "wettbewerbe": ["Nationalteam"], "bbl_tage": [0, 4]},
   "nachdreh": {"_hinweis": "Nachdreh-Vorschläge nur für diese Teams (Regex), Wettbewerbe oder außergewöhnliche Spiele ab diesem Score. Anwurf ab spaet_ab (deutsche Zeit) = Nachdreh am Folgetag.", "teams": "bayern|m(ü|ue|u)nchen|munich|orlando|magic", "wettbewerbe": ["Nationalteam"], "ab_score": 90, "spaet_ab": "18:00"},
   "autoren": ["Julius Ostendorf", "Robert Arndt", "Lukas Hetterich", "Ole Frerks", "Max Marbeiter", "Sam Müller", "Jendrik Schulte", "Gianluca Fraccalvieri", "Lukas Feldhaus", "Franziska Staupendahl", "Amadeus Wolff", "Manuel Baraniak", "Moritz Thienen", "Robert Heusel", "Seb Dumitru"],
   "fahrplan": [

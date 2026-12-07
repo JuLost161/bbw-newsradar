@@ -556,7 +556,14 @@ em.ok,.pst2.ok{color:var(--good)}em.wait,.pst2.wait{color:#d9a400}em.work,.pst2.
 .psug{display:grid;grid-template-columns:84px minmax(0,1fr) 30px 76px;gap:8px;align-items:center;padding:7px 0;border-bottom:1px solid var(--rule)}
 .psug .tt{font-weight:600;font-size:14px;line-height:1.3}.psug .sc{font:700 17px "Barlow Condensed",sans-serif;color:var(--mute);text-align:right}
 .sacts{display:flex;gap:2px;justify-content:flex-end}.pic.ok{color:var(--good);font-size:16px}
-.psug .sd{grid-column:2/-1;font-size:12.5px}
+.psug .sd{grid-column:2/-1;font-size:12.5px}.psug .tt small{font-weight:400;color:var(--mute);margin-left:4px}
+.prow.ghost{grid-template-columns:12px 84px minmax(0,1fr) auto 66px;background:repeating-linear-gradient(135deg,transparent 0 8px,color-mix(in srgb,var(--panel) 60%,transparent) 8px 16px)}
+.prow.ghost .gx{color:var(--or);font-size:11px}.prow.ghost .gt{color:var(--mute);font-style:italic;font-size:14.5px}.prow.ghost .ppill{opacity:.75}
+.grl{font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--mute);border:1px solid var(--rule);border-radius:4px;padding:1px 5px}
+.plh5{margin:14px 0 4px;font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--mute)}.plh5 b{color:var(--ink);margin-left:3px}
+.plmore2{margin-top:6px;min-height:24px;height:24px;font-size:12px;padding:0 10px}
+.plsort{display:flex;align-items:center;gap:4px;margin:10px 0 2px;font-size:12px;color:var(--mute)}.plsort button{min-height:22px;height:22px;font-size:12px;padding:0 9px;border-radius:11px}.plsort button[aria-pressed=true]{background:var(--or);border-color:var(--or);color:#fff}
+.plpanel .pladd2{margin:0 0 4px}
 .plpanel{padding:10px 0 4px}.plpsub{font-size:12px;color:var(--mute);margin:0 0 6px}
 .plpanel .cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.plpanel h5{margin:0 0 4px;font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--mute)}.plpanel ul{margin:0;padding-left:18px;font-size:13px}
 @media(max-width:1000px){.plwk{grid-template-columns:repeat(7,minmax(150px,1fr));overflow-x:auto;padding-bottom:6px}
@@ -1266,7 +1273,7 @@ document.addEventListener('click',e=>{
 });
 document.addEventListener('submit',e=>{const f=e.target.closest('[data-evcform]');if(!f)return;e.preventDefault();const v=f.querySelector('input').value.trim();if(v)evFb(f.dataset.evcform,undefined,v)});
 // ---------- Themenplan: Woche, Spiele je Tag, eigene Einträge (ntfy <topic>-plan) und KI-Vorschläge ----------
-let PL=null,TH=null,plSel='',plWeek=null,plMode='woche',plTab='vor',plMonth=null,plLocal={},plOpen=new Set(),plMore=new Set(),plEdit='',plTg={};
+let PL=null,TH=null,plSel='',plWeek=null,plMode='woche',plTab='vor',plSpSort='neu',plFixNo=new Set(JSON.parse(localStorage.getItem('bbw-fixno')||'[]')),plMonth=null,plLocal={},plOpen=new Set(),plMore=new Set(),plEdit='',plTg={};
 try{plTg=JSON.parse(localStorage.getItem('bbw-thgrade')||'{}')}catch(e){}
 const PLT=()=>D&&D.feedbackTopic?D.feedbackTopic+'-plan':null;
 const plToday=()=>evISO(new Date());
@@ -1311,7 +1318,7 @@ function plFb(x,patch,msg){
 }
 function plGrade(x,f){return `<div class="fbrow"><span>Note:</span><span class="grades" role="group" aria-label="Note von 1 sofort umsetzen bis 6 unpassend">${[1,2,3,4,5,6].map(n=>`<button data-plg="${n}" data-id="${esc(x.id)}" aria-pressed="${f.grade===n}" title="${n===1?'sofort umsetzen':n===6?'unpassend':'Note '+n}">${n}</button>`).join('')}</span><button data-plc="${esc(x.id)}">${f.comment?'Kommentar ändern':'Kommentar'}</button>${f.comment?`<span class="mycmt">„${esc(f.comment)}“</span>`:''}</div>
 <form class="cmt" id="plc-${esc(x.id)}" data-plcform="${esc(x.id)}" hidden><input type="text" maxlength="400" placeholder="z. B. Interviews mit EuroCup-Spielern lieber früher anfragen" value="${esc(f.comment||'')}" aria-label="Kommentar"><button>Senden</button></form>`}
-function plSugs(){const m={};for(const d of Object.values(PL.tage||{}))for(const s of d.vorschlaege)m[s.id]=s;return m}
+function plSugs(){const m={};for(const d of Object.values(PL.tage||{}))for(const s of d.vorschlaege.concat(d.fest||[]))m[s.id]=s;return m}
 function plStatus(e){
   if(e.online)return `<span class="pst on" title="${esc(e.online.headline)}">✓ online</span>`;
   if(e.artikel)return `<span class="pst id">ID ${esc(e.artikel)}</span>`;
@@ -1438,6 +1445,14 @@ function plSugRowC(s){const open=plOpen.has(s.id),o=open?plSugRow(s):'',k=o.inde
   return `<div class="psug${open?' open':''}"><span class="ppill" style="--fc:${plFC(String(s.format).replace('-Update',''))}">${esc(s.format)}</span><span class="tt" title="${esc([s.typ].concat(s.warum||[]).join(' · '))}">${esc(s.titel)}</span><span class="sc">${s.score}</span>`
     +`<span class="sacts"><button class="pic ok" data-plok="${esc(s.id)}" title="Übernehmen">+</button><button class="pic" data-plno="${esc(s.id)}" title="Verwerfen">×</button><button class="pic" data-plopen="${esc(s.id)}" title="Details und Note">${open?'▴':'▾'}</button></span>`
     +(k>=0?o.slice(k,o.length-6):'')+`</div>`}
+// Feste Routine-Artikel (SEO, Nachdreh, BBL Mo/Fr, Slide, NBA Mo–Fr) stehen als blasse Zeilen direkt in der Tagesliste
+function plFest(d,list,taken){const F=((PL.tage||{})[d]||{}).fest||[],re=(k)=>{try{return new RegExp(k,'i')}catch(_){return null}};
+  const nba=re(PL.nba_regex||'nba'),has=(r)=>list.some(e=>r==='slide'?/^Slide/.test(e.format):r==='bbl'?(plZiel(e)==='bbl'||(e.feat||[]).includes('comp:BBL')):r==='nba'?((e.feat||[]).includes('comp:NBA')||nba&&nba.test(e.titel||'')):false);
+  return F.filter(s=>!taken.has(s.id)&&!plFixNo.has(s.id)&&!plMark(s).removed&&!plMark(s).done&&!has(s.fest))}
+const PLROLLE={seo:'SEO',nachdreh:'Nachdreh',slide:'Slide',bbl:'BBL',nba:'NBA'};
+function plGhostRow(s){
+  return `<div class="prow ghost" title="${esc((s.warum||[]).join(' · '))}"><span class="gx">✦</span><span class="ppill" style="--fc:${plFC(String(s.format).replace('-Update',''))}">${esc(s.format)}</span><span class="ptc"><span class="gt">${esc(s.titel)}</span></span><span class="grl">${PLROLLE[s.fest]||''}</span>`
+    +`<span class="sacts"><button class="pic ok" data-plfix="${esc(s.id)}" title="${s.platzhalter?'Thema eintragen':'Übernehmen'}">+</button><button class="pic" data-plfixno="${esc(s.id)}" title="Heute nicht">×</button></span></div>`}
 // ---- Ansichten: Tag (Tabelle), Woche (Karten), Monat (Kalender) ----
 const plIni=a=>a?a.split(/\s+/).map(x=>x[0]).join('').slice(0,2).toUpperCase():'';
 const plStand=e=>e.online?['online','ok','✓']:e.status?[PLST[e.status],/fertig|gefuehrt/.test(e.status)?'ok':e.status==='angefragt'?'wait':'work','●']:['offen','none','○'];
@@ -1467,12 +1482,17 @@ function plWeekHtml(byDay,today){
   return h+`</div>`}
 function plPanelHtml(byDay,taken){
   const T=(PL.tage||{})[plSel]||{vorschlaege:[]},sugs=(T.vorschlaege||[]).filter(s=>!taken.has(s.id)&&!plMark(s).removed&&!plMark(s).done).slice(0,5),sp=(byDay.speicher||[]).sort((a,b)=>(b.c||b.t)-(a.c||a.t));
-  const tabs=[['vor','Vorschläge',sugs.length],['ideen','Themenfindung',sp.length],['ueb','Überblick',''],['slides','Slides',E&&E.bestand?(E.bestand.luecken||[]).length||'':'']];
+  const lu=(E&&E.bestand&&E.bestand.luecken)||[];
+  const tabs=[['vor','Vorschläge',sugs.length],['ideen','Themenfindung',sp.length]];
   let h=`<div class="pltabs" role="tablist">${tabs.map(([k,l,n])=>`<button role="tab" data-pltab="${k}" aria-selected="${plTab===k}"${k==='ideen'?' data-pldrop="speicher"':''}>${l}${n!==''?` <b>${n}</b>`:''}</button>`).join('')}</div>`;
   if(!plTab)return h;
   h+=`<div class="plpanel">`;
-  if(plTab==='vor')h+=`<p class="plpsub">für ${esc(plDayName(plSel,true))}</p>`+(sugs.length?sugs.map(plSugRowC).join(''):'<p class="hint">Keine offenen Vorschläge.</p>');
-  if(plTab==='ideen')h+=`<div data-pldrop="speicher">${sp.map(plRowSp).join('')}</div>`+plAddForm(true);
+  if(plTab==='vor'){h+=`<p class="plpsub">für ${esc(plDayName(plSel,true))}</p>`+(sugs.length?sugs.map(plSugRowC).join(''):'<p class="hint">Keine weiteren Vorschläge.</p>');
+    if(lu.length){const all=plMore.has('lu');h+=`<h5 class="plh5">Slide-Updates <b>${lu.length}</b></h5>`+(all?lu:lu.slice(0,5)).map((l,i)=>`<div class="psug"><span class="ppill" style="--fc:${plFC('Slide')}">Slide</span><span class="tt">${esc(l.titel)} <small>${esc(l.kategorie)}</small></span><span></span><span class="sacts"><button class="pic ok" data-plslu="${i}" title="Auf ${esc(plDayName(plSel,true))} legen">+</button></span></div>`).join('')
+      +(lu.length>5?`<button class="plmore2" data-plmore="lu">${all?'weniger':'alle '+lu.length}</button>`:'')}}
+  if(plTab==='ideen'){const grp=plSpSort==='autor',srt=grp?sp.slice().sort((a,b)=>(!a.autor-!b.autor)||(a.autor||'').localeCompare(b.autor||'','de')||(b.c||b.t)-(a.c||a.t)):sp;let last=null;
+    h+=plAddForm(true)+`<div class="plsort"><span>Ordnen:</span><button data-plspsort="neu" aria-pressed="${!grp}">Neueste</button><button data-plspsort="autor" aria-pressed="${grp}">Autor</button></div><div data-pldrop="speicher">`
+     +srt.map(e=>{let g='';if(grp&&(e.autor||'')!==last){last=e.autor||'';g=`<h5 class="plh5">${esc(last||'Ohne Autor')} <b>${sp.filter(x=>(x.autor||'')===last).length}</b></h5>`}return g+plRowSp(e)}).join('')+`</div>`}
   if(plTab==='ueb'&&TH&&TH.ueberblick){const u=TH.ueberblick,fm=u.formate||{},today=plToday(),ago=d=>d?Math.round((new Date(today+'T12:00')-new Date(d+'T12:00'))/864e5):null;
     h+=`<div class="cols"><div><h5>Abdeckung</h5>${(u.abdeckung||[]).map(c=>`<div class="plcov" title="Grau: unsere Artikel · Orange: Radar-Themen"><span>${esc(c.liga)}</span><i><b style="width:${c.wir}%"></b><u style="left:${Math.min(99,c.lage)}%"></u></i><span class="hint">${c.wir}%</span></div>`).join('')}</div>
 <div><h5>Blinde Flecken</h5>${(TH.blinde_flecken||[]).length?(TH.blinde_flecken||[]).map(b=>`<div class="plcov" style="grid-template-columns:minmax(0,1fr) auto"><span>${esc(b.name)} <span class="hint">${esc(b.team)}</span></span><span class="hint">${b.artikel}</span></div>`).join(''):'<p class="hint">Keine</p>'}</div>
@@ -1497,7 +1517,8 @@ function renderPlan(){
   h+=`</div>`;
   const T=(PL.tage||{})[plSel]||{spiele:[],vorschlaege:[]},next=plAdd(plSel,1);
   const mine=(byDay[plSel]||[]).sort((a,b)=>(a.c||a.t)-(b.c||b.t));
-  let th=`<div class="ptab" data-pldrop="${plSel}">${mine.length?mine.map(e=>plRowC(e,today)).join(''):'<p class="empty">Noch nichts geplant.</p>'}</div>`+plAddForm(false);
+  const fx=plFest(plSel,mine,taken);
+  let th=`<div class="ptab" data-pldrop="${plSel}">${mine.map(e=>plRowC(e,today)).join('')}${fx.map(plGhostRow).join('')}${mine.length||fx.length?'':'<p class="empty">Noch nichts geplant.</p>'}</div>`+plAddForm(false);
   const gs=(T.spiele||[]).slice().sort((a,b)=>(a.zeit||'99').localeCompare(b.zeit||'99'));
   let tm=plAnlHtml(ents)+`<div class="plhd"><h3>Spiele</h3><span class="hint">${gs.length}</span></div>`+plGamesHtml(gs,ents,next);
   h+=`<div class="plgrid"><div class="plcol">${th}</div><div class="plcol pltm">${tm}</div></div>`+plPanelHtml(byDay,taken);
@@ -1522,6 +1543,13 @@ document.addEventListener('click',e=>{
   if(!EV||!e.target.closest('#sec-plan'))return;
   const ps=e.target.closest('[data-plstep]');if(ps){const n=+ps.dataset.plstep;plSel=plAdd(plSel,n);plWeek=plMon(plSel);plEdit='';renderPlan();return}
   const pn=e.target.closest('[data-plnow]');if(pn){plSel=plToday();plWeek=plMon(plSel);renderPlan();return}
+  const fxb=e.target.closest('[data-plfix]');if(fxb){const s=(((PL.tage||{})[plSel]||{}).fest||[]).find(x=>x.id===fxb.dataset.plfix);if(!s)return;
+    if(s.platzhalter){const f=document.querySelector('#pladd');if(f){f.format.value=s.format;f.titel.placeholder=s.titel+' für '+plDayName(plSel);f.titel.focus()}return}
+    plSave({titel:s.arbeitstitel||s.titel,format:s.format==='Slide-Update'?'Slide':s.format,ki:s.id,feat:s.feat||[],artikel:s.artikel||''});plFb(s,{done:true},'Übernommen');return}
+  const fxn=e.target.closest('[data-plfixno]');if(fxn){const s=(((PL.tage||{})[plSel]||{}).fest||[]).find(x=>x.id===fxn.dataset.plfixno);if(!s)return;
+    if(s.platzhalter){plFixNo.add(s.id);try{localStorage.setItem('bbw-fixno',JSON.stringify([...plFixNo].slice(-200)))}catch(_){}renderPlan()}else plFb(s,{removed:true},'Verworfen');return}
+  const slu=e.target.closest('[data-plslu]');if(slu){const l=((E&&E.bestand&&E.bestand.luecken)||[])[+slu.dataset.plslu];if(l){plSave({titel:l.titel,format:'Slide',feat:['fmt:Slide']});toast('Slide auf '+plDayName(plSel)+' gelegt')}return}
+  const so=e.target.closest('[data-plspsort]');if(so){plSpSort=so.dataset.plspsort;renderPlan();return}
   const tb=e.target.closest('[data-pltab]');if(tb){plTab=plTab===tb.dataset.pltab?'':tb.dataset.pltab;renderPlan();return}
   const as=e.target.closest('[data-plautset]');if(as){const x=plEntries().find(z=>z.id===as.dataset.plautset);if(x){plSend(Object.assign({},x,{op:'set',autor:as.dataset.a}));toast(as.dataset.a?'Autor: '+as.dataset.a:'Autor entfernt')}document.activeElement&&document.activeElement.blur();return}
   const sx=e.target.closest('[data-plstset]');if(sx){const x=plEntries().find(z=>z.id===sx.dataset.plstset);if(x){plSend(Object.assign({},x,{op:'set',status:sx.dataset.s}));toast(sx.dataset.s?'Stand: '+PLST[sx.dataset.s]:'Stand: offen')}document.activeElement&&document.activeElement.blur();return}
