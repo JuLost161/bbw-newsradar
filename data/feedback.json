@@ -1,5 +1,5 @@
 {
-"since": 1796664877,
+"since": 1796665926,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -3770,6 +3770,26 @@
 "title": "Larry Bird wird 70 | Bird wird 70: Die größten Momente der Celtics-Legende",
 "score": 70,
 "done": null,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "pO2ZnlhNhRKH",
+"t": 1796665926,
+"id": "gb-till_pape-2026",
+"kind": "event",
+"grade": null,
+"label": null,
+"comment": "",
+"feat": [
+"typ:Geburtstag",
+"quelle:DBB"
+],
+"parts": {},
+"title": "Till Pape wird 29",
+"score": 50,
+"done": true,
 "removed": null,
 "reasons": null,
 "ki": null
