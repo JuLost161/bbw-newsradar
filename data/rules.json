@@ -78,6 +78,46 @@
  },
  {
   "if": [
+   "title:jam"
+  ],
+  "unless": [],
+  "points": -20,
+  "reason": "Dunk-Clips wie 'throws down powerful jam' sind Videos ohne Artikel und wurden gestrichen, auch bei deutschen Spielern.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "title:dunk"
+  ],
+  "unless": [],
+  "points": -15.0,
+  "reason": "Dunk-Clips sind Videos ohne O-Töne und ohne News-Charakter.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "comp:NBA",
+   "src:ESPN",
+   "title:block"
+  ],
+  "unless": [
+   "title:trade"
+  ],
+  "points": -18.0,
+  "reason": "Kurze ESPN-Szenen-Clips wie 'denies ... with block' sind Videos, keine Artikel (Note 6).",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "title:Postgame"
+  ],
+  "unless": [],
+  "points": 12.0,
+  "reason": "Postgame-Videos enthalten O-Töne; bei für uns relevanten Teams wie den Magic wurden sie mit Note 2 bewertet.",
+  "kind": "news"
+ },
+ {
+  "if": [
    "title:Live",
    "title:Score"
   ],
@@ -104,6 +144,31 @@
   "unless": [],
   "points": -15.0,
   "reason": "Matchup-Vorberichte ohne neue Infos haben keinen News-Charakter.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "title:Observations"
+  ],
+  "unless": [],
+  "points": -10.0,
+  "reason": "Allgemeine Saison-Beobachtungen ohne konkreten Anlass sind keine News (Note 6).",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "comp:NBA",
+   "title:past"
+  ],
+  "unless": [
+   "ger:Schröder",
+   "ger:Nowitzki",
+   "ger:Franz Wagner",
+   "ger:Wagner",
+   "ger:Tristan da Silva"
+  ],
+  "points": -6.0,
+  "reason": "Kurze Spielzusammenfassungen ('X lead Lakers past Thunder') bringen nichts Neues; Spiele deckt die Redaktion selbst ab (Note 5).",
   "kind": "news"
  },
  {
@@ -144,6 +209,18 @@
  },
  {
   "if": [
+   "ger:Nowitzki"
+  ],
+  "unless": [
+   "title:Highlight",
+   "title:Highlights"
+  ],
+  "points": 15.0,
+  "reason": "Nowitzki-Artikel sind die mit Abstand meistgelesenen (Rang 1 und 2), ein Nowitzki-Zitat bekam Note 1 und lag trotzdem 38 Punkte zu niedrig.",
+  "kind": "news"
+ },
+ {
+  "if": [
    "ger:Schröder"
   ],
   "unless": [],
@@ -166,9 +243,12 @@
   "if": [
    "ger:Hartenstein"
   ],
-  "unless": [],
+  "unless": [
+   "title:jam",
+   "title:dunk"
+  ],
   "points": 12.0,
-  "reason": "Hartenstein-Themen werden gut benotet (zuletzt Note 2 bei einer Analyse) und tauchen in eigenen Schlagzeilen auf.",
+  "reason": "Hartenstein-Artikel werden gut benotet (Analysen mit Note 2); reine Video-Clips nicht.",
   "kind": "news"
  },
  {
@@ -186,6 +266,18 @@
  },
  {
   "if": [
+   "ger:Tristan da Silva"
+  ],
+  "unless": [
+   "src:FanDuel",
+   "title:Matchup"
+  ],
+  "points": 6.0,
+  "reason": "Da Silvas Rekordabend war der dritthäufigst gelesene Artikel, seine Aussagen zu Franz Wagner wurden umgesetzt.",
+  "kind": "news"
+ },
+ {
+  "if": [
    "title:NBA",
    "title:Europe"
   ],
@@ -198,9 +290,11 @@
   "if": [
    "star:Curry"
   ],
-  "unless": [],
+  "unless": [
+   "title:Spotify"
+  ],
   "points": 8.0,
-  "reason": "Curry steht im Fokus, wird durchweg gut benotet und häufig umgesetzt, besonders rund um seine Rückkehr.",
+  "reason": "Curry steht im Fokus, wird durchweg gut benotet und häufig umgesetzt, auch kuriose Geschichten wie über seinen Sohn.",
   "kind": "news"
  },
  {
@@ -228,7 +322,27 @@
   ],
   "unless": [],
   "points": 8.0,
-  "reason": "Wembanyama-Themen werden gut benotet (auch Kritik an ihm: Note 2) und regelmäßig selbst aufgegriffen.",
+  "reason": "Wembanyama-Themen werden gut benotet (auch Kritik an ihm: Note 2), regelmäßig umgesetzt und viel gelesen.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "star:Cooper Flagg"
+  ],
+  "unless": [],
+  "points": 5.0,
+  "reason": "Flagg-Meilensteine werden umgesetzt und gehören zu den meistgelesenen Artikeln.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "star:Flagg"
+  ],
+  "unless": [
+   "star:Cooper Flagg"
+  ],
+  "points": 5.0,
+  "reason": "Flagg-Meilensteine werden umgesetzt und gehören zu den meistgelesenen Artikeln (Kurzform).",
   "kind": "news"
  },
  {
@@ -271,8 +385,8 @@
    "ger:Steinbach"
   ],
   "unless": [],
-  "points": 4.0,
-  "reason": "Deutsche Youngster wie Steinbach sind für die Redaktion sehr relevant, sofern die Meldung aktuell ist.",
+  "points": 6.0,
+  "reason": "Deutsche Youngster wie Steinbach sind sehr relevant und werden viel gelesen (Rang 5), sofern die Meldung aktuell ist.",
   "kind": "news"
  },
  {
@@ -303,6 +417,15 @@
   "unless": [],
   "points": 5.0,
   "reason": "Trade-Planungen und Trade-Ziele von Teams werden mit Note 2-3 benotet und regelmäßig selbst aufgegriffen.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "title:gambling"
+  ],
+  "unless": [],
+  "points": 8.0,
+  "reason": "Der Wettskandal um Jontay Porter bekam Note 2 und wurde gleich mehrfach umgesetzt.",
   "kind": "news"
  },
  {
