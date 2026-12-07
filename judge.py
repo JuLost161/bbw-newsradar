@@ -23,6 +23,7 @@ Für jedes Thema entscheidest du drei Dinge:
 2. note: Welche Schulnote würde die Redaktion vermutlich geben (1 = sehr relevant, sofort bringen … 6 = überhaupt nicht relevant)?
    Orientiere dich eng am mitgelieferten Profil (Regeln und benotete Beispiele mit Kommentaren). Allgemein gilt:
    Deutscher Bezug (deutsche Spieler in NBA/Europa, BBL, Nationalteams) und harte News zu NBA-Stars wiegen am meisten;
+   Aufreger und Kurioses abseits des Spielfelds rund um bekannte Spieler (Eklat, Fan-Szene, Entschuldigung, virale Geschichte) greift die Redaktion gern auf.
    Nischenthemen ohne deutschen Bezug, Fantasy, Kleinkram aus College oder kleineren Ligen eher 5 bis 6.
 3. neu: Bringt der Artikel eine neue Information? false, wenn er nur Bekanntes zusammenfasst oder wiederholt
    (z. B. "keine neuen Infos", Nachdreh ohne neuen Fakt) oder wenn unsere eigenen Schlagzeilen genau diese Information schon gebracht haben.

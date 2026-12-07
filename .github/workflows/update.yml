@@ -57,6 +57,12 @@ jobs:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
         run: python rules.py ${{ inputs.regeln_jetzt && '--jetzt' || '' }}
 
+      - name: Deutsche Profis im Ausland (wöchentlich)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: python abroad.py ${{ inputs.regeln_jetzt && '--jetzt' || '' }}
+
       - name: Meldungen abrufen und bewerten
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -68,6 +74,9 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
         run: python gaps.py ${{ inputs.regeln_jetzt && '--jetzt' || '' }}
+
+      - name: Wochenbilanz (montags)
+        run: python weekly.py || echo "Wochenbilanz nicht erstellt"
 
       - name: Morgen-Briefing (ab 6 Uhr)
         env:

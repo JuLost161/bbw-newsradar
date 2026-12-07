@@ -60,7 +60,7 @@ def pull():
                                  "grade": grade, "label": e.get("label"), "comment": str(e.get("comment") or "")[:500],
                                  "feat": [str(f)[:80] for f in e.get("feat", [])][:20], "parts": parts,
                                  "title": str(e.get("title", ""))[:200], "score": e.get("score"), "done": done, "removed": removed,
-                                 "reasons": reasons})
+                                 "reasons": reasons, "ki": e.get("ki") if e.get("ki") in (1, 2, 3, 4, 5, 6) else None})
             db["since"] = max(int(db.get("since") or 0), int(m["time"]))
             new += 1
         except Exception:
@@ -92,7 +92,7 @@ def latest(db=None):
             s["done"], s["dt"] = e["done"], e["t"]
         if e.get("removed") is not None:
             s["removed"], s["rt"] = e["removed"], e["t"]
-        for k in ("feat", "parts", "title", "score"):
+        for k in ("feat", "parts", "title", "score", "ki"):
             if e.get(k):
                 s[k] = e[k]
         s["t"] = e["t"]

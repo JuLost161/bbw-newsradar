@@ -15,7 +15,8 @@ SYSTEM = """Du prüfst die Themenliste eines Basketball-Newsradars auf Doppelung
 Du bekommst Themen mit id und Schlagzeilen. Finde Gruppen von Themen, die über DASSELBE Ereignis oder dieselbe Nachricht berichten
 (z. B. dieselbe Verletzungsmeldung, derselbe Trade, dasselbe Zitat, dieselbe Rückkehr eines Spielers).
 Nicht zusammenfassen: verschiedene Nachrichten über denselben Spieler oder dasselbe Team (z. B. Curry-Verletzung und Curry-Spotify-Liste,
-Banchero-Trade-Idee und Banchero-Verletzung), verschiedene Spiele, allgemeine Analysen gegenüber konkreten Meldungen.
+Banchero-Trade-Idee und Banchero-Verletzung), verschiedene Spiele, allgemeine Analysen gegenüber konkreten Meldungen,
+neue Entwicklungen einer Geschichte (neues Spiel, neuer Fakt, nächster Schritt eines Transfers oder einer Verletzung) gegenüber der älteren Meldung.
 Gib nur Gruppen mit mindestens zwei ids zurück. Im Zweifel nicht zusammenfassen."""
 
 SCHEMA = {
@@ -152,7 +153,8 @@ und fassen dabei manchmal verschiedene Nachrichten zusammen. Du bekommst Paare a
 weiteren Schlagzeile desselben Bündels, wenn vorhanden mit dem Anfang der Artikeltexte. Antworte je Paar mit true nur, wenn beide über DIESELBE konkrete Nachricht berichten
 (dasselbe Ereignis, dieselbe Aussage, dieselbe Verletzung, derselbe Trade, dasselbe Spiel).
 Derselbe Spieler oder dasselbe Team allein reicht NICHT: „Curry verrät den Lieblingsspieler seines Sohnes“ und
-„Curry über seine Bindung zum verletzten Jimmy Butler“ sind verschiedene Nachrichten. Im Zweifel false."""
+„Curry über seine Bindung zum verletzten Jimmy Butler“ sind verschiedene Nachrichten. Auch eine neue Entwicklung derselben Geschichte
+(ein weiteres Spiel, ein neuer Fakt, der nächste Schritt eines Transfers, eine neue Diagnose) ist eine EIGENE Nachricht: false. Im Zweifel false."""
 SPLIT_SCHEMA = COVER_SCHEMA
 
 
@@ -219,3 +221,50 @@ def split_clusters(clusters):
             out.append(make([it])); split += 1
     status["herausgeloest"] = split
     return out, status
+
+
+MATCH_CACHE = os.path.join(HERE, ".cache", "covermatch.json")
+MATCH_SYSTEM = """Du ordnest die eigenen Artikel von basketball-world.news (deutsch) den Themen eines Newsradars zu (meist englische Schlagzeilen).
+Für jeden eigenen Artikel: Welches Radar-Thema behandelt DIESELBE Nachricht (dasselbe Ereignis, dieselbe Aussage, derselbe Transfer)?
+Derselbe Spieler oder dasselbe Team allein reicht nicht. Gib die id des Radar-Themas zurück oder "-", wenn keines passt. Im Zweifel "-"."""
+MATCH_SCHEMA = {"type": "object", "properties": {"matches": {"type": "array", "items": {
+    "type": "object", "properties": {"nr": {"type": "integer"}, "id": {"type": "string"}},
+    "required": ["nr", "id"], "additionalProperties": False}}}, "required": ["matches"], "additionalProperties": False}
+
+
+def match_coverage(out, bbw, cover):
+    """Erkennt Umsetzungen per Claude statt nur über gleiche Wörter (englisches Original vs. deutscher Artikel).
+    Jeder eigene Artikel wird einmal zugeordnet (Cache); cover(item, artikel) markiert das Thema als umgesetzt."""
+    try:
+        cache = json.load(open(MATCH_CACHE, encoding="utf-8"))
+    except Exception:
+        cache = {}
+    own = [b for b in bbw if "basketball-world.news" in (b.get("url") or "")]
+    todo = [b for b in own if b["url"] not in cache][:60]
+    status = {"neu_geprueft": len(todo)}
+    if todo:
+        import llm
+        if not llm.available():
+            return {"hinweis": "kein Claude-Zugang"}
+        radar = [{"id": x["id"], "schlagzeilen": [x["title"]] + [s["title"] for s in x["sources"][:3] if s["title"] != x["title"]][:2]} for x in out[:200]]
+        payload = {"eigene_artikel": [{"nr": i, "titel": b["title"]} for i, b in enumerate(todo)], "radar_themen": radar}
+        try:
+            data = llm.ask_json(MATCH_SYSTEM, json.dumps(payload, ensure_ascii=False), MATCH_SCHEMA)
+            ids = {x["id"] for x in out}
+            for m in data.get("matches", []):
+                if 0 <= m.get("nr", -1) < len(todo):
+                    cache[todo[m["nr"]]["url"]] = m["id"] if m.get("id") in ids else ""
+            for b in todo:  # nicht beantwortete gelten als geprüft ohne Treffer
+                cache.setdefault(b["url"], "")
+        except Exception as e:
+            status["fehler"] = str(e)[:120]
+        os.makedirs(os.path.dirname(MATCH_CACHE), exist_ok=True)
+        json.dump(dict(list(cache.items())[-3000:]), open(MATCH_CACHE, "w", encoding="utf-8"))
+    by = {x["id"]: x for x in out}
+    hits = 0
+    for b in own:
+        x = by.get(cache.get(b["url"]) or "")
+        if x and not x.get("covered"):
+            cover(x, b); hits += 1
+    status["neu_erkannt"] = hits
+    return status

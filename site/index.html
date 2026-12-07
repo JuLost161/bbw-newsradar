@@ -59,6 +59,9 @@ label.chk input{width:16px;height:16px;accent-color:var(--or)}
 .sc{font:700 38px/1 "Barlow Condensed",sans-serif;text-align:right;font-variant-numeric:tabular-nums}
 .sc small{display:block;font:500 11px Inter,sans-serif;color:var(--mute);margin-top:4px}
 .top .sc{color:var(--or)}.wichtig .sc{color:var(--navy)}.beobachten .sc,.rest .sc{color:var(--grey)}
+.askb{min-height:0;height:auto;padding:1px 8px;font-size:11.5px;font-weight:700;border-radius:10px;background:none;border:1px dashed #ffb300;color:#ffb300;cursor:pointer}
+.star{float:right;margin:-4px -4px 0 6px;background:none;border:0;min-height:0;height:auto;padding:2px 6px;font-size:21px;line-height:1;color:var(--mute);cursor:pointer}
+.star:hover,.star:focus-visible{color:#ffb300}.star[aria-pressed=true]{color:#ffb300}
 .srcline{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin-bottom:3px;font-size:13px;color:var(--mute)}
 .srcb{font:700 12px Inter,sans-serif;padding:2px 7px;border-radius:3px;background:var(--ink);color:var(--bg);text-decoration:none}
 .ttl{font-size:19.5px;font-weight:600;line-height:1.3;text-decoration:none}
@@ -444,7 +447,7 @@ function showAI(){
   $('ai-body').innerHTML=`<h2 id="ai-h">Was die KI gelernt hat</h2>
 <div class="bd">${h?`Letzte Analyse ${esc(day(h.at))} · ${h.comments} Kommentare · ${h.grades} Noten ohne Kommentar · ${h.covered} umgesetzte Themen`:`Bisher ${L.graded||0} benotete Themen und ${L.comments||0} Kommentare. Die nächste Tagesanalyse läuft ab 5 Uhr.`}</div>
 ${h?`<h3>Erkenntnisse</h3>${findings(h)}${changes(h)}`:''}
-${gapsHtml()}${balHtml()}${dropHtml()}
+${weekHtml()}${gapsHtml()}${abroadHtml()}${balHtml()}${dropHtml()}
 <h3>Aktive Regeln (${R.length})</h3>${R.length?`<ul>${R.map(r=>`<li>${pt(r.points)}${esc(r.reason)}</li>`).join('')}</ul>`:'<p class="bd">Noch keine Regeln.</p>'}
 <h3>Gewichtung der Bausteine</h3><p class="bd">1,00 = Standard. Gelernt aus ${L.graded||0} Noten${L.covered?' und '+L.covered+' umgesetzten Themen':''}${(L.graded||0)<8?'; die Gewichte passen sich ab 8 Noten an':''}.</p>
 <div class="wg">${Object.keys(WN).filter(k=>W[k]!==undefined).map(k=>`<span>${WN[k]}</span><div class="bar"><span style="left:${Math.min(50,W[k]/1.6*50)}%;right:${100-Math.max(50,W[k]/1.6*50)}%"></span></div><b>×${fmtW(W[k])}</b>`).join('')}</div>
@@ -461,6 +464,20 @@ ${st?`<p class="bd">Von ${st.eigene} eigenen Artikeln der letzten 30 Stunden hat
 ${(g.hints||[]).length?`<ul>${g.hints.map(h=>`<li>${esc(h)}</li>`).join('')}</ul>`:''}
 ${(g.missed||[]).length?`<details><summary>Verpasst oder zu weit unten (${g.missed.length})</summary><ul>${g.missed.map(m=>`<li><a href="${esc(safeUrl(m.url))}" target="_blank" rel="noopener">${esc(m.title)}</a>${m.score!==undefined?` <small>(Radar: ${m.score})</small>`:''}</li>`).join('')}</ul></details>`:''}
 ${(a.queries||[]).length||pp.length?`<p class="bd">Neu hinzugefügt: ${[...(a.queries||[]).map(q=>'Suche '+esc(q)),...pp.map(n=>esc(n))].join(' · ')}</p>`:''}`;
+}
+function weekHtml(){
+  const w=((D.learning||{}).weekly||[])[0];if(!w)return '';
+  const n=w.noten||{},v=w.vorwoche||{},c=w.abdeckung||{};
+  const cmp=(a,b,lowerBetter)=>b===undefined||b===null||a===undefined?'':` <small>(Vorwoche ${b}${a===b?'':(lowerBetter?a<b:a>b)?', besser':', schlechter'})</small>`;
+  return `<h3>Wochenbilanz (${esc(w.week.replace(/^\d+-W/,'KW '))})</h3><ul>
+${n.benotet?`<li>${n.benotet} Rückmeldungen: Bei ${n.im_zielbereich} % lag der Score schon im passenden Bereich der Note${cmp(n.im_zielbereich,v.im_zielbereich)}.</li>
+<li>Durchschnittlich ${String(n.abweichung).replace('.',',')} Punkte daneben${cmp(n.abweichung,v.abweichung,true)}; ${n.zu_hoch}× zu hoch, ${n.zu_niedrig}× zu niedrig.</li>`:'<li>Keine Noten in dieser Woche.</li>'}
+${n.ki_n?`<li>Die KI-Note traf bei ${n.ki_treffer} % von ${n.ki_n} benoteten Themen eure Note (±1).</li>`:''}
+${c.relevant?`<li>Von ${c.relevant} eigenen Artikeln (ohne eigene Formate) hatte das Radar ${c.oben} % weit oben, ${c.unten} % weit unten, ${c.verpasst} % gar nicht.</li>`:''}</ul>`;
+}
+function abroadHtml(){
+  const a=D.abroad||{},P=a.players||[];if(!P.length)return '';
+  return `<details><summary>Deutsche Profis im Ausland: ${P.length} Namen werden automatisch verfolgt</summary><ul>${P.map(p=>`<li>${esc(p.name)} <small>· ${esc(p.club)}${p.liga?' ('+esc(p.liga)+')':''}</small></li>`).join('')}</ul><p class="bd">Wöchentlich von der KI zusammengestellt; nur Namen, zu denen es in den letzten 30 Tagen Meldungen gab. Vereinsangaben nach KI-Wissen, bitte nicht ungeprüft übernehmen.</p></details>`;
 }
 function balHtml(){
   const B=Object.entries(D.sourceBalance||{}).filter(([,v])=>v.punkte||v.aus).sort((a,b)=>b[1].punkte-a[1].punkte);
@@ -526,6 +543,7 @@ function toggleMerk(id){
   else return;
   sendMerk(id);
   saveMerk();renderNews();
+  toast(merkAll[id].on?'★ Auf der Merkliste (oben)':'Von der Merkliste genommen');
 }
 async function syncMerk(){
   if(!who||!MT())return;
@@ -605,7 +623,7 @@ function sendFb(id,grade,comment){
   fb[id]={grade:g,comment:c,reasons:cur.reasons||[],t:Math.floor(Date.now()/1000)};try{localStorage.setItem('bbw-grade',JSON.stringify(fb))}catch(e){}
   const parts={};PART.forEach(([k])=>parts[k]=x.parts[k]);if(x.parts.R!==undefined)parts.R=x.parts.R;
   if(x._s0===undefined)x._s0=x.scoreRaw??x.score;
-  const evt={id,kind:'news',grade:g,comment:comment!==undefined?comment:'',feat:x.feat||[],parts,title:x.title,score:x._s0};
+  const evt={id,kind:'news',grade:g,comment:comment!==undefined?comment:'',feat:x.feat||[],parts,title:x.title,score:x._s0,ki:x.ki?x.ki.note:null};
   // Note sofort in den Score übersetzen (gleiche Bereiche wie newsradar.py, z. B. Note 2 -> mindestens 60)
   const B={1:[80,100],2:[60,79],3:[50,59],4:[35,49],5:[20,34],6:[0,19]}[g];
   x.score=B?Math.min(B[1],Math.max(B[0],x._s0)):x._s0;
@@ -661,8 +679,8 @@ function renderNews(){
     return `<article data-peek="${esc(x.id)}" class="item ${esc(x.tier)}${openSet.has(x.id)?' open':''}${peekSet.has(x.id)?' peek':''}${f.grade?' graded':''}${covd(x)?' done':''}${x.breaking?' breaking':''}">
 <div class="sc">${x.score}<small>${esc(ago(Date.now()-x.newestH*3600000))}</small></div>
 <div>
-<div class="srcline">${x.breaking?`<span class="brk"><i></i>BREAKING${x.breaking&&x.breaking!=='Score'?' · '+esc(String(x.breaking).toUpperCase()):''}</span><span class="known">bekannt seit ${esc(knownAt(x.known))}</span>`:''}${isDone(x.id)&&!(x.covered&&!x.covered.manual)?'<span class="okb">✓ Von uns umgesetzt</span>':''}${x.covered&&!x.covered.manual?`<span class="okb">✓ Bei uns online${x.covered.time?' · '+esc(new Date(x.covered.time).toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'})):''}</span>`:''}<a class="srcb" href="${esc(safeUrl(x.link))}" target="_blank" rel="noopener">${esc(x.source)}</a>${others.length?`<span>+ ${esc(others.slice(0,3).join(', '))}</span>`:''}${x.published?`<span>erschienen ${esc(new Date(x.published).toLocaleString('de-DE',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}))}</span>`:''}</div>
-<a class="ttl" href="${esc(safeUrl(x.link))}" target="_blank" rel="noopener"${x.aiTitle?` title="Original: ${esc(x.title)}"`:''}>${esc(x.aiTitle||x.title)}</a>
+<div class="srcline">${x.breaking?`<span class="brk"><i></i>BREAKING${x.breaking&&x.breaking!=='Score'?' · '+esc(String(x.breaking).toUpperCase()):''}</span><span class="known">bekannt seit ${esc(knownAt(x.known))}</span>`:''}${x.ask&&!f.grade?`<button class="askb" data-unfold="${esc(x.id)}" title="Score und KI-Einschätzung liegen weit auseinander. Eine Note hilft dem Algorithmus hier besonders.">Bitte benoten</button>`:''}${isDone(x.id)&&!(x.covered&&!x.covered.manual)?'<span class="okb">✓ Von uns umgesetzt</span>':''}${x.covered&&!x.covered.manual?`<span class="okb">✓ Bei uns online${x.covered.time?' · '+esc(new Date(x.covered.time).toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'})):''}</span>`:''}<a class="srcb" href="${esc(safeUrl(x.link))}" target="_blank" rel="noopener">${esc(x.source)}</a>${others.length?`<span>+ ${esc(others.slice(0,3).join(', '))}</span>`:''}${x.published?`<span>erschienen ${esc(new Date(x.published).toLocaleString('de-DE',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}))}</span>`:''}</div>
+<button class="star" data-merk="${esc(x.id)}" aria-pressed="${!!merk[x.id]}" title="${merk[x.id]?'Von der Merkliste nehmen':'Auf die Merkliste'}" aria-label="${merk[x.id]?'Von der Merkliste nehmen':'Auf die Merkliste'}">${merk[x.id]?'★':'☆'}</button><a class="ttl" href="${esc(safeUrl(x.link))}" target="_blank" rel="noopener"${x.aiTitle?` title="Original: ${esc(x.title)}"`:''}>${esc(x.aiTitle||x.title)}</a>
 ${fold?`<div class="foldrow"><span class="g g${f.grade}">Note ${f.grade}</span>${merk[x.id]?'<span class="mm">★ gemerkt</span>':''}${f.comment?`<span class="mycmt">„${esc(f.comment)}“</span>`:''}${(f.reasons||[]).length?`<span class="mycmt">${esc(f.reasons.join(' · '))}</span>`:''}<button class="donebtn" data-done="${esc(x.id)}" aria-pressed="${isDone(x.id)}">${isDone(x.id)?'✓ Umgesetzt':'Umgesetzt?'}</button><button class="unfold" data-unfold="${esc(x.id)}" aria-expanded="false">Aufklappen ▾</button><button class="rmvbtn" data-rmv="${esc(x.id)}" title="Aus den Vorschlägen streichen">✕ Streichen</button></div>${rmvOpen.has(x.id)?rmvHtml(x.id):''}`:`${x.summary?`<p class="sum">${esc(x.summary)}</p>`:''}
 <div class="tags"><span class="tag">${esc(x.comp)}</span><span class="tag">${esc(x.type)}</span>${x.german.slice(0,4).map(g=>`<span class="tag de">${esc(g)}</span>`).join('')}${x.ki?`<span class="tag ki" title="${esc(x.ki.grund)}">KI: Note ${x.ki.note}</span>${x.ki.neu?'':'<span class="tag old">Nichts Neues</span>'}`:''}</div>
 ${x.covered&&x.covered.url?`<div class="cov">↗ Unser Artikel: <a href="${esc(safeUrl(x.covered.url))}" target="_blank" rel="noopener">${esc(x.covered.title)}</a></div>`:''}

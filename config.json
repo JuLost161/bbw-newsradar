@@ -383,7 +383,10 @@
       "lang": "de",
       "q_score": 9,
       "basket": true
-    }
+    },
+    {"q": "site:acb.com OR site:gigantes.com when:1d", "lang": "es", "q_score": 6, "basket": true},
+    {"q": "site:pianetabasket.com OR site:sportando.basketball when:1d", "lang": "it", "q_score": 6, "basket": true},
+    {"q": "site:bebasket.fr OR site:basketeurope.com when:1d", "lang": "fr", "q_score": 6, "basket": true}
   ],
   "german_people": {
     "Franz Wagner": 40,

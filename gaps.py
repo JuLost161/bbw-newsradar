@@ -98,7 +98,9 @@ def run(force=False):
          "stats": {"eigene": len(own), "getroffen": hit, "weit_unten": len(low), "verpasst": len(missed), "eigenformat": eigen},
          "missed": (missed + low)[:30], "hints": [str(x)[:240] for x in data.get("hinweise", [])][:4],
          "added": {"queries": [q["q"] for q in added_q], "people": added_p},
-         "queries": (g.get("queries", []) + added_q)[-25:], "people": {**g.get("people", {}), **added_p}}
+         "queries": (g.get("queries", []) + added_q)[-25:], "people": {**g.get("people", {}), **added_p},
+         "history": ([h for h in g.get("history", []) if h["day"] != today] + [{"day": today, "eigene": len(own), "getroffen": hit,
+                      "weit_unten": len(low), "verpasst": len(missed), "eigenformat": eigen}])[-60:]}
     json.dump(g, open(PATH, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("Lücken-Analyse:", g["stats"], "neue Suchanfragen:", g["added"]["queries"], "neue Namen:", list(added_p))
 

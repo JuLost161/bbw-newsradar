@@ -36,6 +36,13 @@ except Exception:
     GAPS = {}
 for _n, _w in (GAPS.get("people") or {}).items():
     CFG["german_people"].setdefault(_n, _w)
+# Deutsche Profis im Ausland (abroad.py, wöchentlich von Claude genannt und über Google News bestätigt)
+try:
+    ABROAD = json.load(open(os.path.join(HERE, "data", "abroad.json"), encoding="utf-8"))
+except Exception:
+    ABROAD = {}
+for _p in ABROAD.get("players", []):
+    CFG["german_people"].setdefault(_p["name"], _p["gewicht"])
 PEOPLE = compile_dict(CFG["german_people"])
 CLUBS = compile_dict(CFG["german_clubs"])
 STARS = compile_dict(CFG["stars"])
@@ -56,14 +63,16 @@ SOURCE_COMP = {"Hoops Rumors": "NBA", "The Stein Line": "NBA", "CBS Sports NBA":
                "2. Basketball-Bundesliga": "ProA/DBBL", "Sportschau": "BBL", "Spiegel": "BBL"}
 
 NBA_DE = re.compile(r"Franz Wagner|Moritz Wagner|da Silva|Hartenstein|Schr[öo]e?der|Kleber|Hukporti|Steinbach", 0)
-BASKET = re.compile(r"basketball|basket|\bNBA\b|EuroLeague|\bBBL\b|\bDBB\b|dunk|rebound|three-pointer|Dreier|Korb|point guard|Playoffs|" + NBA_TEAMS, re.I)
+BASKET = re.compile(r"basketball|basket|baloncesto|pallacanestro|basketbol|Liga Endesa|\bACB\b|\bLBA\b|Betclic|\bNBA\b|EuroLeague|\bBBL\b|\bDBB\b|dunk|rebound|three-pointer|Dreier|Korb|point guard|Playoffs|" + NBA_TEAMS, re.I)
 
 TYPES = [  # (Typ, Punkte, Regex) – stärkster Treffer zählt
     ("Meinung", 3, re.compile(r"trade idea|mock trade|ranking (the|every)|power rankings|grades|overreaction|predictions?|bold take", re.I)),
-    ("Transfer offiziell", 20, re.compile(r"\bofficial(ly)?\b|offiziell|\bsigns? (with|a |to |contract|deal|extension|two-|three-|four-|five-|multi)|\bsigned (with|a|to)|\bsigning\b|unterschrieben|agree[sd]? to|\binks?\b|\bextension\b|verlängert|unterschreibt|unterzeichnet|wechselt|verpflichtet|Neuzugang|traded|acquire[sd]?|waive[sd]?|released|entlassen\b.*Spieler", re.I)),
-    ("Trainerwechsel", 18, re.compile(r"\bfired\b|dismiss|parts ways|head coach.*(hire|named)|Trainer.*(entlassen|gefeuert|trennt)|trennt sich|Trainerwechsel|neuer (Head)?[Cc]oach|neuer Trainer", re.I)),
-    ("Verletzung", 16, re.compile(r"injur|out for|sidelined|surgery|torn|sprain|fracture|ACL|Achilles|concussion|Verletz|fällt .*aus|Ausfall|Operation|Kreuzband|ruled? out|rule out|questionable|doubtful|day-to-day|Comeback nach|comeback from injury|return(s|ing)? from", re.I)),
+    ("Transfer offiziell", 20, re.compile(r"\bofficial(ly)?\b|offiziell|\bsigns? (with|a |to |contract|deal|extension|two-|three-|four-|five-|multi)|\bsigned (with|a|to)|\bsigning\b|unterschrieben|agree[sd]? to|\binks?\b|\bextension\b|verlängert|unterschreibt|unterzeichnet|wechselt|verpflichtet|Neuzugang|traded|acquire[sd]?|waive[sd]?|released|entlassen\b.*Spieler|fichaje|\bficha\b|renueva|ufficiale|ingaggia|rinnova|prolonge|\bsigne\b|officiel", re.I)),
+    ("Trainerwechsel", 18, re.compile(r"\bfired\b|dismiss|parts ways|head coach.*(hire|named)|Trainer.*(entlassen|gefeuert|trennt)|trennt sich|Trainerwechsel|neuer (Head)?[Cc]oach|neuer Trainer|destituid|destitución|nuevo entrenador|esonerat|nuovo allenatore|limogé|nouvel entraîneur", re.I)),
+    ("Verletzung", 16, re.compile(r"injur|out for|sidelined|surgery|torn|sprain|fracture|ACL|Achilles|concussion|Verletz|fällt .*aus|Ausfall|Operation|Kreuzband|ruled? out|rule out|questionable|doubtful|day-to-day|Comeback nach|comeback from injury|return(s|ing)? from|lesión|lesionad|infortunio|blessure|blessé", re.I)),
     ("Sperre/Strafe", 14, re.compile(r"suspend|suspension|\bfined\b|ejected|Sperre|gesperrt|Geldstrafe|Strafe", re.I)),
+    # Aufreger und Kurioses abseits des Spielfelds (Eklat, Fan-Szene, Entschuldigung, virale Geschichte) greift die Redaktion gern auf
+    ("Aufreger/Kurioses", 14, re.compile(r"apologi[sz]|entschuldigt|backlash|outrage|Empörung|empört|heckl|altercation|confront|goes after|scuffle|brawl|Schlägerei|Rangelei|geht auf .{0,30}los|\bviral\b|bizarre|kurios|skurril|hilarious|podcast|Instagram|TikTok|social media|trolled|\bmocks?\b|\bbeef\b|Seitenhieb|Eklat|Skandal|scandal|free tickets|Gratis-Tickets|Sparmaßnahme", re.I)),
     ("Gerücht", 12, re.compile(r"rumou?r|report(ed|edly)|interest(ed)? in|eyeing|targets?\b|could (sign|trade|land)|considering|trade (talks|market|candidate)|Gerücht|Interesse|soll\b|angeblich|Medienbericht|buhlt", re.I)),
     ("Rekord", 12, re.compile(r"record|career[- ]high|milestone|history|historic|first since|Rekord|Karrierebestwert|historisch|Meilenstein|Bestwert", re.I)),
     ("Kontroverse", 12, re.compile(r"racis|lawsuit|sue[sd]?\b|arrest|feud|slams?\b|blasts?\b|rips?\b|controvers|Eklat|Rassis|Streit|Ärger|Kritik|attackiert|wettert", re.I)),
@@ -89,7 +98,7 @@ def src_quality(name, fallback):
     return 3 if name.startswith("www.") or fallback is None else min(fallback, 4)
 
 SKILL = {"Meinung": "/feature", "Transfer offiziell": "/news", "Trainerwechsel": "/news", "Verletzung": "/news", "Sperre/Strafe": "/news",
-         "Gerücht": "/news", "Rekord": "/slideshow oder /news", "Kontroverse": "/news", "Stimmen/Analyse": "/news",
+         "Gerücht": "/news", "Aufreger/Kurioses": "/news", "Rekord": "/slideshow oder /news", "Kontroverse": "/news", "Stimmen/Analyse": "/news",
          "Spiel": "/spielbericht", "Meldung": "/news", "O-Töne (Verein)": "/news"}
 
 STOP = set(norm(w).lower() for w in """the and for with from that this after into over will have has his her their they them what when where while about more than just been were are was its it's who why how new news game games season team teams player players
@@ -167,8 +176,14 @@ def load_sources():
     jobs = []
     for f in CFG["feeds"]:
         jobs.append((f["name"], f["url"], f["q"], f.get("basket", False), False))
-    for g in CFG["google_news"] + [dict(g, q_score=6) for g in GAPS.get("queries", [])]:
-        p = {"en": "hl=en-US&gl=US&ceid=US:en", "de": "hl=de&gl=DE&ceid=DE:de"}[g["lang"]]
+    try:
+        import abroad
+        extra = abroad.queries([g["q"] for g in CFG["google_news"]])
+    except Exception:
+        extra = []
+    for g in CFG["google_news"] + [dict(g, q_score=6) for g in GAPS.get("queries", [])] + extra:
+        p = {"en": "hl=en-US&gl=US&ceid=US:en", "de": "hl=de&gl=DE&ceid=DE:de", "es": "hl=es&gl=ES&ceid=ES:es",
+             "it": "hl=it&gl=IT&ceid=IT:it", "fr": "hl=fr&gl=FR&ceid=FR:fr"}[g["lang"]]
         u = "https://news.google.com/rss/search?q=" + urllib.parse.quote(g["q"]) + "&" + p
         jobs.append(("Google News: " + g["q"], u, g["q_score"], g.get("basket", False), True))
     items, ok, failed = [], [], []
@@ -277,7 +292,7 @@ def score_item(it):
     for name, pts, r in TYPES:
         if r.search(it["title"]):
             ttype, T = name, pts; break
-    if ttype == "Transfer offiziell" and TYPES[4][2].search(it["title"]):
+    if ttype == "Transfer offiziell" and next(r for n, p, r in TYPES if n == "Gerücht").search(it["title"]):
         ttype, T = "Gerücht", 12
     noise = bool(NOISE.search(it["title"]))
     if noise: T -= 6
@@ -287,7 +302,7 @@ def score_item(it):
 
 # Halbwertszeit der Frische in Stunden je Nachrichtentyp: Eilmeldungen veralten schneller als Hintergrund und Stimmen
 HALF = {"Transfer offiziell": 20, "Trainerwechsel": 20, "Verletzung": 18, "Sperre/Strafe": 20, "Spiel": 14, "Gerücht": 24,
-        "Meldung": 30, "Kontroverse": 30, "Rekord": 36, "Stimmen/Analyse": 48, "Meinung": 60}
+        "Meldung": 30, "Kontroverse": 30, "Aufreger/Kurioses": 30, "Rekord": 36, "Stimmen/Analyse": 48, "Meinung": 60}
 def freshness(hours, ttype="Meldung"):
     return max(0.4, 0.5 ** (hours / HALF.get(ttype, 30)))
 
@@ -368,6 +383,9 @@ def main():
                 # Vor- und Nachname allein (2 gemeinsame Namen) reichen nicht, es braucht mehr Überschneidung
                 cf = conflict(it, x)
                 if cf == 2 or (cf and j < 0.6):
+                    continue
+                # neue Entwicklung derselben Geschichte (mehr als 18 Stunden später, nicht fast gleicher Titel) = eigenes Thema
+                if abs(it["age"] - c["items"][0]["age"]) > 18 and j < 0.6:
                     continue
                 if j >= 0.34 or (shared >= 3 and j >= 0.22) or (shared >= 2 and j >= 0.28):
                     best = c; break
@@ -473,6 +491,17 @@ def main():
         cstat = dedupe.verify_coverage(out, uncover)
     except Exception as e:
         cstat = {"fehler": str(e)[:100]}
+    def cover(x, b):  # von Claude erkannte Umsetzung: wie beim Wortvergleich Abzug und Markierung
+        x["covered"] = {"title": b["title"], "url": b["url"], "time": b["time"].isoformat() if b.get("time") else None, "ki": True}
+        if x["type"] != "O-Töne (Verein)":
+            x["score"] = int(round(x["score"] * 0.6)); x["parts"]["P"] = round(x["parts"]["P"] * 0.6, 2)
+            th = CFG["thresholds"]
+            x["tier"] = "top" if x["score"] >= th["top"] else "wichtig" if x["score"] >= th["wichtig"] else "beobachten" if x["score"] >= th["beobachten"] else "rest"
+    try:
+        import dedupe
+        cstat = {"wortvergleich": cstat, "ki": dedupe.match_coverage(out, bbw, cover)}
+    except Exception as e:
+        cstat = {"wortvergleich": cstat, "ki": {"fehler": str(e)[:100]}}
     # Artikeltexte (nur intern) für die oberen 60 und alle benoteten Themen: Grundlage für Bündelprüfung, Breaking,
     # Beschreibung, präzisen Titel und Lernanalyse
     def text_targets(L):
@@ -530,13 +559,15 @@ def main():
         import judge
         th = CFG["thresholds"]
         J, jstat = judge.judge([x for x in out if not (x.get("fb") or {}).get("grade")][:80], LEARN, [b["title"] for b in bbw])
-        drop = []
+        drop, unsure = [], []
         for x in out:
             u = J.get(x["id"])
             if not u or (x.get("fb") or {}).get("grade"): continue
             x["ki"] = {"note": u["note"], "neu": u["neu"], "grund": u["grund"]}
             if not u["news"] and not x.get("fb"):
                 drop.append(x); continue
+            gap = judge.BAND_MID[u["note"]] - x["score"]
+            if abs(gap) >= 20 and not x.get("fb"): unsure.append((abs(gap), x))
             r = judge.points(x["score"], u)
             x["parts"]["R"] = r
             x["score"] = max(0, min(100, x["score"] + r))
@@ -545,6 +576,10 @@ def main():
         out = [x for x in out if x["id"] not in ids]
         out.sort(key=lambda x: -x["score"])
         jstat["aussortiert"] = [x["title"][:90] for x in drop][:25]
+        # „Bitte benoten“: Wo System und KI weit auseinanderliegen, bringt eine Note dem Algorithmus am meisten
+        for _, x in sorted([t for t in unsure if t[1]["id"] not in ids and t[1]["score"] >= 30], key=lambda t: -t[0])[:8]:
+            x["ask"] = True
+        jstat["bitte_benoten"] = sum(1 for x in out if x.get("ask"))
     except Exception as e:
         jstat = {"fehler": str(e)[:100]}
     try:
@@ -556,7 +591,7 @@ def main():
         x.pop("articleDesc", None)
         x.pop("_text", None)  # Artikeltexte bleiben intern
     res = {"generated": NOW.isoformat(), "runtimeSec": round(time.time() - t0, 1), "articlesScanned": len(items),
-           "sourcesOk": ok, "sourcesFailed": failed, "bbwChecked": len(bbw), "feedbackTopic": CFG["feedback"]["topic"], "learning": {"graded": LEARN.n, "covered": LEARN.covered, "weights": LEARN.weights, "insights": insights_recent(), "comments": sum(1 for e in __import__("feedback").latest().values() if e["comment"]), "rules": [{k: r[k] for k in ("if", "unless", "points", "reason")} for r in LEARN.rules]}, "dateCheck": vstat, "summaryStatus": sstat, "dedupeStatus": dstat, "clusterCheck": kstat, "breakingCheck": bstat, "articleText": astat, "judgeStatus": jstat, "sourceBalance": BAL, "gaps": {k: GAPS.get(k) for k in ("day", "at", "stats", "missed", "hints", "added")}, "coverageCheck": cstat, "items": out[:160]}
+           "sourcesOk": ok, "sourcesFailed": failed, "bbwChecked": len(bbw), "feedbackTopic": CFG["feedback"]["topic"], "learning": {"graded": LEARN.n, "covered": LEARN.covered, "weights": LEARN.weights, "insights": insights_recent(), "weekly": (__import__("weekly").load(os.path.join(HERE, "data", "weekly.json"), []))[-4:][::-1], "comments": sum(1 for e in __import__("feedback").latest().values() if e["comment"]), "rules": [{k: r[k] for k in ("if", "unless", "points", "reason")} for r in LEARN.rules]}, "dateCheck": vstat, "summaryStatus": sstat, "dedupeStatus": dstat, "clusterCheck": kstat, "breakingCheck": bstat, "articleText": astat, "judgeStatus": jstat, "abroad": {"week": ABROAD.get("week"), "players": [{k: p[k] for k in ("name", "club", "liga")} for p in ABROAD.get("players", [])]}, "sourceBalance": BAL, "gaps": {k: GAPS.get(k) for k in ("day", "at", "stats", "missed", "hints", "added")}, "coverageCheck": cstat, "items": out[:160]}
     try:
         import results
         res.update(results.run(CFG))
