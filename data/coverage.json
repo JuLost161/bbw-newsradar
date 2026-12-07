@@ -476,5 +476,24 @@
 "Q": 4,
 "C": 0
 }
+},
+{
+"id": "1a8b97fc6a",
+"t": "2026-12-07T04:44:45.602496+00:00",
+"title": "Orlando Magic vs Cleveland Cavaliers | December 6, 2026 | NBA Matchup",
+"bbw": "NBA - Franz Wagner mit Gala im Schlussviertel: Orlando Magic setzen Siegesserie in Cleveland fort",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:theScore"
+],
+"parts": {
+"G": 16,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 6,
+"C": 0
+}
 }
 ]
