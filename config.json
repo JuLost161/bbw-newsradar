@@ -8,12 +8,6 @@
       "basket": true
     },
     {
-      "name": "The Stein Line",
-      "url": "https://marcstein.substack.com/feed",
-      "q": 10,
-      "basket": true
-    },
-    {
       "name": "Hoops Rumors",
       "url": "https://www.hoopsrumors.com/feed",
       "q": 7,
@@ -391,6 +385,13 @@
     {"q": "site:spox.com basketball when:2d", "lang": "de", "q_score": 6},
     {"q": "Basketball (Interview OR exklusiv) when:3d", "lang": "de", "q_score": 6}
   ],
+  "_termine_hinweis": "Feste Termine für die Leiste über den News. datum JJJJ-MM-TT, vorlauf = ab wie vielen Tagen vorher sie angezeigt werden (höchstens 21). Bitte ergänzen (Trade Deadline, DBB-Kader, Auslosungen …).",
+  "termine": [
+    {"datum": "2026-12-15", "text": "NBA: Die meisten im Sommer verpflichteten Free Agents sind ab heute tradebar, die Trade-Saison beginnt", "vorlauf": 10},
+    {"datum": "2027-01-05", "text": "NBA: Ab heute sind 10-Tages-Verträge möglich", "vorlauf": 7},
+    {"datum": "2027-01-10", "text": "NBA: Stichtag, an dem die Verträge für den Rest der Saison garantiert werden (Entlassungen davor)", "vorlauf": 7},
+    {"datum": "2027-01-15", "text": "NBA: Weitere Neuzugänge werden tradebar", "vorlauf": 7}
+  ],
   "german_people": {
     "Franz Wagner": 40,
     "Moritz Wagner": 34,
@@ -658,6 +659,8 @@
       "Defty",
       "Geiselsoder"
     ],
+    "_euroleague_top_hinweis": "Spiele zweier dieser Klubs gelten als EuroLeague-Topspiel und stehen in der Vorschau, auch ohne deutsche Beteiligung.",
+    "euroleague_top": ["Real Madrid", "Barcelona", "Olympiacos", "Panathinaikos", "Fenerbahce", "Monaco", "Anadolu Efes", "Zalgiris", "Partizan", "Crvena", "Maccabi", "Hapoel", "Valencia", "Dubai"],
     "_ncaa_hinweis": "Deutsche College-Spieler laut Redaktion (Slideshow, Stand 7.12.2026). Teamwechsel erkennt ncaa_scan.py selbst; neue Namen hier eintragen.",
     "ncaa_players": {
       "Ivan Kharchenkov": "Arizona Wildcats",

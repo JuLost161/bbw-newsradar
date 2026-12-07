@@ -353,6 +353,65 @@ def insights_recent():
         return []
 
 
+PERF_BASE = {"Nationalteams": 45, "NBA": 40, "EuroLeague": 38, "BBL": 30, "BBL-Pokal": 30, "EuroCup": 30, "Champions League": 28,
+             "NCAA": 30, "WNBA": 30, "G League": 28, "Ausland": 26}
+
+
+def performance_items(items, lines):
+    """Starke Leistungen deutscher Spieler (20+ Punkte, Double-Double, sehr hoher Game Score) als eigene Karte im Radar,
+    sofern es dazu noch keine Meldung gibt. Typ „Leistung“, Link zum Boxscore."""
+    prom = CFG["results"]["german_players"]
+    def fold(t):
+        return re.sub(r"[\u0300-\u036f]", "", unicodedata.normalize("NFKD", t or "")).lower()
+    recent = " ".join(fold(x["title"] + " " + " ".join(x.get("german") or [])) for x in items if (x.get("newestH") or 99) <= 30)
+    out, seen = [], set()
+    for l in sorted(lines, key=lambda l: -(l.get("perf") or 0)):
+        st = l.get("st") or {}
+        try:
+            start = datetime.fromisoformat(l["start"].replace("Z", "+00:00"))
+        except Exception:
+            continue
+        h = (NOW - start).total_seconds() / 3600
+        dd = sum(st.get(k, 0) >= 10 for k in ("pts", "reb", "ast", "stl", "blk"))
+        if not (0 < h <= 30) or l["name"] in seen or not (l["pts"] >= 20 or dd >= 2 or (l.get("perf") or 0) >= 15):
+            continue
+        last = fold(l["name"].split()[-1].rstrip("."))
+        if len(last) >= 4 and last in recent:  # dazu gibt es schon eine Meldung
+            continue
+        seen.add(l["name"])
+        bits = ["%d Punkte" % l["pts"]] + ["%d %s" % (st[k], n) for k, n in (("reb", "Rebounds"), ("ast", "Assists"), ("blk", "Blocks"), ("stl", "Steals")) if st.get(k, 0) >= 5]
+        title = "%s (%s): %s bei %s gegen %s" % (l["name"], l.get("team") or l["comp"], ", ".join(bits), "Sieg" if l.get("won") else "Niederlage", l.get("opp") or "?")
+        p = next((v for k, v in prom.items() if fold(k) == fold(l["name"])), 0.45)
+        score = int(min(90, PERF_BASE.get(l["comp"], 26) + min(30, l.get("perf") or 0) + 15 * p))
+        th = CFG["thresholds"]
+        src = "ESPN" if "espn." in (l.get("link") or "") else "Boxscore"
+        out.append({"id": "perf-" + hashlib.sha1((l.get("key", "") + l["name"]).encode()).hexdigest()[:8], "title": title,
+                    "link": l.get("link") or "", "source": src, "desc": "", "summary": "%s · %s, %s %s" % (l.get("text", ""), l.get("team", ""), "Sieg" if l.get("won") else "Niederlage", l.get("result", "")),
+                    "time": start.isoformat(), "firstSeenH": round(h, 1), "newestH": round(h, 1), "comp": l["comp"], "type": "Leistung",
+                    "german": [l["name"]], "stars": [], "feat": ["comp:" + l["comp"], "type:Leistung", "ger:" + l["name"]],
+                    "parts": {k: 0 for k in ("G", "K", "T", "S", "Q", "C", "L", "B", "V", "X", "R")} | {"F": 1, "P": 1, "N": 1},
+                    "learn": [], "sources": [{"name": src, "title": title, "link": l.get("link") or ""}], "score": score, "scoreRaw": score,
+                    "tier": "top" if score >= th["top"] else "wichtig" if score >= th["wichtig"] else "beobachten" if score >= th["beobachten"] else "rest",
+                    "perf": {"tags": l.get("tags") or [], "team": l.get("team"), "result": l.get("result"), "won": l.get("won")},
+                    "covered": None, "rival": None, "trend": None, "breaking": None})
+    return sorted(items + out[:6], key=lambda x: -x["score"])
+
+
+def termine():
+    """Feste Termine aus config.json (termine), die in den nächsten 21 Tagen anstehen; Hinweis ab „vorlauf“ Tagen davor."""
+    from zoneinfo import ZoneInfo
+    today = NOW.astimezone(ZoneInfo("Europe/Berlin")).date()
+    out = []
+    for t in CFG.get("termine", []):
+        try:
+            d = datetime.strptime(t["datum"], "%Y-%m-%d").date()
+        except Exception:
+            continue
+        if 0 <= (d - today).days <= min(21, t.get("vorlauf", 10)):
+            out.append({"datum": t["datum"], "text": t["text"], "tage": (d - today).days})
+    return sorted(out, key=lambda t: t["datum"])
+
+
 def main():
     global LEARN
     import feedback
@@ -523,6 +582,10 @@ def main():
         cstat = {"wortvergleich": cstat, "ki": dedupe.match_coverage(out, bbw, cover)}
     except Exception as e:
         cstat = {"wortvergleich": cstat, "ki": {"fehler": str(e)[:100]}}
+    try:  # neue Entwicklung zu einer Geschichte, die wir schon gebracht haben („weiterdrehen“)
+        fstat = dedupe.match_followups(out, bbw, NOW)
+    except Exception as e:
+        fstat = {"fehler": str(e)[:100]}
     # Artikeltexte (nur intern) für die oberen 60 und alle benoteten Themen: Grundlage für Bündelprüfung, Breaking,
     # Beschreibung, präzisen Titel und Lernanalyse
     def text_targets(L):
@@ -612,12 +675,17 @@ def main():
         x.pop("articleDesc", None)
         x.pop("_text", None)  # Artikeltexte bleiben intern
     res = {"generated": NOW.isoformat(), "runtimeSec": round(time.time() - t0, 1), "articlesScanned": len(items),
-           "sourcesOk": ok, "sourcesFailed": failed, "bbwChecked": len(bbw), "bbwApi": BBW_API, "feedbackTopic": CFG["feedback"]["topic"], "learning": {"graded": LEARN.n, "covered": LEARN.covered, "weights": LEARN.weights, "insights": insights_recent(), "readerHits": getattr(LEARN, "reader_hits", 0), "reader": (lambda d: [{"day": k, **v} for k, v in sorted(d.items())][-1:] if d else [])(__import__("reader").load().get("days", {})), "weekly": (__import__("weekly").load(os.path.join(HERE, "data", "weekly.json"), []))[-4:][::-1], "comments": sum(1 for e in __import__("feedback").latest().values() if e["comment"]), "rules": [{k: r[k] for k in ("if", "unless", "points", "reason")} for r in LEARN.rules]}, "dateCheck": vstat, "summaryStatus": sstat, "dedupeStatus": dstat, "clusterCheck": kstat, "breakingCheck": bstat, "articleText": astat, "judgeStatus": jstat, "abroad": {"week": ABROAD.get("week"), "players": [{k: p[k] for k in ("name", "club", "liga")} for p in ABROAD.get("players", [])]}, "sourceBalance": BAL, "gaps": {k: GAPS.get(k) for k in ("day", "at", "stats", "missed", "hints", "added")}, "coverageCheck": cstat, "items": out[:160]}
+           "sourcesOk": ok, "sourcesFailed": failed, "bbwChecked": len(bbw), "bbwApi": BBW_API, "feedbackTopic": CFG["feedback"]["topic"], "learning": {"graded": LEARN.n, "covered": LEARN.covered, "weights": LEARN.weights, "insights": insights_recent(), "readerHits": getattr(LEARN, "reader_hits", 0), "reader": (lambda d: [{"day": k, **v} for k, v in sorted(d.items())][-1:] if d else [])(__import__("reader").load().get("days", {})), "weekly": (__import__("weekly").load(os.path.join(HERE, "data", "weekly.json"), []))[-4:][::-1], "comments": sum(1 for e in __import__("feedback").latest().values() if e["comment"]), "rules": [{k: r[k] for k in ("if", "unless", "points", "reason")} for r in LEARN.rules]}, "dateCheck": vstat, "summaryStatus": sstat, "dedupeStatus": dstat, "clusterCheck": kstat, "breakingCheck": bstat, "articleText": astat, "judgeStatus": jstat, "abroad": {"week": ABROAD.get("week"), "players": [{k: p[k] for k in ("name", "club", "liga")} for p in ABROAD.get("players", [])]}, "sourceBalance": BAL, "gaps": {k: GAPS.get(k) for k in ("day", "at", "stats", "missed", "hints", "added")}, "coverageCheck": cstat, "followupCheck": fstat, "items": out[:160]}
     try:
         import results
         res.update(results.run(CFG))
     except Exception as e:  # Ergebnisse dürfen den News-Lauf nie blockieren
         res.update({"results": [], "germanLines": [], "resultSources": {"fehler": str(e)[:120]}})
+    try:
+        res["items"] = performance_items(res["items"], res.get("germanLines") or [])
+    except Exception as e:
+        res["perfStatus"] = {"fehler": str(e)[:100]}
+    res["termine"] = termine()
     path = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, "feed.json")
     json.dump(res, open(path, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     print("%d Artikel geprüft, %d Themen bewertet, %d Spiele, %d Quellen ok, %d fehlgeschlagen, %.0fs -> %s" % (len(items), len(out), len(res["results"]), len(ok), len(failed), time.time() - t0, path))

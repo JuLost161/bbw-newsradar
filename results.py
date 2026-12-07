@@ -606,6 +606,10 @@ def preview(rc, ger_team, star_team):
         names = norm(u["home"] + " " + u["away"])
         W = rc["comp_weights"].get(u["comp"], rc["comp_weights"]["Ausland"])
         D = 25 if "germany" in names or "deutschland" in names else round(max([v for k, v in clubs.items() if k in names] or [0]) * 0.6)
+        # Nur Relevantes: deutsche Beteiligung (Spieler, Klub, Nationalteam, Ligen in DE), jedes NBA-Spiel, EuroLeague-Topspiele
+        top = sum(any(norm(c) in norm(t) for c in rcfg.get("euroleague_top", [])) for t in (u["home"], u["away"])) == 2
+        if not (hg or ag or D or u["comp"] in DOMESTIC or u["comp"] == "NBA" or (u["comp"] == "EuroLeague" and top)):
+            continue
         score = min(100, round((W + D + min(24, 8 * len(hg + ag)) + min(10, 5 * len(stars))) * 1.5))
         out.append({**u, "germans": {"home": hg[:3], "away": ag[:3]}, "stars": stars[:3], "score": score})
     return sorted(out, key=lambda x: x["start"])

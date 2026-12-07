@@ -20,6 +20,7 @@ from collections import defaultdict
 HERE = os.path.dirname(os.path.abspath(__file__))
 PATH = os.path.join(HERE, "data", "feedback.json")
 RULES = os.path.join(HERE, "data", "rules.json")
+MANUAL = os.path.join(HERE, "data", "rules_manual.json")
 COVER = os.path.join(HERE, "data", "coverage.json")  # Themen, die basketball-world.news tatsächlich umgesetzt hat
 IMPLICIT = 0.5  # ein umgesetztes Thema zählt halb so viel wie eine Redaktionsnote
 CFG = json.load(open(os.path.join(HERE, "config.json"), encoding="utf-8"))
@@ -53,7 +54,7 @@ def pull():
             done = e.get("done") if isinstance(e.get("done"), bool) else None  # „von uns umgesetzt“ (manuell)
             removed = e.get("removed") if isinstance(e.get("removed"), bool) else None  # aus den Vorschlägen gestrichen
             reasons = [str(r)[:40] for r in e.get("reasons", []) if isinstance(r, str)][:6] if isinstance(e.get("reasons"), list) else None
-            if not e.get("id") or (grade is None and done is None and removed is None and not e.get("comment") and reasons is None and e.get("label") not in (*OLD, "clear")):
+            if not e.get("id") or (grade is None and done is None and removed is None and not e.get("comment") and reasons is None and e.get("label") not in (*OLD, "clear", "accept", "reject")):
                 continue
             parts = {k: float(v) for k, v in (e.get("parts") or {}).items() if k in COMPONENTS + ["R"] and isinstance(v, (int, float))}
             db["events"].append({"mid": m["id"], "t": m["time"], "id": str(e["id"])[:40], "kind": e.get("kind", "news"),
@@ -161,6 +162,10 @@ class Learner:
             self.rules = [r for r in json.load(open(RULES, encoding="utf-8")) if r.get("kind", "news") == kind]
         except Exception:
             self.rules = []
+        try:  # von der Redaktion übernommene Vorschläge aus der Wochenbilanz (weekly.py), bleiben dauerhaft
+            self.rules += [r for r in json.load(open(MANUAL, encoding="utf-8")) if r.get("kind", "news") == kind]
+        except Exception:
+            pass
 
     def _fit(self, rows, prior=20.0):
         """Gewichte der Bausteine aus den Noten (Ridge-Regression mit Vorwissen w = 1)."""

@@ -298,30 +298,49 @@ td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .toast.on{opacity:1}
 @media(max-width:1000px){body{display:block}main{display:block}.col{overflow:visible}.col+.col{border-left:0;border-top:2px solid var(--ink)}.colhead{top:0}.mwrap{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:560px){.item{grid-template-columns:minmax(0,1fr)}.sc{text-align:left;display:flex;align-items:baseline;gap:8px;font-size:30px}.sc small{display:inline;margin:0}}
+.dtabs,.rail{display:none}
+.termine{margin:8px 0;padding:8px 12px;border-left:4px solid var(--navy);background:color-mix(in srgb,var(--navy) 14%,transparent);font-size:13px}
+.perfb,.fupb{font-size:12px;font-weight:700;padding:1px 7px;border-radius:4px;color:#fff;background:var(--or)}.fupb{background:var(--navy)}
+.cov.fup{color:var(--ink)}
+.rbox{border:1px solid var(--rule);border-radius:6px;padding:10px 12px;margin-bottom:12px}
+.rbox h3{font-size:19px;margin-bottom:4px}
+.rrow{display:flex;justify-content:space-between;gap:10px;font-size:13px;padding:5px 0;border-top:1px solid var(--rule)}
+.rrow>span:last-child{text-align:right;flex:0 0 auto;max-width:45%}.rrow small{color:var(--mute)}.rrow .de{color:var(--or);font-weight:600}
+.rmore{background:none;border:0;padding:6px 0 0;color:var(--or);font-weight:700;min-height:0}
+#railmerk .merk{margin-top:0}
+@media(min-width:1001px){
+  .dtabs{display:flex;gap:2px;align-self:stretch;align-items:flex-end}
+  .dtabs button{border:0;border-bottom:3px solid transparent;border-radius:0;background:none;font:700 19px "Barlow Condensed",sans-serif;color:var(--mute);padding:0 10px}
+  .dtabs button[aria-current=true]{color:var(--ink);border-bottom-color:var(--or)}
+  body[data-view=news] main{grid-template-columns:minmax(0,2.3fr) minmax(280px,1fr)}
+  body[data-view=news] #sec-res{display:none}
+  body[data-view=news] .rail{display:block;padding-top:14px}
+  body[data-view=res] main{grid-template-columns:minmax(0,1fr)}
+  body[data-view=res] #sec-news{display:none}
+}
 </style>
 </head>
-<body>
+<body data-view="news">
 <header>
 <h1>BBW Newsradar</h1>
+<nav class="dtabs" aria-label="Bereiche"><button data-v="news" aria-current="true">News</button><button data-v="res" aria-current="false">Spiele und Ergebnisse</button></nav>
 <div class="status" id="status"><span>Lade Daten …</span></div>
 <button id="aibtn" class="iconbtn" title="KI-Erkenntnisse aus Noten und Kommentaren" aria-label="KI-Erkenntnisse aus Noten und Kommentaren"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1 2V16h5.2v-.2c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></svg><i class="ainew" id="ainew" hidden></i></button><button id="briefbtn" title="Morgen-Briefing öffnen" hidden>Briefing</button><button id="reload" title="Neuen Datenlauf starten"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>Aktualisieren</button>
 </header>
 <nav class="mtabs" aria-label="Bereiche"><button data-p="0" aria-current="true">News</button><button data-p="1">Ergebnisse</button></nav>
 
 <main>
-<section class="col" aria-labelledby="h-news">
+<section class="col" id="sec-news" aria-labelledby="h-news">
 <div class="colhead">
 <h2 id="h-news">News <small id="n-news"></small></h2>
 <div class="chips" id="tiers">
-<button class="chip c-top" data-t="top" aria-pressed="false"><b id="n-top">0</b>Jetzt aufgreifen</button>
-<button class="chip c-wichtig" data-t="wichtig" aria-pressed="false"><b id="n-wichtig">0</b>Wichtig</button>
-<button class="chip" data-t="beobachten" aria-pressed="false"><b id="n-beobachten">0</b>Beobachten</button>
-<button class="chip" data-t="rest" aria-pressed="false"><b id="n-rest">0</b>Rand</button>
+<button class="chip" data-s="t" aria-pressed="false">Neueste zuerst</button>
+<button class="chip" data-s="" aria-pressed="true">Nach Score</button>
 <button class="chip c-merk" data-t="merk" aria-pressed="false"><b id="n-merk">0</b>Merkliste</button>
 <button class="chip mfilt" data-sheet="nfilters" type="button">Filter</button>
 </div>
 <div class="filters" id="nfilters">
-<select id="fSort" aria-label="Sortierung"><option value="">Nach Score</option><option value="t">Neueste zuerst</option></select>
+<select id="fSort" aria-label="Sortierung" hidden><option value="">Nach Score</option><option value="t">Neueste zuerst</option></select>
 <select id="fComp" aria-label="Wettbewerb"><option value="">Alle Wettbewerbe</option></select>
 <input type="search" id="fQ" placeholder="Suche: Wagner, Bayern, Trade …" aria-label="Suche in News">
 <label class="chk"><input type="checkbox" id="fDe"> Deutscher Bezug</label>
@@ -329,11 +348,12 @@ td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 <label class="chk"><input type="checkbox" id="fGraded"> Benotete ausblenden</label>
 </div>
 </div>
+<div class="termine" id="termine" hidden></div>
 <details class="merk" id="merk" hidden><summary><span class="mstar">★</span> Merkliste <span id="merk-n"></span></summary><ul id="merk-list"></ul></details>
 <div id="list"><p class="empty">Meldungen werden geladen.</p></div>
 </section>
 
-<section class="col" aria-labelledby="h-res">
+<section class="col" id="sec-res" aria-labelledby="h-res">
 <div class="colhead">
 <h2 id="h-res">Ergebnisse <small id="n-res"></small></h2>
 <div class="sub" role="tablist"><button role="tab" data-v="ger" aria-selected="true">Spieler</button><button role="tab" data-v="games" aria-selected="false">Spiele</button></div>
@@ -351,6 +371,7 @@ td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 <div id="rlist" hidden></div>
 <div id="glist"></div>
 </section>
+<aside class="col rail" id="rail" aria-label="Kurzüberblick"><div id="railmerk"></div><div id="railbody"></div></aside>
 </main>
 
 <details class="method" id="methodik">
@@ -489,8 +510,14 @@ function weekHtml(){
 ${n.benotet?`<li>${n.benotet} Rückmeldungen: Bei ${n.im_zielbereich} % lag der Score schon im passenden Bereich der Note${cmp(n.im_zielbereich,v.im_zielbereich)}.</li>
 <li>Durchschnittlich ${String(n.abweichung).replace('.',',')} Punkte daneben${cmp(n.abweichung,v.abweichung,true)}; ${n.zu_hoch}× zu hoch, ${n.zu_niedrig}× zu niedrig.</li>`:'<li>Keine Noten in dieser Woche.</li>'}
 ${n.ki_n?`<li>Die KI-Note traf bei ${n.ki_treffer} % von ${n.ki_n} benoteten Themen eure Note (±1).</li>`:''}
-${c.relevant?`<li>Von ${c.relevant} eigenen Artikeln (ohne eigene Formate) hatte das Radar ${c.oben} % weit oben, ${c.unten} % weit unten, ${c.verpasst} % gar nicht.</li>`:''}</ul>`;
+${c.relevant?`<li>Von ${c.relevant} eigenen Artikeln (ohne eigene Formate) hatte das Radar ${c.oben} % weit oben, ${c.unten} % weit unten, ${c.verpasst} % gar nicht.</li>`:''}</ul>
+${(w.vorschlaege||[]).length?`<h3>Vorgeschlagene Regeln</h3><p class="bd">Aus den größten Abweichungen der Woche. Übernommene Regeln gelten ab dem nächsten Lauf dauerhaft.</p><ul class="rprop">${w.vorschlaege.map(v=>{const st=ruleDec[v.id]||v.status;return `<li><span class="pt ${v.points>0?'up':'dn'}">${v.points>0?'+':''}${Math.round(v.points)}</span>${esc(v.reason)} <small>(${esc(v.beleg||'')})</small><div class="foldrow">${st?`<b>${esc(st==='accept'?'übernommen':st==='reject'?'verworfen':st)}</b><button type="button" data-rule="${esc(v.id)}" data-act="${st==='übernommen'||st==='accept'?'reject':'accept'}">${st==='übernommen'||st==='accept'?'Doch verwerfen':'Doch übernehmen'}</button>`:`<button type="button" data-rule="${esc(v.id)}" data-act="accept">Übernehmen</button><button type="button" data-rule="${esc(v.id)}" data-act="reject">Verwerfen</button>`}</div></li>`}).join('')}</ul>`:''}`;
 }
+const ruleDec={};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-rule]');if(!b)return;
+  const id=b.dataset.rule,act=b.dataset.act;ruleDec[id]=act;
+  fetch('https://ntfy.sh/'+D.feedbackTopic,{method:'POST',body:JSON.stringify({id,kind:'rule',label:act})}).catch(()=>{});
+  const li=b.closest('li');li.querySelector('.foldrow').innerHTML=`<b>${act==='accept'?'übernommen':'verworfen'}</b> <small>wird beim nächsten Lauf wirksam</small>`;});
 function abroadHtml(){
   const a=D.abroad||{},P=a.players||[];if(!P.length)return '';
   return `<details><summary>Deutsche Profis im Ausland: ${P.length} Namen werden automatisch verfolgt</summary><ul>${P.map(p=>`<li>${esc(p.name)} <small>${[p.club,p.liga].filter(Boolean).map(esc).join(' · ')}</small></li>`).join('')}</ul><p class="bd">Wöchentlich von der KI zusammengestellt; nur Namen, zu denen es in den letzten 30 Tagen Meldungen gab. Vereinsangaben nach KI-Wissen, bitte nicht ungeprüft übernehmen.</p></details>`;
@@ -684,9 +711,9 @@ const openSet=new Set(),peekSet=new Set();  // peek: auf dem Handy per Antippen 
 $('merk').addEventListener('toggle',()=>$('tiers').querySelector('[data-t=merk]').setAttribute('aria-pressed',$('merk').open));
 function renderNews(){
   if(!D)return;
+  renderTermine();renderRail();
   const fc=$('fComp').value,q=$('fQ').value.trim().toLowerCase(),de=$('fDe').checked,nw=$('fNew').checked,hg=$('fGraded').checked;
   const base=D.items.filter(x=>{const f=fbOf(x);return !merk[x.id]&&!isRemoved(x)&&(!fc||x.comp===fc)&&(!de||x.german.length)&&(!nw||!covd(x))&&(!hg||!(f&&f.grade))&&(!q||(x.title+' '+(x.aiTitle||'')+' '+(x.summary||'')+' '+x.german.join(' ')+' '+x.sources.map(s=>s.title).join(' ')).toLowerCase().includes(q))});
-  for(const t of ['top','wichtig','beobachten','rest'])$('n-'+t).textContent=base.filter(x=>x.tier===t).length;
   $('n-merk')&&renderMerk();
   let L=tierSel?base.filter(x=>x.tier===tierSel):base;
   if($('fSort').value)L=[...L].sort((a,b)=>new Date(b.published||b.time)-new Date(a.published||a.time));
@@ -703,10 +730,11 @@ function renderNews(){
     return `<article data-peek="${esc(x.id)}" class="item ${esc(x.tier)}${openSet.has(x.id)?' open':''}${peekSet.has(x.id)?' peek':''}${f.grade?' graded':''}${covd(x)?' done':''}${x.breaking?' breaking':''}">
 <div class="sc">${x.score}<small>${esc(ago(Date.now()-x.newestH*3600000))}</small></div>
 <div>
-<div class="srcline">${x.breaking?`<span class="brk"><i></i>BREAKING${x.breaking&&x.breaking!=='Score'?' · '+esc(String(x.breaking).toUpperCase()):''}</span><span class="known">bekannt seit ${esc(knownAt(x.known))}</span>`:''}${x.rival&&x.rival.exklusiv?`<a class="rivb" href="${esc(safeUrl(x.rival.link))}" target="_blank" rel="noopener" title="${esc(x.rival.title)}">Exklusiv bei ${esc(x.rival.source)}</a>`:x.rival?`<span class="rivb soft" title="Hat das Thema schon">Schon bei: ${esc(x.rival.sources.join(', '))}</span>`:''}${x.trend?`<span class="trendb" title="${x.trend} Quellen in den ersten 2 Stunden">↗ Trend</span>`:''}${x.ask&&!f.grade?`<button class="askb" data-unfold="${esc(x.id)}" title="Score und KI-Einschätzung liegen weit auseinander. Eine Note hilft dem Algorithmus hier besonders.">Bitte benoten</button>`:''}${isDone(x.id)&&!(x.covered&&!x.covered.manual)?'<span class="okb">✓ Von uns umgesetzt</span>':''}${x.covered&&!x.covered.manual?`<span class="okb">✓ Bei uns online${x.covered.time?' · '+esc(new Date(x.covered.time).toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'})):''}</span>`:''}<a class="srcb" href="${esc(safeUrl(x.link))}" target="_blank" rel="noopener">${esc(x.source)}</a>${others.length?`<span>+ ${esc(others.slice(0,3).join(', '))}</span>`:''}${x.published?`<span>erschienen ${esc(new Date(x.published).toLocaleString('de-DE',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}))}</span>`:''}</div>
+<div class="srcline">${x.type==='Leistung'?`<span class="perfb">Leistung${x.perf&&x.perf.tags.length?' · '+esc(x.perf.tags.join(', ')):''}</span>`:''}${x.followup?`<span class="fupb" title="Neue Entwicklung zu einer Geschichte, die wir schon gebracht haben">Neue Entwicklung zu eurem Artikel</span>`:''}${x.breaking?`<span class="brk"><i></i>BREAKING${x.breaking&&x.breaking!=='Score'?' · '+esc(String(x.breaking).toUpperCase()):''}</span><span class="known">bekannt seit ${esc(knownAt(x.known))}</span>`:''}${x.rival&&x.rival.exklusiv?`<a class="rivb" href="${esc(safeUrl(x.rival.link))}" target="_blank" rel="noopener" title="${esc(x.rival.title)}">Exklusiv bei ${esc(x.rival.source)}</a>`:x.rival?`<span class="rivb soft" title="Hat das Thema schon">Schon bei: ${esc(x.rival.sources.join(', '))}</span>`:''}${x.trend?`<span class="trendb" title="${x.trend} Quellen in den ersten 2 Stunden">↗ Trend</span>`:''}${x.ask&&!f.grade?`<button class="askb" data-unfold="${esc(x.id)}" title="Score und KI-Einschätzung liegen weit auseinander. Eine Note hilft dem Algorithmus hier besonders.">Bitte benoten</button>`:''}${isDone(x.id)&&!(x.covered&&!x.covered.manual)?'<span class="okb">✓ Von uns umgesetzt</span>':''}${x.covered&&!x.covered.manual?`<span class="okb">✓ Bei uns online${x.covered.time?' · '+esc(new Date(x.covered.time).toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'})):''}</span>`:''}<a class="srcb" href="${esc(safeUrl(x.link))}" target="_blank" rel="noopener">${esc(x.source)}</a>${others.length?`<span>+ ${esc(others.slice(0,3).join(', '))}</span>`:''}${x.published?`<span>erschienen ${esc(new Date(x.published).toLocaleString('de-DE',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}))}</span>`:''}</div>
 <button class="star" data-merk="${esc(x.id)}" aria-pressed="${!!merk[x.id]}" title="${merk[x.id]?'Von der Merkliste nehmen':'Auf die Merkliste'}" aria-label="${merk[x.id]?'Von der Merkliste nehmen':'Auf die Merkliste'}">${merk[x.id]?'★':'☆'}</button><a class="ttl" href="${esc(safeUrl(x.link))}" target="_blank" rel="noopener"${x.aiTitle?` title="Original: ${esc(x.title)}"`:''}>${esc(x.aiTitle||x.title)}</a>
 ${fold?`<div class="foldrow"><span class="g g${f.grade}">Note ${f.grade}</span>${merk[x.id]?'<span class="mm">★ gemerkt</span>':''}${f.comment?`<span class="mycmt">„${esc(f.comment)}“</span>`:''}${(f.reasons||[]).length?`<span class="mycmt">${esc(f.reasons.join(' · '))}</span>`:''}<button class="donebtn" data-done="${esc(x.id)}" aria-pressed="${isDone(x.id)}">${isDone(x.id)?'✓ Umgesetzt':'Umgesetzt?'}</button><button class="unfold" data-unfold="${esc(x.id)}" aria-expanded="false">Aufklappen ▾</button><button class="rmvbtn" data-rmv="${esc(x.id)}" title="Aus den Vorschlägen streichen">✕ Streichen</button></div>${rmvOpen.has(x.id)?rmvHtml(x.id):''}`:`${x.summary?`<p class="sum">${esc(x.summary)}</p>`:''}
 <div class="tags"><span class="tag">${esc(x.comp)}</span><span class="tag">${esc(x.type)}</span>${x.german.slice(0,4).map(g=>`<span class="tag de">${esc(g)}</span>`).join('')}${x.ki?`<span class="tag ki" title="${esc(x.ki.grund)}">KI: Note ${x.ki.note}</span>${x.ki.neu?'':'<span class="tag old">Nichts Neues</span>'}`:''}</div>
+${x.followup?`<div class="cov fup">Bei uns am ${esc(new Date(x.followup.time).toLocaleDateString('de-DE',{day:'numeric',month:'numeric'}))}: <a href="${esc(safeUrl(x.followup.url))}" target="_blank" rel="noopener">${esc(x.followup.title)}</a>${x.followup.aufrufe?` · ${x.followup.aufrufe.toLocaleString('de-DE')} Aufrufe`:''}</div>`:''}
 ${x.covered&&x.covered.url?`<div class="cov">↗ Unser Artikel: <a href="${esc(safeUrl(x.covered.url))}" target="_blank" rel="noopener">${esc(x.covered.title)}</a></div>`:''}
 ${openSet.has(x.id)?`<div class="fbrow"><span>Relevanz:</span><span class="grades" role="group" aria-label="Note von 1 sehr relevant bis 6 nicht relevant">${[1,2,3,4,5,6].map(n=>`<button data-grade="${n}" data-id="${esc(x.id)}" aria-pressed="${f.grade===n}" title="${n===1?'sehr relevant':n===6?'überhaupt nicht relevant':'Note '+n}">${n}</button>`).join('')}</span><button data-merk="${esc(x.id)}" aria-pressed="${!!merk[x.id]}">${merk[x.id]?'★ Gemerkt':'☆ Merken'}</button><button class="donebtn" data-done="${esc(x.id)}" aria-pressed="${isDone(x.id)}">${isDone(x.id)?'✓ Umgesetzt':'Umgesetzt?'}</button><button class="rmvbtn" data-rmv="${esc(x.id)}" title="Aus den Vorschlägen streichen">✕ Streichen</button><button data-cmt="${esc(x.id)}">${f.comment?'Kommentar ändern':'Kommentar'}</button>${f.comment?`<span class="mycmt">„${esc(f.comment)}“</span>`:''}
 <form class="cmt" id="c-${esc(x.id)}" data-cform="${esc(x.id)}" hidden><input type="text" maxlength="400" placeholder="z. B. wenig relevant, bei den Nets zählt vor allem Moritz Wagner" value="${esc(f.comment||'')}" aria-label="Kommentar"><button>Senden</button></form>${chipsHtml(x.id,f.reasons||[])}${rmvOpen.has(x.id)?rmvHtml(x.id):''}</div>`:`<div class="foldrow">${merk[x.id]?'<span class="mm">★ gemerkt</span>':''}<button class="donebtn" data-done="${esc(x.id)}" aria-pressed="${isDone(x.id)}">${isDone(x.id)?'✓ Umgesetzt':'Umgesetzt?'}</button><button class="unfold" data-unfold="${esc(x.id)}" aria-expanded="false">Benoten ▾</button><button class="rmvbtn" data-rmv="${esc(x.id)}" title="Aus den Vorschlägen streichen">✕ Streichen</button></div>${rmvOpen.has(x.id)?rmvHtml(x.id):''}`}
@@ -715,6 +743,27 @@ ${openSet.has(x.id)?`<div class="fbrow"><span>Relevanz:</span><span class="grade
 </div></article>`}).join(''):'<p class="empty">Keine Meldungen für diese Filter.</p>';
 }
 
+// Termine-Leiste und Seitenleiste (nur Desktop: nächste Spiele, Deutsche zuletzt, Merkliste)
+function renderTermine(){
+  const t=D.termine||[],el=$('termine');el.hidden=!t.length;if(!t.length)return;
+  el.innerHTML='<b>Termine:</b> '+t.map(x=>`${x.tage===0?'heute':x.tage===1?'morgen':'in '+x.tage+' Tagen'} (${esc(new Date(x.datum+'T12:00').toLocaleDateString('de-DE',{weekday:'short',day:'numeric',month:'numeric'}))}): ${esc(x.text)}`).join(' · ');
+}
+function renderRail(){
+  const r=$('railbody');if(!r)return;
+  const up=[...(D.upcoming||[])].sort((a,b)=>new Date(a.start)-new Date(b.start));
+  const hm=d=>new Date(d).toLocaleString('de-DE',{weekday:'short',hour:'2-digit',minute:'2-digit',timeZone:'Europe/Berlin'});
+  const ger=u=>[...((u.germans||{}).home||[]),...((u.germans||{}).away||[])];
+  const L=(D.germanLines||[]).filter(l=>!l.dnp&&Date.now()-new Date(l.start)<36*36e5).sort((a,b)=>(b.perf||0)-(a.perf||0)).slice(0,5);
+  r.innerHTML=`<div class="rbox"><h3>Nächste Spiele</h3>${up.slice(0,7).map(u=>`<div class="rrow"><span><small>${esc(hm(u.start))}</small> ${esc(u.home)} – ${esc(u.away)}</span><span class="${ger(u).length?'de':''}">${esc(ger(u).join(', ')||u.comp)}</span></div>`).join('')||'<p class="meta">Keine Spiele in den nächsten drei Tagen.</p>'}<button class="rmore" data-go="next">Alle ${up.length} Spiele →</button></div>
+<div class="rbox"><h3>Deutsche zuletzt</h3>${L.map(l=>`<div class="rrow"><span class="de">${esc(l.name)}</span><span><small>${esc(l.comp)}</small> ${esc(l.tag||l.pts+' PTS')}</span></div>`).join('')||'<p class="meta">Keine Einsätze in den letzten 36 Stunden.</p>'}<button class="rmore" data-go="ger">Alle Ergebnisse →</button></div>`;
+}
+function setView(v){document.body.dataset.view=v;document.querySelectorAll('.dtabs button').forEach(b=>b.setAttribute('aria-current',b.dataset.v===v))}
+document.querySelector('.dtabs').addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(b)setView(b.dataset.v)});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(!b)return;setView('res');
+  const t=document.querySelector(`#sec-res .sub [data-v=${b.dataset.go==='next'?'games':'ger'}]`);t&&t.click();
+  if(b.dataset.go==='next'){daySel='next';dayAuto=false}
+  renderDays();renderRes();$('sec-res').scrollTop=0});
+(()=>{const mq=matchMedia('(min-width:1001px)'),place=()=>{const m=$('merk');if(mq.matches)$('railmerk').appendChild(m);else $('list').before(m)};mq.addEventListener('change',place);place()})();
 // ---------- Ergebnisse ----------
 const BALL='<svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.5" fill="#e2571c" stroke="#7a2b08" stroke-width="1.2"/><path d="M1.5 12h21M12 1.5v21M4.6 4.6c3.2 3.2 3.2 11.6 0 14.8M19.4 4.6c-3.2 3.2-3.2 11.6 0 14.8" fill="none" stroke="#7a2b08" stroke-width="1.2"/></svg>';
 const LOGO={'NBA':['nba','NBA'],'BBL':['bbl','BBL'],'BBL-Pokal':['pokal','BBL<small>POKAL</small>'],'EuroLeague':['el','EL'],'EuroCup':['ec','EC'],'Champions League':['bcl','BCL'],'FIBA Europe Cup':['fec','FEC'],'Nationalteams':['nat','FIBA'],'NCAA':['ncaa','NCAA'],'G League':['gl','G-L'],'WNBA':['wnba','WNBA'],'DBBL':['dbbl','DBBL']};
@@ -829,7 +878,9 @@ document.querySelector('.sub').addEventListener('click',e=>{const b=e.target.clo
   });
 })();
 $('days').addEventListener('click',e=>{const b=e.target.closest('[data-day]');if(!b)return;daySel=b.dataset.day;dayAuto=false;renderDays();renderRes()});
-$('tiers').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;if(b.dataset.t==='merk'){const m=$('merk');if(!m.hidden){m.open=!m.open;if(m.open)m.scrollIntoView({block:'nearest',behavior:'smooth'})}return}tierSel=tierSel===b.dataset.t?'':b.dataset.t;document.querySelectorAll('#tiers .chip').forEach(x=>x.setAttribute('aria-pressed',x.dataset.t===tierSel));renderNews()});
+$('tiers').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;if(b.dataset.t==='merk'){const m=$('merk');if(!m.hidden){m.open=!m.open;if(m.open)m.scrollIntoView({block:'nearest',behavior:'smooth'})}return}if(b.dataset.s===undefined)return;setSort(b.dataset.s);renderNews()});
+function setSort(v){$('fSort').value=v;try{localStorage.setItem('bbwSort',v)}catch(e){}document.querySelectorAll('#tiers [data-s]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.s===v))}
+try{setSort(localStorage.getItem('bbwSort')||'')}catch(e){}
 ['fSort','fComp','fQ','fDe','fNew','fGraded'].forEach(id=>$(id).addEventListener('input',renderNews));
 ['rSort','rComp','rQ','rDe'].forEach(id=>$(id).addEventListener('input',renderRes));
 

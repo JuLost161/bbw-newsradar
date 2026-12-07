@@ -270,3 +270,65 @@ def match_coverage(out, bbw, cover):
             cover(x, b); hits += 1
     status["neu_erkannt"] = hits
     return status
+
+
+FOLLOW_CACHE = os.path.join(HERE, ".cache", "followups.json")
+FOLLOW_SYSTEM = """Du hilfst der Redaktion von basketball-world.news (deutsch), Geschichten weiterzudrehen.
+Du bekommst eigene Artikel der letzten Tage (nr) und neue Radar-Themen (id, meist englische Schlagzeilen).
+Finde Radar-Themen, die eine NEUE ENTWICKLUNG zu einer Geschichte sind, die wir schon gebracht haben: derselbe Vorgang,
+aber mit neuem Stand (Vertrag unterschrieben nach Gerücht, Diagnose nach Verletzung, Reaktion auf eine Aussage,
+Debüt nach Verpflichtung). Nicht: dieselbe Nachricht noch einmal; nur derselbe Spieler ohne Bezug zur Geschichte.
+Gib Paare zurück (id des Radar-Themas, nr unseres Artikels). Im Zweifel weglassen."""
+FOLLOW_SCHEMA = {"type": "object", "properties": {"paare": {"type": "array", "items": {
+    "type": "object", "properties": {"id": {"type": "string"}, "nr": {"type": "integer"}},
+    "required": ["id", "nr"], "additionalProperties": False}}}, "required": ["paare"], "additionalProperties": False}
+
+
+def match_followups(out, bbw, now):
+    """Markiert Radar-Themen als neue Entwicklung zu einem eigenen Artikel der letzten 4 Tage (x["followup"]).
+    Jedes Thema wird einmal geprüft (Cache)."""
+    try:
+        cache = json.load(open(FOLLOW_CACHE, encoding="utf-8"))
+    except Exception:
+        cache = {}
+    own, seen = [], set()
+    for b in sorted(bbw, key=lambda b: b.get("time") or now, reverse=True):
+        if ("basketball-world.news" in (b.get("url") or "") or b.get("own")) and b["title"] not in seen \
+                and b.get("time") and (now - b["time"]).total_seconds() < 4 * 86400:
+            seen.add(b["title"]); own.append(b)
+    own = own[:80]
+    cand = [x for x in out[:80] if not x.get("covered") and x["score"] >= 30]
+    todo = [x for x in cand if x["id"] not in cache][:40]
+    status = {"neu_geprueft": len(todo)}
+    if todo and own:
+        import llm
+        if not llm.available():
+            return {"hinweis": "kein Claude-Zugang"}
+        payload = {"eigene_artikel": [{"nr": i, "titel": b["title"], "tag": b["time"].strftime("%d.%m.")} for i, b in enumerate(own)],
+                   "radar_themen": [{"id": x["id"], "schlagzeile": x["title"]} for x in todo]}
+        try:
+            data = llm.ask_json(FOLLOW_SYSTEM, json.dumps(payload, ensure_ascii=False), FOLLOW_SCHEMA)
+            for x in todo:
+                cache[x["id"]] = None
+            for p in data.get("paare", []):
+                if p.get("id") in cache and 0 <= p.get("nr", -1) < len(own):
+                    b = own[p["nr"]]
+                    cache[p["id"]] = {"title": b["title"], "url": b["url"], "time": b["time"].isoformat()}
+        except Exception as e:
+            status["fehler"] = str(e)[:120]
+        os.makedirs(os.path.dirname(FOLLOW_CACHE), exist_ok=True)
+        json.dump(dict(list(cache.items())[-3000:]), open(FOLLOW_CACHE, "w", encoding="utf-8"), ensure_ascii=False)
+    try:
+        import reader
+        hits = reader.recent(14)
+    except Exception:
+        hits = []
+    n = 0
+    for x in cand:
+        f = cache.get(x["id"])
+        if f:
+            v = next((a.get("aufrufe") for _, _, a in hits if reader.same(a["titel"], f["title"])), None)
+            x["followup"] = {**f, **({"aufrufe": v} if v else {})}
+            n += 1
+    status["markiert"] = n
+    return status

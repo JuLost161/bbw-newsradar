@@ -127,7 +127,7 @@ def run(force=False):
     if not llm.available():
         done.update({"open": comments}); json.dump(done, open(PENDING, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         print("kein Claude-Zugang, Analyse wartet"); return
-    payload = {"bestehende_regeln": rules, "kommentare": comments, "noten_ohne_kommentar": grades[-150:],
+    payload = {"bestehende_regeln": rules, "feste_regeln_der_redaktion_nicht_wiederholen": load(feedback.MANUAL, []), "kommentare": comments, "noten_ohne_kommentar": grades[-150:],
                "von_uns_umgesetzte_radar_themen": covered, "unsere_schlagzeilen_14_tage": headlines,
                "leser_hits": [{"tag": d, "rang": r + 1, "titel": a["titel"], "aufrufe": a["aufrufe"]} for d, r, a in reader_recent()]}
     data = llm.ask_json(SYSTEM, json.dumps(payload, ensure_ascii=False), SCHEMA)
