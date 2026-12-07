@@ -2064,5 +2064,46 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "8aa2656639",
+"t": "2026-12-07T19:33:32.480534+00:00",
+"title": "NBA rumors: Anthony Davis to Blazers, Kevin Love to 76ers, Brook Lopez to Raptors",
+"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:FanSided",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 44
+},
+{
+"id": "d9e8f1905f",
+"t": "2026-12-07T19:33:32.480534+00:00",
+"title": "Michael Jordan gifts $20 million to NBA Players Legacy Fund",
+"bbw": "Historische 20-Millionen-Dollar-Spende: Michael Jordan hilft ehemaligen NBA-Profis",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ESPN"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 9,
+"C": 15
+},
+"score": 34
 }
 ]
