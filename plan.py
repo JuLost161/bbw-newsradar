@@ -149,7 +149,8 @@ def pull_entries(cfg, db):
                 ent[eid] = {"id": eid, "t": t, "datum": str(e.get("datum", ""))[:10], "titel": str(e.get("titel", ""))[:200],
                             "format": e.get("format") if e.get("format") in FORMATE else "Sonstiges",
                             "artikel": re.sub(r"\D", "", str(e.get("artikel") or ""))[:9], "ki": str(e.get("ki") or "")[:40],
-                            "feat": [str(f)[:80] for f in (e.get("feat") or [])][:12], "verschoben": min(99, int(e.get("verschoben") or 0))}
+                            "feat": [str(f)[:80] for f in (e.get("feat") or [])][:12], "verschoben": min(99, int(e.get("verschoben") or 0)),
+                            "status": e.get("status") if e.get("status") in ("angefragt", "termin", "gefuehrt") else ""}
             db["since"] = max(int(db.get("since") or 0), int(m["time"]))
             n += 1
         except Exception:
@@ -233,7 +234,7 @@ def learn_from_entries(cfg, db):
 SAISON = os.path.join(HERE, ".cache", "saison.json")
 ANKER_NAME = {"nba_start": "NBA-Saisonstart", "nba_mitte": "Hälfte der NBA-Hauptrunde", "nba_ende": "Ende der NBA-Hauptrunde", "play_in": "Play-In",
               "playoffs": "Playoff-Start", "finals_ende": "Ende der Finals", "ncaa_turnier": "Start March Madness", "ncaa_ende": "NCAA-Finale",
-              "nba_cup_halbfinale": "NBA-Cup-Halbfinals", "nba_cup_finale": "NBA-Cup-Finale", "weihnachten": "Christmas Games",
+              "nba_cup_halbfinale": "NBA-Cup-Halbfinals", "montag": "Wochenstart", "nba_cup_finale": "NBA-Cup-Finale", "weihnachten": "Christmas Games",
               "trade_deadline": "Trade-Deadline", "all_star": "All-Star Game", "bbl_pokal_ff": "Pokal-Final-Four", "el_ff": "EuroLeague Final Four",
               "draft": "NBA-Draft", "free_agency": "Start Free Agency", "bbl_start": "BBL-Saisonstart", "el_start": "EuroLeague-Start", "dbb_turnier": "DBB-Turnier"}
 SONDER = {}  # Datum -> Spielplan-Hinweis (z. B. „NBA Paris Game“)
@@ -295,18 +296,40 @@ def serien(cfg, days, games):
     """Vorschläge aus den wiederkehrenden Serien (config „serien“), jeweils relativ zum offiziellen Ankerdatum."""
     anker = saison_anker(cfg, games)
     out = defaultdict(list)
+    # wöchentlicher Anker „montag“: jeder Montag der NBA-Hauptrunde (z. B. TV-Übersicht auffrischen)
+    for a0, a1 in zip(anker.get("nba_start", []), anker.get("nba_ende", [])):
+        d0 = max(date.fromisoformat(a0), TODAY - timedelta(days=7))
+        while d0 <= min(date.fromisoformat(a1), TODAY + timedelta(days=70)):
+            if d0.weekday() == 0:
+                anker.setdefault("montag", []).append(d0.isoformat())
+            d0 += timedelta(days=1)
+    listen = {"nba_teams": sorted(t["name"] for t in load(os.path.join(HERE, ".cache", "teams.json"), {}).get("teams", []) if t["comp"] == "NBA")}
     for sv in cfg.get("serien", []):
         for a in anker.get(sv["anker"], []):
-            d = (date.fromisoformat(a) + timedelta(days=sv["tage"])).isoformat()
-            if d not in days:
-                continue
-            n = abs(sv["tage"])
-            rel = "am Tag selbst" if not n else "%d %s %s" % (n, "Tag" if n == 1 else "Tage", "vorher" if sv["tage"] < 0 else "danach")
-            name = SONDER.get(a) or ANKER_NAME.get(sv["anker"], sv["anker"].replace("_", " "))
-            titel = sv["titel"].replace("NBA in Europa", SONDER[a]) if a in SONDER else sv["titel"]
-            out[d].append({"id": ("se-%s-%s-%s" % (sv["anker"], a, re.sub(r"[^a-z]", "", sv["titel"].lower())[:6]))[:40], "typ": "Serie", "format": sv["format"],
-                           "titel": titel, "warum": ["Wiederkehrende Serie: %s am %s.%s. (%s), Datum offiziell" % (name, a[8:10], a[5:7], rel)],
-                           "score": 62, "feat": ["typ:serie", "fmt:" + sv["format"], "comp:" + sv.get("liga", ""), "serie:" + sv["anker"]]})
+            werte = listen.get(sv["liste"]) or cfg.get(sv["liste"], []) if sv.get("liste") else [None]
+            for i, x in enumerate(werte):
+                tage = sv["tage"] + i * sv.get("abstand", 1)
+                d = (date.fromisoformat(a) + timedelta(days=tage)).isoformat()
+                if d not in days:
+                    continue
+                n = abs(tage)
+                rel = "am Tag selbst" if not n else "%d %s %s" % (n, "Tag" if n == 1 else "Tage", "vorher" if tage < 0 else "danach")
+                name = SONDER.get(a) or ANKER_NAME.get(sv["anker"], sv["anker"].replace("_", " "))
+                titel = sv["titel"].replace("NBA in Europa", SONDER[a]) if a in SONDER else sv["titel"]
+                fmt = sv["format"]
+                if x is not None:
+                    fmt = "Slide" if re.match(r"\s*slide\s*:", x, re.I) else fmt
+                    titel = titel.replace("{x}", re.sub(r"^\s*slide\s*:\s*", "", x, flags=re.I))
+                auff = bool(sv.get("artikel"))
+                warum = ["%s: %s am %s.%s. (%s)%s" % (("Wöchentlich auffrischen" if sv["anker"] == "montag" else "Jährlich auffrischen") if auff else "Wiederkehrende Serie", name, a[8:10], a[5:7], rel,
+                                                     "" if sv["anker"] == "montag" else ", Datum offiziell")]
+                if sv.get("quelle"):
+                    warum.append(sv["quelle"])
+                key = re.sub(r"[^a-z0-9]", "", (sv.get("artikel") or "") + (x or sv["titel"]).lower())[:8]
+                out[d].append({"id": ("se-%s-%s-%s" % (sv["anker"][:10], a[2:], key))[:40], "typ": "Auffrischen" if auff else "Serie", "format": fmt,
+                               "titel": titel + (" (%s)" % sv["artikel"] if auff else ""), "artikel": sv.get("artikel", ""), "warum": warum,
+                               "score": 66 if auff else 62,
+                               "feat": ["typ:serie", "fmt:" + fmt, "comp:" + sv.get("liga", ""), "serie:" + sv["anker"]] + (["fmt:Slide-Update"] if auff else [])})
     return out, anker
 
 
@@ -493,6 +516,46 @@ def wichtig(g, top):
     return False
 
 
+# ---------------------------------------------------------------- Wochenziel
+ZIEL_EL = r"euroleague|\bel\b|\b(" + "|".join(EL_TEAMS) + r")\b"
+ZIEL_TEXT = ("Nachdreh", "SEO", "Slide")
+
+
+def ziel(e, feat=()):
+    """Zählt ein Eintrag fürs Wochenziel? „bbl“ = BBL-Exklusiv, „el“ = EuroLeague-Story (keine Nachdrehs, SEO, Slides)."""
+    if e.get("format") in ZIEL_TEXT:
+        return None
+    t = e.get("titel", "").lower()
+    if "comp:EuroLeague" in feat or re.search(ZIEL_EL, t):
+        return "el"
+    if "comp:BBL" in feat or re.search(r"\bbbl\b|" + DE_KLUBS, t, re.I):
+        return "bbl"
+    return None
+
+
+def wochenziel(cfg, db, vor):
+    """Ziel der Redaktion (Loop „Themenideen“): je Woche mindestens ein BBL-Exklusiv und eine EuroLeague-Story.
+    Fehlt eins, rücken passende Vorschläge der Woche nach oben."""
+    weeks = defaultdict(set)
+    for e in db.get("eintraege", {}).values():
+        if e.get("geloescht") or not re.match(r"\d{4}-", e.get("datum", "")):
+            continue
+        z = ziel(e, e.get("feat") or [])
+        if z:
+            d = date.fromisoformat(e["datum"])
+            weeks[(d - timedelta(days=d.weekday())).isoformat()].add(z)
+    for d, xs in vor.items():
+        dd = date.fromisoformat(d)
+        have = weeks[(dd - timedelta(days=dd.weekday())).isoformat()]
+        for x in xs:
+            z = ziel(x, x.get("feat") or [])
+            if z and z not in have:
+                x["score"] = min(99, x["score"] + (12 if dd.weekday() >= 3 else 6))  # ab Donnerstag dringender
+                x["warum"] = ["Wochenziel: noch kein %s" % ("BBL-Exklusiv" if z == "bbl" else "EuroLeague-Story")] + x["warum"]
+        xs.sort(key=lambda s: -s["score"])
+    return {"bbl": r"\bbbl\b|" + DE_KLUBS, "el": ZIEL_EL, "ohne": list(ZIEL_TEXT)}
+
+
 # ---------------------------------------------------------------- Lauf
 def run():
     cfg = json.load(open(os.path.join(HERE, "config.json"), encoding="utf-8"))
@@ -517,12 +580,13 @@ def run():
     past = past_games(feed)
     tage = {d: {"spiele": games.get(d) or past.get(d) or [], "vorschlaege": vor.get(d, []), "wochenende": date.fromisoformat(d).weekday() >= 5} for d in days}
     top = nba_top(cfg, db, games)
+    zr = wochenziel(cfg, db, vor)
     for t in tage.values():
         for g in t["spiele"]:
             g["wichtig"] = wichtig(g, top)
     os.makedirs(os.path.dirname(DATA), exist_ok=True)
     json.dump(db, open(DATA, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
-    out = {"stand": NOW.isoformat(timespec="minutes"), "formate": FORMATE, "tage": tage, "nba_relevant": top[2],
+    out = {"stand": NOW.isoformat(timespec="minutes"), "formate": FORMATE, "tage": tage, "nba_relevant": top[2], "ziel_regex": zr,
            "eintraege": sorted([e for e in db["eintraege"].values() if not e.get("geloescht")], key=lambda e: (e["datum"], e["t"])),
            "geloescht": [e["id"] for e in db["eintraege"].values() if e.get("geloescht")]}
     json.dump(out, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=0)

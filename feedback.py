@@ -212,7 +212,7 @@ class Learner:
             out.append(("Themenplan seit 2024: " + ", ".join(ft.split(":", 1)[1] for ft, _ in hs[:2]), max(-8, min(8, sum(p for _, p in hs)))))
         total = max(-15, min(15, sum(d for _, d in out)))
         fs, tl = set(feats), title.lower()
-        has = lambda c: (c[6:].lower() in tl) if c.startswith("title:") else c in fs
+        has = lambda c: (c[6:].lower() in tl) if c.startswith("title:") else any(f.startswith(c[:-1]) for f in fs) if c.endswith(":*") else c in fs
         for r in self.rules:
             if all(has(c) for c in r.get("if", [])) and not any(has(c) for c in r.get("unless", [])):
                 pts = max(-20, min(20, float(r.get("points", 0))))

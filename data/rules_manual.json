@@ -1,0 +1,146 @@
+[
+ {
+  "if": [
+   "type:Verletzung"
+  ],
+  "unless": [
+   "star:*",
+   "ger:*"
+  ],
+  "points": -10.0,
+  "reason": "Loop-Workflow („Oma-Test“): Verletzungen funktionieren nur bei absoluten Stars oder Deutschen.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "title:bayern"
+  ],
+  "unless": [
+   "type:Spielbericht"
+  ],
+  "points": 6.0,
+  "reason": "Loop-Workflow: In der BBL liegt der Fokus auf Bayern und Alba, möglichst jeden Tag etwas zu einem der Teams.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "title:alba berlin"
+  ],
+  "unless": [
+   "type:Spielbericht"
+  ],
+  "points": 6.0,
+  "reason": "Loop-Workflow: In der BBL liegt der Fokus auf Bayern und Alba.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "title:albas "
+  ],
+  "unless": [
+   "type:Spielbericht"
+  ],
+  "points": 6.0,
+  "reason": "Loop-Workflow: In der BBL liegt der Fokus auf Bayern und Alba.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "title:vergewaltig"
+  ],
+  "unless": [],
+  "points": -15.0,
+  "reason": "Loop-Workflow: Finger weg von „bunten“ Themen mit Klagerisiko, erst Rücksprache halten.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "title:sexuell"
+  ],
+  "unless": [],
+  "points": -15.0,
+  "reason": "Loop-Workflow: Finger weg von „bunten“ Themen mit Klagerisiko, erst Rücksprache halten.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "title:festgenommen"
+  ],
+  "unless": [],
+  "points": -15.0,
+  "reason": "Loop-Workflow: Finger weg von „bunten“ Themen mit Klagerisiko, erst Rücksprache halten.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "title:verhaftet"
+  ],
+  "unless": [],
+  "points": -15.0,
+  "reason": "Loop-Workflow: Finger weg von „bunten“ Themen mit Klagerisiko, erst Rücksprache halten.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "title:anklage"
+  ],
+  "unless": [],
+  "points": -15.0,
+  "reason": "Loop-Workflow: Finger weg von „bunten“ Themen mit Klagerisiko, erst Rücksprache halten.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "title:häusliche gewalt"
+  ],
+  "unless": [],
+  "points": -15.0,
+  "reason": "Loop-Workflow: Finger weg von „bunten“ Themen mit Klagerisiko, erst Rücksprache halten.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "title:arrested"
+  ],
+  "unless": [],
+  "points": -15.0,
+  "reason": "Loop-Workflow: Finger weg von „bunten“ Themen mit Klagerisiko, erst Rücksprache halten.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "title:sexual assault"
+  ],
+  "unless": [],
+  "points": -15.0,
+  "reason": "Loop-Workflow: Finger weg von „bunten“ Themen mit Klagerisiko, erst Rücksprache halten.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "title:domestic violence"
+  ],
+  "unless": [],
+  "points": -15.0,
+  "reason": "Loop-Workflow: Finger weg von „bunten“ Themen mit Klagerisiko, erst Rücksprache halten.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "title:lawsuit"
+  ],
+  "unless": [],
+  "points": -15.0,
+  "reason": "Loop-Workflow: Finger weg von „bunten“ Themen mit Klagerisiko, erst Rücksprache halten.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "title:charged with"
+  ],
+  "unless": [],
+  "points": -15.0,
+  "reason": "Loop-Workflow: Finger weg von „bunten“ Themen mit Klagerisiko, erst Rücksprache halten.",
+  "kind": "news"
+ }
+]
