@@ -64,7 +64,7 @@ def month_end(d, plus=0):
 
 def schedule(cfg):
     cache = load(SCHED, {})
-    if cache.get("t", 0) > time.time() - 3 * 3600 and cache.get("tag") == TODAY.isoformat() and os.path.exists(LOGOS) and cache.get("v") == 2:
+    if cache.get("t", 0) > time.time() - 3 * 3600 and cache.get("tag") == TODAY.isoformat() and os.path.exists(LOGOS) and cache.get("v") == 3:
         return cache["spiele"]
     import importlib, upcoming, results, ncaa_scan
     horizon = (month_end(TODAY, 1) - TODAY).days + 1  # bis Ende des nächsten Monats vorladen
@@ -105,15 +105,22 @@ def schedule(cfg):
             th, ta = results.tokens(c["home"]), results.tokens(c["away"])
             if any(d == c["day"] and th & h and ta & a for d, h, a in seen):
                 continue
-            out[c["day"]].append({"key": "bbw-" + c["fid"], "comp": comp or "Nationalteam", "zeit": "", "home": c["home"], "away": c["away"],
+            out[c["day"]].append({"key": "bbw-" + c["fid"], "comp": comp or "Nationalteam", "zeit": c.get("zeit", ""), "home": c["home"], "away": c["away"],
                                   "deutsche": [], "score": 70 if de else 55 if comp in ("BBL", "BBL-Pokal") else 35, "link": c["url"], "note": c.get("label", "")})
     except Exception as e:
         print("BBW-Spielkalender nicht lesbar:", str(e)[:80])
     for d in out:
         out[d].sort(key=lambda g: (g["zeit"] or "99", -g["score"]))
     save_logos(results, rc)
+    lg = load(LOGOS, {})
+    idx = [(k, t) for k, t in ((k, logo_tokens(k)) for k in lg) if t]
+    for gs in out.values():  # Namen aus dem Kalender-Slug („Muenchen Fc Bayern Bb“) durch den richtigen Vereinsnamen ersetzen
+        for g in gs:
+            if g["key"].startswith("bbw-"):
+                for side in ("home", "away"):
+                    g[side] = canon_name(g[side], lg, idx)
     os.makedirs(os.path.dirname(SCHED), exist_ok=True)
-    json.dump({"t": time.time(), "v": 2, "tag": TODAY.isoformat(), "spiele": out}, open(SCHED, "w", encoding="utf-8"), ensure_ascii=False)
+    json.dump({"t": time.time(), "v": 3, "tag": TODAY.isoformat(), "spiele": out}, open(SCHED, "w", encoding="utf-8"), ensure_ascii=False)
     return out
 
 
@@ -130,6 +137,13 @@ def save_logos(results, rc):
                 lg[t["displayName"]] = t["logos"][0]["href"]
     except Exception as e:
         print("NBA-Logos nicht lesbar:", str(e)[:80])
+    try:
+        for t in results.get("https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams?limit=500")["sports"][0]["leagues"][0]["teams"]:
+            t = t["team"]
+            if t.get("logos"):
+                lg.setdefault(t["displayName"], t["logos"][0]["href"])
+    except Exception as e:
+        print("NCAA-Logos nicht lesbar:", str(e)[:80])
     for code in ("E", "U"):
         try:
             for c in results.get("https://api-live.euroleague.net/v2/competitions/%s/seasons/%s%d/clubs" % (code, code, rc["season_year"]))["data"]:
@@ -146,12 +160,7 @@ def logo_tokens(name):
     return {re.sub(r"(?<=[aou])e", "", w) for w in results.tokens(name)} - {"frauen", "women"}
 
 
-def logo_for(name, comp, lg, idx):
-    """Logo zu einem Teamnamen: exakt, sonst wenn die Wörter des kürzeren Namens (fast) alle im anderen stecken. NCAA nur exakt."""
-    if name in lg:
-        return lg[name]
-    if comp == "NCAA":
-        return ""
+def best_key(name, idx):
     tk = logo_tokens(name)
     best = None
     for k, t in idx:
@@ -161,6 +170,24 @@ def logo_for(name, comp, lg, idx):
         sc = o / min(len(tk), len(t))
         if (sc == 1 or o >= 2 and sc >= 0.66) and (not best or (sc, o / len(tk | t)) > best[0]):
             best = ((sc, o / len(tk | t)), k)
+    return best
+
+
+def canon_name(name, lg, idx):
+    """Sauberer Vereinsname: nur bei eindeutiger Übereinstimmung (alle Wörter des kürzeren Namens enthalten)."""
+    if name in lg:
+        return name
+    b = best_key(name, idx)
+    return b[1] if b and b[0][0] == 1 else name
+
+
+def logo_for(name, comp, lg, idx):
+    """Logo zu einem Teamnamen: exakt, sonst wenn die Wörter des kürzeren Namens (fast) alle im anderen stecken. NCAA nur exakt."""
+    if name in lg:
+        return lg[name]
+    if comp == "NCAA":
+        return ""
+    best = best_key(name, idx)
     return lg[best[1]] if best else ""
 
 
@@ -596,6 +623,58 @@ def ziel(e, feat=()):
     return None
 
 
+TABELLE = os.path.join(HERE, ".cache", "bbl_tabelle.json")
+
+
+def bbl_tabelle():
+    """BBL-Tabelle aus basketball-world.news (alle 6 Stunden neu)."""
+    c = load(TABELLE, {})
+    if c.get("t", 0) > time.time() - 6 * 3600 and c.get("rows"):
+        return c["rows"]
+    try:
+        import results
+        h = results.get("https://www.basketball-world.news/tabelle/bbl", as_json=False)
+        body = re.sub(r"<script.*?</script>", "", h.split("<body", 1)[-1], flags=re.S)
+        txt = re.sub(r"\|+", "|", re.sub(r"<[^>]+>", "|", body))
+        rows = [{"platz": int(r[0]), "kurz": r[1], "name": r[2], "sp": int(r[3]), "s": int(r[4]), "n": int(r[5]), "diff": int(r[8])}
+                for r in re.findall(r"\|(\d{1,2})\|([^|]{2,30})\|([^|]{3,60})\|(\d{1,2})\|(\d{1,2})\|(\d{1,2})\|(\d+):(\d+)\|(-?\d+)\|(\d+)", txt)]
+        rows = rows[:18]
+        if len(rows) >= 10:
+            json.dump({"t": time.time(), "rows": rows}, open(TABELLE, "w", encoding="utf-8"), ensure_ascii=False)
+            return rows
+    except Exception as e:
+        print("BBL-Tabelle nicht lesbar:", str(e)[:80])
+    return c.get("rows", [])
+
+
+def bbl_ideen(cfg):
+    """Analyse-Ideen aus der BBL-Tabelle: Überraschungsteams oben, Favoriten in der Krise, Bilanz vs. Korbdifferenz, Abstiegskampf."""
+    rows = bbl_tabelle()
+    if not rows:
+        return []
+    fav = cfg.get("routine", {}).get("bbl_favoriten", "bayern|alba|ulm|bonn|ludwigsburg|chemnitz")
+    slug = lambda n: re.sub(r"[^a-z]", "", n.lower())[:16]
+    out = []
+    def add(art, r, titel, warum, score):
+        out.append({"id": ("bt-%s-%s" % (art, slug(r["name"])))[:40], "typ": "BBL-Tabelle", "format": "Analyse", "titel": titel, "warum": [warum],
+                    "score": score, "feat": ["typ:team", "fmt:Analyse", "comp:BBL", "team:" + r["name"], "idee:tabelle"]})
+    bil = lambda r: "%d-%d, Korbdifferenz %+d" % (r["s"], r["n"], r["diff"])
+    for r in rows:
+        if r["platz"] <= 4 and not re.search(fav, r["name"], re.I):
+            add("hoch", r, "%s auf Platz %d: Was hinter dem Höhenflug steckt" % (r["name"], r["platz"]), "BBL-Tabelle: Platz %d (%s)" % (r["platz"], bil(r)), 76)
+        if r["platz"] >= 10 and re.search(fav, r["name"], re.I):
+            add("krise", r, "%s nur auf Platz %d: Was läuft schief?" % (r["name"], r["platz"]), "BBL-Tabelle: Platz %d (%s)" % (r["platz"], bil(r)), 78)
+        if r["diff"] >= 10 and r["s"] < r["n"]:
+            add("pech", r, "%s: Besser als die Bilanz?" % r["name"], "Negative Bilanz, aber Korbdifferenz %+d" % r["diff"], 70)
+        if r["diff"] <= -25 and r["s"] > r["n"]:
+            add("glueck", r, "%s: Glücklicher als die Bilanz zeigt?" % r["name"], "Positive Bilanz trotz Korbdifferenz %+d" % r["diff"], 70)
+    a, b = rows[-2], rows[-1]
+    out.append({"id": "bt-abstieg-%s" % slug(b["name"]), "typ": "BBL-Tabelle", "format": "Feature", "titel": "Abstiegskampf: %s und %s unter Druck" % (a["name"], b["name"]),
+                "warum": ["BBL-Tabelle: %s %s, %s %s" % (a["name"], bil(a), b["name"], bil(b))], "score": 68,
+                "feat": ["typ:team", "fmt:Feature", "comp:BBL", "idee:tabelle"]})
+    return out
+
+
 def routine(cfg, vor, themen=None, games=None):
     """Artikel, die wir immer machen, wandern als feste Vorschläge in die Tagesliste (Feld „fest“ je Tag):
     SEO zu Spielen von Bayern/DBB (und deutschen EuroLeague-Klubs), Nachdreh nach Bayern in der EuroLeague und nach DBB-Spielen,
@@ -613,6 +692,7 @@ def routine(cfg, vor, themen=None, games=None):
     for t in (themen or {}).get("themen", []):
         pool.append({"id": t["id"], "typ": "KI-Thema", "format": t["format"], "titel": t.get("headline") or t["titel"], "warum": t.get("warum", [])[:2],
                      "score": t.get("score", 0), "feat": t.get("feat", [])})
+    pool += bbl_ideen(cfg)
     pool = [x for x in sorted(pool, key=lambda x: -x.get("score", 0)) if not (x["titel"] in seen or seen.add(x["titel"]))]
     TEXT = ("Feature", "Analyse", "Story", "Porträt", "Interview", "Kommentar")
     passt = {"nba": lambda s: comp(s) == "NBA" and s["format"] in TEXT,

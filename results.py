@@ -235,6 +235,18 @@ def bbw_calendar(days):
         body = re.sub(r"<script.*?</script>", "", h.split("<body", 1)[-1], flags=re.S)
         tok = re.compile(r'href="/spieltag/([^/"]+)/[^"]*"[^>]*>(.*?)</a>'
                          r'|<a href="/verein/[^"]+/info"[^>]*>(.*?)</a>\s*<a[^>]*href="(/spiel/[^"]+?-(\d+)/(\w+))"[^>]*>(.*?)</a>\s*<a href="/verein/[^"]+/info"[^>]*>(.*?)</a>', re.S)
+        # Liga je Spiel über die Wettbewerbs-ID: das erste Spiel nach einer Überschrift legt ID -> Liga fest. Spiele, die die Seite
+        # ohne eigene Überschrift nachschiebt (z. B. Israel, ABA hinter dem BBL-Block), erben so nicht mehr fälschlich die letzte Liga.
+        cid = dict((mm.group(2), mm.group(1)) for mm in re.finditer(r'data-competition="(\d+)"[^>]*?data-match="(\d+)"', h))
+        lig, frisch = {}, False
+        for m in tok.finditer(body):
+            if m.group(1):
+                frisch = True
+                lg_ = m.group(1)
+            elif frisch:
+                frisch = False
+                if cid.get(m.group(5)):
+                    lig.setdefault(cid[m.group(5)], lg_)
         league, label = None, ""
         for m in tok.finditer(body):
             if m.group(1):
@@ -255,12 +267,17 @@ def bbw_calendar(days):
             sh, _, sa = slug.partition("-gegen-")
             nice = lambda x: " ".join(w.capitalize() for w in re.sub(r"-\d{4}-.*$", "", x).split("-"))
             def pick(chunk, sl):
-                t = team(chunk)  # Name aus dem HTML nur, wenn er zum Slug passt (React-Platzhalter liefern sonst Fremdnamen)
+                im = re.search(r'<img src="[^"]+" alt="([^"]+)"', chunk or "")
+                t = html.unescape(im.group(1)).strip() if im else team(chunk)  # Name aus dem HTML nur, wenn er zum Slug passt (React-Platzhalter liefern sonst Fremdnamen)
                 return t if t and any(w in sl for w in re.findall(r"[a-z]{3,}", norm(t) + " " + norm(t.lower().replace("ä", "ae").replace("ö", "oe").replace("ü", "ue")))) else nice(sl)
             games.append({"league": league, "label": label, "home": pick(m.group(3), sh), "away": pick(m.group(8), sa),
                           "url": "https://www.basketball-world.news" + m.group(4), "fid": m.group(5), "tab": m.group(6),
                           "score": (int(sm.group(1)), int(sm.group(2))) if sm else None,
+                          "zeit": (re.search(r"\b(\d{2}:\d{2})\b", raw) or [None, ""])[1] if not sm else "",
                           "live": "text-yellow" in score_html and bool(sm), "ot": bool(re.search(r"OT|n\.V\.", raw)), "day": day.isoformat()})
+            c_ = cid.get(m.group(5))
+            if c_ and lig.get(c_, games[-1]["league"]) != games[-1]["league"] or c_ and c_ not in lig:
+                games[-1]["league"], games[-1]["label"] = lig.get(c_), ""
     if not games:
         raise RuntimeError("Kalender leer: %s / Seitengrößen %s" % ("; ".join(errs) or "keine Fehler", sizes))
     return games
