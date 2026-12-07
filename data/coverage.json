@@ -1791,5 +1791,26 @@
 "C": 6
 },
 "score": 22
+},
+{
+"id": "765ccbe24c",
+"t": "2026-12-07T15:33:01.708154+00:00",
+"title": "Anthony Davis vor dem nächsten Trade? Zwei Teams sollen den NBA-Superstar im Visier haben",
+"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:SPOX",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 33
 }
 ]
