@@ -707,7 +707,7 @@
 },
 "loop-15d18220": {
 "id": "loop-15d18220",
-"t": 1796668340997,
+"t": 1796672985844,
 "datum": "speicher",
 "titel": "Wo kommt das Geld in Trier her? (Interview mit Gesellschafter)",
 "format": "Interview",
@@ -715,7 +715,9 @@
 "ki": "loop",
 "feat": [],
 "verschoben": 0,
-"status": ""
+"status": "",
+"autor": "Amadeus Wolff",
+"c": 1796668340997
 },
 "loop-de8d3e4a": {
 "id": "loop-de8d3e4a",
@@ -731,7 +733,7 @@
 },
 "loop-2a5b6a27": {
 "id": "loop-2a5b6a27",
-"t": 1796668340999,
+"t": 1796672978985,
 "datum": "speicher",
 "titel": "Justin Kier",
 "format": "Interview",
@@ -739,7 +741,9 @@
 "ki": "loop",
 "feat": [],
 "verschoben": 0,
-"status": ""
+"status": "",
+"autor": "Jendrik Schulte",
+"c": 1796668340999
 },
 "pmxdlss0tpqu": {
 "id": "pmxdlss0tpqu",
@@ -773,5 +777,5 @@
 "autor": "Lukas Hetterich"
 }
 },
-"since": 1796670611
+"since": 1796672985
 }
