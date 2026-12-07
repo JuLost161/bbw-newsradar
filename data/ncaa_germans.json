@@ -1,0 +1,317 @@
+{
+ "week": "2026-W50",
+ "at": "2026-12-07T10:10+01:00",
+ "men": {
+  "Arizona State Sun Devils": [
+   {
+    "name": "Ben Defty",
+    "geburtsort": "Berlin, Germany"
+   }
+  ],
+  "Arizona Wildcats": [
+   {
+    "name": "Ivan Kharchenkov",
+    "geburtsort": "Munich, Germany"
+   }
+  ],
+  "Belmont Bruins": [
+   {
+    "name": "Vincent Neugebauer",
+    "geburtsort": "Oldenburg, Germany"
+   }
+  ],
+  "Buffalo Bulls": [
+   {
+    "name": "Tristan Kuska",
+    "geburtsort": "Braunschweig, Germany"
+   }
+  ],
+  "California Baptist Lancers": [
+   {
+    "name": "Jordan Muller",
+    "geburtsort": "Neu-Ulm, Germany"
+   },
+   {
+    "name": "Jonas Zilinskas",
+    "geburtsort": "Lohr am Main, Germany"
+   }
+  ],
+  "Charleston Cougars": [
+   {
+    "name": "Martin Kalu",
+    "geburtsort": "Quakenbrueck, Germany"
+   }
+  ],
+  "Chattanooga Mocs": [
+   {
+    "name": "Lenny Anigbata",
+    "geburtsort": "Munich, Germany"
+   }
+  ],
+  "Davidson Wildcats": [
+   {
+    "name": "Tom Stoiber",
+    "geburtsort": "Nurnberg, Germany"
+   }
+  ],
+  "Drexel Dragons": [
+   {
+    "name": "Adrian Petkovic",
+    "geburtsort": "Cuxhaven, Germany"
+   }
+  ],
+  "Eastern Kentucky Colonels": [
+   {
+    "name": "Duje Dujmovic",
+    "geburtsort": "Dusseldorf, Germany"
+   }
+  ],
+  "Eastern Michigan Eagles": [
+   {
+    "name": "Kilian Brockhoff",
+    "geburtsort": "Cuxhaven, Germany"
+   }
+  ],
+  "Evansville Purple Aces": [
+   {
+    "name": "Max Langenfeld",
+    "geburtsort": "Ulm, Germany"
+   }
+  ],
+  "Florida Gulf Coast Eagles": [
+   {
+    "name": "Nikolas Sermpezis",
+    "geburtsort": "Munich, Germany"
+   }
+  ],
+  "Fordham Rams": [
+   {
+    "name": "Rikus Schulte",
+    "geburtsort": "Munster, Germany"
+   }
+  ],
+  "Fresno State Bulldogs": [
+   {
+    "name": "Colin Schroeder",
+    "geburtsort": "Bremen, Germany"
+   }
+  ],
+  "High Point Panthers": [
+   {
+    "name": "Jared Grey",
+    "geburtsort": "Hamburg, Germany"
+   }
+  ],
+  "IU Indianapolis Jaguars": [
+   {
+    "name": "Tarik Fadel Mula",
+    "geburtsort": "Cologne, Germany"
+   },
+   {
+    "name": "Precious Idiaru",
+    "geburtsort": "Speyer, Germany"
+   }
+  ],
+  "Indiana Hoosiers": [
+   {
+    "name": "Clemens Sokolov",
+    "geburtsort": "Nurnberg, Germany"
+   }
+  ],
+  "Indiana State Sycamores": [
+   {
+    "name": "Alessio Calamita",
+    "geburtsort": "Gerlingen, Germany"
+   }
+  ],
+  "Iowa State Cyclones": [
+   {
+    "name": "Dominykas Pleta",
+    "geburtsort": "Gotha, Germany"
+   }
+  ],
+  "Kansas City Roos": [
+   {
+    "name": "Sebastian Hartmann",
+    "geburtsort": "Munich, Germany"
+   }
+  ],
+  "Loyola Chicago Ramblers": [
+   {
+    "name": "Elias Rapieque",
+    "geburtsort": "Berlin, Germany"
+   }
+  ],
+  "Marquette Golden Eagles": [
+   {
+    "name": "Sananda Fru",
+    "geburtsort": "Berlin, Germany"
+   }
+  ],
+  "Maryland Eastern Shore Hawks": [
+   {
+    "name": "Gerlouis Tokody",
+    "geburtsort": "Waiblingen, Germany"
+   }
+  ],
+  "Minnesota Golden Gophers": [
+   {
+    "name": "Malick Kordel",
+    "geburtsort": "Oberhausen, Germany"
+   }
+  ],
+  "New Mexico Lobos": [
+   {
+    "name": "Fynn Lastring",
+    "geburtsort": "Bochum, Germany"
+   }
+  ],
+  "Northeastern Huskies": [
+   {
+    "name": "Damian Jung",
+    "geburtsort": "Bad Kreuznach, Germany"
+   }
+  ],
+  "Richmond Spiders": [
+   {
+    "name": "Amon Dorries",
+    "geburtsort": "Potsdam, Germany"
+   }
+  ],
+  "SMU Mustangs": [
+   {
+    "name": "Jacob Patrick",
+    "geburtsort": "Ludwigsburg, Germany"
+   }
+  ],
+  "Saint Joseph's Hawks": [
+   {
+    "name": "Luis Nonfon",
+    "geburtsort": "Berlin, Germany"
+   }
+  ],
+  "Santa Clara Broncos": [
+   {
+    "name": "Jake Ensminger",
+    "geburtsort": "Ulm, Germany"
+   }
+  ],
+  "Siena Saints": [
+   {
+    "name": "Yannis Steger",
+    "geburtsort": "Oberhausen, Germany"
+   }
+  ],
+  "South Alabama Jaguars": [
+   {
+    "name": "Lenni Kunzewitsch",
+    "geburtsort": "Gotha, Germany"
+   }
+  ],
+  "Southern Indiana Screaming Eagles": [
+   {
+    "name": "Johann Pautsch",
+    "geburtsort": "Duesseldorf, Germany"
+   }
+  ],
+  "Southern Miss Golden Eagles": [
+   {
+    "name": "Max Blank",
+    "geburtsort": "Nurnberg, Germany"
+   }
+  ],
+  "Stetson Hatters": [
+   {
+    "name": "Magnus Entenmann",
+    "geburtsort": "Bonn, Germany"
+   }
+  ],
+  "Texas A&M-Corpus Christi Islanders": [
+   {
+    "name": "Dan Mukuna",
+    "geburtsort": "Dortmund, Germany"
+   }
+  ],
+  "UC Davis Aggies": [
+   {
+    "name": "Aleks Szymczyk",
+    "geburtsort": "Frankfurt, Germany"
+   }
+  ],
+  "UC Santa Barbara Gauchos": [
+   {
+    "name": "Declan Duru Jr.",
+    "geburtsort": "Munich, Germany"
+   },
+   {
+    "name": "Marco John Wuol",
+    "geburtsort": "Munich, Germany"
+   }
+  ],
+  "UConn Huskies": [
+   {
+    "name": "Nils Machowski",
+    "geburtsort": "Berlin, Germany"
+   }
+  ],
+  "USC Trojans": [
+   {
+    "name": "Eric Reibe",
+    "geburtsort": "Hannover, Germany"
+   }
+  ],
+  "UT Martin Skyhawks": [
+   {
+    "name": "Davi Remagen",
+    "geburtsort": "Koln, Germany"
+   }
+  ],
+  "UTEP Miners": [
+   {
+    "name": "Leif Moeller",
+    "geburtsort": "Wedel, Germany"
+   }
+  ],
+  "Utah Utes": [
+   {
+    "name": "Alec Anigbata",
+    "geburtsort": "Munich, Germany"
+   }
+  ],
+  "Vermont Catamounts": [
+   {
+    "name": "Marko Masic",
+    "geburtsort": "Ludwigsburg, Germany"
+   }
+  ],
+  "Virginia Cavaliers": [
+   {
+    "name": "Nolan Adekunle",
+    "geburtsort": "Berlin, Germany"
+   },
+   {
+    "name": "Johann Grunloh",
+    "geburtsort": "Loningen, Germany"
+   }
+  ],
+  "Wake Forest Demon Deacons": [
+   {
+    "name": "Antonio Dorn",
+    "geburtsort": "Hamburg, Germany"
+   }
+  ],
+  "Winthrop Eagles": [
+   {
+    "name": "Joel Cwik",
+    "geburtsort": "Ulm, Germany"
+   }
+  ],
+  "Wyoming Cowboys": [
+   {
+    "name": "Linus Ruf",
+    "geburtsort": "Speyer, Germany"
+   }
+  ]
+ },
+ "men_teams_geprueft": 365
+}

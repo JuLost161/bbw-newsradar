@@ -430,7 +430,7 @@ function renderDays(){
   const nLive=(D.results||[]).filter(g=>g.state==='live').length;
   if(dayAuto||daySel===null||(daySel==='live'&&!nLive))daySel=nLive?'live':days[0][0];
   const cnt=k=>(D.results||[]).filter(g=>g.state!=='live'&&dayKey(g.start)===k).length;  // laufende Spiele stehen nur unter „Live“
-  $('days').innerHTML=`<button class="chip" data-day="next" aria-pressed="${daySel==='next'}"><b>${(D.upcoming||[]).length}</b>Nächste 24 Std.</button>`
+  $('days').innerHTML=`<button class="chip" data-day="next" aria-pressed="${daySel==='next'}"><b>${(D.upcoming||[]).length}</b>Nächste 3 Tage</button>`
     +`<button class="chip lvchip" data-day="live" aria-pressed="${daySel==='live'}"${nLive?'':' disabled style="opacity:.4"'}><b>${nLive}</b><i class="ldot"></i>Live</button>`
     +days.map(([k,l])=>`<button class="chip" data-day="${k}" aria-pressed="${daySel===k}"${cnt(k)||daySel===k?'':' disabled style="opacity:.4"'}><b>${cnt(k)}</b>${esc(l)}</button>`).join('')
     +`<button class="chip" data-day="" aria-pressed="${!daySel}">Alle 7 Tage</button>`;
@@ -731,11 +731,14 @@ function renderStatus(){
   $('status').innerHTML=`<span><i class="dot${age>60?' old':''}"></i>Daten von <b>${esc(hm(gen))} Uhr</b> (${esc(ago(gen))})</span><span>Nächstes Update: <b>${late?'jeden Moment':'gegen '+esc(hm(next))+' Uhr'}</b></span>`;
 }
 setInterval(renderStatus,30000);
-// Vorschau: Spiele der nächsten 24 Stunden, gruppiert nach Tageszeit (deutsche Zeit)
+// Vorschau: Spiele der nächsten drei Tage, gruppiert nach Tag und Tageszeit (deutsche Zeit)
 function previewGroup(iso){
   const today=dayKey(new Date().toISOString()),k=dayKey(iso),h=parseInt(new Intl.DateTimeFormat('en-GB',{hour:'2-digit',hourCycle:'h23',timeZone:'Europe/Berlin'}).format(new Date(iso)),10);
   if(k===today)return h<17?'Heute':'Heute Abend';
-  return h<8?'Diese Nacht':'Morgen';
+  const tomorrow=dayKey(new Date(Date.now()+864e5).toISOString());
+  if(k===tomorrow)return h<8?'Diese Nacht':'Morgen';
+  const wd=new Date(iso).toLocaleDateString('de-DE',{weekday:'long',day:'numeric',month:'numeric',timeZone:'Europe/Berlin'});
+  return h<8?'Nacht auf '+wd:wd;
 }
 function renderPreview(el,onlyGer){
   const fc=$('rComp').value,q=$('rQ').value.trim().toLowerCase();
@@ -752,7 +755,7 @@ function renderPreview(el,onlyGer){
 <div class="pd">${ger.length?`<span class="de">${esc(ger.join(', '))}</span>`:''}${ger.length&&u.stars.length?' · ':''}${u.stars.length?'★ '+esc(u.stars.join(', ')):''}${(ger.length||u.stars.length)&&u.note?' · ':''}${esc(u.note||'')}</div></div>
 <span class="ps">${u.score}<small>Vorschau</small></span></div>`;
   }
-  el.innerHTML=html||`<p class="empty">${onlyGer?'Keine Spiele mit deutscher Beteiligung in den nächsten 24 Stunden.':'Keine angesetzten Spiele in den nächsten 24 Stunden.'}</p>`;
+  el.innerHTML=html||`<p class="empty">${onlyGer?'Keine Spiele mit deutscher Beteiligung in den nächsten drei Tagen.':'Keine angesetzten Spiele in den nächsten drei Tagen.'}</p>`;
 }
 function renderRes(){
   if(!D)return;

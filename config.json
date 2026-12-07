@@ -658,13 +658,25 @@
       "Defty",
       "Geiselsoder"
     ],
-    "ncaa_teams": [
-      "Virginia Cavaliers",
-      "Arizona Wildcats",
-      "Belmont Bruins",
-      "Marquette Golden Eagles",
-      "Arizona State Sun Devils"
-    ]
+    "_ncaa_hinweis": "Deutsche College-Spieler laut Redaktion (Slideshow, Stand 7.12.2026). Teamwechsel erkennt ncaa_scan.py selbst; neue Namen hier eintragen.",
+    "ncaa_players": {
+      "Ivan Kharchenkov": "Arizona Wildcats",
+      "Nolan Adekunle": "Virginia Cavaliers",
+      "Johann Grünloh": "Virginia Cavaliers",
+      "Alec Anigbata": "Utah Utes",
+      "Mathieu Grujicic": "Radford Highlanders",
+      "Tom Stoiber": "Davidson Wildcats",
+      "Clemens Sokolov": "Indiana Hoosiers",
+      "Davi Remagen": "UT Martin Skyhawks",
+      "Dominykas Pleta": "Iowa State Cyclones",
+      "Declan Duru Jr.": "UC Santa Barbara Gauchos",
+      "Amon Dörries": "Richmond Spiders",
+      "Eric Reibe": "USC Trojans",
+      "Jacob Patrick": "SMU Mustangs",
+      "Ben Defty": "Arizona State Sun Devils",
+      "Elias Rapieque": "Loyola Chicago Ramblers",
+      "Sananda Fru": "Marquette Golden Eagles"
+    }
   },
   "feedback": {
     "topic": "bbw-radar-fb-ea69b9e4269d2ba9"

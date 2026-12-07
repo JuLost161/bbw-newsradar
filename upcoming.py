@@ -1,4 +1,4 @@
-"""Sammelstelle für angesetzte Spiele der nächsten 24 Stunden (Vorschau im Reiter „Spiele“).
+"""Sammelstelle für angesetzte Spiele der nächsten 72 Stunden (Vorschau im Reiter „Spiele“).
 
 Die einzelnen Quellen (results.espn/euroleague, sources.bbl, sources.fiba) melden Spiele, die noch nicht begonnen
 haben, über add(); results.run() baut daraus die Vorschauliste mit erwarteten Deutschen und Vorschau-Score.
@@ -6,7 +6,7 @@ haben, über add(); results.run() baut daraus die Vorschauliste mit erwarteten D
 from datetime import datetime, timedelta, timezone
 
 UP = {}
-HOURS = 24
+HOURS = 72  # Vorschau auf die kommenden drei Tage
 
 
 def window():

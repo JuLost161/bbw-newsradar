@@ -402,16 +402,21 @@ def run(cfg):
     import feedback
     LEARN = feedback.Learner("res")
     rc = cfg["results"]
+    import ncaa_scan
+    ncaa = ncaa_scan.players(rc)  # deutsche College-Spieler (Redaktionsliste, Teamwechsel per Kader-Scan)
+    for ns in ncaa.values():
+        for n in ns:
+            rc["german_players"].setdefault(n, 0.45)
     G = Germans(rc)
     now = datetime.now(timezone.utc)
-    us_days = [(now - timedelta(days=k)).astimezone(timezone(timedelta(hours=-5))).strftime("%Y%m%d") for k in range(8, -2, -1)]  # bis morgen (US-Zeit), für die Vorschau
+    us_days = [(now - timedelta(days=k)).astimezone(timezone(timedelta(hours=-5))).strftime("%Y%m%d") for k in range(8, -4, -1)]  # bis in drei Tagen (US-Zeit), für die Vorschau
     us_days = list(dict.fromkeys(us_days))
     de_days = [(now - timedelta(days=k)).astimezone(BERLIN).date() for k in range(7, -1, -1)]
     since = now - timedelta(hours=rc["window_hours"])
     status = {}
     jobs = {
         "nba": lambda: espn("nba", "NBA", us_days),
-        "ncaa": lambda: espn("mens-college-basketball", "NCAA", us_days, set(rc["ncaa_teams"])),
+        "ncaa": lambda: espn("mens-college-basketball", "NCAA", us_days, set(ncaa)),
         "wnba": lambda: espn("wnba", "WNBA", us_days),
         "el": lambda: euroleague("E", "EuroLeague", rc["season_year"], since, now),
         "ec": lambda: euroleague("U", "EuroCup", rc["season_year"], since, now),
@@ -574,19 +579,22 @@ FULL = {"Tilly": "Christoph Tilly"}  # Nachnamen aus clubs_with_germans ohne Ein
 
 
 def preview(rc, ger_team, star_team):
-    """Spiele der nächsten 24 Stunden mit erwarteten Deutschen/Stars (aus den Einsätzen der letzten 7 Tage) und Vorschau-Score."""
+    """Spiele der nächsten 72 Stunden mit erwarteten Deutschen/Stars (aus den Einsätzen der letzten 7 Tage) und Vorschau-Score."""
     clubs = {norm(k): v for k, v in json.load(open(os.path.join(HERE, "config.json"), encoding="utf-8"))["german_clubs"].items() if len(norm(k)) >= 5}
     rcfg = json.load(open(os.path.join(HERE, "config.json"), encoding="utf-8"))["results"]
     full = lambda n: next((k for k in rcfg["german_players"] if k.split()[-1] == n), FULL.get(n, n))
-    fixed = {k: full(n) for k, n in rcfg["clubs_with_germans"].items()}
+    fixed = {k: [full(n)] for k, n in rcfg["clubs_with_germans"].items()}
+    import ncaa_scan
+    fixed.update(ncaa_scan.players(rcfg))  # College-Teams mit deutschen Spielern
     def who(team, m, extra=False):
         # ganzer Teamname muss passen (nicht nur der Anfang: „Oklahoma City Blue“ ist nicht „Oklahoma City Thunder“,
         # „Golden State Warriors“ nicht „Marquette Golden Eagles“)
         t = norm(team)
         names = {n for k, ns in m.items() if k and len(min(k, t, key=len)) >= 5 and (k == t or k in t or t in k) for n in ns}
-        if extra:  # feste Zuordnung deutscher Auslandsprofis (config: clubs_with_germans), z. B. Tilly bei den Oklahoma City Blue
-            names |= {n for k, n in fixed.items() if norm(k) in t}
-        return sorted(names)
+        names = {norm(n): n for n in names}
+        if extra:  # feste Zuordnung (config: clubs_with_germans, ncaa_players), z. B. Tilly bei den Oklahoma City Blue; Schreibweise der Redaktion gewinnt
+            names.update({norm(n): n for k, ns in fixed.items() if norm(k) in t for n in ns})
+        return sorted(names.values())
     out = []
     for u in upcoming.UP.values():
         if u["comp"] in ("ProA", "ProB"):

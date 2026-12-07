@@ -43,6 +43,9 @@ except Exception:
     ABROAD = {}
 for _p in ABROAD.get("players", []):
     CFG["german_people"].setdefault(_p["name"], _p["gewicht"])
+# Deutsche College-Spieler (Redaktionsliste in config.json)
+for _n in (CFG["results"].get("ncaa_players") or {}):
+    CFG["german_people"].setdefault(_n, 10)
 PEOPLE = compile_dict(CFG["german_people"])
 CLUBS = compile_dict(CFG["german_clubs"])
 STARS = compile_dict(CFG["stars"])

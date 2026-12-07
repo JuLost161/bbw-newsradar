@@ -208,7 +208,7 @@ def _espn_box(g):
 
 def _gleague(since, until):
     days, d = [], (since - timedelta(hours=12)).astimezone(timezone(timedelta(hours=-5))).date()
-    end = (until + timedelta(hours=24)).astimezone(timezone(timedelta(hours=-5))).date()  # auch morgen, für die Vorschau
+    end = (until + timedelta(hours=72)).astimezone(timezone(timedelta(hours=-5))).date()  # die nächsten drei Tage, für die Vorschau
     while d <= end:
         days.append(d.strftime("%Y%m%d")); d += timedelta(days=1)
 
