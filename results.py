@@ -228,7 +228,12 @@ def bbw_calendar(days):
     games, errs, sizes = [], [], []
     for day in days:
         try:
-            h = get("https://www.basketball-world.news/matchkalender/" + day.strftime("%d-%m-%Y"), as_json=False)
+            url = "https://www.basketball-world.news/matchkalender/" + day.strftime("%d-%m-%Y")
+            try:
+                h = get(url, as_json=False)
+            except Exception:
+                time.sleep(3)  # einmal kurz warten und erneut versuchen (Lastspitzen, viele Seiten am Stück)
+                h = get(url, as_json=False)
         except Exception as e:
             errs.append(str(e)[:80]); continue
         sizes.append(len(h))

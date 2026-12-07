@@ -93,6 +93,7 @@ def schedule(cfg):
         out[d.date().isoformat()].append({"key": u["key"], "comp": u["comp"], "zeit": d.strftime("%H:%M"), "home": u["home"], "away": u["away"],
                                           "deutsche": u["germans"]["home"] + u["germans"]["away"], "de_seite": [x for x in ("home", "away") if u["germans"][x]], "score": u["score"], "link": u.get("link", ""), "note": u.get("note", "")})
         seen.append((d.date().isoformat(), results.tokens(u["home"]), results.tokens(u["away"])))
+    kal_ok = True
     try:  # BBL, Pokal, DBBL der ganzen Woche aus dem BBW-Spielkalender
         cal = results.bbw_calendar([TODAY + timedelta(days=k) for k in range(0, horizon)])
         fids = set()
@@ -108,6 +109,7 @@ def schedule(cfg):
             out[c["day"]].append({"key": "bbw-" + c["fid"], "comp": comp or "Nationalteam", "zeit": c.get("zeit", ""), "home": c["home"], "away": c["away"],
                                   "deutsche": [], "score": 70 if de else 55 if comp in ("BBL", "BBL-Pokal") else 35, "link": c["url"], "note": c.get("label", "")})
     except Exception as e:
+        kal_ok = False
         print("BBW-Spielkalender nicht lesbar:", str(e)[:80])
     for d in out:
         out[d].sort(key=lambda g: (g["zeit"] or "99", -g["score"]))
@@ -120,7 +122,7 @@ def schedule(cfg):
                 for side in ("home", "away"):
                     g[side] = canon_name(g[side], lg, idx)
     os.makedirs(os.path.dirname(SCHED), exist_ok=True)
-    json.dump({"t": time.time(), "v": 3, "tag": TODAY.isoformat(), "spiele": out}, open(SCHED, "w", encoding="utf-8"), ensure_ascii=False)
+    json.dump({"t": time.time() if kal_ok else time.time() - 3 * 3600 + 900, "v": 3, "tag": TODAY.isoformat(), "spiele": out}, open(SCHED, "w", encoding="utf-8"), ensure_ascii=False)
     return out
 
 
