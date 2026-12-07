@@ -790,6 +790,100 @@
 "status": "",
 "autor": "Julius Ostendorf",
 "c": 1796673015833
+},
+"auto-seo-el-E2026-153": {
+"id": "auto-seo-el-E2026-153",
+"t": 1796685771734,
+"c": 1796685771734,
+"datum": "2026-12-10",
+"titel": "Wer zeigt Armani Olimpia Milan – FC Bayern München heute live im TV und Stream?",
+"format": "SEO",
+"artikel": "",
+"ki": "seo-el-E2026-153",
+"feat": [
+"typ:seo",
+"fmt:SEO",
+"comp:EuroLeague",
+"team:FC Bayern Munich"
+],
+"verschoben": 0,
+"status": "",
+"autor": "",
+"auto": true,
+"notiz": "",
+"links": "",
+"kontakt": ""
+},
+"auto-nd-el-E2026-153": {
+"id": "auto-nd-el-E2026-153",
+"t": 1796685771735,
+"c": 1796685771735,
+"datum": "2026-12-11",
+"titel": "Nachdreh: Armani Olimpia Milan – FC Bayern München",
+"format": "Nachdreh",
+"artikel": "",
+"ki": "nd-el-E2026-153",
+"feat": [
+"typ:nachdreh",
+"fmt:Nachdreh",
+"comp:EuroLeague",
+"ger:Andreas Obst",
+"ger:Johannes Thiemann",
+"ger:Oscar da Silva"
+],
+"verschoben": 0,
+"status": "",
+"autor": "",
+"auto": true,
+"notiz": "",
+"links": "https://www.cbssports.com/fantasy/basketball/news/magics-tristan-da-silva-drill-four-threes-in-victory/",
+"kontakt": ""
+},
+"auto-seo-bbl-2008405": {
+"id": "auto-seo-bbl-2008405",
+"t": 1796685771736,
+"c": 1796685771736,
+"datum": "2026-12-12",
+"titel": "Wer zeigt Fitness First Würzburg Baskets – FC Bayern München Basketball heute live im TV und Stream?",
+"format": "SEO",
+"artikel": "",
+"ki": "seo-bbl-2008405",
+"feat": [
+"typ:seo",
+"fmt:SEO",
+"comp:BBL-Pokal",
+"team:Fitness First Würzburg Baskets"
+],
+"verschoben": 0,
+"status": "",
+"autor": "",
+"auto": true,
+"notiz": "",
+"links": "https://netto-bbl-pokal.de/spiele/2008405",
+"kontakt": ""
+},
+"auto-seo-el-E2026-166": {
+"id": "auto-seo-el-E2026-166",
+"t": 1796685771737,
+"c": 1796685771737,
+"datum": "2026-12-15",
+"titel": "Wer zeigt Real Madrid – FC Bayern München heute live im TV und Stream?",
+"format": "SEO",
+"artikel": "",
+"ki": "seo-el-E2026-166",
+"feat": [
+"typ:seo",
+"fmt:SEO",
+"comp:EuroLeague",
+"team:FC Bayern Munich"
+],
+"verschoben": 0,
+"status": "",
+"autor": "",
+"auto": true,
+"notiz": "",
+"links": "",
+"kontakt": ""
 }
 },
 "since": 1796673021
