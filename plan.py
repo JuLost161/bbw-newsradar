@@ -631,7 +631,7 @@ TABELLE = os.path.join(HERE, ".cache", "bbl_tabelle.json")
 def bbl_tabelle():
     """BBL-Tabelle aus basketball-world.news (alle 6 Stunden neu)."""
     c = load(TABELLE, {})
-    if c.get("t", 0) > time.time() - 6 * 3600 and c.get("rows"):
+    if c.get("t", 0) > time.time() - 6 * 3600:
         return c["rows"]
     try:
         import results
@@ -646,6 +646,7 @@ def bbl_tabelle():
             return rows
     except Exception as e:
         print("BBL-Tabelle nicht lesbar:", str(e)[:80])
+        json.dump({"t": time.time() - 4 * 3600, "rows": c.get("rows", [])}, open(TABELLE, "w", encoding="utf-8"), ensure_ascii=False)  # erst in 2 Std. wieder versuchen
     return c.get("rows", [])
 
 

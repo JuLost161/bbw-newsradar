@@ -228,14 +228,12 @@ def bbw_calendar(days):
     games, errs, sizes = [], [], []
     for day in days:
         try:
-            url = "https://www.basketball-world.news/matchkalender/" + day.strftime("%d-%m-%Y")
-            try:
-                h = get(url, as_json=False)
-            except Exception:
-                time.sleep(3)  # einmal kurz warten und erneut versuchen (Lastspitzen, viele Seiten am Stück)
-                h = get(url, as_json=False)
+            h = get("https://www.basketball-world.news/matchkalender/" + day.strftime("%d-%m-%Y"), as_json=False)
         except Exception as e:
-            errs.append(str(e)[:80]); continue
+            errs.append(str(e)[:80])
+            if "403" in str(e) or "429" in str(e):
+                break  # Seite sperrt uns: nicht weiter anfragen
+            continue
         sizes.append(len(h))
         body = re.sub(r"<script.*?</script>", "", h.split("<body", 1)[-1], flags=re.S)
         tok = re.compile(r'href="/spieltag/([^/"]+)/[^"]*"[^>]*>(.*?)</a>'
