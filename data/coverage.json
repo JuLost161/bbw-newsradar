@@ -2247,5 +2247,25 @@
 "C": 0
 },
 "score": 29
+},
+{
+"id": "e9e0a976a7",
+"t": "2026-12-07T22:19:34.420760+00:00",
+"title": "Donald Trump receives fancier Knicks championship ring than assistant coaches: Sources",
+"bbw": "NBA: Knicks-Besitzer James Dolan überreicht Donald Trump Meisterring - Team bleibt fern",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Athletic"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 10,
+"C": 0
+},
+"score": 39
 }
 ]
