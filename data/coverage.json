@@ -2307,5 +2307,26 @@
 "C": 10
 },
 "score": 33
+},
+{
+"id": "2ec165f61d",
+"t": "2026-12-07T23:40:32.100146+00:00",
+"title": "Steph Curry will play tonight in New Orleans. He will start at point guard. Steve Kerr: “He’s ready.”",
+"bbw": "NBA - Golden State Warriors hoffen auf Rückkehr von Stephen Curry gegen die New Orleans Pelicans",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Anthony Slater (Bluesky)",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 8,
+"C": 10
+},
+"score": 71
 }
 ]
