@@ -826,5 +826,28 @@
 "C": 0
 },
 "score": 18
+},
+{
+"id": "f25df077ff",
+"t": "2026-12-07T08:15:06.901670+00:00",
+"title": "Hornets' Dennis Schroder: Set to return Monday",
+"bbw": "NBA - Dennis Schröder vor früherem Comeback bei den Charlotte Hornets gegen die Toronto Raptors",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:CBS Sports",
+"ger:Dennis Schroder",
+"ger:Dennis Schröder",
+"ger:Schröder"
+],
+"parts": {
+"G": 34,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 15
+},
+"score": 43
 }
 ]
