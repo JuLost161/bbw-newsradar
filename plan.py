@@ -64,7 +64,7 @@ def month_end(d, plus=0):
 
 def schedule(cfg):
     cache = load(SCHED, {})
-    if cache.get("t", 0) > time.time() - 3 * 3600 and cache.get("tag") == TODAY.isoformat() and os.path.exists(LOGOS) and cache.get("v") == 3:
+    if cache.get("t", 0) > time.time() - 3 * 3600 and cache.get("tag") == TODAY.isoformat() and os.path.exists(LOGOS) and cache.get("v") == 4:
         return cache["spiele"]
     import importlib, upcoming, results, ncaa_scan
     horizon = (month_end(TODAY, 1) - TODAY).days + 1  # bis Ende des nächsten Monats vorladen
@@ -122,7 +122,7 @@ def schedule(cfg):
                 for side in ("home", "away"):
                     g[side] = canon_name(g[side], lg, idx)
     os.makedirs(os.path.dirname(SCHED), exist_ok=True)
-    json.dump({"t": time.time() if kal_ok else time.time() - 3 * 3600 + 900, "v": 3, "tag": TODAY.isoformat(), "spiele": out}, open(SCHED, "w", encoding="utf-8"), ensure_ascii=False)
+    json.dump({"t": time.time() if kal_ok else time.time() - 3 * 3600 + 900, "v": 4, "tag": TODAY.isoformat(), "spiele": out}, open(SCHED, "w", encoding="utf-8"), ensure_ascii=False)
     return out
 
 
