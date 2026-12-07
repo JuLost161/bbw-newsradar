@@ -1,5 +1,5 @@
 {
-"since": 1796627994,
+"since": 1796628367,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -2379,6 +2379,65 @@
 "done": null,
 "removed": null,
 "reasons": null
+},
+{
+"mid": "vT6u8ukWSTbp",
+"t": 1796628311,
+"id": "98a4166943",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "Gestrichen: video, kein artikel",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ESPN",
+"ger:Hartenstein",
+"ger:Isaiah Hartenstein"
+],
+"parts": {
+"G": 34.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 9.0,
+"C": 15.0
+},
+"title": "Isaiah Hartenstein throws down powerful jam vs. Los Angeles Lakers",
+"score": 72,
+"done": null,
+"removed": true,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "Fxqe3EEjkBAX",
+"t": 1796628367,
+"id": "98af4a6e7b",
+"kind": "news",
+"grade": 2,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Bleacher Report",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 12.0,
+"S": 8.0,
+"Q": 7.0,
+"C": 0.0
+},
+"title": "New Anthony Davis Trade Rumors Update Wizards Star's Availability Ahead of 2027 NBA Deadline",
+"score": 60,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
 }
 ]
 }

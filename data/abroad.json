@@ -1,0 +1,45 @@
+{
+ "week": "2026-W50",
+ "at": "2026-12-07T08:40+01:00",
+ "players": [
+  {
+   "name": "Luisa Geiselsöder",
+   "club": "Dallas Wings",
+   "liga": "WNBA",
+   "gewicht": 30
+  },
+  {
+   "name": "Marie Gülich",
+   "club": "Valencia Basket",
+   "liga": "Liga Femenina / EuroLeague Women",
+   "gewicht": 30
+  },
+  {
+   "name": "Emily Bessoir",
+   "club": "unbekannt (europäischer Topklub)",
+   "liga": "EuroLeague Women",
+   "gewicht": 24
+  },
+  {
+   "name": "Frieda Bühner",
+   "club": "unbekannt (Spanien)",
+   "liga": "Liga Femenina",
+   "gewicht": 24
+  },
+  {
+   "name": "Christoph Tilly",
+   "club": "unbekannt",
+   "liga": "Profi Ausland / ehemals NCAA Division I ",
+   "gewicht": 18
+  },
+  {
+   "name": "Lina Sontag",
+   "club": "unbekannt",
+   "liga": "NCAA Division I",
+   "gewicht": 18
+  }
+ ],
+ "unbestaetigt": [
+  "Ismet Akpinar"
+ ]
+}
