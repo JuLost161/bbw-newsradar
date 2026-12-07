@@ -550,17 +550,28 @@ def run(cfg):
             "resultSources": status}
 
 
+FULL = {"Tilly": "Christoph Tilly"}  # Nachnamen aus clubs_with_germans ohne Eintrag in german_players
+
+
 def preview(rc, ger_team, star_team):
     """Spiele der nächsten 24 Stunden mit erwarteten Deutschen/Stars (aus den Einsätzen der letzten 7 Tage) und Vorschau-Score."""
     clubs = {norm(k): v for k, v in json.load(open(os.path.join(HERE, "config.json"), encoding="utf-8"))["german_clubs"].items() if len(norm(k)) >= 5}
-    def who(team, m):
+    rcfg = json.load(open(os.path.join(HERE, "config.json"), encoding="utf-8"))["results"]
+    full = lambda n: next((k for k in rcfg["german_players"] if k.split()[-1] == n), FULL.get(n, n))
+    fixed = {k: full(n) for k, n in rcfg["clubs_with_germans"].items()}
+    def who(team, m, extra=False):
+        # ganzer Teamname muss passen (nicht nur der Anfang: „Oklahoma City Blue“ ist nicht „Oklahoma City Thunder“,
+        # „Golden State Warriors“ nicht „Marquette Golden Eagles“)
         t = norm(team)
-        return sorted({n for k, names in m.items() if k and (k[:6] in t or t[:6] in k) for n in names})
+        names = {n for k, ns in m.items() if k and len(min(k, t, key=len)) >= 5 and (k == t or k in t or t in k) for n in ns}
+        if extra:  # feste Zuordnung deutscher Auslandsprofis (config: clubs_with_germans), z. B. Tilly bei den Oklahoma City Blue
+            names |= {n for k, n in fixed.items() if norm(k) in t}
+        return sorted(names)
     out = []
     for u in upcoming.UP.values():
         if u["comp"] in ("ProA", "ProB"):
             continue
-        hg, ag = who(u["home"], ger_team), who(u["away"], ger_team)
+        hg, ag = who(u["home"], ger_team, True), who(u["away"], ger_team, True)
         stars = who(u["home"], star_team) + who(u["away"], star_team)
         if u["comp"] in ONLY_GERMANS and not (hg or ag):
             continue
