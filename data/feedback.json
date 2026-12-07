@@ -1,5 +1,5 @@
 {
-"since": 1796634047,
+"since": 1796634483,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -2985,6 +2985,37 @@
 "removed": null,
 "reasons": null,
 "ki": null
+},
+{
+"mid": "kov0fZSONXGG",
+"t": 1796634483,
+"id": "b0c81fe0f7",
+"kind": "news",
+"grade": 2,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:BasketNews.com",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 12.0,
+"S": 10.0,
+"Q": 8.0,
+"C": 6.0,
+"R": -11.0
+},
+"title": "Karl-Anthony Towns breaks Nikola Jokic record in epic NBA feat not seen since 1970s",
+"score": 71,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": 3
 }
 ]
 }
