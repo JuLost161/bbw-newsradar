@@ -2146,5 +2146,25 @@
 "C": 15
 },
 "score": 49
+},
+{
+"id": "49833b1f83",
+"t": "2026-12-07T21:14:17.849799+00:00",
+"title": "The Knicks are the first NBA team to gift Trump with a championship ring over his two presidential terms. Trump now has rings from all major North American sports leagues (NBA, …",
+"bbw": "NBA: Knicks-Besitzer James Dolan überreicht Donald Trump Meisterring - Team bleibt fern",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Shams Charania (via Bluesky)"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 10,
+"C": 15
+},
+"score": 36
 }
 ]
