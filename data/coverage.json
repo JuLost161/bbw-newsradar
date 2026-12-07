@@ -495,5 +495,25 @@
 "Q": 6,
 "C": 0
 }
+},
+{
+"id": "d5c561fe63",
+"t": "2026-12-07T05:59:42.066641+00:00",
+"title": "NBA: Wagner's 37 points drive Magic to 4th straight road win over Cavaliers",
+"bbw": "\"Hebt das Spiel auf neues Niveau\": Tristan da Silva adelt Franz Wagner | NBA, Orlando Magic",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:GMA Network",
+"ger:Wagner"
+],
+"parts": {
+"G": 36,
+"K": 15,
+"T": 8,
+"S": 0,
+"Q": 4,
+"C": 15
+}
 }
 ]
