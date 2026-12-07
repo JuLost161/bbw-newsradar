@@ -28,7 +28,9 @@ Entschlüssle für die großen Abweichungen, WARUM die Redaktion anders eingeord
 in der Schlagzeile) und formuliere Regeln, deren Punkte die Abweichung bei ähnlichen künftigen Themen ungefähr ausgleichen.
 gestrichen = true heißt: Die Redaktion hat das Thema ganz aus den Vorschlägen entfernt (wie Note 6), der Kommentar nennt dann den Grund.
 Solche Themen sollen künftig gar nicht mehr oder nur ganz unten auftauchen; leite dafür deutliche Abzüge ab.
-Bausteine: G = Deutschland-Bezug, K = Wettbewerb, T = Nachrichtentyp, S = Star, Q = Quelle, C = Bestätigung durch mehrere Quellen.
+Bausteine: G = Deutschland-Bezug, K = Wettbewerb, T = Nachrichtentyp, S = Star, Q = Quelle, C = Bestätigung durch mehrere Quellen,
+B = Quellen-Bilanz (aus früheren Noten je Quelle), R = KI-Urteil (Einschätzung von Claude, Plus/Minus-Punkte).
+gruende = Schnellgründe, die die Redaktion beim Benoten oder Streichen angetippt hat (feste Kategorien); sie sind besonders eindeutig.
 Umgesetzte Themen und eigene Schlagzeilen zeigen, was die Redaktion wirklich aufgreift. Nicht umgesetzte Themen sind KEIN Zeichen fehlender Relevanz (oft fehlt nur Zeit).
 Eine Regel: if = Liste von Bedingungen, die alle zutreffen müssen; unless = Liste, von denen keine zutreffen darf; points = Punkte von -20 bis +20; reason = kurze deutsche Begründung.
 Regeln:
@@ -96,13 +98,14 @@ def run(force=False):
             r.update({"system_score": e["score"], "ziel": "%d-%d" % BAND[e["grade"]] if e.get("grade") else None, "abweichung": gap(e),
                       "bausteine": e.get("parts", {})})
         if e["comment"]: r["comment"] = e["comment"]
+        if e.get("reasons"): r["gruende"] = e["reasons"]
         if e.get("removed"): r["gestrichen"] = True
         t = text_of(e["id"])
         if t: r["artikel_anfang"] = t[:800]  # Inhalt statt nur Schlagzeile: z. B. „keine neuen Infos“ oder „starker O-Ton“ erkennbar
         return r
     order = lambda e: -abs(gap(e) or 0)
-    comments = [row(e) for e in sorted(state.values(), key=order) if e["comment"]]
-    grades = [row(e) for e in sorted(state.values(), key=order) if (e["grade"] or e.get("removed")) and not e["comment"]]
+    comments = [row(e) for e in sorted(state.values(), key=order) if e["comment"] or e.get("reasons")]
+    grades = [row(e) for e in sorted(state.values(), key=order) if (e["grade"] or e.get("removed")) and not e["comment"] and not e.get("reasons")]
     cov = load(os.path.join(HERE, "data", "coverage.json"), [])[-150:]
     covered = [{"radar": c["title"], "unser_artikel": c["bbw"], "features": c["feat"]} for c in cov]
     covered += [{"radar": e["title"], "unser_artikel": "(von der Redaktion als umgesetzt markiert)", "features": e["feat"]}

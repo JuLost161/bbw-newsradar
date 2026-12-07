@@ -29,6 +29,13 @@ def rx(name):
 def compile_dict(d):
     return [(k, v, rx(k)) for k, v in d.items()]
 
+# Lücken-Analyse (gaps.py): zusätzliche Suchanfragen und deutsche Namen, die das Radar bisher nicht kannte
+try:
+    GAPS = json.load(open(os.path.join(HERE, "data", "gaps.json"), encoding="utf-8"))
+except Exception:
+    GAPS = {}
+for _n, _w in (GAPS.get("people") or {}).items():
+    CFG["german_people"].setdefault(_n, _w)
 PEOPLE = compile_dict(CFG["german_people"])
 CLUBS = compile_dict(CFG["german_clubs"])
 STARS = compile_dict(CFG["stars"])
@@ -160,7 +167,7 @@ def load_sources():
     jobs = []
     for f in CFG["feeds"]:
         jobs.append((f["name"], f["url"], f["q"], f.get("basket", False), False))
-    for g in CFG["google_news"]:
+    for g in CFG["google_news"] + [dict(g, q_score=6) for g in GAPS.get("queries", [])]:
         p = {"en": "hl=en-US&gl=US&ceid=US:en", "de": "hl=de&gl=DE&ceid=DE:de"}[g["lang"]]
         u = "https://news.google.com/rss/search?q=" + urllib.parse.quote(g["q"]) + "&" + p
         jobs.append(("Google News: " + g["q"], u, g["q_score"], g.get("basket", False), True))
@@ -224,7 +231,8 @@ def remember_coverage(out, bbw):
     for x in out:
         if x["covered"] and not x["covered"].get("manual") and x["id"] not in known:
             cov.append({"id": x["id"], "t": NOW.isoformat(), "title": x["title"], "bbw": x["covered"]["title"], "feat": x["feat"],
-                        "parts": {k: x["parts"][k] for k in ("G", "K", "T", "S", "Q", "C")}})
+                        "parts": {k: x["parts"][k] for k in ("G", "K", "T", "S", "Q", "C")},
+                        "score": x.get("scoreRaw", x["score"])})
     cov = cov[-1500:]
     json.dump(cov, open(os.path.join(base, "coverage.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
     try:
@@ -277,8 +285,37 @@ def score_item(it):
     return {"G": G, "K": K, "T": T, "S": S, "Q": it["q"], "ger": sorted(set(ger)), "stars": stars,
             "comp": comp, "type": ttype, "basket": is_basket, "noise": noise}
 
-def freshness(hours):
-    return max(0.4, 0.5 ** (hours / 30.0))
+# Halbwertszeit der Frische in Stunden je Nachrichtentyp: Eilmeldungen veralten schneller als Hintergrund und Stimmen
+HALF = {"Transfer offiziell": 20, "Trainerwechsel": 20, "Verletzung": 18, "Sperre/Strafe": 20, "Spiel": 14, "Gerücht": 24,
+        "Meldung": 30, "Kontroverse": 30, "Rekord": 36, "Stimmen/Analyse": 48, "Meinung": 60}
+def freshness(hours, ttype="Meldung"):
+    return max(0.4, 0.5 ** (hours / HALF.get(ttype, 30)))
+
+def source_balance(learner):
+    """Quellen-Bilanz: mittlere Note je Quelle aus Noten, Streichungen (= 6), Umsetzungen (= 2) und automatisch
+    erkannten Umsetzungen (= 2, halbes Gewicht). Gute Quellen bekommen bis +8 Punkte, schwache bis -12;
+    sehr schwache (mindestens 5 Bewertungen, Schnitt ab 5,3) werden abgeschaltet."""
+    st = {}
+    def add(feat, g, w, rmv=False, done=False):
+        src = next((f[4:] for f in feat if f.startswith("src:")), None)
+        if not src: return
+        s = st.setdefault(src, {"n": 0.0, "sum": 0.0, "gestrichen": 0, "umgesetzt": 0})
+        s["n"] += w; s["sum"] += g * w; s["gestrichen"] += rmv; s["umgesetzt"] += done
+    for e in learner.state.values():
+        g = e["grade"] or (6 if e["removed"] else 2 if e["done"] else None)
+        if g: add(e["feat"], g, 1.0, bool(e["removed"]), bool(e["done"]))
+    try:
+        for e in json.load(open(os.path.join(HERE, "data", "coverage.json"), encoding="utf-8")):
+            if e["id"] not in learner.state: add(e.get("feat", []), 2, 0.5, done=True)
+    except Exception:
+        pass
+    out = {}
+    for src, s in st.items():
+        avg = s["sum"] / s["n"]
+        shrunk = (s["sum"] + 3.5 * 3) / (s["n"] + 3)  # wenige Bewertungen ziehen weniger stark (Vorwissen: 3 x Note 3,5)
+        out[src] = {"n": round(s["n"], 1), "schnitt": round(avg, 1), "gestrichen": s["gestrichen"], "umgesetzt": s["umgesetzt"],
+                    "punkte": 0 if s["n"] < 3 else max(-12, min(8, round((3.5 - shrunk) * 5))), "aus": s["n"] >= 5 and avg >= 5.3}
+    return out
 
 BBL_GAME = re.compile(r"deklass|besieg|schläg|schlag|bezwing|unterl[ie]|verlier|gewinn|sieg|niederlage|pleite|triumph|krimi|\bgegen\b|\bvs\.?\b|\d{2,3}\s*[:\-]\s*\d{2,3}|spielbericht|nachbericht|vorbericht", re.I)
 
@@ -294,6 +331,7 @@ def main():
     global LEARN
     import feedback
     LEARN = feedback.Learner("news")
+    BAL = source_balance(LEARN)
     t0 = time.time()
     raw, ok, failed = load_sources()
     maxh = CFG["max_age_hours"]
@@ -355,11 +393,14 @@ def main():
         nsrc = len(set(x["source"] for x in c["items"]))
         C = {1: 0, 2: 6, 3: 10}.get(nsrc, 15)
         newest = min(x["age"] for x in c["items"])
-        F = freshness(newest)
+        F = freshness(newest, s["type"])
+        B = BAL.get(lead["source"], {}).get("punkte", 0)  # Quellen-Bilanz
+        cid = hashlib.md5(norm(lead["title"]).lower().encode()).hexdigest()[:10]
+        if all(BAL.get(x["source"], {}).get("aus") for x in c["items"]) and not LEARN.mark(cid): continue  # abgeschaltete Quelle
         feats = ["comp:" + s["comp"], "type:" + s["type"], "src:" + lead["source"]] + ["ger:" + g for g in s["ger"]] + ["star:" + x for x in s["stars"]]
         L, why = LEARN.adjust(feats, lead["title"])
         W = LEARN.weights  # aus den Redaktionsnoten gelernte Gewichte der Bausteine (Start: alle 1)
-        raw_score = max(0, W["G"] * s["G"] + W["K"] * s["K"] + W["T"] * s["T"] + W["S"] * s["S"] + W["Q"] * s["Q"] + W["C"] * C + L)
+        raw_score = max(0, W["G"] * s["G"] + W["K"] * s["K"] + W["T"] * s["T"] + W["S"] * s["S"] + W["Q"] * s["Q"] + W["C"] * C + L + B)
         covered = None
         for b in bbw:
             if abs((b["time"] - lead["time"]).total_seconds()) > 40 * 3600: continue
@@ -386,7 +427,7 @@ def main():
             "desc": lead["desc"] if lead["desc"] and not lead["desc"].startswith(lead["title"][:30]) else "",
             "time": lead["time"].isoformat(), "firstSeenH": round(max(x["age"] for x in c["items"]), 1), "newestH": round(newest, 1),
             "comp": s["comp"], "type": ttype, "german": s["ger"], "stars": s["stars"],
-            "parts": {"G": s["G"], "K": s["K"], "T": s["T"], "S": s["S"], "Q": s["Q"], "C": C, "L": L, "F": round(F, 2), "P": P},
+            "parts": {"G": s["G"], "K": s["K"], "T": s["T"], "S": s["S"], "Q": s["Q"], "C": C, "L": L, "B": B, "F": round(F, 2), "P": P},
             "covered": covered, "skill": SKILL.get(ttype, "/news"),
             "sources": [{"name": x["source"], "title": x["title"], "link": x["link"], "time": x["time"].isoformat()} for x in srcs[:8]],
         })
@@ -485,6 +526,27 @@ def main():
         astat = {"vorher": astat, "nachher": a2}
     except Exception as e:
         astat = {"fehler": str(e)[:100]}
+    try:  # KI-Urteil: News-Charakter (sonst raus), erwartete Note (Baustein R), Neuigkeitswert
+        import judge
+        th = CFG["thresholds"]
+        J, jstat = judge.judge([x for x in out if not (x.get("fb") or {}).get("grade")][:80], LEARN, [b["title"] for b in bbw])
+        drop = []
+        for x in out:
+            u = J.get(x["id"])
+            if not u or (x.get("fb") or {}).get("grade"): continue
+            x["ki"] = {"note": u["note"], "neu": u["neu"], "grund": u["grund"]}
+            if not u["news"] and not x.get("fb"):
+                drop.append(x); continue
+            r = judge.points(x["score"], u)
+            x["parts"]["R"] = r
+            x["score"] = max(0, min(100, x["score"] + r))
+            x["tier"] = "top" if x["score"] >= th["top"] else "wichtig" if x["score"] >= th["wichtig"] else "beobachten" if x["score"] >= th["beobachten"] else "rest"
+        ids = {x["id"] for x in drop}
+        out = [x for x in out if x["id"] not in ids]
+        out.sort(key=lambda x: -x["score"])
+        jstat["aussortiert"] = [x["title"][:90] for x in drop][:25]
+    except Exception as e:
+        jstat = {"fehler": str(e)[:100]}
     try:
         import summarize
         sstat = summarize.add_summaries(out[:160])
@@ -494,7 +556,7 @@ def main():
         x.pop("articleDesc", None)
         x.pop("_text", None)  # Artikeltexte bleiben intern
     res = {"generated": NOW.isoformat(), "runtimeSec": round(time.time() - t0, 1), "articlesScanned": len(items),
-           "sourcesOk": ok, "sourcesFailed": failed, "bbwChecked": len(bbw), "feedbackTopic": CFG["feedback"]["topic"], "learning": {"graded": LEARN.n, "covered": LEARN.covered, "weights": LEARN.weights, "insights": insights_recent(), "comments": sum(1 for e in __import__("feedback").latest().values() if e["comment"]), "rules": [{k: r[k] for k in ("if", "unless", "points", "reason")} for r in LEARN.rules]}, "dateCheck": vstat, "summaryStatus": sstat, "dedupeStatus": dstat, "clusterCheck": kstat, "breakingCheck": bstat, "articleText": astat, "coverageCheck": cstat, "items": out[:160]}
+           "sourcesOk": ok, "sourcesFailed": failed, "bbwChecked": len(bbw), "feedbackTopic": CFG["feedback"]["topic"], "learning": {"graded": LEARN.n, "covered": LEARN.covered, "weights": LEARN.weights, "insights": insights_recent(), "comments": sum(1 for e in __import__("feedback").latest().values() if e["comment"]), "rules": [{k: r[k] for k in ("if", "unless", "points", "reason")} for r in LEARN.rules]}, "dateCheck": vstat, "summaryStatus": sstat, "dedupeStatus": dstat, "clusterCheck": kstat, "breakingCheck": bstat, "articleText": astat, "judgeStatus": jstat, "sourceBalance": BAL, "gaps": {k: GAPS.get(k) for k in ("day", "at", "stats", "missed", "hints", "added")}, "coverageCheck": cstat, "items": out[:160]}
     try:
         import results
         res.update(results.run(CFG))

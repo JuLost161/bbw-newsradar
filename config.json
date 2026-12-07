@@ -96,6 +96,24 @@
       "url": "https://bsky.app/profile/mikeascotto.bsky.social/rss",
       "q": 8,
       "basket": true
+    },
+    {
+      "name": "Anthony Slater (Bluesky)",
+      "url": "https://bsky.app/profile/anthonyvslater.bsky.social/rss",
+      "q": 8,
+      "basket": true
+    },
+    {
+      "name": "Keith Smith (Bluesky)",
+      "url": "https://bsky.app/profile/keithsmithnba.bsky.social/rss",
+      "q": 6,
+      "basket": true
+    },
+    {
+      "name": "Eric Pincus (Bluesky)",
+      "url": "https://bsky.app/profile/ericpincus.bsky.social/rss",
+      "q": 6,
+      "basket": true
     }
   ],
   "google_news": [

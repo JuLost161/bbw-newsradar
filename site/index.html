@@ -180,7 +180,12 @@ label.chk input{width:16px;height:16px;accent-color:var(--or)}
 .foldrow .mycmt{font-style:italic}
 button.rmvbtn{min-height:24px;height:24px;padding:0 9px;font-size:12px;color:var(--mute)}
 button.rmvbtn:hover{color:var(--bad);border-color:var(--bad)}
-.rmvform{display:flex;gap:6px;margin-top:6px}.rmvform input{flex:1;min-width:0}
+.rmvform{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.rmvform input{flex:1;min-width:12em}
+.chips{display:flex;flex-wrap:wrap;gap:4px;width:100%;align-items:center}.chips>span{font-size:12px;color:var(--mute);margin-right:2px}
+.chips button{min-height:22px;height:22px;font-size:11.5px;padding:0 8px;border-radius:11px}
+.chips button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.chips button.neg[aria-pressed=true]{background:var(--bad);border-color:var(--bad)}
+.tag.ki{border-style:dashed}.tag.old{color:var(--bad)}
 button.donebtn{min-height:24px;height:24px;padding:0 9px;font-size:12px}
 button.donebtn[aria-pressed=true]{background:#12b347;border-color:#12b347;color:#fff}
 .foldrow button.donebtn+button.unfold{margin-left:0}
@@ -439,12 +444,32 @@ function showAI(){
   $('ai-body').innerHTML=`<h2 id="ai-h">Was die KI gelernt hat</h2>
 <div class="bd">${h?`Letzte Analyse ${esc(day(h.at))} · ${h.comments} Kommentare · ${h.grades} Noten ohne Kommentar · ${h.covered} umgesetzte Themen`:`Bisher ${L.graded||0} benotete Themen und ${L.comments||0} Kommentare. Die nächste Tagesanalyse läuft ab 5 Uhr.`}</div>
 ${h?`<h3>Erkenntnisse</h3>${findings(h)}${changes(h)}`:''}
+${gapsHtml()}${balHtml()}${dropHtml()}
 <h3>Aktive Regeln (${R.length})</h3>${R.length?`<ul>${R.map(r=>`<li>${pt(r.points)}${esc(r.reason)}</li>`).join('')}</ul>`:'<p class="bd">Noch keine Regeln.</p>'}
 <h3>Gewichtung der Bausteine</h3><p class="bd">1,00 = Standard. Gelernt aus ${L.graded||0} Noten${L.covered?' und '+L.covered+' umgesetzten Themen':''}${(L.graded||0)<8?'; die Gewichte passen sich ab 8 Noten an':''}.</p>
 <div class="wg">${Object.keys(WN).filter(k=>W[k]!==undefined).map(k=>`<span>${WN[k]}</span><div class="bar"><span style="left:${Math.min(50,W[k]/1.6*50)}%;right:${100-Math.max(50,W[k]/1.6*50)}%"></span></div><b>×${fmtW(W[k])}</b>`).join('')}</div>
 ${I.length>1?`<details><summary>Frühere Analysen</summary>${I.slice(1).map(x=>`<h3>${esc(day(x.at))}</h3>${findings(x)}${changes(x)}`).join('')}</details>`:''}`;
   $('ai').hidden=false;$('ai').scrollTop=0;$('ai-close').focus({preventScroll:true});
   if(h)localStorage.setItem('bbw-ai-seen',h.at);$('ainew').hidden=true;
+}
+// Lücken-Analyse (gaps.py), Quellen-Bilanz und vom KI-Urteil aussortierte Meldungen
+function gapsHtml(){
+  const g=D.gaps||{},st=g.stats;if(!g.day)return '<h3>Lücken-Analyse</h3><p class="bd">Läuft einmal täglich ab 6 Uhr.</p>';
+  const a=g.added||{},pp=Object.keys(a.people||{});
+  return `<h3>Lücken-Analyse (${esc(new Date(g.at||g.day).toLocaleDateString('de-DE',{weekday:'short',day:'numeric',month:'numeric'}))})</h3>
+${st?`<p class="bd">Von ${st.eigene} eigenen Artikeln der letzten 30 Stunden hatte das Radar ${st.getroffen} weit oben, ${st.weit_unten} nur weit unten und ${st.verpasst} gar nicht (${st.eigenformat} eigene Formate wie Spielberichte nicht gezählt).</p>`:''}
+${(g.hints||[]).length?`<ul>${g.hints.map(h=>`<li>${esc(h)}</li>`).join('')}</ul>`:''}
+${(g.missed||[]).length?`<details><summary>Verpasst oder zu weit unten (${g.missed.length})</summary><ul>${g.missed.map(m=>`<li><a href="${esc(safeUrl(m.url))}" target="_blank" rel="noopener">${esc(m.title)}</a>${m.score!==undefined?` <small>(Radar: ${m.score})</small>`:''}</li>`).join('')}</ul></details>`:''}
+${(a.queries||[]).length||pp.length?`<p class="bd">Neu hinzugefügt: ${[...(a.queries||[]).map(q=>'Suche '+esc(q)),...pp.map(n=>esc(n))].join(' · ')}</p>`:''}`;
+}
+function balHtml(){
+  const B=Object.entries(D.sourceBalance||{}).filter(([,v])=>v.punkte||v.aus).sort((a,b)=>b[1].punkte-a[1].punkte);
+  if(!B.length)return '';
+  return `<h3>Quellen-Bilanz</h3><p class="bd">Ab 3 Bewertungen je Quelle: gute Quellen bis +8, schwache bis −12 Punkte, sehr schwache werden abgeschaltet.</p><ul>${B.map(([n,v])=>`<li><span class="pt ${v.punkte>0?'up':'dn'}">${v.aus?'aus':(v.punkte>0?'+':'')+v.punkte}</span>${esc(n)} <small>· Schnitt ${String(v.schnitt).replace('.',',')} aus ${String(v.n).replace('.',',')} Bewertungen${v.gestrichen?' · '+v.gestrichen+'× gestrichen':''}</small></li>`).join('')}</ul>`;
+}
+function dropHtml(){
+  const d=(D.judgeStatus||{}).aussortiert||[];
+  return d.length?`<details><summary>Vom KI-Urteil aussortiert, kein News-Charakter (${d.length})</summary><ul>${d.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></details>`:'';
 }
 function markAI(){const h=((D.learning||{}).insights||[])[0];$('ainew').hidden=!h||localStorage.getItem('bbw-ai-seen')===h.at}
 $('aibtn').addEventListener('click',showAI);
@@ -545,14 +570,27 @@ function toggleDone(id){
 let rmvLoc={};try{rmvLoc=JSON.parse(localStorage.getItem('bbw-rmv')||'{}')}catch(e){}
 const rmvOpen=new Set();
 const isRemoved=x=>{const l=rmvLoc[x.id];return l?l.on:!!(x.fb&&x.fb.removed)};
-function removeItem(id,reason){
+// Schnellgründe zum Antippen: feste Kategorien lernt der Algorithmus eindeutiger als Freitext
+const RPOS=['Deutschland-Bezug','Top-Star','Harte News','Exklusiv/neu','Starke O-Töne'],RNEG=['Kein News-Charakter','Nichts Neues','Gerücht ohne Substanz','Kein Deutschland-Bezug','Zu nischig','Quelle unseriös'];
+const chipsHtml=(id,sel)=>`<div class="chips" role="group" aria-label="Gründe"><span>Gründe:</span>${RPOS.map(r=>`<button type="button" data-chip="${esc(r)}" data-id="${esc(id)}" aria-pressed="${sel.includes(r)}">${esc(r)}</button>`).join('')}${RNEG.map(r=>`<button type="button" class="neg" data-chip="${esc(r)}" data-id="${esc(id)}" aria-pressed="${sel.includes(r)}">${esc(r)}</button>`).join('')}</div>`;
+const rmvHtml=id=>`<form class="rmvform" data-rmvform="${esc(id)}"><div class="chips" role="group" aria-label="Gründe zum Streichen">${RNEG.map(r=>`<button type="button" class="neg" data-rchip="${esc(r)}" aria-pressed="false">${esc(r)}</button>`).join('')}</div><input type="text" maxlength="400" placeholder="Warum streichen? Grund antippen und/oder eintippen" aria-label="Grund für das Streichen"><button>Streichen</button><button type="button" data-rmvcancel="${esc(id)}">Abbrechen</button></form>`;
+function sendReasons(id,reasons){
+  const x=D.items.find(i=>i.id===id);if(!x)return;
+  const cur=fbOf(x)||{};fb[id]={...cur,reasons,t:Math.floor(Date.now()/1000)};try{localStorage.setItem('bbw-grade',JSON.stringify(fb))}catch(e){}
+  const parts={};PART.forEach(([k])=>parts[k]=x.parts[k]);if(x.parts.R!==undefined)parts.R=x.parts.R;
+  fetch('https://ntfy.sh/'+D.feedbackTopic,{method:'POST',body:JSON.stringify({id,kind:'news',reasons,feat:x.feat||[],parts,title:x.title,score:x._s0??x.scoreRaw??x.score})})
+    .then(r=>toast(r.ok?'Grund gespeichert':'Nicht gespeichert, bitte erneut versuchen')).catch(()=>toast('Nicht gespeichert, bitte erneut versuchen'));
+  renderNews();
+}
+function removeItem(id,reason,reasons=[]){
   const x=(D.items||[]).find(i=>i.id===id);if(!x)return;
   rmvLoc[id]={on:true,t:Date.now()};
   for(const k in rmvLoc)if(Date.now()-rmvLoc[k].t>7*864e5)delete rmvLoc[k];
   localStorage.setItem('bbw-rmv',JSON.stringify(rmvLoc));rmvOpen.delete(id);
   const parts={};PART.forEach(([k])=>parts[k]=x.parts[k]);
-  fetch('https://ntfy.sh/'+D.feedbackTopic,{method:'POST',body:JSON.stringify({id,kind:'news',removed:true,comment:reason?'Gestrichen: '+reason:'',feat:x.feat||[],parts,title:x.title,score:x._s0??x.scoreRaw??x.score})})
-    .then(r=>toast(r.ok?'Gestrichen'+(reason?', Begründung fließt in die Analyse ein':''):'Nicht gespeichert, bitte erneut versuchen'))
+  const why=[...reasons,reason].filter(Boolean).join('; ');
+  fetch('https://ntfy.sh/'+D.feedbackTopic,{method:'POST',body:JSON.stringify({id,kind:'news',removed:true,reasons,comment:why?'Gestrichen: '+why:'',feat:x.feat||[],parts,title:x.title,score:x._s0??x.scoreRaw??x.score})})
+    .then(r=>toast(r.ok?'Gestrichen'+(why?', Begründung fließt in die Analyse ein':''):'Nicht gespeichert, bitte erneut versuchen'))
     .catch(()=>toast('Nicht gespeichert, bitte erneut versuchen'));
   renderNews();
 }
@@ -564,8 +602,8 @@ function sendFb(id,grade,comment){
   const cur=fbOf(x)||{};
   if(grade!==undefined&&cur.grade===grade)grade=0;           // gleiche Note erneut = zurücknehmen
   const g=grade!==undefined?grade:(cur.grade||null),c=comment!==undefined?comment:(cur.comment||'');
-  fb[id]={grade:g,comment:c,t:Math.floor(Date.now()/1000)};try{localStorage.setItem('bbw-grade',JSON.stringify(fb))}catch(e){}
-  const parts={};PART.forEach(([k])=>parts[k]=x.parts[k]);
+  fb[id]={grade:g,comment:c,reasons:cur.reasons||[],t:Math.floor(Date.now()/1000)};try{localStorage.setItem('bbw-grade',JSON.stringify(fb))}catch(e){}
+  const parts={};PART.forEach(([k])=>parts[k]=x.parts[k]);if(x.parts.R!==undefined)parts.R=x.parts.R;
   if(x._s0===undefined)x._s0=x.scoreRaw??x.score;
   const evt={id,kind:'news',grade:g,comment:comment!==undefined?comment:'',feat:x.feat||[],parts,title:x.title,score:x._s0};
   // Note sofort in den Score übersetzen (gleiche Bereiche wie newsradar.py, z. B. Note 2 -> mindestens 60)
@@ -583,13 +621,15 @@ document.addEventListener('click',e=>{
   const uf=e.target.closest('[data-unfold]');if(uf){openSet.add(uf.dataset.unfold);renderNews();return}
   const fo=e.target.closest('[data-fold]');if(fo){openSet.delete(fo.dataset.fold);renderNews();return}
   const rv=e.target.closest('[data-rmv]');if(rv){rmvOpen.has(rv.dataset.rmv)?rmvOpen.delete(rv.dataset.rmv):rmvOpen.add(rv.dataset.rmv);renderNews();const i=document.querySelector(`[data-rmvform="${CSS.escape(rv.dataset.rmv)}"] input`);i&&i.focus();return}
+  const ch=e.target.closest('[data-chip]');if(ch){const x=D.items.find(i=>i.id===ch.dataset.id);if(!x)return;const cur=(fbOf(x)||{}).reasons||[],r=ch.dataset.chip;sendReasons(x.id,cur.includes(r)?cur.filter(v=>v!==r):[...cur,r]);return}
+  const rch=e.target.closest('[data-rchip]');if(rch){rch.setAttribute('aria-pressed',rch.getAttribute('aria-pressed')!=='true');return}
   const rc=e.target.closest('[data-rmvcancel]');if(rc){rmvOpen.delete(rc.dataset.rmvcancel);renderNews();return}
   const dk=e.target.closest('[data-done]');if(dk){toggleDone(dk.dataset.done);return}
   const mk=e.target.closest('[data-merk]');if(mk){toggleMerk(mk.dataset.merk);return}
   const pk=e.target.closest('#list [data-peek]');if(pk&&matchMedia('(hover:none)').matches&&!e.target.closest('a,button,form,details,input')){const id=pk.dataset.peek;peekSet.has(id)?peekSet.delete(id):peekSet.add(id);pk.classList.toggle('peek');return}
   const o=e.target.closest('[data-cmt]');if(o){const f=$('c-'+o.dataset.cmt);f.hidden=!f.hidden;if(!f.hidden)f.querySelector('input').focus();return}
 });
-document.addEventListener('submit',e=>{const r=e.target.closest('[data-rmvform]');if(r){e.preventDefault();removeItem(r.dataset.rmvform,r.querySelector('input').value.trim());return}const f=e.target.closest('[data-cform]');if(!f)return;e.preventDefault();const v=f.querySelector('input').value.trim();if(!v)return;sendFb(f.dataset.cform,undefined,v);});
+document.addEventListener('submit',e=>{const r=e.target.closest('[data-rmvform]');if(r){e.preventDefault();removeItem(r.dataset.rmvform,r.querySelector('input').value.trim(),[...r.querySelectorAll('[data-rchip][aria-pressed=true]')].map(b=>b.dataset.rchip));return}const f=e.target.closest('[data-cform]');if(!f)return;e.preventDefault();const v=f.querySelector('input').value.trim();if(!v)return;sendFb(f.dataset.cform,undefined,v);});
 
 // ---------- News ----------
 const knownAt=iso=>{const d=new Date(iso),hm=d.toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'})+' Uhr';return dayKey(iso)===dayKey(new Date().toISOString())?hm:d.toLocaleDateString('de-DE',{weekday:'short',day:'2-digit',month:'2-digit'})+', '+hm};
@@ -614,6 +654,8 @@ function renderNews(){
     const W=(D.learning||{}).weights||{};
     const parts=PART.map(([k,l,m])=>`<span>${l}${W[k]&&W[k]!==1?` <small>×${fmtW(W[k])}</small>`:''}</span><div class="pbar"><span style="width:${Math.max(0,x.parts[k])/m*100}%"></span></div><span class="pv">${x.parts[k]}</span>`).join('')
       +((x.parts.L||(x.learn||[]).length)?`<span>Gelernt</span><div class="pbar"><span style="width:${Math.min(100,Math.abs(x.parts.L)/15*100)}%;background:${x.parts.L<0?'var(--bad)':'var(--good)'}"></span></div><span class="pv">${x.parts.L>0?'+':''}${x.parts.L}</span>${(x.learn||[]).length?`<span style="grid-column:1/-1;color:var(--mute)">Gründe: ${x.learn.map(([n,d])=>esc(n.replace(/^[a-z]+:/,''))+' '+(d>0?'+':'')+d).join(' · ')}</span>`:''}`:'')
+      +[['B','Quellen-Bilanz',12],['R','KI-Urteil',20]].filter(([k])=>x.parts[k]).map(([k,l,m])=>`<span>${l}</span><div class="pbar"><span style="width:${Math.min(100,Math.abs(x.parts[k])/m*100)}%;background:${x.parts[k]<0?'var(--bad)':'var(--good)'}"></span></div><span class="pv">${x.parts[k]>0?'+':''}${x.parts[k]}</span>`).join('')
+      +(x.ki?`<span style="grid-column:1/-1;color:var(--mute)">KI erwartet Note ${x.ki.note}${x.ki.neu?'':' · keine neue Information'}: ${esc(x.ki.grund)}</span>`:'')
       +`<span>Frische</span><div class="pbar"><span style="width:${x.parts.F*100}%;background:var(--navy)"></span></div><span class="pv">×${x.parts.F.toFixed(2)}</span>`
       +(x.parts.P<1?`<span>Abzug</span><div class="pbar"><span style="width:${x.parts.P*100}%;background:var(--grey)"></span></div><span class="pv">×${x.parts.P.toFixed(2)}</span>`:'');
     return `<article data-peek="${esc(x.id)}" class="item ${esc(x.tier)}${openSet.has(x.id)?' open':''}${peekSet.has(x.id)?' peek':''}${f.grade?' graded':''}${covd(x)?' done':''}${x.breaking?' breaking':''}">
@@ -621,11 +663,11 @@ function renderNews(){
 <div>
 <div class="srcline">${x.breaking?`<span class="brk"><i></i>BREAKING${x.breaking&&x.breaking!=='Score'?' · '+esc(String(x.breaking).toUpperCase()):''}</span><span class="known">bekannt seit ${esc(knownAt(x.known))}</span>`:''}${isDone(x.id)&&!(x.covered&&!x.covered.manual)?'<span class="okb">✓ Von uns umgesetzt</span>':''}${x.covered&&!x.covered.manual?`<span class="okb">✓ Bei uns online${x.covered.time?' · '+esc(new Date(x.covered.time).toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'})):''}</span>`:''}<a class="srcb" href="${esc(safeUrl(x.link))}" target="_blank" rel="noopener">${esc(x.source)}</a>${others.length?`<span>+ ${esc(others.slice(0,3).join(', '))}</span>`:''}${x.published?`<span>erschienen ${esc(new Date(x.published).toLocaleString('de-DE',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}))}</span>`:''}</div>
 <a class="ttl" href="${esc(safeUrl(x.link))}" target="_blank" rel="noopener"${x.aiTitle?` title="Original: ${esc(x.title)}"`:''}>${esc(x.aiTitle||x.title)}</a>
-${fold?`<div class="foldrow"><span class="g g${f.grade}">Note ${f.grade}</span>${merk[x.id]?'<span class="mm">★ gemerkt</span>':''}${f.comment?`<span class="mycmt">„${esc(f.comment)}“</span>`:''}<button class="donebtn" data-done="${esc(x.id)}" aria-pressed="${isDone(x.id)}">${isDone(x.id)?'✓ Umgesetzt':'Umgesetzt?'}</button><button class="unfold" data-unfold="${esc(x.id)}" aria-expanded="false">Aufklappen ▾</button><button class="rmvbtn" data-rmv="${esc(x.id)}" title="Aus den Vorschlägen streichen">✕ Streichen</button></div>${rmvOpen.has(x.id)?`<form class="rmvform" data-rmvform="${esc(x.id)}"><input type="text" maxlength="400" placeholder="Warum streichen? z. B. Gerücht ohne Quelle, nur Wettquoten, kein News-Charakter" aria-label="Grund für das Streichen"><button>Streichen</button><button type="button" data-rmvcancel="${esc(x.id)}">Abbrechen</button></form>`:''}`:`${x.summary?`<p class="sum">${esc(x.summary)}</p>`:''}
-<div class="tags"><span class="tag">${esc(x.comp)}</span><span class="tag">${esc(x.type)}</span>${x.german.slice(0,4).map(g=>`<span class="tag de">${esc(g)}</span>`).join('')}</div>
+${fold?`<div class="foldrow"><span class="g g${f.grade}">Note ${f.grade}</span>${merk[x.id]?'<span class="mm">★ gemerkt</span>':''}${f.comment?`<span class="mycmt">„${esc(f.comment)}“</span>`:''}${(f.reasons||[]).length?`<span class="mycmt">${esc(f.reasons.join(' · '))}</span>`:''}<button class="donebtn" data-done="${esc(x.id)}" aria-pressed="${isDone(x.id)}">${isDone(x.id)?'✓ Umgesetzt':'Umgesetzt?'}</button><button class="unfold" data-unfold="${esc(x.id)}" aria-expanded="false">Aufklappen ▾</button><button class="rmvbtn" data-rmv="${esc(x.id)}" title="Aus den Vorschlägen streichen">✕ Streichen</button></div>${rmvOpen.has(x.id)?rmvHtml(x.id):''}`:`${x.summary?`<p class="sum">${esc(x.summary)}</p>`:''}
+<div class="tags"><span class="tag">${esc(x.comp)}</span><span class="tag">${esc(x.type)}</span>${x.german.slice(0,4).map(g=>`<span class="tag de">${esc(g)}</span>`).join('')}${x.ki?`<span class="tag ki" title="${esc(x.ki.grund)}">KI: Note ${x.ki.note}</span>${x.ki.neu?'':'<span class="tag old">Nichts Neues</span>'}`:''}</div>
 ${x.covered&&x.covered.url?`<div class="cov">↗ Unser Artikel: <a href="${esc(safeUrl(x.covered.url))}" target="_blank" rel="noopener">${esc(x.covered.title)}</a></div>`:''}
 ${openSet.has(x.id)?`<div class="fbrow"><span>Relevanz:</span><span class="grades" role="group" aria-label="Note von 1 sehr relevant bis 6 nicht relevant">${[1,2,3,4,5,6].map(n=>`<button data-grade="${n}" data-id="${esc(x.id)}" aria-pressed="${f.grade===n}" title="${n===1?'sehr relevant':n===6?'überhaupt nicht relevant':'Note '+n}">${n}</button>`).join('')}</span><button data-merk="${esc(x.id)}" aria-pressed="${!!merk[x.id]}">${merk[x.id]?'★ Gemerkt':'☆ Merken'}</button><button class="donebtn" data-done="${esc(x.id)}" aria-pressed="${isDone(x.id)}">${isDone(x.id)?'✓ Umgesetzt':'Umgesetzt?'}</button><button class="rmvbtn" data-rmv="${esc(x.id)}" title="Aus den Vorschlägen streichen">✕ Streichen</button><button data-cmt="${esc(x.id)}">${f.comment?'Kommentar ändern':'Kommentar'}</button>${f.comment?`<span class="mycmt">„${esc(f.comment)}“</span>`:''}
-<form class="cmt" id="c-${esc(x.id)}" data-cform="${esc(x.id)}" hidden><input type="text" maxlength="400" placeholder="z. B. wenig relevant, bei den Nets zählt vor allem Moritz Wagner" value="${esc(f.comment||'')}" aria-label="Kommentar"><button>Senden</button></form>${rmvOpen.has(x.id)?`<form class="rmvform" data-rmvform="${esc(x.id)}"><input type="text" maxlength="400" placeholder="Warum streichen? z. B. Gerücht ohne Quelle, nur Wettquoten, kein News-Charakter" aria-label="Grund für das Streichen"><button>Streichen</button><button type="button" data-rmvcancel="${esc(x.id)}">Abbrechen</button></form>`:''}</div>`:`<div class="foldrow">${merk[x.id]?'<span class="mm">★ gemerkt</span>':''}<button class="donebtn" data-done="${esc(x.id)}" aria-pressed="${isDone(x.id)}">${isDone(x.id)?'✓ Umgesetzt':'Umgesetzt?'}</button><button class="unfold" data-unfold="${esc(x.id)}" aria-expanded="false">Benoten ▾</button><button class="rmvbtn" data-rmv="${esc(x.id)}" title="Aus den Vorschlägen streichen">✕ Streichen</button></div>${rmvOpen.has(x.id)?`<form class="rmvform" data-rmvform="${esc(x.id)}"><input type="text" maxlength="400" placeholder="Warum streichen? z. B. Gerücht ohne Quelle, nur Wettquoten, kein News-Charakter" aria-label="Grund für das Streichen"><button>Streichen</button><button type="button" data-rmvcancel="${esc(x.id)}">Abbrechen</button></form>`:''}`}
+<form class="cmt" id="c-${esc(x.id)}" data-cform="${esc(x.id)}" hidden><input type="text" maxlength="400" placeholder="z. B. wenig relevant, bei den Nets zählt vor allem Moritz Wagner" value="${esc(f.comment||'')}" aria-label="Kommentar"><button>Senden</button></form>${chipsHtml(x.id,f.reasons||[])}${rmvOpen.has(x.id)?rmvHtml(x.id):''}</div>`:`<div class="foldrow">${merk[x.id]?'<span class="mm">★ gemerkt</span>':''}<button class="donebtn" data-done="${esc(x.id)}" aria-pressed="${isDone(x.id)}">${isDone(x.id)?'✓ Umgesetzt':'Umgesetzt?'}</button><button class="unfold" data-unfold="${esc(x.id)}" aria-expanded="false">Benoten ▾</button><button class="rmvbtn" data-rmv="${esc(x.id)}" title="Aus den Vorschlägen streichen">✕ Streichen</button></div>${rmvOpen.has(x.id)?rmvHtml(x.id):''}`}
 <details class="why"><summary>Warum dieser Score</summary><div class="parts">${parts}</div>
 <ol class="srcs">${x.sources.map(s=>`<li><a href="${esc(safeUrl(s.link))}" target="_blank" rel="noopener">${esc(s.title)}</a> · ${esc(s.name)} · ${esc(ago(new Date(s.time)))}</li>`).join('')}</ol></details>${openSet.has(x.id)?`<button class="unfold" data-fold="${esc(x.id)}" aria-expanded="true">Einklappen ▴</button>`:''}`}
 </div></article>`}).join(''):'<p class="empty">Keine Meldungen für diese Filter.</p>';

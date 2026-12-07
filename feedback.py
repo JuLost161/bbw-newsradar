@@ -52,13 +52,15 @@ def pull():
             grade = int(grade) if grade not in (None, "") and str(grade).isdigit() and 0 <= int(grade) <= 6 else None  # 0 = zurückgenommen
             done = e.get("done") if isinstance(e.get("done"), bool) else None  # „von uns umgesetzt“ (manuell)
             removed = e.get("removed") if isinstance(e.get("removed"), bool) else None  # aus den Vorschlägen gestrichen
-            if not e.get("id") or (grade is None and done is None and removed is None and not e.get("comment") and e.get("label") not in (*OLD, "clear")):
+            reasons = [str(r)[:40] for r in e.get("reasons", []) if isinstance(r, str)][:6] if isinstance(e.get("reasons"), list) else None
+            if not e.get("id") or (grade is None and done is None and removed is None and not e.get("comment") and reasons is None and e.get("label") not in (*OLD, "clear")):
                 continue
-            parts = {k: float(v) for k, v in (e.get("parts") or {}).items() if k in COMPONENTS and isinstance(v, (int, float))}
+            parts = {k: float(v) for k, v in (e.get("parts") or {}).items() if k in COMPONENTS + ["R"] and isinstance(v, (int, float))}
             db["events"].append({"mid": m["id"], "t": m["time"], "id": str(e["id"])[:40], "kind": e.get("kind", "news"),
                                  "grade": grade, "label": e.get("label"), "comment": str(e.get("comment") or "")[:500],
                                  "feat": [str(f)[:80] for f in e.get("feat", [])][:20], "parts": parts,
-                                 "title": str(e.get("title", ""))[:200], "score": e.get("score"), "done": done, "removed": removed})
+                                 "title": str(e.get("title", ""))[:200], "score": e.get("score"), "done": done, "removed": removed,
+                                 "reasons": reasons})
             db["since"] = max(int(db.get("since") or 0), int(m["time"]))
             new += 1
         except Exception:
@@ -75,7 +77,7 @@ def latest(db=None):
     state = {}
     for e in sorted(db["events"], key=lambda e: e["t"]):
         s = state.setdefault(e["id"], {"id": e["id"], "kind": e.get("kind", "news"), "grade": None, "comment": "",
-                                       "feat": [], "parts": {}, "title": "", "t": 0, "ct": 0, "done": False, "dt": 0, "removed": False, "rt": 0})
+                                       "feat": [], "parts": {}, "title": "", "t": 0, "ct": 0, "done": False, "dt": 0, "removed": False, "rt": 0, "reasons": []})
         if e.get("label") == "clear" or e.get("grade") == 0:
             s["grade"] = None
         elif e.get("grade"):
@@ -84,6 +86,8 @@ def latest(db=None):
             s["grade"] = OLD[e["label"]]
         if e.get("comment"):
             s["comment"], s["ct"] = e["comment"], e["t"]
+        if e.get("reasons") is not None:  # Schnellgründe zum Antippen (nur wenn mitgeschickt; leere Liste = zurückgenommen)
+            s["reasons"] = e["reasons"]
         if e.get("done") is not None:
             s["done"], s["dt"] = e["done"], e["t"]
         if e.get("removed") is not None:
@@ -92,7 +96,7 @@ def latest(db=None):
             if e.get(k):
                 s[k] = e[k]
         s["t"] = e["t"]
-    return {k: v for k, v in state.items() if v["grade"] or v["comment"] or v["done"] or v["removed"]}
+    return {k: v for k, v in state.items() if v["grade"] or v["comment"] or v["done"] or v["removed"] or v["reasons"]}
 
 
 def relevance(grade):
@@ -190,7 +194,7 @@ class Learner:
 
     def mark(self, item_id):
         e = self.state.get(item_id)
-        return {"grade": e["grade"], "comment": e["comment"], "t": e["t"], "done": e["done"], "dt": e["dt"], "removed": e["removed"], "rt": e["rt"]} if e else None
+        return {"grade": e["grade"], "comment": e["comment"], "t": e["t"], "done": e["done"], "dt": e["dt"], "removed": e["removed"], "rt": e["rt"], "reasons": e.get("reasons", [])} if e else None
 
 
 if __name__ == "__main__":
