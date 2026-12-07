@@ -296,7 +296,7 @@
 },
 "loop-1fb770ac": {
 "id": "loop-1fb770ac",
-"t": 1796669875956,
+"t": 1796673021053,
 "datum": "speicher",
 "titel": "Bent Leuchten über College und BBL-Rückkehr (plus Rostock im EuroCup)",
 "format": "Interview",
@@ -304,8 +304,9 @@
 "ki": "loop",
 "feat": [],
 "verschoben": 0,
-"status": "angefragt",
-"autor": "Julius Ostendorf"
+"status": "fertig",
+"autor": "Julius Ostendorf",
+"c": 1796669875956
 },
 "loop-0de5cddc": {
 "id": "loop-0de5cddc",
@@ -775,7 +776,21 @@
 "verschoben": 0,
 "status": "",
 "autor": "Lukas Hetterich"
+},
+"pmxdoq3h5vhp": {
+"id": "pmxdoq3h5vhp",
+"t": 1796673015833,
+"datum": "speicher",
+"titel": "Leon Kratzer",
+"format": "Story",
+"artikel": "",
+"ki": "",
+"feat": [],
+"verschoben": 0,
+"status": "",
+"autor": "Julius Ostendorf",
+"c": 1796673015833
 }
 },
-"since": 1796672985
+"since": 1796673021
 }

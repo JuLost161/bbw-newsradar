@@ -4543,6 +4543,28 @@
 "removed": null,
 "reasons": null,
 "ki": null
+},
+{
+"mid": "plan-pmxdoq3h5vhp",
+"t": 1796673015,
+"id": "pmxdoq3h5vhp",
+"kind": "thema",
+"grade": null,
+"label": null,
+"comment": "",
+"feat": [
+"typ:person",
+"fmt:Story",
+"quelle:plan",
+"ger:Leon Kratzer"
+],
+"parts": {},
+"title": "Leon Kratzer",
+"score": null,
+"done": true,
+"removed": null,
+"reasons": null,
+"ki": null
 }
 ]
 }
