@@ -2207,5 +2207,66 @@
 "C": 0
 },
 "score": 29
+},
+{
+"id": "32107b8352",
+"t": "2026-12-07T21:44:28.155846+00:00",
+"title": "Donald Trump received fancier Knicks championship ring than assistant coaches: Sources",
+"bbw": "NBA: Knicks-Besitzer James Dolan überreicht Donald Trump Meisterring - Team bleibt fern",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Athletic"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 10,
+"C": 0
+},
+"score": 39
+},
+{
+"id": "81b740e987",
+"t": "2026-12-07T21:44:28.155846+00:00",
+"title": "Knicks Presenting an NBA Championship Ring and Jersey to President Donald Trump",
+"bbw": "NBA: Knicks-Besitzer James Dolan überreicht Donald Trump Meisterring - Team bleibt fern",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Bleacher Report"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 0
+},
+"score": 29
+},
+{
+"id": "30dc184b79",
+"t": "2026-12-07T21:44:28.155846+00:00",
+"title": "Quick: I think the Blazers are going to make a move for Anthony Davis",
+"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:HoopsHype",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 8,
+"C": 0
+},
+"score": 28
 }
 ]
