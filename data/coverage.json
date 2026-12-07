@@ -1709,5 +1709,47 @@
 "C": 0
 },
 "score": 26
+},
+{
+"id": "1228b4aab9",
+"t": "2026-12-07T13:39:43.193540+00:00",
+"title": "NBA set to approach EuroLeague clubs individually as partnership talks stall",
+"bbw": "Paukenschlag: NBA-Europe-Verhandlungen vor dem Ende - kommt jetzt der Alleingang?",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 6
+},
+"score": 68
+},
+{
+"id": "4e9fbaec6d",
+"t": "2026-12-07T13:39:43.193540+00:00",
+"title": "Luka Doncic battles through calf contusion, steers Lakers' win over Thunder",
+"bbw": "\"Wäre es mein linkes Bein gewesen\": Doncic gibt Einblick in Verletzungsschreck",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:ESPN",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 8,
+"K": 15,
+"T": 8,
+"S": 10,
+"Q": 9,
+"C": 15
+},
+"score": 61
 }
 ]
