@@ -97,6 +97,9 @@ jobs:
       - name: Merkliste abgleichen
         run: python merk.py || echo "Merkliste nicht abgeglichen"
 
+      - name: Push aufs Handy (Breaking, Top-Themen, Briefing)
+        run: python push.py || echo "Push nicht verschickt"
+
       - name: Feedback dauerhaft speichern
         run: |
           if [ -n "$(git status --porcelain data/)" ]; then

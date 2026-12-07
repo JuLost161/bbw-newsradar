@@ -198,6 +198,7 @@ button.donebtn{min-height:24px;height:24px;padding:0 9px;font-size:12px}
 button.donebtn[aria-pressed=true]{background:#12b347;border-color:#12b347;color:#fff}
 .foldrow button.donebtn+button.unfold{margin-left:0}
 .foldrow button.donebtn{margin-left:auto}
+.foldrow button.wkbtn{margin-left:auto}.foldrow button.wkbtn+button.donebtn{margin-left:0}
 button.unfold{min-height:24px;height:24px;padding:0 9px;font-size:12px;margin-left:auto}
 .item .fbrow~button.unfold,.item details.why~button.unfold{margin-top:6px}
 .h24{font-size:13px;color:var(--mute);margin:8px 0 0}
@@ -300,6 +301,9 @@ td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 @media(max-width:1000px){body{display:block}main{display:block}.col{overflow:visible}.col+.col{border-left:0;border-top:2px solid var(--ink)}.colhead{top:0}.mwrap{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:560px){.item{grid-template-columns:minmax(0,1fr)}.sc{text-align:left;display:flex;align-items:baseline;gap:8px;font-size:30px}.sc small{display:inline;margin:0}}
 .dtabs,.rail{display:none}
+.wkb{font-size:12px;font-weight:700;padding:1px 7px;border-radius:4px;border:1px solid var(--or);color:var(--or)}
+.wkbtn[aria-pressed=true]{border-color:var(--or);color:var(--or)}
+.pushsteps li{margin:6px 0}.pushtopic{display:flex;gap:8px;align-items:center;margin-top:6px;flex-wrap:wrap}.pushtopic code{font-size:13px;padding:4px 8px;border:1px solid var(--rule);border-radius:4px;word-break:break-all}
 .termine{margin:8px 0;padding:8px 12px;border-left:4px solid var(--navy);background:color-mix(in srgb,var(--navy) 14%,transparent);font-size:13px}
 .perfb,.fupb{font-size:12px;font-weight:700;padding:1px 7px;border-radius:4px;color:#fff;background:var(--or)}.fupb{background:var(--navy)}
 .cov.fup{color:var(--ink)}
@@ -333,7 +337,7 @@ td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 <h1>BBW Newsradar</h1>
 <nav class="dtabs" aria-label="Bereiche"><button data-v="news" aria-current="true">News</button><button data-v="res" aria-current="false">Spiele und Ergebnisse</button></nav>
 <div class="status" id="status"><span>Lade Daten …</span></div>
-<button id="aibtn" class="iconbtn" title="KI-Erkenntnisse aus Noten und Kommentaren" aria-label="KI-Erkenntnisse aus Noten und Kommentaren"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1 2V16h5.2v-.2c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></svg><i class="ainew" id="ainew" hidden></i></button><button id="briefbtn" title="Morgen-Briefing öffnen" hidden>Briefing</button><button id="reload" title="Neuen Datenlauf starten"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>Aktualisieren</button>
+<button id="pushbtn" class="iconbtn" title="Push-Nachrichten aufs Handy" aria-label="Push-Nachrichten aufs Handy"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></button><button id="aibtn" class="iconbtn" title="KI-Erkenntnisse aus Noten und Kommentaren" aria-label="KI-Erkenntnisse aus Noten und Kommentaren"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1 2V16h5.2v-.2c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></svg><i class="ainew" id="ainew" hidden></i></button><button id="briefbtn" title="Morgen-Briefing öffnen" hidden>Briefing</button><button id="reload" title="Neuen Datenlauf starten"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>Aktualisieren</button>
 </header>
 <nav class="mtabs" aria-label="Bereiche"><button data-p="0" aria-current="true">News</button><button data-p="1">Ergebnisse</button></nav>
 
@@ -438,6 +442,7 @@ td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 <div class="mdots" aria-hidden="true"><i class="on"></i><i></i></div>
 <div class="sheetbg" id="sheetbg" hidden></div>
 <div class="briefbg" id="brief" hidden><div class="briefcard" role="dialog" aria-modal="true" aria-labelledby="brief-h"><div id="brief-body"></div><button class="briefgo" id="brief-go">Zum Radar</button></div></div>
+<div class="briefbg" id="push" hidden><div class="briefcard aicard" role="dialog" aria-modal="true" aria-labelledby="push-h"><div id="push-body"></div><button class="briefgo" id="push-close">Schließen</button></div></div>
 <div class="briefbg" id="ai" hidden><div class="briefcard aicard" role="dialog" aria-modal="true" aria-labelledby="ai-h"><div id="ai-body"></div><button class="briefgo" id="ai-close">Schließen</button></div></div>
 <div class="toast" id="toast" role="status"></div>
 
@@ -571,6 +576,48 @@ $('briefbtn').addEventListener('click',showBrief);
 $('brief-go').addEventListener('click',closeBrief);
 $('brief').addEventListener('click',e=>{if(e.target.id==='brief')closeBrief()});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('brief').hidden)closeBrief()});
+// ---------- „Ich mache das“: gemeinsamer Arbeitsstatus über ntfy (<topic>-work), gilt 6 Stunden ----------
+const WT=()=>D&&D.feedbackTopic?D.feedbackTopic+'-work':null;
+let work={};
+const myName=()=>localStorage.getItem('bbw-name')||'';
+const hhmm=t=>new Date(t).toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'});
+function workOf(id){const w=work[id];return w&&w.on&&Date.now()-w.t<6*36e5?w:null}
+function workBadge(id){const w=workOf(id);return w?`<span class="wkb" title="Wird gerade bearbeitet">✎ ${esc(w.name)} seit ${esc(hhmm(w.t))}</span>`:''}
+function workBtn(id){const w=workOf(id),mine=w&&w.name===myName();return `<button class="wkbtn" data-work="${esc(id)}" aria-pressed="${!!mine}">${mine?'Freigeben':'Ich mache das'}</button>`}
+async function syncWork(){
+  if(!WT())return;
+  try{const t=await(await fetch('https://ntfy.sh/'+WT()+'/json?poll=1&since=7h')).text();let ch=false;
+    for(const ln of t.split('\n')){if(!ln)continue;try{const m=JSON.parse(ln);if(m.event!=='message')continue;const e=JSON.parse(m.message),c=work[e.id];
+      if(e.id&&(!c||c.t<+e.t)){work[e.id]={on:!!e.on,name:String(e.name||'?').slice(0,20),t:+e.t};ch=true}}catch(_){}}
+    if(ch)renderNews()}catch(e){}
+}
+function toggleWork(id){
+  const w=workOf(id),me=myName(),mine=w&&w.name===me;
+  if(w&&!mine&&!confirm(`${w.name} macht das seit ${hhmm(w.t)} Uhr. Trotzdem selbst übernehmen?`))return;
+  let name=me;
+  if(!name){name=(prompt('Dein Kürzel für „Ich mache das“ (z. B. JO):')||'').trim().slice(0,12);if(!name)return;localStorage.setItem('bbw-name',name)}
+  const x=(D.items||[]).find(i=>i.id===id)||{},e={id,on:!mine,name,t:Date.now(),title:x.aiTitle||x.title||''};
+  work[id]={on:e.on,name,t:e.t};
+  fetch('https://ntfy.sh/'+WT(),{method:'POST',body:JSON.stringify(e)}).catch(()=>{});
+  renderNews();toast(e.on?'Für alle als „in Arbeit“ markiert':'Wieder freigegeben');
+}
+setInterval(()=>{if(!document.hidden)syncWork()},120000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)syncWork()});
+// ---------- Push aufs Handy: Anleitung zum Abonnieren ----------
+function showPush(){
+  const t=D&&D.feedbackTopic?D.feedbackTopic+'-push':'';
+  $('push-body').innerHTML=`<h2 id="push-h">Push aufs Handy</h2>
+<ol class="pushsteps"><li>App <b>ntfy</b> installieren (kostenlos, App Store oder Google Play).</li>
+<li>In der App auf <b>+</b> tippen und dieses Thema abonnieren (Server ntfy.sh):<div class="pushtopic"><code>${esc(t)}</code><button type="button" id="push-copy">Kopieren</button></div></li>
+<li>Oder diesen Link auf dem Handy öffnen: <a href="https://ntfy.sh/${esc(t)}" target="_blank" rel="noopener">ntfy.sh/${esc(t)}</a></li></ol>
+<h3>Was kommt</h3><ul><li><b>Breaking News</b> sofort, auch nachts (hohe Priorität)</li><li>Frische Themen ab <b>Score 85</b>, die noch nicht bei uns online sind, zwischen 7 und 23 Uhr</li><li>Morgens das <b>Briefing</b>, sobald es steht (ab 6 Uhr)</li></ul>
+<p class="bd">Höchstens vier Nachrichten je Lauf. Ein Tipp auf die Nachricht öffnet den Artikel. Ruhezeiten lassen sich in der App einstellen.</p>`;
+  $('push').hidden=false;$('push-close').focus({preventScroll:true});
+}
+$('pushbtn').addEventListener('click',showPush);
+$('push-close').addEventListener('click',()=>{$('push').hidden=true});
+$('push').addEventListener('click',e=>{if(e.target.id==='push')$('push').hidden=true;if(e.target.id==='push-copy'){navigator.clipboard.writeText(D.feedbackTopic+'-push').then(()=>toast('Thema kopiert'))}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')$('push').hidden=true});
 const MT=()=>D&&D.feedbackTopic?D.feedbackTopic+'-merk':null;
 const who='bbw';let merkAll={},merk={};  // eine gemeinsame Liste für alle Geräte, ohne Namen
 try{merkAll=JSON.parse(localStorage.getItem('bbw-merk2')||'null')||{}}catch(e){}
@@ -702,6 +749,7 @@ document.addEventListener('click',e=>{
   const rch=e.target.closest('[data-rchip]');if(rch){rch.setAttribute('aria-pressed',rch.getAttribute('aria-pressed')!=='true');return}
   const rc=e.target.closest('[data-rmvcancel]');if(rc){rmvOpen.delete(rc.dataset.rmvcancel);renderNews();return}
   const dk=e.target.closest('[data-done]');if(dk){toggleDone(dk.dataset.done);return}
+  const wk=e.target.closest('[data-work]');if(wk){toggleWork(wk.dataset.work);return}
   const mk=e.target.closest('[data-merk]');if(mk){toggleMerk(mk.dataset.merk);return}
   const pk=e.target.closest('#list [data-peek]');if(pk&&matchMedia('(hover:none)').matches&&!e.target.closest('a,button,form,details,input')){const id=pk.dataset.peek;peekSet.has(id)?peekSet.delete(id):peekSet.add(id);pk.classList.toggle('peek');return}
   const o=e.target.closest('[data-cmt]');if(o){const f=$('c-'+o.dataset.cmt);f.hidden=!f.hidden;if(!f.hidden)f.querySelector('input').focus();return}
@@ -738,14 +786,14 @@ function renderNews(){
     return `<article data-peek="${esc(x.id)}" class="item ${esc(x.tier)}${openSet.has(x.id)?' open':''}${peekSet.has(x.id)?' peek':''}${f.grade?' graded':''}${covd(x)?' done':''}${x.breaking?' breaking':''}">
 <div class="sc">${x.score}<small>${esc(ago(Date.now()-x.newestH*3600000))}</small></div>
 <div>
-<div class="srcline">${x.type==='Leistung'?`<span class="perfb">Leistung${x.perf&&x.perf.tags.length?' · '+esc(x.perf.tags.join(', ')):''}</span>`:''}${x.followup?`<span class="fupb" title="Neue Entwicklung zu einer Geschichte, die wir schon gebracht haben">Neue Entwicklung zu eurem Artikel</span>`:''}${x.breaking?`<span class="brk"><i></i>BREAKING${x.breaking&&x.breaking!=='Score'?' · '+esc(String(x.breaking).toUpperCase()):''}</span><span class="known">bekannt seit ${esc(knownAt(x.known))}</span>`:''}${x.rival&&x.rival.exklusiv?`<a class="rivb" href="${esc(safeUrl(x.rival.link))}" target="_blank" rel="noopener" title="${esc(x.rival.title)}">Exklusiv bei ${esc(x.rival.source)}</a>`:x.rival?`<span class="rivb soft" title="Hat das Thema schon">Schon bei: ${esc(x.rival.sources.join(', '))}</span>`:''}${x.trend?`<span class="trendb" title="${x.trend} Quellen in den ersten 2 Stunden">↗ Trend</span>`:''}${x.ask&&!f.grade?`<button class="askb" data-unfold="${esc(x.id)}" title="Score und KI-Einschätzung liegen weit auseinander. Eine Note hilft dem Algorithmus hier besonders.">Bitte benoten</button>`:''}${isDone(x.id)&&!(x.covered&&!x.covered.manual)?'<span class="okb">✓ Von uns umgesetzt</span>':''}${x.covered&&!x.covered.manual?`<span class="okb">✓ Bei uns online${x.covered.time?' · '+esc(new Date(x.covered.time).toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'})):''}</span>`:''}<a class="srcb" href="${esc(safeUrl(x.link))}" target="_blank" rel="noopener">${esc(x.source)}</a>${others.length?`<span>+ ${esc(others.slice(0,3).join(', '))}</span>`:''}${x.published?`<span>erschienen ${esc(new Date(x.published).toLocaleString('de-DE',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}))}</span>`:''}</div>
+<div class="srcline">${workBadge(x.id)}${x.type==='Leistung'?`<span class="perfb">Leistung${x.perf&&x.perf.tags.length?' · '+esc(x.perf.tags.join(', ')):''}</span>`:''}${x.followup?`<span class="fupb" title="Neue Entwicklung zu einer Geschichte, die wir schon gebracht haben">Neue Entwicklung zu eurem Artikel</span>`:''}${x.breaking?`<span class="brk"><i></i>BREAKING${x.breaking&&x.breaking!=='Score'?' · '+esc(String(x.breaking).toUpperCase()):''}</span><span class="known">bekannt seit ${esc(knownAt(x.known))}</span>`:''}${x.rival&&x.rival.exklusiv?`<a class="rivb" href="${esc(safeUrl(x.rival.link))}" target="_blank" rel="noopener" title="${esc(x.rival.title)}">Exklusiv bei ${esc(x.rival.source)}</a>`:x.rival?`<span class="rivb soft" title="Hat das Thema schon">Schon bei: ${esc(x.rival.sources.join(', '))}</span>`:''}${x.trend?`<span class="trendb" title="${x.trend} Quellen in den ersten 2 Stunden">↗ Trend</span>`:''}${x.ask&&!f.grade?`<button class="askb" data-unfold="${esc(x.id)}" title="Score und KI-Einschätzung liegen weit auseinander. Eine Note hilft dem Algorithmus hier besonders.">Bitte benoten</button>`:''}${isDone(x.id)&&!(x.covered&&!x.covered.manual)?'<span class="okb">✓ Von uns umgesetzt</span>':''}${x.covered&&!x.covered.manual?`<span class="okb">✓ Bei uns online${x.covered.time?' · '+esc(new Date(x.covered.time).toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'})):''}</span>`:''}<a class="srcb" href="${esc(safeUrl(x.link))}" target="_blank" rel="noopener">${esc(x.source)}</a>${others.length?`<span>+ ${esc(others.slice(0,3).join(', '))}</span>`:''}${x.published?`<span>erschienen ${esc(new Date(x.published).toLocaleString('de-DE',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}))}</span>`:''}</div>
 <button class="star" data-merk="${esc(x.id)}" aria-pressed="${!!merk[x.id]}" title="${merk[x.id]?'Von der Merkliste nehmen':'Auf die Merkliste'}" aria-label="${merk[x.id]?'Von der Merkliste nehmen':'Auf die Merkliste'}">${merk[x.id]?'★':'☆'}</button><a class="ttl" href="${esc(safeUrl(x.link))}" target="_blank" rel="noopener"${x.aiTitle?` title="Original: ${esc(x.title)}"`:''}>${esc(x.aiTitle||x.title)}</a>
-${fold?`<div class="foldrow"><span class="g g${f.grade}">Note ${f.grade}</span>${merk[x.id]?'<span class="mm">★ gemerkt</span>':''}${f.comment?`<span class="mycmt">„${esc(f.comment)}“</span>`:''}${(f.reasons||[]).length?`<span class="mycmt">${esc(f.reasons.join(' · '))}</span>`:''}<button class="donebtn" data-done="${esc(x.id)}" aria-pressed="${isDone(x.id)}">${isDone(x.id)?'✓ Umgesetzt':'Umgesetzt?'}</button><button class="unfold" data-unfold="${esc(x.id)}" aria-expanded="false">Aufklappen ▾</button><button class="rmvbtn" data-rmv="${esc(x.id)}" title="Aus den Vorschlägen streichen">✕ Streichen</button></div>${rmvOpen.has(x.id)?rmvHtml(x.id):''}`:`${x.summary?`<p class="sum">${esc(x.summary)}</p>`:''}
+${fold?`<div class="foldrow"><span class="g g${f.grade}">Note ${f.grade}</span>${merk[x.id]?'<span class="mm">★ gemerkt</span>':''}${f.comment?`<span class="mycmt">„${esc(f.comment)}“</span>`:''}${(f.reasons||[]).length?`<span class="mycmt">${esc(f.reasons.join(' · '))}</span>`:''}${workBtn(x.id)}<button class="donebtn" data-done="${esc(x.id)}" aria-pressed="${isDone(x.id)}">${isDone(x.id)?'✓ Umgesetzt':'Umgesetzt?'}</button><button class="unfold" data-unfold="${esc(x.id)}" aria-expanded="false">Aufklappen ▾</button><button class="rmvbtn" data-rmv="${esc(x.id)}" title="Aus den Vorschlägen streichen">✕ Streichen</button></div>${rmvOpen.has(x.id)?rmvHtml(x.id):''}`:`${x.summary?`<p class="sum">${esc(x.summary)}</p>`:''}
 <div class="tags"><span class="tag">${esc(x.comp)}</span><span class="tag">${esc(x.type)}</span>${x.german.slice(0,4).map(g=>`<span class="tag de">${esc(g)}</span>`).join('')}${x.ki?`<span class="tag ki" title="${esc(x.ki.grund)}">KI: Note ${x.ki.note}</span>${x.ki.neu?'':'<span class="tag old">Nichts Neues</span>'}`:''}</div>
 ${x.followup?`<div class="cov fup">Bei uns am ${esc(new Date(x.followup.time).toLocaleDateString('de-DE',{day:'numeric',month:'numeric'}))}: <a href="${esc(safeUrl(x.followup.url))}" target="_blank" rel="noopener">${esc(x.followup.title)}</a>${x.followup.aufrufe?` · ${x.followup.aufrufe.toLocaleString('de-DE')} Aufrufe`:''}</div>`:''}
 ${x.covered&&x.covered.url?`<div class="cov">↗ Unser Artikel: <a href="${esc(safeUrl(x.covered.url))}" target="_blank" rel="noopener">${esc(x.covered.title)}</a></div>`:''}
-${openSet.has(x.id)?`<div class="fbrow"><span>Relevanz:</span><span class="grades" role="group" aria-label="Note von 1 sehr relevant bis 6 nicht relevant">${[1,2,3,4,5,6].map(n=>`<button data-grade="${n}" data-id="${esc(x.id)}" aria-pressed="${f.grade===n}" title="${n===1?'sehr relevant':n===6?'überhaupt nicht relevant':'Note '+n}">${n}</button>`).join('')}</span><button data-merk="${esc(x.id)}" aria-pressed="${!!merk[x.id]}">${merk[x.id]?'★ Gemerkt':'☆ Merken'}</button><button class="donebtn" data-done="${esc(x.id)}" aria-pressed="${isDone(x.id)}">${isDone(x.id)?'✓ Umgesetzt':'Umgesetzt?'}</button><button class="rmvbtn" data-rmv="${esc(x.id)}" title="Aus den Vorschlägen streichen">✕ Streichen</button><button data-cmt="${esc(x.id)}">${f.comment?'Kommentar ändern':'Kommentar'}</button>${f.comment?`<span class="mycmt">„${esc(f.comment)}“</span>`:''}
-<form class="cmt" id="c-${esc(x.id)}" data-cform="${esc(x.id)}" hidden><input type="text" maxlength="400" placeholder="z. B. wenig relevant, bei den Nets zählt vor allem Moritz Wagner" value="${esc(f.comment||'')}" aria-label="Kommentar"><button>Senden</button></form>${chipsHtml(x.id,f.reasons||[])}${rmvOpen.has(x.id)?rmvHtml(x.id):''}</div>`:`<div class="foldrow">${merk[x.id]?'<span class="mm">★ gemerkt</span>':''}<button class="donebtn" data-done="${esc(x.id)}" aria-pressed="${isDone(x.id)}">${isDone(x.id)?'✓ Umgesetzt':'Umgesetzt?'}</button><button class="unfold" data-unfold="${esc(x.id)}" aria-expanded="false">Benoten ▾</button><button class="rmvbtn" data-rmv="${esc(x.id)}" title="Aus den Vorschlägen streichen">✕ Streichen</button></div>${rmvOpen.has(x.id)?rmvHtml(x.id):''}`}
+${openSet.has(x.id)?`<div class="fbrow"><span>Relevanz:</span><span class="grades" role="group" aria-label="Note von 1 sehr relevant bis 6 nicht relevant">${[1,2,3,4,5,6].map(n=>`<button data-grade="${n}" data-id="${esc(x.id)}" aria-pressed="${f.grade===n}" title="${n===1?'sehr relevant':n===6?'überhaupt nicht relevant':'Note '+n}">${n}</button>`).join('')}</span><button data-merk="${esc(x.id)}" aria-pressed="${!!merk[x.id]}">${merk[x.id]?'★ Gemerkt':'☆ Merken'}</button>${workBtn(x.id)}<button class="donebtn" data-done="${esc(x.id)}" aria-pressed="${isDone(x.id)}">${isDone(x.id)?'✓ Umgesetzt':'Umgesetzt?'}</button><button class="rmvbtn" data-rmv="${esc(x.id)}" title="Aus den Vorschlägen streichen">✕ Streichen</button><button data-cmt="${esc(x.id)}">${f.comment?'Kommentar ändern':'Kommentar'}</button>${f.comment?`<span class="mycmt">„${esc(f.comment)}“</span>`:''}
+<form class="cmt" id="c-${esc(x.id)}" data-cform="${esc(x.id)}" hidden><input type="text" maxlength="400" placeholder="z. B. wenig relevant, bei den Nets zählt vor allem Moritz Wagner" value="${esc(f.comment||'')}" aria-label="Kommentar"><button>Senden</button></form>${chipsHtml(x.id,f.reasons||[])}${rmvOpen.has(x.id)?rmvHtml(x.id):''}</div>`:`<div class="foldrow">${merk[x.id]?'<span class="mm">★ gemerkt</span>':''}${workBtn(x.id)}<button class="donebtn" data-done="${esc(x.id)}" aria-pressed="${isDone(x.id)}">${isDone(x.id)?'✓ Umgesetzt':'Umgesetzt?'}</button><button class="unfold" data-unfold="${esc(x.id)}" aria-expanded="false">Benoten ▾</button><button class="rmvbtn" data-rmv="${esc(x.id)}" title="Aus den Vorschlägen streichen">✕ Streichen</button></div>${rmvOpen.has(x.id)?rmvHtml(x.id):''}`}
 <details class="why"><summary>Warum dieser Score</summary><div class="parts">${parts}</div>
 <ol class="srcs">${x.sources.map(s=>`<li><a href="${esc(safeUrl(s.link))}" target="_blank" rel="noopener">${esc(s.title)}</a> · ${esc(s.name)} · ${esc(ago(new Date(s.time)))}</li>`).join('')}</ol></details>${openSet.has(x.id)?`<button class="unfold" data-fold="${esc(x.id)}" aria-expanded="true">Einklappen ▴</button>`:''}`}
 </div></article>`}).join(''):'<p class="empty">Keine Meldungen für diese Filter.</p>';
@@ -908,7 +956,7 @@ async function load(manual){
     $('n-res').textContent=D.results.length+' Spiele'+(D.results.some(g=>g.state==='live')?' · live':'');
     fill('fComp',[...new Set(D.items.map(x=>x.comp))].sort());
     fill('rComp',[...new Set(D.results.map(x=>x.comp))].sort());
-    renderNews();renderDays();renderRes();renderLearned();syncMerk();loadBrief();markAI();
+    renderNews();renderDays();renderRes();renderLearned();syncMerk();syncWork();loadBrief();markAI();
     if(manual)toast(prev===D.generated?'Schon aktuell, der nächste Datenlauf kommt in Kürze':'Neue Daten geladen');
   }catch(e){$('status').textContent='Die Daten konnten nicht geladen werden. Bitte später erneut versuchen.'}
   btn.classList.remove('spin');
