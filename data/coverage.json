@@ -954,5 +954,68 @@
 "C": 6
 },
 "score": 18
+},
+{
+"id": "99b967e52e",
+"t": "2026-12-07T08:56:29.058472+00:00",
+"title": "JJ Redick shares tough Luka Doncic news after concerning injury vs OKC Thunder",
+"bbw": "\"Wäre es mein linkes Bein gewesen …\": Doncic gibt Einblick in Verletzungsschreck",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:BasketNews.com",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 8,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 8,
+"C": 15
+},
+"score": 75
+},
+{
+"id": "254bfdbd36",
+"t": "2026-12-07T08:56:29.058472+00:00",
+"title": "Tony Allen criticizes Victor Wembanyama’s offensive decisions",
+"bbw": "Basketball: NBA-Legende Tony Allen zweifelt an Victor Wembanyamas Basketball-IQ",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:TalkBasket",
+"star:Wembanyama"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 5,
+"C": 0
+},
+"score": 30
+},
+{
+"id": "f1b115a549",
+"t": "2026-12-07T08:56:29.058472+00:00",
+"title": "Dejounte Murray on rumors about him having bad character: 'That hurt me, that hurt my whole family, I take pride in being a great person'",
+"bbw": "\"Hat mich verletzt\": Murray wehrt sich gegen Charakter-Vorwürfe",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:HoopsHype"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 8,
+"C": 10
+},
+"score": 28
 }
 ]
