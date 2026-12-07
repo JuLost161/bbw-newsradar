@@ -1268,5 +1268,26 @@
 "C": 0
 },
 "score": 26
+},
+{
+"id": "0ef4156de0",
+"t": "2026-12-07T10:12:21.351061+00:00",
+"title": "Unaufhaltsame Dominanz: Deutsche NBA-Hoffnung Hannes Steinbach setzt nächstes Ausrufezeichen",
+"bbw": "30-Punkte-Gala: Hannes Steinbach überzeugt weiter in der G League",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:SPOX",
+"ger:Steinbach"
+],
+"parts": {
+"G": 26,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 29
 }
 ]
