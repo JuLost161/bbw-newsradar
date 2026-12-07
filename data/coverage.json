@@ -557,5 +557,25 @@
 "Q": 8,
 "C": 6
 }
+},
+{
+"id": "b648a620d9",
+"t": "2026-12-07T07:25:53.776088+00:00",
+"title": "Austin Reaves makes hilarious comment on Alex Caruso turnover for Lakers win",
+"bbw": "Caruso tragisch in den Schlusssekunden: Lakers gewinnen Krimi in OKC",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 8,
+"S": 0,
+"Q": 8,
+"C": 0
+},
+"score": 26
 }
 ]

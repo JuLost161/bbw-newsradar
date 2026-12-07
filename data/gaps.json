@@ -1,0 +1,105 @@
+{
+ "day": "2026-12-07",
+ "at": "2026-12-07T08:28+01:00",
+ "stats": {
+  "eigene": 27,
+  "getroffen": 3,
+  "weit_unten": 4,
+  "verpasst": 9,
+  "eigenformat": 11
+ },
+ "missed": [
+  {
+   "title": "Nach Podcast-Eklat: Josh Hart entschuldigt sich bei seiner Ehefrau und schwarzen Frauen",
+   "url": "https://www.basketball-world.news/artikel/nach-podcast-eklat-josh-hart-entschuldigt-sich-bei-seiner-ehefrau-und-schwarzen-frauen-1278328"
+  },
+  {
+   "title": "Empörung um nächste Sparmaßnahme: Portland-Boss streicht Gratis-Tickets für Benachteiligte",
+   "url": "https://www.basketball-world.news/artikel/empoerung-um-naechste-sparmassnahme-portland-boss-streicht-gratis-tickets-fuer-benachteiligte-1278346"
+  },
+  {
+   "title": "Achillessehne nicht vergessen: Warum für Tatum alles \"Kopfsache\" bleibt",
+   "url": "https://www.basketball-world.news/artikel/achillessehne-nicht-vergessen-warum-fuer-tatum-alles-kopfsache-bleibt-1278325"
+  },
+  {
+   "title": "Mit 38: Ex-Mavs-Champion unterschreibt noch einmal in der EuroLeague",
+   "url": "https://www.basketball-world.news/artikel/mit-38-ex-mavs-champion-unterschreibt-noch-einmal-in-der-euroleague-1278385"
+  },
+  {
+   "title": "\"Hebt das Spiel auf neues Niveau\": da Silva adelt Wagner",
+   "url": "https://www.basketball-world.news/artikel/hebt-das-spiel-auf-neues-niveau-da-silva-adelt-wagner-1278275"
+  },
+  {
+   "title": "Offiziell: Nationalspieler Weidemann wechselt nach Spanien",
+   "url": "https://www.basketball-world.news/artikel/offiziell-nationalspieler-weidemann-wechselt-nach-spanien-1275647"
+  },
+  {
+   "title": "\"War nicht so schwer\": Aminu verrät das plötzliche Dreiergeheimnis Bonns",
+   "url": "https://www.basketball-world.news/artikel/war-nicht-so-schwer-aminu-verraet-das-ploetzliche-dreiergeheimnis-bonns-1278652"
+  },
+  {
+   "title": "Widersprüchliche Berichte: Itoudis bei Hapoel vor Entlassung?",
+   "url": "https://www.basketball-world.news/artikel/widerspruechliche-berichte-itoudis-bei-hapoel-vor-entlassung-1278708"
+  },
+  {
+   "title": "30-Punkte-Gala: Steinbach überzeugt weiter in der G League",
+   "url": "https://www.basketball-world.news/artikel/30-punkte-gala-steinbach-ueberzeugt-weiter-in-der-g-league-1278672"
+  },
+  {
+   "title": "Das sind die Halbfinals im NBA Cup",
+   "url": "https://www.basketball-world.news/artikel/das-sind-die-halbfinals-im-nba-cup-1275782",
+   "radar": "NBA Cup Semifinals Set As Celtics, Grizzlies Advance",
+   "score": 32
+  },
+  {
+   "title": "Hitzige Szene im NBA-Cup: Paul George geht auf Pistons-Fan los",
+   "url": "https://www.basketball-world.news/artikel/hitzige-szene-im-nba-cup-paul-george-geht-auf-pistons-fan-los-1278318",
+   "radar": "Paul George explains 'watch your mouth' incident with Pistons fan",
+   "score": 30
+  },
+  {
+   "title": "Pikanter Bericht: Nuggets-Frust bei Jokic wächst wohl weiter",
+   "url": "https://www.basketball-world.news/artikel/pikanter-bericht-nuggets-frust-bei-jokic-waechst-wohl-weiter-1278327",
+   "radar": "Jokic's frustration with Nuggets reaches a new level, per NBA reporter",
+   "score": 25
+  },
+  {
+   "title": "Nach Gratulation zu Dreier-Meilenstein: Curry verrät kuriose Antwort von Thompson",
+   "url": "https://www.basketball-world.news/artikel/nach-gratulation-zu-dreier-meilenstein-curry-verraet-kuriose-antwort-von-thompson-1278324",
+   "radar": "Steph Curry sends message to Klay Thompson after Ray Allen milestone, gets hilarious reply",
+   "score": 35
+  }
+ ],
+ "hints": [
+  "Dem Radar fehlen Transfer- und Trainermeldungen aus dem europäischen Basketball: Der Wechsel von Weidemann nach Spanien, die Itoudis-Gerüchte bei Hapoel und die EuroLeague-Unterschrift des Ex-Mavs-Champions wurden alle verpasst.",
+  "Aufreger abseits des Spielfelds in der NBA fehlen, etwa der Podcast-Eklat um Josh Hart, die Ticket-Sparmaßnahme in Portland und die Tatum-Geschichte zur Achillessehne.",
+  "Zitate und Nachberichte aus der BBL nach den Spielen (z. B. Aminu zur Dreierquote in Bonn) und aus der NBA (da Silva über Wagner) kommen nicht im Radar an.",
+  "Bei Steinbach hatte das Radar nur ein älteres G-League-Spiel, nicht die aktuelle 30-Punkte-Partie."
+ ],
+ "added": {
+  "queries": [
+   "site:sportando.basketball when:2d",
+   "Itoudis OR \"Hapoel Tel Aviv\" basketball when:2d",
+   "Weidemann Basketball when:3d"
+  ],
+  "people": {}
+ },
+ "queries": [
+  {
+   "q": "site:sportando.basketball when:2d",
+   "lang": "en",
+   "day": "2026-12-07"
+  },
+  {
+   "q": "Itoudis OR \"Hapoel Tel Aviv\" basketball when:2d",
+   "lang": "en",
+   "day": "2026-12-07"
+  },
+  {
+   "q": "Weidemann Basketball when:3d",
+   "lang": "de",
+   "day": "2026-12-07"
+  }
+ ],
+ "people": {}
+}

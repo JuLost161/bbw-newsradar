@@ -1,5 +1,5 @@
 {
-"since": 1796626178,
+"since": 1796627994,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -2298,6 +2298,87 @@
 "score": 80,
 "done": null,
 "removed": null
+},
+{
+"mid": "0h6hZ3n35FWW",
+"t": 1796627959,
+"id": "c8c0a57ebe",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0.0,
+"K": 11.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 8.0,
+"C": 0.0
+},
+"title": "D'Angelo Russell leaves China, draws interest from NBA, EuroLeague teams",
+"score": 34,
+"done": true,
+"removed": null,
+"reasons": null
+},
+{
+"mid": "BVyqghXsqnuO",
+"t": 1796627990,
+"id": "2117a8ac06",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "keine direkte breaking-news, da der betroffene spieler für den deutschen markt doch sehr irrelevant ist",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ABC7 New York"
+],
+"parts": {
+"G": 6.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 4.0,
+"C": 0.0
+},
+"title": "Mavericks match Knicks' 2-year, $4.7M offer to Moussa Cisse",
+"score": 29,
+"done": null,
+"removed": null,
+"reasons": null
+},
+{
+"mid": "GdKpQWTBLlSl",
+"t": 1796627994,
+"id": "2117a8ac06",
+"kind": "news",
+"grade": 4,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ABC7 New York"
+],
+"parts": {
+"G": 6.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 4.0,
+"C": 0.0
+},
+"title": "Mavericks match Knicks' 2-year, $4.7M offer to Moussa Cisse",
+"score": 29,
+"done": null,
+"removed": null,
+"reasons": null
 }
 ]
 }

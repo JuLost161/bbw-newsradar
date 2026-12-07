@@ -8,7 +8,7 @@
    "ger:Moritz Wagner"
   ],
   "points": -8.0,
-  "reason": "Bei den Nets ist primär Moritz Wagner relevant; Nets-Themen ohne ihn haben kaum deutschen Bezug",
+  "reason": "Bei den Nets ist vor allem Moritz Wagner relevant. Nets-Themen ohne ihn haben kaum deutschen Bezug.",
   "kind": "news"
  },
  {
@@ -17,7 +17,7 @@
   ],
   "unless": [],
   "points": -8.0,
-  "reason": "Spielberichte deckt die Redaktion selbst ab",
+  "reason": "Spielberichte deckt die Redaktion selbst ab.",
   "kind": "news"
  },
  {
@@ -27,7 +27,7 @@
   ],
   "unless": [],
   "points": -15.0,
-  "reason": "BBL-Spielberichte deckt die Redaktion selbst ab und sollen komplett aus dem Newsfeed raus",
+  "reason": "BBL-Spielberichte deckt die Redaktion selbst ab. Sie sollen ganz aus dem Newsfeed verschwinden.",
   "kind": "news"
  },
  {
@@ -36,7 +36,7 @@
   ],
   "unless": [],
   "points": -18.0,
-  "reason": "Meldungen der Liga sind meist BBL-Spielberichte, die die Redaktion selbst abdeckt und komplett aus dem Newsfeed haben will",
+  "reason": "Meldungen der Liga sind meist BBL-Spielberichte. Die deckt die Redaktion selbst ab und will sie ganz aus dem Newsfeed haben.",
   "kind": "news"
  },
  {
@@ -46,7 +46,7 @@
   ],
   "unless": [],
   "points": -18.0,
-  "reason": "BBL-Meldungen der Sportschau sind meist Spielberichte, die die Redaktion selbst abdeckt und nicht im Newsfeed haben will",
+  "reason": "BBL-Meldungen der Sportschau sind meist Spielberichte. Die deckt die Redaktion selbst ab und will sie nicht im Newsfeed haben.",
   "kind": "news"
  },
  {
@@ -55,7 +55,7 @@
   ],
   "unless": [],
   "points": -12.0,
-  "reason": "Reine Highlight-Clips sind nicht relevant; Videos nur mit O-Tönen interessant",
+  "reason": "Reine Highlight-Clips sind nicht relevant. Videos sind nur mit O-Tönen interessant.",
   "kind": "news"
  },
  {
@@ -64,7 +64,16 @@
   ],
   "unless": [],
   "points": -12.0,
-  "reason": "Reine Highlight-Clips sind nicht relevant; Videos nur mit O-Tönen interessant",
+  "reason": "Reine Highlight-Clips sind nicht relevant. Videos sind nur mit O-Tönen interessant.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "title:and-1"
+  ],
+  "unless": [],
+  "points": -20,
+  "reason": "Kurze Spielszenen-Clips wie 'gets the and-1 to fall' sind Videos ohne O-Töne und ohne News-Charakter.",
   "kind": "news"
  },
  {
@@ -74,7 +83,7 @@
   ],
   "unless": [],
   "points": -20,
-  "reason": "Live-Scores haben keinen News-Charakter und sollen komplett ausgelassen werden",
+  "reason": "Live-Scores haben keinen News-Charakter und sollen ganz wegfallen.",
   "kind": "news"
  },
  {
@@ -85,7 +94,7 @@
    "ger:Nowitzki"
   ],
   "points": -15.0,
-  "reason": "Live-Ticker und Zwischenstände (z. B. 'LIVE | Suns 50, Rockets 69') haben keinen News-Charakter und sollen ausgelassen werden",
+  "reason": "Live-Ticker und Zwischenstände (z. B. 'LIVE | Suns 50, Rockets 69') haben keinen News-Charakter und sollen wegfallen.",
   "kind": "news"
  },
  {
@@ -94,7 +103,7 @@
   ],
   "unless": [],
   "points": -15.0,
-  "reason": "Matchup-Vorberichte ohne neue Infos haben keinen News-Charakter",
+  "reason": "Matchup-Vorberichte ohne neue Infos haben keinen News-Charakter.",
   "kind": "news"
  },
  {
@@ -103,7 +112,7 @@
   ],
   "unless": [],
   "points": -20,
-  "reason": "Adventskalender-Aktionen der Klubs haben keinen News-Charakter",
+  "reason": "Adventskalender-Aktionen der Klubs haben keinen News-Charakter.",
   "kind": "news"
  },
  {
@@ -112,7 +121,16 @@
   ],
   "unless": [],
   "points": -12.0,
-  "reason": "Bildergalerien wie 'Through the Lens' haben keinen News-Charakter",
+  "reason": "Bildergalerien wie 'Through the Lens' haben keinen News-Charakter.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "title:Spotify"
+  ],
+  "unless": [],
+  "points": -20,
+  "reason": "Lifestyle-Themen ohne Basketball-Bezug (z. B. 'Spotify Wrapped') sind auch bei Superstars wie Curry irrelevant.",
   "kind": "news"
  },
  {
@@ -121,7 +139,7 @@
   ],
   "unless": [],
   "points": 20,
-  "reason": "Praktisch alles, was Dirk Nowitzki sagt, ist sehr relevant",
+  "reason": "Praktisch alles, was Dirk Nowitzki sagt, ist sehr relevant.",
   "kind": "news"
  },
  {
@@ -130,7 +148,7 @@
   ],
   "unless": [],
   "points": 20,
-  "reason": "Alles bezüglich Dennis Schröder ist für die Redaktion sehr relevant",
+  "reason": "Alles zu Dennis Schröder ist für die Redaktion sehr relevant.",
   "kind": "news"
  },
  {
@@ -141,7 +159,7 @@
    "ger:Schröder"
   ],
   "points": 20,
-  "reason": "Alles bezüglich Dennis Schröder ist für die Redaktion sehr relevant (Schreibweise ohne Umlaut)",
+  "reason": "Alles zu Dennis Schröder ist für die Redaktion sehr relevant (Schreibweise ohne Umlaut).",
   "kind": "news"
  },
  {
@@ -149,8 +167,21 @@
    "ger:Hartenstein"
   ],
   "unless": [],
-  "points": 8.0,
-  "reason": "Hartenstein-Themen werden gut benotet und tauchen in eigenen Schlagzeilen auf",
+  "points": 12.0,
+  "reason": "Hartenstein-Themen werden gut benotet (zuletzt Note 2 bei einer Analyse) und tauchen in eigenen Schlagzeilen auf.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "ger:Moritz Wagner"
+  ],
+  "unless": [
+   "title:and-1",
+   "title:Highlight",
+   "title:Highlights"
+  ],
+  "points": 6.0,
+  "reason": "Meldungen zu Moritz Wagner, auch Verletzungsupdates, werden gut benotet (Note 2).",
   "kind": "news"
  },
  {
@@ -160,7 +191,7 @@
   ],
   "unless": [],
   "points": 20,
-  "reason": "NBA-Europe-Artikel sind gerade ein wichtiges Thema und mindestens eine Note 3 wert",
+  "reason": "Artikel zu NBA Europe sind gerade ein wichtiges Thema und mindestens eine Note 3 wert.",
   "kind": "news"
  },
  {
@@ -169,7 +200,7 @@
   ],
   "unless": [],
   "points": 8.0,
-  "reason": "Curry steht im Fokus, wird durchweg gut benotet und häufig umgesetzt, besonders zu seiner Rückkehr",
+  "reason": "Curry steht im Fokus, wird durchweg gut benotet und häufig umgesetzt, besonders rund um seine Rückkehr.",
   "kind": "news"
  },
  {
@@ -178,7 +209,7 @@
   ],
   "unless": [],
   "points": 10.0,
-  "reason": "Brunson ist ein Superstar bei den Knicks und damit durchaus relevant (Note 3), auch wenn 'Knicks' nicht in der Schlagzeile steht",
+  "reason": "Brunson ist ein Superstar bei den Knicks und damit durchaus relevant (Note 3), auch wenn 'Knicks' nicht in der Schlagzeile steht.",
   "kind": "news"
  },
  {
@@ -188,7 +219,7 @@
   ],
   "unless": [],
   "points": 3.0,
-  "reason": "Die Knicks sind bekannter und polarisierender als die meisten anderen Teams",
+  "reason": "Die Knicks sind bekannter und polarisierender als die meisten anderen Teams.",
   "kind": "news"
  },
  {
@@ -196,8 +227,8 @@
    "star:Wembanyama"
   ],
   "unless": [],
-  "points": 5.0,
-  "reason": "Wembanyama-Themen werden gut benotet und regelmäßig selbst aufgegriffen",
+  "points": 8.0,
+  "reason": "Wembanyama-Themen werden gut benotet (auch Kritik an ihm: Note 2) und regelmäßig selbst aufgegriffen.",
   "kind": "news"
  },
  {
@@ -207,7 +238,7 @@
   ],
   "unless": [],
   "points": -12.0,
-  "reason": "FanDuel-Meldungen sind meist reine Vorberichte ohne neue Infos und damit wenig relevant, auch mit deutschem Spieler",
+  "reason": "FanDuel-Meldungen sind meist reine Vorberichte ohne neue Infos und damit wenig relevant, auch mit deutschem Spieler.",
   "kind": "news"
  },
  {
@@ -223,7 +254,7 @@
    "ger:Isaiah Hartenstein"
   ],
   "points": -4.0,
-  "reason": "Normale Verletzungsupdates zu Spielern ohne Star-Status oder deutschen Bezug sind wenig relevant (meist Note 4-5)",
+  "reason": "Normale Verletzungsupdates zu Spielern ohne Star-Status oder deutschen Bezug sind wenig relevant (meist Note 4-5).",
   "kind": "news"
  },
  {
@@ -232,7 +263,7 @@
   ],
   "unless": [],
   "points": 3.0,
-  "reason": "Banchero-Themen werden von der Redaktion durchweg als mittel relevant eingestuft",
+  "reason": "Banchero-Themen stuft die Redaktion durchweg als mittel relevant ein (Note 3).",
   "kind": "news"
  },
  {
@@ -241,7 +272,7 @@
   ],
   "unless": [],
   "points": 4.0,
-  "reason": "Deutsche Youngster wie Steinbach sind für die Redaktion sehr relevant, sofern die Meldung aktuell ist",
+  "reason": "Deutsche Youngster wie Steinbach sind für die Redaktion sehr relevant, sofern die Meldung aktuell ist.",
   "kind": "news"
  },
  {
@@ -251,7 +282,7 @@
   ],
   "unless": [],
   "points": 4.0,
-  "reason": "Rekorde und historische Meilensteine werden regelmäßig umgesetzt und sind ein Schwerpunkt der eigenen Schlagzeilen",
+  "reason": "Rekorde und historische Meilensteine werden regelmäßig umgesetzt und sind ein Schwerpunkt der eigenen Schlagzeilen.",
   "kind": "news"
  },
  {
@@ -260,8 +291,18 @@
    "type:Gerücht"
   ],
   "unless": [],
-  "points": 3.0,
-  "reason": "Trade-Gerüchte und starke Aussagen zu Gerüchten werden gut benotet und häufig selbst aufgegriffen",
+  "points": 6.0,
+  "reason": "Trade-Gerüchte und starke Aussagen zu Gerüchten werden gut benotet (Note 2) und lagen zuletzt zu niedrig.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "comp:NBA",
+   "title:trade"
+  ],
+  "unless": [],
+  "points": 5.0,
+  "reason": "Trade-Planungen und Trade-Ziele von Teams werden mit Note 2-3 benotet und regelmäßig selbst aufgegriffen.",
   "kind": "news"
  },
  {
@@ -270,7 +311,7 @@
   ],
   "unless": [],
   "points": 3.0,
-  "reason": "Tatum-Themen werden mehrfach umgesetzt, auch rund um sein Comeback",
+  "reason": "Tatum-Themen werden mehrfach umgesetzt, auch rund um sein Comeback.",
   "kind": "news"
  }
 ]
