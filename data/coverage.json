@@ -515,5 +515,47 @@
 "Q": 4,
 "C": 15
 }
+},
+{
+"id": "a025be2412",
+"t": "2026-12-07T06:40:06.179400+00:00",
+"title": "Wagner’s 37 points drive Magic to 4th straight road win over Cavaliers",
+"bbw": "\"Hebt das Spiel auf neues Niveau\": Tristan da Silva adelt Franz Wagner | NBA, Orlando Magic",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:FASTBREAK.com.ph",
+"ger:Wagner"
+],
+"parts": {
+"G": 36,
+"K": 15,
+"T": 8,
+"S": 0,
+"Q": 4,
+"C": 15
+}
+},
+{
+"id": "685389e3a7",
+"t": "2026-12-07T06:40:06.179400+00:00",
+"title": "AJ Dybantsa surpasses LeBron James in historic feat Cooper Flagg couldn't match",
+"bbw": "Dybantsa übertrumpft LeBron, Sengün überragt bei hitzigem Duell - Jokic glänzt",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:BasketNews.com",
+"star:LeBron",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 8,
+"C": 6
+}
 }
 ]
