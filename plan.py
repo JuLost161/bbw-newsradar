@@ -150,7 +150,7 @@ def pull_entries(cfg, db):
                             "format": e.get("format") if e.get("format") in FORMATE else "Sonstiges",
                             "artikel": re.sub(r"\D", "", str(e.get("artikel") or ""))[:9], "ki": str(e.get("ki") or "")[:40],
                             "feat": [str(f)[:80] for f in (e.get("feat") or [])][:12], "verschoben": min(99, int(e.get("verschoben") or 0)),
-                            "status": e.get("status") if e.get("status") in ("angefragt", "termin", "gefuehrt") else "",
+                            "status": e.get("status") if e.get("status") in ("idee", "recherche", "angefragt", "termin", "gefuehrt", "schreiben", "fertig") else "",
                             "autor": str(e.get("autor") or "")[:60], "c": int(e.get("c") or (ent.get(eid) or {}).get("c") or (ent.get(eid) or {}).get("t") or t)}
             db["since"] = max(int(db.get("since") or 0), int(m["time"]))
             n += 1
