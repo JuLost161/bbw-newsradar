@@ -613,7 +613,8 @@
       4
     ],
     "bbl_favoriten": "bayern|alba|ulm|bonn|ludwigsburg|chemnitz",
-    "hinweis_favoriten": "BBL-Favoriten (Regex): steht einer davon auf Platz 10 oder schlechter, schlägt der Themenplan „Was läuft schief?“ vor"
+    "hinweis_favoriten": "BBL-Favoriten (Regex): steht einer davon auf Platz 10 oder schlechter, schlägt der Themenplan „Was läuft schief?“ vor",
+    "auto_eintragen": true
   },
   "nachdreh": {
     "_hinweis": "Nachdreh-Vorschläge nur für diese Teams (Regex), Wettbewerbe oder außergewöhnliche Spiele ab diesem Score. Anwurf ab spaet_ab (deutsche Zeit) = Nachdreh am Folgetag.",

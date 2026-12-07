@@ -132,9 +132,12 @@ LOGOS = os.path.join(HERE, ".cache", "logos.json")
 def save_logos(results, rc):
     """Teamlogos sammeln (wächst nur): NBA von ESPN, EuroLeague/EuroCup-Klubs, BBL & Co. aus dem BBW-Spielkalender."""
     lg = load(LOGOS, {})
+    kz = load(KURZ, {})
     try:
         for t in results.get("https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams")["sports"][0]["leagues"][0]["teams"]:
             t = t["team"]
+            if t.get("shortDisplayName"):
+                kz[t["displayName"]] = t["shortDisplayName"]
             if t.get("logos"):
                 lg[t["displayName"]] = t["logos"][0]["href"]
     except Exception as e:
@@ -149,6 +152,8 @@ def save_logos(results, rc):
     for code in ("E", "U"):
         try:
             for c in results.get("https://api-live.euroleague.net/v2/competitions/%s/seasons/%s%d/clubs" % (code, code, rc["season_year"]))["data"]:
+                if c.get("editorialName"):
+                    kz[c["name"]] = c["editorialName"]
                 if (c.get("images") or {}).get("crest"):
                     lg[c["name"]] = c["images"]["crest"]
         except Exception as e:
@@ -157,7 +162,10 @@ def save_logos(results, rc):
     for r in bbl_tabelle():  # offizielle BBL-Logos haben Vorrang
         if r.get("logo", "").startswith("https://"):
             lg[r["name"]] = r["logo"]
+        if r.get("kurz"):
+            kz[r["name"]] = "Bayern" if re.search("bayern", r["name"], re.I) else r["kurz"]
     json.dump(lg, open(LOGOS, "w", encoding="utf-8"), ensure_ascii=False)
+    json.dump(kz, open(KURZ, "w", encoding="utf-8"), ensure_ascii=False)
 
 
 def logo_tokens(name):
@@ -232,13 +240,18 @@ def pull_entries(cfg, db):
                 continue
             if e.get("op") == "del":
                 ent[eid] = {"id": eid, "t": t, "geloescht": True}
+                if eid.startswith("auto-"):
+                    db.setdefault("auto_nein", []).append(eid)
+                    db["auto_nein"] = db["auto_nein"][-300:]
             else:
                 ent[eid] = {"id": eid, "t": t, "datum": str(e.get("datum", ""))[:10], "titel": str(e.get("titel", ""))[:200],
                             "format": fmt_norm(e.get("format")),
                             "artikel": re.sub(r"\D", "", str(e.get("artikel") or ""))[:9], "ki": str(e.get("ki") or "")[:40],
                             "feat": [str(f)[:80] for f in (e.get("feat") or [])][:12], "verschoben": min(99, int(e.get("verschoben") or 0)),
                             "status": e.get("status") if e.get("status") in ("idee", "recherche", "angefragt", "termin", "gefuehrt", "schreiben", "fertig", "unautorisiert", "autorisiert") else "",
-                            "autor": str(e.get("autor") or "")[:60], "c": int(e.get("c") or (ent.get(eid) or {}).get("c") or (ent.get(eid) or {}).get("t") or t)}
+                            "autor": str(e.get("autor") or "")[:60],
+                            "notiz": str(e.get("notiz") or "")[:1000], "links": str(e.get("links") or "")[:600], "kontakt": str(e.get("kontakt") or "")[:200],
+                            "c": int(e.get("c") or (ent.get(eid) or {}).get("c") or (ent.get(eid) or {}).get("t") or t)}
             db["since"] = max(int(db.get("since") or 0), int(m["time"]))
             n += 1
         except Exception:
@@ -426,6 +439,128 @@ def de_name(n):
     return re.sub(r"\bMunich\b", "München", n or "")
 
 
+KURZ = os.path.join(HERE, ".cache", "kurznamen.json")
+_KURZ = None
+GENERISCH = {"basketball", "baskets", "bb", "fc", "bc", "kk", "sc", "tv", "club", "frauen", "the"}
+
+
+def kurzname(name):
+    """Kurzer Teamname für kompakte Karten: aus NBA/EuroLeague/BBL-Kurzformen, sonst das prägnanteste Wort."""
+    global _KURZ
+    if _KURZ is None:
+        k = load(KURZ, {})
+        _KURZ = (k, [(n, t) for n, t in ((n, logo_tokens(n)) for n in k) if t])
+    k, idx = _KURZ
+    if name in k:
+        return k[name]
+    b = best_key(name, idx)
+    if b and b[0][0] == 1:
+        return k[b[1]]
+    ws = [w for w in re.split(r"\s+", de_name(name)) if w.lower() not in GENERISCH and len(w) > 2]
+    return ws[-1] if ws else name
+
+
+def spaeter_ideen(cfg, days, alle, ereig, out):
+    """Ideen für die Tage ab übermorgen: Vorschauen auf Top-Spiele und Interview-Anfragen mit Vorlauf vor Meilensteinen."""
+    heute = TODAY.isoformat()
+    ab = (TODAY + timedelta(days=2)).isoformat()
+    tab = {r["name"]: r for r in bbl_tabelle()}
+    tidx = [(n, t) for n, t in ((n, logo_tokens(n)) for n in tab) if t]
+    def platz(n):
+        if n in tab:
+            return tab[n]["platz"]
+        b = best_key(n, tidx)
+        return tab[b[1]]["platz"] if b and b[0][0] == 1 else None
+    for d in days:
+        if d < ab:
+            continue
+        kand = []
+        for g in alle.get(d, []):
+            if g.get("ergebnis"):
+                continue
+            a, b = kurzname(g["home"]), kurzname(g["away"])
+            if g["comp"] == "BBL":
+                pa, pb = platz(g["home"]), platz(g["away"])
+                if pa and pb and pa <= 6 and pb <= 6:
+                    kand.append((80, g, "Spitzenspiel: %s (%d.) gegen %s (%d.) – wer setzt sich oben fest?" % (a, pa, b, pb), "BBL, Plätze %d und %d" % (pa, pb)))
+            elif g["comp"] == "BBL-Pokal":
+                kand.append((78, g, "%s: %s gegen %s – die Vorschau" % (g["note"] if "pokal" in (g.get("note") or "").lower() else "Pokal" + (" (%s)" % g["note"] if g.get("note") else ""), a, b), "BBL-Pokal"))
+            elif g["comp"] in ("EuroLeague", "EuroCup") and re.search(DE_KLUBS, g["home"] + " " + g["away"], re.I):
+                kand.append((72, g, "Vorschau %s: %s – %s" % (g["comp"], a, b), "%s mit deutschem Klub" % g["comp"]))
+            elif g["comp"] in ("Nationalteam", "Nationalteams") and re.search(r"deutschland|germany", g["home"] + g["away"], re.I):
+                kand.append((85, g, "DBB-Team gegen %s: Die Vorschau" % (b if re.search(r"deutschland|germany", a, re.I) else a), "Länderspiel"))
+        tag = (date.fromisoformat(d) - timedelta(days=1)).isoformat()
+        for sc, g, titel, why in sorted(kand, key=lambda k: -k[0])[:2]:
+            out[tag if tag >= ab else d].append({"id": ("pv-" + g["key"])[:40], "typ": "Vorschau", "format": "Analyse", "titel": titel,
+                                                  "warum": ["%s am %s%s" % (why, date.fromisoformat(d).strftime("%d.%m."), ", " + g["zeit"] + " Uhr" if g.get("zeit") else "")],
+                                                  "score": sc, "link": g.get("link", ""),
+                                                  "feat": ["typ:team", "fmt:Analyse", "comp:" + g["comp"], "anlass:vorschau"]})
+    # Interviews brauchen ~10 Tage Vorlauf: Meilensteine deutscher Spieler als Anfrage-Erinnerung
+    for x in (ereig or {}).get("ereignisse", []):
+        f = x.get("feat") or []
+        if x.get("typ") != "Meilenstein" or "deutsch" not in f or not x.get("datum") or x["datum"] < heute:
+            continue
+        sp = next((v[8:] for v in f if v.startswith("spieler:")), "")
+        tag = max(heute, (date.fromisoformat(x["datum"]) - timedelta(days=10)).isoformat())
+        if tag in days and sp:
+            out[tag].append({"id": ("iv-" + x["id"])[:40], "typ": "Interview-Vorlauf", "format": "Interview",
+                             "titel": "Interview anfragen: %s – %s (%s)" % (sp, x["titel"].replace(sp, "").strip(" :–-") or "Meilenstein", date.fromisoformat(x["datum"]).strftime("%d.%m.")),
+                             "warum": ["Anfrage jetzt: Meilenstein am %s (%s)" % (date.fromisoformat(x["datum"]).strftime("%d.%m."), x["titel"]), x.get("detail", "")[:80]],
+                             "score": 74, "feat": ["typ:person", "fmt:Interview", "ger:" + sp, "anlass:meilenstein"]})
+
+
+VTITEL = os.path.join(HERE, ".cache", "vorlauf_titel.json")
+VSYS = ("Du bist Sportredakteur bei basketball-world.news. Formuliere für jeden Spieltags-Vorschlag eine konkrete, journalistische "
+        "Arbeits-Headline auf Deutsch (höchstens 90 Zeichen, kein Clickbait, keine erfundenen Zahlen) und einen Satz Aufhänger. "
+        "Nutze nur die mitgelieferten Fakten und aktuellen Meldungen; ohne Meldung: ein nachvollziehbarer Blickwinkel auf Rolle, Form oder Duell.")
+VSCHEMA = {"type": "object", "properties": {"themen": {"type": "array", "items": {"type": "object", "properties": {
+    "id": {"type": "string"}, "headline": {"type": "string"}, "aufhaenger": {"type": "string"}}, "required": ["id", "headline", "aufhaenger"],
+    "additionalProperties": False}}}, "required": ["themen"], "additionalProperties": False}
+
+
+def vorlauf_titel(out, feed):
+    """Vorlauf-Vorschläge bekommen eine echte Arbeits-Headline (Claude, zwischengespeichert je Vorschlag)."""
+    cache = load(VTITEL, {})
+    xs = sorted((x for xs in out.values() for x in xs if x.get("_ctx")), key=lambda x: -x["score"])
+    neu = [x for x in xs if x["id"] not in cache][:12]
+    if neu:
+        try:
+            import llm
+            if llm.available():
+                items = feed.get("items", [])
+                payload = []
+                for x in neu:
+                    ln = x["_ctx"]["spieler"].split()[-1].lower()
+                    payload.append(dict(x["_ctx"], id=x["id"], meldungen=[i["title"] for i in items if ln in i.get("title", "").lower()][:3]))
+                res = llm.ask_json(VSYS, json.dumps(payload, ensure_ascii=False), VSCHEMA)
+                for r in res.get("themen", []):
+                    if r.get("headline"):
+                        cache[r["id"]] = {"headline": r["headline"][:120], "aufhaenger": r.get("aufhaenger", "")[:200]}
+                os.makedirs(os.path.dirname(VTITEL), exist_ok=True)
+                json.dump(cache, open(VTITEL, "w", encoding="utf-8"), ensure_ascii=False)
+        except Exception as e:
+            print("Vorlauf-Titel ohne Claude:", str(e)[:100])
+    for x in xs:
+        c = cache.get(x["id"])
+        if c:
+            x["titel"], x["blickwinkel"] = c["headline"], c.get("aufhaenger", "")
+        x.pop("_ctx", None)
+
+
+def belege(out, feed):
+    """Jeder Vorschlag bekommt nach Möglichkeit einen Link zum Einstieg in die Recherche (Spiel oder aktuelle Meldung)."""
+    items = sorted(feed.get("items", []), key=lambda i: i.get("time", ""), reverse=True)
+    for xs in out.values():
+        for x in xs:
+            if x.get("link"):
+                continue
+            terms = [f.split(":", 1)[1] for f in x.get("feat", []) if f.startswith(("ger:", "team:", "spieler:"))]
+            terms = [t.split()[-1].lower() for t in terms if t] or [w.lower() for w in re.findall(r"\b[A-ZÄÖÜ][\wäöüß-]{4,}", x.get("titel", ""))[:3]]
+            hit = next((i for i in items for t in terms if t and t in i.get("title", "").lower()), None)
+            if hit:
+                x["link"] = hit.get("link", "")
+
+
 def suggestions(cfg, days, games, feed, ereig, themen, L):
     out = defaultdict(list)
     alle = dict(games)
@@ -446,7 +581,7 @@ def suggestions(cfg, days, games, feed, ereig, themen, L):
             am = "Vortag" if g in alle.get(prev, []) else "heute %s Uhr" % g.get("zeit", "")
             out[d].append({"id": ("nd-" + g["key"])[:40], "typ": "Nachdreh", "format": "Nachdreh", "titel": "Nachdreh: %s – %s" % (de_name(g["home"]), de_name(g["away"])),
                            "warum": ["Spiel %s (%s %s)" % (am, g["comp"], g.get("ergebnis") or g["zeit"])] + (["Deutsche: " + ", ".join(g["deutsche"][:3])] if g["deutsche"] else []),
-                           "score": min(95, 40 + g["score"] // 2), "feat": ["typ:nachdreh", "fmt:Nachdreh", "comp:" + g["comp"]] + ["ger:" + n for n in g["deutsche"][:3]]})
+                           "score": min(95, 40 + g["score"] // 2), "link": g.get("link", ""), "kurz": "%s – %s" % (kurzname(g["home"]), kurzname(g["away"])), "feat": ["typ:nachdreh", "fmt:Nachdreh", "comp:" + g["comp"]] + ["ger:" + n for n in g["deutsche"][:3]]})
     # SEO am Spieltag: „Wer zeigt …?“ zu jedem EuroLeague-Spiel eines deutschen Klubs (in der Redaktion Routine, ~220-mal im Plan)
     for d in days:
         for g in alle.get(d, []):
@@ -458,7 +593,7 @@ def suggestions(cfg, days, games, feed, ereig, themen, L):
             klub = next((t for t in (g["home"], g["away"]) if re.search(DE_KLUBS + "|deutschland|germany", t, re.I)), g["home"])
             out[d].append({"id": ("seo-" + g["key"])[:40], "typ": "SEO", "format": "SEO", "titel": "Wer zeigt %s – %s heute live im TV und Stream?" % (de_name(g["home"]), de_name(g["away"])),
                            "warum": ["%s-Spiel mit %s%s" % (g["comp"], de_name(klub), ", " + g["zeit"] + " Uhr" if g.get("zeit") else ""), "Routine: SEO zu Spielen von Bayern, DBB und deutschen EuroLeague-Klubs"],
-                           "score": 72, "feat": ["typ:seo", "fmt:SEO", "comp:" + g["comp"], "team:" + klub]})
+                           "score": 72, "link": g.get("link", ""), "kurz": "%s – %s" % (kurzname(g["home"]), kurzname(g["away"])), "feat": ["typ:seo", "fmt:SEO", "comp:" + g["comp"], "team:" + klub]})
     # Vorlauf-Storys: Deutsche vor ihrem Spiel (Nachtspiele schon am Vortag), je Spieler höchstens einmal in 4 Tagen
     prom = cfg.get("results", {}).get("german_players", {})
     own = load(os.path.join(HERE, "data", "themen_state.json"), {}).get("eigene", [])
@@ -478,16 +613,24 @@ def suggestions(cfg, days, games, feed, ereig, themen, L):
             if any(ln in h.get("title", "").lower() and abs((date.fromisoformat(h["datum"][:10]) - date.fromisoformat(tag)).days) <= 2 for h in own):
                 continue  # gerade erst über ihn geschrieben
             when = "heute Nacht %s Uhr" % g["zeit"] if tag != d else ("heute %s Uhr" % g["zeit"] if g.get("zeit") else "heute")
+            sc = min(90, 35 + g["score"] // 3 + round(w * 20))
+            if sc < 70:
+                continue  # schwache Fälle (z. B. unbedeutende College-Spiele) gar nicht erst vorschlagen
+            seite = (g.get("de_seite") or [None])[0] if len(g.get("de_seite") or []) == 1 else None
+            team, gegner = (kurzname(g[seite]), kurzname(g["away" if seite == "home" else "home"])) if seite else ("", "")
             cand.append((tag, p, {"id": ("vs-%s-%s" % (re.sub(r"[^a-z]", "", p.lower())[:14], g["key"]))[:40], "typ": "Vorlauf", "format": "Feature",
-                                  "titel": "%s vor %s – %s" % (p, de_name(g["home"]), de_name(g["away"])),
+                                  "titel": ("%s gegen %s: %s im Fokus" % (team, gegner, p)) if seite else "%s vor %s – %s" % (p, de_name(g["home"]), de_name(g["away"])),
+                                  "arbeitstitel": "%s vor %s – %s" % (p, de_name(g["home"]), de_name(g["away"])),
                                   "warum": ["Spiel %s (%s)" % (when, g["comp"]), "Story am Spieltag statt nur Nachdreh danach"],
-                                  "score": min(90, 35 + g["score"] // 3 + round(w * 20)),
+                                  "score": sc, "link": g.get("link", ""),
+                                  "_ctx": {"spieler": p, "team": team, "gegner": gegner, "spiel": "%s – %s" % (de_name(g["home"]), de_name(g["away"])),
+                                           "wettbewerb": g["comp"], "wann": when},
                                   "feat": ["typ:person", "fmt:Story", "ger:" + p, "comp:" + g["comp"], "anlass:spiel"]}))
     seen = defaultdict(list)
     adj = lambda x: x["score"] + (L.adjust(x["feat"], x["titel"])[0] if L else 0)  # Auswahl schon mit dem Gelernten
     for tag, p, x in sorted(cand, key=lambda c: -adj(c[2])):
-        if sum(1 for y in out[tag] if y["typ"] == "Vorlauf") >= 3 or any(abs((date.fromisoformat(tag) - date.fromisoformat(t2)).days) < 4 for t2 in seen[p]):
-            continue  # höchstens drei je Tag, je Spieler höchstens einmal in 4 Tagen
+        if sum(1 for y in out[tag] if y["typ"] == "Vorlauf") >= 3 or any(abs((date.fromisoformat(tag) - date.fromisoformat(t2)).days) < 7 for t2 in seen[p]):
+            continue  # höchstens drei je Tag, je Spieler höchstens einmal in 7 Tagen
         seen[p].append(tag)
         out[tag].append(x)
     ser, _ = serien(cfg, days, games)
@@ -509,6 +652,9 @@ def suggestions(cfg, days, games, feed, ereig, themen, L):
             out[d] = [x for x in out[d] if x["id"] != t["id"]]
             out[d].append({"id": t["id"], "typ": "Wochenend-Slide", "format": "Slide", "titel": t.get("headline") or t["titel"], "arbeitstitel": t["titel"],
                            "warum": ["Wochenende: in der Regel eine Slide pro Tag"] + t["warum"][:2], "parts": t["parts"], "score": t["score"] + 10, "feat": t["feat"]})
+    spaeter_ideen(cfg, days, alle, ereig, out)
+    vorlauf_titel(out, feed)
+    belege(out, feed)
     for d in out:
         for s in out[d]:
             if L and s["typ"] not in ("KI-Thema", "Wochenend-Slide"):  # KI-Themen sind schon in themen.py angepasst
@@ -777,6 +923,63 @@ def routine(cfg, vor, themen=None, games=None):
     return fest
 
 
+def _tnorm(t):
+    t = re.sub(r"^(z\. ?b\.|vorschau:|slide:)\s*", "", (t or "").lower())
+    return " ".join(sorted(set(re.findall(r"[a-zäöüß0-9]{4,}", t))))
+
+
+def entdoppeln(db, vor, fest):
+    """Keine Wiederholungen: ein Vorschlag (gleicher Titel oder gleiche ID) taucht binnen 7 Tagen nur einmal auf,
+    und nichts, was schon als Eintrag im Plan steht."""
+    geplant = {e.get("ki") for e in db.get("eintraege", {}).values() if e.get("ki")}
+    geplant |= {_tnorm(e.get("titel")) for e in db.get("eintraege", {}).values() if not e.get("geloescht")}
+    zuletzt = {}
+    def frisch(x, d):
+        k1, k2 = x["id"], _tnorm(x["titel"])
+        if k1 in geplant or k2 in geplant:
+            return False
+        dd = date.fromisoformat(d)
+        for k in (k1, k2):
+            if k in zuletzt and (dd - zuletzt[k]).days < 7:
+                return False
+        zuletzt[k1] = zuletzt[k2] = dd
+        return True
+    for d in sorted(set(vor) | set(fest)):
+        fest[d] = [x for x in fest.get(d, []) if x.get("platzhalter") or x["fest"] in ("seo", "nachdreh") or frisch(x, d)
+                   or not x.update(platzhalter=True, titel={"slide": "Slide des Tages", "bbl": "BBL-Thema", "nba": "NBA-Thema"}.get(x["fest"], x["titel"]))]
+        for x in fest[d]:
+            if x.get("ideen"):
+                x["ideen"] = [i for i in x["ideen"] if i["id"] not in geplant and _tnorm(i["titel"]) not in geplant]
+        vor[d] = [x for x in vor.get(d, []) if frisch(x, d)]
+
+
+def auto_eintragen(cfg, db, fest):
+    """Routine (SEO zu Bayern-/DBB-Spielen, feste Nachdrehs) landet automatisch als echter Eintrag im Plan –
+    abschaltbar über config routine.auto_eintragen; gelöschte Auto-Einträge kommen nicht wieder."""
+    if not cfg.get("routine", {}).get("auto_eintragen", True):
+        return 0
+    ent = db.setdefault("eintraege", {})
+    nein = set(db.get("auto_nein", []))
+    schon = {e.get("ki") for e in ent.values() if e.get("ki")}
+    bis = (TODAY + timedelta(days=7)).isoformat()
+    n = 0
+    for d in sorted(fest):
+        if not TODAY.isoformat() <= d <= bis:
+            continue
+        for i, x in enumerate(fest[d]):
+            if x.get("fest") not in ("seo", "nachdreh") or x.get("platzhalter"):
+                continue
+            eid = ("auto-" + x["id"])[:40]
+            if eid in ent or eid in nein or x["id"] in schon:
+                continue
+            t = int(time.time() * 1000) + n
+            ent[eid] = {"id": eid, "t": t, "c": t, "datum": d, "titel": x["titel"], "format": fmt_norm(x["format"]) or "SEO", "artikel": "",
+                        "ki": x["id"], "feat": x.get("feat", [])[:12], "verschoben": 0, "status": "", "autor": "", "auto": True,
+                        "notiz": "", "links": x.get("link", ""), "kontakt": ""}
+            n += 1
+    return n
+
+
 def wochenziel(cfg, db, vor):
     """Ziel der Redaktion (Loop „Themenideen“): je Woche mindestens ein BBL-Exklusiv und eine EuroLeague-Story.
     Fehlt eins, rücken passende Vorschläge der Woche nach oben."""
@@ -826,6 +1029,8 @@ def run():
     top = nba_top(cfg, db, games)
     zr = wochenziel(cfg, db, vor)
     fest = routine(cfg, vor, load(THEMEN, {}), games)
+    entdoppeln(db, vor, fest)
+    auto = auto_eintragen(cfg, db, fest)
     for d in days:
         tage[d]["vorschlaege"] = vor.get(d, [])
         tage[d]["fest"] = fest.get(d, [])
@@ -856,7 +1061,7 @@ def run():
            "eigene": [{"t": h["title"][:160], "d": h["datum"], "id": (re.search(r"(\d{6,})$", h["url"]) or [None, ""])[1]}
                       for h in sorted(load(TSTATE, {}).get("eigene", []), key=lambda h: h["datum"], reverse=True) if h.get("typ") != "VideoTeaser"][:400]}
     json.dump(out, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
-    print("Themenplan:", new, "neue Einträge,", len(out["eintraege"]), "insgesamt,", gelernt, "gelernt ·",
+    print("Themenplan:", auto, "Routine-Einträge automatisch,", new, "neue Einträge,", len(out["eintraege"]), "insgesamt,", gelernt, "gelernt ·",
           sum(len(v["spiele"]) for v in tage.values()), "Spiele ·", sum(len(v["vorschlaege"]) for v in tage.values()), "Vorschläge")
 
 
