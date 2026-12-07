@@ -16,6 +16,7 @@ BERLIN = timezone(timedelta(hours=1))  # Winterzeit; für Datumsgrenzen genau ge
 
 
 HOME_CLUBS = None  # unten gesetzt
+LOGOS = {}  # Teamname -> Logo-URL, nebenbei aus dem BBW-Spielkalender gesammelt
 
 
 def norm(s):
@@ -240,6 +241,10 @@ def bbw_calendar(days):
                 league = m.group(1)
                 label = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", m.group(2)))).strip()
                 continue
+            for chunk in (m.group(3), m.group(8)):
+                im = re.search(r'<img src="([^"]+)" alt="([^"]+)"', chunk or "")
+                if im:
+                    LOGOS[html.unescape(im.group(2)).strip()] = html.unescape(im.group(1)).replace("w_25,h_25", "w_48,h_48")
             def team(chunk):
                 names = [html.unescape(x).strip() for x in re.findall(r"<span[^>]*>([^<]{2,})</span>", chunk)]
                 return names[-1] if names else ""

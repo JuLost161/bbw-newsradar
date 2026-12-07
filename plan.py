@@ -30,7 +30,14 @@ TSTATE = os.path.join(HERE, "data", "themen_state.json")
 BER = ZoneInfo("Europe/Berlin")
 NOW = datetime.now(BER)
 TODAY = NOW.date()
-FORMATE = ["Nachdreh", "Story", "Analyse", "Interview", "Porträt", "Kommentar", "Slide", "SEO", "Sonstiges"]
+FORMATE = ["Nachdreh", "Feature", "Analyse", "Interview", "Kommentar", "Slide", "SEO"]
+FMT_ALT = {"Story": "Feature", "Porträt": "Feature", "Slide-Update": "Slide"}
+
+
+def fmt_norm(f):
+    """Nur die sieben Textarten der Redaktion; alte Werte werden umgemappt, Unbekanntes bleibt leer."""
+    f = FMT_ALT.get(f, f)
+    return f if f in FORMATE else ""
 KAL_LIGEN = {"bbl": "BBL", "bbl-pokal": "BBL-Pokal", "frauen-bbl": "DBBL", "dbbl": "DBBL"}
 
 
@@ -57,7 +64,7 @@ def month_end(d, plus=0):
 
 def schedule(cfg):
     cache = load(SCHED, {})
-    if cache.get("t", 0) > time.time() - 3 * 3600 and cache.get("tag") == TODAY.isoformat():
+    if cache.get("t", 0) > time.time() - 3 * 3600 and cache.get("tag") == TODAY.isoformat() and os.path.exists(LOGOS):
         return cache["spiele"]
     import importlib, upcoming, results, ncaa_scan
     horizon = (month_end(TODAY, 1) - TODAY).days + 1  # bis Ende des nächsten Monats vorladen
@@ -104,9 +111,57 @@ def schedule(cfg):
         print("BBW-Spielkalender nicht lesbar:", str(e)[:80])
     for d in out:
         out[d].sort(key=lambda g: (g["zeit"] or "99", -g["score"]))
+    save_logos(results, rc)
     os.makedirs(os.path.dirname(SCHED), exist_ok=True)
     json.dump({"t": time.time(), "tag": TODAY.isoformat(), "spiele": out}, open(SCHED, "w", encoding="utf-8"), ensure_ascii=False)
     return out
+
+
+LOGOS = os.path.join(HERE, ".cache", "logos.json")
+
+
+def save_logos(results, rc):
+    """Teamlogos sammeln (wächst nur): NBA von ESPN, EuroLeague/EuroCup-Klubs, BBL & Co. aus dem BBW-Spielkalender."""
+    lg = load(LOGOS, {})
+    try:
+        for t in results.get("https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams")["sports"][0]["leagues"][0]["teams"]:
+            t = t["team"]
+            if t.get("logos"):
+                lg[t["displayName"]] = t["logos"][0]["href"]
+    except Exception as e:
+        print("NBA-Logos nicht lesbar:", str(e)[:80])
+    for code in ("E", "U"):
+        try:
+            for c in results.get("https://api-live.euroleague.net/v2/competitions/%s/seasons/%s%d/clubs" % (code, code, rc["season_year"]))["data"]:
+                if (c.get("images") or {}).get("crest"):
+                    lg[c["name"]] = c["images"]["crest"]
+        except Exception as e:
+            print("EL-Logos nicht lesbar:", str(e)[:80])
+    lg.update({k: v for k, v in results.LOGOS.items() if v.startswith("https://")})
+    json.dump(lg, open(LOGOS, "w", encoding="utf-8"), ensure_ascii=False)
+
+
+def logo_tokens(name):
+    import results
+    return {re.sub(r"(?<=[aou])e", "", w) for w in results.tokens(name)} - {"frauen", "women"}
+
+
+def logo_for(name, comp, lg, idx):
+    """Logo zu einem Teamnamen: exakt, sonst wenn die Wörter des kürzeren Namens (fast) alle im anderen stecken. NCAA nur exakt."""
+    if name in lg:
+        return lg[name]
+    if comp == "NCAA":
+        return ""
+    tk = logo_tokens(name)
+    best = None
+    for k, t in idx:
+        o = len(tk & t)
+        if not o:
+            continue
+        sc = o / min(len(tk), len(t))
+        if (sc == 1 or o >= 2 and sc >= 0.66) and (not best or (sc, o / len(tk | t)) > best[0]):
+            best = ((sc, o / len(tk | t)), k)
+    return lg[best[1]] if best else ""
 
 
 def past_games(feed):
@@ -147,7 +202,7 @@ def pull_entries(cfg, db):
                 ent[eid] = {"id": eid, "t": t, "geloescht": True}
             else:
                 ent[eid] = {"id": eid, "t": t, "datum": str(e.get("datum", ""))[:10], "titel": str(e.get("titel", ""))[:200],
-                            "format": e.get("format") if e.get("format") in FORMATE else "Sonstiges",
+                            "format": fmt_norm(e.get("format")),
                             "artikel": re.sub(r"\D", "", str(e.get("artikel") or ""))[:9], "ki": str(e.get("ki") or "")[:40],
                             "feat": [str(f)[:80] for f in (e.get("feat") or [])][:12], "verschoben": min(99, int(e.get("verschoben") or 0)),
                             "status": e.get("status") if e.get("status") in ("idee", "recherche", "angefragt", "termin", "gefuehrt", "schreiben", "fertig", "unautorisiert", "autorisiert") else "",
@@ -391,7 +446,7 @@ def suggestions(cfg, days, games, feed, ereig, themen, L):
             if any(ln in h.get("title", "").lower() and abs((date.fromisoformat(h["datum"][:10]) - date.fromisoformat(tag)).days) <= 2 for h in own):
                 continue  # gerade erst über ihn geschrieben
             when = "heute Nacht %s Uhr" % g["zeit"] if tag != d else ("heute %s Uhr" % g["zeit"] if g.get("zeit") else "heute")
-            cand.append((tag, p, {"id": ("vs-%s-%s" % (re.sub(r"[^a-z]", "", p.lower())[:14], g["key"]))[:40], "typ": "Vorlauf", "format": "Story",
+            cand.append((tag, p, {"id": ("vs-%s-%s" % (re.sub(r"[^a-z]", "", p.lower())[:14], g["key"]))[:40], "typ": "Vorlauf", "format": "Feature",
                                   "titel": "%s vor %s – %s" % (p, de_name(g["home"]), de_name(g["away"])),
                                   "warum": ["Spiel %s (%s)" % (when, g["comp"]), "Story am Spieltag statt nur Nachdreh danach"],
                                   "score": min(90, 35 + g["score"] // 3 + round(w * 20)),
@@ -565,7 +620,7 @@ def routine(cfg, vor):
         frei = lambda: [s for s in xs if s["id"] not in used and s["format"] not in ("Nachdreh", "SEO")]
         rollen = [("slide", "Slide", "Slide des Tages", lambda s: s["format"] in ("Slide", "Slide-Update"))]
         if wd in rt.get("bbl_tage", [0, 4]):
-            rollen.append(("bbl", "Story", "BBL-Thema", lambda s: comp(s) == "BBL"))
+            rollen.append(("bbl", "Feature", "BBL-Thema", lambda s: comp(s) == "BBL"))
         if wd < 5:
             rollen.append(("nba", "Analyse", "NBA-Thema", lambda s: comp(s) == "NBA" and s["format"] not in ("Slide", "Slide-Update")))
         for rolle, fmt, name, ok in rollen:
@@ -632,10 +687,24 @@ def run():
     for d in days:
         tage[d]["vorschlaege"] = vor.get(d, [])
         tage[d]["fest"] = fest.get(d, [])
+        for x in tage[d]["vorschlaege"] + tage[d]["fest"]:
+            x["format"] = fmt_norm(x.get("format")) or "Feature"
+    for e in db["eintraege"].values():
+        if "format" in e:
+            e["format"] = fmt_norm(e["format"])
     nba_re = "|".join(sorted({re.escape(w.lower()) for t in load(os.path.join(HERE, ".cache", "teams.json"), {}).get("teams", []) if t["comp"] == "NBA" for w in [t["name"].split()[-1]]})) or "nba"
+    lg = load(LOGOS, {})
+    import results
+    nurl = defaultdict(int)
+    for v in lg.values():
+        nurl[v] += 1
+    lg = {k: v for k, v in lg.items() if nurl[v] < 3}  # Platzhalterbild des Kalenders (viele Klubs, ein Bild) weglassen
+    idx = [(k, logo_tokens(k)) for k in lg]
+    idx = [(k, t) for k, t in idx if t]
     for t in tage.values():
         for g in t["spiele"]:
             g["wichtig"] = wichtig(g, top)
+            g["lh"], g["la"] = logo_for(g["home"], g["comp"], lg, idx), logo_for(g["away"], g["comp"], lg, idx)
     os.makedirs(os.path.dirname(DATA), exist_ok=True)
     json.dump(db, open(DATA, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
     out = {"stand": NOW.isoformat(timespec="minutes"), "formate": FORMATE, "autoren": cfg.get("autoren", []), "tage": tage, "nba_relevant": top[2], "ziel_regex": zr, "nba_regex": r"\bnba\b|" + nba_re,
