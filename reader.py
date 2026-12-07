@@ -16,10 +16,14 @@ CFG = json.load(open(os.path.join(HERE, "config.json"), encoding="utf-8"))
 TOPIC = CFG["feedback"]["topic"] + "-top"
 
 SYSTEM = """Du bekommst einen aus einem Analyseportal kopierten Text mit den meistgelesenen Artikeln von basketball-world.news an einem Tag.
-Lies daraus die Artikel in der Reihenfolge der Liste: titel (genau wie im Text, ohne Rang, Zahlen oder URL-Reste) und aufrufe (Zahl, 0 wenn keine erkennbar).
+Lies daraus die Artikel in der Reihenfolge der Liste: titel (genau wie im Text, ohne Rang, Zahlen, URL-Reste und ohne den Zusatz "| basketball-world")
+und aufrufe (Seitenaufrufe als Zahl, 0 wenn keine erkennbar).
+news: true für Nachrichten mit aktuellem Anlass (Meldungen, Transfers, Verletzungen, Rekorde, Aussagen und O-Töne von Spielern oder Trainern, Gerüchte),
+false für Features, Analysen und Kommentare ohne konkreten Nachrichtenanlass, Rankings, "Gewinner und Verlierer", SEO- und Service-Stücke
+(z. B. "Wer zeigt … live im TV und Stream?") und Erklärstücke. Nur news = true ist für den Newsradar relevant.
 Ignoriere Startseite, Rubrikenseiten, Liveticker-Übersichten und Kopfzeilen. Höchstens 30 Artikel."""
 SCHEMA = {"type": "object", "properties": {"artikel": {"type": "array", "items": {"type": "object", "properties": {
-    "titel": {"type": "string"}, "aufrufe": {"type": "integer"}}, "required": ["titel", "aufrufe"], "additionalProperties": False}}},
+    "titel": {"type": "string"}, "aufrufe": {"type": "integer"}, "news": {"type": "boolean"}}, "required": ["titel", "aufrufe", "news"], "additionalProperties": False}}},
     "required": ["artikel"], "additionalProperties": False}
 
 
@@ -60,7 +64,7 @@ def pull():
         items = []
         if llm.available():
             try:
-                items = [{"titel": a["titel"][:200], "aufrufe": max(0, int(a["aufrufe"]))}
+                items = [{"titel": a["titel"][:200], "aufrufe": max(0, int(a["aufrufe"])), "news": bool(a.get("news", True))}
                          for a in llm.ask_json(SYSTEM, text, SCHEMA).get("artikel", []) if a.get("titel")][:30]
             except Exception as ex:
                 print("Leserzahlen nicht gelesen:", ex)
@@ -82,8 +86,13 @@ def pull():
 
 
 def recent(days=14):
+    """Nur Nachrichten (keine Features/SEO-Stücke); Rang innerhalb der Nachrichten des Tages bzw. der Woche."""
     cut = (datetime.now() - timedelta(days=days)).date().isoformat()
-    return [(d, i, a) for d, v in sorted(load()["days"].items()) if d >= cut for i, a in enumerate(v["items"])]
+    out = []
+    for d, v in sorted(load()["days"].items()):
+        if d >= cut:
+            out += [(d, i, a) for i, a in enumerate([a for a in v["items"] if a.get("news", True)])]
+    return out
 
 
 def hits_for_learning():
