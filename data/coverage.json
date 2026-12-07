@@ -393,5 +393,47 @@
 "Q": 8,
 "C": 0
 }
+},
+{
+"id": "69ff9106d3",
+"t": "2026-12-07T02:07:08.161420+00:00",
+"title": "Stephen Curry to play on minutes restriction after return from injury",
+"bbw": "NBA - Golden State Warriors hoffen auf Rückkehr von Stephen Curry gegen die New Orleans Pelicans",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Sacramento Bee",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 4,
+"C": 15
+}
+},
+{
+"id": "fbac67ffc4",
+"t": "2026-12-07T02:07:08.161420+00:00",
+"title": "Franz Wagner goes off in 4Q to keep Orlando rolling against Cavs",
+"bbw": "\"Hebt das Spiel auf neues Niveau\": Tristan da Silva adelt Franz Wagner | NBA, Orlando Magic",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:HoopsHype",
+"ger:Franz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 15
+}
 }
 ]
