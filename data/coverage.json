@@ -1962,5 +1962,26 @@
 "C": 15
 },
 "score": 54
+},
+{
+"id": "b810c2a7b3",
+"t": "2026-12-07T18:44:24.811440+00:00",
+"title": "Unclear If Warriors Will Revisit Anthony Davis Trade",
+"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Wisevoter",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 32
 }
 ]
