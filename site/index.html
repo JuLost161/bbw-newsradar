@@ -1404,10 +1404,10 @@ function renderPlan(){
     +`<div class="plents" data-pldrop="${plSel}">${mine.length?mine.map(e=>plEntryRow(e,today)).join(''):'<p class="empty">Noch nichts eingetragen.</p>'}</div>`
     +`<form class="pladd" id="pladd"><input name="titel" type="text" maxlength="200" placeholder="Neues Thema für ${esc(plDayName(plSel))}" aria-label="Thema" required><select name="format" aria-label="Textart"><option value=""${plWE(plSel)?'':' selected'}>Textart</option>${(PL.formate||[]).map(f=>`<option${plWE(plSel)&&f==='Slide'?' selected':''}>${esc(f)}</option>`).join('')}</select><input name="artikel" type="text" inputmode="numeric" maxlength="9" placeholder="ID" aria-label="Artikel-ID">${plAutHtml({id:'',autor:''}).replace(' data-plaut=""',' name="autor"')}<button>Eintragen</button></form>`;
   const sugs=(T.vorschlaege||[]).filter(s=>!taken.has(s.id)&&!plMark(s).removed&&!plMark(s).done);
-  const showAll=plMore.has('sug:'+plSel),vis=showAll?sugs:sugs.slice(0,5);
-  th+=`<details class="plsugs" data-plgc="__sug"${plMore.has('g:__sug')?' open':''}><summary><span>Vorschläge</span> <b>${sugs.length}</b>${sugs[0]?`<small>Top: ${esc(sugs[0].titel)}</small>`:''}</summary>`
+  const vis=sugs.slice(0,5);  // höchstens 5 Vorschläge je Tag; verworfene rücken nach
+  th+=`<details class="plsugs" data-plgc="__sug"${plMore.has('g:__sug')?' open':''}><summary><span>Vorschläge</span> <b>${vis.length}</b>${sugs[0]?`<small>Top: ${esc(sugs[0].titel)}</small>`:''}</summary>`
     +(sugs.length?'':'<p class="hint">Keine offenen Vorschläge.</p>')+vis.map(plSugRow).join('')
-    +(sugs.length>5?`<button class="plmore" data-plmore="sug:${esc(plSel)}">${showAll?'weniger zeigen':'alle '+sugs.length+' Vorschläge zeigen'}</button>`:'')+`</details>`;
++`</details>`;
   th+=plSpHtml(byDay.speicher||[]);
   // rechts: Termine
   const gs=(T.spiele||[]).slice().sort((a,b)=>(a.zeit||'99').localeCompare(b.zeit||'99'));

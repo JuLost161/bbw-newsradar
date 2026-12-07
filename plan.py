@@ -344,17 +344,21 @@ def suggestions(cfg, days, games, feed, ereig, themen, L):
     alle = dict(games)
     for d, gs in past_games(feed).items():
         alle.setdefault(d, gs)
+    # Nachdreh nur für Bayern, Orlando, DBB und außergewöhnliche Spiele (config „nachdreh“).
+    # Späte Spiele (Anwurf ab 18 Uhr deutscher Zeit) bekommen den Nachdreh am Folgetag, frühere und die NBA-Nacht am selben Tag.
+    nd = cfg.get("nachdreh", {})
+    nd_re, nd_comp, nd_min, nd_ab = nd.get("teams", r"bayern|m(ü|ue|u)nchen|munich|orlando|magic"), nd.get("wettbewerbe", ["Nationalteam"]), nd.get("ab_score", 90), nd.get("spaet_ab", "18:00")
+    def nd_ok(g):
+        return bool(re.search(nd_re, g["home"] + " " + g["away"], re.I)) or g["comp"] in nd_comp or g["score"] >= nd_min
     for d in days:
         prev = (date.fromisoformat(d) - timedelta(days=1)).isoformat()
-        # Europapokal-Spiele deutscher Klubs (Bayern, Alba …) bekommen immer einen Nachdreh, auch jenseits der Top 4
-        el = [g for g in alle.get(prev, []) if g["comp"] in EUROPA and re.search(DE_KLUBS, g["home"] + " " + g["away"], re.I)]
-        for g in el + [g for g in sorted(alle.get(prev, []), key=lambda g: -g["score"])[:4] if g not in el]:
-            if not (g in el or g["deutsche"] or g["comp"] in ("BBL", "BBL-Pokal", "DBBL", "Nationalteam") or g["score"] >= 75):
-                continue  # Nachdreh nur mit deutschem Bezug oder bei echten Topspielen
-            if g.get("bericht") and not g["deutsche"] and g not in el:
+        kand = [g for g in alle.get(prev, []) if (g.get("zeit") or "99:99") >= nd_ab] + [g for g in alle.get(d, []) if (g.get("zeit") or "99:99") < nd_ab]
+        for g in sorted(kand, key=lambda g: -g["score"]):
+            if not nd_ok(g):
                 continue
+            am = "Vortag" if g in alle.get(prev, []) else "heute %s Uhr" % g.get("zeit", "")
             out[d].append({"id": ("nd-" + g["key"])[:40], "typ": "Nachdreh", "format": "Nachdreh", "titel": "Nachdreh: %s – %s" % (de_name(g["home"]), de_name(g["away"])),
-                           "warum": ["Spiel am Vortag (%s %s)" % (g["comp"], g.get("ergebnis") or g["zeit"])] + (["Deutsche: " + ", ".join(g["deutsche"][:3])] if g["deutsche"] else []),
+                           "warum": ["Spiel %s (%s %s)" % (am, g["comp"], g.get("ergebnis") or g["zeit"])] + (["Deutsche: " + ", ".join(g["deutsche"][:3])] if g["deutsche"] else []),
                            "score": min(95, 40 + g["score"] // 2), "feat": ["typ:nachdreh", "fmt:Nachdreh", "comp:" + g["comp"]] + ["ger:" + n for n in g["deutsche"][:3]]})
     # SEO am Spieltag: „Wer zeigt …?“ zu jedem EuroLeague-Spiel eines deutschen Klubs (in der Redaktion Routine, ~220-mal im Plan)
     for d in days:
@@ -423,6 +427,7 @@ def suggestions(cfg, days, games, feed, ereig, themen, L):
             if L:
                 s["mark"] = L.mark(s["id"])
         out[d].sort(key=lambda s: -s["score"])
+        out[d] = out[d][:8]  # die Seite zeigt höchstens 5 offene, der Rest rückt nach, wenn einer verworfen wird
     return out
 
 
