@@ -601,6 +601,8 @@
     }
   ],
   "_fahrplan_hinweis": "Jährlich wiederkehrende Termine mit den Slides, die dazu wieder laufen. Datum je Saison anpassen; 'vorlauf' = Tage vorher erinnern.",
+  "_autoren_hinweis": "Vorauswahl im Themenplan (Autorenzeile). Reihenfolge = Reihenfolge im Auswahlmenü; freie Eingabe bleibt möglich.",
+  "autoren": ["Julius Ostendorf", "Robert Arndt", "Lukas Hetterich", "Ole Frerks", "Max Marbeiter", "Sam Müller", "Jendrik Schulte", "Gianluca Fraccalvieri", "Lukas Feldhaus", "Franziska Staupendahl", "Amadeus Wolff", "Manuel Baraniak", "Moritz Thienen", "Robert Heusel", "Seb Dumitru"],
   "fahrplan": [
     {
       "datum": "2027-02-11",

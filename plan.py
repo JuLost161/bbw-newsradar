@@ -150,7 +150,8 @@ def pull_entries(cfg, db):
                             "format": e.get("format") if e.get("format") in FORMATE else "Sonstiges",
                             "artikel": re.sub(r"\D", "", str(e.get("artikel") or ""))[:9], "ki": str(e.get("ki") or "")[:40],
                             "feat": [str(f)[:80] for f in (e.get("feat") or [])][:12], "verschoben": min(99, int(e.get("verschoben") or 0)),
-                            "status": e.get("status") if e.get("status") in ("angefragt", "termin", "gefuehrt") else ""}
+                            "status": e.get("status") if e.get("status") in ("angefragt", "termin", "gefuehrt") else "",
+                            "autor": str(e.get("autor") or "")[:60], "c": int(e.get("c") or (ent.get(eid) or {}).get("c") or (ent.get(eid) or {}).get("t") or t)}
             db["since"] = max(int(db.get("since") or 0), int(m["time"]))
             n += 1
         except Exception:
@@ -586,7 +587,7 @@ def run():
             g["wichtig"] = wichtig(g, top)
     os.makedirs(os.path.dirname(DATA), exist_ok=True)
     json.dump(db, open(DATA, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
-    out = {"stand": NOW.isoformat(timespec="minutes"), "formate": FORMATE, "tage": tage, "nba_relevant": top[2], "ziel_regex": zr,
+    out = {"stand": NOW.isoformat(timespec="minutes"), "formate": FORMATE, "autoren": cfg.get("autoren", []), "tage": tage, "nba_relevant": top[2], "ziel_regex": zr,
            "eintraege": sorted([e for e in db["eintraege"].values() if not e.get("geloescht")], key=lambda e: (e["datum"], e["t"])),
            "geloescht": [e["id"] for e in db["eintraege"].values() if e.get("geloescht")]}
     json.dump(out, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=0)

@@ -274,20 +274,12 @@
 },
 "pmxdki4swrek": {
 "id": "pmxdki4swrek",
-"t": 1796665925840,
-"datum": "2026-12-10",
-"titel": "Till Pape wird 29",
-"format": "Story",
-"artikel": "",
-"ki": "ev-gb-till_pape-2026",
-"feat": [
-"typ:Geburtstag",
-"quelle:DBB"
-]
+"t": 1796669672493,
+"geloescht": true
 },
 "loop-ed39d730": {
 "id": "loop-ed39d730",
-"t": 1796668340961,
+"t": 1796669875956,
 "datum": "speicher",
 "titel": "Yorman Polas Bartolo",
 "format": "Interview",
@@ -295,11 +287,12 @@
 "ki": "loop",
 "feat": [],
 "verschoben": 0,
-"status": "angefragt"
+"status": "angefragt",
+"autor": "Jendrik Schulte"
 },
 "loop-1fb770ac": {
 "id": "loop-1fb770ac",
-"t": 1796668340962,
+"t": 1796669875956,
 "datum": "speicher",
 "titel": "Bent Leuchten über College und BBL-Rückkehr (plus Rostock im EuroCup)",
 "format": "Interview",
@@ -307,11 +300,12 @@
 "ki": "loop",
 "feat": [],
 "verschoben": 0,
-"status": "angefragt"
+"status": "angefragt",
+"autor": "Julius Ostendorf"
 },
 "loop-0de5cddc": {
 "id": "loop-0de5cddc",
-"t": 1796668340963,
+"t": 1796669875956,
 "datum": "speicher",
 "titel": "Triers Marathon durch Europa",
 "format": "Story",
@@ -319,11 +313,12 @@
 "ki": "loop",
 "feat": [],
 "verschoben": 0,
-"status": "angefragt"
+"status": "angefragt",
+"autor": "Amadeus Wolff"
 },
 "loop-479c373b": {
 "id": "loop-479c373b",
-"t": 1796668340964,
+"t": 1796669875956,
 "datum": "speicher",
 "titel": "Ivan Kharchenkov",
 "format": "Interview",
@@ -331,11 +326,12 @@
 "ki": "loop",
 "feat": [],
 "verschoben": 0,
-"status": "termin"
+"status": "termin",
+"autor": "Robert Arndt"
 },
 "loop-93c82e74": {
 "id": "loop-93c82e74",
-"t": 1796668340965,
+"t": 1796669875956,
 "datum": "speicher",
 "titel": "Zuschauer-Schwund in Europa/BBL",
 "format": "Analyse",
@@ -343,23 +339,17 @@
 "ki": "loop",
 "feat": [],
 "verschoben": 0,
-"status": ""
+"status": "",
+"autor": "Robert Arndt"
 },
 "loop-eb372882": {
 "id": "loop-eb372882",
-"t": 1796668340966,
-"datum": "speicher",
-"titel": "Jack Kayil",
-"format": "Interview",
-"artikel": "",
-"ki": "loop",
-"feat": [],
-"verschoben": 0,
-"status": ""
+"t": 1796669875956,
+"geloescht": true
 },
 "loop-571764b9": {
 "id": "loop-571764b9",
-"t": 1796668340967,
+"t": 1796669875956,
 "datum": "speicher",
 "titel": "Slide: Höchste Siege jeder Franchise (Hawks gegen Hornets als Aufhänger)",
 "format": "Slide",
@@ -367,11 +357,12 @@
 "ki": "loop",
 "feat": [],
 "verschoben": 0,
-"status": ""
+"status": "",
+"autor": "Gianluca Fraccalvieri"
 },
 "loop-6d9cc5ad": {
 "id": "loop-6d9cc5ad",
-"t": 1796668340968,
+"t": 1796669875956,
 "datum": "speicher",
 "titel": "Die Entwicklung von Valencia (Umbruch im Sommer, Arena-Neubau …)",
 "format": "Story",
@@ -379,11 +370,12 @@
 "ki": "loop",
 "feat": [],
 "verschoben": 0,
-"status": ""
+"status": "",
+"autor": "Jendrik Schulte"
 },
 "loop-91098722": {
 "id": "loop-91098722",
-"t": 1796668340969,
+"t": 1796669875956,
 "datum": "speicher",
 "titel": "David Krämer",
 "format": "Interview",
@@ -391,11 +383,12 @@
 "ki": "loop",
 "feat": [],
 "verschoben": 0,
-"status": ""
+"status": "",
+"autor": "Julius Ostendorf"
 },
 "loop-690fb231": {
 "id": "loop-690fb231",
-"t": 1796668340970,
+"t": 1796669875956,
 "datum": "speicher",
 "titel": "Naz Reid: vom Sixth Man zum Starter in Charlotte",
 "format": "Story",
@@ -403,11 +396,12 @@
 "ki": "loop",
 "feat": [],
 "verschoben": 0,
-"status": ""
+"status": "",
+"autor": "Lukas Hetterich"
 },
 "loop-3615d5e3": {
 "id": "loop-3615d5e3",
-"t": 1796668340971,
+"t": 1796669875956,
 "datum": "speicher",
 "titel": "Power Ranking College",
 "format": "Slide",
@@ -415,23 +409,17 @@
 "ki": "loop",
 "feat": [],
 "verschoben": 0,
-"status": ""
+"status": "",
+"autor": "Sam Müller"
 },
 "loop-bbec9d44": {
 "id": "loop-bbec9d44",
-"t": 1796668340972,
-"datum": "speicher",
-"titel": "Westen neu gemischt nach Verletzungen",
-"format": "Analyse",
-"artikel": "",
-"ki": "loop",
-"feat": [],
-"verschoben": 0,
-"status": ""
+"t": 1796669875956,
+"geloescht": true
 },
 "loop-15807940": {
 "id": "loop-15807940",
-"t": 1796668340973,
+"t": 1796669875956,
 "datum": "speicher",
 "titel": "Bayreuth auf dem Weg in die ProB?!",
 "format": "Story",
@@ -439,11 +427,12 @@
 "ki": "loop",
 "feat": [],
 "verschoben": 0,
-"status": ""
+"status": "",
+"autor": "Jendrik Schulte"
 },
 "loop-2f42f95e": {
 "id": "loop-2f42f95e",
-"t": 1796668340974,
+"t": 1796669875956,
 "datum": "speicher",
 "titel": "Sebastian Herrera",
 "format": "Interview",
@@ -451,11 +440,12 @@
 "ki": "loop",
 "feat": [],
 "verschoben": 0,
-"status": ""
+"status": "",
+"autor": "Julius Ostendorf"
 },
 "loop-0a0cf586": {
 "id": "loop-0a0cf586",
-"t": 1796668340975,
+"t": 1796669875956,
 "datum": "speicher",
 "titel": "Deni Avdija: Welche Rolle bleibt ihm neben Lillard und Morant?",
 "format": "Analyse",
@@ -463,11 +453,12 @@
 "ki": "loop",
 "feat": [],
 "verschoben": 0,
-"status": ""
+"status": "",
+"autor": "Lukas Hetterich"
 },
 "loop-c8272fce": {
 "id": "loop-c8272fce",
-"t": 1796668340976,
+"t": 1796669875956,
 "datum": "speicher",
 "titel": "Early Mock Draft 2027",
 "format": "Slide",
@@ -475,23 +466,17 @@
 "ki": "loop",
 "feat": [],
 "verschoben": 0,
-"status": ""
+"status": "",
+"autor": "Sam Müller"
 },
 "loop-6372e917": {
 "id": "loop-6372e917",
-"t": 1796668340977,
-"datum": "speicher",
-"titel": "Suns fallen auseinander",
-"format": "Analyse",
-"artikel": "",
-"ki": "loop",
-"feat": [],
-"verschoben": 0,
-"status": ""
+"t": 1796669875956,
+"geloescht": true
 },
 "loop-f647212a": {
 "id": "loop-f647212a",
-"t": 1796668340978,
+"t": 1796669875956,
 "datum": "speicher",
 "titel": "„Unterbau im Umbruch?“: die aktuelle Lage in der ProA",
 "format": "Story",
@@ -499,11 +484,12 @@
 "ki": "loop",
 "feat": [],
 "verschoben": 0,
-"status": ""
+"status": "",
+"autor": "Jendrik Schulte"
 },
 "loop-e973031f": {
 "id": "loop-e973031f",
-"t": 1796668340979,
+"t": 1796669875956,
 "datum": "speicher",
 "titel": "Warum die BBL wirtschaftlich so abgehängt ist (gab es jemals einen Basketball-Boom?)",
 "format": "Analyse",
@@ -511,11 +497,12 @@
 "ki": "loop",
 "feat": [],
 "verschoben": 0,
-"status": ""
+"status": "",
+"autor": "Robert Arndt"
 },
 "loop-d785fe9c": {
 "id": "loop-d785fe9c",
-"t": 1796668340980,
+"t": 1796669875956,
 "datum": "speicher",
 "titel": "Ende der U20-Nationalmannschaft?",
 "format": "Story",
@@ -523,23 +510,17 @@
 "ki": "loop",
 "feat": [],
 "verschoben": 0,
-"status": ""
+"status": "",
+"autor": "Julius Ostendorf"
 },
 "loop-26fe6515": {
 "id": "loop-26fe6515",
-"t": 1796668340981,
-"datum": "speicher",
-"titel": "Devin Booker: Das Spielmacherproblem der Suns",
-"format": "Analyse",
-"artikel": "",
-"ki": "loop",
-"feat": [],
-"verschoben": 0,
-"status": ""
+"t": 1796669875956,
+"geloescht": true
 },
 "loop-05dddc7c": {
 "id": "loop-05dddc7c",
-"t": 1796668340982,
+"t": 1796669875956,
 "datum": "speicher",
 "titel": "Pedro Calles über Hater und Playoff-Skepsis",
 "format": "Interview",
@@ -547,11 +528,12 @@
 "ki": "loop",
 "feat": [],
 "verschoben": 0,
-"status": ""
+"status": "",
+"autor": "Sam Müller"
 },
 "loop-e13ddb6a": {
 "id": "loop-e13ddb6a",
-"t": 1796668340983,
+"t": 1796669875956,
 "datum": "speicher",
 "titel": "Jaylen Browns Rolle in Philly",
 "format": "Analyse",
@@ -559,11 +541,12 @@
 "ki": "loop",
 "feat": [],
 "verschoben": 0,
-"status": ""
+"status": "",
+"autor": "Gianluca Fraccalvieri"
 },
 "loop-fc1d95b7": {
 "id": "loop-fc1d95b7",
-"t": 1796668340984,
+"t": 1796669875956,
 "datum": "speicher",
 "titel": "Fanperspektive auf NBA Europe",
 "format": "Kommentar",
@@ -571,23 +554,17 @@
 "ki": "loop",
 "feat": [],
 "verschoben": 0,
-"status": ""
+"status": "",
+"autor": "Julius Ostendorf"
 },
 "loop-37e37cd8": {
 "id": "loop-37e37cd8",
-"t": 1796668340985,
-"datum": "speicher",
-"titel": "Klay Thompsons Wiedergeburt",
-"format": "Story",
-"artikel": "",
-"ki": "loop",
-"feat": [],
-"verschoben": 0,
-"status": ""
+"t": 1796669875956,
+"geloescht": true
 },
 "loop-d073b2c9": {
 "id": "loop-d073b2c9",
-"t": 1796668340986,
+"t": 1796669875956,
 "datum": "speicher",
 "titel": "NBA-Söhne auf dem College",
 "format": "Story",
@@ -595,11 +572,12 @@
 "ki": "loop",
 "feat": [],
 "verschoben": 0,
-"status": ""
+"status": "",
+"autor": "Sam Müller"
 },
 "loop-f9c02cff": {
 "id": "loop-f9c02cff",
-"t": 1796668340987,
+"t": 1796669875956,
 "datum": "speicher",
 "titel": "War der LaMelo-Trade ein großer Fehler?",
 "format": "Analyse",
@@ -607,11 +585,12 @@
 "ki": "loop",
 "feat": [],
 "verschoben": 0,
-"status": ""
+"status": "",
+"autor": "Gianluca Fraccalvieri"
 },
 "loop-8d6c2c29": {
 "id": "loop-8d6c2c29",
-"t": 1796668340988,
+"t": 1796669875956,
 "datum": "speicher",
 "titel": "Was macht eigentlich Maxi Kleber?",
 "format": "Story",
@@ -619,11 +598,12 @@
 "ki": "loop",
 "feat": [],
 "verschoben": 0,
-"status": ""
+"status": "",
+"autor": "Julius Ostendorf"
 },
 "loop-cc27b5a7": {
 "id": "loop-cc27b5a7",
-"t": 1796668340989,
+"t": 1796669875956,
 "datum": "speicher",
 "titel": "Die größten Rivalitäten im europäischen Basketball",
 "format": "Slide",
@@ -631,7 +611,8 @@
 "ki": "loop",
 "feat": [],
 "verschoben": 0,
-"status": ""
+"status": "",
+"autor": "Lukas Hetterich"
 },
 "loop-4daec5f2": {
 "id": "loop-4daec5f2",
@@ -671,7 +652,7 @@
 },
 "loop-0d139806": {
 "id": "loop-0d139806",
-"t": 1796668340993,
+"t": 1796669875956,
 "datum": "speicher",
 "titel": "Schlechteste Plus-Minus in der Rookie-Saison (KD auf 3)",
 "format": "Slide",
@@ -679,11 +660,12 @@
 "ki": "loop",
 "feat": [],
 "verschoben": 0,
-"status": ""
+"status": "",
+"autor": "Gianluca Fraccalvieri"
 },
 "loop-7a0c247b": {
 "id": "loop-7a0c247b",
-"t": 1796668340994,
+"t": 1796669875956,
 "datum": "speicher",
 "titel": "Scouting mit Matt Haufer",
 "format": "Interview",
@@ -691,11 +673,12 @@
 "ki": "loop",
 "feat": [],
 "verschoben": 0,
-"status": ""
+"status": "",
+"autor": "Robert Arndt"
 },
 "loop-2e036a87": {
 "id": "loop-2e036a87",
-"t": 1796668340995,
+"t": 1796669875956,
 "datum": "speicher",
 "titel": "Arc Athletes (Giffey)",
 "format": "Story",
@@ -703,7 +686,8 @@
 "ki": "loop",
 "feat": [],
 "verschoben": 0,
-"status": ""
+"status": "",
+"autor": "Robert Arndt"
 },
 "loop-023351d5": {
 "id": "loop-023351d5",
@@ -770,7 +754,20 @@
 ],
 "verschoben": 0,
 "status": ""
+},
+"loop-fbc62c43": {
+"id": "loop-fbc62c43",
+"t": 1796669875956,
+"datum": "speicher",
+"titel": "Masell: Von Bayern über Taiwan nach Bamberg",
+"format": "Interview",
+"artikel": "",
+"ki": "loop",
+"feat": [],
+"verschoben": 0,
+"status": "",
+"autor": "Lukas Hetterich"
 }
 },
-"since": 1796668102
+"since": 1796669672
 }
