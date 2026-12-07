@@ -1360,7 +1360,7 @@ function plSpRow(e){
 function plSpHtml(sp){
   return `<details class="plsugs plsp" data-plgc="__sp" data-pldrop="speicher"${plMore.has('g:__sp')?' open':''}><summary><span>Themenfindung</span> <b>${sp.length}</b><small>${sp.length?'Ideen ohne festen Termin, hierher ziehen oder ⤓':'Ideen ohne festen Termin: hierher ziehen oder ⤓ am Thema'}</small></summary>`
     +sp.sort((a,b)=>(b.c||b.t)-(a.c||a.t)).map(plSpRow).join('')
-    +`<form class="pladd" id="plspadd"><input name="titel" type="text" maxlength="200" placeholder="Neue Themenidee" aria-label="Neue Themenidee" required><select name="format" aria-label="Format">${(PL.formate||[]).map(f=>`<option>${esc(f)}</option>`).join('')}</select>${plAutHtml({id:'',autor:''}).replace(' data-plaut=""',' name="autor"')}<button>Hinzufügen</button></form></details>`;
+    +`<form class="pladd" id="plspadd"><input name="titel" type="text" maxlength="200" placeholder="Neue Themenidee" aria-label="Neue Themenidee" required><select name="format" aria-label="Textart"><option value="" selected>Textart</option>${(PL.formate||[]).map(f=>`<option>${esc(f)}</option>`).join('')}</select>${plAutHtml({id:'',autor:''}).replace(' data-plaut=""',' name="autor"')}<button>Hinzufügen</button></form></details>`;
 }
 function plSugRow(s){
   const f=plMark(s),open=plOpen.has(s.id);
@@ -1387,7 +1387,7 @@ function renderPlan(){
   let th=`<div class="plhd"><h3>Themen · ${esc(plDayName(plSel,true))}</h3><span class="hint">${mine.length} ${mine.length===1?'Thema':'Themen'}</span></div>`
     +(plWE(plSel)?`<p class="plwe">Wochenende: in der Regel eine Slide pro Tag${mine.some(e=>e.format==='Slide')?' ✓':''}</p>`:'')
     +`<div class="plents" data-pldrop="${plSel}">${mine.length?mine.map(e=>plEntryRow(e,today)).join(''):'<p class="empty">Noch nichts eingetragen.</p>'}</div>`
-    +`<form class="pladd" id="pladd"><input name="titel" type="text" maxlength="200" placeholder="Neues Thema für ${esc(plDayName(plSel))}" aria-label="Thema" required><select name="format" aria-label="Format">${(PL.formate||[]).map(f=>`<option${plWE(plSel)&&f==='Slide'?' selected':''}>${esc(f)}</option>`).join('')}</select><input name="artikel" type="text" inputmode="numeric" maxlength="9" placeholder="ID" aria-label="Artikel-ID">${plAutHtml({id:'',autor:''}).replace(' data-plaut=""',' name="autor"')}<button>Eintragen</button></form>`;
+    +`<form class="pladd" id="pladd"><input name="titel" type="text" maxlength="200" placeholder="Neues Thema für ${esc(plDayName(plSel))}" aria-label="Thema" required><select name="format" aria-label="Textart"><option value=""${plWE(plSel)?'':' selected'}>Textart</option>${(PL.formate||[]).map(f=>`<option${plWE(plSel)&&f==='Slide'?' selected':''}>${esc(f)}</option>`).join('')}</select><input name="artikel" type="text" inputmode="numeric" maxlength="9" placeholder="ID" aria-label="Artikel-ID">${plAutHtml({id:'',autor:''}).replace(' data-plaut=""',' name="autor"')}<button>Eintragen</button></form>`;
   const sugs=(T.vorschlaege||[]).filter(s=>!taken.has(s.id)&&!plMark(s).removed&&!plMark(s).done);
   const showAll=plMore.has('sug:'+plSel),vis=showAll?sugs:sugs.slice(0,5);
   th+=`<details class="plsugs" data-plgc="__sug"${plMore.has('g:__sug')?' open':''}><summary><span>Vorschläge</span> <b>${sugs.length}</b>${sugs[0]?`<small>Top: ${esc(sugs[0].titel)}</small>`:''}</summary>`
@@ -1451,9 +1451,9 @@ document.addEventListener('click',e=>{
 });
 document.addEventListener('submit',e=>{
   const a=e.target.closest('#pladd');if(a){e.preventDefault();const f=new FormData(a),t=String(f.get('titel')||'').trim();if(!t)return;
-    plSave({titel:t,format:f.get('format'),artikel:String(f.get('artikel')||'').replace(/\D/g,''),autor:String(f.get('autor')||'')});toast('Eingetragen');setTimeout(()=>{const i=document.querySelector('#pladd input');i&&i.focus()},50);return}
+    plSave({titel:t,format:f.get('format')||'Sonstiges',artikel:String(f.get('artikel')||'').replace(/\D/g,''),autor:String(f.get('autor')||'')});toast('Eingetragen');setTimeout(()=>{const i=document.querySelector('#pladd input');i&&i.focus()},50);return}
   const sa=e.target.closest('#plspadd');if(sa){e.preventDefault();const f=new FormData(sa),t=String(f.get('titel')||'').trim();if(!t)return;
-    plSave({titel:t,format:f.get('format'),autor:String(f.get('autor')||''),datum:'speicher'});toast('Zur Themenfindung hinzugefügt');return}
+    plSave({titel:t,format:f.get('format')||'Sonstiges',autor:String(f.get('autor')||''),datum:'speicher'});toast('Zur Themenfindung hinzugefügt');return}
   const rf=e.target.closest('[data-plren]');if(rf){e.preventDefault();const x=plEntries().find(z=>z.id===rf.dataset.plren),v=rf.querySelector('input').value.trim();plEdit='';
     if(x&&v&&v!==x.titel){plSend(Object.assign({},x,{op:'set',titel:v}));toast('Umbenannt')}else renderPlan();return}
   const i=e.target.closest('[data-plidform]');if(i){e.preventDefault();const x=plEntries().find(z=>z.id===i.dataset.plidform);if(!x)return;plEdit='';
