@@ -1078,5 +1078,133 @@
 "C": 6
 },
 "score": 27
+},
+{
+"id": "0ca2bb0577",
+"t": "2026-12-07T09:14:45.376726+00:00",
+"title": "Luka Dončić, despite injured calf, draws late-game charge in win against Thunder",
+"bbw": "\"Wäre es mein linkes Bein gewesen\": Doncic gibt Einblick in Verletzungsschreck",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:The Athletic",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 8,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 10,
+"C": 10
+},
+"score": 63
+},
+{
+"id": "4c4303824c",
+"t": "2026-12-07T09:14:45.376726+00:00",
+"title": "Franz Wagner helps Magic in 4th for 118-105 win over Cavaliers",
+"bbw": "Die NBA entdeckt \"Fourth Quarter Franz\": Wagner erklärt sein Erfolgsgeheimnis",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:TalkBasket",
+"ger:Franz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 8,
+"S": 0,
+"Q": 5,
+"C": 6
+},
+"score": 35
+},
+{
+"id": "8a9b690927",
+"t": "2026-12-07T09:14:45.376726+00:00",
+"title": "Celtics and Grizzlies in the NBA Cup semifinals, Avdija didn’t make it",
+"bbw": "Das sind die Halbfinals im NBA Cup",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Eurohoops",
+"ger:Iisalo"
+],
+"parts": {
+"G": 16,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 6
+},
+"score": 29
+},
+{
+"id": "30d5550754",
+"t": "2026-12-07T09:14:45.376726+00:00",
+"title": "Why Jontay Porter took a 'blowtorch' to NBA career amid gambling addiction: 'I was risking everything'",
+"bbw": "\"Die NBA wusste davon\": Lebenslang gesperrter Spieler erhebt brisante Vorwürfe",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:CBS Sports NBA"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 0,
+"Q": 7,
+"C": 0
+},
+"score": 20
+},
+{
+"id": "3ff8fec1e2",
+"t": "2026-12-07T09:14:45.376726+00:00",
+"title": "D’Angelo Russell leaves China, offered to EuroLeague teams",
+"bbw": "China-Abenteuer beendet: Ex-All-Star weckt Interesse aus Europa und der NBA",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:Eurohoops"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 0
+},
+"score": 20
+},
+{
+"id": "f7a2de7c3e",
+"t": "2026-12-07T09:14:45.376726+00:00",
+"title": "Dennis Schroder injury update ahead of Raptors",
+"bbw": "Plötzlich geht es ganz schnell: Schröders Comeback doch früher als gedacht",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:TalkBasket",
+"ger:Dennis Schroder",
+"ger:Dennis Schröder",
+"ger:Schröder"
+],
+"parts": {
+"G": 34,
+"K": 15,
+"T": 10,
+"S": 0,
+"Q": 5,
+"C": 0
+},
+"score": 16
 }
 ]
