@@ -1942,5 +1942,25 @@
 "C": 15
 },
 "score": 26
+},
+{
+"id": "1c20367218",
+"t": "2026-12-07T17:01:41.149418+00:00",
+"title": "Player Grades: Cavs vs Magic – Donovan Mitchell scores 31 in tough loss",
+"bbw": "\"Hebt das Spiel auf neues Niveau\": Tristan da Silva adelt Franz Wagner | NBA, Orlando Magic",
+"feat": [
+"comp:NBA",
+"type:Meinung",
+"src:Yahoo Sports"
+],
+"parts": {
+"G": 14,
+"K": 15,
+"T": 3,
+"S": 0,
+"Q": 6,
+"C": 15
+},
+"score": 54
 }
 ]
