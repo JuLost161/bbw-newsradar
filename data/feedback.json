@@ -1,5 +1,5 @@
 {
-"since": 1796647112,
+"since": 1796652379,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -3598,6 +3598,36 @@
 },
 "title": "Raptors interested in Brook Lopez?",
 "score": 68,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": 3
+},
+{
+"mid": "gagRbawqP6Iz",
+"t": 1796652379,
+"id": "8fa6ac0af9",
+"kind": "news",
+"grade": 3,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Eurohoops",
+"star:Wembanyama"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 4.0,
+"S": 10.0,
+"Q": 8.0,
+"C": 6.0,
+"R": -12.0
+},
+"title": "NBA Paris and Manchester games will be broadcasted for free across Europe",
+"score": 72,
 "done": null,
 "removed": null,
 "reasons": null,
