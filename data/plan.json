@@ -16,13 +16,17 @@
 },
 "wk50-01": {
 "id": "wk50-01",
-"t": 1796661930084,
+"t": 1796670611214,
 "datum": "2026-12-07",
 "titel": "Abstiegskampf in der BBL",
-"format": "Analyse",
+"format": "Story",
 "artikel": "1278615",
 "ki": "",
 "feat": [],
+"verschoben": 0,
+"status": "",
+"autor": "",
+"c": 1796661930084,
 "online": {
 "datum": "2026-12-07",
 "headline": "Läuft alles auf dieses Trio hinaus? Der BBL-Abstiegskampf spitzt sich zu"
@@ -769,5 +773,5 @@
 "autor": "Lukas Hetterich"
 }
 },
-"since": 1796669672
+"since": 1796670611
 }

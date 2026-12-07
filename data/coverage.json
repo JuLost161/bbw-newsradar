@@ -2025,8 +2025,29 @@
 "score": 27
 },
 {
+"id": "b8d1594fc4",
+"t": "2026-12-07T19:11:13.509339+00:00",
+"title": "Franz Wagner JOINS NBA’s Elite & Knicks Skid Raises SERIOUS Offense Questions",
+"bbw": "Die NBA entdeckt \"Fourth Quarter Franz\": Wagner erklärt sein Erfolgsgeheimnis",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:kens5.com",
+"ger:Franz Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 36
+},
+{
 "id": "e75a80412f",
-"t": "2026-12-07T19:07:16.620325+00:00",
+"t": "2026-12-07T19:11:13.509339+00:00",
 "title": "4th-quarter Franz locks in huge Magic win",
 "bbw": "Die NBA entdeckt \"Fourth Quarter Franz\": Wagner erklärt sein Erfolgsgeheimnis",
 "feat": [
