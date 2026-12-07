@@ -1812,5 +1812,135 @@
 "C": 0
 },
 "score": 33
+},
+{
+"id": "85e94c436e",
+"t": "2026-12-07T16:34:00.536865+00:00",
+"title": "NBA, EuroLeague Deal on 'Knife's Edge,' Latest Rumors Reveal Full Details on Contract Negotiations",
+"bbw": "NBA-Europe-Verhandlungen vor dem Ende - kommt jetzt der Alleingang?",
+"feat": [
+"comp:EuroLeague",
+"type:Gerücht",
+"src:Bleacher Report"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 12,
+"S": 0,
+"Q": 7,
+"C": 15
+},
+"score": 78
+},
+{
+"id": "48a25b0af6",
+"t": "2026-12-07T16:34:00.536865+00:00",
+"title": "\"Endlich zurück\": Dennis Schröder steht vor Comeback für die Charlotte Hornets",
+"bbw": "NBA - Dennis Schröder vor früherem Comeback bei den Charlotte Hornets gegen die Toronto Raptors",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:SPOX",
+"ger:Dennis Schroder",
+"ger:Dennis Schröder",
+"ger:Schröder"
+],
+"parts": {
+"G": 34,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 15
+},
+"score": 48
+},
+{
+"id": "1f45961f83",
+"t": "2026-12-07T16:34:00.536865+00:00",
+"title": "Wagner Sets Another Franchise Record as Magic Cruise Past Cavs",
+"bbw": "\"Hebt das Spiel auf neues Niveau\": Tristan da Silva adelt Franz Wagner | NBA, Orlando Magic",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:Yahoo Sports",
+"ger:Wagner"
+],
+"parts": {
+"G": 36,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 6,
+"C": 0
+},
+"score": 39
+},
+{
+"id": "f738c3115b",
+"t": "2026-12-07T16:34:00.536865+00:00",
+"title": "NBA Rumors: Raptors, Blazers showing interest in Anthony Davis; Possible Kevin Love reunion with LeBron James",
+"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:CBS Sports NBA",
+"star:LeBron",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 7,
+"C": 0
+},
+"score": 35
+},
+{
+"id": "95285b20c2",
+"t": "2026-12-07T16:34:00.536865+00:00",
+"title": "Franz Wagner delivers 37 points in win against Cavaliers",
+"bbw": "Die NBA entdeckt \"Fourth Quarter Franz\": Wagner erklärt sein Erfolgsgeheimnis",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:NBA.com",
+"ger:Franz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 8,
+"S": 0,
+"Q": 8,
+"C": 15
+},
+"score": 29
+},
+{
+"id": "5c0d28627c",
+"t": "2026-12-07T16:34:00.536865+00:00",
+"title": "Magic's Franz Wagner: Leads Orlando to another win",
+"bbw": "Die NBA entdeckt \"Fourth Quarter Franz\": Wagner erklärt sein Erfolgsgeheimnis",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:CBS Sports",
+"ger:Franz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 8,
+"S": 0,
+"Q": 7,
+"C": 15
+},
+"score": 26
 }
 ]
