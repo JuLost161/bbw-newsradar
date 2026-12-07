@@ -2328,5 +2328,27 @@
 "C": 10
 },
 "score": 71
+},
+{
+"id": "21b6a8bd30",
+"t": "2026-12-07T23:49:41.134229+00:00",
+"title": "NBA: Franz Wagner scores 21 of his 37 points in fourth quarter to lead Magic to victory",
+"bbw": "Die NBA entdeckt \"Fourth Quarter Franz\": Wagner erklärt sein Erfolgsgeheimnis",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Digg",
+"ger:Franz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 38
 }
 ]
