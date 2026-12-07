@@ -53,42 +53,36 @@
  },
  {
   "day": "2026-12-07",
-  "at": "2026-12-07T16:53+01:00",
-  "comments": 43,
-  "grades": 36,
-  "covered": 92,
+  "at": "2026-12-07T19:20+01:00",
+  "comments": 45,
+  "grades": 38,
+  "covered": 100,
   "findings": [
-   "Kurze Video-Clips ohne O-Töne (Dunk, Block, And-1) bekommen durchweg Note 6 oder werden gestrichen, auch bei Hartenstein oder Moritz Wagner; Postgame-Videos mit O-Tönen bekamen dagegen Note 2.",
-   "Starke, klare Zitate tragen ein Thema: Dejounte Murray zu den Charakter-Vorwürfen und Allen Iverson über seine schlimmste Verletzung bekamen Note 2 und lagen 27 bis 35 Punkte zu niedrig. Ein mittelmäßiges Zitat von Donov",
-   "Alles ohne News-Charakter (Live-Scores, Matchup-Vorberichte, Bildergalerien, Adventskalender, Team-Startseiten) wurde mit Note 6 bewertet oder gestrichen. Das gilt auch für veraltete Inhalte wie einen zehn Jahre alten Sp",
-   "Nowitzki und Schröder bekamen Note 1, das Radar lag aber 26 bis 38 Punkte zu niedrig. Die beiden Nowitzki-Artikel waren mit Abstand die meistgelesenen des Tages.",
-   "Außergewöhnliche Vorfälle wie der Tribünensturz eines Fans in Cleveland wurden mit Note 2 bewertet und sofort umgesetzt. Normale Spielberichte ohne deutschen Bezug (Knicks-Niederlagenserie, NBA-Cup-Viertelfinale) landete"
+   "Alles mit Nowitzki oder Schröder ist Pflicht: Das Nowitzki-Zitat (Note 1) lag 38 Punkte zu niedrig, Schröders Comeback-Meldung 26 Punkte, und die beiden Nowitzki-Artikel waren die meistgelesenen des Tages.",
+   "Videos ohne O-Töne (Dunks, Blocks, And-1-Szenen), Live-Scores, Vorberichte und Bildergalerien werden durchweg gestrichen oder mit Note 6 bewertet, auch wenn ein deutscher Spieler darin vorkommt.",
+   "Starke, emotionale Aussagen (Murray über Charakter-Vorwürfe, Iverson über seine schlimmste Verletzung, Mitchell nach der Niederlage) bekamen Note 2 und lagen bis zu 35 Punkte zu niedrig. Mittelmäßige Zitate von weniger b",
+   "NBA Europe bleibt ein Topthema: Das Exklusivstück von The Athletic bekam Note 1 und wurde aus mehreren Quellen umgesetzt.",
+   "Europapokal- und Transfermeldungen ohne deutschen Bezug (EuroCup-Stimmen, Liga-Endesa-Transfers) sind für die deutsche Zielgruppe kaum relevant. Trade-Gerüchte um NBA-Stars wie Anthony Davis werden dagegen regelmäßig umg"
   ],
   "added": [
    {
-    "points": -6.0,
-    "reason": "Berichte über Niederlagenserien ('Wizards extend Knicks' skid') sind Spielberichte ohne deutschen Bezug und bekamen Note 5."
+    "points": -12.0,
+    "reason": "EuroCup-Stimmen ohne deutschen Klub (z. B. Cameron Houindo) sind für die deutsche Zielgruppe irrelevant und wurden gestrichen."
    },
    {
-    "points": -8.0,
-    "reason": "Ein Ex-BBL-Trainer wie Iisalo allein schafft keinen echten Deutschland-Bezug; der NBA-Cup-Spielbericht mit ihm lag 18 Punkte zu hoch (Note 5)."
+    "points": 5.0,
+    "reason": "Aussagen über Superstar Doncic (Green über seine Defensive: Note 2) und seine Verletzung wurden gut benotet bzw. umgesetzt; reine Spielzusammenfassungen sind ni"
    },
    {
-    "points": -10.0,
-    "reason": "Die Regionalzeitung liefert auch Lokalthemen ohne Basketball-Bezug (Theater Trier wurde gestrichen)."
+    "points": 5.0,
+    "reason": "Trade-Gerüchte um Anthony Davis bekamen Note 2-3 und wurden aus mehreren Quellen umgesetzt; seine Spielberichte dagegen Note 5."
    },
    {
-    "points": 8.0,
-    "reason": "Starke Erinnerungen von Legenden (Iverson über seine schlimmste Verletzung) bekamen Note 2 und lagen 27 Punkte zu niedrig."
+    "points": 10.0,
+    "reason": "Michael Jordan ist eine sehr relevante Persönlichkeit für die Redaktion; ein Thema zu ihm bekam Note 2 und lag 13 Punkte zu niedrig."
    }
   ],
   "removed": [],
-  "changed": [
-   {
-    "reason": "Außergewöhnliche Vorfälle mit Fans (Sturz von der Tribüne, Paul Georges Streit mit einem Fan) bekamen Note 2, wurden umgesetzt und lagen trotz Pluspunkten noch ",
-    "from": 8.0,
-    "points": 12.0
-   }
-  ]
+  "changed": []
  }
 ]

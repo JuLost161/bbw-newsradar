@@ -58,23 +58,25 @@
 },
 "wk50-04": {
 "id": "wk50-04",
-"t": 1796661930087,
-"datum": "2026-12-07",
+"t": 1796667631745,
+"datum": "speicher",
 "titel": "REPUB: Legende Larry Bird",
-"format": "Sonstiges",
+"format": "Porträt",
 "artikel": "1246696",
 "ki": "",
-"feat": []
+"feat": [],
+"verschoben": 0
 },
 "wk50-05": {
 "id": "wk50-05",
-"t": 1796665166364,
+"t": 1796667466131,
 "datum": "2026-12-08",
 "titel": "Dylan Harper",
-"format": "Porträt",
+"format": "Analyse",
 "artikel": "",
 "ki": "",
-"feat": []
+"feat": [],
+"verschoben": 0
 },
 "wk50-06": {
 "id": "wk50-06",
@@ -88,33 +90,36 @@
 },
 "wk50-07": {
 "id": "wk50-07",
-"t": 1796661930090,
+"t": 1796667453695,
 "datum": "2026-12-08",
 "titel": "Lars Masell",
-"format": "Porträt",
+"format": "Story",
 "artikel": "1274561",
 "ki": "",
-"feat": []
+"feat": [],
+"verschoben": 0
 },
 "wk50-08": {
 "id": "wk50-08",
-"t": 1796661930091,
+"t": 1796667459797,
 "datum": "2026-12-08",
 "titel": "Steinbach?",
-"format": "Porträt",
+"format": "Kommentar",
 "artikel": "",
 "ki": "",
-"feat": []
+"feat": [],
+"verschoben": 0
 },
 "wk50-09": {
 "id": "wk50-09",
-"t": 1796661930092,
-"datum": "2026-12-08",
+"t": 1796667485867,
+"datum": "2026-12-11",
 "titel": "Bent Leuchten",
-"format": "Porträt",
+"format": "Story",
 "artikel": "",
 "ki": "",
-"feat": []
+"feat": [],
+"verschoben": 1
 },
 "wk50-10": {
 "id": "wk50-10",
@@ -148,13 +153,14 @@
 },
 "wk50-13": {
 "id": "wk50-13",
-"t": 1796661930096,
+"t": 1796667524148,
 "datum": "2026-12-09",
 "titel": "Trade-Szenarien für Banchero",
-"format": "Analyse",
+"format": "Story",
 "artikel": "",
 "ki": "",
-"feat": []
+"feat": [],
+"verschoben": 0
 },
 "wk50-14": {
 "id": "wk50-14",
@@ -280,5 +286,5 @@
 ]
 }
 },
-"since": 1796665926
+"since": 1796667631
 }

@@ -3546,6 +3546,14 @@
 "comp": "NBA",
 "team": "Orlando Magic",
 "text": "9 Pkt, 4 Reb, 2 Ast, 3/9 FG, 3/7 Dreier in 29 Min."
+},
+"espn-nba-401937098": {
+"datum": "2026-12-06",
+"gs": 9.2,
+"pts": 14,
+"comp": "NBA",
+"team": "Orlando Magic",
+"text": "14 Pkt, 3 Reb, 1 Ast, 5/10 FG, 4/8 Dreier in 30 Min."
 }
 },
 "Franz Wagner": {
@@ -3564,6 +3572,14 @@
 "comp": "NBA",
 "team": "Orlando Magic",
 "text": "26 Pkt, 12 Reb, 6 Ast, 8/21 FG, 1/3 Dreier in 37 Min."
+},
+"espn-nba-401937098": {
+"datum": "2026-12-06",
+"gs": 31.0,
+"pts": 37,
+"comp": "NBA",
+"team": "Orlando Magic",
+"text": "37 Pkt, 7 Reb, 7 Ast, 14/21 FG, 2/4 Dreier in 37 Min."
 }
 },
 "Hannes Steinbach": {
@@ -3577,11 +3593,11 @@
 },
 "gleague-401914655": {
 "datum": "2026-12-06",
-"gs": 21.0,
-"pts": 22,
+"gs": 26.9,
+"pts": 30,
 "comp": "G League",
 "team": "Greensboro Swarm",
-"text": "22 Pkt, 8 Reb, 0 Ast, 10/11 FG, 1/1 Dreier in 15 Min."
+"text": "30 Pkt, 12 Reb, 0 Ast, 13/17 FG, 1/1 Dreier in 30 Min."
 }
 },
 "Isaac Bonga": {
@@ -3648,6 +3664,14 @@
 "comp": "NBA",
 "team": "Oklahoma City Thunder",
 "text": "2 Pkt, 11 Reb, 3 Ast, 1/3 FG in 26 Min."
+},
+"espn-nba-401937101": {
+"datum": "2026-12-07",
+"gs": 7.3,
+"pts": 8,
+"comp": "NBA",
+"team": "Oklahoma City Thunder",
+"text": "8 Pkt, 13 Reb, 0 Ast, 4/7 FG, 0/1 Dreier in 30 Min."
 }
 },
 "Sananda Fru": {
@@ -3789,6 +3813,190 @@
 "team": "Crvena zvezda Meridianbet",
 "text": "0 Pkt, 0 Reb, 1 Ast, 0/0 FG in 7 Min."
 }
+},
+"Mathieu Grujicic": {
+"espn-mens-college-basketball-401918981": {
+"datum": "2026-12-05",
+"gs": 20.2,
+"pts": 22,
+"comp": "NCAA",
+"team": "Radford Highlanders",
+"text": "22 Pkt, 7 Reb, 6 Ast, 7/15 FG, 3/7 Dreier in 38 Min."
+},
+"espn-mens-college-basketball-401922056": {
+"datum": "2026-12-04",
+"gs": 16.9,
+"pts": 15,
+"comp": "NCAA",
+"team": "Radford Highlanders",
+"text": "15 Pkt, 5 Reb, 5 Ast, 6/7 FG, 2/3 Dreier in 16 Min."
+}
+},
+"Davi Remagen": {
+"espn-mens-college-basketball-401926735": {
+"datum": "2026-12-03",
+"gs": 16.8,
+"pts": 22,
+"comp": "NCAA",
+"team": "UT Martin Skyhawks",
+"text": "22 Pkt, 5 Reb, 1 Ast, 6/13 FG, 2/6 Dreier in 30 Min."
+},
+"espn-mens-college-basketball-401921822": {
+"datum": "2026-12-06",
+"gs": 7.3,
+"pts": 19,
+"comp": "NCAA",
+"team": "UT Martin Skyhawks",
+"text": "19 Pkt, 4 Reb, 0 Ast, 5/17 FG, 1/4 Dreier in 25 Min."
+}
+},
+"Johann Grünloh": {
+"espn-mens-college-basketball-401920430": {
+"datum": "2026-12-03",
+"gs": 12.3,
+"pts": 12,
+"comp": "NCAA",
+"team": "Virginia Cavaliers",
+"text": "12 Pkt, 5 Reb, 4 Ast, 5/10 FG, 1/4 Dreier in 39 Min."
+}
+},
+"Alec Anigbata": {
+"espn-mens-college-basketball-401918058": {
+"datum": "2026-12-03",
+"gs": 10.1,
+"pts": 13,
+"comp": "NCAA",
+"team": "Utah Utes",
+"text": "13 Pkt, 4 Reb, 0 Ast, 5/9 FG, 0/3 Dreier in 27 Min."
+},
+"espn-mens-college-basketball-401921760": {
+"datum": "2026-12-05",
+"gs": 1.7,
+"pts": 6,
+"comp": "NCAA",
+"team": "Utah Utes",
+"text": "6 Pkt, 2 Reb, 0 Ast, 2/7 FG, 1/5 Dreier in 33 Min."
+}
+},
+"Elias Rapieque": {
+"espn-mens-college-basketball-401927393": {
+"datum": "2026-12-05",
+"gs": 9.7,
+"pts": 11,
+"comp": "NCAA",
+"team": "Loyola Chicago Ramblers",
+"text": "11 Pkt, 4 Reb, 2 Ast, 5/9 FG, 1/3 Dreier in 19 Min."
+}
+},
+"Amon Dörries": {
+"espn-mens-college-basketball-401911244": {
+"datum": "2026-12-05",
+"gs": 9.6,
+"pts": 14,
+"comp": "NCAA",
+"team": "Richmond Spiders",
+"text": "14 Pkt, 0 Reb, 1 Ast, 6/11 FG, 0/1 Dreier in 31 Min."
+},
+"espn-mens-college-basketball-401911243": {
+"datum": "2026-12-02",
+"gs": 5.3,
+"pts": 6,
+"comp": "NCAA",
+"team": "Richmond Spiders",
+"text": "6 Pkt, 0 Reb, 4 Ast, 3/4 FG, 0/1 Dreier in 20 Min."
+}
+},
+"Nolan Adekunle": {
+"espn-mens-college-basketball-401920430": {
+"datum": "2026-12-03",
+"gs": 8.5,
+"pts": 9,
+"comp": "NCAA",
+"team": "Virginia Cavaliers",
+"text": "9 Pkt, 5 Reb, 1 Ast, 3/7 FG, 2/5 Dreier in 30 Min."
+}
+},
+"Dominykas Pleta": {
+"espn-mens-college-basketball-401925689": {
+"datum": "2026-12-02",
+"gs": 5.8,
+"pts": 7,
+"comp": "NCAA",
+"team": "Iowa State Cyclones",
+"text": "7 Pkt, 4 Reb, 1 Ast, 3/3 FG in 15 Min."
+},
+"espn-mens-college-basketball-401909777": {
+"datum": "2026-12-06",
+"gs": -1.9,
+"pts": 0,
+"comp": "NCAA",
+"team": "Iowa State Cyclones",
+"text": "0 Pkt, 0 Reb, 0 Ast, 0/1 FG in 9 Min."
+}
+},
+"Declan Duru Jr.": {
+"espn-mens-college-basketball-401917380": {
+"datum": "2026-12-06",
+"gs": 4.6,
+"pts": 4,
+"comp": "NCAA",
+"team": "UC Santa Barbara Gauchos",
+"text": "4 Pkt, 1 Reb, 0 Ast, 1/1 FG in 8 Min."
+},
+"espn-mens-college-basketball-401917378": {
+"datum": "2026-12-04",
+"gs": 0.3,
+"pts": 0,
+"comp": "NCAA",
+"team": "UC Santa Barbara Gauchos",
+"text": "0 Pkt, 1 Reb, 0 Ast, 0/0 FG in 2 Min."
+}
+},
+"Tom Stoiber": {
+"espn-mens-college-basketball-401925776": {
+"datum": "2026-12-06",
+"gs": 3.2,
+"pts": 5,
+"comp": "NCAA",
+"team": "Davidson Wildcats",
+"text": "5 Pkt, 3 Reb, 0 Ast, 2/5 FG, 1/1 Dreier in 13 Min."
+},
+"espn-mens-college-basketball-401920239": {
+"datum": "2026-12-03",
+"gs": -1.7,
+"pts": 0,
+"comp": "NCAA",
+"team": "Davidson Wildcats",
+"text": "0 Pkt, 0 Reb, 0 Ast, 0/1 FG, 0/1 Dreier in 2 Min."
+}
+},
+"Jacob Patrick": {
+"espn-mens-college-basketball-401918973": {
+"datum": "2026-12-02",
+"gs": 3.0,
+"pts": 3,
+"comp": "NCAA",
+"team": "SMU Mustangs",
+"text": "3 Pkt, 1 Reb, 0 Ast, 1/1 FG, 1/1 Dreier in 10 Min."
+},
+"espn-mens-college-basketball-401909508": {
+"datum": "2026-12-05",
+"gs": 0.9,
+"pts": 2,
+"comp": "NCAA",
+"team": "SMU Mustangs",
+"text": "2 Pkt, 0 Reb, 0 Ast, 1/1 FG in 8 Min."
+}
+},
+"Clemens Sokolov": {
+"espn-mens-college-basketball-401916292": {
+"datum": "2026-12-03",
+"gs": 0.7,
+"pts": 0,
+"comp": "NCAA",
+"team": "Indiana Hoosiers",
+"text": "0 Pkt, 1 Reb, 0 Ast, 0/0 FG in 3 Min."
+}
 }
 },
 "nachrichten": {
@@ -3796,7 +4004,7 @@
 "2026-12-07": 1
 },
 "LeBron": {
-"2026-12-07": 3
+"2026-12-07": 9
 },
 "Banchero": {
 "2026-12-07": 5
@@ -3805,7 +4013,7 @@
 "2026-12-07": 5
 },
 "Giannis": {
-"2026-12-07": 2
+"2026-12-07": 3
 },
 "Iisalo": {
 "2026-12-07": 3
@@ -3814,7 +4022,7 @@
 "2026-12-07": 5
 },
 "Moritz Wagner": {
-"2026-12-07": 5
+"2026-12-07": 20
 },
 "Curry": {
 "2026-12-07": 27
@@ -3823,7 +4031,7 @@
 "2026-12-07": 27
 },
 "Jalen Brunson": {
-"2026-12-07": 3
+"2026-12-07": 5
 },
 "DBBL": {
 "2026-12-07": 2
@@ -3832,7 +4040,7 @@
 "2026-12-07": 1
 },
 "Anthony Davis": {
-"2026-12-07": 2
+"2026-12-07": 12
 },
 "Wemby": {
 "2026-12-07": 1
@@ -3847,13 +4055,13 @@
 "2026-12-07": 2
 },
 "Doncic": {
-"2026-12-07": 2
+"2026-12-07": 19
 },
 "Franz Wagner": {
 "2026-12-07": 3
 },
 "Wembanyama": {
-"2026-12-07": 3
+"2026-12-07": 5
 },
 "Isaiah Hartenstein": {
 "2026-12-07": 1
@@ -3871,7 +4079,7 @@
 "2026-12-07": 3
 },
 "Jokic": {
-"2026-12-07": 1
+"2026-12-07": 6
 },
 "Jokić": {
 "2026-12-07": 1
@@ -3880,12 +4088,42 @@
 "2026-12-07": 2
 },
 "Trade Deadline": {
-"2026-12-07": 1
+"2026-12-07": 2
 },
 "Trade-Deadline": {
-"2026-12-07": 1
+"2026-12-07": 2
 },
 "All-Star": {
+"2026-12-07": 3
+},
+"Dennis Schroder": {
+"2026-12-07": 5
+},
+"Jayson Tatum": {
+"2026-12-07": 1
+},
+"Hannes Steinbach": {
+"2026-12-07": 1
+},
+"NBA Europe": {
+"2026-12-07": 3
+},
+"Tristan da Silva": {
+"2026-12-07": 2
+},
+"Cooper Flagg": {
+"2026-12-07": 2
+},
+"Gilgeous-Alexander": {
+"2026-12-07": 1
+},
+"Mumbru": {
+"2026-12-07": 1
+},
+"Ja Morant": {
+"2026-12-07": 1
+},
+"ALBA BERLIN": {
 "2026-12-07": 1
 }
 },

@@ -405,6 +405,21 @@
  },
  {
   "if": [
+   "comp:EuroCup/BCL/FEC"
+  ],
+  "unless": [
+   "ger:Skyliners",
+   "ger:BBL",
+   "ger:FC Bayern",
+   "ger:Bayern Basketball",
+   "ger:Telekom Baskets"
+  ],
+  "points": -12.0,
+  "reason": "EuroCup-Stimmen ohne deutschen Klub (z. B. Cameron Houindo) sind für die deutsche Zielgruppe irrelevant und wurden gestrichen.",
+  "kind": "news"
+ },
+ {
+  "if": [
    "star:Curry"
   ],
   "unless": [
@@ -440,6 +455,41 @@
   "unless": [],
   "points": 8.0,
   "reason": "Wembanyama-Themen werden gut benotet (auch Kritik an ihm: Note 2), regelmäßig umgesetzt und viel gelesen.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "star:Doncic"
+  ],
+  "unless": [
+   "type:Spiel",
+   "title:past",
+   "title:best"
+  ],
+  "points": 5.0,
+  "reason": "Aussagen über Superstar Doncic (Green über seine Defensive: Note 2) und seine Verletzung wurden gut benotet bzw. umgesetzt; reine Spielzusammenfassungen sind ni",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "star:Anthony Davis"
+  ],
+  "unless": [
+   "type:Spiel",
+   "title:skid",
+   "title:loss"
+  ],
+  "points": 5.0,
+  "reason": "Trade-Gerüchte um Anthony Davis bekamen Note 2-3 und wurden aus mehreren Quellen umgesetzt; seine Spielberichte dagegen Note 5.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "star:Michael Jordan"
+  ],
+  "unless": [],
+  "points": 10.0,
+  "reason": "Michael Jordan ist eine sehr relevante Persönlichkeit für die Redaktion; ein Thema zu ihm bekam Note 2 und lag 13 Punkte zu niedrig.",
   "kind": "news"
  },
  {
@@ -563,7 +613,7 @@
   ],
   "unless": [],
   "points": 12.0,
-  "reason": "Außergewöhnliche Vorfälle mit Fans (Sturz von der Tribüne, Paul Georges Streit mit einem Fan) bekamen Note 2, wurden umgesetzt und lagen trotz Pluspunkten noch ",
+  "reason": "Außergewöhnliche Vorfälle mit Fans (Sturz von der Tribüne, Paul Georges Streit mit einem Fan) bekamen Note 2, wurden umgesetzt und lagen rund 29 Punkte zu niedr",
   "kind": "news"
  },
  {
