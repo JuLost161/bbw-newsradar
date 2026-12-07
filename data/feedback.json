@@ -1,5 +1,5 @@
 {
-"since": 1796638499,
+"since": 1796639271,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -3045,6 +3045,123 @@
 "reasons": [
 "Kein News-Charakter"
 ],
+"ki": null
+},
+{
+"mid": "VdB54y2nhb4K",
+"t": 1796638913,
+"id": "c5de510312",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "Gestrichen: kein Basketballbezug",
+"feat": [
+"comp:BBL",
+"type:Meldung",
+"src:FC Bayern",
+"ger:FC Bayern"
+],
+"parts": {
+"G": 30.0,
+"K": 14.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 4.0,
+"C": 0.0
+},
+"title": "FC Bayern Legends Cup am 14. März 2027",
+"score": 36,
+"done": null,
+"removed": true,
+"reasons": [],
+"ki": null
+},
+{
+"mid": "SUZMZwG2kGhS",
+"t": 1796638926,
+"id": "2bbb439757",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:SPOX",
+"ger:Franz Wagner",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 40.0,
+"K": 15.0,
+"T": 4.0,
+"S": 10.0,
+"Q": 4.0,
+"C": 0.0
+},
+"title": "Nur Luka Doncic ist in einer Kategorie besser: Franz Wagner hat in der NBA einen neuen Spitznamen",
+"score": 67,
+"done": true,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "g3POILHXqb5D",
+"t": 1796638937,
+"id": "111cc99b71",
+"kind": "news",
+"grade": 2,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:Basketball Network"
+],
+"parts": {
+"G": 14.0,
+"K": 15.0,
+"T": 8.0,
+"S": 0.0,
+"Q": 4.0,
+"C": 0.0,
+"R": 10.0
+},
+"title": "\"I'm tired of giving y'all a f—g headline\" – Donovan Mitchell snaps after Cavaliers' loss to Magic",
+"score": 55,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": 2
+},
+{
+"mid": "g14z8KLqDRQz",
+"t": 1796639271,
+"id": "bf3df8cdf5",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "Gestrichen: keine news, sondern eine news-startseite",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NBA.com"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 8.0,
+"C": 0.0
+},
+"title": "NEWS & MEDIA | Cleveland Cavaliers",
+"score": 34,
+"done": null,
+"removed": true,
+"reasons": [],
 "ki": null
 }
 ]

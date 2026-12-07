@@ -1289,5 +1289,131 @@
 "C": 0
 },
 "score": 29
+},
+{
+"id": "099c6d9f38",
+"t": "2026-12-07T10:37:49.995609+00:00",
+"title": "Atkinson: Cavaliers were physically dominated in loss to Magic",
+"bbw": "\"Hebt das Spiel auf neues Niveau\": Tristan da Silva adelt Franz Wagner | NBA, Orlando Magic",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:TalkBasket"
+],
+"parts": {
+"G": 16,
+"K": 15,
+"T": 8,
+"S": 0,
+"Q": 5,
+"C": 15
+},
+"score": 56
+},
+{
+"id": "3e8ae7f50f",
+"t": "2026-12-07T10:37:49.995609+00:00",
+"title": "3 stats that prove Franz Wagner is one of NBA's most clutch players",
+"bbw": "Die NBA entdeckt \"Fourth Quarter Franz\": Wagner erklärt sein Erfolgsgeheimnis",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yahoo Sports",
+"ger:Franz Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 6,
+"C": 0
+},
+"score": 32
+},
+{
+"id": "984513d236",
+"t": "2026-12-07T10:37:49.995609+00:00",
+"title": "Magic's Tristan da Silva: Drill four threes in victory",
+"bbw": "Kein Fehlwurf! Diese NBA-Stars trafen noch mehr Dreier als da Silva",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:CBS Sports",
+"ger:Tristan da Silva",
+"ger:da Silva"
+],
+"parts": {
+"G": 34,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 6
+},
+"score": 31
+},
+{
+"id": "54e80059f4",
+"t": "2026-12-07T10:37:49.995609+00:00",
+"title": "D'Angelo Russell offered to Euroleague clubs",
+"bbw": "Basketball - China-Abenteuer beendet: Ex-All-Star D'Angelo Russell weckt Interesse aus Europa und der NBA",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:HoopsHype"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 15
+},
+"score": 29
+},
+{
+"id": "74cd112cef",
+"t": "2026-12-07T10:37:49.995609+00:00",
+"title": "Cavs have had no answer for Franz Wagner all night, but they really haven't been able to do anything with him over the last few minutes.",
+"bbw": "Die NBA entdeckt \"Fourth Quarter Franz\": Wagner erklärt sein Erfolgsgeheimnis",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Keith Smith (Bluesky)",
+"ger:Franz Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 6,
+"C": 0
+},
+"score": 29
+},
+{
+"id": "da3879ac8d",
+"t": "2026-12-07T10:37:49.995609+00:00",
+"title": "Cleveland Cavaliers guard Peyton Watson (8) shoots as Orlando Magic forward Tristan da Silva (23) defends during the first half of Sunday\\'s game in Cleveland.",
+"bbw": "Wagner-Gala im Schlussviertel: Orlando setzt Siegesserie in Cleveland fort",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Sandusky Register",
+"ger:Tristan da Silva",
+"ger:da Silva"
+],
+"parts": {
+"G": 34,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 25
 }
 ]
