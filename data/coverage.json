@@ -849,5 +849,26 @@
 "C": 15
 },
 "score": 43
+},
+{
+"id": "48eefe4f6b",
+"t": "2026-12-07T08:24:08.646867+00:00",
+"title": "Steph Curry is nearing return, may play Monday vs. Pelicans",
+"bbw": "NBA - Golden State Warriors hoffen auf Rückkehr von Stephen Curry gegen die New Orleans Pelicans",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Eurohoops",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 8,
+"C": 0
+},
+"score": 38
 }
 ]
