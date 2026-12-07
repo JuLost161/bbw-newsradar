@@ -1669,5 +1669,25 @@
 "C": 0
 },
 "score": 26
+},
+{
+"id": "56d8fbec34",
+"t": "2026-12-07T12:39:12.175343+00:00",
+"title": "Magic 118-105 Cavaliers (7 Dec, 2026) Play-by-Play",
+"bbw": "\"Hebt das Spiel auf neues Niveau\": Tristan da Silva adelt Franz Wagner | NBA, Orlando Magic",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:ESPN Singapore"
+],
+"parts": {
+"G": 16,
+"K": 15,
+"T": 8,
+"S": 0,
+"Q": 9,
+"C": 15
+},
+"score": 58
 }
 ]

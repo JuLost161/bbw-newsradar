@@ -1,5 +1,5 @@
 {
-"since": 1796645486,
+"since": 1796647112,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -3545,6 +3545,63 @@
 "removed": null,
 "reasons": null,
 "ki": 5
+},
+{
+"mid": "SljjOzvvjDw7",
+"t": 1796647064,
+"id": "42ef104f3f",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "Gestrichen: kein basketballbezug",
+"feat": [
+"comp:BBL",
+"type:Meldung",
+"src:Volksfreund"
+],
+"parts": {
+"G": 0.0,
+"K": 14.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 7.0,
+"C": 0.0
+},
+"title": "Theater Trier: Intendant hört auf – Kulturdezernent ist „überrascht“",
+"score": 30,
+"done": null,
+"removed": true,
+"reasons": [],
+"ki": null
+},
+{
+"mid": "E6loAF7iDNxJ",
+"t": 1796647112,
+"id": "7f1f1e5a33",
+"kind": "news",
+"grade": 2,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:HoopsHype"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 12.0,
+"S": 0.0,
+"Q": 8.0,
+"C": 15.0,
+"R": -9.0
+},
+"title": "Raptors interested in Brook Lopez?",
+"score": 68,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": 3
 }
 ]
 }
