@@ -3,7 +3,8 @@
 Geschickt wird:
 - Breaking News (sofort, hohe Priorität, auch nachts),
 - frische Themen ab Score 85, die noch nicht bei uns online sind (7 bis 23 Uhr),
-- einmal am Tag das Morgen-Briefing, sobald es steht (ab 6 Uhr).
+- einmal am Tag das Morgen-Briefing, sobald es steht (ab 6 Uhr),
+- Meilensteine, die gerade passiert sind („LeBron jetzt Platz 5 der Steals-Liste, Update von 1072693 fällig“), 7 bis 23 Uhr.
 Jedes Thema nur einmal, höchstens 4 Nachrichten je Lauf. Gemerkt wird in data/push_state.json.
 Der allererste Lauf verschickt nichts, sondern merkt sich nur den Stand (sonst käme eine Flut).
 """
@@ -15,6 +16,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 STATE = os.path.join(HERE, "data", "push_state.json")
 FEED = os.path.join(HERE, "site", "feed.json")
 BRIEF = os.path.join(HERE, "data", "briefing.json")
+EREIG = os.path.join(HERE, "site", "ereignisse.json")  # Ereignis-Radar (ereignisse.py)
 SITE = "https://julost161.github.io/bbw-newsradar/"
 MIN_SCORE = 85
 MAX_PER_RUN = 4
@@ -64,6 +66,11 @@ def run():
             todo.append(("top", x))
     b = load(BRIEF, {})
     brief_due = b.get("date") == now.strftime("%Y-%m-%d") and st.get("brief") != b.get("date")
+    ev = [e for e in load(EREIG, {}).get("ereignisse", []) if e.get("jetzt") and "ev:" + e["id"] not in st["sent"]]
+    if "ev_seeded" not in st:  # Ereignis-Pushes neu: bisherigen Stand merken
+        for e in ev:
+            st["sent"]["ev:" + e["id"]] = time.time()
+        st["ev_seeded"] = 1; ev = []
     if first:  # Stand merken, nichts verschicken
         for _, x in todo:
             st["sent"][x["id"]] = time.time()
@@ -86,9 +93,24 @@ def run():
             st["sent"][x["id"]] = time.time(); n += 1
         except Exception as e:
             print("Push fehlgeschlagen:", e)
+    if 7 <= now.hour < 23:
+        for e in sorted(ev, key=lambda e: -e["score"])[:3]:
+            sl = e.get("slide") or {}
+            msg = e.get("detail", "")
+            if sl.get("id"):
+                msg = "Update von %s „%s“ fällig.\n" % (sl["id"], sl.get("titel", "")) + ("Headline-Vorschlag: " + e["headline"] + "\n" if e.get("headline") else "") + msg
+            try:
+                send(topic, "Meilenstein: " + e["titel"], msg, SITE + "?ereignisse", priority=4, tags=["trophy"])
+                st["sent"]["ev:" + e["id"]] = time.time(); n += 1
+            except Exception as ex:
+                print("Meilenstein-Push fehlgeschlagen:", ex)
     if brief_due:
         themes = b.get("themes") or []
         msg = (b.get("summary") or "") + ("\n" if b.get("summary") else "") + "\n".join("%d · %s" % (t["score"], t["title"]) for t in themes[:3])
+        ev = b.get("ereignisse") or {}
+        heute = [e["titel"] for e in ev.get("top", [])] + (["%d Slides zum Auffrischen" % ev["auffrischen"]] if ev.get("auffrischen") else [])
+        if heute:
+            msg += "\nHeute im Kalender: " + " · ".join(heute)
         try:
             send(topic, "Guten Morgen: das Briefing ist da", msg or "Ruhige Nacht ohne neue Top-Themen.", SITE, priority=3, tags=["sunrise"])
             st["brief"] = b.get("date"); n += 1

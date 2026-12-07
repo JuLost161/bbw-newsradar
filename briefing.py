@@ -2,7 +2,8 @@
 
 Der erste Lauf nach 6 Uhr baut das Briefing aus der frischen site/feed.json und speichert es in data/briefing.json;
 danach bleibt es für den Tag unverändert. Inhalt: ein Satz Zusammenfassung (Claude, falls verfügbar), die
-Top-Themen, die in der Nacht aufgetaucht sind, die Spieler der Nacht und die Deutschen mit Spielen in der Nacht.
+Top-Themen, die in der Nacht aufgetaucht sind, die Spieler der Nacht, die Deutschen mit Spielen in der Nacht
+und was heute im Ereignis-Kalender ansteht (site/ereignisse.json, wenn vorhanden).
 Die Website zeigt es als Startbildschirm beim ersten Öffnen des Tages (site/briefing.json).
 """
 import json, os, sys
@@ -24,6 +25,20 @@ SCHEMA = {"type": "object", "properties": {"satz": {"type": "string"}}, "require
 
 def ts(iso):
     return datetime.fromisoformat(iso.replace("Z", "+00:00"))
+
+
+def ereignisse(today):
+    """Heute im Ereignis-Kalender (site/ereignisse.json): die drei stärksten Einträge plus Zahl der überfälligen Slides (Themen-Reiter)."""
+    try:
+        raw = json.load(open(os.path.join(HERE, "site", "ereignisse.json"), encoding="utf-8"))
+        ev = raw.get("ereignisse", [])
+    except Exception:
+        return None
+    heute = [e for e in ev if e.get("datum") == today and not e.get("auto_done")]
+    top = sorted([e for e in heute if e["typ"] != "Auffrischen"], key=lambda e: -e["score"])[:3]
+    return {"top": [{"id": e["id"], "typ": e["typ"], "titel": e["titel"], "score": e["score"],
+                     "slide": (e.get("slide") or {}).get("id"), "headline": e.get("headline")} for e in top],
+            "auffrischen": len(raw.get("auffrischen", []))}
 
 
 def build(force=False):
@@ -66,7 +81,7 @@ def build(force=False):
 
     out = {"date": today, "built": now.isoformat(timespec="minutes"), "from": start.isoformat(timespec="minutes"),
            "to": end.isoformat(timespec="minutes"), "summary": "", "themes": themes,
-           "stars": [line(l) for l in stars], "germans": [line(l) for l in germans[:10]]}
+           "stars": [line(l) for l in stars], "germans": [line(l) for l in germans[:10]], "ereignisse": ereignisse(today)}
     status = "neu"
     if themes or germans or stars:
         try:

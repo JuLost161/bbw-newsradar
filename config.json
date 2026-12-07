@@ -378,19 +378,328 @@
       "q_score": 9,
       "basket": true
     },
-    {"q": "site:acb.com OR site:gigantes.com when:1d", "lang": "es", "q_score": 6, "basket": true},
-    {"q": "site:pianetabasket.com OR site:sportando.basketball when:1d", "lang": "it", "q_score": 6, "basket": true},
-    {"q": "site:bebasket.fr OR site:basketeurope.com when:1d", "lang": "fr", "q_score": 6, "basket": true},
-    {"q": "\"Sport Bild\" Basketball when:3d", "lang": "de", "q_score": 7},
-    {"q": "site:spox.com basketball when:2d", "lang": "de", "q_score": 6},
-    {"q": "Basketball (Interview OR exklusiv) when:3d", "lang": "de", "q_score": 6}
+    {
+      "q": "site:acb.com OR site:gigantes.com when:1d",
+      "lang": "es",
+      "q_score": 6,
+      "basket": true
+    },
+    {
+      "q": "site:pianetabasket.com OR site:sportando.basketball when:1d",
+      "lang": "it",
+      "q_score": 6,
+      "basket": true
+    },
+    {
+      "q": "site:bebasket.fr OR site:basketeurope.com when:1d",
+      "lang": "fr",
+      "q_score": 6,
+      "basket": true
+    },
+    {
+      "q": "\"Sport Bild\" Basketball when:3d",
+      "lang": "de",
+      "q_score": 7
+    },
+    {
+      "q": "site:spox.com basketball when:2d",
+      "lang": "de",
+      "q_score": 6
+    },
+    {
+      "q": "Basketball (Interview OR exklusiv) when:3d",
+      "lang": "de",
+      "q_score": 6
+    }
   ],
   "_termine_hinweis": "Feste Termine für die Leiste über den News. datum JJJJ-MM-TT, vorlauf = ab wie vielen Tagen vorher sie angezeigt werden (höchstens 21). Bitte ergänzen (Trade Deadline, DBB-Kader, Auslosungen …).",
+  "_jahrestage_hinweis": "Für den Ereignis-Reiter: gesicherte Daten, 'slide' = passende vorhandene Slide/Artikel-ID (optional).",
+  "jahrestage": [
+    {
+      "datum": "1946-11-01",
+      "text": "Das erste Spiel der BAA/NBA (Toronto Huskies gegen New York Knicks)",
+      "liga": "NBA"
+    },
+    {
+      "datum": "1962-03-02",
+      "text": "Wilt Chamberlain erzielt 100 Punkte in einem Spiel",
+      "liga": "NBA",
+      "slide": "1068894",
+      "slide_titel": "Meiste Punkte in einem Spiel"
+    },
+    {
+      "datum": "1984-06-19",
+      "text": "Michael Jordan wird an Position drei gedraftet",
+      "liga": "NBA",
+      "slide": "1194420",
+      "slide_titel": "NBA Re-Draft 1984"
+    },
+    {
+      "datum": "1992-08-08",
+      "text": "Das Dream Team holt Olympia-Gold in Barcelona",
+      "liga": "NBA"
+    },
+    {
+      "datum": "1993-07-04",
+      "text": "Deutschland wird in München Europameister",
+      "liga": "DBB",
+      "immer": true
+    },
+    {
+      "datum": "1998-06-14",
+      "text": "Michael Jordans 'Last Shot' sichert den Bulls den sechsten Titel",
+      "liga": "NBA"
+    },
+    {
+      "datum": "1998-06-24",
+      "text": "Dirk Nowitzki wird gedraftet",
+      "liga": "NBA",
+      "slide": "1152605",
+      "slide_titel": "Spieler, die vor Nowitzki gedraftet wurden",
+      "immer": true
+    },
+    {
+      "datum": "2002-09-08",
+      "text": "Deutschland gewinnt WM-Bronze in Indianapolis",
+      "liga": "DBB"
+    },
+    {
+      "datum": "2005-09-25",
+      "text": "Deutschland wird Vize-Europameister in Belgrad",
+      "liga": "DBB"
+    },
+    {
+      "datum": "2006-01-22",
+      "text": "Kobe Bryant erzielt 81 Punkte gegen Toronto",
+      "liga": "NBA",
+      "slide": "1068894",
+      "slide_titel": "Meiste Punkte in einem Spiel"
+    },
+    {
+      "datum": "2011-06-12",
+      "text": "Dirk Nowitzki und die Mavericks werden NBA-Champion",
+      "liga": "NBA",
+      "immer": true
+    },
+    {
+      "datum": "2013-06-27",
+      "text": "Dennis Schröder wird gedraftet",
+      "liga": "NBA",
+      "slide": "1170631",
+      "slide_titel": "Spieler, die vor Schröder gedraftet wurden"
+    },
+    {
+      "datum": "2016-04-13",
+      "text": "Kobe Bryant verabschiedet sich mit 60 Punkten",
+      "liga": "NBA"
+    },
+    {
+      "datum": "2016-06-19",
+      "text": "Cleveland vollendet das 3-1-Comeback in den Finals",
+      "liga": "NBA",
+      "slide": "1115298",
+      "slide_titel": "Legendäre 3-1-Comebacks"
+    },
+    {
+      "datum": "2019-04-09",
+      "text": "Dirk Nowitzkis letztes Heimspiel in Dallas",
+      "liga": "NBA"
+    },
+    {
+      "datum": "2020-01-26",
+      "text": "Kobe Bryant stirbt bei einem Hubschrauberabsturz",
+      "liga": "NBA"
+    },
+    {
+      "datum": "2021-07-29",
+      "text": "Franz Wagner wird an Position acht gedraftet",
+      "liga": "NBA",
+      "slide": "1182819",
+      "slide_titel": "Alle deutschen Draft-Picks"
+    },
+    {
+      "datum": "2023-02-07",
+      "text": "LeBron James überholt Kareem Abdul-Jabbar als Rekord-Scorer",
+      "liga": "NBA",
+      "slide": "1062729",
+      "slide_titel": "Meiste Punkte"
+    },
+    {
+      "datum": "2023-09-10",
+      "text": "Deutschland wird in Manila Weltmeister",
+      "liga": "DBB",
+      "immer": true
+    },
+    {
+      "datum": "2007-05-15",
+      "text": "Dirk Nowitzki wird als erster Europäer NBA-MVP",
+      "liga": "NBA",
+      "slide": "1110585",
+      "slide_titel": "Alle internationalen MVPs"
+    },
+    {
+      "datum": "2017-03-07",
+      "text": "Dirk Nowitzki knackt die 30.000-Punkte-Marke",
+      "liga": "NBA",
+      "slide": "1207395",
+      "slide_titel": "Deutsche All-Time Scoring List"
+    },
+    {
+      "datum": "2022-01-05",
+      "text": "Die Mavericks hängen Nowitzkis Trikot unter die Hallendecke",
+      "liga": "NBA"
+    },
+    {
+      "datum": "2023-08-12",
+      "text": "Dirk Nowitzki wird in die Hall of Fame aufgenommen",
+      "liga": "NBA"
+    },
+    {
+      "datum": "2022-09-18",
+      "text": "Deutschland gewinnt EM-Bronze in Berlin",
+      "liga": "DBB"
+    },
+    {
+      "datum": "2025-09-14",
+      "text": "Deutschland wird in Riga Europameister",
+      "liga": "DBB",
+      "immer": true
+    },
+    {
+      "datum": "2020-04-17",
+      "text": "Satou Sabally wird an Position zwei gedraftet",
+      "liga": "WNBA"
+    },
+    {
+      "datum": "2024-10-20",
+      "text": "Leonie Fiebich wird mit New York WNBA-Meisterin",
+      "liga": "WNBA"
+    }
+  ],
+  "_fahrplan_hinweis": "Jährlich wiederkehrende Termine mit den Slides, die dazu wieder laufen. Datum je Saison anpassen; 'vorlauf' = Tage vorher erinnern.",
+  "fahrplan": [
+    {
+      "datum": "2027-02-11",
+      "kurz": "Trade-Deadline",
+      "text": "NBA-Trade-Deadline",
+      "liga": "NBA",
+      "vorlauf": 14,
+      "slides": [
+        "1088621",
+        "1189793",
+        "1188126",
+        "1080821"
+      ],
+      "anker": "trade_deadline"
+    },
+    {
+      "datum": "2027-02-20",
+      "kurz": "BBL-Pokal Final Four",
+      "text": "BBL-Pokal: Final Four in München",
+      "ort": "SAP Garden, München",
+      "liga": "BBL",
+      "vorlauf": 10,
+      "slides": [
+        "1195434"
+      ],
+      "anker": "bbl_pokal_ff"
+    },
+    {
+      "datum": "2027-02-21",
+      "kurz": "All-Star Game",
+      "text": "NBA All-Star Game in Phoenix (Wochenende ab 19.2.)",
+      "ort": "Phoenix",
+      "liga": "NBA",
+      "vorlauf": 14,
+      "slides": [
+        "1081402",
+        "1090067",
+        "1090123",
+        "1090665",
+        "1090851",
+        "1191530",
+        "1192429",
+        "1201725",
+        "1086898"
+      ],
+      "anker": "all_star"
+    },
+    {
+      "datum": "2027-04-11",
+      "kurz": "NBA-Saisonende",
+      "text": "Ende der NBA-Hauptrunde, danach Awards",
+      "liga": "NBA",
+      "vorlauf": 10,
+      "slides": [
+        "1116451",
+        "1073656",
+        "1054591",
+        "1110585",
+        "1047496",
+        "1083859",
+        "1198339"
+      ]
+    },
+    {
+      "datum": "2027-04-13",
+      "kurz": "Play-In/Playoffs",
+      "text": "NBA Play-In beginnt, danach Playoffs",
+      "liga": "NBA",
+      "vorlauf": 10,
+      "slides": [
+        "1220565",
+        "1211801",
+        "1120444",
+        "1126841",
+        "1115298",
+        "1126224",
+        "1114812",
+        "1212395",
+        "1211673",
+        "1211930"
+      ]
+    },
+    {
+      "datum": "2027-05-28",
+      "kurz": "EL Final Four",
+      "text": "EuroLeague Final Four in Abu Dhabi (Finale 30.5.)",
+      "ort": "Etihad Arena, Abu Dhabi",
+      "liga": "EuroLeague",
+      "vorlauf": 14,
+      "slides": [
+        "1121474",
+        "1221880",
+        "1096034",
+        "1077406"
+      ],
+      "anker": "el_ff"
+    }
+  ],
   "termine": [
-    {"datum": "2026-12-15", "text": "NBA: Die meisten im Sommer verpflichteten Free Agents sind ab heute tradebar, die Trade-Saison beginnt", "vorlauf": 10},
-    {"datum": "2027-01-05", "text": "NBA: Ab heute sind 10-Tages-Verträge möglich", "vorlauf": 7},
-    {"datum": "2027-01-10", "text": "NBA: Stichtag, an dem die Verträge für den Rest der Saison garantiert werden (Entlassungen davor)", "vorlauf": 7},
-    {"datum": "2027-01-15", "text": "NBA: Weitere Neuzugänge werden tradebar", "vorlauf": 7}
+    {
+      "datum": "2026-12-15",
+      "kurz": "Trade-Saison beginnt",
+      "text": "NBA: Die meisten im Sommer verpflichteten Free Agents sind ab heute tradebar, die Trade-Saison beginnt",
+      "vorlauf": 10
+    },
+    {
+      "datum": "2027-01-05",
+      "kurz": "10-Tages-Verträge",
+      "text": "NBA: Ab heute sind 10-Tages-Verträge möglich",
+      "vorlauf": 7
+    },
+    {
+      "datum": "2027-01-10",
+      "kurz": "Garantie-Stichtag",
+      "text": "NBA: Stichtag, an dem die Verträge für den Rest der Saison garantiert werden (Entlassungen davor)",
+      "vorlauf": 7
+    },
+    {
+      "datum": "2027-01-15",
+      "kurz": "Weitere tradebar",
+      "text": "NBA: Weitere Neuzugänge werden tradebar",
+      "vorlauf": 7
+    }
   ],
   "german_people": {
     "Franz Wagner": 40,
@@ -660,7 +969,22 @@
       "Geiselsoder"
     ],
     "_euroleague_top_hinweis": "Spiele zweier dieser Klubs gelten als EuroLeague-Topspiel und stehen in der Vorschau, auch ohne deutsche Beteiligung.",
-    "euroleague_top": ["Real Madrid", "Barcelona", "Olympiacos", "Panathinaikos", "Fenerbahce", "Monaco", "Anadolu Efes", "Zalgiris", "Partizan", "Crvena", "Maccabi", "Hapoel", "Valencia", "Dubai"],
+    "euroleague_top": [
+      "Real Madrid",
+      "Barcelona",
+      "Olympiacos",
+      "Panathinaikos",
+      "Fenerbahce",
+      "Monaco",
+      "Anadolu Efes",
+      "Zalgiris",
+      "Partizan",
+      "Crvena",
+      "Maccabi",
+      "Hapoel",
+      "Valencia",
+      "Dubai"
+    ],
     "_ncaa_hinweis": "Deutsche College-Spieler laut Redaktion (Slideshow, Stand 7.12.2026). Teamwechsel erkennt ncaa_scan.py selbst; neue Namen hier eintragen.",
     "ncaa_players": {
       "Ivan Kharchenkov": "Arizona Wildcats",
@@ -707,5 +1031,359 @@
     "EWE Baskets",
     "Bayer Giants",
     "Heidelberg"
+  ],
+  "ereignis_gewichte": {
+    "_hinweis": "Punkte auf den Ereignis-Score: je Liga der Meilensteine, plus Bonus bei deutschem Bezug. Mindestscore: darunter erscheinen Meilensteine nicht im Kalender.",
+    "liga": {
+      "NBA": 0,
+      "EuroLeague": -10
+    },
+    "deutsch": 10,
+    "min_meilenstein": 66
+  },
+  "themen_begriffe": {
+    "_hinweis": "Begriffe für große Nachrichtenlagen ohne Personenbezug (themen.py). debatte=true: eher Kommentar als Analyse.",
+    "NBA Europe": {
+      "debatte": true
+    },
+    "Europaliga": {
+      "debatte": true
+    },
+    "Expansion": {
+      "debatte": false
+    },
+    "Trade Deadline": {
+      "debatte": false
+    },
+    "Trade-Deadline": {
+      "debatte": false
+    },
+    "Salary Cap": {
+      "debatte": false
+    },
+    "Load Management": {
+      "debatte": true
+    },
+    "Schiedsrichter": {
+      "debatte": true
+    },
+    "Referee": {
+      "debatte": true
+    },
+    "All-Star": {
+      "debatte": false
+    },
+    "Hall of Fame": {
+      "debatte": false
+    },
+    "Bundestrainer": {
+      "debatte": true
+    },
+    "WM-Quali": {
+      "debatte": false
+    },
+    "Pokal": {
+      "debatte": false
+    },
+    "Final Four": {
+      "debatte": false
+    },
+    "Tanking": {
+      "debatte": true
+    },
+    "Emirates NBA Cup": {
+      "debatte": false
+    },
+    "Sperre": {
+      "debatte": true
+    },
+    "Suspension": {
+      "debatte": true
+    }
+  },
+  "team_favoriten": {
+    "_hinweis": "Teams mit hohen Erwartungen: Hier gilt schon eine mittelmäßige Bilanz als Krise (themen.py). Frei anpassbar.",
+    "NBA": [
+      "Thunder",
+      "Nuggets",
+      "Cavaliers",
+      "Knicks",
+      "Rockets",
+      "Celtics",
+      "Timberwolves",
+      "Lakers",
+      "Warriors",
+      "Magic",
+      "Pistons",
+      "Spurs",
+      "Clippers",
+      "Pacers"
+    ],
+    "EuroLeague": [
+      "Real Madrid",
+      "Fenerbahce",
+      "Olympiacos",
+      "Panathinaikos",
+      "Monaco",
+      "Barcelona",
+      "Zalgiris",
+      "Olimpia",
+      "Hapoel",
+      "Maccabi",
+      "Valencia",
+      "Dubai",
+      "Bayern",
+      "Efes",
+      "Partizan",
+      "Crvena"
+    ]
+  },
+  "nba_zugpferde": [
+    "Lakers",
+    "Warriors",
+    "Spurs",
+    "Mavericks",
+    "Knicks"
+  ],
+  "_serien_hinweis": "Wiederkehrende Themen-Serien (Themenplan). Sie hängen an einem Anker mit offiziellem Datum, nie an einem festen Jahrestag: nba_start, nba_mitte, nba_ende, play_in, playoffs, finals_ende, ncaa_turnier, ncaa_ende kommen aus dem offiziellen ESPN-Saisonkalender; nba_cup_halbfinale, nba_cup_finale, nba_ausland, weihnachten aus dem Spielplan; alles andere aus „fahrplan“ über das Feld „anker“ (z. B. trade_deadline, all_star, bbl_pokal_ff, el_ff, draft, free_agency, bbl_start, el_start, dbb_turnier – Datum dort eintragen, sobald offiziell). tage = Abstand zum Anker (negativ = vorher). Ohne bekanntes Ankerdatum erscheint nichts.",
+  "serien": [
+    {
+      "anker": "nba_start",
+      "tage": -14,
+      "titel": "NBA-Saisonvorschau: Alle 30 Teams im Check",
+      "format": "Slide",
+      "liga": "NBA"
+    },
+    {
+      "anker": "nba_start",
+      "tage": -7,
+      "titel": "Die Deutschen in der NBA: Was die neue Saison bringt",
+      "format": "Story",
+      "liga": "NBA"
+    },
+    {
+      "anker": "nba_start",
+      "tage": -2,
+      "titel": "Wer zeigt die NBA live im TV und Stream?",
+      "format": "SEO",
+      "liga": "NBA"
+    },
+    {
+      "anker": "nba_cup_halbfinale",
+      "tage": -1,
+      "titel": "NBA Cup: Wer zeigt das Final Four in Las Vegas?",
+      "format": "SEO",
+      "liga": "NBA"
+    },
+    {
+      "anker": "nba_cup_finale",
+      "tage": 1,
+      "titel": "NBA Cup: Die Erkenntnisse aus Las Vegas",
+      "format": "Nachdreh",
+      "liga": "NBA"
+    },
+    {
+      "anker": "weihnachten",
+      "tage": -2,
+      "titel": "Christmas Games: Alle Spiele, Zeiten und TV-Übertragung",
+      "format": "SEO",
+      "liga": "NBA"
+    },
+    {
+      "anker": "weihnachten",
+      "tage": 1,
+      "titel": "Christmas Games: Die Gewinner und Verlierer",
+      "format": "Nachdreh",
+      "liga": "NBA"
+    },
+    {
+      "anker": "nba_ausland",
+      "tage": -3,
+      "titel": "NBA in Europa: Wer zeigt das Spiel?",
+      "format": "SEO",
+      "liga": "NBA"
+    },
+    {
+      "anker": "nba_mitte",
+      "tage": 0,
+      "titel": "Halbzeitbilanz: Die Überraschungen und Enttäuschungen der Saison",
+      "format": "Slide",
+      "liga": "NBA"
+    },
+    {
+      "anker": "nba_mitte",
+      "tage": 2,
+      "titel": "MVP-Ranking zur Saisonhälfte",
+      "format": "Slide",
+      "liga": "NBA"
+    },
+    {
+      "anker": "trade_deadline",
+      "tage": -21,
+      "titel": "Trade-Deadline: Die heißesten Kandidaten",
+      "format": "Slide",
+      "liga": "NBA"
+    },
+    {
+      "anker": "trade_deadline",
+      "tage": -7,
+      "titel": "Trade-Deadline: Welche Teams jetzt handeln müssen",
+      "format": "Analyse",
+      "liga": "NBA"
+    },
+    {
+      "anker": "trade_deadline",
+      "tage": 1,
+      "titel": "Trade-Deadline: Gewinner und Verlierer",
+      "format": "Analyse",
+      "liga": "NBA"
+    },
+    {
+      "anker": "trade_deadline",
+      "tage": 1,
+      "titel": "Alle Trades der Deadline im Überblick",
+      "format": "Slide",
+      "liga": "NBA"
+    },
+    {
+      "anker": "all_star",
+      "tage": -10,
+      "titel": "All-Star-Snubs: Wer zu Unrecht fehlt",
+      "format": "Slide",
+      "liga": "NBA"
+    },
+    {
+      "anker": "all_star",
+      "tage": -3,
+      "titel": "All-Star-Wochenende: Alle Events, Teilnehmer und TV-Zeiten",
+      "format": "SEO",
+      "liga": "NBA"
+    },
+    {
+      "anker": "all_star",
+      "tage": 1,
+      "titel": "All-Star Game: Die Erkenntnisse",
+      "format": "Nachdreh",
+      "liga": "NBA"
+    },
+    {
+      "anker": "bbl_pokal_ff",
+      "tage": -3,
+      "titel": "BBL-Pokal: Wer zeigt das Final Four?",
+      "format": "SEO",
+      "liga": "BBL"
+    },
+    {
+      "anker": "bbl_pokal_ff",
+      "tage": 1,
+      "titel": "Pokal-Final-Four: Die Erkenntnisse",
+      "format": "Nachdreh",
+      "liga": "BBL"
+    },
+    {
+      "anker": "ncaa_turnier",
+      "tage": -2,
+      "titel": "March Madness: Die Deutschen im Turnier",
+      "format": "Story",
+      "liga": "NCAA"
+    },
+    {
+      "anker": "ncaa_turnier",
+      "tage": -1,
+      "titel": "Wer zeigt March Madness live?",
+      "format": "SEO",
+      "liga": "NCAA"
+    },
+    {
+      "anker": "nba_ende",
+      "tage": -7,
+      "titel": "Award-Rennen: Unsere Tipps für MVP, ROY und Co.",
+      "format": "Slide",
+      "liga": "NBA"
+    },
+    {
+      "anker": "play_in",
+      "tage": -1,
+      "titel": "Play-In: Alle Duelle, Zeiten und TV-Übertragung",
+      "format": "SEO",
+      "liga": "NBA"
+    },
+    {
+      "anker": "playoffs",
+      "tage": -1,
+      "titel": "Playoff-Vorschau: Alle Serien der ersten Runde",
+      "format": "Analyse",
+      "liga": "NBA"
+    },
+    {
+      "anker": "playoffs",
+      "tage": -1,
+      "titel": "Wer zeigt die NBA-Playoffs live?",
+      "format": "SEO",
+      "liga": "NBA"
+    },
+    {
+      "anker": "el_ff",
+      "tage": -3,
+      "titel": "EuroLeague Final Four: Die Vorschau",
+      "format": "Analyse",
+      "liga": "EuroLeague"
+    },
+    {
+      "anker": "el_ff",
+      "tage": -2,
+      "titel": "Wer zeigt das EuroLeague Final Four?",
+      "format": "SEO",
+      "liga": "EuroLeague"
+    },
+    {
+      "anker": "finals_ende",
+      "tage": 1,
+      "titel": "Die Saison der Deutschen in der Einzelkritik",
+      "format": "Slide",
+      "liga": "NBA"
+    },
+    {
+      "anker": "draft",
+      "tage": -7,
+      "titel": "Mock Draft: Wo die Deutschen landen könnten",
+      "format": "Slide",
+      "liga": "NBA"
+    },
+    {
+      "anker": "draft",
+      "tage": 1,
+      "titel": "Draft: Gewinner und Verlierer",
+      "format": "Analyse",
+      "liga": "NBA"
+    },
+    {
+      "anker": "free_agency",
+      "tage": -3,
+      "titel": "Free Agency: Die wichtigsten Spieler auf dem Markt",
+      "format": "Slide",
+      "liga": "NBA"
+    },
+    {
+      "anker": "bbl_start",
+      "tage": -10,
+      "titel": "BBL-Vorschau: Alle Klubs im Check",
+      "format": "Slide",
+      "liga": "BBL"
+    },
+    {
+      "anker": "el_start",
+      "tage": -5,
+      "titel": "EuroLeague-Vorschau: Die Favoriten der neuen Saison",
+      "format": "Slide",
+      "liga": "EuroLeague"
+    },
+    {
+      "anker": "dbb_turnier",
+      "tage": -3,
+      "titel": "DBB-Kader: Die Stärken und Fragezeichen",
+      "format": "Analyse",
+      "liga": "Nationalteam"
+    }
   ]
 }

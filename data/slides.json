@@ -1,0 +1,4335 @@
+{
+ "_hinweis": "Bestand für den Ereignis-Reiter. Slides aus den Slidelists NBA/EuroLeague (Loop, Stand 07.12.2026), 'zuletzt' aus der BBW-Schlagzeilen-Schnittstelle, Legenden-Geburtstage aus Wikidata, DBB-Geburtstage aus dem DBB-Kalender. 'metrik' verknüpft eine Bestenliste mit der Meilenstein-Erkennung.",
+ "slides": [
+  {
+   "titel": "Meiste Punkte",
+   "ids": [
+    "1062729"
+   ],
+   "kategorie": "NBA Bestenlisten",
+   "liga": "NBA",
+   "metrik": "pts",
+   "web_titel": "Steph Curry klettert weiter: Die besten Scorer der NBA-Geschichte",
+   "zuletzt": {
+    "datum": "2026-11-26",
+    "headline": "Steph Curry klettert weiter: Die besten Scorer der NBA-Geschichte"
+   }
+  },
+  {
+   "titel": "Meiste Rebounds",
+   "ids": [
+    "1050157"
+   ],
+   "kategorie": "NBA Bestenlisten",
+   "liga": "NBA",
+   "metrik": "reb",
+   "web_titel": "Wilt & Russell in eigenen Sphären: Das sind die besten Rebounder aller Zeiten",
+   "zuletzt": {
+    "datum": "2024-09-14",
+    "headline": "Wilt & Russell in eigenen Sphären: Das sind die besten Rebounder aller Zeiten"
+   }
+  },
+  {
+   "titel": "Meiste Assists",
+   "ids": [
+    "1049521"
+   ],
+   "kategorie": "NBA Bestenlisten",
+   "liga": "NBA",
+   "metrik": "ast",
+   "web_titel": "James Harden knackt die 9.000er-Marke: Die besten Assistgeber der NBA-Geschichte",
+   "zuletzt": {
+    "datum": "2026-12-04",
+    "headline": "James Harden knackt die 9.000er-Marke: Die besten Assistgeber der NBA-Geschichte"
+   }
+  },
+  {
+   "titel": "Meiste Steals",
+   "ids": [
+    "1072693"
+   ],
+   "kategorie": "NBA Bestenlisten",
+   "liga": "NBA",
+   "metrik": "stl",
+   "web_titel": "Klare Sache an der Spitze: Die Spieler mit den meisten Steals aller Zeiten",
+   "zuletzt": {
+    "datum": "2025-10-27",
+    "headline": "Klare Sache an der Spitze: Die Spieler mit den meisten Steals aller Zeiten"
+   }
+  },
+  {
+   "titel": "Meiste Blocks",
+   "ids": [
+    "1065232"
+   ],
+   "kategorie": "NBA Bestenlisten",
+   "liga": "NBA",
+   "metrik": "blk",
+   "web_titel": "Türsteher der Liga: Die 25 besten Shotblocker aller Zeiten in der NBA",
+   "zuletzt": {
+    "datum": "2025-10-29",
+    "headline": "Türsteher der Liga: Die 25 besten Shotblocker aller Zeiten in der NBA"
+   }
+  },
+  {
+   "titel": "Meiste Spiele",
+   "ids": [
+    "1077709"
+   ],
+   "kategorie": "NBA Bestenlisten",
+   "liga": "NBA",
+   "metrik": "gp",
+   "web_titel": "Noch ein Rekord für LeBron: Die Dauerbrenner der NBA-Historie",
+   "zuletzt": {
+    "datum": "2026-03-20",
+    "headline": "Noch ein Rekord für LeBron: Die Dauerbrenner der NBA-Historie"
+   }
+  },
+  {
+   "titel": "Meiste Dreier",
+   "ids": [
+    "1046285"
+   ],
+   "kategorie": "NBA Bestenlisten",
+   "liga": "NBA",
+   "metrik": "3pm",
+   "web_titel": "Klay Thompson überholt Ray Allen: Die besten Dreierschützen aller Zeiten",
+   "zuletzt": {
+    "datum": "2026-12-04",
+    "headline": "Klay Thompson überholt Ray Allen: Die besten Dreierschützen aller Zeiten"
+   }
+  },
+  {
+   "titel": "Meiste FGs",
+   "ids": [
+    "1198940"
+   ],
+   "kategorie": "NBA Bestenlisten",
+   "liga": "NBA",
+   "metrik": "fgm",
+   "web_titel": "LeBron knackt nächsten Kareem-Rekord: Die meisten Field Goals der NBA-Geschichte",
+   "zuletzt": {
+    "datum": "2026-03-06",
+    "headline": "LeBron knackt nächsten Kareem-Rekord: Die meisten Field Goals der NBA-Geschichte"
+   }
+  },
+  {
+   "titel": "Meiste Triple-Doubles",
+   "ids": [
+    "1073974"
+   ],
+   "kategorie": "NBA Bestenlisten",
+   "liga": "NBA",
+   "metrik": "tripdbl",
+   "web_titel": "Wie lange hält Westbrooks Rekord? Nikola Jokic knackt Triple-Double-Meilenstein",
+   "zuletzt": {
+    "datum": "2026-10-29",
+    "headline": "Wie lange hält Westbrooks Rekord? Nikola Jokic knackt Triple-Double-Meilenstein"
+   }
+  },
+  {
+   "titel": "Meiste Minuten in der NBA",
+   "ids": [
+    "1077479"
+   ],
+   "kategorie": "NBA Bestenlisten",
+   "liga": "NBA",
+   "metrik": "min",
+   "web_titel": "Mehr als 60.000 Spielminuten: LeBron knackt nächste Rekordmarke",
+   "zuletzt": {
+    "datum": "2026-01-29",
+    "headline": "Mehr als 60.000 Spielminuten: LeBron knackt nächste Rekordmarke"
+   }
+  },
+  {
+   "titel": "Meiste Punkte pro Spiel",
+   "ids": [
+    "1097211"
+   ],
+   "kategorie": "NBA Bestenlisten",
+   "liga": "NBA",
+   "web_titel": "Doncic in Top 3: Meiste Punkte pro Spiel in der NBA-Geschichte",
+   "zuletzt": {
+    "datum": "2026-03-27",
+    "headline": "Doncic in Top 3: Meiste Punkte pro Spiel in der NBA-Geschichte"
+   }
+  },
+  {
+   "titel": "Meiste Rebounds pro Spiel",
+   "ids": [],
+   "kategorie": "NBA Bestenlisten",
+   "liga": "NBA"
+  },
+  {
+   "titel": "Meiste Assists pro Spiel",
+   "ids": [],
+   "kategorie": "NBA Bestenlisten",
+   "liga": "NBA"
+  },
+  {
+   "titel": "Meiste Steals pro Spiel",
+   "ids": [],
+   "kategorie": "NBA Bestenlisten",
+   "liga": "NBA"
+  },
+  {
+   "titel": "Meiste Blocks pro Spiel",
+   "ids": [
+    "1161329"
+   ],
+   "kategorie": "NBA Bestenlisten",
+   "liga": "NBA",
+   "web_titel": "Wemby auf Rekord-Kurs: Die meisten geblockten Würfe pro Spiel",
+   "zuletzt": {
+    "datum": "2026-05-28",
+    "headline": "Wemby auf Rekord-Kurs: Die meisten geblockten Würfe pro Spiel"
+   }
+  },
+  {
+   "titel": "Meiste Siege als Trainer",
+   "ids": [
+    "1070104"
+   ],
+   "kategorie": "NBA Bestenlisten",
+   "liga": "NBA",
+   "hinweis": "Slide zeigt nur aktive Trainer",
+   "web_titel": "Malone knackt Rekord: Die aktiven Trainer mit den meisten Siegen",
+   "zuletzt": {
+    "datum": "2024-11-24",
+    "headline": "Malone knackt Rekord: Die aktiven Trainer mit den meisten Siegen"
+   }
+  },
+  {
+   "titel": "Teams mit den meisten Titeln",
+   "ids": [
+    "1071781"
+   ],
+   "kategorie": "NBA Bestenlisten",
+   "liga": "NBA",
+   "web_titel": "Ein neuer (alter) Spitzenreiter: Die Franchises mit den meisten NBA-Titeln",
+   "zuletzt": {
+    "datum": "2024-12-01",
+    "headline": "Ein neuer (alter) Spitzenreiter: Die Franchises mit den meisten NBA-Titeln"
+   }
+  },
+  {
+   "titel": "Älteste Spieler der Geschichte",
+   "ids": [
+    "1075596"
+   ],
+   "kategorie": "NBA Bestenlisten",
+   "liga": "NBA",
+   "web_titel": "LeBron James kratzt an der Top 10: Die ältesten Spieler der NBA-Geschichte",
+   "zuletzt": {
+    "datum": "2025-12-30",
+    "headline": "LeBron James kratzt an der Top 10: Die ältesten Spieler der NBA-Geschichte"
+   }
+  },
+  {
+   "titel": "Big Men mit den meisten Dreiern",
+   "ids": [
+    "1076079"
+   ],
+   "kategorie": "NBA Bestenlisten",
+   "liga": "NBA",
+   "web_titel": "Von Nowitzki inspiriert: Die Big Men mit den meisten Dreiern in der NBA",
+   "zuletzt": {
+    "datum": "2024-12-17",
+    "headline": "Von Nowitzki inspiriert: Die Big Men mit den meisten Dreiern in der NBA"
+   }
+  },
+  {
+   "titel": "Big Men mit den meisten Assists",
+   "ids": [
+    "1115996"
+   ],
+   "kategorie": "NBA Bestenlisten",
+   "liga": "NBA",
+   "web_titel": "Jokic in eigener Liga: Die besten Passgeber unter Centern der NBA-Geschichte",
+   "zuletzt": {
+    "datum": "2025-05-03",
+    "headline": "Jokic in eigener Liga: Die besten Passgeber unter Centern der NBA-Geschichte"
+   }
+  },
+  {
+   "titel": "Beste internationale Scorer",
+   "ids": [
+    "1119453"
+   ],
+   "kategorie": "NBA Bestenlisten",
+   "liga": "NBA",
+   "web_titel": "NBA: Jokic auf dem Vormarsch: Die besten internationalen Scorer der Geschichte",
+   "zuletzt": {
+    "datum": "2025-05-17",
+    "headline": "NBA: Jokic auf dem Vormarsch: Die besten internationalen Scorer der Geschichte"
+   }
+  },
+  {
+   "titel": "Beste europäische Scorer",
+   "ids": [
+    "1148995"
+   ],
+   "kategorie": "NBA Bestenlisten",
+   "liga": "NBA",
+   "web_titel": "Nowitzki: Die besten Scorer Europas - Nowitzki",
+   "zuletzt": {
+    "datum": "2026-09-15",
+    "headline": "Nowitzki: Die besten Scorer Europas - Nowitzki"
+   }
+  },
+  {
+   "titel": "Meiste Punkte (RS+Playoffs)",
+   "ids": [],
+   "kategorie": "NBA Bestenlisten",
+   "liga": "NBA",
+   "hinweis": "1077709 ist 'Meiste Spiele' – eine Slide für Punkte inkl. Playoffs gibt es nicht"
+  },
+  {
+   "titel": "Beste Dreierquote Karriere",
+   "ids": [
+    "1098806"
+   ],
+   "kategorie": "NBA Bestenlisten",
+   "liga": "NBA",
+   "web_titel": "Vier Aktive besser als Curry: Die treffsichersten Dreierschützen aller Zeiten",
+   "zuletzt": {
+    "datum": "2026-09-12",
+    "headline": "Vier Aktive besser als Curry: Die treffsichersten Dreierschützen aller Zeiten"
+   }
+  },
+  {
+   "titel": "Deutsche All-Time Scoring List",
+   "ids": [
+    "1207395"
+   ],
+   "kategorie": "NBA Bestenlisten",
+   "liga": "NBA",
+   "metrik": "pts_de",
+   "web_titel": "Hinter Dirk klafft die Lücke: Die besten Deutschen Scorer der NBA-Geschichte",
+   "zuletzt": {
+    "datum": "2026-04-04",
+    "headline": "Hinter Dirk klafft die Lücke: Die besten Deutschen Scorer der NBA-Geschichte"
+   }
+  },
+  {
+   "titel": "Meiste Punkte als Bankspieler",
+   "ids": [
+    "1202960"
+   ],
+   "kategorie": "NBA Bestenlisten",
+   "liga": "NBA",
+   "hinweis": "Slide: in einem Spiel",
+   "web_titel": "Mehr als nur Ergänzung: Meiste Punkte als Bankspieler in einem NBA-Spiel",
+   "zuletzt": {
+    "datum": "2026-03-20",
+    "headline": "Mehr als nur Ergänzung: Meiste Punkte als Bankspieler in einem NBA-Spiel"
+   }
+  },
+  {
+   "titel": "Längste Serie 20 Punkte",
+   "ids": [
+    "1200323"
+   ],
+   "kategorie": "NBA Bestenlisten",
+   "liga": "NBA",
+   "web_titel": "NBA-Rekordserie für Shai Gilgeous-Alexander endet: Die meisten 20-Punkte-Spiele in Serie",
+   "zuletzt": {
+    "datum": "2026-10-23",
+    "headline": "NBA-Rekordserie für Shai Gilgeous-Alexander endet: Die meisten 20-Punkte-Spiele in Serie"
+   }
+  },
+  {
+   "titel": "Beste Dreierquote in einer Saison",
+   "ids": [
+    "1200561"
+   ],
+   "kategorie": "NBA Bestenlisten",
+   "liga": "NBA",
+   "web_titel": "Kennard aktuell in den Top 10: Die besten Dreiersaisons der NBA-Geschichte",
+   "zuletzt": {
+    "datum": "2026-03-12",
+    "headline": "Kennard aktuell in den Top 10: Die besten Dreiersaisons der NBA-Geschichte"
+   }
+  },
+  {
+   "titel": "Meiste Sperren/Ejections/Platzverweise",
+   "ids": [
+    "1268078"
+   ],
+   "kategorie": "NBA Bestenlisten",
+   "liga": "NBA",
+   "web_titel": "Basketball - Draymond Green auf dem Weg an die Spitze: Die meisten Platzverweise der NBA-Geschichte",
+   "zuletzt": {
+    "datum": "2026-11-03",
+    "headline": "Basketball - Draymond Green auf dem Weg an die Spitze: Die meisten Platzverweise der NBA-Geschichte"
+   }
+  },
+  {
+   "titel": "Meiste Punkte in einem Spiel",
+   "ids": [
+    "1068894"
+   ],
+   "kategorie": "NBA Spielrekorde",
+   "liga": "NBA",
+   "web_titel": "Ein Rekord für die Ewigkeit? Die meisten Punkte in einem NBA-Spiel",
+   "zuletzt": {
+    "datum": "2026-03-11",
+    "headline": "Ein Rekord für die Ewigkeit? Die meisten Punkte in einem NBA-Spiel"
+   }
+  },
+  {
+   "titel": "Meiste Rebounds in einem Spiel",
+   "ids": [],
+   "kategorie": "NBA Spielrekorde",
+   "liga": "NBA"
+  },
+  {
+   "titel": "Meiste Assists in einem Spiel (seit 2000)",
+   "ids": [
+    "1058733"
+   ],
+   "kategorie": "NBA Spielrekorde",
+   "liga": "NBA",
+   "hinweis": "vorher 1057096 (= Meiste Dreier in einem Spiel)",
+   "web_titel": "Der ewige Rekord in weiter Ferne: Die meisten Assists in einem Spiel seit 2000",
+   "zuletzt": {
+    "datum": "2024-10-12",
+    "headline": "Der ewige Rekord in weiter Ferne: Die meisten Assists in einem Spiel seit 2000"
+   }
+  },
+  {
+   "titel": "Meiste Blocks in einem Spiel",
+   "ids": [
+    "1198824"
+   ],
+   "kategorie": "NBA Spielrekorde",
+   "liga": "NBA",
+   "web_titel": "Nur einer übertrifft Shaq: Die meisten Blocks in einem Spiel",
+   "zuletzt": {
+    "datum": "2026-03-05",
+    "headline": "Nur einer übertrifft Shaq: Die meisten Blocks in einem Spiel"
+   }
+  },
+  {
+   "titel": "Meiste Steals in einem Spiel",
+   "ids": [],
+   "kategorie": "NBA Spielrekorde",
+   "liga": "NBA"
+  },
+  {
+   "titel": "Meiste Dreier in einem Spiel",
+   "ids": [
+    "1057096"
+   ],
+   "kategorie": "NBA Spielrekorde",
+   "liga": "NBA",
+   "web_titel": "Gordon-Spektakel reicht nicht: Die meisten verwandelten Dreier in einem Spiel",
+   "zuletzt": {
+    "datum": "2025-10-24",
+    "headline": "Gordon-Spektakel reicht nicht: Die meisten verwandelten Dreier in einem Spiel"
+   }
+  },
+  {
+   "titel": "Meiste Punkte in einer Halbzeit",
+   "ids": [
+    "1063369"
+   ],
+   "kategorie": "NBA Spielrekorde",
+   "liga": "NBA",
+   "web_titel": "NBA: Banchero mit Rekord: Die meisten Punkte in einer Halbzeit - Top 10 der NBA-Geschichte",
+   "zuletzt": {
+    "datum": "2024-10-31",
+    "headline": "NBA: Banchero mit Rekord: Die meisten Punkte in einer Halbzeit - Top 10 der NBA-Geschichte"
+   }
+  },
+  {
+   "titel": "Meiste Punkte in einem Viertel",
+   "ids": [
+    "1085381"
+   ],
+   "kategorie": "NBA Spielrekorde",
+   "liga": "NBA",
+   "web_titel": "Wagner noch weit weg, Nowitzki mit dabei: Die besten Scorer in einem Viertel",
+   "zuletzt": {
+    "datum": "2025-01-26",
+    "headline": "Wagner noch weit weg, Nowitzki mit dabei: Die besten Scorer in einem Viertel"
+   }
+  },
+  {
+   "titel": "Mythos Quadruple-Double",
+   "ids": [
+    "1108367"
+   ],
+   "kategorie": "NBA Spielrekorde",
+   "liga": "NBA",
+   "web_titel": "Mythos Quadruple-Double: Alle Spieler, denen es gelang - und fast gelang",
+   "zuletzt": {
+    "datum": "2026-08-08",
+    "headline": "Mythos Quadruple-Double: Alle Spieler, denen es gelang - und fast gelang"
+   }
+  },
+  {
+   "titel": "Meiste Punkte in einem Spiel als Rookie",
+   "ids": [
+    "1207732"
+   ],
+   "kategorie": "NBA Spielrekorde",
+   "liga": "NBA",
+   "web_titel": "Flagg mischt mit: Die besten Rookie-Scoring-Games der NBA-Geschichte",
+   "zuletzt": {
+    "datum": "2026-04-05",
+    "headline": "Flagg mischt mit: Die besten Rookie-Scoring-Games der NBA-Geschichte"
+   }
+  },
+  {
+   "titel": "Meiste Punkte in einem Spiel",
+   "ids": [
+    "1168404"
+   ],
+   "kategorie": "NBA Franchise-Rekorde",
+   "liga": "NBA",
+   "web_titel": "Bam Adebayo streicht LeBron aus den Geschichtsbüchern: Die meisten Punkte in einem Spiel aller Teams",
+   "zuletzt": {
+    "datum": "2026-03-14",
+    "headline": "Bam Adebayo streicht LeBron aus den Geschichtsbüchern: Die meisten Punkte in einem Spiel aller Teams"
+   }
+  },
+  {
+   "titel": "Meiste Punkte aller 30 Teams",
+   "ids": [
+    "1170662"
+   ],
+   "kategorie": "NBA Franchise-Rekorde",
+   "liga": "NBA",
+   "zuletzt": {
+    "datum": "2026-07-24",
+    "headline": "Franchise-Legenden: Die besten Scorer aller 30 NBA-Teams"
+   },
+   "web_titel": "Franchise-Legenden: Die besten Scorer aller 30 NBA-Teams",
+   "hinweis": "Ältere Version: 1089714 (Feb. 2025)"
+  },
+  {
+   "titel": "Meiste Assists in einem Spiel",
+   "ids": [
+    "1071295"
+   ],
+   "kategorie": "NBA Franchise-Rekorde",
+   "liga": "NBA",
+   "web_titel": "Assists in einem Spiel: Die Franchise-Rekorde der NBA",
+   "zuletzt": {
+    "datum": "2024-11-28",
+    "headline": "Assists in einem Spiel: Die Franchise-Rekorde der NBA"
+   }
+  },
+  {
+   "titel": "Meiste Assists aller 30 Teams",
+   "ids": [
+    "1139453"
+   ],
+   "kategorie": "NBA Franchise-Rekorde",
+   "liga": "NBA",
+   "web_titel": "CP3 gleich doppelt vertreten: Die Assist-Leader der NBA-Franchises",
+   "zuletzt": {
+    "datum": "2025-12-03",
+    "headline": "CP3 gleich doppelt vertreten: Die Assist-Leader der NBA-Franchises"
+   }
+  },
+  {
+   "titel": "Meiste Punkte in einem Playoff-Spiel",
+   "ids": [
+    "1211801"
+   ],
+   "kategorie": "NBA Playoff-Rekorde",
+   "liga": "NBA",
+   "web_titel": "Jordans Rekord jährt sich: Die meisten Punkte in einem NBA-Playoff-Spiel",
+   "zuletzt": {
+    "datum": "2026-04-21",
+    "headline": "Jordans Rekord jährt sich: Die meisten Punkte in einem NBA-Playoff-Spiel"
+   }
+  },
+  {
+   "titel": "Meiste Punkte in den Playoffs",
+   "ids": [
+    "1220565"
+   ],
+   "kategorie": "NBA Playoff-Rekorde",
+   "liga": "NBA",
+   "web_titel": "Ein LeBron-Rekord für die Ewigkeit? Die besten Playoff-Scorer der NBA-Historie",
+   "zuletzt": {
+    "datum": "2026-05-18",
+    "headline": "Ein LeBron-Rekord für die Ewigkeit? Die besten Playoff-Scorer der NBA-Historie"
+   }
+  },
+  {
+   "titel": "Franchise-Leader Punkte alle 30 Teams",
+   "ids": [
+    "1117174"
+   ],
+   "kategorie": "NBA Playoff-Rekorde",
+   "liga": "NBA",
+   "hinweis": "Slide: Playoff-Punkte je Franchise",
+   "web_titel": "NBA: Die Rekordhalter aller 30 Teams für die meisten Punkte in den Playoffs",
+   "zuletzt": {
+    "datum": "2026-05-16",
+    "headline": "NBA: Die Rekordhalter aller 30 Teams für die meisten Punkte in den Playoffs"
+   }
+  },
+  {
+   "titel": "Meiste Assists in einem Playoff-Spiel",
+   "ids": [],
+   "kategorie": "NBA Playoff-Rekorde",
+   "liga": "NBA"
+  },
+  {
+   "titel": "Meiste Assists in den Playoffs",
+   "ids": [
+    "1211673"
+   ],
+   "kategorie": "NBA Playoff-Rekorde",
+   "liga": "NBA",
+   "web_titel": "Nur noch einer vor LeBron James: Die besten Passgeber der Playoff-Geschichte, NBA",
+   "zuletzt": {
+    "datum": "2026-04-21",
+    "headline": "Nur noch einer vor LeBron James: Die besten Passgeber der Playoff-Geschichte, NBA"
+   }
+  },
+  {
+   "titel": "Meiste Rebounds in den Playoffs",
+   "ids": [],
+   "kategorie": "NBA Playoff-Rekorde",
+   "liga": "NBA"
+  },
+  {
+   "titel": "Meiste Blocks in den Playoffs",
+   "ids": [
+    "1214761"
+   ],
+   "kategorie": "NBA Playoff-Rekorde",
+   "liga": "NBA",
+   "zuletzt": {
+    "datum": "2026-04-30",
+    "headline": "NBA: Wemby bald schon in den Top 10? Die meisten Blocks in den Playoffs"
+   },
+   "web_titel": "NBA: Wemby bald schon in den Top 10? Die meisten Blocks in den Playoffs",
+   "hinweis": null
+  },
+  {
+   "titel": "Meiste Blocks in einem Playoff-Spiel",
+   "ids": [
+    "1216437"
+   ],
+   "kategorie": "NBA Playoff-Rekorde",
+   "liga": "NBA",
+   "web_titel": "Wembanyama bricht Rekord: Meiste Blocks in einem NBA-Playoff-Spiel",
+   "zuletzt": {
+    "datum": "2026-05-05",
+    "headline": "Wembanyama bricht Rekord: Meiste Blocks in einem NBA-Playoff-Spiel"
+   }
+  },
+  {
+   "titel": "Meiste Steals in den Playoffs",
+   "ids": [],
+   "kategorie": "NBA Playoff-Rekorde",
+   "liga": "NBA"
+  },
+  {
+   "titel": "Meiste Dreier in den Playoffs",
+   "ids": [
+    "1212395"
+   ],
+   "kategorie": "NBA Playoff-Rekorde",
+   "liga": "NBA",
+   "web_titel": "Tatum schon Top 10, LeBron nicht spitze: Die besten Dreierschützen der NBA-Playoffs-Geschichte",
+   "zuletzt": {
+    "datum": "2026-04-22",
+    "headline": "Tatum schon Top 10, LeBron nicht spitze: Die besten Dreierschützen der NBA-Playoffs-Geschichte"
+   }
+  },
+  {
+   "titel": "Meiste Dreier in einem Playoff-Spiel",
+   "ids": [
+    "1116511"
+   ],
+   "kategorie": "NBA Playoff-Rekorde",
+   "liga": "NBA",
+   "web_titel": "Hield neu dabei: Die meisten Dreier in einem Playoff-Spiel",
+   "zuletzt": {
+    "datum": "2025-05-05",
+    "headline": "Hield neu dabei: Die meisten Dreier in einem Playoff-Spiel"
+   }
+  },
+  {
+   "titel": "Meiste Spiele in den Playoffs",
+   "ids": [
+    "1120444"
+   ],
+   "kategorie": "NBA Playoff-Rekorde",
+   "liga": "NBA",
+   "web_titel": "LeBron enteilt, Harden rückt vor: Die Dauerbrenner der Playoffs",
+   "zuletzt": {
+    "datum": "2026-05-27",
+    "headline": "LeBron enteilt, Harden rückt vor: Die Dauerbrenner der Playoffs"
+   }
+  },
+  {
+   "titel": "Meiste gewonnene Spiele (Spieler)",
+   "ids": [
+    "1114213"
+   ],
+   "kategorie": "NBA Playoff-Rekorde",
+   "liga": "NBA",
+   "hinweis": "Slide: meiste gewonnene Playoff-Serien",
+   "web_titel": "Der Playoff-GOAT? Diese Spieler gewannen die meisten Postseason-Serien der Geschichte",
+   "zuletzt": {
+    "datum": "2025-04-26",
+    "headline": "Der Playoff-GOAT? Diese Spieler gewannen die meisten Postseason-Serien der Geschichte"
+   }
+  },
+  {
+   "titel": "Meiste Spiele ohne Playoff-Teilnahme",
+   "ids": [
+    "1137891",
+    "1210004"
+   ],
+   "kategorie": "NBA Playoff-Rekorde",
+   "liga": "NBA",
+   "hinweis": "1137891 = aktive Spieler, 1210004 = alle",
+   "web_titel": "Legenden der regulären Saison: Die Dauerbrenner ohne Playoff-Einsatz",
+   "zuletzt": {
+    "datum": "2026-04-14",
+    "headline": "Legenden der regulären Saison: Die Dauerbrenner ohne Playoff-Einsatz"
+   }
+  },
+  {
+   "titel": "Schlechteste Freiwurfquote Playoffs",
+   "ids": [
+    "1118738"
+   ],
+   "kategorie": "NBA Playoff-Rekorde",
+   "liga": "NBA",
+   "web_titel": "NBA: Die Angst vor dem Versagen: Die schlechtesten Freiwerfer der Playoff-Historie",
+   "zuletzt": {
+    "datum": "2025-05-14",
+    "headline": "NBA: Die Angst vor dem Versagen: Die schlechtesten Freiwerfer der Playoff-Historie"
+   }
+  },
+  {
+   "titel": "Meiste Punkte in Playoff-Debüt",
+   "ids": [
+    "1211930"
+   ],
+   "kategorie": "NBA Playoff-Rekorde",
+   "liga": "NBA",
+   "web_titel": "Wembanyama auf Doncics Spuren: Die meisten Punkte im Playoff-Debüt",
+   "zuletzt": {
+    "datum": "2026-04-20",
+    "headline": "Wembanyama auf Doncics Spuren: Die meisten Punkte im Playoff-Debüt"
+   }
+  },
+  {
+   "titel": "Legendäre 3-1-Comebacks",
+   "ids": [
+    "1115298"
+   ],
+   "kategorie": "NBA Playoffs",
+   "liga": "NBA",
+   "web_titel": "NBA Playoffs - Alle 1-3-Comebacks der Geschichte: Pistons stürzen Orlando",
+   "zuletzt": {
+    "datum": "2026-05-04",
+    "headline": "NBA Playoffs - Alle 1-3-Comebacks der Geschichte: Pistons stürzen Orlando"
+   }
+  },
+  {
+   "titel": "Comebacks nach 2-3",
+   "ids": [
+    "1126224"
+   ],
+   "kategorie": "NBA Playoffs",
+   "liga": "NBA",
+   "web_titel": "NBA: Nur einmal gelang es in den Finals: Diese Team drehten einen 2-3-Rückstand",
+   "zuletzt": {
+    "datum": "2025-06-17",
+    "headline": "NBA: Nur einmal gelang es in den Finals: Diese Team drehten einen 2-3-Rückstand"
+   }
+  },
+  {
+   "titel": "Meiste 30-Punkte-Spiele",
+   "ids": [
+    "1114812"
+   ],
+   "kategorie": "NBA Playoffs",
+   "liga": "NBA",
+   "web_titel": "NBA: Von Kobe bis LeBron: Die Spieler mit den meisten 30-Punkte-Spielen in den Playoffs",
+   "zuletzt": {
+    "datum": "2025-04-29",
+    "headline": "NBA: Von Kobe bis LeBron: Die Spieler mit den meisten 30-Punkte-Spielen in den Playoffs"
+   }
+  },
+  {
+   "titel": "Meiste Game 7s",
+   "ids": [
+    "1126841"
+   ],
+   "kategorie": "NBA Playoffs",
+   "liga": "NBA",
+   "web_titel": "Celtics-Dominanz, LeBron weit hinten: Die Spieler mit den meisten Game 7s",
+   "zuletzt": {
+    "datum": "2025-06-20",
+    "headline": "Celtics-Dominanz, LeBron weit hinten: Die Spieler mit den meisten Game 7s"
+   }
+  },
+  {
+   "titel": "Niedrigste Seeds in den Conference Finals",
+   "ids": [
+    "1120431"
+   ],
+   "kategorie": "NBA Playoffs",
+   "liga": "NBA",
+   "web_titel": "\"Das Herz eines Champions\": Die niedrigsten Seeds in den Conference Finals",
+   "zuletzt": {
+    "datum": "2025-05-20",
+    "headline": "\"Das Herz eines Champions\": Die niedrigsten Seeds in den Conference Finals"
+   }
+  },
+  {
+   "titel": "Letzte Game 7s in den NBA Finals",
+   "ids": [
+    "1127021"
+   ],
+   "kategorie": "NBA Finals",
+   "liga": "NBA",
+   "web_titel": "Als Legenden geschaffen wurden: Die letzten Game 7s in den NBA Finals",
+   "zuletzt": {
+    "datum": "2025-06-22",
+    "headline": "Als Legenden geschaffen wurden: Die letzten Game 7s in den NBA Finals"
+   }
+  },
+  {
+   "titel": "Beste Finals-Performances der vergangenen Jahre",
+   "ids": [
+    "1125549"
+   ],
+   "kategorie": "NBA Finals",
+   "liga": "NBA",
+   "web_titel": "NBA Playoffs: LeBron gleich dreimal: Die besten NBA-Finals-Performances der letzten 10 Jahre",
+   "zuletzt": {
+    "datum": "2025-06-16",
+    "headline": "NBA Playoffs: LeBron gleich dreimal: Die besten NBA-Finals-Performances der letzten 10 Jahre"
+   }
+  },
+  {
+   "titel": "Alle Finals-MVPs seit 2010",
+   "ids": [
+    "1126711"
+   ],
+   "kategorie": "NBA Finals",
+   "liga": "NBA",
+   "web_titel": "SGA in illustrem Kreis: Alle Finals-MVP-Gewinner seit 2010",
+   "zuletzt": {
+    "datum": "2025-06-23",
+    "headline": "SGA in illustrem Kreis: Alle Finals-MVP-Gewinner seit 2010"
+   }
+  },
+  {
+   "titel": "Alle NBA-Champions seit 2010",
+   "ids": [],
+   "kategorie": "NBA Finals",
+   "liga": "NBA",
+   "hinweis": "Nur teilweise: 1126670 'Sechs Jahre, sechs Sieger' (Meister vor OKC 2025); Finals-MVPs 1126711; Meister seit 1947 als Artikel 1227649"
+  },
+  {
+   "titel": "Meiste Punkte in den NBA Finals",
+   "ids": [
+    "1124382"
+   ],
+   "kategorie": "NBA Finals",
+   "liga": "NBA",
+   "web_titel": "LeBron jagt die Spitze: Die NBA-Spieler mit den meisten Finals-Punkten",
+   "zuletzt": {
+    "datum": "2025-06-09",
+    "headline": "LeBron jagt die Spitze: Die NBA-Spieler mit den meisten Finals-Punkten"
+   }
+  },
+  {
+   "titel": "Magische Finals-Runs",
+   "ids": [
+    "1124996"
+   ],
+   "kategorie": "NBA Finals",
+   "liga": "NBA",
+   "web_titel": "NBA: Nowitzkis Lauf nicht auf Platz 1: Die 10 besten Playoff-Runs",
+   "zuletzt": {
+    "datum": "2026-05-09",
+    "headline": "NBA: Nowitzkis Lauf nicht auf Platz 1: Die 10 besten Playoff-Runs"
+   }
+  },
+  {
+   "titel": "Teams mit den meisten Finals-Teilnahmen",
+   "ids": [
+    "1124000"
+   ],
+   "kategorie": "NBA Finals",
+   "liga": "NBA",
+   "web_titel": "Thunder erobern die Top 10: Die Franchises mit den meisten Finals-Teilnahmen",
+   "zuletzt": {
+    "datum": "2025-06-05",
+    "headline": "Thunder erobern die Top 10: Die Franchises mit den meisten Finals-Teilnahmen"
+   }
+  },
+  {
+   "titel": "Schlechteste Saisons nach Finals-Teilnahme",
+   "ids": [
+    "1182043"
+   ],
+   "kategorie": "NBA Finals",
+   "liga": "NBA",
+   "web_titel": "Pacers Letzter im Osten: Die härtesten Abstürze nach den NBA Finals",
+   "zuletzt": {
+    "datum": "2026-01-10",
+    "headline": "Pacers Letzter im Osten: Die härtesten Abstürze nach den NBA Finals"
+   }
+  },
+  {
+   "titel": "Größte Spieler",
+   "ids": [
+    "1156666"
+   ],
+   "kategorie": "NBA Weitere Listen",
+   "liga": "NBA",
+   "web_titel": "Wemby hat noch nicht genug: Die größten Spieler der neuen Saison",
+   "zuletzt": {
+    "datum": "2025-10-20",
+    "headline": "Wemby hat noch nicht genug: Die größten Spieler der neuen Saison"
+   }
+  },
+  {
+   "titel": "Kleinste Spieler",
+   "ids": [
+    "1156762"
+   ],
+   "kategorie": "NBA Weitere Listen",
+   "liga": "NBA",
+   "web_titel": "NBA 2025/26 - Die kleinsten Spieler der neuen NBA-Saison",
+   "zuletzt": {
+    "datum": "2025-11-01",
+    "headline": "NBA 2025/26 - Die kleinsten Spieler der neuen NBA-Saison"
+   }
+  },
+  {
+   "titel": "Schwerste Spieler",
+   "ids": [
+    "1155007"
+   ],
+   "kategorie": "NBA Weitere Listen",
+   "liga": "NBA",
+   "web_titel": "Drei vor Zion: Die schwersten Spieler  für 2026/27",
+   "zuletzt": {
+    "datum": "2026-09-30",
+    "headline": "Drei vor Zion: Die schwersten Spieler  für 2026/27"
+   }
+  },
+  {
+   "titel": "Älteste aktive Spieler",
+   "ids": [
+    "1054322"
+   ],
+   "kategorie": "NBA Weitere Listen",
+   "liga": "NBA",
+   "web_titel": "LeBron stellt neue Maßstäbe auf: Die ältesten Spieler der neuen NBA-Saison",
+   "zuletzt": {
+    "datum": "2025-10-08",
+    "headline": "LeBron stellt neue Maßstäbe auf: Die ältesten Spieler der neuen NBA-Saison"
+   }
+  },
+  {
+   "titel": "Jüngste Spieler aller Zeiten",
+   "ids": [
+    "1085178"
+   ],
+   "kategorie": "NBA Weitere Listen",
+   "liga": "NBA",
+   "web_titel": "T-Mac und sogar Flagg: Die jüngsten NBA-Debütanten aller Zeiten",
+   "zuletzt": {
+    "datum": "2026-05-24",
+    "headline": "T-Mac und sogar Flagg: Die jüngsten NBA-Debütanten aller Zeiten"
+   }
+  },
+  {
+   "titel": "Dienstälteste Spieler",
+   "ids": [
+    "1124445"
+   ],
+   "kategorie": "NBA Weitere Listen",
+   "liga": "NBA",
+   "web_titel": "Treue Seelen: Die dienstältesten Spieler der NBA",
+   "zuletzt": {
+    "datum": "2025-02-17",
+    "headline": "Treue Seelen: Die dienstältesten Spieler der NBA"
+   }
+  },
+  {
+   "titel": "Teuerste Kader der Saison",
+   "ids": [
+    "1155446"
+   ],
+   "kategorie": "NBA Weitere Listen",
+   "liga": "NBA",
+   "web_titel": "Wer zahlt am meisten? Die 15 teuersten Kader 2025/26",
+   "zuletzt": {
+    "datum": "2025-10-17",
+    "headline": "Wer zahlt am meisten? Die 15 teuersten Kader 2025/26"
+   }
+  },
+  {
+   "titel": "Dead Cap",
+   "ids": [
+    "1158022"
+   ],
+   "kategorie": "NBA Weitere Listen",
+   "liga": "NBA",
+   "web_titel": "Diese Spieler werden noch von ihren alten Teams bezahlt",
+   "zuletzt": {
+    "datum": "2025-10-23",
+    "headline": "Diese Spieler werden noch von ihren alten Teams bezahlt"
+   }
+  },
+  {
+   "titel": "Beste Scorer, niemals All-Star",
+   "ids": [
+    "1063662"
+   ],
+   "kategorie": "NBA Weitere Listen",
+   "liga": "NBA",
+   "web_titel": "Beste NBA-Scorer, die nie All-Stars waren mit Ex-Nowitzki-Co-Stars",
+   "zuletzt": {
+    "datum": "2024-10-30",
+    "headline": "Beste NBA-Scorer, die nie All-Stars waren mit Ex-Nowitzki-Co-Stars"
+   }
+  },
+  {
+   "titel": "Beste Spieler ohne Titel",
+   "ids": [
+    "1193356"
+   ],
+   "kategorie": "NBA Weitere Listen",
+   "liga": "NBA",
+   "web_titel": "Chris Paul zwischen vielen Legenden: Die besten NBA-Spieler ohne Ring",
+   "zuletzt": {
+    "datum": "2026-02-15",
+    "headline": "Chris Paul zwischen vielen Legenden: Die besten NBA-Spieler ohne Ring"
+   }
+  },
+  {
+   "titel": "Legendäre Duos",
+   "ids": [
+    "1136739"
+   ],
+   "kategorie": "NBA Weitere Listen",
+   "liga": "NBA",
+   "web_titel": "NBA: Legendäre Duos: Die 15 besten One-Two-Punches der Geschichte",
+   "zuletzt": {
+    "datum": "2026-03-07",
+    "headline": "NBA: Legendäre Duos: Die 15 besten One-Two-Punches der Geschichte"
+   }
+  },
+  {
+   "titel": "Längste Siegesserie in der NBA",
+   "ids": [
+    "1079994"
+   ],
+   "kategorie": "NBA Weitere Listen",
+   "liga": "NBA",
+   "web_titel": "OKC stößt in die Geschichtsbücher vor: Die längsten Siegesserie",
+   "zuletzt": {
+    "datum": "2025-01-06",
+    "headline": "OKC stößt in die Geschichtsbücher vor: Die längsten Siegesserie"
+   }
+  },
+  {
+   "titel": "Längste Gamewinner aller Zeiten",
+   "ids": [
+    "1080642"
+   ],
+   "kategorie": "NBA Weitere Listen",
+   "liga": "NBA",
+   "web_titel": "Trae Young nahe am Rekord: Die längsten Gamewinner aller Zeiten",
+   "zuletzt": {
+    "datum": "2025-01-09",
+    "headline": "Trae Young nahe am Rekord: Die längsten Gamewinner aller Zeiten"
+   }
+  },
+  {
+   "titel": "Längste Sperren der Geschichte",
+   "ids": [
+    "1096250"
+   ],
+   "kategorie": "NBA Weitere Listen",
+   "liga": "NBA",
+   "web_titel": "Skandale und Strafen: Die längsten Sperren der NBA-Geschichte",
+   "zuletzt": {
+    "datum": "2025-03-08",
+    "headline": "Skandale und Strafen: Die längsten Sperren der NBA-Geschichte"
+   }
+  },
+  {
+   "titel": "Längste Karrieren bei einem Team",
+   "ids": [
+    "1114410"
+   ],
+   "kategorie": "NBA Weitere Listen",
+   "liga": "NBA",
+   "web_titel": "Nowitzki an der Spitze: Die längsten Karrieren bei einem NBA-Team",
+   "zuletzt": {
+    "datum": "2025-04-28",
+    "headline": "Nowitzki an der Spitze: Die längsten Karrieren bei einem NBA-Team"
+   }
+  },
+  {
+   "titel": "Teams mit mindestens 65 Siegen",
+   "ids": [
+    "1135182"
+   ],
+   "kategorie": "NBA Weitere Listen",
+   "liga": "NBA",
+   "web_titel": "Regular-Season-Elite: NBA-Teams mit mindestens 65 Siegen seit 2000",
+   "zuletzt": {
+    "datum": "2025-07-30",
+    "headline": "Regular-Season-Elite: NBA-Teams mit mindestens 65 Siegen seit 2000"
+   }
+  },
+  {
+   "titel": "Beste Spitznamen",
+   "ids": [
+    "1067937"
+   ],
+   "kategorie": "NBA Weitere Listen",
+   "liga": "NBA",
+   "web_titel": "Basketball - Von \"Black Mamba\" bis \"The Beard\": Die legendärsten NBA-Spitznamen",
+   "zuletzt": {
+    "datum": "2026-10-01",
+    "headline": "Basketball - Von \"Black Mamba\" bis \"The Beard\": Die legendärsten NBA-Spitznamen"
+   }
+  },
+  {
+   "titel": "Deutsche NBA-Spieler",
+   "ids": [
+    "1063958"
+   ],
+   "kategorie": "NBA Weitere Listen",
+   "liga": "NBA",
+   "web_titel": "Made in Germany: Deutsche Stars auf der großen NBA-Bühne",
+   "zuletzt": {
+    "datum": "2025-11-02",
+    "headline": "Made in Germany: Deutsche Stars auf der großen NBA-Bühne"
+   }
+  },
+  {
+   "titel": "NBA Expansion",
+   "ids": [
+    "1061586"
+   ],
+   "kategorie": "NBA Weitere Listen",
+   "liga": "NBA",
+   "hinweis": "1060617 ist 'Die NBA-Transfers 2024'",
+   "zuletzt": {
+    "datum": "2024-11-01",
+    "headline": "NBA-Erweiterungen der Neuzeit: Die jüngsten Teamgründungen"
+   },
+   "web_titel": "NBA-Erweiterungen der Neuzeit: Die jüngsten Teamgründungen"
+  },
+  {
+   "titel": "Skurrile Verletzungen",
+   "ids": [
+    "1062203"
+   ],
+   "kategorie": "NBA Weitere Listen",
+   "liga": "NBA",
+   "web_titel": "Nowitzki und zwei MVPs: Skurrilste Verletzungen der NBA-Stars",
+   "zuletzt": {
+    "datum": "2024-10-26",
+    "headline": "Nowitzki und zwei MVPs: Skurrilste Verletzungen der NBA-Stars"
+   }
+  },
+  {
+   "titel": "NBA-Spieler mit Statue",
+   "ids": [
+    "1062995"
+   ],
+   "kategorie": "NBA Weitere Listen",
+   "liga": "NBA",
+   "web_titel": "Häme für Wade und achtmal Lakers: Diese Legenden bekamen Statuen",
+   "zuletzt": {
+    "datum": "2026-02-23",
+    "headline": "Häme für Wade und achtmal Lakers: Diese Legenden bekamen Statuen"
+   }
+  },
+  {
+   "titel": "Beste Saisonstarts",
+   "ids": [
+    "1066680"
+   ],
+   "kategorie": "NBA Weitere Listen",
+   "liga": "NBA",
+   "web_titel": "Cavs vor Zerreißprobe in Boston: Die besten Saisonstarts in der NBA",
+   "zuletzt": {
+    "datum": "2024-11-19",
+    "headline": "Cavs vor Zerreißprobe in Boston: Die besten Saisonstarts in der NBA"
+   }
+  },
+  {
+   "titel": "Vater/Sohn",
+   "ids": [
+    "1066190"
+   ],
+   "kategorie": "NBA Weitere Listen",
+   "liga": "NBA",
+   "web_titel": "NBA: Familien-Dynastien: Diese aktuellen NBA-Spieler treten in die Fußstapfen ihrer Väter",
+   "zuletzt": {
+    "datum": "2024-11-14",
+    "headline": "NBA: Familien-Dynastien: Diese aktuellen NBA-Spieler treten in die Fußstapfen ihrer Väter"
+   }
+  },
+  {
+   "titel": "Brüder-Trios in der NBA",
+   "ids": [
+    "1108616"
+   ],
+   "kategorie": "NBA Weitere Listen",
+   "liga": "NBA",
+   "web_titel": "Aller guten Dinge sind drei? Die Gebrüder-Trios der NBA-Geschichte",
+   "zuletzt": {
+    "datum": "2025-04-05",
+    "headline": "Aller guten Dinge sind drei? Die Gebrüder-Trios der NBA-Geschichte"
+   }
+  },
+  {
+   "titel": "Diese Rekorde kann LeBron noch brechen",
+   "ids": [
+    "1078876"
+   ],
+   "kategorie": "NBA Weitere Listen",
+   "liga": "NBA",
+   "web_titel": "Mit 41 Jahren: Diese Rekorde könnte LeBron James noch brechen",
+   "zuletzt": {
+    "datum": "2025-12-30",
+    "headline": "Mit 41 Jahren: Diese Rekorde könnte LeBron James noch brechen"
+   }
+  },
+  {
+   "titel": "Diese Nummern werden bei den Lakers nicht mehr vergeben",
+   "ids": [
+    "1081807"
+   ],
+   "kategorie": "NBA Weitere Listen",
+   "liga": "NBA",
+   "web_titel": "Klub der Legenden: Diese Nummer werden bei den Los Angeles Lakers nicht mehr vergeben",
+   "zuletzt": {
+    "datum": "2025-01-14",
+    "headline": "Klub der Legenden: Diese Nummer werden bei den Los Angeles Lakers nicht mehr vergeben"
+   }
+  },
+  {
+   "titel": "Hässlichste Würfe der Geschichte",
+   "ids": [
+    "1082037"
+   ],
+   "kategorie": "NBA Weitere Listen",
+   "liga": "NBA",
+   "web_titel": "Shawn Marion wird 46: Die Spieler mit den hässlichsten Würfen der NBA-Geschichte",
+   "zuletzt": {
+    "datum": "2025-05-07",
+    "headline": "Shawn Marion wird 46: Die Spieler mit den hässlichsten Würfen der NBA-Geschichte"
+   }
+  },
+  {
+   "titel": "NBA2K Cover",
+   "ids": [
+    "1130491"
+   ],
+   "kategorie": "NBA Weitere Listen",
+   "liga": "NBA",
+   "web_titel": "Von Legenden bis Newcomer: Die NBA 2K Cover-Athleten seit 2010",
+   "zuletzt": {
+    "datum": "2025-07-09",
+    "headline": "Von Legenden bis Newcomer: Die NBA 2K Cover-Athleten seit 2010"
+   }
+  },
+  {
+   "titel": "Beste Free Agents 2026",
+   "ids": [
+    "1132621"
+   ],
+   "kategorie": "NBA Weitere Listen",
+   "liga": "NBA",
+   "web_titel": "Die LeBron-Frage schwebt über allem: Die besten Free Agents 2026",
+   "zuletzt": {
+    "datum": "2025-10-02",
+    "headline": "Die LeBron-Frage schwebt über allem: Die besten Free Agents 2026"
+   }
+  },
+  {
+   "titel": "Rookies, die All-Stars waren",
+   "ids": [
+    "1201725"
+   ],
+   "kategorie": "NBA Weitere Listen",
+   "liga": "NBA",
+   "hinweis": "vorher 1177854 (= BBL Meiste Dreier)",
+   "web_titel": "Das gab es zuletzt vor 15 Jahren: Alle Rookies, die All-Star wurden",
+   "zuletzt": {
+    "datum": "2026-03-16",
+    "headline": "Das gab es zuletzt vor 15 Jahren: Alle Rookies, die All-Star wurden"
+   }
+  },
+  {
+   "titel": "So schlugen sich Top-Picks in der Summer League",
+   "ids": [
+    "1131156"
+   ],
+   "kategorie": "NBA Summer League",
+   "liga": "NBA",
+   "web_titel": "Flagg schwächelt beim Debüt: So schlugen sich andere Top-Picks in der Summer League",
+   "zuletzt": {
+    "datum": "2025-07-12",
+    "headline": "Flagg schwächelt beim Debüt: So schlugen sich andere Top-Picks in der Summer League"
+   }
+  },
+  {
+   "titel": "Die besten Summer-League-Scorer",
+   "ids": [
+    "1132012"
+   ],
+   "kategorie": "NBA Summer League",
+   "liga": "NBA",
+   "web_titel": "Nur einer übertraf Lillard: Die besten Summer-League-Scorer",
+   "zuletzt": {
+    "datum": "2026-07-10",
+    "headline": "Nur einer übertraf Lillard: Die besten Summer-League-Scorer"
+   }
+  },
+  {
+   "titel": "Deutsche in der Summer League",
+   "ids": [
+    "1132266"
+   ],
+   "kategorie": "NBA Summer League",
+   "liga": "NBA",
+   "web_titel": "Nur drei Spieler zweistellig: Die besten deutschen Summer-League-Scorer",
+   "zuletzt": {
+    "datum": "2025-07-18",
+    "headline": "Nur drei Spieler zweistellig: Die besten deutschen Summer-League-Scorer"
+   }
+  },
+  {
+   "titel": "Größte NBA-Trades aller Zeiten",
+   "ids": [
+    "1088621"
+   ],
+   "kategorie": "NBA Trade Deadline",
+   "liga": "NBA",
+   "web_titel": "Blockbuster zur Deadline: Die 10 größten NBA-Trades aller Zeiten",
+   "zuletzt": {
+    "datum": "2025-02-07",
+    "headline": "Blockbuster zur Deadline: Die 10 größten NBA-Trades aller Zeiten"
+   }
+  },
+  {
+   "titel": "Spieler, die am häufigsten getradet wurden",
+   "ids": [
+    "1089368",
+    "1189793"
+   ],
+   "kategorie": "NBA Trade Deadline",
+   "liga": "NBA",
+   "hinweis": "zwei Versionen: 1089368 (alt), 1189793 (neu)",
+   "web_titel": "Schröder nähert sich der Spitze: Die meistgetradeten Spieler der NBA",
+   "zuletzt": {
+    "datum": "2026-08-15",
+    "headline": "Schröder nähert sich der Spitze: Die meistgetradeten Spieler der NBA"
+   }
+  },
+  {
+   "titel": "Wichtigste Lakers-Trades",
+   "ids": [
+    "1188126"
+   ],
+   "kategorie": "NBA Trade Deadline",
+   "liga": "NBA",
+   "web_titel": "Meister-Moves und Wendepunkte: Die prägensten Lakers-Trades seit 2000",
+   "zuletzt": {
+    "datum": "2026-02-01",
+    "headline": "Meister-Moves und Wendepunkte: Die prägensten Lakers-Trades seit 2000"
+   }
+  },
+  {
+   "titel": "So viel verdienen die Deutschen",
+   "ids": [
+    "1159246"
+   ],
+   "kategorie": "NBA Gehälter",
+   "liga": "NBA",
+   "web_titel": "Ablösung an der Spitze: So viel verdienen die deutschen Spieler",
+   "zuletzt": {
+    "datum": "2025-10-26",
+    "headline": "Ablösung an der Spitze: So viel verdienen die deutschen Spieler"
+   }
+  },
+  {
+   "titel": "Die bestbezahltesten Spieler der Saison",
+   "ids": [
+    "1038217"
+   ],
+   "kategorie": "NBA Gehälter",
+   "liga": "NBA",
+   "web_titel": "Die Top-Verdiener der NBA 2026/27: Die Gehälter explodieren weiter",
+   "zuletzt": {
+    "datum": "2026-07-06",
+    "headline": "Die Top-Verdiener der NBA 2026/27: Die Gehälter explodieren weiter"
+   }
+  },
+  {
+   "titel": "Career Earnings",
+   "ids": [
+    "1048018"
+   ],
+   "kategorie": "NBA Gehälter",
+   "liga": "NBA",
+   "web_titel": "NBA-Spieler mit den meisten Karriereeinnahmen - Career Earnings, Gehälter",
+   "zuletzt": {
+    "datum": "2026-09-26",
+    "headline": "NBA-Spieler mit den meisten Karriereeinnahmen - Career Earnings, Gehälter"
+   }
+  },
+  {
+   "titel": "Stars mit No-Trade-Klauseln",
+   "ids": [
+    "1080821"
+   ],
+   "kategorie": "NBA Gehälter",
+   "liga": "NBA",
+   "web_titel": "Die seltensten Verträge: NBA-Superstars mit No-Trade-Klauseln",
+   "zuletzt": {
+    "datum": "2025-01-10",
+    "headline": "Die seltensten Verträge: NBA-Superstars mit No-Trade-Klauseln"
+   }
+  },
+  {
+   "titel": "Teuerste Franchise-Käufe",
+   "ids": [
+    "1099745"
+   ],
+   "kategorie": "NBA Gehälter",
+   "liga": "NBA",
+   "web_titel": "Lakers wechseln Besitzer: Die teuersten Franchisekäufe der NBA-Geschichte",
+   "zuletzt": {
+    "datum": "2026-08-12",
+    "headline": "Lakers wechseln Besitzer: Die teuersten Franchisekäufe der NBA-Geschichte"
+   }
+  },
+  {
+   "titel": "Alle Top-Picks seit 2000",
+   "ids": [
+    "1044998"
+   ],
+   "kategorie": "NBA Draft",
+   "liga": "NBA",
+   "web_titel": "NBA-Draft - John Wall wird 36: Das wurde aus den Nummer-eins-Picks seit 2000",
+   "zuletzt": {
+    "datum": "2026-09-06",
+    "headline": "NBA-Draft - John Wall wird 36: Das wurde aus den Nummer-eins-Picks seit 2000"
+   }
+  },
+  {
+   "titel": "NBA Re-Draft 2020",
+   "ids": [
+    "1125961"
+   ],
+   "kategorie": "NBA Draft",
+   "liga": "NBA",
+   "web_titel": "Re-Draft 2020: Klare Sache oben, den größten Sprung macht aber ein Maverick",
+   "zuletzt": {
+    "datum": "2026-07-23",
+    "headline": "Re-Draft 2020: Klare Sache oben, den größten Sprung macht aber ein Maverick"
+   }
+  },
+  {
+   "titel": "NBA Re-Draft 2018",
+   "ids": [
+    "1130163"
+   ],
+   "kategorie": "NBA Draft",
+   "liga": "NBA",
+   "web_titel": "Luka oder SGA mit dem 1. Pick? Der NBA-Draft von 2018 neu sortiert",
+   "zuletzt": {
+    "datum": "2026-06-16",
+    "headline": "Luka oder SGA mit dem 1. Pick? Der NBA-Draft von 2018 neu sortiert"
+   }
+  },
+  {
+   "titel": "NBA Re-Draft 2015",
+   "ids": [
+    "1135680"
+   ],
+   "kategorie": "NBA Draft",
+   "liga": "NBA",
+   "web_titel": "Dominante Wildcats und jede Menge Bewegung: Der 2015er Draft neu sortiert, Basketball",
+   "zuletzt": {
+    "datum": "2026-08-02",
+    "headline": "Dominante Wildcats und jede Menge Bewegung: Der 2015er Draft neu sortiert, Basketball"
+   }
+  },
+  {
+   "titel": "NBA Draft 2015",
+   "ids": [
+    "1148811"
+   ],
+   "kategorie": "NBA Draft",
+   "liga": "NBA",
+   "web_titel": "Einer dominiert in Europa: Das machen die Lottery-Picks von 2015 heute",
+   "zuletzt": {
+    "datum": "2026-11-14",
+    "headline": "Einer dominiert in Europa: Das machen die Lottery-Picks von 2015 heute"
+   }
+  },
+  {
+   "titel": "NBA Draft 2014",
+   "ids": [
+    "1053490"
+   ],
+   "kategorie": "NBA Draft",
+   "liga": "NBA",
+   "web_titel": "NBA Draft 2014: Groß gehyped, die Schlagzeilen schrieben andere",
+   "zuletzt": {
+    "datum": "2024-09-24",
+    "headline": "NBA Draft 2014: Groß gehyped, die Schlagzeilen schrieben andere"
+   }
+  },
+  {
+   "titel": "NBA Re-Draft 2011",
+   "ids": [
+    "1113645"
+   ],
+   "kategorie": "NBA Draft",
+   "liga": "NBA",
+   "web_titel": "NBA: Kawhi, Kyrie, Klay - Der 2011er NBA-Draft neu sortiert",
+   "zuletzt": {
+    "datum": "2026-09-14",
+    "headline": "NBA: Kawhi, Kyrie, Klay - Der 2011er NBA-Draft neu sortiert"
+   }
+  },
+  {
+   "titel": "NBA Draft 2011",
+   "ids": [
+    "1093175"
+   ],
+   "kategorie": "NBA Draft",
+   "liga": "NBA",
+   "web_titel": "Sieben All-Stars und ein Politiker: Das wurde aus dem Draft 2011",
+   "zuletzt": {
+    "datum": "2026-04-24",
+    "headline": "Sieben All-Stars und ein Politiker: Das wurde aus dem Draft 2011"
+   }
+  },
+  {
+   "titel": "NBA-Draft 2010",
+   "ids": [
+    "1085931"
+   ],
+   "kategorie": "NBA Draft",
+   "liga": "NBA",
+   "web_titel": "NBA-Draft 2010 in der Analyse: PG-13, ein Deutscher und einige Steals",
+   "zuletzt": {
+    "datum": "2025-01-28",
+    "headline": "NBA-Draft 2010 in der Analyse: PG-13, ein Deutscher und einige Steals"
+   }
+  },
+  {
+   "titel": "NBA Re-Draft 2009",
+   "ids": [
+    "1098476"
+   ],
+   "kategorie": "NBA Draft",
+   "liga": "NBA",
+   "web_titel": "NBA Re-Draft 2009: Der legendäre Draft mit Curry neu sortiert",
+   "zuletzt": {
+    "datum": "2025-03-16",
+    "headline": "NBA Re-Draft 2009: Der legendäre Draft mit Curry neu sortiert"
+   }
+  },
+  {
+   "titel": "NBA Re-Draft 1984",
+   "ids": [
+    "1194420"
+   ],
+   "kategorie": "NBA Draft",
+   "liga": "NBA",
+   "web_titel": "NBA-Re-Draft von 1984: MJ auf der Eins - doch wer folgt dahinter?",
+   "zuletzt": {
+    "datum": "2026-02-20",
+    "headline": "NBA-Re-Draft von 1984: MJ auf der Eins - doch wer folgt dahinter?"
+   }
+  },
+  {
+   "titel": "Größte Draft-Steals",
+   "ids": [
+    "1064040"
+   ],
+   "kategorie": "NBA Draft",
+   "liga": "NBA",
+   "web_titel": "NBA: Europäische Draft-Juwelen: Jokic und die größten Steals der NBA-Geschichte",
+   "zuletzt": {
+    "datum": "2024-11-03",
+    "headline": "NBA: Europäische Draft-Juwelen: Jokic und die größten Steals der NBA-Geschichte"
+   }
+  },
+  {
+   "titel": "Beste Zweitrundenpicks",
+   "ids": [
+    "1095181"
+   ],
+   "kategorie": "NBA Draft",
+   "liga": "NBA",
+   "web_titel": "Draymond Green wird 35: Das sind besten Zweitrundenpicks aller Zeiten",
+   "zuletzt": {
+    "datum": "2026-02-19",
+    "headline": "Draymond Green wird 35: Das sind besten Zweitrundenpicks aller Zeiten"
+   }
+  },
+  {
+   "titel": "Die schlechtesten NBA Drafts",
+   "ids": [
+    "1097934"
+   ],
+   "kategorie": "NBA Draft",
+   "liga": "NBA",
+   "web_titel": "Busts ohne Ende: Die 5 schlechtesten NBA-Drafts aller Zeiten",
+   "zuletzt": {
+    "datum": "2025-03-15",
+    "headline": "Busts ohne Ende: Die 5 schlechtesten NBA-Drafts aller Zeiten"
+   }
+  },
+  {
+   "titel": "Der Fluch des zweiten Picks",
+   "ids": [
+    "1102277",
+    "1200926"
+   ],
+   "kategorie": "NBA Draft",
+   "liga": "NBA",
+   "hinweis": "zwei Versionen: 1102277 (alt), 1200926 (neu)",
+   "web_titel": "Vom College-Phänomen zum Bust: Der Fluch des zweiten Picks",
+   "zuletzt": {
+    "datum": "2026-03-15",
+    "headline": "Vom College-Phänomen zum Bust: Der Fluch des zweiten Picks"
+   }
+  },
+  {
+   "titel": "Unwahrscheinlichste Top-Picks",
+   "ids": [
+    "1118001"
+   ],
+   "kategorie": "NBA Draft",
+   "liga": "NBA",
+   "web_titel": "Als eine Kugel reichte: Die unwahrscheinlichsten Top-Picks der NBA Draft Lottery",
+   "zuletzt": {
+    "datum": "2025-05-13",
+    "headline": "Als eine Kugel reichte: Die unwahrscheinlichsten Top-Picks der NBA Draft Lottery"
+   }
+  },
+  {
+   "titel": "Die jüngsten Draft-Picks aller Zeiten",
+   "ids": [
+    "1128510"
+   ],
+   "kategorie": "NBA Draft",
+   "liga": "NBA",
+   "web_titel": "Nur drei waren unter 18: Die jüngsten NBA-Draftpicks aller Zeiten",
+   "zuletzt": {
+    "datum": "2025-06-29",
+    "headline": "Nur drei waren unter 18: Die jüngsten NBA-Draftpicks aller Zeiten"
+   }
+  },
+  {
+   "titel": "Französische Picks seit 2020",
+   "ids": [
+    "1139734"
+   ],
+   "kategorie": "NBA Draft",
+   "liga": "NBA",
+   "web_titel": "NBA: Der größte Talentpool Europas? Die französischen Picks der NBA seit 2020",
+   "zuletzt": {
+    "datum": "2025-08-22",
+    "headline": "NBA: Der größte Talentpool Europas? Die französischen Picks der NBA seit 2020"
+   }
+  },
+  {
+   "titel": "Alle deutschen Draft-Picks",
+   "ids": [
+    "1182819"
+   ],
+   "kategorie": "NBA Draft",
+   "liga": "NBA",
+   "web_titel": "Drei waren Top 10, andere spielten nie: Alle deutschen Draft-Picks",
+   "zuletzt": {
+    "datum": "2026-06-25",
+    "headline": "Drei waren Top 10, andere spielten nie: Alle deutschen Draft-Picks"
+   }
+  },
+  {
+   "titel": "Spieler, die vor Nowitzki gedraftet wurden",
+   "ids": [
+    "1152605"
+   ],
+   "kategorie": "NBA Draft",
+   "liga": "NBA",
+   "web_titel": "NBA, Draft 1998 - Das wurde aus den acht Spielern, die vor Dirk Nowitzki ausgewählt wurden",
+   "zuletzt": {
+    "datum": "2025-04-03",
+    "headline": "NBA, Draft 1998 - Das wurde aus den acht Spielern, die vor Dirk Nowitzki ausgewählt wurden"
+   }
+  },
+  {
+   "titel": "Spieler, die vor Schröder gedraftet wurden",
+   "ids": [
+    "1170631"
+   ],
+   "kategorie": "NBA Draft",
+   "liga": "NBA",
+   "web_titel": "Das wurde aus den Spielern, die 2013 vor Schröder gedraftet wurden",
+   "zuletzt": {
+    "datum": "2025-12-01",
+    "headline": "Das wurde aus den Spielern, die 2013 vor Schröder gedraftet wurden"
+   }
+  },
+  {
+   "titel": "Spieler, die vor Curry gedraftet wurden",
+   "ids": [
+    "1200857"
+   ],
+   "kategorie": "NBA Draft",
+   "liga": "NBA",
+   "web_titel": "Ein Team verschmähte Curry doppelt: Die Draftpicks vor dem Warriors-Star in 2009",
+   "zuletzt": {
+    "datum": "2026-03-14",
+    "headline": "Ein Team verschmähte Curry doppelt: Die Draftpicks vor dem Warriors-Star in 2009"
+   }
+  },
+  {
+   "titel": "Bilanz #1-Pick nach Lotto-Reform",
+   "ids": [
+    "1185473"
+   ],
+   "kategorie": "NBA Draft",
+   "liga": "NBA",
+   "web_titel": "Fluch der schlechtesten Bilanz: So lief es für die Teams seit der Draft-Reform",
+   "zuletzt": {
+    "datum": "2026-01-23",
+    "headline": "Fluch der schlechtesten Bilanz: So lief es für die Teams seit der Draft-Reform"
+   }
+  },
+  {
+   "titel": "Höchste gezogene Europäer",
+   "ids": [
+    "1185242"
+   ],
+   "kategorie": "NBA Draft",
+   "liga": "NBA",
+   "web_titel": "Von Rubio bis Wemby: Die höchsten europäischen NBA-Draft-Picks",
+   "zuletzt": {
+    "datum": "2026-01-24",
+    "headline": "Von Rubio bis Wemby: Die höchsten europäischen NBA-Draft-Picks"
+   }
+  },
+  {
+   "titel": "Meiste Punkte Draft Class 2013",
+   "ids": [
+    "1202617"
+   ],
+   "kategorie": "NBA Draft",
+   "liga": "NBA",
+   "web_titel": "Nur zwei besser als Dennis Schröder: Die Top-Scorer des NBA Draft 2013",
+   "zuletzt": {
+    "datum": "2026-03-18",
+    "headline": "Nur zwei besser als Dennis Schröder: Die Top-Scorer des NBA Draft 2013"
+   }
+  },
+  {
+   "titel": "Alle Sixth Man of the Year Gewinner seit 2000",
+   "ids": [
+    "1047496"
+   ],
+   "kategorie": "NBA Awards",
+   "liga": "NBA",
+   "web_titel": "Zwei Spieler dreifach geehrt: Die NBA Sixth-Man-of-the-Year-Gewinner seit 2000",
+   "zuletzt": {
+    "datum": "2024-08-29",
+    "headline": "Zwei Spieler dreifach geehrt: Die NBA Sixth-Man-of-the-Year-Gewinner seit 2000"
+   }
+  },
+  {
+   "titel": "Alle MIPs seit 2010",
+   "ids": [
+    "1083859"
+   ],
+   "kategorie": "NBA Awards",
+   "liga": "NBA",
+   "web_titel": "Nur drei wurden später nicht All-Stars: Die MIPs seit 2010",
+   "zuletzt": {
+    "datum": "2025-01-21",
+    "headline": "Nur drei wurden später nicht All-Stars: Die MIPs seit 2010"
+   }
+  },
+  {
+   "titel": "Spieler mit den meisten Ringen",
+   "ids": [
+    "1046587"
+   ],
+   "kategorie": "NBA Awards",
+   "liga": "NBA",
+   "web_titel": "Ein Rekord für die Ewigkeit: Das sind die Titelhamster der NBA",
+   "zuletzt": {
+    "datum": "2025-06-14",
+    "headline": "Ein Rekord für die Ewigkeit: Das sind die Titelhamster der NBA"
+   }
+  },
+  {
+   "titel": "Meiste All-Defense-Nominierungen",
+   "ids": [
+    "1053781"
+   ],
+   "kategorie": "NBA Awards",
+   "liga": "NBA",
+   "web_titel": "Die meisten All-Defense-Nominierungen: Hier steht Pippen vor Jordan",
+   "zuletzt": {
+    "datum": "2026-09-25",
+    "headline": "Die meisten All-Defense-Nominierungen: Hier steht Pippen vor Jordan"
+   }
+  },
+  {
+   "titel": "Jüngste MVPs",
+   "ids": [
+    "1054591"
+   ],
+   "kategorie": "NBA Awards",
+   "liga": "NBA",
+   "web_titel": "Die jüngsten MVPs der Geschichte: Rose bleibt unerreicht",
+   "zuletzt": {
+    "datum": "2025-10-04",
+    "headline": "Die jüngsten MVPs der Geschichte: Rose bleibt unerreicht"
+   }
+  },
+  {
+   "titel": "Mehrfach-MVPs",
+   "ids": [
+    "1073656"
+   ],
+   "kategorie": "NBA Awards",
+   "liga": "NBA",
+   "web_titel": "Einer gewann häufiger als Jordan: Alle Mehrfach-Gewinner des MVP-Awards",
+   "zuletzt": {
+    "datum": "2026-02-24",
+    "headline": "Einer gewann häufiger als Jordan: Alle Mehrfach-Gewinner des MVP-Awards"
+   }
+  },
+  {
+   "titel": "Die vergangenen MVPs",
+   "ids": [
+    "1116451"
+   ],
+   "kategorie": "NBA Awards",
+   "liga": "NBA",
+   "web_titel": "NBA: Wer war eigentlich der letzte US-MVP? Die Gewinner der vergangenen Jahre",
+   "zuletzt": {
+    "datum": "2026-05-18",
+    "headline": "NBA: Wer war eigentlich der letzte US-MVP? Die Gewinner der vergangenen Jahre"
+   }
+  },
+  {
+   "titel": "Beste MVPs aller Zeiten",
+   "ids": [
+    "1083799"
+   ],
+   "kategorie": "NBA Awards",
+   "liga": "NBA",
+   "web_titel": "Die besten MVP's aller Zeiten",
+   "zuletzt": {
+    "datum": "2025-01-26",
+    "headline": "Die besten MVP's aller Zeiten"
+   }
+  },
+  {
+   "titel": "Alle internationalen MVPs",
+   "ids": [
+    "1110585"
+   ],
+   "kategorie": "NBA Awards",
+   "liga": "NBA",
+   "web_titel": "US-Dürre geht weiter: Alle internationalen MVPs der NBA-Geschichte",
+   "zuletzt": {
+    "datum": "2025-04-13",
+    "headline": "US-Dürre geht weiter: Alle internationalen MVPs der NBA-Geschichte"
+   }
+  },
+  {
+   "titel": "Meiste DPoYs",
+   "ids": [
+    "1198339"
+   ],
+   "kategorie": "NBA Awards",
+   "liga": "NBA",
+   "web_titel": "Rudy Gobert auf Rekordjagd: Die häufigsten DPOYs der Geschichte",
+   "zuletzt": {
+    "datum": "2026-03-04",
+    "headline": "Rudy Gobert auf Rekordjagd: Die häufigsten DPOYs der Geschichte"
+   }
+  },
+  {
+   "titel": "Meiste All-Star-Teilnahmen",
+   "ids": [
+    "1081402"
+   ],
+   "kategorie": "NBA All-Star",
+   "liga": "NBA",
+   "web_titel": "Nowitzki in den Top 10: Die meisten All-Star-Teilnahmen",
+   "zuletzt": {
+    "datum": "2026-02-12",
+    "headline": "Nowitzki in den Top 10: Die meisten All-Star-Teilnahmen"
+   }
+  },
+  {
+   "titel": "All-Star-MVPs seit 2010",
+   "ids": [
+    "1090067"
+   ],
+   "kategorie": "NBA All-Star",
+   "liga": "NBA",
+   "web_titel": "NBA: Die All-Star-MVPs seit 2010",
+   "zuletzt": {
+    "datum": "2025-02-13",
+    "headline": "NBA: Die All-Star-MVPs seit 2010"
+   }
+  },
+  {
+   "titel": "Spieler, die Dunk Contest mehrfach gewannen",
+   "ids": [
+    "1090123"
+   ],
+   "kategorie": "NBA All-Star",
+   "liga": "NBA",
+   "web_titel": "NBA: McClung zum Dritten? Diese Spieler gewannen mehr als einmal den Dunk Contest",
+   "zuletzt": {
+    "datum": "2025-02-14",
+    "headline": "NBA: McClung zum Dritten? Diese Spieler gewannen mehr als einmal den Dunk Contest"
+   }
+  },
+  {
+   "titel": "Beste Three-Point-Performances",
+   "ids": [
+    "1090665"
+   ],
+   "kategorie": "NBA All-Star",
+   "liga": "NBA",
+   "web_titel": "Historische Dreier-Showdowns: Die besten All-Star 3-Point Contest Performances",
+   "zuletzt": {
+    "datum": "2025-02-15",
+    "headline": "Historische Dreier-Showdowns: Die besten All-Star 3-Point Contest Performances"
+   }
+  },
+  {
+   "titel": "Beste Scoring Games All-Star",
+   "ids": [
+    "1090851"
+   ],
+   "kategorie": "NBA All-Star",
+   "liga": "NBA",
+   "web_titel": "Jordan mit dabei: Die größten Scoring-Shows der All-Star-Game-Geschichte",
+   "zuletzt": {
+    "datum": "2025-02-16",
+    "headline": "Jordan mit dabei: Die größten Scoring-Shows der All-Star-Game-Geschichte"
+   }
+  },
+  {
+   "titel": "Beste Spieler, die nie All-Star waren",
+   "ids": [
+    "1086898"
+   ],
+   "kategorie": "NBA All-Star",
+   "liga": "NBA",
+   "hinweis": "gleiches Thema wie 1063662",
+   "web_titel": "NBA: Die besten Spieler, die nie All Stars waren",
+   "zuletzt": {
+    "datum": "2026-02-13",
+    "headline": "NBA: Die besten Spieler, die nie All Stars waren"
+   }
+  },
+  {
+   "titel": "Beste Dunk-Contests",
+   "ids": [
+    "1191530"
+   ],
+   "kategorie": "NBA All-Star",
+   "liga": "NBA",
+   "web_titel": "MJ, Vinsanity und ein Cupcake: Die 10 besten NBA-Dunk-Contests aller Zeiten",
+   "zuletzt": {
+    "datum": "2026-02-09",
+    "headline": "MJ, Vinsanity und ein Cupcake: Die 10 besten NBA-Dunk-Contests aller Zeiten"
+   }
+  },
+  {
+   "titel": "Letzte Dreier-Contest-Gewinner",
+   "ids": [
+    "1192429"
+   ],
+   "kategorie": "NBA All-Star",
+   "liga": "NBA",
+   "web_titel": "Curry gleich doppelt vertreten: Die letzten Gewinner des Dreiercontests",
+   "zuletzt": {
+    "datum": "2026-02-11",
+    "headline": "Curry gleich doppelt vertreten: Die letzten Gewinner des Dreiercontests"
+   }
+  },
+  {
+   "titel": "Das machen die Cavs von 2016",
+   "ids": [
+    "1049705"
+   ],
+   "kategorie": "NBA Legendäre Teams",
+   "liga": "NBA",
+   "web_titel": "Nur einer noch da! Das machen die Cavaliers von 2016 heute",
+   "zuletzt": {
+    "datum": "2024-09-08",
+    "headline": "Nur einer noch da! Das machen die Cavaliers von 2016 heute"
+   }
+  },
+  {
+   "titel": "Das Team bei LeBrons NBA-Debüt",
+   "ids": [
+    "1063240"
+   ],
+   "kategorie": "NBA Legendäre Teams",
+   "liga": "NBA",
+   "web_titel": "Das waren LeBrons Mitspieler bei seinem Cavaliers-Debüt 2003",
+   "zuletzt": {
+    "datum": "2024-10-29",
+    "headline": "Das waren LeBrons Mitspieler bei seinem Cavaliers-Debüt 2003"
+   }
+  },
+  {
+   "titel": "Wie OKC sein Superteam baute",
+   "ids": [
+    "1076043"
+   ],
+   "kategorie": "NBA Legendäre Teams",
+   "liga": "NBA",
+   "web_titel": "NBA: Spitzenreiter im Westen, Cup-Finalist: Wie OKC sein Superteam baute",
+   "zuletzt": {
+    "datum": "2024-12-16",
+    "headline": "NBA: Spitzenreiter im Westen, Cup-Finalist: Wie OKC sein Superteam baute"
+   }
+  },
+  {
+   "titel": "Chicago Bulls 1990/91",
+   "ids": [
+    "1079461"
+   ],
+   "kategorie": "NBA Legendäre Teams",
+   "liga": "NBA",
+   "web_titel": "NBA: Bulls Meister 1990/91",
+   "zuletzt": {
+    "datum": "2025-01-05",
+    "headline": "NBA: Bulls Meister 1990/91"
+   }
+  },
+  {
+   "titel": "New York Knicks 1999/00",
+   "ids": [
+    "1120139"
+   ],
+   "kategorie": "NBA Legendäre Teams",
+   "liga": "NBA",
+   "web_titel": "Schon damals mit einem Brunson: Als die New York Knicks zuletzt im Conference Final standen",
+   "zuletzt": {
+    "datum": "2025-05-19",
+    "headline": "Schon damals mit einem Brunson: Als die New York Knicks zuletzt im Conference Final standen"
+   }
+  },
+  {
+   "titel": "Die What-If-Thunder 2011/12",
+   "ids": [
+    "1121580"
+   ],
+   "kategorie": "NBA Legendäre Teams",
+   "liga": "NBA",
+   "web_titel": "NBA: Das größte \"What If\" der NBA-Geschichte: Das Thunders-Team von 2011/12",
+   "zuletzt": {
+    "datum": "2026-05-17",
+    "headline": "NBA: Das größte \"What If\" der NBA-Geschichte: Das Thunders-Team von 2011/12"
+   }
+  },
+  {
+   "titel": "Die Hawks 14/15 mit Dennis Schröder",
+   "ids": [
+    "1135434"
+   ],
+   "kategorie": "NBA Legendäre Teams",
+   "liga": "NBA",
+   "web_titel": "Vier All-Stars und ein junger Schröder: Das legendäre 2015er Hawks-Team",
+   "zuletzt": {
+    "datum": "2026-09-17",
+    "headline": "Vier All-Stars und ein junger Schröder: Das legendäre 2015er Hawks-Team"
+   }
+  },
+  {
+   "titel": "Die Bubble-Lakers von 2020",
+   "ids": [
+    "1154350"
+   ],
+   "kategorie": "NBA Legendäre Teams",
+   "liga": "NBA",
+   "web_titel": "Das machen die Lakers-Helden von 2020 heute",
+   "zuletzt": {
+    "datum": "2026-10-11",
+    "headline": "Das machen die Lakers-Helden von 2020 heute"
+   }
+  },
+  {
+   "titel": "Alba gegen die Spurs 2014",
+   "ids": [
+    "1183301"
+   ],
+   "kategorie": "NBA Legendäre Teams",
+   "liga": "NBA",
+   "web_titel": "Mit Wagner: Als Alba NBA-Champion San Antonio schlug",
+   "zuletzt": {
+    "datum": "2026-01-15",
+    "headline": "Mit Wagner: Als Alba NBA-Champion San Antonio schlug"
+   }
+  },
+  {
+   "titel": "Die Heatles von 2012",
+   "ids": [
+    "1204521"
+   ],
+   "kategorie": "NBA Legendäre Teams",
+   "liga": "NBA",
+   "web_titel": "Nach Finals-Schmach gegen Dirk: Das Championship-Team der Heat 2012",
+   "zuletzt": {
+    "datum": "2026-03-24",
+    "headline": "Nach Finals-Schmach gegen Dirk: Das Championship-Team der Heat 2012"
+   }
+  },
+  {
+   "titel": "Meiste Punkte",
+   "ids": [
+    "1259023"
+   ],
+   "kategorie": "EuroLeague Bestenlisten",
+   "liga": "EuroLeague",
+   "hinweis": "ID ergänzt",
+   "web_titel": "Ist Mike James noch einzuholen? Die 15 besten Scorer der EuroLeague-Geschichte",
+   "zuletzt": {
+    "datum": "2026-10-08",
+    "headline": "Ist Mike James noch einzuholen? Die 15 besten Scorer der EuroLeague-Geschichte"
+   },
+   "id_auch_bei": [
+    "Meiste Punkte in der EuroLeague"
+   ]
+  },
+  {
+   "titel": "Meiste Punkte in einem Spiel",
+   "ids": [
+    "1066124"
+   ],
+   "kategorie": "EuroLeague Bestenlisten",
+   "liga": "EuroLeague",
+   "web_titel": "Sasha Vezenkov schnuppert am Rekord: Die meisten Punkte in einem Spiel",
+   "zuletzt": {
+    "datum": "2025-12-20",
+    "headline": "Sasha Vezenkov schnuppert am Rekord: Die meisten Punkte in einem Spiel"
+   },
+   "id_auch_bei": [
+    "Meiste Punkte eines Spielers in einer Partie"
+   ]
+  },
+  {
+   "titel": "Meiste Rebounds",
+   "ids": [
+    "1182513"
+   ],
+   "kategorie": "EuroLeague Bestenlisten",
+   "liga": "EuroLeague",
+   "web_titel": "Tavares in Front: Die Spieler mit den meisten Rebounds in der EuroLeague",
+   "zuletzt": {
+    "datum": "2026-01-14",
+    "headline": "Tavares in Front: Die Spieler mit den meisten Rebounds in der EuroLeague"
+   }
+  },
+  {
+   "titel": "Meiste Assists",
+   "ids": [
+    "1174348"
+   ],
+   "kategorie": "EuroLeague Bestenlisten",
+   "liga": "EuroLeague",
+   "hinweis": "ID ergänzt",
+   "web_titel": "Die besten Assistgeber der EuroLeague-Geschichte",
+   "zuletzt": {
+    "datum": "2025-12-12",
+    "headline": "Die besten Assistgeber der EuroLeague-Geschichte"
+   },
+   "id_auch_bei": [
+    "Meiste Assists in der EuroLeague"
+   ]
+  },
+  {
+   "titel": "Meiste Steals",
+   "ids": [],
+   "kategorie": "EuroLeague Bestenlisten",
+   "liga": "EuroLeague"
+  },
+  {
+   "titel": "Meiste Blocks",
+   "ids": [],
+   "kategorie": "EuroLeague Bestenlisten",
+   "liga": "EuroLeague"
+  },
+  {
+   "titel": "Meiste Spiele",
+   "ids": [
+    "1079385"
+   ],
+   "kategorie": "EuroLeague Bestenlisten",
+   "liga": "EuroLeague",
+   "web_titel": "Llull neuer Rekordspieler: Die Dauerbrenner der EuroLeague",
+   "zuletzt": {
+    "datum": "2025-01-03",
+    "headline": "Llull neuer Rekordspieler: Die Dauerbrenner der EuroLeague"
+   },
+   "hinweis": "ID aus der EuroLeague-Liste übernommen"
+  },
+  {
+   "titel": "Meiste Dreier",
+   "ids": [
+    "1165347"
+   ],
+   "kategorie": "EuroLeague Bestenlisten",
+   "liga": "EuroLeague",
+   "web_titel": "Obst (noch) abgeschlagen: Die meisten Dreier der EL-Geschichte",
+   "zuletzt": {
+    "datum": "2026-03-08",
+    "headline": "Obst (noch) abgeschlagen: Die meisten Dreier der EL-Geschichte"
+   }
+  },
+  {
+   "titel": "Gescheiterte EL-Stars in der NBA",
+   "ids": [
+    "1204100"
+   ],
+   "kategorie": "EuroLeague Bestenlisten",
+   "liga": "EuroLeague",
+   "web_titel": "Reset in Europa: Diese Ex-NBA-Spieler wurden zu EuroLeague-Superstars",
+   "zuletzt": {
+    "datum": "2026-03-23",
+    "headline": "Reset in Europa: Diese Ex-NBA-Spieler wurden zu EuroLeague-Superstars"
+   }
+  },
+  {
+   "titel": "EuroLeague-Budgets",
+   "ids": [
+    "1096034"
+   ],
+   "kategorie": "EuroLeague Bestenlisten",
+   "liga": "EuroLeague",
+   "web_titel": "EuroLeague-Budgets enthüllt: Bayern abgeschlagen, Top-Teams enteilt",
+   "zuletzt": {
+    "datum": "2026-03-08",
+    "headline": "EuroLeague-Budgets enthüllt: Bayern abgeschlagen, Top-Teams enteilt"
+   }
+  },
+  {
+   "titel": "EuroLeague-MVPs",
+   "ids": [
+    "1221880"
+   ],
+   "kategorie": "EuroLeague Bestenlisten",
+   "liga": "EuroLeague",
+   "hinweis": "ID ergänzt",
+   "web_titel": "Doncic gewinnt als Teenager: Die EuroLeague-MVPs der letzten Dekade",
+   "zuletzt": {
+    "datum": "2026-05-22",
+    "headline": "Doncic gewinnt als Teenager: Die EuroLeague-MVPs der letzten Dekade"
+   },
+   "id_auch_bei": [
+    "MVPs der vergangenen Jahre"
+   ]
+  },
+  {
+   "titel": "Final Four MVPS",
+   "ids": [
+    "1121474"
+   ],
+   "kategorie": "EuroLeague Bestenlisten",
+   "liga": "EuroLeague",
+   "web_titel": "Fournier gewinnt Final-Four-MVP-Award: Die Sieger der vergangenen Jahre",
+   "zuletzt": {
+    "datum": "2026-05-24",
+    "headline": "Fournier gewinnt Final-Four-MVP-Award: Die Sieger der vergangenen Jahre"
+   },
+   "id_auch_bei": [
+    "Finals-MVPs der vergangenen Jahre"
+   ]
+  },
+  {
+   "titel": "Meiste Rebounds",
+   "ids": [],
+   "kategorie": "BBL Bestenlisten",
+   "liga": "BBL"
+  },
+  {
+   "titel": "Meiste Spiele",
+   "ids": [
+    "1116238"
+   ],
+   "kategorie": "BBL Bestenlisten",
+   "liga": "BBL",
+   "web_titel": "Karsten Tadda stellt BBL-Rekord ein: Die meisten Einsätze in der Bundesliga",
+   "zuletzt": {
+    "datum": "2025-05-04",
+    "headline": "Karsten Tadda stellt BBL-Rekord ein: Die meisten Einsätze in der Bundesliga"
+   }
+  },
+  {
+   "titel": "Meiste Dreier",
+   "ids": [
+    "1177854"
+   ],
+   "kategorie": "BBL Bestenlisten",
+   "liga": "BBL",
+   "web_titel": "Andi Obst jetzt Top 3: Die besten Dreierschützen der BBL-Geschichte",
+   "zuletzt": {
+    "datum": "2026-04-25",
+    "headline": "Andi Obst jetzt Top 3: Die besten Dreierschützen der BBL-Geschichte"
+   }
+  },
+  {
+   "titel": "Aus der BBL in die NBA",
+   "ids": [
+    "1074530"
+   ],
+   "kategorie": "Sonstiges aus der BBL",
+   "liga": "BBL",
+   "web_titel": "Von der BBL in die NBA: Diese Spieler schafften den Sprung",
+   "zuletzt": {
+    "datum": "2025-05-06",
+    "headline": "Von der BBL in die NBA: Diese Spieler schafften den Sprung"
+   }
+  },
+  {
+   "titel": "Ex-NBA-Spieler bei den Bayern",
+   "ids": [
+    "1205085"
+   ],
+   "kategorie": "Sonstiges aus der BBL",
+   "liga": "BBL",
+   "web_titel": "Drei Deutsche dabei: Diese ehemaligen NBA-Spieler spielten beim FC Bayern Basketball",
+   "zuletzt": {
+    "datum": "2026-03-29",
+    "headline": "Drei Deutsche dabei: Diese ehemaligen NBA-Spieler spielten beim FC Bayern Basketball"
+   }
+  },
+  {
+   "titel": "Alle Pokal-MVPs",
+   "ids": [
+    "1195434"
+   ],
+   "kategorie": "Sonstiges aus der BBL",
+   "liga": "BBL",
+   "web_titel": "BBL-Pokal - Nur einer ist noch dabei: Die MVPs der vergangenen Jahre",
+   "zuletzt": {
+    "datum": "2026-02-22",
+    "headline": "BBL-Pokal - Nur einer ist noch dabei: Die MVPs der vergangenen Jahre"
+   }
+  },
+  {
+   "titel": "Beste Nachwuchsspieler",
+   "ids": [
+    "1051817"
+   ],
+   "kategorie": "Sonstiges aus der BBL",
+   "liga": "BBL",
+   "web_titel": "Schröder bis Kayil: Die besten deutschen BBL-Nachwuchsspieler",
+   "zuletzt": {
+    "datum": "2026-05-07",
+    "headline": "Schröder bis Kayil: Die besten deutschen BBL-Nachwuchsspieler"
+   }
+  },
+  {
+   "titel": "Meiste Punkte",
+   "ids": [
+    "1170414"
+   ],
+   "kategorie": "DBB Bestenlisten",
+   "liga": "DBB",
+   "web_titel": "Dennis Schröder wird bald klettern: Die besten Scorer der DBB-Geschichte",
+   "zuletzt": {
+    "datum": "2025-11-29",
+    "headline": "Dennis Schröder wird bald klettern: Die besten Scorer der DBB-Geschichte"
+   }
+  },
+  {
+   "titel": "Bester Punkteschnitt",
+   "ids": [],
+   "kategorie": "DBB Bestenlisten",
+   "liga": "DBB"
+  },
+  {
+   "titel": "Meiste Spiele",
+   "ids": [
+    "1131782"
+   ],
+   "kategorie": "DBB Bestenlisten",
+   "liga": "DBB",
+   "web_titel": "Basketball - Nowitzki abgeschlagen, kein Aktiver in der Top 10: Die deutschen Rekord-Nationalspieler",
+   "zuletzt": {
+    "datum": "2025-07-16",
+    "headline": "Basketball - Nowitzki abgeschlagen, kein Aktiver in der Top 10: Die deutschen Rekord-Nationalspieler"
+   }
+  },
+  {
+   "titel": "Nowitzki-Debüt beim DBB",
+   "ids": [
+    "1196476"
+   ],
+   "kategorie": "DBB Bestenlisten",
+   "liga": "DBB",
+   "web_titel": "Zwei EM-Sieger und das Debüt in der Provinz: Nowitzkis erstes Spiel für Deutschland",
+   "zuletzt": {
+    "datum": "2026-02-26",
+    "headline": "Zwei EM-Sieger und das Debüt in der Provinz: Nowitzkis erstes Spiel für Deutschland"
+   }
+  },
+  {
+   "titel": "Beste One-and-Dones",
+   "ids": [
+    "1207772"
+   ],
+   "kategorie": "College",
+   "liga": "College",
+   "web_titel": "NCAA - Einer überstrahlt alles: Die besten One-and-Dones der College-Geschichte",
+   "zuletzt": {
+    "datum": "2026-04-06",
+    "headline": "NCAA - Einer überstrahlt alles: Die besten One-and-Dones der College-Geschichte"
+   }
+  },
+  {
+   "titel": "Das wurde aus dem MM-MOPs",
+   "ids": [
+    "1205868"
+   ],
+   "kategorie": "College",
+   "liga": "College",
+   "web_titel": "Basketball NCAA - Wenige schafften den Sprung: Das wurde aus den March-Madness-MOPs",
+   "zuletzt": {
+    "datum": "2026-03-30",
+    "headline": "Basketball NCAA - Wenige schafften den Sprung: Das wurde aus den March-Madness-MOPs"
+   }
+  },
+  {
+   "titel": "Meiste Spiele in der EuroLeague",
+   "ids": [
+    "1079385"
+   ],
+   "kategorie": "Rekordlisten",
+   "liga": "EuroLeague",
+   "web_titel": "Llull neuer Rekordspieler: Die Dauerbrenner der EuroLeague",
+   "zuletzt": {
+    "datum": "2025-01-03",
+    "headline": "Llull neuer Rekordspieler: Die Dauerbrenner der EuroLeague"
+   }
+  },
+  {
+   "titel": "Meiste Punkte in der EuroLeague",
+   "ids": [
+    "1259023"
+   ],
+   "kategorie": "Rekordlisten",
+   "liga": "EuroLeague",
+   "hinweis": "ID ergänzt",
+   "web_titel": "Ist Mike James noch einzuholen? Die 15 besten Scorer der EuroLeague-Geschichte",
+   "zuletzt": {
+    "datum": "2026-10-08",
+    "headline": "Ist Mike James noch einzuholen? Die 15 besten Scorer der EuroLeague-Geschichte"
+   },
+   "id_auch_bei": [
+    "Meiste Punkte"
+   ]
+  },
+  {
+   "titel": "Meiste Rebounds in der EuroLeague",
+   "ids": [
+    "1182513"
+   ],
+   "kategorie": "Rekordlisten",
+   "liga": "EuroLeague",
+   "web_titel": "Tavares in Front: Die Spieler mit den meisten Rebounds in der EuroLeague",
+   "zuletzt": {
+    "datum": "2026-01-14",
+    "headline": "Tavares in Front: Die Spieler mit den meisten Rebounds in der EuroLeague"
+   },
+   "hinweis": "ID aus der NBA-Liste übernommen"
+  },
+  {
+   "titel": "Meiste Assists in der EuroLeague",
+   "ids": [
+    "1174348"
+   ],
+   "kategorie": "Rekordlisten",
+   "liga": "EuroLeague",
+   "hinweis": "ID ergänzt",
+   "web_titel": "Die besten Assistgeber der EuroLeague-Geschichte",
+   "zuletzt": {
+    "datum": "2025-12-12",
+    "headline": "Die besten Assistgeber der EuroLeague-Geschichte"
+   },
+   "id_auch_bei": [
+    "Meiste Assists"
+   ]
+  },
+  {
+   "titel": "Meiste Steals in der EuroLeague",
+   "ids": [],
+   "kategorie": "Rekordlisten",
+   "liga": "EuroLeague"
+  },
+  {
+   "titel": "Meiste Blocks in der EuroLeague",
+   "ids": [],
+   "kategorie": "Rekordlisten",
+   "liga": "EuroLeague"
+  },
+  {
+   "titel": "Meiste Dreier in der EuroLeague",
+   "ids": [
+    "1165347"
+   ],
+   "kategorie": "Rekordlisten",
+   "liga": "EuroLeague",
+   "web_titel": "Obst (noch) abgeschlagen: Die meisten Dreier der EL-Geschichte",
+   "zuletzt": {
+    "datum": "2026-03-08",
+    "headline": "Obst (noch) abgeschlagen: Die meisten Dreier der EL-Geschichte"
+   },
+   "hinweis": "ID aus der NBA-Liste übernommen"
+  },
+  {
+   "titel": "Meiste Punkte eines Spielers in einer Partie",
+   "ids": [
+    "1066124"
+   ],
+   "kategorie": "Rekordlisten",
+   "liga": "EuroLeague",
+   "web_titel": "Sasha Vezenkov schnuppert am Rekord: Die meisten Punkte in einem Spiel",
+   "zuletzt": {
+    "datum": "2025-12-20",
+    "headline": "Sasha Vezenkov schnuppert am Rekord: Die meisten Punkte in einem Spiel"
+   },
+   "id_auch_bei": [
+    "Meiste Punkte in einem Spiel"
+   ]
+  },
+  {
+   "titel": "Beste deutsche Scorer in der EuroLeague",
+   "ids": [
+    "1077406"
+   ],
+   "kategorie": "Deutscher Bezug",
+   "liga": "EuroLeague",
+   "web_titel": "Obst macht die 1.000 voll: Die deutschen Top-Scorer der EuroLeague",
+   "zuletzt": {
+    "datum": "2025-11-13",
+    "headline": "Obst macht die 1.000 voll: Die deutschen Top-Scorer der EuroLeague"
+   }
+  },
+  {
+   "titel": "Meiste Punkte deutsche Spieler in einer Partie",
+   "ids": [
+    "1155714"
+   ],
+   "kategorie": "Deutscher Bezug",
+   "liga": "EuroLeague",
+   "web_titel": "Basketball - Thiemann gesellt sich zu Obst: Die meisten Punkte eines Deutschen in der EuroLeague",
+   "zuletzt": {
+    "datum": "2026-11-18",
+    "headline": "Basketball - Thiemann gesellt sich zu Obst: Die meisten Punkte eines Deutschen in der EuroLeague"
+   }
+  },
+  {
+   "titel": "Finals-MVPs der vergangenen Jahre",
+   "ids": [
+    "1121474"
+   ],
+   "kategorie": "Awards in der EuroLeague",
+   "liga": "EuroLeague",
+   "web_titel": "Fournier gewinnt Final-Four-MVP-Award: Die Sieger der vergangenen Jahre",
+   "zuletzt": {
+    "datum": "2026-05-24",
+    "headline": "Fournier gewinnt Final-Four-MVP-Award: Die Sieger der vergangenen Jahre"
+   },
+   "id_auch_bei": [
+    "Final Four MVPS"
+   ]
+  },
+  {
+   "titel": "MVPs der vergangenen Jahre",
+   "ids": [
+    "1221880"
+   ],
+   "kategorie": "Awards in der EuroLeague",
+   "liga": "EuroLeague",
+   "hinweis": "ID ergänzt",
+   "web_titel": "Doncic gewinnt als Teenager: Die EuroLeague-MVPs der letzten Dekade",
+   "zuletzt": {
+    "datum": "2026-05-22",
+    "headline": "Doncic gewinnt als Teenager: Die EuroLeague-MVPs der letzten Dekade"
+   },
+   "id_auch_bei": [
+    "EuroLeague-MVPs"
+   ]
+  },
+  {
+   "titel": "Meiste All-EuroLeague-Auszeichnungen",
+   "ids": [],
+   "kategorie": "Awards in der EuroLeague",
+   "liga": "EuroLeague"
+  },
+  {
+   "titel": "Alle EuroLeague-Champions",
+   "ids": [],
+   "kategorie": "Awards in der EuroLeague",
+   "liga": "EuroLeague"
+  },
+  {
+   "titel": "Topscorer der vergangenen Jahre",
+   "ids": [],
+   "kategorie": "Awards in der EuroLeague",
+   "liga": "EuroLeague"
+  },
+  {
+   "titel": "Beste Verteidiger der vergangenen Jahre",
+   "ids": [],
+   "kategorie": "Awards in der EuroLeague",
+   "liga": "EuroLeague"
+  },
+  {
+   "titel": "Rising Stars - und was aus ihnen wurde",
+   "ids": [],
+   "kategorie": "Awards in der EuroLeague",
+   "liga": "EuroLeague"
+  },
+  {
+   "titel": "Top-Verdiener der EuroLeague",
+   "ids": [
+    "1151105"
+   ],
+   "kategorie": "Sonstiges",
+   "liga": "EuroLeague",
+   "web_titel": "Zwei Spieler sahnen über fünf Millionen ab: Die Top-Verdiener der EuroLeague",
+   "zuletzt": {
+    "datum": "2025-10-01",
+    "headline": "Zwei Spieler sahnen über fünf Millionen ab: Die Top-Verdiener der EuroLeague"
+   }
+  },
+  {
+   "titel": "Größte Spieler der EuroLeague",
+   "ids": [
+    "1076998"
+   ],
+   "kategorie": "Sonstiges",
+   "liga": "EuroLeague",
+   "web_titel": "Die Giganten der EuroLeague: Die größten Spieler der aktuellen Saison",
+   "zuletzt": {
+    "datum": "2024-12-19",
+    "headline": "Die Giganten der EuroLeague: Die größten Spieler der aktuellen Saison"
+   }
+  },
+  {
+   "titel": "Die höchsten NBA-Draft-Picks in der EuroLeague",
+   "ids": [
+    "1100553"
+   ],
+   "kategorie": "Sonstiges",
+   "liga": "EuroLeague",
+   "web_titel": "Viermal Madrid und ein Filmstar: Die höchsten NBA-Picks in der EuroLeague",
+   "zuletzt": {
+    "datum": "2026-04-17",
+    "headline": "Viermal Madrid und ein Filmstar: Die höchsten NBA-Picks in der EuroLeague"
+   }
+  },
+  {
+   "titel": "Spieler mit der meisten NBA-Erfahrung",
+   "ids": [
+    "1153745"
+   ],
+   "kategorie": "Sonstiges",
+   "liga": "EuroLeague",
+   "web_titel": "Zwei vor Dinwiddie: Die EL-Spieler mit der größten NBA-Erfahrung",
+   "zuletzt": {
+    "datum": "2025-10-30",
+    "headline": "Zwei vor Dinwiddie: Die EL-Spieler mit der größten NBA-Erfahrung"
+   }
+  },
+  {
+   "titel": "Die Center-Suche der Sixers: Warum es so kompliziert ist - und mögliche Kandidaten",
+   "ids": [
+    "1278428"
+   ],
+   "kategorie": "Zuletzt erschienen (nicht in Slidelist)",
+   "liga": "?",
+   "zuletzt": {
+    "datum": "2026-12-06",
+    "headline": "Die Center-Suche der Sixers: Warum es so kompliziert ist - und mögliche Kandidaten"
+   },
+   "web_titel": "Die Center-Suche der Sixers: Warum es so kompliziert ist - und mögliche Kandidaten"
+  },
+  {
+   "titel": "Schröder macht großen Sprung nach vorn: Der NBA-Re-Draft 2013",
+   "ids": [
+    "1179184"
+   ],
+   "kategorie": "Zuletzt erschienen (nicht in Slidelist)",
+   "liga": "?",
+   "zuletzt": {
+    "datum": "2026-12-06",
+    "headline": "Dennis Schröder macht großen Sprung nach vorn: Der NBA-Re-Draft 2013"
+   },
+   "web_titel": "Dennis Schröder macht großen Sprung nach vorn: Der NBA-Re-Draft 2013"
+  },
+  {
+   "titel": "Mehrere All Stars dabei: Die zehn heißesten Trade-Kandidaten der NBA",
+   "ids": [
+    "1277711"
+   ],
+   "kategorie": "Zuletzt erschienen (nicht in Slidelist)",
+   "liga": "?",
+   "zuletzt": {
+    "datum": "2026-12-05",
+    "headline": "Basketball - Mehrere All Stars dabei: Die zehn heißesten Trade-Kandidaten der NBA"
+   },
+   "web_titel": "Basketball - Mehrere All Stars dabei: Die zehn heißesten Trade-Kandidaten der NBA"
+  },
+  {
+   "titel": "Nur noch einer vor Flagg: Die Teenager mit den meisten Karrierepunkten",
+   "ids": [
+    "1271676"
+   ],
+   "kategorie": "Zuletzt erschienen (nicht in Slidelist)",
+   "liga": "?",
+   "zuletzt": {
+    "datum": "2026-12-05",
+    "headline": "Nur noch einer vor Cooper Flagg: Die Teenager mit den meisten Karrierepunkten"
+   },
+   "web_titel": "Nur noch einer vor Cooper Flagg: Die Teenager mit den meisten Karrierepunkten"
+  },
+  {
+   "titel": "Kein Fehlwurf! Diese NBA-Stars trafen noch mehr Dreier als da Silva",
+   "ids": [
+    "1277490"
+   ],
+   "kategorie": "Zuletzt erschienen (nicht in Slidelist)",
+   "liga": "?",
+   "zuletzt": {
+    "datum": "2026-12-03",
+    "headline": "Kein Fehlwurf! Diese NBA-Stars trafen noch mehr Dreier als Tristan da Silva"
+   },
+   "web_titel": "Kein Fehlwurf! Diese NBA-Stars trafen noch mehr Dreier als Tristan da Silva"
+  },
+  {
+   "titel": "Dirks 53-Punkte-Wahnsinn: Die Career-Highs der Deutschen in der NBA",
+   "ids": [
+    "1276937"
+   ],
+   "kategorie": "Zuletzt erschienen (nicht in Slidelist)",
+   "liga": "?",
+   "zuletzt": {
+    "datum": "2026-12-02",
+    "headline": "Basketball - Dirk Nowitzkis 53-Punkte-Wahnsinn: Die Career-Highs der Deutschen in der NBA"
+   },
+   "web_titel": "Basketball - Dirk Nowitzkis 53-Punkte-Wahnsinn: Die Career-Highs der Deutschen in der NBA"
+  },
+  {
+   "titel": "Harding überholt Giannis und Schröder: Die besten Leistungen einer WM-Qualifikation",
+   "ids": [
+    "1276848"
+   ],
+   "kategorie": "Zuletzt erschienen (nicht in Slidelist)",
+   "liga": "?",
+   "zuletzt": {
+    "datum": "2026-12-01",
+    "headline": "Basketball - Jerrick Harding überholt Giannis und Schröder: Die besten Leistungen der WM-Qualifikation"
+   },
+   "web_titel": "Basketball - Jerrick Harding überholt Giannis und Schröder: Die besten Leistungen der WM-Qualifikation"
+  },
+  {
+   "titel": "Ein starker Debütant, Wechselbad bei Kayil: DBB-Einzelkritik gegen Polen",
+   "ids": [
+    "1276665"
+   ],
+   "kategorie": "Zuletzt erschienen (nicht in Slidelist)",
+   "liga": "?",
+   "zuletzt": {
+    "datum": "2026-11-30",
+    "headline": "Deutschland-Basketball: Ein starker Debütant, Wechselbad bei Jack Kayil: DBB-Einzelkritik gegen Polen"
+   },
+   "web_titel": "Deutschland-Basketball: Ein starker Debütant, Wechselbad bei Jack Kayil: DBB-Einzelkritik gegen Polen"
+  },
+  {
+   "titel": "Deutschland mit Luft nach oben: Die Zuschauerzahlen der WM-Qualifikation",
+   "ids": [
+    "1276228"
+   ],
+   "kategorie": "Zuletzt erschienen (nicht in Slidelist)",
+   "liga": "?",
+   "zuletzt": {
+    "datum": "2026-11-30",
+    "headline": "DBB - Deutschland mit Luft nach oben: Die Zuschauerzahlen der WM-Qualifikation"
+   },
+   "web_titel": "DBB - Deutschland mit Luft nach oben: Die Zuschauerzahlen der WM-Qualifikation"
+  },
+  {
+   "titel": "Trade-Szenarien für Murray: Warum der Markt für den Ex-All-Star so klein ist",
+   "ids": [
+    "1273574"
+   ],
+   "kategorie": "Zuletzt erschienen (nicht in Slidelist)",
+   "liga": "?",
+   "zuletzt": {
+    "datum": "2026-11-29",
+    "headline": "Trade-Szenarien für Dejounte Murray: Warum der Markt für den Ex-All-Star so klein ist"
+   },
+   "web_titel": "Trade-Szenarien für Dejounte Murray: Warum der Markt für den Ex-All-Star so klein ist"
+  },
+  {
+   "titel": "Die 15 teuersten Basketball-Sammelkarten aller Zeiten",
+   "ids": [
+    "1169546"
+   ],
+   "kategorie": "Zuletzt erschienen (nicht in Slidelist)",
+   "liga": "?",
+   "zuletzt": {
+    "datum": "2026-11-28",
+    "headline": "Die 15 teuersten Basketball-Sammelkarten aller Zeiten"
+   },
+   "web_titel": "Die 15 teuersten Basketball-Sammelkarten aller Zeiten"
+  },
+  {
+   "titel": "Kayils gebrauchter Tag - und einer aus der zweiten Reihe empfiehlt sich",
+   "ids": [
+    "1275708"
+   ],
+   "kategorie": "Zuletzt erschienen (nicht in Slidelist)",
+   "liga": "?",
+   "zuletzt": {
+    "datum": "2026-11-27",
+    "headline": "Deutschland-Basketball: Jack Kayils gebrauchter Tag - und einer aus der zweiten Reihe empfiehlt sich"
+   },
+   "web_titel": "Deutschland-Basketball: Jack Kayils gebrauchter Tag - und einer aus der zweiten Reihe empfiehlt sich"
+  },
+  {
+   "titel": "Schröders Horrorabend: Als sich das DBB-Team gegen Lettland ins WM-Halbfinale zitterte",
+   "ids": [
+    "1275565"
+   ],
+   "kategorie": "Zuletzt erschienen (nicht in Slidelist)",
+   "liga": "?",
+   "zuletzt": {
+    "datum": "2026-11-27",
+    "headline": "Basketball - Dennis Schröders Horrorabend: Als sich das DBB-Team gegen Lettland ins WM-Halbfinale zitterte"
+   },
+   "web_titel": "Basketball - Dennis Schröders Horrorabend: Als sich das DBB-Team gegen Lettland ins WM-Halbfinale zitterte"
+  },
+  {
+   "titel": "Diese BBL-Stars sind für ihre Nationalteams unterwegs",
+   "ids": [
+    "1274370"
+   ],
+   "kategorie": "Zuletzt erschienen (nicht in Slidelist)",
+   "liga": "?",
+   "zuletzt": {
+    "datum": "2026-11-26",
+    "headline": "Diese BBL-Stars sind für ihre Nationalteams unterwegs"
+   },
+   "web_titel": "Diese BBL-Stars sind für ihre Nationalteams unterwegs"
+  },
+  {
+   "titel": "Der Form-Check der Nominierten: Wie es bei den DBB-Spielern in den Vereinen läuft",
+   "ids": [
+    "1273497"
+   ],
+   "kategorie": "Zuletzt erschienen (nicht in Slidelist)",
+   "liga": "?",
+   "zuletzt": {
+    "datum": "2026-11-25",
+    "headline": "Deutschland, Basketball - Der Form-Check der Nominierten: Wie es bei den DBB-Spielern in den Vereinen läuft"
+   },
+   "web_titel": "Deutschland, Basketball - Der Form-Check der Nominierten: Wie es bei den DBB-Spielern in den Vereinen läuft"
+  },
+  {
+   "titel": "Jordan mittendrin: Die schlechtesten Teams der NBA-Geschichte",
+   "ids": [
+    "1197725"
+   ],
+   "kategorie": "Zuletzt erschienen (nicht in Slidelist)",
+   "liga": "?",
+   "zuletzt": {
+    "datum": "2026-11-24",
+    "headline": "Michael Jordan mittendrin: Die schlechtesten Teams der NBA-Geschichte"
+   },
+   "web_titel": "Michael Jordan mittendrin: Die schlechtesten Teams der NBA-Geschichte"
+  },
+  {
+   "titel": "Wagner schon Top-10: Die besten Scorer der Magic-Historie",
+   "ids": [
+    "1274213"
+   ],
+   "kategorie": "Zuletzt erschienen (nicht in Slidelist)",
+   "liga": "?",
+   "zuletzt": {
+    "datum": "2026-11-23",
+    "headline": "Franz Wagner schon Top-10: Die besten Scorer der Geschichte der Orlando Magic"
+   },
+   "web_titel": "Franz Wagner schon Top-10: Die besten Scorer der Geschichte der Orlando Magic"
+  },
+  {
+   "titel": "30 Teams, 30 Baustellen: Wo die Problemzonen der Teams sind",
+   "ids": [
+    "1273223"
+   ],
+   "kategorie": "Zuletzt erschienen (nicht in Slidelist)",
+   "liga": "?",
+   "zuletzt": {
+    "datum": "2026-11-22",
+    "headline": "30 Teams, 30 Baustellen: Wo die Problemzonen der Teams sind"
+   },
+   "web_titel": "30 Teams, 30 Baustellen: Wo die Problemzonen der Teams sind"
+  },
+  {
+   "titel": "\"Point-Franz\" auf dem Vormarsch: Die besten Vorlagengeber der NBA",
+   "ids": [
+    "1273356"
+   ],
+   "kategorie": "Zuletzt erschienen (nicht in Slidelist)",
+   "liga": "?",
+   "zuletzt": {
+    "datum": "2026-11-21",
+    "headline": "\"Point-Franz\" auf dem Vormarsch: Die besten Vorlagengeber der NBA"
+   },
+   "web_titel": "\"Point-Franz\" auf dem Vormarsch: Die besten Vorlagengeber der NBA"
+  },
+  {
+   "titel": "Harden zieht an Kobe vorbei: Die Spieler mit den meisten 50-Punkte-Spielen",
+   "ids": [
+    "1269392"
+   ],
+   "kategorie": "Zuletzt erschienen (nicht in Slidelist)",
+   "liga": "?",
+   "zuletzt": {
+    "datum": "2026-11-21",
+    "headline": "James Harden überholt Kobe Bryant: Die Spieler mit den meisten 50-Punkte-Spielen"
+   },
+   "web_titel": "James Harden überholt Kobe Bryant: Die Spieler mit den meisten 50-Punkte-Spielen"
+  },
+  {
+   "titel": "Von Harper bis Wagner: Die aktuellen Brüderpaare der NBA",
+   "ids": [
+    "1206919"
+   ],
+   "kategorie": "Zuletzt erschienen (nicht in Slidelist)",
+   "liga": "?",
+   "zuletzt": {
+    "datum": "2026-11-20",
+    "headline": "Von Curry bis Wagner: Die aktuellen Brüderpaare der NBA"
+   },
+   "web_titel": "Von Curry bis Wagner: Die aktuellen Brüderpaare der NBA"
+  },
+  {
+   "titel": "Jordan nicht in den Top 3: Die Rookies mit den meisten Punkten in einem Spiel",
+   "ids": [
+    "1271270"
+   ],
+   "kategorie": "Zuletzt erschienen (nicht in Slidelist)",
+   "liga": "?",
+   "zuletzt": {
+    "datum": "2026-11-19",
+    "headline": "Jordan nicht in den Top 3: Die Rookies mit den meisten Punkten in einem Spiel"
+   },
+   "web_titel": "Jordan nicht in den Top 3: Die Rookies mit den meisten Punkten in einem Spiel"
+  },
+  {
+   "titel": "Harper rutscht aus, McCollum fehlt länger: Der NBA-Verletzungsmonitor",
+   "ids": [
+    "1266093"
+   ],
+   "kategorie": "Zuletzt erschienen (nicht in Slidelist)",
+   "liga": "?",
+   "zuletzt": {
+    "datum": "2026-11-19",
+    "headline": "Dylan Harper rutscht aus, CJ McCollum fehlt länger: Der NBA-Verletzungsmonitor"
+   },
+   "web_titel": "Dylan Harper rutscht aus, CJ McCollum fehlt länger: Der NBA-Verletzungsmonitor"
+  },
+  {
+   "titel": "Deutsche U22-Minuten in der BBL: Nationalspieler Kayil - und dann?",
+   "ids": [
+    "1272276"
+   ],
+   "kategorie": "Zuletzt erschienen (nicht in Slidelist)",
+   "liga": "?",
+   "zuletzt": {
+    "datum": "2026-11-17",
+    "headline": "BBL: Einsatzzeit für Youngster? Was hinter Jack Kayil noch kommt"
+   },
+   "web_titel": "BBL: Einsatzzeit für Youngster? Was hinter Jack Kayil noch kommt"
+  },
+  {
+   "titel": "Doncic jagt zwei Legenden: Die NBA-Spieler mit den meisten Punkten pro Spiel",
+   "ids": [
+    "1272189"
+   ],
+   "kategorie": "Zuletzt erschienen (nicht in Slidelist)",
+   "liga": "?",
+   "zuletzt": {
+    "datum": "2026-11-16",
+    "headline": "Luka Doncic jagt zwei Legenden: Die NBA-Spieler mit den meisten Punkten pro Spiel"
+   },
+   "web_titel": "Luka Doncic jagt zwei Legenden: Die NBA-Spieler mit den meisten Punkten pro Spiel"
+  },
+  {
+   "titel": "Deutsche Sensation auf Platz 1: Die besten und schlechtesten Dreierschützen der Saison",
+   "ids": [
+    "1271809"
+   ],
+   "kategorie": "Zuletzt erschienen (nicht in Slidelist)",
+   "liga": "?",
+   "zuletzt": {
+    "datum": "2026-11-16",
+    "headline": "Deutsche Sensation auf Platz 1: Die besten und schlechtesten Dreierschützen der Saison"
+   },
+   "web_titel": "Deutsche Sensation auf Platz 1: Die besten und schlechtesten Dreierschützen der Saison"
+  },
+  {
+   "titel": "Meiste Punkte (zweite Version)",
+   "ids": [
+    "1072881"
+   ],
+   "kategorie": "NBA Bestenlisten",
+   "liga": "NBA",
+   "hinweis": "Parallel-Slide zu 1062729",
+   "web_titel": "LeBron James' Rekord für die Ewigkeit? Die besten Punktesammler der Geschichte",
+   "zuletzt": {
+    "datum": "2026-02-23",
+    "headline": "LeBron James' Rekord für die Ewigkeit? Die besten Punktesammler der Geschichte"
+   }
+  },
+  {
+   "titel": "Meiste Punkte in den Playoffs (alte Version)",
+   "ids": [
+    "1114488"
+   ],
+   "kategorie": "NBA Playoff-Rekorde",
+   "liga": "NBA",
+   "hinweis": "Vorgänger von 1220565",
+   "web_titel": "Curry klettert in die Top 10: Die besten Punktesammler der NBA-Playoff-Historie",
+   "zuletzt": {
+    "datum": "2025-04-27",
+    "headline": "Curry klettert in die Top 10: Die besten Punktesammler der NBA-Playoff-Historie"
+   }
+  }
+ ],
+ "legenden": [
+  {
+   "name": "Alex English",
+   "geboren": "1954-01-05",
+   "liga": "NBA"
+  },
+  {
+   "name": "Gilbert Arenas",
+   "geboren": "1982-01-06",
+   "liga": "NBA",
+   "artikel": "1079900",
+   "hof": false
+  },
+  {
+   "name": "Muggsy Bogues",
+   "geboren": "1965-01-09",
+   "liga": "NBA",
+   "artikel": "1133754"
+  },
+  {
+   "name": "Dominique Wilkins",
+   "geboren": "1960-01-12",
+   "liga": "NBA"
+  },
+  {
+   "name": "Dwyane Wade",
+   "geboren": "1982-01-17",
+   "liga": "NBA"
+  },
+  {
+   "name": "Hakeem Olajuwon",
+   "geboren": "1963-01-21",
+   "liga": "NBA"
+  },
+  {
+   "name": "Detlef Schrempf",
+   "geboren": "1963-01-21",
+   "liga": "NBA",
+   "artikel": "1136033",
+   "hof": false
+  },
+  {
+   "name": "Mark Eaton",
+   "geboren": "1957-01-24",
+   "liga": "NBA",
+   "verstorben": true
+  },
+  {
+   "name": "Vince Carter",
+   "geboren": "1977-01-26",
+   "liga": "NBA"
+  },
+  {
+   "name": "Gregg Popovich",
+   "geboren": "1949-01-28",
+   "liga": "NBA"
+  },
+  {
+   "name": "Marc Gasol",
+   "geboren": "1985-01-29",
+   "liga": "NBA",
+   "hof": false
+  },
+  {
+   "name": "Vlade Divac",
+   "geboren": "1968-02-03",
+   "liga": "NBA"
+  },
+  {
+   "name": "Steve Nash",
+   "geboren": "1974-02-07",
+   "liga": "NBA"
+  },
+  {
+   "name": "Klay Thompson",
+   "geboren": "1990-02-08",
+   "liga": "NBA"
+  },
+  {
+   "name": "Bill Russell",
+   "geboren": "1934-02-12",
+   "liga": "NBA",
+   "verstorben": true
+  },
+  {
+   "name": "Michael Jordan",
+   "geboren": "1963-02-17",
+   "liga": "NBA"
+  },
+  {
+   "name": "Charles Barkley",
+   "geboren": "1963-02-20",
+   "liga": "NBA"
+  },
+  {
+   "name": "Jack Ramsay",
+   "geboren": "1925-02-21",
+   "liga": "NBA",
+   "verstorben": true
+  },
+  {
+   "name": "Julius Erving",
+   "geboren": "1950-02-22",
+   "liga": "NBA"
+  },
+  {
+   "name": "James Worthy",
+   "geboren": "1961-02-27",
+   "liga": "NBA"
+  },
+  {
+   "name": "Draymond Green",
+   "geboren": "1990-03-04",
+   "liga": "NBA"
+  },
+  {
+   "name": "Shaquille O'Neal",
+   "geboren": "1972-03-06",
+   "liga": "NBA"
+  },
+  {
+   "name": "Anthony Davis",
+   "geboren": "1993-03-11",
+   "liga": "NBA"
+  },
+  {
+   "name": "Stephen Curry",
+   "geboren": "1988-03-14",
+   "liga": "NBA"
+  },
+  {
+   "name": "Wes Unseld",
+   "geboren": "1946-03-14",
+   "liga": "NBA",
+   "verstorben": true
+  },
+  {
+   "name": "Pat Riley",
+   "geboren": "1945-03-20",
+   "liga": "NBA"
+  },
+  {
+   "name": "Jason Kidd",
+   "geboren": "1973-03-23",
+   "liga": "NBA"
+  },
+  {
+   "name": "Kyrie Irving",
+   "geboren": "1992-03-23",
+   "liga": "NBA"
+  },
+  {
+   "name": "Moses Malone",
+   "geboren": "1955-03-23",
+   "liga": "NBA",
+   "verstorben": true
+  },
+  {
+   "name": "Chris Bosh",
+   "geboren": "1984-03-24",
+   "liga": "NBA"
+  },
+  {
+   "name": "John Stockton",
+   "geboren": "1962-03-26",
+   "liga": "NBA"
+  },
+  {
+   "name": "Jerry Sloan",
+   "geboren": "1942-03-28",
+   "liga": "NBA",
+   "verstorben": true
+  },
+  {
+   "name": "Rick Barry",
+   "geboren": "1944-03-28",
+   "liga": "NBA"
+  },
+  {
+   "name": "Walt Frazier",
+   "geboren": "1945-03-29",
+   "liga": "NBA"
+  },
+  {
+   "name": "Jerry Lucas",
+   "geboren": "1940-03-30",
+   "liga": "NBA"
+  },
+  {
+   "name": "John Havlicek",
+   "geboren": "1940-04-08",
+   "liga": "NBA",
+   "verstorben": true
+  },
+  {
+   "name": "Paul Arizin",
+   "geboren": "1928-04-09",
+   "liga": "NBA",
+   "verstorben": true
+  },
+  {
+   "name": "Kareem Abdul-Jabbar",
+   "geboren": "1947-04-16",
+   "liga": "NBA"
+  },
+  {
+   "name": "Tim Duncan",
+   "geboren": "1976-04-25",
+   "liga": "NBA"
+  },
+  {
+   "name": "George Gervin",
+   "geboren": "1952-04-27",
+   "liga": "NBA"
+  },
+  {
+   "name": "Isiah Thomas",
+   "geboren": "1961-04-30",
+   "liga": "NBA"
+  },
+  {
+   "name": "Chris Paul",
+   "geboren": "1985-05-06",
+   "liga": "NBA"
+  },
+  {
+   "name": "Dennis Rodman",
+   "geboren": "1961-05-13",
+   "liga": "NBA"
+  },
+  {
+   "name": "Don Nelson",
+   "geboren": "1940-05-15",
+   "liga": "NBA",
+   "verstorben": true
+  },
+  {
+   "name": "Tony Parker",
+   "geboren": "1982-05-17",
+   "liga": "NBA"
+  },
+  {
+   "name": "Bill Fitch",
+   "geboren": "1934-05-19",
+   "liga": "NBA",
+   "verstorben": true
+  },
+  {
+   "name": "Dolph Schayes",
+   "geboren": "1928-05-19",
+   "liga": "NBA",
+   "verstorben": true
+  },
+  {
+   "name": "Kevin Garnett",
+   "geboren": "1976-05-19",
+   "liga": "NBA"
+  },
+  {
+   "name": "Tracy McGrady",
+   "geboren": "1979-05-24",
+   "liga": "NBA"
+  },
+  {
+   "name": "Bill Sharman",
+   "geboren": "1926-05-25",
+   "liga": "NBA",
+   "verstorben": true
+  },
+  {
+   "name": "Jerry West",
+   "geboren": "1938-05-28",
+   "liga": "NBA",
+   "verstorben": true
+  },
+  {
+   "name": "Carmelo Anthony",
+   "geboren": "1984-05-29",
+   "liga": "NBA"
+  },
+  {
+   "name": "Billy Cunningham",
+   "geboren": "1943-06-03",
+   "liga": "NBA"
+  },
+  {
+   "name": "Allen Iverson",
+   "geboren": "1975-06-07",
+   "liga": "NBA"
+  },
+  {
+   "name": "Peja Stojaković",
+   "geboren": "1977-06-09",
+   "liga": "NBA"
+  },
+  {
+   "name": "George Mikan",
+   "geboren": "1924-06-18",
+   "liga": "NBA",
+   "verstorben": true
+  },
+  {
+   "name": "Dirk Nowitzki",
+   "geboren": "1978-06-19",
+   "liga": "NBA"
+  },
+  {
+   "name": "Clyde Drexler",
+   "geboren": "1962-06-22",
+   "liga": "NBA"
+  },
+  {
+   "name": "Pete Maravich",
+   "geboren": "1947-06-22",
+   "liga": "NBA",
+   "verstorben": true
+  },
+  {
+   "name": "Sam Jones",
+   "geboren": "1933-06-24",
+   "liga": "NBA",
+   "verstorben": true
+  },
+  {
+   "name": "Willis Reed",
+   "geboren": "1942-06-25",
+   "liga": "NBA",
+   "verstorben": true
+  },
+  {
+   "name": "Hal Greer",
+   "geboren": "1936-06-26",
+   "liga": "NBA",
+   "verstorben": true
+  },
+  {
+   "name": "Kawhi Leonard",
+   "geboren": "1991-06-29",
+   "liga": "NBA"
+  },
+  {
+   "name": "John Kundla",
+   "geboren": "1916-07-03",
+   "liga": "NBA",
+   "verstorben": true
+  },
+  {
+   "name": "Pau Gasol",
+   "geboren": "1980-07-06",
+   "liga": "NBA"
+  },
+  {
+   "name": "Damian Lillard",
+   "geboren": "1990-07-15",
+   "liga": "NBA"
+  },
+  {
+   "name": "Chuck Daly",
+   "geboren": "1930-07-20",
+   "liga": "NBA",
+   "verstorben": true
+  },
+  {
+   "name": "Ray Allen",
+   "geboren": "1975-07-20",
+   "liga": "NBA"
+  },
+  {
+   "name": "Gary Payton",
+   "geboren": "1968-07-23",
+   "liga": "NBA"
+  },
+  {
+   "name": "Karl Malone",
+   "geboren": "1963-07-24",
+   "liga": "NBA"
+  },
+  {
+   "name": "Nate Thurmond",
+   "geboren": "1941-07-25",
+   "liga": "NBA",
+   "verstorben": true
+  },
+  {
+   "name": "Manu Ginóbili",
+   "geboren": "1977-07-28",
+   "liga": "NBA"
+  },
+  {
+   "name": "Patrick Ewing",
+   "geboren": "1962-08-05",
+   "liga": "NBA"
+  },
+  {
+   "name": "David Robinson",
+   "geboren": "1965-08-06",
+   "liga": "NBA"
+  },
+  {
+   "name": "Bob Cousy",
+   "geboren": "1928-08-09",
+   "liga": "NBA"
+  },
+  {
+   "name": "Red Holzman",
+   "geboren": "1920-08-10",
+   "liga": "NBA",
+   "verstorben": true
+  },
+  {
+   "name": "Magic Johnson",
+   "geboren": "1959-08-14",
+   "liga": "NBA"
+  },
+  {
+   "name": "Wilt Chamberlain",
+   "geboren": "1936-08-21",
+   "liga": "NBA",
+   "verstorben": true
+  },
+  {
+   "name": "Kobe Bryant",
+   "geboren": "1978-08-23",
+   "liga": "NBA",
+   "verstorben": true
+  },
+  {
+   "name": "Reggie Miller",
+   "geboren": "1965-08-24",
+   "liga": "NBA"
+  },
+  {
+   "name": "James Harden",
+   "geboren": "1989-08-26",
+   "liga": "NBA"
+  },
+  {
+   "name": "Stan Van Gundy",
+   "geboren": "1959-08-26",
+   "liga": "NBA"
+  },
+  {
+   "name": "Robert Parish",
+   "geboren": "1953-08-30",
+   "liga": "NBA"
+  },
+  {
+   "name": "Nate Archibald",
+   "geboren": "1948-09-02",
+   "liga": "NBA"
+  },
+  {
+   "name": "Yao Ming",
+   "geboren": "1980-09-12",
+   "liga": "NBA"
+  },
+  {
+   "name": "Larry Brown",
+   "geboren": "1940-09-14",
+   "liga": "NBA"
+  },
+  {
+   "name": "Elgin Baylor",
+   "geboren": "1934-09-16",
+   "liga": "NBA",
+   "verstorben": true
+  },
+  {
+   "name": "Phil Jackson",
+   "geboren": "1945-09-17",
+   "liga": "NBA"
+  },
+  {
+   "name": "Toni Kukoč",
+   "geboren": "1968-09-18",
+   "liga": "NBA"
+  },
+  {
+   "name": "Red Auerbach",
+   "geboren": "1917-09-20",
+   "liga": "NBA",
+   "verstorben": true
+  },
+  {
+   "name": "Bob McAdoo",
+   "geboren": "1951-09-25",
+   "liga": "NBA"
+  },
+  {
+   "name": "Scottie Pippen",
+   "geboren": "1965-09-25",
+   "liga": "NBA"
+  },
+  {
+   "name": "Steve Kerr",
+   "geboren": "1965-09-27",
+   "liga": "NBA"
+  },
+  {
+   "name": "Kevin Durant",
+   "geboren": "1988-09-29",
+   "liga": "NBA"
+  },
+  {
+   "name": "Derrick Rose",
+   "geboren": "1988-10-04",
+   "liga": "NBA"
+  },
+  {
+   "name": "Doc Rivers",
+   "geboren": "1961-10-13",
+   "liga": "NBA"
+  },
+  {
+   "name": "Paul Pierce",
+   "geboren": "1977-10-13",
+   "liga": "NBA"
+  },
+  {
+   "name": "Dave DeBusschere",
+   "geboren": "1940-10-16",
+   "liga": "NBA",
+   "verstorben": true
+  },
+  {
+   "name": "Dražen Petrović",
+   "geboren": "1964-10-22",
+   "liga": "NBA",
+   "verstorben": true
+  },
+  {
+   "name": "Dave Cowens",
+   "geboren": "1948-10-25",
+   "liga": "NBA"
+  },
+  {
+   "name": "Lenny Wilkens",
+   "geboren": "1937-10-28",
+   "liga": "NBA",
+   "verstorben": true
+  },
+  {
+   "name": "Erik Spoelstra",
+   "geboren": "1970-11-01",
+   "liga": "NBA"
+  },
+  {
+   "name": "Bill Walton",
+   "geboren": "1952-11-05",
+   "liga": "NBA",
+   "verstorben": true
+  },
+  {
+   "name": "Russell Westbrook",
+   "geboren": "1988-11-12",
+   "liga": "NBA"
+  },
+  {
+   "name": "Elvin Hayes",
+   "geboren": "1945-11-17",
+   "liga": "NBA"
+  },
+  {
+   "name": "Earl Monroe",
+   "geboren": "1944-11-21",
+   "liga": "NBA"
+  },
+  {
+   "name": "Dave Bing",
+   "geboren": "1943-11-24",
+   "liga": "NBA"
+  },
+  {
+   "name": "Oscar Robertson",
+   "geboren": "1938-11-24",
+   "liga": "NBA"
+  },
+  {
+   "name": "Giannis Antetokounmpo",
+   "geboren": "1994-12-06",
+   "liga": "NBA"
+  },
+  {
+   "name": "Larry Bird",
+   "geboren": "1956-12-07",
+   "liga": "NBA"
+  },
+  {
+   "name": "Dwight Howard",
+   "geboren": "1985-12-08",
+   "liga": "NBA"
+  },
+  {
+   "name": "Bob Pettit",
+   "geboren": "1932-12-12",
+   "liga": "NBA",
+   "verstorben": true
+  },
+  {
+   "name": "Kevin McHale",
+   "geboren": "1957-12-19",
+   "liga": "NBA"
+  },
+  {
+   "name": "Arvydas Sabonis",
+   "geboren": "1964-12-19",
+   "liga": "NBA"
+  },
+  {
+   "name": "LeBron James",
+   "geboren": "1984-12-30",
+   "liga": "NBA"
+  },
+  {
+   "name": "Vasilije Micić",
+   "geboren": "1994-01-13",
+   "liga": "EuroLeague All-25"
+  },
+  {
+   "name": "Kostas Sloukas",
+   "geboren": "1990-01-15",
+   "liga": "EuroLeague All-25"
+  },
+  {
+   "name": "Giorgos Printezis",
+   "geboren": "1985-02-22",
+   "liga": "EuroLeague All-25"
+  },
+  {
+   "name": "Luka Dončić",
+   "geboren": "1999-02-28",
+   "liga": "EuroLeague All-25"
+  },
+  {
+   "name": "Dejan Bodiroga",
+   "geboren": "1973-03-02",
+   "liga": "EuroLeague All-25"
+  },
+  {
+   "name": "Šarūnas Jasikevičius",
+   "geboren": "1976-03-05",
+   "liga": "EuroLeague All-25"
+  },
+  {
+   "name": "Miloš Teodosić",
+   "geboren": "1987-03-19",
+   "liga": "EuroLeague All-25"
+  },
+  {
+   "name": "Edy Tavares",
+   "geboren": "1992-03-22",
+   "liga": "EuroLeague All-25"
+  },
+  {
+   "name": "Rudy Fernández",
+   "geboren": "1985-04-04",
+   "liga": "EuroLeague All-25"
+  },
+  {
+   "name": "Dimitris Diamantidis",
+   "geboren": "1980-05-06",
+   "liga": "EuroLeague All-25"
+  },
+  {
+   "name": "Thodoris Papaloukas",
+   "geboren": "1977-05-08",
+   "liga": "EuroLeague All-25"
+  },
+  {
+   "name": "Sergio Rodríguez",
+   "geboren": "1986-06-12",
+   "liga": "EuroLeague All-25"
+  },
+  {
+   "name": "Juan Carlos Navarro",
+   "geboren": "1980-06-13",
+   "liga": "EuroLeague All-25"
+  },
+  {
+   "name": "Nikola Vujčić",
+   "geboren": "1978-06-14",
+   "liga": "EuroLeague All-25"
+  },
+  {
+   "name": "Anthony Parker",
+   "geboren": "1975-06-19",
+   "liga": "EuroLeague All-25"
+  },
+  {
+   "name": "Nando de Colo",
+   "geboren": "1987-06-23",
+   "liga": "EuroLeague All-25"
+  },
+  {
+   "name": "Manu Ginóbili",
+   "geboren": "1977-07-28",
+   "liga": "EuroLeague All-25"
+  },
+  {
+   "name": "Vassilis Spanoulis",
+   "geboren": "1982-08-07",
+   "liga": "EuroLeague All-25"
+  },
+  {
+   "name": "Mike James",
+   "geboren": "1990-08-18",
+   "liga": "EuroLeague All-25"
+  },
+  {
+   "name": "Bogdan Bogdanović",
+   "geboren": "1992-08-18",
+   "liga": "EuroLeague All-25"
+  },
+  {
+   "name": "Kyle Hines",
+   "geboren": "1986-09-02",
+   "liga": "EuroLeague All-25"
+  },
+  {
+   "name": "Ramūnas Šiškauskas",
+   "geboren": "1978-09-10",
+   "liga": "EuroLeague All-25"
+  },
+  {
+   "name": "Shane Larkin",
+   "geboren": "1992-10-02",
+   "liga": "EuroLeague All-25"
+  },
+  {
+   "name": "Sergio Llull",
+   "geboren": "1987-11-15",
+   "liga": "EuroLeague All-25"
+  },
+  {
+   "name": "Michael Batiste",
+   "geboren": "1977-11-21",
+   "liga": "EuroLeague All-25"
+  }
+ ],
+ "geburtstage_dbb": [
+  {
+   "name": "Christian Welp",
+   "datum": "01-02",
+   "jahr": 1964
+  },
+  {
+   "name": "Heiko Schaffartzik",
+   "datum": "01-03",
+   "jahr": 1984
+  },
+  {
+   "name": "Leonie Fiebich",
+   "datum": "01-10",
+   "jahr": 2000
+  },
+  {
+   "name": "Michael Koch",
+   "datum": "01-13",
+   "jahr": 1966
+  },
+  {
+   "name": "David Krämer",
+   "datum": "01-14",
+   "jahr": 1997
+  },
+  {
+   "name": "Norris Agbakoko",
+   "datum": "01-16",
+   "jahr": 2000
+  },
+  {
+   "name": "Jonas Mattisseck",
+   "datum": "01-16",
+   "jahr": 2000
+  },
+  {
+   "name": "Johannes Herber",
+   "datum": "01-17",
+   "jahr": 1983
+  },
+  {
+   "name": "Gunther Behnke",
+   "datum": "01-19",
+   "jahr": 1963
+  },
+  {
+   "name": "Detlef Schrempf",
+   "datum": "01-21",
+   "jahr": 1963
+  },
+  {
+   "name": "Robin Benzing",
+   "datum": "01-25",
+   "jahr": 1989
+  },
+  {
+   "name": "Jack Kayil",
+   "datum": "01-27",
+   "jahr": 2006
+  },
+  {
+   "name": "Maxi Kleber",
+   "datum": "01-29",
+   "jahr": 1992
+  },
+  {
+   "name": "Maik Zirbes",
+   "datum": "01-29",
+   "jahr": 1990
+  },
+  {
+   "name": "Robin Amaize",
+   "datum": "01-31",
+   "jahr": 1994
+  },
+  {
+   "name": "Leon Kratzer",
+   "datum": "02-04",
+   "jahr": 1997
+  },
+  {
+   "name": "Per Günther",
+   "datum": "02-05",
+   "jahr": 1988
+  },
+  {
+   "name": "Johannes Thiemann",
+   "datum": "02-09",
+   "jahr": 1994
+  },
+  {
+   "name": "Luisa Geiselsöder",
+   "datum": "02-10",
+   "jahr": 2000
+  },
+  {
+   "name": "Stephen Arigbabu",
+   "datum": "02-15",
+   "jahr": 1972
+  },
+  {
+   "name": "Paul Zipser",
+   "datum": "02-18",
+   "jahr": 1994
+  },
+  {
+   "name": "Alex King",
+   "datum": "02-20",
+   "jahr": 1985
+  },
+  {
+   "name": "Nyara Sabally",
+   "datum": "02-26",
+   "jahr": 2000
+  },
+  {
+   "name": "Patrick Heckmann",
+   "datum": "02-27",
+   "jahr": 1992
+  },
+  {
+   "name": "Chris Sengfelder",
+   "datum": "02-28",
+   "jahr": 1995
+  },
+  {
+   "name": "Patrick Femerling",
+   "datum": "03-04",
+   "jahr": 1975
+  },
+  {
+   "name": "Henrik Rödl",
+   "datum": "03-04",
+   "jahr": 1969
+  },
+  {
+   "name": "Robert Garrett",
+   "datum": "03-18",
+   "jahr": 1977
+  },
+  {
+   "name": "Louis Olinde",
+   "datum": "03-19",
+   "jahr": 1998
+  },
+  {
+   "name": "Shawn Bradley",
+   "datum": "03-22",
+   "jahr": 1972
+  },
+  {
+   "name": "Nelson Weidemann",
+   "datum": "03-25",
+   "jahr": 1999
+  },
+  {
+   "name": "Annika Soltau",
+   "datum": "03-25",
+   "jahr": 2005
+  },
+  {
+   "name": "Uwe Blab",
+   "datum": "03-26",
+   "jahr": 1962
+  },
+  {
+   "name": "Christian Anderson Jr.",
+   "datum": "04-02",
+   "jahr": 2006
+  },
+  {
+   "name": "Daniel Theis",
+   "datum": "04-04",
+   "jahr": 1992
+  },
+  {
+   "name": "Armin Andres",
+   "datum": "04-05",
+   "jahr": 1959
+  },
+  {
+   "name": "Stephan Baeck",
+   "datum": "04-12",
+   "jahr": 1965
+  },
+  {
+   "name": "Karim Jallow",
+   "datum": "04-13",
+   "jahr": 1997
+  },
+  {
+   "name": "Henning Harnisch",
+   "datum": "04-15",
+   "jahr": 1968
+  },
+  {
+   "name": "Robin Christen",
+   "datum": "04-19",
+   "jahr": 1991
+  },
+  {
+   "name": "Vladimir Bogojevic",
+   "datum": "04-20",
+   "jahr": 1976
+  },
+  {
+   "name": "Nino Garris",
+   "datum": "04-21",
+   "jahr": 1979
+  },
+  {
+   "name": "Justus Hollatz",
+   "datum": "04-21",
+   "jahr": 2001
+  },
+  {
+   "name": "Malte Delow",
+   "datum": "04-22",
+   "jahr": 2001
+  },
+  {
+   "name": "Joel Aminu",
+   "datum": "04-23",
+   "jahr": 1997
+  },
+  {
+   "name": "Satou Sabally",
+   "datum": "04-25",
+   "jahr": 1998
+  },
+  {
+   "name": "Moritz Wagner",
+   "datum": "04-26",
+   "jahr": 1997
+  },
+  {
+   "name": "Chris Kaman",
+   "datum": "04-28",
+   "jahr": 1982
+  },
+  {
+   "name": "Akeem Vargas",
+   "datum": "04-29",
+   "jahr": 1990
+  },
+  {
+   "name": "Philipp Schwethelm",
+   "datum": "05-01",
+   "jahr": 1989
+  },
+  {
+   "name": "Hurl Beechum",
+   "datum": "05-02",
+   "jahr": 1973
+  },
+  {
+   "name": "Isaiah Hartenstein",
+   "datum": "05-05",
+   "jahr": 1998
+  },
+  {
+   "name": "Denis Wucherer",
+   "datum": "05-07",
+   "jahr": 1973
+  },
+  {
+   "name": "Mithat Demirel",
+   "datum": "05-10",
+   "jahr": 1978
+  },
+  {
+   "name": "Tristan da Silva",
+   "datum": "05-15",
+   "jahr": 2001
+  },
+  {
+   "name": "Romy Bär",
+   "datum": "05-17",
+   "jahr": 1987
+  },
+  {
+   "name": "Ismet Akpinar",
+   "datum": "05-22",
+   "jahr": 1995
+  },
+  {
+   "name": "Joshua Obiesie",
+   "datum": "05-23",
+   "jahr": 2000
+  },
+  {
+   "name": "Marie Gülich",
+   "datum": "05-28",
+   "jahr": 1994
+  },
+  {
+   "name": "Frieda Bühner",
+   "datum": "05-28",
+   "jahr": 2004
+  },
+  {
+   "name": "Hansi Gnad",
+   "datum": "06-04",
+   "jahr": 1963
+  },
+  {
+   "name": "Kai Nürnberger",
+   "datum": "06-07",
+   "jahr": 1966
+  },
+  {
+   "name": "Bastian Doreth",
+   "datum": "06-08",
+   "jahr": 1989
+  },
+  {
+   "name": "Niels Giffey",
+   "datum": "06-08",
+   "jahr": 1991
+  },
+  {
+   "name": "Steffen Hamann",
+   "datum": "06-14",
+   "jahr": 1981
+  },
+  {
+   "name": "Lucca Staiger",
+   "datum": "06-14",
+   "jahr": 1988
+  },
+  {
+   "name": "Demond Greene",
+   "datum": "06-15",
+   "jahr": 1979
+  },
+  {
+   "name": "Dirk Nowitzki",
+   "datum": "06-19",
+   "jahr": 1978
+  },
+  {
+   "name": "Alexis Peterson",
+   "datum": "06-20",
+   "jahr": 1995
+  },
+  {
+   "name": "Linda Fröhlich",
+   "datum": "06-23",
+   "jahr": 1979
+  },
+  {
+   "name": "Jan Jagla",
+   "datum": "06-25",
+   "jahr": 1981
+  },
+  {
+   "name": "Mahir Agva",
+   "datum": "06-26",
+   "jahr": 1996
+  },
+  {
+   "name": "Sonja Greinacher",
+   "datum": "07-01",
+   "jahr": 1992
+  },
+  {
+   "name": "Elias Harris",
+   "datum": "07-06",
+   "jahr": 1989
+  },
+  {
+   "name": "Misan Haldin",
+   "datum": "07-07",
+   "jahr": 1982
+  },
+  {
+   "name": "Ademola Okulaja",
+   "datum": "07-10",
+   "jahr": 1975
+  },
+  {
+   "name": "Sven Schultze",
+   "datum": "07-11",
+   "jahr": 1978
+  },
+  {
+   "name": "Andreas Obst",
+   "datum": "07-13",
+   "jahr": 1996
+  },
+  {
+   "name": "Kay Bruhnke",
+   "datum": "07-15",
+   "jahr": 2001
+  },
+  {
+   "name": "Marlies Askamp",
+   "datum": "08-07",
+   "jahr": 1970
+  },
+  {
+   "name": "Dylan Osetkowski",
+   "datum": "08-08",
+   "jahr": 1996
+  },
+  {
+   "name": "Michael Pappert",
+   "datum": "08-15",
+   "jahr": 1957
+  },
+  {
+   "name": "Norbert Thimm",
+   "datum": "08-21",
+   "jahr": 1949
+  },
+  {
+   "name": "Franz Wagner",
+   "datum": "08-27",
+   "jahr": 2001
+  },
+  {
+   "name": "Tim Ohlbrecht",
+   "datum": "08-30",
+   "jahr": 1988
+  },
+  {
+   "name": "Anne Breitreiner",
+   "datum": "09-07",
+   "jahr": 1984
+  },
+  {
+   "name": "Heike Roth",
+   "datum": "09-08",
+   "jahr": 1968
+  },
+  {
+   "name": "Dennis Schröder",
+   "datum": "09-15",
+   "jahr": 1993
+  },
+  {
+   "name": "Oscar da Silva",
+   "datum": "09-21",
+   "jahr": 1998
+  },
+  {
+   "name": "Alexandra Wilke",
+   "datum": "09-29",
+   "jahr": 1996
+  },
+  {
+   "name": "Johannes Voigtmann",
+   "datum": "09-30",
+   "jahr": 1992
+  },
+  {
+   "name": "Michael Rataj",
+   "datum": "10-12",
+   "jahr": 2023,
+   "pruefen": "Geburtsjahr unplausibel"
+  },
+  {
+   "name": "Mike Jackel",
+   "datum": "10-19",
+   "jahr": 1959
+  },
+  {
+   "name": "Svenja Brunckhorst",
+   "datum": "10-19",
+   "jahr": 1991
+  },
+  {
+   "name": "Robert Maras",
+   "datum": "10-20",
+   "jahr": 1978
+  },
+  {
+   "name": "Danilo Barthel",
+   "datum": "10-24",
+   "jahr": 1991
+  },
+  {
+   "name": "Anton Gavel",
+   "datum": "10-24",
+   "jahr": 1984
+  },
+  {
+   "name": "Tibor Pleiß",
+   "datum": "11-02",
+   "jahr": 1989
+  },
+  {
+   "name": "Karsten Tadda",
+   "datum": "11-02",
+   "jahr": 1988
+  },
+  {
+   "name": "Isaac Bonga",
+   "datum": "11-08",
+   "jahr": 1999
+  },
+  {
+   "name": "Emily Bessoir",
+   "datum": "11-19",
+   "jahr": 2001
+  },
+  {
+   "name": "Pascal Roller",
+   "datum": "11-20",
+   "jahr": 1976
+  },
+  {
+   "name": "Lina Sontag",
+   "datum": "11-24",
+   "jahr": 2003
+  },
+  {
+   "name": "Marko Pesic",
+   "datum": "12-06",
+   "jahr": 1976
+  },
+  {
+   "name": "Till Pape",
+   "datum": "12-10",
+   "jahr": 1997
+  },
+  {
+   "name": "Jörg Lütcke",
+   "datum": "12-12",
+   "jahr": 1975
+  },
+  {
+   "name": "Nick Weiler-Babb",
+   "datum": "12-12",
+   "jahr": 1995
+  },
+  {
+   "name": "Martina Kehrenberg",
+   "datum": "12-30",
+   "jahr": 1966
+  },
+  {
+   "name": "Maodo Lo",
+   "datum": "12-31",
+   "jahr": 1992
+  }
+ ]
+}

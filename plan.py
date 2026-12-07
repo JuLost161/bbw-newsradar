@@ -1,0 +1,534 @@
+"""Themenplan: Wochenplan der Redaktion mit den relevanten Spielen je Tag, eingetragenen Themen und KI-Vorschlägen.
+
+- Spiele: Vorschau aus den vorhandenen Quellen (results.py/sources: NBA, NCAA mit Deutschen, EuroLeague, EuroCup, BBL,
+  BCL/FEC, G League …), Zeitfenster hier 8 Tage statt 3; dazu BBL, Pokal und DBBL aus dem Spielkalender von
+  basketball-world.news (der kennt die ganze Woche, aber keine Uhrzeiten). Zwischengespeichert 3 Stunden.
+  Vergangene Tage der Woche: die relevanten Ergebnisse aus site/feed.json.
+- Einträge: kommen über ntfy (<feedback-topic>-plan) von der Website und werden hier dauerhaft in data/plan.json
+  gesichert (ntfy hebt Nachrichten nur etwa 12 Stunden auf). Mit Artikel-ID wird ein Eintrag automatisch „online“,
+  sobald der Artikel in den eigenen Schlagzeilen auftaucht (themen.py merkt sich 60 Tage).
+- Vorschläge je Tag: Nachdreh zu relevanten Spielen des Vortags, Anlässe aus dem Ereignis-Kalender und die
+  KI-Themen aus themen.py (am Fälligkeitstag, sonst heute). Alle tragen Merkmale und lernen über
+  feedback.Learner("thema"): Übernehmen = relevant (wie Note 2), Verwerfen = nicht relevant (wie Note 6), Noten 1–6.
+  Selbst eingetragene Themen zählen ebenfalls als „relevant“ (Format, deutsche Namen im Titel, Wettbewerb).
+Ausgabe: site/plan.json.
+"""
+import json, os, re, sys, time, urllib.request
+from collections import defaultdict
+from datetime import date, datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+DATA = os.path.join(HERE, "data", "plan.json")
+OUT = os.path.join(HERE, "site", "plan.json")
+SCHED = os.path.join(HERE, ".cache", "plan_spiele.json")
+FEED = os.path.join(HERE, "site", "feed.json")
+THEMEN = os.path.join(HERE, "site", "themen.json")
+EREIG = os.path.join(HERE, "site", "ereignisse.json")
+TSTATE = os.path.join(HERE, "data", "themen_state.json")
+BER = ZoneInfo("Europe/Berlin")
+NOW = datetime.now(BER)
+TODAY = NOW.date()
+FORMATE = ["Nachdreh", "Story", "Analyse", "Interview", "Porträt", "Kommentar", "Slide", "SEO", "Sonstiges"]
+KAL_LIGEN = {"bbl": "BBL", "bbl-pokal": "BBL-Pokal", "frauen-bbl": "DBBL", "dbbl": "DBBL"}
+
+
+def load(path, default):
+    try:
+        return json.load(open(path, encoding="utf-8"))
+    except Exception:
+        return default
+
+
+def berlin_day(iso):
+    t = datetime.fromisoformat(iso.replace("Z", "+00:00"))
+    if t.tzinfo is None:
+        t = t.replace(tzinfo=timezone.utc)
+    return t.astimezone(BER)
+
+
+# ---------------------------------------------------------------- Spiele der Woche
+def month_end(d, plus=0):
+    """Letzter Tag des Monats von d, verschoben um plus Monate."""
+    y, m = d.year + (d.month - 1 + plus + 1) // 12, (d.month - 1 + plus + 1) % 12 + 1
+    return date(y, m, 1) - timedelta(days=1)
+
+
+def schedule(cfg):
+    cache = load(SCHED, {})
+    if cache.get("t", 0) > time.time() - 3 * 3600 and cache.get("tag") == TODAY.isoformat():
+        return cache["spiele"]
+    import importlib, upcoming, results, ncaa_scan
+    horizon = (month_end(TODAY, 1) - TODAY).days + 1  # bis Ende des nächsten Monats vorladen
+    upcoming.HOURS = horizon * 24
+    rc = cfg["results"]
+    now = datetime.now(timezone.utc)
+    days = [(now + timedelta(days=k)).astimezone(timezone(timedelta(hours=-5))).strftime("%Y%m%d") for k in range(0, horizon + 1)]
+    for job in (lambda: results.espn("nba", "NBA", days),
+                lambda: results.espn("mens-college-basketball", "NCAA", days[:9], set(ncaa_scan.players(rc))),
+                lambda: results.euroleague("E", "EuroLeague", rc["season_year"], now, now),
+                lambda: results.euroleague("U", "EuroCup", rc["season_year"], now, now)):
+        try:
+            job()
+        except Exception as e:
+            print("Spielplan-Quelle fehlgeschlagen:", str(e)[:80])
+    for mod in results.OFFICIAL:
+        try:
+            importlib.import_module("sources." + mod).fetch(now - timedelta(minutes=1), now)
+        except Exception as e:
+            print("Spielplan-Quelle", mod, "fehlgeschlagen:", str(e)[:80])
+    pv = results.preview(rc, results.remember_teams({}), {})
+    out = defaultdict(list)
+    seen = []
+    for u in pv:
+        d = berlin_day(u["start"])
+        out[d.date().isoformat()].append({"key": u["key"], "comp": u["comp"], "zeit": d.strftime("%H:%M"), "home": u["home"], "away": u["away"],
+                                          "deutsche": u["germans"]["home"] + u["germans"]["away"], "score": u["score"], "link": u.get("link", ""), "note": u.get("note", "")})
+        seen.append((d.date().isoformat(), results.tokens(u["home"]), results.tokens(u["away"])))
+    try:  # BBL, Pokal, DBBL der ganzen Woche aus dem BBW-Spielkalender
+        cal = results.bbw_calendar([TODAY + timedelta(days=k) for k in range(0, horizon)])
+        fids = set()
+        for c in cal:
+            comp = KAL_LIGEN.get(c["league"])
+            de = "deutschland" in results.norm(c["home"] + " " + c["away"])
+            if (not comp and not de) or c["score"] or c["fid"] in fids:
+                continue
+            fids.add(c["fid"])
+            th, ta = results.tokens(c["home"]), results.tokens(c["away"])
+            if any(d == c["day"] and th & h and ta & a for d, h, a in seen):
+                continue
+            out[c["day"]].append({"key": "bbw-" + c["fid"], "comp": comp or "Nationalteam", "zeit": "", "home": c["home"], "away": c["away"],
+                                  "deutsche": [], "score": 70 if de else 55 if comp in ("BBL", "BBL-Pokal") else 35, "link": c["url"], "note": c.get("label", "")})
+    except Exception as e:
+        print("BBW-Spielkalender nicht lesbar:", str(e)[:80])
+    for d in out:
+        out[d].sort(key=lambda g: (g["zeit"] or "99", -g["score"]))
+    os.makedirs(os.path.dirname(SCHED), exist_ok=True)
+    json.dump({"t": time.time(), "tag": TODAY.isoformat(), "spiele": out}, open(SCHED, "w", encoding="utf-8"), ensure_ascii=False)
+    return out
+
+
+def past_games(feed):
+    """Relevante Ergebnisse der letzten Tage (für die Tage der laufenden Woche, die schon vorbei sind)."""
+    out = defaultdict(list)
+    for g in feed.get("results", []):
+        if g.get("score", 0) < 35:
+            continue
+        d = berlin_day(g["start"])
+        out[d.date().isoformat()].append({"key": g["key"], "comp": g["comp"], "zeit": d.strftime("%H:%M"), "home": g["home"]["name"], "away": g["away"]["name"],
+                                          "ergebnis": "%d:%d" % (g["home"]["score"], g["away"]["score"]),
+                                          "deutsche": [p["name"] for p in sorted((g.get("germans") or []), key=lambda p: -(p.get("gs") or 0)) if not p.get("dnp")][:4],
+                                          "score": g["score"], "link": g.get("link", ""), "bericht": bool(g.get("covered"))})
+    return out
+
+
+# ---------------------------------------------------------------- Einträge
+def pull_entries(cfg, db):
+    topic = cfg["feedback"]["topic"] + "-plan"
+    try:
+        url = "https://ntfy.sh/%s/json?poll=1&since=%s" % (topic, db.get("since") or "12h")
+        lines = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "bbw-newsradar"}), timeout=20).read().decode("utf-8").splitlines()
+    except Exception as e:
+        print("Themenplan: ntfy nicht erreichbar:", str(e)[:80])
+        return 0
+    n = 0
+    ent = db.setdefault("eintraege", {})
+    for ln in lines:
+        try:
+            m = json.loads(ln)
+            if m.get("event") != "message":
+                continue
+            e = json.loads(m["message"])
+            eid, t = str(e.get("id", ""))[:40], int(e.get("t") or m["time"] * 1000)  # datum „speicher“ = Themenspeicher ohne Termin
+            if not eid or (eid in ent and ent[eid]["t"] >= t):
+                continue
+            if e.get("op") == "del":
+                ent[eid] = {"id": eid, "t": t, "geloescht": True}
+            else:
+                ent[eid] = {"id": eid, "t": t, "datum": str(e.get("datum", ""))[:10], "titel": str(e.get("titel", ""))[:200],
+                            "format": e.get("format") if e.get("format") in FORMATE else "Sonstiges",
+                            "artikel": re.sub(r"\D", "", str(e.get("artikel") or ""))[:9], "ki": str(e.get("ki") or "")[:40],
+                            "feat": [str(f)[:80] for f in (e.get("feat") or [])][:12], "verschoben": min(99, int(e.get("verschoben") or 0))}
+            db["since"] = max(int(db.get("since") or 0), int(m["time"]))
+            n += 1
+        except Exception:
+            continue
+    cut = (TODAY - timedelta(days=60)).isoformat()
+    db["eintraege"] = {k: v for k, v in ent.items() if v.get("geloescht") and v["t"] > (time.time() - 3 * 86400) * 1000 or not v.get("geloescht") and v.get("datum", "") >= cut}
+    return n
+
+
+def link_articles(db):
+    """Artikel-ID -> online (Datum, Headline) aus den eigenen Schlagzeilen."""
+    own = {}
+    for h in load(TSTATE, {}).get("eigene", []):
+        m = re.search(r"(\d{6,})$", h["url"])
+        if m:
+            own[m.group(1)] = h
+    for e in db.get("eintraege", {}).values():
+        h = own.get(e.get("artikel") or "")
+        if h:
+            e["online"] = {"datum": h["datum"], "headline": h["title"]}
+
+
+NBA_TEAMS = ("hawks celtics nets hornets bulls cavaliers cavs mavericks mavs nuggets pistons warriors rockets pacers clippers lakers grizzlies "
+             "heat bucks timberwolves wolves pelicans knicks thunder magic 76ers sixers suns blazers kings spurs raptors jazz wizards").split()
+EL_TEAMS = ("hapoel maccabi mailand milan olimpia real barcelona barça fenerbahce fenerbahçe efes panathinaikos olympiacos partizan zvezda "
+            "monaco zalgiris baskonia valencia virtus bologna paris asvel dubai").split()
+
+
+def entry_features(cfg, e, stars):
+    """Merkmale eines selbst eingetragenen Themas in derselben Sprache wie die KI-Vorschläge (typ:, fmt:, ger:, star:, comp:)."""
+    people = set(p for p in cfg.get("german_people", {}) if " " in p) | set(p for p in cfg.get("results", {}).get("german_players", {}) if " " in p)
+    t = e["titel"].lower()
+    def find(names):
+        last = {}
+        for p in names:
+            last.setdefault(p.split()[-1].lower(), []).append(p)
+        # voller Name im Titel, sonst Nachname nur, wenn er eindeutig ist (nicht „Wagner“ für beide Brüder)
+        return [p for p in names if p.lower() in t] or [ps[0] for ln, ps in last.items() if len(ps) == 1 and re.search(r"\b%s\b" % re.escape(ln), t)]
+    ger, star = find(sorted(people)), find(sorted(stars - people))
+    words = set(re.findall(r"[\wäöüßçš]+", t))
+    comp = "NBA" if words & set(NBA_TEAMS) or "nba" in words or star else "EuroLeague" if words & set(EL_TEAMS) or "euroleague" in words else "BBL" if "bbl" in words else None
+    fmt = e["format"]
+    team = None
+    try:
+        import themen
+        for tm in load(os.path.join(HERE, ".cache", "teams.json"), {}).get("teams", []):
+            if re.search(r"\b(%s)" % "|".join(re.escape(k.lower()) for k in themen.team_keys(tm)), t):
+                team = tm; break
+    except Exception:
+        pass
+    lage = "wende" if "aus der krise" in t else "krise" if "krise" in t or "abstieg" in t else "hoch" if re.search(r"höhenflug|lauf\b|serie", t) else None
+    typ = "slide" if fmt == "Slide" else "person" if ger or fmt in ("Porträt", "Interview") else "team" if team or lage else "geschichte"
+    feat = ["typ:" + typ, "fmt:" + fmt, "quelle:plan"] + (["fmt:Slide-Update"] if fmt == "Slide" and e.get("artikel") else [])
+    feat += ["ger:" + p for p in ger][:3] + ["star:" + p for p in star][:2] + (["comp:" + (team["comp"] if team else comp)] if team or comp else [])
+    feat += (["team:" + team["name"]] if team else []) + (["lage:" + lage] if lage else [])
+    return feat
+
+
+def learn_from_entries(cfg, db):
+    """Selbst eingetragene Themen (ohne KI-Vorschlag) als Signal „relevant“ ins Feedback (kind thema)."""
+    import feedback
+    th = load(os.path.join(HERE, "site", "themen.json"), {})
+    stars = {f[5:] for x in th.get("themen", []) for f in x.get("feat", []) if f.startswith("star:") and " " in f} \
+        | {k for k in cfg.get("stars", {}) if " " in k} | {"Victor Wembanyama", "Dylan Harper"}
+    fb = feedback.load()
+    known = {e.get("mid") for e in fb["events"]}
+    added = 0
+    for e in db.get("eintraege", {}).values():
+        if e.get("geloescht") or e.get("ki") or "plan-" + e["id"] in known:
+            continue
+        fb["events"].append({"mid": "plan-" + e["id"], "t": int(e["t"] / 1000), "id": e["id"], "kind": "thema", "grade": None, "label": None,
+                             "comment": "", "feat": entry_features(cfg, e, stars), "parts": {}, "title": e["titel"], "score": None, "done": True,
+                             "removed": None, "reasons": None, "ki": None})
+        added += 1
+    if added:
+        json.dump(fb, open(feedback.PATH, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    return added
+
+
+# ---------------------------------------------------------------- Saison-Fahrplan (wiederkehrende Serien)
+SAISON = os.path.join(HERE, ".cache", "saison.json")
+ANKER_NAME = {"nba_start": "NBA-Saisonstart", "nba_mitte": "Hälfte der NBA-Hauptrunde", "nba_ende": "Ende der NBA-Hauptrunde", "play_in": "Play-In",
+              "playoffs": "Playoff-Start", "finals_ende": "Ende der Finals", "ncaa_turnier": "Start March Madness", "ncaa_ende": "NCAA-Finale",
+              "nba_cup_halbfinale": "NBA-Cup-Halbfinals", "nba_cup_finale": "NBA-Cup-Finale", "weihnachten": "Christmas Games",
+              "trade_deadline": "Trade-Deadline", "all_star": "All-Star Game", "bbl_pokal_ff": "Pokal-Final-Four", "el_ff": "EuroLeague Final Four",
+              "draft": "NBA-Draft", "free_agency": "Start Free Agency", "bbl_start": "BBL-Saisonstart", "el_start": "EuroLeague-Start", "dbb_turnier": "DBB-Turnier"}
+SONDER = {}  # Datum -> Spielplan-Hinweis (z. B. „NBA Paris Game“)
+
+
+def _espn_types(liga, jahr):
+    url = "https://sports.core.api.espn.com/v2/sports/basketball/leagues/%s/seasons/%d/types?lang=en" % (liga, jahr)
+    get = lambda u: json.load(urllib.request.urlopen(urllib.request.Request(u.replace("http:", "https:"), headers={"User-Agent": "Mozilla/5.0"}), timeout=20))
+    return {t["name"]: (t["startDate"][:10], t["endDate"][:10]) for t in (get(it["$ref"]) for it in get(url).get("items", []))}
+
+
+def saison_anker(cfg, games):
+    """Offizielle Ankerdaten: ESPN-Saisonkalender (NBA, NCAA), Sondertermine aus dem Spielplan, Rest aus config „fahrplan“ (Feld anker)."""
+    cache = load(SAISON, {})
+    if cache.get("t", 0) < time.time() - 7 * 86400:
+        try:
+            a = {}
+            for jahr in (TODAY.year, TODAY.year + 1):
+                nba, ncaa = _espn_types("nba", jahr), _espn_types("mens-college-basketball", jahr)
+                if "Regular Season" in nba:
+                    s0, s1 = nba["Regular Season"]
+                    mitte = date.fromisoformat(s0) + (date.fromisoformat(s1) - date.fromisoformat(s0)) / 2
+                    # ESPN-Enddaten sind exklusiv (07:00 UTC des Folgetags) -> einen Tag abziehen
+                    minus = lambda d: (date.fromisoformat(d) - timedelta(days=1)).isoformat()
+                    a.update({"nba_start": a.get("nba_start", []) + [s0], "nba_mitte": a.get("nba_mitte", []) + [mitte.isoformat()],
+                              "nba_ende": a.get("nba_ende", []) + [minus(s1)]})
+                    if "Play-In Season" in nba:
+                        a.setdefault("play_in", []).append(nba["Play-In Season"][0])
+                    if "Postseason" in nba:
+                        a.setdefault("playoffs", []).append(nba["Postseason"][0]); a.setdefault("finals_ende", []).append(minus(nba["Postseason"][1]))
+                if "Postseason" in ncaa:
+                    a.setdefault("ncaa_turnier", []).append(ncaa["Postseason"][0]); a.setdefault("ncaa_ende", []).append(minus(ncaa["Postseason"][1]))
+            cache = {"t": time.time(), "anker": {k: sorted(set(v)) for k, v in a.items()}}
+            json.dump(cache, open(SAISON, "w", encoding="utf-8"))
+        except Exception as e:
+            print("Themenplan: Saisonkalender nicht erreichbar:", str(e)[:80])
+    anker = {k: list(v) for k, v in cache.get("anker", {}).items()}
+    for d, gs in games.items():
+        for g in gs:
+            if g.get("comp") != "NBA":
+                continue
+            note = g.get("note") or ""
+            if re.search(r"cup.*(semi|halb)", note, re.I):
+                anker.setdefault("nba_cup_halbfinale", []).append(d)
+            elif re.search(r"cup.*(championship|final)", note, re.I):
+                anker.setdefault("nba_cup_finale", []).append(d)
+            elif re.search(r"\b(paris|london|berlin|manchester|mexico|europe)\b.*game", note, re.I):
+                anker.setdefault("nba_ausland", []).append(d)
+                SONDER[d] = note
+            if d[5:] == "12-25":
+                anker.setdefault("weihnachten", []).append(d)
+    for f in cfg.get("fahrplan", []) + cfg.get("termine", []):
+        if f.get("anker"):
+            anker.setdefault(f["anker"], []).append(f["datum"])
+    return {k: sorted(set(v)) for k, v in anker.items()}
+
+
+def serien(cfg, days, games):
+    """Vorschläge aus den wiederkehrenden Serien (config „serien“), jeweils relativ zum offiziellen Ankerdatum."""
+    anker = saison_anker(cfg, games)
+    out = defaultdict(list)
+    for sv in cfg.get("serien", []):
+        for a in anker.get(sv["anker"], []):
+            d = (date.fromisoformat(a) + timedelta(days=sv["tage"])).isoformat()
+            if d not in days:
+                continue
+            n = abs(sv["tage"])
+            rel = "am Tag selbst" if not n else "%d %s %s" % (n, "Tag" if n == 1 else "Tage", "vorher" if sv["tage"] < 0 else "danach")
+            name = SONDER.get(a) or ANKER_NAME.get(sv["anker"], sv["anker"].replace("_", " "))
+            titel = sv["titel"].replace("NBA in Europa", SONDER[a]) if a in SONDER else sv["titel"]
+            out[d].append({"id": ("se-%s-%s-%s" % (sv["anker"], a, re.sub(r"[^a-z]", "", sv["titel"].lower())[:6]))[:40], "typ": "Serie", "format": sv["format"],
+                           "titel": titel, "warum": ["Wiederkehrende Serie: %s am %s.%s. (%s), Datum offiziell" % (name, a[8:10], a[5:7], rel)],
+                           "score": 62, "feat": ["typ:serie", "fmt:" + sv["format"], "comp:" + sv.get("liga", ""), "serie:" + sv["anker"]]})
+    return out, anker
+
+
+def de_name(n):
+    """Deutsche Schreibweise für Titel (die Quellen liefern „FC Bayern Munich“)."""
+    return re.sub(r"\bMunich\b", "München", n or "")
+
+
+def suggestions(cfg, days, games, feed, ereig, themen, L):
+    out = defaultdict(list)
+    alle = dict(games)
+    for d, gs in past_games(feed).items():
+        alle.setdefault(d, gs)
+    for d in days:
+        prev = (date.fromisoformat(d) - timedelta(days=1)).isoformat()
+        # Europapokal-Spiele deutscher Klubs (Bayern, Alba …) bekommen immer einen Nachdreh, auch jenseits der Top 4
+        el = [g for g in alle.get(prev, []) if g["comp"] in EUROPA and re.search(DE_KLUBS, g["home"] + " " + g["away"], re.I)]
+        for g in el + [g for g in sorted(alle.get(prev, []), key=lambda g: -g["score"])[:4] if g not in el]:
+            if not (g in el or g["deutsche"] or g["comp"] in ("BBL", "BBL-Pokal", "DBBL", "Nationalteam") or g["score"] >= 75):
+                continue  # Nachdreh nur mit deutschem Bezug oder bei echten Topspielen
+            if g.get("bericht") and not g["deutsche"] and g not in el:
+                continue
+            out[d].append({"id": ("nd-" + g["key"])[:40], "typ": "Nachdreh", "format": "Nachdreh", "titel": "Nachdreh: %s – %s" % (de_name(g["home"]), de_name(g["away"])),
+                           "warum": ["Spiel am Vortag (%s %s)" % (g["comp"], g.get("ergebnis") or g["zeit"])] + (["Deutsche: " + ", ".join(g["deutsche"][:3])] if g["deutsche"] else []),
+                           "score": min(95, 40 + g["score"] // 2), "feat": ["typ:nachdreh", "fmt:Nachdreh", "comp:" + g["comp"]] + ["ger:" + n for n in g["deutsche"][:3]]})
+    # SEO am Spieltag: „Wer zeigt …?“ zu jedem EuroLeague-Spiel eines deutschen Klubs (in der Redaktion Routine, ~220-mal im Plan)
+    for d in days:
+        for g in alle.get(d, []):
+            if g.get("ergebnis") or g["comp"] != "EuroLeague" or not re.search(DE_KLUBS, g["home"] + " " + g["away"], re.I):
+                continue
+            klub = next(t for t in (g["home"], g["away"]) if re.search(DE_KLUBS, t, re.I))
+            out[d].append({"id": ("seo-" + g["key"])[:40], "typ": "SEO", "format": "SEO", "titel": "Wer zeigt %s – %s heute live im TV und Stream?" % (de_name(g["home"]), de_name(g["away"])),
+                           "warum": ["EuroLeague-Spiel mit %s%s" % (de_name(klub), ", " + g["zeit"] + " Uhr" if g.get("zeit") else ""), "Routine: zu jedem EuroLeague-Spiel von Bayern und Alba"],
+                           "score": 72, "feat": ["typ:seo", "fmt:SEO", "comp:EuroLeague", "team:" + klub]})
+    # Vorlauf-Storys: Deutsche vor ihrem Spiel (Nachtspiele schon am Vortag), je Spieler höchstens einmal in 4 Tagen
+    prom = cfg.get("results", {}).get("german_players", {})
+    own = load(os.path.join(HERE, "data", "themen_state.json"), {}).get("eigene", [])
+    cand = []
+    for d in sorted(alle):
+        for g in alle.get(d, []):
+            if g.get("ergebnis") or not g["deutsche"]:
+                continue
+            tag = (date.fromisoformat(d) - timedelta(days=1)).isoformat() if g.get("zeit") and g["zeit"] < "07:00" else d
+            if tag not in days or tag < TODAY.isoformat():
+                continue
+            p = max(g["deutsche"], key=lambda p: prom.get(p, 0.3))  # je Spiel der prominenteste Deutsche
+            w = prom.get(p, 0.3)
+            if w < 0.45 and g["comp"] not in ("NBA", "EuroLeague", "Nationalteam"):
+                continue
+            ln = p.split()[-1].lower()
+            if any(ln in h.get("title", "").lower() and abs((date.fromisoformat(h["datum"][:10]) - date.fromisoformat(tag)).days) <= 2 for h in own):
+                continue  # gerade erst über ihn geschrieben
+            when = "heute Nacht %s Uhr" % g["zeit"] if tag != d else ("heute %s Uhr" % g["zeit"] if g.get("zeit") else "heute")
+            cand.append((tag, p, {"id": ("vs-%s-%s" % (re.sub(r"[^a-z]", "", p.lower())[:14], g["key"]))[:40], "typ": "Vorlauf", "format": "Story",
+                                  "titel": "%s vor %s – %s" % (p, de_name(g["home"]), de_name(g["away"])),
+                                  "warum": ["Spiel %s (%s)" % (when, g["comp"]), "Story am Spieltag statt nur Nachdreh danach"],
+                                  "score": min(90, 35 + g["score"] // 3 + round(w * 20)),
+                                  "feat": ["typ:person", "fmt:Story", "ger:" + p, "comp:" + g["comp"], "anlass:spiel"]}))
+    seen = defaultdict(list)
+    adj = lambda x: x["score"] + (L.adjust(x["feat"], x["titel"])[0] if L else 0)  # Auswahl schon mit dem Gelernten
+    for tag, p, x in sorted(cand, key=lambda c: -adj(c[2])):
+        if sum(1 for y in out[tag] if y["typ"] == "Vorlauf") >= 3 or any(abs((date.fromisoformat(tag) - date.fromisoformat(t2)).days) < 4 for t2 in seen[p]):
+            continue  # höchstens drei je Tag, je Spieler höchstens einmal in 4 Tagen
+        seen[p].append(tag)
+        out[tag].append(x)
+    ser, _ = serien(cfg, days, games)
+    for d, xs in ser.items():
+        out[d].extend(xs)
+    today = TODAY.isoformat()
+    for t in themen.get("themen", []):
+        d = t.get("faellig") if t.get("faellig") and t["faellig"] >= today else today
+        if d not in days:
+            continue
+        fmt = {"Slide-Update": "Slide"}.get(t["format"], t["format"])
+        out[d].append({"id": t["id"], "typ": "KI-Thema", "format": fmt, "titel": t.get("headline") or t["titel"], "arbeitstitel": t["titel"],
+                       "warum": t["warum"], "blickwinkel": t.get("blickwinkel"), "parts": t["parts"], "score": t["score"], "feat": t["feat"]})
+    # Wochenende: in der Regel nur eine Slide pro Tag -> je Wochenendtag zwei Slide-Kandidaten aus den KI-Themen
+    sl = [t for t in sorted(themen.get("themen", []), key=lambda t: -t["score"]) if t["format"] in ("Slide", "Slide-Update")]
+    wk = [d for d in days if date.fromisoformat(d).weekday() >= 5]
+    for i, d in enumerate(wk):
+        for t in sl[2 * i:2 * i + 2] or sl[:2]:
+            out[d] = [x for x in out[d] if x["id"] != t["id"]]
+            out[d].append({"id": t["id"], "typ": "Wochenend-Slide", "format": "Slide", "titel": t.get("headline") or t["titel"], "arbeitstitel": t["titel"],
+                           "warum": ["Wochenende: in der Regel eine Slide pro Tag"] + t["warum"][:2], "parts": t["parts"], "score": t["score"] + 10, "feat": t["feat"]})
+    for d in out:
+        for s in out[d]:
+            if L and s["typ"] not in ("KI-Thema", "Wochenend-Slide"):  # KI-Themen sind schon in themen.py angepasst
+                pts, why = L.adjust(s["feat"], s["titel"])
+                s["score"] = max(0, min(99, round(s["score"] + pts)))
+            if L:
+                s["mark"] = L.mark(s["id"])
+        out[d].sort(key=lambda s: -s["score"])
+    return out
+
+
+DE_KLUBS = r"bayern|m(ü|ue|u)nchen|munich|alba|\bulm\b|bonn|ludwigsburg|oldenburg|w(ü|ue|u)rzburg|bamberg|chemnitz|niners|rostock|seawolves|g(ö|oe|o)ttingen|braunschweig|" \
+           r"hamburg|towers|heidelberg|vechta|rasta|trier|gladiators|wei(ß|ss)enfels|\bmbc\b|frankfurt|skyliners|bayreuth|jena|hagen|crailsheim|giessen|gießen"
+EUROPA = ("EuroLeague", "EuroCup", "Champions League", "FIBA Europe Cup")
+
+
+GRUPPEN = [("NBA", ("NBA",)), ("BBL", ("BBL", "BBL-Pokal")), ("Nationalteam", ("Nationalteam", "Nationalteams")),
+           ("Europapokal", EUROPA), ("Frauen", ("DBBL", "WNBA")), ("NCAA", ("NCAA",))]
+
+
+def nba_relevanz(cfg, db, games=None):
+    """Welche NBA-Teams gerade ziehen – laufend neu berechnet statt fester Liste:
+    aktuelle Teams der Deutschen (letztes Spiel, wechselt also mit jedem Trade), eigene Artikel der letzten 60 Tage
+    und eingetragene Themen (beides mit Zerfall: was vor zwei Monaten lief, zählt kaum noch)."""
+    import math
+    teams = [x for x in load(os.path.join(HERE, ".cache", "teams.json"), {}).get("teams", []) if x["comp"] == "NBA"]
+    st = load(TSTATE, {})
+    prom = cfg.get("results", {}).get("german_players", {})
+    pts, why = defaultdict(float), defaultdict(list)
+    full = {t["name"]: t["kurz"] for t in teams}
+    cur = {}
+    for name, gs in st.get("spiele", {}).items():
+        nba = sorted((v for v in gs.values() if v.get("comp") == "NBA" and v.get("team")), key=lambda v: v["datum"])
+        if nba and (TODAY - date.fromisoformat(nba[-1]["datum"])).days <= 30:
+            cur[name] = full.get(nba[-1]["team"], nba[-1]["team"].split()[-1])
+    # dazu die kommenden Spiele: das Team, das bei einem Deutschen in allen Partien vorkommt, ist sein aktuelles
+    seen = defaultdict(lambda: defaultdict(int))
+    for gs in (games or {}).values():
+        for g in gs:
+            if g.get("comp") == "NBA":
+                for n in g.get("deutsche", []):
+                    for side in ("home", "away"):
+                        seen[n][full.get(g.get(side), (g.get(side) or "").split()[-1])] += 1
+    for n, c in seen.items():
+        k, m = max(c.items(), key=lambda kv: kv[1])
+        if m >= 2 and list(c.values()).count(m) == 1:
+            cur[n] = k
+    for name, k in cur.items():
+        pts[k] += 40 + 40 * prom.get(name, 0.3)
+        why[k].append(name)
+    rx = {t["kurz"]: re.compile(r"\b(%s)\b" % "|".join(re.escape(x) for x in [t["kurz"]] + (["Blazers"] if t["kurz"] == "Trail Blazers" else [])), re.I) for t in teams}
+    hits = defaultdict(int)
+    texte = [(h["datum"][:10], h.get("title", "")) for h in st.get("eigene", [])] + \
+            [(e.get("datum", ""), e.get("titel", "")) for e in db.get("eintraege", {}).values() if not e.get("geloescht")]
+    for d, title in texte:
+        try:
+            age = abs((TODAY - date.fromisoformat(d)).days)
+        except ValueError:
+            continue
+        if age > 60:
+            continue
+        for k, r in rx.items():
+            if r.search(title):
+                pts[k] += 6 * math.exp(-age / 30)
+                hits[k] += 1
+    for k, n in hits.items():
+        why[k].append("%d× im Plan/in Artikeln" % n)
+    return {k: {"punkte": round(v, 1), "warum": why[k]} for k, v in sorted(pts.items(), key=lambda kv: -kv[1])}
+
+
+def nba_top(cfg, db, games=None):
+    """NBA-Teams, die ein Spiel zum Topspiel machen: die aktuell relevantesten (nba_relevanz, höchstens acht mit
+    nennenswerter Punktzahl) und die acht bilanzbesten Teams."""
+    rel = nba_relevanz(cfg, db, games)
+    zug = {k: v["punkte"] for k, v in list(rel.items())[:8] if v["punkte"] >= 12}
+    try:
+        t = [x for x in json.load(open(os.path.join(HERE, ".cache", "teams.json"), encoding="utf-8"))["teams"] if x["comp"] == "NBA"]
+        best = {x["kurz"] for x in sorted(t, key=lambda x: -(x["w"] / max(1, x["w"] + x["l"])))[:8]}
+    except Exception:
+        best = set()
+    return zug, best, {k: rel[k] for k in zug}
+
+
+def wichtig(g, top):
+    """Gruppe (Reihenfolge der Termine), deutsche Klubs und ob das Spiel hervorgehoben wird."""
+    comp = g["comp"]
+    g["gruppe"] = next((n for n, cs in GRUPPEN if comp in cs or (n == "Europapokal" and comp.startswith("Champions"))), "Weitere")
+    g["de_klub"] = [side for side in ("home", "away") if re.search(DE_KLUBS, g.get(side) or "", re.I)]
+    if g["gruppe"] in ("BBL", "Nationalteam"):
+        return True
+    if g["gruppe"] == "Europapokal":
+        return bool(g["de_klub"]) or (comp == "EuroLeague" and bool(g.get("deutsche")))
+    if comp == "NBA":
+        zug, best = top[0], top[1]
+        nick = lambda n: ("Trail Blazers" if n.endswith("Blazers") else n.split()[-1]) if n else ""
+        ts = {nick(g.get("home")), nick(g.get("away"))}
+        cup = bool(re.search(r"cup|final|playoff", g.get("note") or "", re.I))
+        g["rang"] = round((100 if g.get("deutsche") else 0) + 60 * cup + sum(min(60, zug.get(t, 0)) for t in ts) + 15 * len(ts & best) + g.get("score", 0))
+        return bool(g.get("deutsche")) or bool(ts & set(zug)) or len(ts & best) == 2 or cup
+    return False
+
+
+# ---------------------------------------------------------------- Lauf
+def run():
+    cfg = json.load(open(os.path.join(HERE, "config.json"), encoding="utf-8"))
+    db = load(DATA, {"eintraege": {}})
+    new = pull_entries(cfg, db)
+    link_articles(db)
+    try:
+        gelernt = learn_from_entries(cfg, db)
+    except Exception as e:
+        gelernt = 0
+        print("Themenplan: Lernen aus Einträgen fehlgeschlagen:", str(e)[:80])
+    try:
+        import feedback
+        L = feedback.Learner("thema")
+    except Exception:
+        L = None
+    feed = load(FEED, {})
+    games = schedule(cfg)
+    start = min(TODAY.replace(day=1), TODAY - timedelta(days=TODAY.weekday()))
+    days = [(start + timedelta(days=k)).isoformat() for k in range((month_end(TODAY, 1) - start).days + 1)]  # aktueller und nächster Monat
+    vor = suggestions(cfg, [d for d in days if d >= TODAY.isoformat()], games, feed, load(EREIG, {}), load(THEMEN, {}), L)
+    past = past_games(feed)
+    tage = {d: {"spiele": games.get(d) or past.get(d) or [], "vorschlaege": vor.get(d, []), "wochenende": date.fromisoformat(d).weekday() >= 5} for d in days}
+    top = nba_top(cfg, db, games)
+    for t in tage.values():
+        for g in t["spiele"]:
+            g["wichtig"] = wichtig(g, top)
+    os.makedirs(os.path.dirname(DATA), exist_ok=True)
+    json.dump(db, open(DATA, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    out = {"stand": NOW.isoformat(timespec="minutes"), "formate": FORMATE, "tage": tage, "nba_relevant": top[2],
+           "eintraege": sorted([e for e in db["eintraege"].values() if not e.get("geloescht")], key=lambda e: (e["datum"], e["t"])),
+           "geloescht": [e["id"] for e in db["eintraege"].values() if e.get("geloescht")]}
+    json.dump(out, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    print("Themenplan:", new, "neue Einträge,", len(out["eintraege"]), "insgesamt,", gelernt, "gelernt ·",
+          sum(len(v["spiele"]) for v in tage.values()), "Spiele ·", sum(len(v["vorschlaege"]) for v in tage.values()), "Vorschläge")
+
+
+if __name__ == "__main__":
+    run()

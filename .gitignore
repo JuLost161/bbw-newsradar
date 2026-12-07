@@ -6,3 +6,6 @@ __pycache__/
 site/merk.json
 site/briefing.json
 entwuerfe/
+site/plan.json
+site/themen.json
+site/ereignisse.json

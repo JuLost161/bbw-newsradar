@@ -157,6 +157,18 @@ class Learner:
                 self.f[ft][0 if w > 0 else 1] += abs(w)
             pos += max(w, 0); neg += max(-w, 0)
         self.r0 = (pos + 1) / (pos + neg + 2)
+        self.done = sum(1 for e in self.state.values() if (e["done"] or e["removed"]) and not e["grade"])
+        if kind == "thema":
+            # Themenplan: Eigene Einträge sind fast nur positive Signale. Gegen eine neutrale Basis gemessen heißt das:
+            # Was den eigenen Entscheidungen ähnelt (Format, Typ, Spieler, Team), steigt; Unbekanntes bleibt neutral.
+            self.r0 = min(self.r0, 0.6)
+        # Themenplan: Lernbasis aus dem Redaktions-Themenplan seit 2024 (historie.py) – was regelmäßig vorkommt, bekommt Bonus
+        self.hist = {}
+        if kind == "thema":
+            try:
+                self.hist = json.load(open(os.path.join(HERE, "data", "historie.json"), encoding="utf-8")).get("punkte", {})
+            except Exception:
+                pass
         self.weights = self._fit([e for e in graded if e.get("parts")])
         try:
             self.rules = [r for r in json.load(open(RULES, encoding="utf-8")) if r.get("kind", "news") == kind]
@@ -187,7 +199,7 @@ class Learner:
     def adjust(self, feats, title=""):
         """Lernwert in Punkten (Merkmale ±15, Regeln zusätzlich) und die stärksten Gründe."""
         out = []
-        if self.n + self.covered * IMPLICIT >= 3:
+        if self.n + self.covered * IMPLICIT + getattr(self, "done", 0) >= 3:
             m = 4.0
             for ft in set(feats):
                 p, n = self.f.get(ft, (0, 0))
@@ -195,6 +207,9 @@ class Learner:
                     continue
                 rate = (p + m * self.r0) / (p + n + m)
                 out.append((ft, 30 * (rate - self.r0)))
+        hs = sorted(((ft, self.hist[ft]) for ft in set(feats) if ft in self.hist), key=lambda x: -x[1])
+        if hs:
+            out.append(("Themenplan seit 2024: " + ", ".join(ft.split(":", 1)[1] for ft, _ in hs[:2]), max(-8, min(8, sum(p for _, p in hs)))))
         total = max(-15, min(15, sum(d for _, d in out)))
         fs, tl = set(feats), title.lower()
         has = lambda c: (c[6:].lower() in tl) if c.startswith("title:") else c in fs
