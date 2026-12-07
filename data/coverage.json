@@ -619,5 +619,212 @@
 "C": 15
 },
 "score": 25
+},
+{
+"id": "22a78f93b3",
+"t": "2026-12-07T07:54:55.967726+00:00",
+"title": "76ers consider signing former LeBron James star teammate",
+"bbw": "Um Stars zu entlasten: 76ers auf der Suche nach mehr Tiefe",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:BasketNews.com",
+"star:LeBron"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 20,
+"S": 10,
+"Q": 8,
+"C": 15
+},
+"score": 83
+},
+{
+"id": "7eac893f77",
+"t": "2026-12-07T07:54:55.967726+00:00",
+"title": "FC Bayern gegen Bonn: Spielbericht",
+"bbw": "BBL - Niels Giffey sticht von der Bank: FC Bayern München beendet Siegesserie der Telekom Baskets Bonn",
+"feat": [
+"comp:BBL",
+"type:Meldung",
+"src:FC Bayern",
+"ger:FC Bayern"
+],
+"parts": {
+"G": 30,
+"K": 14,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 40
+},
+{
+"id": "b913d374c4",
+"t": "2026-12-07T07:54:55.967726+00:00",
+"title": "Doncic, Reaves lead Lakers past Thunder in 1st meeting since playoffs",
+"bbw": "Caruso tragisch in den Schlusssekunden: Lakers gewinnen Krimi in OKC",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:theScore",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 8,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 6,
+"C": 6
+},
+"score": 32
+},
+{
+"id": "20b660665b",
+"t": "2026-12-07T07:54:55.967726+00:00",
+"title": "Dejounte Murray denies rumors about why he wanted to leave the Pelicans",
+"bbw": "\"Hat mich verletzt\": Murray wehrt sich gegen Charakter-Vorwürfe",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 8,
+"C": 10
+},
+"score": 29
+},
+{
+"id": "3229d902ca",
+"t": "2026-12-07T07:54:55.967726+00:00",
+"title": "‘Unwatchable,’ ‘Thank Goodness We Have the Browns’ — Cleveland Fans Fed Up With Cavaliers As Magic Hand Donovan Mitchell and Co. 5th Loss in 6 Games",
+"bbw": "NBA - Franz Wagner mit Gala im Schlussviertel: Orlando Magic setzen Siegesserie in Cleveland fort",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:Yahoo Sports"
+],
+"parts": {
+"G": 14,
+"K": 15,
+"T": 8,
+"S": 0,
+"Q": 6,
+"C": 0
+},
+"score": 29
+},
+{
+"id": "e5be714d63",
+"t": "2026-12-07T07:54:55.967726+00:00",
+"title": "Magic 118-105 Cavaliers (6 Dec, 2026) Play-by-Play",
+"bbw": "NBA - Franz Wagner mit Gala im Schlussviertel: Orlando Magic setzen Siegesserie in Cleveland fort",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:ESPN"
+],
+"parts": {
+"G": 16,
+"K": 15,
+"T": 8,
+"S": 0,
+"Q": 9,
+"C": 15
+},
+"score": 27
+},
+{
+"id": "30e1879cb8",
+"t": "2026-12-07T07:54:55.967726+00:00",
+"title": "Jontay Porter says NBA knew about his gambling prior to Raptors signing",
+"bbw": "\"Die NBA wusste davon\": Lebenslang gesperrter Spieler erhebt brisante Vorwürfe",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:ESPN"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 20,
+"S": 0,
+"Q": 9,
+"C": 6
+},
+"score": 26
+},
+{
+"id": "c940089db8",
+"t": "2026-12-07T07:54:55.967726+00:00",
+"title": "Steinbach Leads Swarm Past Blue Coats",
+"bbw": "30-Punkte-Gala: Hannes Steinbach überzeugt weiter in der G League",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Wisevoter",
+"ger:Steinbach"
+],
+"parts": {
+"G": 26,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 21
+},
+{
+"id": "0aa7ccd43e",
+"t": "2026-12-07T07:54:55.967726+00:00",
+"title": "NBA Cup Semifinals Set As Celtics, Grizzlies Advance",
+"bbw": "NBA Cup: Das sind die Halbfinals - Paarungen und Termine",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Hoops Rumors",
+"star:Jayson Tatum"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 7,
+"C": 0
+},
+"score": 21
+},
+{
+"id": "5e426276c0",
+"t": "2026-12-07T07:54:55.967726+00:00",
+"title": "DBBL-Pokal: DBBL-Pokal: Alba-Basketballerinnen ziehen ins Viertelfinale ein",
+"bbw": "DBBL - ALBA Berlin zieht nach Sieg gegen Herner TC ins Pokal-Viertelfinale ein",
+"feat": [
+"comp:ProA/DBBL",
+"type:Meldung",
+"src:sportschau.de",
+"ger:DBBL"
+],
+"parts": {
+"G": 18,
+"K": 8,
+"T": 8,
+"S": 0,
+"Q": 8,
+"C": 0
+},
+"score": 18
 }
 ]
