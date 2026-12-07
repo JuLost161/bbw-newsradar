@@ -1415,5 +1415,67 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "b98e772f3b",
+"t": "2026-12-07T10:50:45.888973+00:00",
+"title": "Magic 118-105 Cavaliers (Dec 6, 2026) Final Score",
+"bbw": "\"Hebt das Spiel auf neues Niveau\": Tristan da Silva adelt Franz Wagner | NBA, Orlando Magic",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:ESPN"
+],
+"parts": {
+"G": 16,
+"K": 15,
+"T": 8,
+"S": 0,
+"Q": 9,
+"C": 15
+},
+"score": 52
+},
+{
+"id": "5b10a6d990",
+"t": "2026-12-07T10:50:45.888973+00:00",
+"title": "Franz Wagner's Walk‑Off Interview in Cleveland",
+"bbw": "\"Hebt das Spiel auf neues Niveau\": Tristan da Silva adelt Franz Wagner | NBA, Orlando Magic",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NBA.com",
+"ger:Franz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 6
+},
+"score": 34
+},
+{
+"id": "69a2063686",
+"t": "2026-12-07T10:50:45.888973+00:00",
+"title": "Basketball: Prozess statt Platzierung - Alba will „Identität aufbauen“",
+"bbw": "BBL - Prozess statt Platzierung: Wieso Alba Berlin nicht \"besessen sein\" will",
+"feat": [
+"comp:BBL",
+"type:Meldung",
+"src:Tagesspiegel"
+],
+"parts": {
+"G": 0,
+"K": 14,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 6
+},
+"score": 21
 }
 ]
