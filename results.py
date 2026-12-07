@@ -546,8 +546,28 @@ def run(cfg):
         if len(by_day.setdefault(d, [])) < 12:
             by_day[d].append(p)
     tops = sorted((p for v in by_day.values() for p in v), key=lambda p: -p["perf"])
+    ger_team = remember_teams(ger_team)
     return {"results": out[: rc["max_games"]], "germanLines": germans, "topLines": tops, "upcoming": preview(rc, ger_team, star_team),
             "resultSources": status}
+
+
+def remember_teams(ger_team, days=45):
+    """Wer zuletzt für welches Team gespielt hat, dauerhaft (45 Tage seit dem letzten Einsatz) statt nur aus den Spielen
+    der letzten Tage: So bleiben z. B. College-Teams mit Deutschen auch nach einer längeren Spielpause in der Vorschau."""
+    path = os.path.join(HERE, ".cache", "ger_team.json")
+    try:
+        mem = json.load(open(path, encoding="utf-8"))
+    except Exception:
+        mem = {}
+    now = time.time()
+    for team, names in ger_team.items():
+        for n in names:
+            mem.setdefault(team, {})[n] = now
+    mem = {t: {n: ts for n, ts in v.items() if now - ts < days * 86400} for t, v in mem.items()}
+    mem = {t: v for t, v in mem.items() if v}
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    json.dump(mem, open(path, "w", encoding="utf-8"), ensure_ascii=False)
+    return {t: set(v) for t, v in mem.items()}
 
 
 FULL = {"Tilly": "Christoph Tilly"}  # Nachnamen aus clubs_with_germans ohne Eintrag in german_players
