@@ -240,7 +240,8 @@ def match_coverage(out, bbw, cover):
     except Exception:
         cache = {}
     own = [b for b in bbw if "basketball-world.news" in (b.get("url") or "") or b.get("own")]  # Schnittstelle oder Google News (Rückfall)
-    seen, own = set(), [b for b in own if not (b["title"] in seen or seen.add(b["title"]))]
+    seen = set()
+    own = [b for b in own if not (b["title"] in seen or seen.add(b["title"]))]
     todo = [b for b in own if b["url"] not in cache][:60]
     status = {"neu_geprueft": len(todo)}
     if todo:
