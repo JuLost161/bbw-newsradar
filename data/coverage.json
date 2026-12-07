@@ -1689,5 +1689,25 @@
 "C": 15
 },
 "score": 58
+},
+{
+"id": "36be1bfc6b",
+"t": "2026-12-07T12:59:20.431101+00:00",
+"title": "NBA Turns To Individual EuroLeague Clubs After Rejecting Counteroffer",
+"bbw": "Paukenschlag: NBA-Europe-Verhandlungen vor dem Ende - kommt jetzt der Alleingang?",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:RealGM"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 26
 }
 ]
