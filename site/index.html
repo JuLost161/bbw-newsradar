@@ -577,7 +577,8 @@ function unmerkDone(id){
   merkAll[id]={...c,on:false,t:Date.now()};sendMerk(id);saveMerk();return true;
 }
 function renderMerk(){
-  for(const id of Object.keys(merk))if(isDone(id)&&unmerkDone(id))delete merk[id];  // früher als umgesetzt Markierte aufräumen
+  // Umgesetzte (von euch markiert oder automatisch als „Bei uns online“ erkannt) verschwinden von der Merkliste
+  for(const id of Object.keys(merk)){const x=(D.items||[]).find(i=>i.id===id);if((x?covd(x):isDone(id))&&unmerkDone(id))delete merk[id]}
   const sc=(id,m)=>{const x=(D.items||[]).find(i=>i.id===id);return x?x.score:(m.score??-1)};  // aktueller Score, sonst der beim Merken
   const dn=id=>{const x=(D.items||[]).find(i=>i.id===id);return x?covd(x):isDone(id)};
   const E=Object.entries(merk).sort((a,b)=>dn(a[0])-dn(b[0])||sc(b[0],b[1])-sc(a[0],a[1])||b[1].t-a[1].t);
