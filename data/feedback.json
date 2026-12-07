@@ -1,5 +1,5 @@
 {
-"since": 1796640889,
+"since": 1796641940,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -3249,6 +3249,271 @@
 "removed": null,
 "reasons": null,
 "ki": 6
+},
+{
+"mid": "M7YGgQkISkdf",
+"t": 1796641562,
+"id": "92af60da11",
+"kind": "news",
+"grade": 2,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:HoopsHype",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 6.0,
+"K": 15.0,
+"T": 8.0,
+"S": 8.0,
+"Q": 8.0,
+"C": 15.0,
+"R": -16.0
+},
+"title": "Wizards, Anthony Davis hand Knicks their fourth consecutive loss",
+"score": 50,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": 5
+},
+{
+"mid": "3LcEHBgRkYbl",
+"t": 1796641568,
+"id": "92af60da11",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:HoopsHype",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 6.0,
+"K": 15.0,
+"T": 8.0,
+"S": 8.0,
+"Q": 8.0,
+"C": 15.0
+},
+"title": "Wizards, Anthony Davis hand Knicks their fourth consecutive loss",
+"score": 50,
+"done": true,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "SGRkcfWlsQo1",
+"t": 1796641571,
+"id": "92af60da11",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:HoopsHype",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 6.0,
+"K": 15.0,
+"T": 8.0,
+"S": 8.0,
+"Q": 8.0,
+"C": 15.0
+},
+"title": "Wizards, Anthony Davis hand Knicks their fourth consecutive loss",
+"score": 50,
+"done": false,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "wgyrZSXsFumL",
+"t": 1796641573,
+"id": "92af60da11",
+"kind": "news",
+"grade": 0,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:HoopsHype",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 6.0,
+"K": 15.0,
+"T": 8.0,
+"S": 8.0,
+"Q": 8.0,
+"C": 15.0,
+"R": -16.0
+},
+"title": "Wizards, Anthony Davis hand Knicks their fourth consecutive loss",
+"score": 50,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": 5
+},
+{
+"mid": "tgidTu5Jrdya",
+"t": 1796641578,
+"id": "92af60da11",
+"kind": "news",
+"grade": 5,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:HoopsHype",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 6.0,
+"K": 15.0,
+"T": 8.0,
+"S": 8.0,
+"Q": 8.0,
+"C": 15.0,
+"R": -16.0
+},
+"title": "Wizards, Anthony Davis hand Knicks their fourth consecutive loss",
+"score": 50,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": 5
+},
+{
+"mid": "FrJLWK5Hc6nu",
+"t": 1796641583,
+"id": "77d5ae3b13",
+"kind": "news",
+"grade": 3,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BasketNews.com",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 4.0,
+"S": 8.0,
+"Q": 8.0,
+"C": 0.0,
+"R": 5.0
+},
+"title": "Potential Warriors trade package for Anthony Davis revealed",
+"score": 48,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": 3
+},
+{
+"mid": "dwH5jDpHQdzF",
+"t": 1796641597,
+"id": "e0dd7839c4",
+"kind": "news",
+"grade": 5,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:TalkBasket"
+],
+"parts": {
+"G": 6.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 5.0,
+"C": 0.0,
+"R": 1.0
+},
+"title": "Davis drops 37 as Wizards extend Knicks’ skid to 5",
+"score": 41,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": 4
+},
+{
+"mid": "VEhkJJaWgAuj",
+"t": 1796641912,
+"id": "2c8055178d",
+"kind": "news",
+"grade": 1,
+"label": null,
+"comment": "",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:The Athletic"
+],
+"parts": {
+"G": 0.0,
+"K": 11.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 10.0,
+"C": 6.0,
+"R": 11.0
+},
+"title": "Potential deal between NBA, EuroLeague teeters on 'knife's edge'",
+"score": 53,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": 2
+},
+{
+"mid": "O9mRXAB1Iy66",
+"t": 1796641940,
+"id": "2c8055178d",
+"kind": "news",
+"grade": 1,
+"label": null,
+"comment": "wenn TheAthletic so ein Exklusivstück über NBA Europe macht, dann ist es sehr relevant!",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:The Athletic"
+],
+"parts": {
+"G": 0.0,
+"K": 11.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 10.0,
+"C": 6.0,
+"R": 11.0
+},
+"title": "Potential deal between NBA, EuroLeague teeters on 'knife's edge'",
+"score": 53,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": 2
 }
 ]
 }
