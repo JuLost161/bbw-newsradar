@@ -128,6 +128,15 @@ class Learner:
         graded += [{"grade": 2, "feat": e["feat"], "parts": e["parts"], "w": 1.0} for e in self.state.values() if e["done"] and not e["grade"]]
         # Aus den Vorschlägen gestrichen (ohne Note) = „überhaupt nicht relevant“ (wie Note 6)
         graded += [{"grade": 6, "feat": e["feat"], "parts": e["parts"], "w": 1.0} for e in self.state.values() if e["removed"] and not e["grade"]]
+        # Leser-Hits (von der Redaktion eingetragene Top-Artikel des Tages): Top 5 wie Note 1, sonst wie Note 2
+        if kind == "news":
+            try:
+                import reader
+                hit = {h["id"]: h for h in reader.hits_for_learning() if h["id"] not in self.state}
+                graded += [dict(h, w=1.0) for h in hit.values()]
+                self.reader_hits = len(hit)
+            except Exception:
+                self.reader_hits = 0
         # Umgesetzte Artikel als stilles Signal „relevant“ (Note 2), sofern die Redaktion das Thema nicht selbst benotet hat.
         # Nicht umgesetzte Themen zählen bewusst nicht negativ, weil oft nur die Kapazität fehlt.
         self.covered = 0

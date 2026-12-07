@@ -386,7 +386,10 @@
     },
     {"q": "site:acb.com OR site:gigantes.com when:1d", "lang": "es", "q_score": 6, "basket": true},
     {"q": "site:pianetabasket.com OR site:sportando.basketball when:1d", "lang": "it", "q_score": 6, "basket": true},
-    {"q": "site:bebasket.fr OR site:basketeurope.com when:1d", "lang": "fr", "q_score": 6, "basket": true}
+    {"q": "site:bebasket.fr OR site:basketeurope.com when:1d", "lang": "fr", "q_score": 6, "basket": true},
+    {"q": "\"Sport Bild\" Basketball when:3d", "lang": "de", "q_score": 7},
+    {"q": "site:spox.com basketball when:2d", "lang": "de", "q_score": 6},
+    {"q": "Basketball (Interview OR exklusiv) when:3d", "lang": "de", "q_score": 6}
   ],
   "german_people": {
     "Franz Wagner": 40,

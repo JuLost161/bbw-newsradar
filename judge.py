@@ -23,6 +23,9 @@ Für jedes Thema entscheidest du drei Dinge:
 2. note: Welche Schulnote würde die Redaktion vermutlich geben (1 = sehr relevant, sofort bringen … 6 = überhaupt nicht relevant)?
    Orientiere dich eng am mitgelieferten Profil (Regeln und benotete Beispiele mit Kommentaren). Allgemein gilt:
    Deutscher Bezug (deutsche Spieler in NBA/Europa, BBL, Nationalteams) und harte News zu NBA-Stars wiegen am meisten;
+   Exklusive Interviews oder Informationen der deutschen Konkurrenz (z. B. Sport Bild, Sport1) mit Bezug zu deutschen Spielern
+   oder großen Namen lassen sich mit Quellenangabe nachdrehen und sind dann relevant (eher Note 2).
+   leser_hits_7_tage sind die meistgelesenen eigenen Artikel: Themen dieser Art laufen bei den Lesern besonders gut.
    Aufreger und Kurioses abseits des Spielfelds rund um bekannte Spieler (Eklat, Fan-Szene, Entschuldigung, virale Geschichte) greift die Redaktion gern auf.
    Nischenthemen ohne deutschen Bezug, Fantasy, Kleinkram aus College oder kleineren Ligen eher 5 bis 6.
 3. neu: Bringt der Artikel eine neue Information? false, wenn er nur Bekanntes zusammenfasst oder wiederholt
@@ -52,7 +55,15 @@ def profile(learner, headlines):
         if len(ex) >= 60:
             break
     return {"regeln": [r["reason"] + " (%+d)" % r["points"] for r in learner.rules][:40], "beispiele": ex,
-            "unsere_schlagzeilen_3_tage": headlines[-90:]}
+            "unsere_schlagzeilen_3_tage": headlines[-90:], "leser_hits_7_tage": _hits()}
+
+
+def _hits():
+    try:
+        import reader
+        return [a["titel"] for d, r, a in reader.recent(7) if r < 10]
+    except Exception:
+        return []
 
 
 def judge(items, learner, headlines):

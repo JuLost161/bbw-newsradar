@@ -31,6 +31,8 @@ Solche Themen sollen künftig gar nicht mehr oder nur ganz unten auftauchen; lei
 Bausteine: G = Deutschland-Bezug, K = Wettbewerb, T = Nachrichtentyp, S = Star, Q = Quelle, C = Bestätigung durch mehrere Quellen,
 B = Quellen-Bilanz (aus früheren Noten je Quelle), R = KI-Urteil (Einschätzung von Claude, Plus/Minus-Punkte).
 gruende = Schnellgründe, die die Redaktion beim Benoten oder Streichen angetippt hat (feste Kategorien); sie sind besonders eindeutig.
+leser_hits = die meistgelesenen eigenen Artikel je Tag (Rang 1 = meistgelesen, mit Aufrufen), von der Redaktion eingetragen:
+Sie zeigen, welche Themen bei den Lesern am besten laufen. Leite daraus Pluspunkte für ähnliche Themen ab (Spieler, Teams, Nachrichtentyp, Machart).
 Umgesetzte Themen und eigene Schlagzeilen zeigen, was die Redaktion wirklich aufgreift. Nicht umgesetzte Themen sind KEIN Zeichen fehlender Relevanz (oft fehlt nur Zeit).
 Eine Regel: if = Liste von Bedingungen, die alle zutreffen müssen; unless = Liste, von denen keine zutreffen darf; points = Punkte von -20 bis +20; reason = kurze deutsche Begründung.
 Regeln:
@@ -60,6 +62,14 @@ def load(path, default):
         return json.load(open(path, encoding="utf-8"))
     except Exception:
         return default
+
+
+def reader_recent():
+    try:
+        import reader
+        return reader.recent(14)
+    except Exception:
+        return []
 
 
 def run(force=False):
@@ -118,7 +128,8 @@ def run(force=False):
         done.update({"open": comments}); json.dump(done, open(PENDING, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         print("kein Claude-Zugang, Analyse wartet"); return
     payload = {"bestehende_regeln": rules, "kommentare": comments, "noten_ohne_kommentar": grades[-150:],
-               "von_uns_umgesetzte_radar_themen": covered, "unsere_schlagzeilen_14_tage": headlines}
+               "von_uns_umgesetzte_radar_themen": covered, "unsere_schlagzeilen_14_tage": headlines,
+               "leser_hits": [{"tag": d, "rang": r + 1, "titel": a["titel"], "aufrufe": a["aufrufe"]} for d, r, a in reader_recent()]}
     data = llm.ask_json(SYSTEM, json.dumps(payload, ensure_ascii=False), SCHEMA)
     out = []
     for r in data.get("rules", [])[:60]:

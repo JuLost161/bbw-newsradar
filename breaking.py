@@ -7,7 +7,8 @@ Jedes Thema wird einmal geprüft (Cache .cache/breaking.json). Ohne Claude-Zugan
 import json, os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-CACHE = os.path.join(HERE, ".cache", "breaking.json")
+CACHE = os.path.join(HERE, ".cache", "breaking2.json")  # neu: mit Relevanzprüfung des Spielers
+MIN_SCORE = 35  # Breaking nur für Themen, die das Radar mindestens als „beobachten“ führt
 KATEGORIEN = ["Trade", "Vertrag", "Entlassung", "Schwere Verletzung", "Sperre", "Karriereende", "Todesfall", "Personalie"]
 
 SYSTEM = """Du entscheidest für den Newsradar von basketball-world.news (deutsches Basketball-Portal), welche Themen BREAKING NEWS sind.
@@ -22,6 +23,10 @@ Breaking News sind nur aktuelle, dringliche, harte Nachrichten über ein gerade 
 - Personalie: andere harte Personalentscheidung von großer Tragweite (z. B. Nationaltrainer, Kapitän, Wechsel eines deutschen Nationalspielers)
 KEIN Breaking: Spieleraussagen, Interviews, O-Töne, Meinungen, Analysen, Rankings, Gerüchte, Spielberichte und Ergebnisse,
 Rekorde und Meilensteine, alltägliche Verletzungs-Updates (fraglich, fällt ein Spiel aus, Rückkehr, Upgrade), Vorschauen, Videos.
+WICHTIG, Relevanz: Breaking nur, wenn die betroffene Person für ein deutsches Basketball-Publikum wirklich relevant ist:
+NBA-Stars und bekannte Leistungsträger, deutsche Spielerinnen und Spieler, Trainer bekannter Teams, wichtige Personen in BBL, EuroLeague und Nationalteams.
+Rotationsspieler, Rookies ohne Rolle, Bankspieler und Randfiguren sind KEIN Breaking, auch nicht bei schwerer Verletzung oder Vertrag
+(Beispiel: Muskelriss eines Nets-Rookies ohne deutsche Verbindung = false). Feld relevanz zeigt die Einschätzung des Radars (Score, deutsche Bezüge, Stars).
 Im Zweifel false. Gib je Thema breaking (true/false) und bei true die passende Kategorie zurück."""
 
 SCHEMA = {"type": "object", "properties": {"checks": {"type": "array", "items": {
@@ -46,7 +51,8 @@ def classify(items):
             status["hinweis"] = "kein Claude-Zugang, nur Trade-Erkennung"
             return None, status
         payload = [{"id": x["id"], "schlagzeilen": [x["title"]] + [s["title"] for s in x["sources"] if s["title"] != x["title"]][:3],
-                    "anriss": (x.get("desc") or x.get("articleDesc") or "")[:300], "artikel": x.get("_text", "")[:700]} for x in todo]
+                    "anriss": (x.get("desc") or x.get("articleDesc") or "")[:300], "artikel": x.get("_text", "")[:700],
+                    "relevanz": {"score": x["score"], "deutsch": x.get("german", []), "stars": x.get("stars", [])}} for x in todo]
         for i in range(0, len(payload), 80):
             try:
                 data = llm.ask_json(SYSTEM, json.dumps(payload[i:i + 80], ensure_ascii=False), SCHEMA)
@@ -59,6 +65,6 @@ def classify(items):
                 break
         os.makedirs(os.path.dirname(CACHE), exist_ok=True)
         json.dump(dict(list(cache.items())[-6000:]), open(CACHE, "w", encoding="utf-8"))
-    res = {x["id"]: cache.get(x["id"]) for x in items if x["id"] in cache}
+    res = {x["id"]: (cache.get(x["id"]) if x["score"] >= MIN_SCORE or x.get("german") else None) for x in items if x["id"] in cache}
     status["breaking"] = sum(1 for v in res.values() if v)
     return res, status

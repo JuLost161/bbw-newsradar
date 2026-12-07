@@ -90,6 +90,9 @@ SRC_Q = {"the athletic": 10, "the stein line": 10, "espn": 9, "nba.com": 8, "orl
          "hamburger abendblatt": 7, "südwest presse": 7, "abendzeitung münchen": 7, "tz": 6, "merkur": 6, "frankfurter rundschau": 6, "netsdaily": 6,
          "2. basketball-bundesliga": 8, "news.de": 2, "magentasport": 7, "dyn": 7}
 OWN = re.compile(r"basketball-world|kicker", re.I)
+# Deutsche Konkurrenz: Hat sie ein Thema schon, und vor allem: Hat sie etwas Exklusives (Interview, eigene Information)?
+RIVAL = re.compile(r"sport ?bild|^bild$|sport1|spox|sportschau|spiegel|süddeutsche|sz\.de|\bfaz\b|tagesspiegel|magentasport|\bdyn\b|t-online|ran\.de|\bwelt\b|n-tv|zeit|rundschau|morgenpost|abendzeitung|merkur|^tz$|ndr|mdr|br24|wdr|swr", re.I)
+EXCL = re.compile(r"interview|exklusiv|im gespräch|im talk|verrät|spricht über|packt aus|offenbart|enthüllt|erfuhr|nach (sport ?)?bild-informationen|nach informationen (von|der|des)", re.I)
 def src_quality(name, fallback):
     n = name.lower().strip()
     if n in SRC_Q: return SRC_Q[n]
@@ -418,12 +421,19 @@ def main():
         newest = min(x["age"] for x in c["items"])
         F = freshness(newest, s["type"])
         B = BAL.get(lead["source"], {}).get("punkte", 0)  # Quellen-Bilanz
+        # Trend: Greifen in den ersten 2 Stunden schon mindestens 3 Quellen die Geschichte auf, wird sie groß (Bonus, solange sie jung ist)
+        first = min(x["time"] for x in c["items"])
+        fast = len(set(x["source"] for x in c["items"] if (x["time"] - first).total_seconds() <= 7200))
+        V = min(12, 4 * (fast - 1)) if fast >= 3 and (NOW - first).total_seconds() < 8 * 3600 else 0
         cid = hashlib.md5(norm(lead["title"]).lower().encode()).hexdigest()[:10]
         if all(BAL.get(x["source"], {}).get("aus") for x in c["items"]) and not LEARN.mark(cid): continue  # abgeschaltete Quelle
         feats = ["comp:" + s["comp"], "type:" + s["type"], "src:" + lead["source"]] + ["ger:" + g for g in s["ger"]] + ["star:" + x for x in s["stars"]]
         L, why = LEARN.adjust(feats, lead["title"])
+        rivals = [x for x in c["items"] if RIVAL.search(x["source"])]
+        rx_ex = next((x for x in rivals if EXCL.search(x["title"])), None)
+        X = 10 if rx_ex else 0  # Exklusives der Konkurrenz: mit Quellenangabe nachdrehen
         W = LEARN.weights  # aus den Redaktionsnoten gelernte Gewichte der Bausteine (Start: alle 1)
-        raw_score = max(0, W["G"] * s["G"] + W["K"] * s["K"] + W["T"] * s["T"] + W["S"] * s["S"] + W["Q"] * s["Q"] + W["C"] * C + L + B)
+        raw_score = max(0, W["G"] * s["G"] + W["K"] * s["K"] + W["T"] * s["T"] + W["S"] * s["S"] + W["Q"] * s["Q"] + W["C"] * C + L + B + V + X)
         covered = None
         for b in bbw:
             if abs((b["time"] - lead["time"]).total_seconds()) > 40 * 3600: continue
@@ -450,7 +460,10 @@ def main():
             "desc": lead["desc"] if lead["desc"] and not lead["desc"].startswith(lead["title"][:30]) else "",
             "time": lead["time"].isoformat(), "firstSeenH": round(max(x["age"] for x in c["items"]), 1), "newestH": round(newest, 1),
             "comp": s["comp"], "type": ttype, "german": s["ger"], "stars": s["stars"],
-            "parts": {"G": s["G"], "K": s["K"], "T": s["T"], "S": s["S"], "Q": s["Q"], "C": C, "L": L, "B": B, "F": round(F, 2), "P": P},
+            "parts": {"G": s["G"], "K": s["K"], "T": s["T"], "S": s["S"], "Q": s["Q"], "C": C, "L": L, "B": B, "V": V, "X": X, "F": round(F, 2), "P": P},
+            "rival": ({"exklusiv": True, "source": rx_ex["source"], "title": rx_ex["title"], "link": rx_ex["link"]} if rx_ex else
+                      {"exklusiv": False, "sources": sorted(set(x["source"] for x in rivals))[:4]} if rivals else None),
+            "trend": fast if V else None,
             "covered": covered, "skill": SKILL.get(ttype, "/news"),
             "sources": [{"name": x["source"], "title": x["title"], "link": x["link"], "time": x["time"].isoformat()} for x in srcs[:8]],
         })
@@ -596,7 +609,7 @@ def main():
         x.pop("articleDesc", None)
         x.pop("_text", None)  # Artikeltexte bleiben intern
     res = {"generated": NOW.isoformat(), "runtimeSec": round(time.time() - t0, 1), "articlesScanned": len(items),
-           "sourcesOk": ok, "sourcesFailed": failed, "bbwChecked": len(bbw), "bbwApi": BBW_API, "feedbackTopic": CFG["feedback"]["topic"], "learning": {"graded": LEARN.n, "covered": LEARN.covered, "weights": LEARN.weights, "insights": insights_recent(), "weekly": (__import__("weekly").load(os.path.join(HERE, "data", "weekly.json"), []))[-4:][::-1], "comments": sum(1 for e in __import__("feedback").latest().values() if e["comment"]), "rules": [{k: r[k] for k in ("if", "unless", "points", "reason")} for r in LEARN.rules]}, "dateCheck": vstat, "summaryStatus": sstat, "dedupeStatus": dstat, "clusterCheck": kstat, "breakingCheck": bstat, "articleText": astat, "judgeStatus": jstat, "abroad": {"week": ABROAD.get("week"), "players": [{k: p[k] for k in ("name", "club", "liga")} for p in ABROAD.get("players", [])]}, "sourceBalance": BAL, "gaps": {k: GAPS.get(k) for k in ("day", "at", "stats", "missed", "hints", "added")}, "coverageCheck": cstat, "items": out[:160]}
+           "sourcesOk": ok, "sourcesFailed": failed, "bbwChecked": len(bbw), "bbwApi": BBW_API, "feedbackTopic": CFG["feedback"]["topic"], "learning": {"graded": LEARN.n, "covered": LEARN.covered, "weights": LEARN.weights, "insights": insights_recent(), "readerHits": getattr(LEARN, "reader_hits", 0), "reader": (lambda d: [{"day": k, **v} for k, v in sorted(d.items())][-1:] if d else [])(__import__("reader").load().get("days", {})), "weekly": (__import__("weekly").load(os.path.join(HERE, "data", "weekly.json"), []))[-4:][::-1], "comments": sum(1 for e in __import__("feedback").latest().values() if e["comment"]), "rules": [{k: r[k] for k in ("if", "unless", "points", "reason")} for r in LEARN.rules]}, "dateCheck": vstat, "summaryStatus": sstat, "dedupeStatus": dstat, "clusterCheck": kstat, "breakingCheck": bstat, "articleText": astat, "judgeStatus": jstat, "abroad": {"week": ABROAD.get("week"), "players": [{k: p[k] for k in ("name", "club", "liga")} for p in ABROAD.get("players", [])]}, "sourceBalance": BAL, "gaps": {k: GAPS.get(k) for k in ("day", "at", "stats", "missed", "hints", "added")}, "coverageCheck": cstat, "items": out[:160]}
     try:
         import results
         res.update(results.run(CFG))
