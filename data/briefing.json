@@ -1,0 +1,141 @@
+{
+ "date": "2026-12-07",
+ "built": "2026-12-07T06:06+01:00",
+ "from": "2026-12-06T22:00+01:00",
+ "to": "2026-12-07T06:00+01:00",
+ "summary": "Franz Wagner erzielt beim Sieg der Magic 37 Punkte, Dennis Schröder kehrt bei den Hornets nach elf Spielen Pause zurück, und AJ Dybantsa übertrifft einen Teenager-Rekord von LeBron James.",
+ "themes": [
+  {
+   "id": "22a78f93b3",
+   "title": "76ers erwägen Verpflichtung von Kevin Love nach Ausfall von Ariel Hukporti",
+   "score": 90,
+   "tier": "top",
+   "source": "BasketNews.com",
+   "link": "https://basketnews.com/news-260826-76ers-consider-signing-former-lebron-james-star-teammate.html",
+   "breaking": null,
+   "covered": false
+  },
+  {
+   "id": "f25df077ff",
+   "title": "Hornets: Dennis Schröder kehrt nach elf Spielen Pause gegen die Raptors zurück",
+   "score": 80,
+   "tier": "top",
+   "source": "CBS Sports",
+   "link": "https://www.cbssports.com/fantasy/basketball/news/hornets-dennis-schroder-set-to-return-monday/",
+   "breaking": null,
+   "covered": false
+  },
+  {
+   "id": "4addb6b376",
+   "title": "Knicks: Brunson übernimmt nach fünfter Niederlage in Folge Verantwortung",
+   "score": 78,
+   "tier": "top",
+   "source": "BasketNews.com",
+   "link": "https://basketnews.com/news-260825-jalen-brunson-sends-strong-message-to-knicks-as-losing-continues.html",
+   "breaking": null,
+   "covered": false
+  },
+  {
+   "id": "685389e3a7",
+   "title": "Wizards: AJ Dybantsa übertrifft beim Sieg in New York Teenager-Rekord von LeBron James",
+   "score": 78,
+   "tier": "top",
+   "source": "BasketNews.com",
+   "link": "https://basketnews.com/news-260823-aj-dybantsa-surpasses-lebron-james-in-historic-feat-cooper-flagg-couldnt-match.html",
+   "breaking": null,
+   "covered": false
+  },
+  {
+   "id": "0ca2bb0577",
+   "title": "Trotz Wadenverletzung: Luka Dončić zieht beim Sieg gegen die Thunder spätes Offensivfoul",
+   "score": 69,
+   "tier": "wichtig",
+   "source": "The Athletic",
+   "link": "https://www.nytimes.com/athletic/7843732/2026/12/06/luka-doncic-calf-lakers-thunder-charge-nba/",
+   "breaking": null,
+   "covered": false
+  }
+ ],
+ "stars": [
+  {
+   "name": "Nikola Jokic",
+   "team": "Denver Nuggets",
+   "comp": "NBA",
+   "text": "30 Pkt, 13 Reb, 10 Ast, 12/23 FG, 2/7 Dreier in 35 Min.",
+   "tag": "30 PTS · Triple-Double",
+   "opp": "Kings",
+   "won": true,
+   "result": "115:102",
+   "link": "https://www.espn.com/nba/game/_/gameId/401937102/kings-nuggets",
+   "perf": 47.5,
+   "de": false
+  },
+  {
+   "name": "Anthony Davis",
+   "team": "Washington Wizards",
+   "comp": "NBA",
+   "text": "37 Pkt, 16 Reb, 4 Ast, 14/23 FG, 0/1 Dreier in 40 Min.",
+   "tag": "37 PTS · Double-Double",
+   "opp": "Knicks",
+   "won": true,
+   "result": "112:115",
+   "link": "https://www.espn.com/nba/game/_/gameId/401937099/wizards-knicks",
+   "perf": 45.1,
+   "de": false
+  },
+  {
+   "name": "Jalen Brunson",
+   "team": "New York Knicks",
+   "comp": "NBA",
+   "text": "37 Pkt, 3 Reb, 7 Ast, 15/26 FG, 3/7 Dreier in 38 Min.",
+   "tag": "37 PTS",
+   "opp": "Wizards",
+   "won": false,
+   "result": "112:115",
+   "link": "https://www.espn.com/nba/game/_/gameId/401937099/wizards-knicks",
+   "perf": 35.0,
+   "de": false
+  }
+ ],
+ "germans": [
+  {
+   "name": "Franz Wagner",
+   "team": "Orlando Magic",
+   "comp": "NBA",
+   "text": "37 Pkt, 7 Reb, 7 Ast, 14/21 FG, 2/4 Dreier in 37 Min.",
+   "tag": "37 PTS",
+   "opp": "Cavaliers",
+   "won": true,
+   "result": "105:118",
+   "link": "https://www.espn.com/nba/game/_/gameId/401937098/magic-cavaliers",
+   "perf": 34.0,
+   "de": true
+  },
+  {
+   "name": "Tristan da Silva",
+   "team": "Orlando Magic",
+   "comp": "NBA",
+   "text": "14 Pkt, 3 Reb, 1 Ast, 5/10 FG, 4/8 Dreier in 30 Min.",
+   "tag": "14 PTS",
+   "opp": "Cavaliers",
+   "won": true,
+   "result": "105:118",
+   "link": "https://www.espn.com/nba/game/_/gameId/401937098/magic-cavaliers",
+   "perf": 9.2,
+   "de": true
+  },
+  {
+   "name": "Isaiah Hartenstein",
+   "team": "Oklahoma City Thunder",
+   "comp": "NBA",
+   "text": "8 Pkt, 13 Reb, 0 Ast, 4/7 FG, 0/1 Dreier in 30 Min.",
+   "tag": "8 PTS",
+   "opp": "Lakers",
+   "won": false,
+   "result": "113:117",
+   "link": "https://www.espn.com/nba/game/_/gameId/401937101/lakers-thunder",
+   "perf": 7.3,
+   "de": true
+  }
+ ]
+}
