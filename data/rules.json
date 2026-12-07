@@ -209,6 +209,31 @@
  },
  {
   "if": [
+   "comp:NBA",
+   "title:skid"
+  ],
+  "unless": [
+   "ger:Franz Wagner",
+   "ger:Wagner",
+   "ger:Tristan da Silva",
+   "ger:Schröder",
+   "ger:Hartenstein"
+  ],
+  "points": -6.0,
+  "reason": "Berichte über Niederlagenserien ('Wizards extend Knicks' skid') sind Spielberichte ohne deutschen Bezug und bekamen Note 5.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "ger:Iisalo"
+  ],
+  "unless": [],
+  "points": -8.0,
+  "reason": "Ein Ex-BBL-Trainer wie Iisalo allein schafft keinen echten Deutschland-Bezug; der NBA-Cup-Spielbericht mit ihm lag 18 Punkte zu hoch (Note 5).",
+  "kind": "news"
+ },
+ {
+  "if": [
    "title:Adventskalender"
   ],
   "unless": [],
@@ -226,6 +251,19 @@
   ],
   "points": -10.0,
   "reason": "Die Klubseite des FC Bayern liefert oft Inhalte ohne Basketball-Bezug oder News-Charakter (Legends Cup gestrichen, Adventskalender Note 6).",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "src:Volksfreund"
+  ],
+  "unless": [
+   "title:Gladiators",
+   "title:Basketball",
+   "title:BBL"
+  ],
+  "points": -10.0,
+  "reason": "Die Regionalzeitung liefert auch Lokalthemen ohne Basketball-Bezug (Theater Trier wurde gestrichen).",
   "kind": "news"
  },
  {
@@ -265,6 +303,15 @@
   ],
   "points": 15.0,
   "reason": "Nowitzki-Artikel sind die mit Abstand meistgelesenen (Rang 1 und 2), ein Nowitzki-Zitat bekam Note 1 und lag trotzdem 38 Punkte zu niedrig.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "title:recalls"
+  ],
+  "unless": [],
+  "points": 8.0,
+  "reason": "Starke Erinnerungen von Legenden (Iverson über seine schlimmste Verletzung) bekamen Note 2 und lagen 27 Punkte zu niedrig.",
   "kind": "news"
  },
  {
@@ -515,8 +562,8 @@
    "title:fan"
   ],
   "unless": [],
-  "points": 8.0,
-  "reason": "Außergewöhnliche Vorfälle mit Fans (Sturz in der Halle, Paul Georges Streit mit einem Fan) bekamen Note 2 oder wurden umgesetzt.",
+  "points": 12.0,
+  "reason": "Außergewöhnliche Vorfälle mit Fans (Sturz von der Tribüne, Paul Georges Streit mit einem Fan) bekamen Note 2, wurden umgesetzt und lagen trotz Pluspunkten noch ",
   "kind": "news"
  },
  {

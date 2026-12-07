@@ -1,5 +1,5 @@
 {
-"since": 1796652379,
+"since": 1796658573,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -3632,6 +3632,92 @@
 "removed": null,
 "reasons": null,
 "ki": 3
+},
+{
+"mid": "ChTA9llJJ1pX",
+"t": 1796658557,
+"id": "01a5050aff",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "eher relevant, da es sich um michael jordan dreht - eine sehr relevante persönlichkeit für uns.",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:HoopsHype"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 8.0,
+"C": 0.0,
+"R": 5.0
+},
+"title": "“If we just start in those chapter cities, we …",
+"score": 47,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": 3
+},
+{
+"mid": "7yaecG66wcQG",
+"t": 1796658558,
+"id": "01a5050aff",
+"kind": "news",
+"grade": 2,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:HoopsHype"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 8.0,
+"C": 0.0,
+"R": 5.0
+},
+"title": "“If we just start in those chapter cities, we …",
+"score": 47,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": 3
+},
+{
+"mid": "IkM26lWjNHnW",
+"t": 1796658573,
+"id": "89768e94ba",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:HoopsHype"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 12.0,
+"S": 0.0,
+"Q": 8.0,
+"C": 0.0
+},
+"title": "Bueno’s previously unreported proposal, which was …",
+"score": 54,
+"done": true,
+"removed": null,
+"reasons": null,
+"ki": null
 }
 ]
 }
