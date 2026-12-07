@@ -154,6 +154,9 @@ def save_logos(results, rc):
         except Exception as e:
             print("EL-Logos nicht lesbar:", str(e)[:80])
     lg.update({k: v for k, v in results.LOGOS.items() if v.startswith("https://")})
+    for r in bbl_tabelle():  # offizielle BBL-Logos haben Vorrang
+        if r.get("logo", "").startswith("https://"):
+            lg[r["name"]] = r["logo"]
     json.dump(lg, open(LOGOS, "w", encoding="utf-8"), ensure_ascii=False)
 
 
@@ -629,10 +632,18 @@ TABELLE = os.path.join(HERE, ".cache", "bbl_tabelle.json")
 
 
 def bbl_tabelle():
-    """BBL-Tabelle aus basketball-world.news (alle 6 Stunden neu)."""
+    """BBL-Tabelle: offiziell von easycredit-bbl.de, sonst aus basketball-world.news (alle 6 Stunden neu)."""
     c = load(TABELLE, {})
-    if c.get("t", 0) > time.time() - 6 * 3600:
-        return c["rows"]
+    if c.get("t", 0) > time.time() - 6 * 3600 and c.get("v") == 2:
+        return c.get("rows", [])
+    try:
+        from sources import bbl
+        rows = bbl.standings()
+        if len(rows) >= 10:
+            json.dump({"t": time.time(), "v": 2, "rows": rows}, open(TABELLE, "w", encoding="utf-8"), ensure_ascii=False)
+            return rows
+    except Exception as e:
+        print("Offizielle BBL-Tabelle nicht lesbar:", str(e)[:80])
     try:
         import results
         h = results.get("https://www.basketball-world.news/tabelle/bbl", as_json=False)
@@ -642,11 +653,11 @@ def bbl_tabelle():
                 for r in re.findall(r"\|(\d{1,2})\|([^|]{2,30})\|([^|]{3,60})\|(\d{1,2})\|(\d{1,2})\|(\d{1,2})\|(\d+):(\d+)\|(-?\d+)\|(\d+)", txt)]
         rows = rows[:18]
         if len(rows) >= 10:
-            json.dump({"t": time.time(), "rows": rows}, open(TABELLE, "w", encoding="utf-8"), ensure_ascii=False)
+            json.dump({"t": time.time(), "v": 2, "rows": rows}, open(TABELLE, "w", encoding="utf-8"), ensure_ascii=False)
             return rows
     except Exception as e:
         print("BBL-Tabelle nicht lesbar:", str(e)[:80])
-        json.dump({"t": time.time() - 4 * 3600, "rows": c.get("rows", [])}, open(TABELLE, "w", encoding="utf-8"), ensure_ascii=False)  # erst in 2 Std. wieder versuchen
+        json.dump({"t": time.time() - 4 * 3600, "v": 2, "rows": c.get("rows", [])}, open(TABELLE, "w", encoding="utf-8"), ensure_ascii=False)  # erst in 2 Std. wieder versuchen
     return c.get("rows", [])
 
 
@@ -669,6 +680,13 @@ def bbl_ideen(cfg):
             add("krise", r, "%s nur auf Platz %d: Was läuft schief?" % (r["name"], r["platz"]), "BBL-Tabelle: Platz %d (%s)" % (r["platz"], bil(r)), 78)
         if r["diff"] >= 10 and r["s"] < r["n"]:
             add("pech", r, "%s: Besser als die Bilanz?" % r["name"], "Negative Bilanz, aber Korbdifferenz %+d" % r["diff"], 70)
+        se = re.match(r"([WL])(\d+)", r.get("serie") or "")
+        if se and int(se.group(2)) >= 4:
+            n = int(se.group(2))
+            if se.group(1) == "W" and (r["platz"] >= 5 or n >= 7):
+                add("serie", r, "%s: %d Siege in Folge – wie gut ist das wirklich?" % (r["name"], n), "BBL-Serie: %d Siege am Stück (Platz %d)" % (n, r["platz"]), 74)
+            elif se.group(1) == "L":
+                add("serie", r, "%s: %d Niederlagen in Folge – was jetzt?" % (r["name"], n), "BBL-Serie: %d Niederlagen am Stück (Platz %d)" % (n, r["platz"]), 74)
         if r["diff"] <= -25 and r["s"] > r["n"]:
             add("glueck", r, "%s: Glücklicher als die Bilanz zeigt?" % r["name"], "Positive Bilanz trotz Korbdifferenz %+d" % r["diff"], 70)
     a, b = rows[-2], rows[-1]
@@ -833,7 +851,10 @@ def run():
     json.dump(db, open(DATA, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
     out = {"stand": NOW.isoformat(timespec="minutes"), "formate": FORMATE, "autoren": cfg.get("autoren", []), "tage": tage, "nba_relevant": top[2], "ziel_regex": zr, "nba_regex": r"\bnba\b|" + nba_re,
            "eintraege": sorted([e for e in db["eintraege"].values() if not e.get("geloescht")], key=lambda e: (e["datum"], e["t"])),
-           "geloescht": [e["id"] for e in db["eintraege"].values() if e.get("geloescht")]}
+           "geloescht": [e["id"] for e in db["eintraege"].values() if e.get("geloescht")],
+           # eigene Schlagzeilen (nur Titel, Datum, ID) für die Doppel-Warnung beim Eintragen
+           "eigene": [{"t": h["title"][:160], "d": h["datum"], "id": (re.search(r"(\d{6,})$", h["url"]) or [None, ""])[1]}
+                      for h in sorted(load(TSTATE, {}).get("eigene", []), key=lambda h: h["datum"], reverse=True) if h.get("typ") != "VideoTeaser"][:400]}
     json.dump(out, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
     print("Themenplan:", new, "neue Einträge,", len(out["eintraege"]), "insgesamt,", gelernt, "gelernt ·",
           sum(len(v["spiele"]) for v in tage.values()), "Spiele ·", sum(len(v["vorschlaege"]) for v in tage.values()), "Vorschläge")

@@ -21,6 +21,7 @@ from datetime import datetime
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 Chrome/124 Safari/537.36"
 TIMEOUT = 25
 BBL_HOME = "https://www.easycredit-bbl.de/"
+BBL_TABELLE = "https://www.easycredit-bbl.de/saison/tabelle"
 BBL_GAME = "https://www.easycredit-bbl.de/spiele/{}"
 POKAL_PLAN = "https://netto-bbl-pokal.de/spielplan"
 POKAL_GAME = "https://netto-bbl-pokal.de/spiele/{}"
@@ -95,7 +96,32 @@ def _pokal_candidates():
         for g in gr.get("games", []):
             note = POKAL_ROUNDS.get(g.get("round"), g.get("roundName") or "")
             out[str(g["id"])] = ("BBL-Pokal", note, g["scheduledTime"])
+            try:  # kommende Pokalspiele auch für Vorschau und Themenplan
+                if not g.get("completed") and _dt(g["scheduledTime"]) > datetime.now(_dt(g["scheduledTime"]).tzinfo):
+                    upcoming.add("bbl-%s" % g["id"], "BBL-Pokal", _dt(g["scheduledTime"]), (g.get("homeTeam") or {}).get("name", ""),
+                                 (g.get("guestTeam") or {}).get("name", ""), note, POKAL_GAME.format(g["id"]))
+            except Exception:
+                pass
     return out
+
+
+def standings():
+    """Offizielle BBL-Tabelle (Hauptrunde) mit Serie und Logo."""
+    pp = _next_data(_get(BBL_TABELLE)).get("props", {}).get("pageProps", {})
+    for w in (pp.get("preloadedWidgetData") or {}).values():
+        if isinstance(w, dict) and w.get("standings"):
+            out = []
+            for r in w["standings"]:
+                t = r.get("seasonTeam") or {}
+                nm = t.get("name", "")
+                if nm.isupper():  # „ROSTOCK SEAWOLVES“ -> „Rostock Seawolves“, Kürzel wie MBC bleiben
+                    nm = " ".join(w.capitalize() if len(w) > 3 and w.isalpha() else w for w in nm.split())
+                out.append({"platz": int(r.get("rank") or 0), "name": nm, "kurz": t.get("nameShort", ""), "logo": t.get("logoUrl", ""),
+                            "sp": int(r.get("totalGames") or 0), "s": int(r.get("totalVictories") or 0), "n": int(r.get("totalLosses") or 0),
+                            "diff": int(r.get("totalGoalsMade") or 0) - int(r.get("totalGoalsAgainst") or 0),
+                            "serie": (r.get("streak") or "") + str(r.get("streakCount") or "")})
+            return sorted(out, key=lambda r: r["platz"])
+    return []
 
 
 def _team(t, score):
