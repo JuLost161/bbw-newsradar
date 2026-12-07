@@ -1,5 +1,5 @@
 {
-"since": 1796628367,
+"since": 1796629488,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -2437,6 +2437,201 @@
 "done": null,
 "removed": null,
 "reasons": null,
+"ki": null
+},
+{
+"mid": "FkAQjMpUMAJU",
+"t": 1796629346,
+"id": "9e071fef1f",
+"kind": "news",
+"grade": 6,
+"label": null,
+"comment": "",
+"feat": [
+"comp:BBL",
+"type:Transfer offiziell",
+"src:NDR.de",
+"ger:Seawolves"
+],
+"parts": {
+"G": 25.0,
+"K": 14.0,
+"T": 20.0,
+"S": 0.0,
+"Q": 7.0,
+"C": 0.0
+},
+"title": "Seawolves-Kapitän Theis wechselt nach Hamburg",
+"score": 28,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "aJFrZ3148ViF",
+"t": 1796629364,
+"id": "9e071fef1f",
+"kind": "news",
+"grade": 6,
+"label": null,
+"comment": "die meldung stammt aus Juni",
+"feat": [
+"comp:BBL",
+"type:Transfer offiziell",
+"src:NDR.de",
+"ger:Seawolves"
+],
+"parts": {
+"G": 25.0,
+"K": 14.0,
+"T": 20.0,
+"S": 0.0,
+"Q": 7.0,
+"C": 0.0
+},
+"title": "Seawolves-Kapitän Theis wechselt nach Hamburg",
+"score": 28,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "FRImkldAvozM",
+"t": 1796629366,
+"id": "9e071fef1f",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "",
+"feat": [
+"comp:BBL",
+"type:Transfer offiziell",
+"src:NDR.de",
+"ger:Seawolves"
+],
+"parts": {
+"G": 25.0,
+"K": 14.0,
+"T": 20.0,
+"S": 0.0,
+"Q": 7.0,
+"C": 0.0
+},
+"title": "Seawolves-Kapitän Theis wechselt nach Hamburg",
+"score": 28,
+"done": null,
+"removed": null,
+"reasons": [
+"Nichts Neues"
+],
+"ki": null
+},
+{
+"mid": "T3PT7rpgZhty",
+"t": 1796629385,
+"id": "7d4633fffe",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "",
+"feat": [],
+"parts": {},
+"title": "Warriors’ Stephen Curry Reveals His Son’s Unexpected Favorite NBA Player",
+"score": null,
+"done": true,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "vfluAeJkw6Pl",
+"t": 1796629442,
+"id": "4addb6b376",
+"kind": "news",
+"grade": 2,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BasketNews.com",
+"star:Jalen Brunson"
+],
+"parts": {
+"G": 6.0,
+"K": 15.0,
+"T": 4.0,
+"S": 7.0,
+"Q": 8.0,
+"C": 15.0,
+"R": -10.0
+},
+"title": "Jalen Brunson sends strong message to Knicks as losing continues",
+"score": 69,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "UDUWhpAwdDn6",
+"t": 1796629456,
+"id": "4addb6b376",
+"kind": "news",
+"grade": 2,
+"label": null,
+"comment": "eher relevant, da starkes brunson-zitat",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BasketNews.com",
+"star:Jalen Brunson"
+],
+"parts": {
+"G": 6.0,
+"K": 15.0,
+"T": 4.0,
+"S": 7.0,
+"Q": 8.0,
+"C": 15.0,
+"R": -10.0
+},
+"title": "Jalen Brunson sends strong message to Knicks as losing continues",
+"score": 69,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "xGTq6q70jMjB",
+"t": 1796629488,
+"id": "9e071fef1f",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "Gestrichen: die meldung ist fast ein halbes jahr alt",
+"feat": [
+"comp:BBL",
+"type:Transfer offiziell",
+"src:NDR.de",
+"ger:Seawolves"
+],
+"parts": {
+"G": 25.0,
+"K": 14.0,
+"T": 20.0,
+"S": 0.0,
+"Q": 7.0,
+"C": 0.0
+},
+"title": "Seawolves-Kapitän Theis wechselt nach Hamburg",
+"score": 28,
+"done": null,
+"removed": true,
+"reasons": [],
 "ki": null
 }
 ]

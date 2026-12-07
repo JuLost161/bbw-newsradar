@@ -1,12 +1,12 @@
 [
  {
   "week": "2026-W50",
-  "at": "2026-12-07T08:44+01:00",
+  "at": "2026-12-07T08:48+01:00",
   "noten": {
-   "benotet": 56,
-   "im_zielbereich": 14,
-   "abweichung": 16.0,
-   "zu_hoch": 24,
+   "benotet": 58,
+   "im_zielbereich": 16,
+   "abweichung": 15.6,
+   "zu_hoch": 25,
    "zu_niedrig": 24,
    "ki_n": 0,
    "ki_treffer": null

@@ -1,7 +1,13 @@
 {
  "week": "2026-W50",
- "at": "2026-12-07T08:40+01:00",
+ "at": "2026-12-07T08:45+01:00",
  "players": [
+  {
+   "name": "Maodo Lô",
+   "club": "Olimpia Milano",
+   "liga": "EuroLeague / Serie A",
+   "gewicht": 30
+  },
   {
    "name": "Luisa Geiselsöder",
    "club": "Dallas Wings",
@@ -11,35 +17,83 @@
   {
    "name": "Marie Gülich",
    "club": "Valencia Basket",
-   "liga": "Liga Femenina / EuroLeague Women",
+   "liga": "EuroLeague Women / Liga Femenina",
    "gewicht": 30
   },
   {
+   "name": "Nick Weiler-Babb",
+   "club": "FC Bayern München",
+   "liga": "EuroLeague",
+   "gewicht": 24
+  },
+  {
+   "name": "Louis Olinde",
+   "club": "unbekannt (Ausland)",
+   "liga": "Liga ACB",
+   "gewicht": 24
+  },
+  {
+   "name": "Tibor Pleiß",
+   "club": "unbekannt",
+   "liga": "EuroLeague",
+   "gewicht": 24
+  },
+  {
+   "name": "Joshua Obiesie",
+   "club": "unbekannt (Spanien)",
+   "liga": "Liga ACB",
+   "gewicht": 24
+  },
+  {
+   "name": "Kenneth Ogbe",
+   "club": "unbekannt (Ausland)",
+   "liga": "Europa",
+   "gewicht": 18
+  },
+  {
+   "name": "Tim Schneider",
+   "club": "unbekannt (Ausland)",
+   "liga": "Europa",
+   "gewicht": 18
+  },
+  {
+   "name": "Leon Kratzer",
+   "club": "unbekannt (Ausland)",
+   "liga": "Europa",
+   "gewicht": 18
+  },
+  {
    "name": "Emily Bessoir",
-   "club": "unbekannt (europäischer Topklub)",
-   "liga": "EuroLeague Women",
+   "club": "unbekannt (Ausland)",
+   "liga": "Europas Frauen-Topligen",
    "gewicht": 24
   },
   {
    "name": "Frieda Bühner",
-   "club": "unbekannt (Spanien)",
-   "liga": "Liga Femenina",
+   "club": "unbekannt (Ausland)",
+   "liga": "Europas Frauen-Topligen",
    "gewicht": 24
   },
   {
-   "name": "Christoph Tilly",
-   "club": "unbekannt",
-   "liga": "Profi Ausland / ehemals NCAA Division I ",
+   "name": "Alexandra Wilke",
+   "club": "unbekannt (Ausland)",
+   "liga": "Europas Frauen-Topligen",
+   "gewicht": 18
+  },
+  {
+   "name": "Jessika Schiffer",
+   "club": "unbekannt (Ausland)",
+   "liga": "Europas Frauen-Topligen",
    "gewicht": 18
   },
   {
    "name": "Lina Sontag",
-   "club": "unbekannt",
-   "liga": "NCAA Division I",
+   "club": "unbekannt (Ausland)",
+   "liga": "Europas Frauen-Topligen",
    "gewicht": 18
   }
  ],
  "unbestaetigt": [
-  "Ismet Akpinar"
+  "Mahir Agva"
  ]
 }
