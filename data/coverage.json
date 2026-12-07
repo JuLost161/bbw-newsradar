@@ -1017,5 +1017,66 @@
 "C": 10
 },
 "score": 28
+},
+{
+"id": "d850696828",
+"t": "2026-12-07T09:03:19.145027+00:00",
+"title": "The former Raptors and Grizzlies forward, who pleaded …",
+"bbw": "\"Die NBA wusste davon\": Lebenslang gesperrter Spieler erhebt brisante Vorwürfe",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:HoopsHype"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 15
+},
+"score": 52
+},
+{
+"id": "70f282ee7a",
+"t": "2026-12-07T09:03:19.145027+00:00",
+"title": "Flagg became the second teenager in NBA history to …",
+"bbw": "NBA - Nur noch einer vor Cooper Flagg: Die Teenager mit den meisten Karrierepunkten",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:HoopsHype",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 9,
+"Q": 8,
+"C": 0
+},
+"score": 44
+},
+{
+"id": "66a0b1d084",
+"t": "2026-12-07T09:03:19.145027+00:00",
+"title": "Kevin Love an option for the Sixers?",
+"bbw": "NBA - Kevin Love bei den Philadelphia 76ers im Gespräch: Wackelt Ariel Hukportis Kaderplatz?",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:HoopsHype"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 6
+},
+"score": 27
 }
 ]

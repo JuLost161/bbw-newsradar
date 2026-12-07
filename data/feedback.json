@@ -1,5 +1,5 @@
 {
-"since": 1796633706,
+"since": 1796634047,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -2720,6 +2720,271 @@
 "removed": null,
 "reasons": null,
 "ki": 5
+},
+{
+"mid": "t06DQ0wg7pUM",
+"t": 1796633836,
+"id": "9dd4801923",
+"kind": "news",
+"grade": 2,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 8.0,
+"C": 0.0,
+"R": 8.0
+},
+"title": "Warriors' latest Kristaps Porzingis trade plan emerges",
+"score": 59,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": 2
+},
+{
+"mid": "1h2mD7nktzUL",
+"t": 1796633860,
+"id": "9b76402f5b",
+"kind": "news",
+"grade": 2,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:New York Post"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 6.0,
+"S": 0.0,
+"Q": 6.0,
+"C": 6.0,
+"R": 13.0
+},
+"title": "Ex-NBA player Jontay Porter says $500M gambling addiction led him to rig his own stats",
+"score": 50,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": 2
+},
+{
+"mid": "tVvR4rIavgIq",
+"t": 1796633935,
+"id": "308c93937e",
+"kind": "news",
+"grade": 2,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Sportsnet.ca"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 4.0,
+"C": 6.0
+},
+"title": "Cavaliers fan taken to hospital after falling from club level to lower bowl",
+"score": 31,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "qn7bks37p205",
+"t": 1796633952,
+"id": "308c93937e",
+"kind": "news",
+"grade": 2,
+"label": null,
+"comment": "eher relevant, da außergewöhnlich",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Sportsnet.ca"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 4.0,
+"C": 6.0
+},
+"title": "Cavaliers fan taken to hospital after falling from club level to lower bowl",
+"score": 31,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "D1ximRBixThD",
+"t": 1796633964,
+"id": "b913d374c4",
+"kind": "news",
+"grade": 5,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:theScore",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 8.0,
+"K": 15.0,
+"T": 4.0,
+"S": 10.0,
+"Q": 6.0,
+"C": 6.0,
+"R": -18.0
+},
+"title": "Doncic, Reaves lead Lakers past Thunder in 1st meeting since playoffs",
+"score": 35,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": 5
+},
+{
+"mid": "vIKON3jKW4Bx",
+"t": 1796633969,
+"id": "b913d374c4",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:theScore",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 8.0,
+"K": 15.0,
+"T": 4.0,
+"S": 10.0,
+"Q": 6.0,
+"C": 6.0,
+"R": -18.0
+},
+"title": "Doncic, Reaves lead Lakers past Thunder in 1st meeting since playoffs",
+"score": 35,
+"done": null,
+"removed": null,
+"reasons": [
+"Nichts Neues"
+],
+"ki": null
+},
+{
+"mid": "o30YnzHJjekB",
+"t": 1796633996,
+"id": "f23471f5e4",
+"kind": "news",
+"grade": 5,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:HoopsHype",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 8.0,
+"K": 15.0,
+"T": 4.0,
+"S": 10.0,
+"Q": 8.0,
+"C": 0.0,
+"R": -10.0
+},
+"title": "Luka Doncic, Austin Reaves get the best of OKC as Thunder fall below .500",
+"score": 42,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": 5
+},
+{
+"mid": "Lomt48PmcX5O",
+"t": 1796634023,
+"id": "73227107cf",
+"kind": "news",
+"grade": 2,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NBA.com"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 8.0,
+"C": 0.0
+},
+"title": "Cavs Postgame: Sean Sweeney",
+"score": 29,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "WyZHTYArBCW2",
+"t": 1796634047,
+"id": "73227107cf",
+"kind": "news",
+"grade": 2,
+"label": null,
+"comment": "ist zwar ein video, allerdings von einem für uns sehr relevanten team. daher möglicherweise relevant",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NBA.com"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 8.0,
+"C": 0.0
+},
+"title": "Cavs Postgame: Sean Sweeney",
+"score": 29,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
 }
 ]
 }
