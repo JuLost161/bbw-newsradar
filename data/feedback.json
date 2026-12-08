@@ -5591,6 +5591,28 @@
 "removed": null,
 "reasons": null,
 "ki": null
+},
+{
+"mid": "plan-pmxeu63lh5qn",
+"t": 1796742626,
+"id": "pmxeu63lh5qn",
+"kind": "thema",
+"grade": null,
+"label": null,
+"comment": "",
+"feat": [
+"typ:geschichte",
+"fmt:Feature",
+"quelle:plan",
+"comp:NBA"
+],
+"parts": {},
+"title": "Wie die EuroLeague die NBA in eine Ecke manövriert hat",
+"score": null,
+"done": true,
+"removed": null,
+"reasons": null,
+"ki": null
 }
 ]
 }

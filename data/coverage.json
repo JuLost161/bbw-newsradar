@@ -3542,5 +3542,172 @@
 "C": 0
 },
 "score": 30
+},
+{
+"id": "cf5b7673df",
+"t": "2026-12-08T15:17:45.104697+00:00",
+"title": "Trade Suitors Emerge for Wizards, Anthony Davis Amid No Extension",
+"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:Yahoo Sports",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 20,
+"S": 8,
+"Q": 6,
+"C": 0
+},
+"score": 45
+},
+{
+"id": "a14ed69e7a",
+"t": "2026-12-08T15:17:45.104697+00:00",
+"title": "New Anthony Davis Trade Rumors Reveal Warriors & Top Landing Spots and Contract Status",
+"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Bleacher Report",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 7,
+"C": 0
+},
+"score": 44
+},
+{
+"id": "53f5a90bcb",
+"t": "2026-12-08T15:17:45.104697+00:00",
+"title": "NBA rumors: Shams gives his take on Warriors, Raptors, Hawks as Anthony Davis trade suitors",
+"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:ClutchPoints",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 43
+},
+{
+"id": "cab1dd3d56",
+"t": "2026-12-08T15:17:45.104697+00:00",
+"title": "NBA disputes Jontay Porter's claims that league knew about gambling addiction",
+"bbw": "Wusste die NBA von Porters Spielsucht? Liga wehrt sich gegen Vorwürfe",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ESPN"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 9,
+"C": 10
+},
+"score": 40
+},
+{
+"id": "750a62c3c9",
+"t": "2026-12-08T15:17:45.104697+00:00",
+"title": "NBA Trade Rumor Hints Blazers Are Sleepers In Anthony Davis Saga",
+"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Heavy.com",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 39
+},
+{
+"id": "8d7f3a729c",
+"t": "2026-12-08T15:17:45.104697+00:00",
+"title": "Stephen Curry scores 47 in his return from injury and the Warriors hold off the Pelicans 120-119",
+"bbw": "NBA - Stephen Curry nach 47-Punkte-Gala auf Kurs zur effizientesten Saison der NBA-Geschichte",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:theScore",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 6,
+"C": 6
+},
+"score": 31
+},
+{
+"id": "49bab8b593",
+"t": "2026-12-08T15:17:45.104697+00:00",
+"title": "Trois prétendants à la lutte pour récupérer Anthony Davis !",
+"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BeBasket",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 28
+},
+{
+"id": "32ff18aa0e",
+"t": "2026-12-08T15:17:45.104697+00:00",
+"title": "Timberwolves' Donte DiVincenzo: Finishes G League practice",
+"bbw": "NBA: Donte DiVincenzo vor Comeback? Minnesota Timberwolves schicken Guard in die G League",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:CBS Sports"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 15
+},
+"score": 25
 }
 ]
