@@ -4189,5 +4189,132 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "efe5d2c87f",
+"t": "2026-12-08T17:56:30.214074+00:00",
+"title": "Insider reveals Warriors' potential path to forming Big Four with Anthony Davis",
+"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BasketNews.com",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 8,
+"C": 6
+},
+"score": 47
+},
+{
+"id": "3c813b7b48",
+"t": "2026-12-08T17:56:30.214074+00:00",
+"title": "Leading candidates for Anthony Davis trade revealed",
+"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BasketNews.com",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 8,
+"C": 0
+},
+"score": 39
+},
+{
+"id": "73e5681716",
+"t": "2026-12-08T17:56:30.214074+00:00",
+"title": "Washington Wizards Get Big Update On Anthony Davis Rumors",
+"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Yardbarker",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 38
+},
+{
+"id": "cba1a3d95d",
+"t": "2026-12-08T17:56:30.214074+00:00",
+"title": "Report: Celtics are not among the leading suitors for Anthony Davis",
+"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NewsBreak: Local News & Alerts",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 35
+},
+{
+"id": "0a6b8bf7fb",
+"t": "2026-12-08T17:56:30.214074+00:00",
+"title": "SI:AM | Steph Curry Gives Warriors Their Mojo Back",
+"bbw": "Curry explodiert bei seiner Rückkehr - Warriors überstehen Krimi in New Orleans",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Sports Illustrated",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 33
+},
+{
+"id": "5373641e35",
+"t": "2026-12-08T17:56:30.214074+00:00",
+"title": "Denver Nuggets in difficoltà: i dubbi sul futuro di Jokic e un progetto sempre più costoso",
+"bbw": "NBA - Nikola Jokic und Denver Nuggets hinken Ansprüchen hinterher: Die vielen Probleme in der Analyse",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Pianeta Basket",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 31
 }
 ]
