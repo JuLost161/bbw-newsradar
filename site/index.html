@@ -736,6 +736,16 @@ body[data-view=plan] #methodik{display:none}
 .stB .stbox{display:flex;flex-direction:column}.stsc{flex:1;max-height:390px;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}.stB .st-vl .stsc,.stB .st-aw .stsc{max-height:none;overflow:visible}
 .vlsc{max-height:330px;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}.vlcols{align-items:start}
 .stgest{font-style:normal;font-size:10.5px;color:var(--mute);border:1px solid var(--rule);border-radius:8px;padding:0 5px;margin-right:6px;vertical-align:1px}.stp.gest{opacity:.85}
+/* Kontrast (Variante B + Wettbewerbsfarben): getönter Seitengrund, Inhalte als Karten */
+:root{--page:light-dark(#e9ecf0,#0b0d10);--bg:light-dark(#ffffff,#1a1e24);--panel:light-dark(#f1efeb,#242a32);--rule:light-dark(#dad6cf,#30363f);--shc:light-dark(rgba(20,30,45,.09),rgba(0,0,0,.5))}
+body{background:var(--page)}header{background:var(--bg)}.colhead{background:var(--page)}
+.potn{background:color-mix(in srgb,var(--or) 12%,var(--bg))}
+.pl{padding:12px 14px;margin:0 0 10px}
+.stB .stbox,.item,.rbox,.plsugs,.pltm,.pl{background:var(--bg);border:1px solid var(--rule);border-radius:10px;box-shadow:0 1px 3px var(--shc)}
+.item{padding:12px 14px;margin:0 0 10px}
+.stB .stbox{padding:12px 14px}
+.stg,.prow.cc{border-left:3px solid var(--cc,transparent);padding-left:8px}
+.item[style*="--cc"]{border-left:4px solid var(--cc)}
 </style>
 </head>
 <body data-view="start">
@@ -1274,6 +1284,8 @@ function newsLogos(x){const ts=newsTeams(x);if(ts.length)return `<span class="nl
   const c=x.comp==='Nationalteam'?'Nationalteams':x.comp,lg=LOGO[c];return lg?`<span class="nlg"><span class="lg lg-${lg[0]}">${lg[1]}</span></span>`:''}
 const LOGO={'NBA':['nba','NBA'],'BBL':['bbl','BBL'],'BBL-Pokal':['pokal','BBL<small>POKAL</small>'],'EuroLeague':['el','EL'],'EuroCup':['ec','EC'],'Champions League':['bcl','BCL'],'FIBA Europe Cup':['fec','FEC'],'Nationalteams':['nat','FIBA'],'NCAA':['ncaa','NCAA'],'G League':['gl','G-L'],'WNBA':['wnba','WNBA'],'DBBL':['dbbl','DBBL']};
 const isGer=g=>/Germany|Deutschland|DBB/i.test([g.home&&g.home.name,g.away&&g.away.name,g.team,g.opp].join(' '));  // Flaggenfarben nur bei Spielen der deutschen Teams
+const CC={nba:'#2f62c9',bbl:'#f39200',pokal:'#f39200',el:'#ff6b00',ec:'#1b6fd1',bcl:'#e0b400',fec:'#7b4fc9',nat:'#3a63c9',ncaa:'#0a7ec2',gl:'#c8102e',wnba:'#ff6f20',dbbl:'#d4006a'};
+const ccOf=c=>{const l=LOGO[c==='Nationalteam'?'Nationalteams':c];return l?CC[l[0]]:''};
 const logo=g=>{const l=LOGO[g.comp];return l?`<span class="lg lg-${l[0]}${l[0]==='nat'&&isGer(g)?' ger':''}" title="${esc(g.comp)}" aria-label="${esc(g.comp)}">${l[1]}</span>`:`<span class="lg lg-ball" title="${esc(g.note||g.comp)}" aria-label="${esc(g.note||g.comp)}">${BALL}</span>`};
 const when=g=>new Date(g.start).toLocaleString('de-DE',{weekday:'short',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})+' Uhr';
 // Spielende: laufende Spiele ganz oben, beendete nach geschätztem Ende (Beginn + 2 Std.), angesetzte unten
@@ -1316,7 +1328,7 @@ function renderPreview(el,onlyGer){
     const ger=[...u.germans.home,...u.germans.away];
     const t=new Date(u.start).toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/Berlin'});
     const title=`${tLogo(u.home)}${esc(u.home)} – ${tLogo(u.away)}${esc(u.away)}`;
-    html+=`<div class="prow"><span class="pt">${esc(t)}</span>${logo({comp:u.comp,home:{name:u.home},away:{name:u.away}})}<div><div class="pm">${u.link?`<a href="${esc(safeUrl(u.link))}" target="_blank" rel="noopener">${title}</a>`:title}</div>
+    html+=`<div class="prow cc" style="--cc:${ccOf(u.comp)||'transparent'}"><span class="pt">${esc(t)}</span>${logo({comp:u.comp,home:{name:u.home},away:{name:u.away}})}<div><div class="pm">${u.link?`<a href="${esc(safeUrl(u.link))}" target="_blank" rel="noopener">${title}</a>`:title}</div>
 <div class="pd">${ger.length?`<span class="de">${esc(ger.join(', '))}</span>`:''}${ger.length&&u.stars.length?' · ':''}${u.stars.length?'★ '+esc(u.stars.join(', ')):''}${(ger.length||u.stars.length)&&u.note?' · ':''}${esc(u.note||'')}</div></div>
 <span class="ps">${u.score}<small>Vorschau</small></span></div>`;
   }
@@ -1341,7 +1353,7 @@ function renderRes(){
       const gn=new Set(g.germans.map(l=>l.name.toLowerCase()));
       const tops=(g.top||[]).filter(p=>!gn.has(p.name.toLowerCase()));
       const ger=g.germans.filter(l=>!l.dnp);
-      return `<article class="item ${tierOf(g.score)}">
+      return `<article class="item ${tierOf(g.score)}" style="--cc:${ccOf(g.comp)||'var(--rule)'}">
 <div class="sc">${g.score}<small>${esc(g.comp)}</small></div>
 <div>
 <div class="game">${logo(g)}${g.state==='live'?'<span class="live">LIVE</span>':''}${tl(g.home)}${nm(g.home,hw)}<span class="r">${g.home.score}:${g.away.score}${g.ot?' n.V.':''}</span>${nm(g.away,!hw)}${tl(g.away)}</div>
@@ -1424,7 +1436,7 @@ function stGameRow(g,mix){const us=g.comp==='NBA'||g.comp==='NCAA'||g.comp==='G 
   const dk=g.deKlub||[],de=(D.germanLines||[]).filter(p=>p.key===g.key&&!p.dnp&&!dk.some(t=>{const x=t.toLowerCase(),y=(p.team||'').toLowerCase();return y&&(x.includes(y)||y.includes(x))})),c=g.comp==='Nationalteam'?'Nationalteams':g.comp==='Ausland'?stLiga(g.note):g.comp,lg=LOGO[c];
   const pre=g.state==='pre',live=g.state!=='final'&&!pre,wl=!live&&!pre&&L.score>R.score,wr=!live&&!pre&&R.score>L.score;
   if(pre&&g.de&&g.de.length)de.push(...g.de.map(n=>({name:n,pts:''})));
-  return `<a class="stg${de.length?' de':''}${mix?' mix':''}" href="${esc(safeUrl(g.link||''))}" target="_blank" rel="noopener">${mix?(lg?`<span class="lg lg-${lg[0]}">${lg[1]}</span>`:`<span class="lg wlgx">${esc(c.slice(0,4))}</span>`):''}`
+  return `<a class="stg${de.length?' de':''}${mix?' mix':''}" style="--cc:${lg?CC[lg[0]]:'var(--rule)'}" href="${esc(safeUrl(g.link||''))}" target="_blank" rel="noopener">${mix?(lg?`<span class="lg lg-${lg[0]}">${lg[1]}</span>`:`<span class="lg wlgx">${esc(c.slice(0,4))}</span>`):''}`
     +`<span class="tl${wl?' w':''}">${tLogo(L.name,L.logo)}<em>${esc(L.short||L.name)}</em></span><span class="r${live?' rl':''}${pre?' rp':''}">${pre?new Date(g.start).toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/Berlin'})+(g.begonnen?'<small> läuft</small>':''):L.score+':'+R.score}${g.ot?'<small> n.V.</small>':''}${live?'<small> live</small>':''}</span><span class="tr${wr?' w':''}"><em>${esc(R.short||R.name)}</em>${tLogo(R.name,R.logo)}</span>`
     +`${de.length?`<span class="gd">${esc(de.map(p=>(p.name.split(' ').pop()+' '+p.pts).trim()).join(' · '))}</span>`:''}</a>`}
 function stPlanTag(d){const ents=plEntries(),mine=ents.filter(e=>e.datum===d),taken=new Set(ents.filter(e=>e.ki).map(e=>e.ki));return mine.concat(plFest(d,mine,new Set(taken))).sort(plOrd)}
