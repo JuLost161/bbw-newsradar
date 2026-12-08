@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>BBW Newsradar</title>
+<title>BBW Redaktionstool</title>
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -681,22 +681,21 @@ body[data-view=plan] #methodik{display:none}
  .plbar2{top:-12px}.plkeys{display:none}.plopts [data-plopt=dense]{display:none}
  #plbody{touch-action:pan-y}.plwkwrap{display:block}.plside,.plsidec{display:none}.plopts [data-plprint]{display:none}}
 @media(min-width:1001px){body[data-view=plan] main{grid-template-columns:minmax(0,1fr)}body[data-view=plan] #sec-news,body[data-view=plan] #sec-res,body[data-view=plan] #sec-ev{display:none}body[data-view=plan] #sec-plan{display:block}body[data-view=plan] #sec-plan>*{max-width:1250px}}
-/* Startseite: drei Entwürfe (A Liste · B Kacheln · C Tagesbrief), Umschalter oben rechts */
+/* Startseite: Kacheln mit Themenplan, News, Spielen, Topleistungen */
 #sec-start .sthead{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}#sec-start .sthead h2{margin-right:auto}
-.stv{display:inline-flex;border:1px solid var(--rule);border-radius:8px;overflow:hidden;font-size:12.5px}.stv span{padding:4px 8px;color:var(--mute)}.stv button{border:0;border-left:1px solid var(--rule);border-radius:0;min-height:26px;padding:0 10px;background:none;font-weight:600}.stv button[aria-pressed=true]{background:var(--or);color:#fff}
 .stbox h3{display:flex;align-items:baseline;gap:8px;margin:0 0 6px;font:700 19px "Barlow Condensed",sans-serif}.stbox h3 small{font:12px Inter,sans-serif;color:var(--mute)}.stbox h3 button{margin-left:auto;border:0;background:none;color:var(--or);font-weight:700;font-size:12.5px;min-height:0;padding:0}
 .stn{display:grid;grid-template-columns:30px minmax(0,1fr);gap:0 10px;padding:7px 0;border-top:1px solid var(--rule);text-decoration:none;color:var(--ink)}.stn:hover .t{text-decoration:underline}
 .stn .s{font:700 17px "Barlow Condensed",sans-serif;color:var(--or);text-align:right}.stn .t{font-weight:600;font-size:14px;line-height:1.3}.stn small{grid-column:2;color:var(--mute);font-size:11.5px}.stn.brk .s{color:#fff;background:var(--bad);border-radius:4px;text-align:center;font-size:14px;align-self:start}
 .stp{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 10px;padding:7px 0;border-top:1px solid var(--rule);font-size:13.5px}.stp b{font-weight:700}.stp .tg{font:700 15px "Barlow Condensed",sans-serif;color:var(--or);white-space:nowrap}.stp small{grid-column:1/-1;color:var(--mute);font-size:11.5px}.stp.de b{color:var(--or)}
-.stg{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:8px;align-items:center;padding:6px 0;border-top:1px solid var(--rule);font-size:13.5px;text-decoration:none;color:var(--ink)}.stg span{display:flex;align-items:center;gap:6px;min-width:0}.stg span:last-child{justify-content:flex-end;text-align:right}.stg .w{font-weight:700}.stg .r{font:700 16px "Barlow Condensed",sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}.stg .tlg{width:20px;height:20px}.stg.de{background:color-mix(in srgb,var(--or) 7%,transparent)}.stg .gd{grid-column:1/-1;font-size:11.5px;color:var(--or);font-weight:600;margin-top:-3px}
+.stg{display:grid;grid-template-columns:minmax(0,1fr) 64px minmax(0,1fr);gap:2px 8px;align-items:center;padding:6px 4px;border-top:1px solid var(--rule);font-size:13.5px;text-decoration:none;color:var(--ink)}.stg.mix{grid-template-columns:38px minmax(0,1fr) 64px minmax(0,1fr)}
+.stg .tl,.stg .tr{display:flex;align-items:center;gap:7px;min-width:0;color:var(--mute)}.stg .tr{justify-content:flex-end;text-align:right}.stg em{font-style:normal;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.stg .w{color:var(--ink);font-weight:700}
+.stg .r{font:700 16px "Barlow Condensed",sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap;text-align:center}.stg .r.rl{color:var(--or)}.stg .r small{font-size:11px}.stg .tlg{width:20px;height:20px;flex:0 0 20px}.stg .lg{font-size:9.5px;justify-self:start}
+.stg.de{background:color-mix(in srgb,var(--or) 7%,transparent)}.stg .gd{grid-column:1/-1;font-size:11.5px;color:var(--or);font-weight:600;text-align:center}
+.stp .tlg{width:18px;height:18px;vertical-align:-4px;margin-right:6px}.stp .stcol{display:inline-flex;align-items:center;justify-content:center;font-size:13px;font-style:normal}
 .stpl{display:grid;grid-template-columns:96px minmax(0,1fr) auto;gap:8px;align-items:center;padding:6px 0;border-top:1px solid var(--rule);font-size:14px}.stpl .who{font-size:12px;color:var(--mute)}.stpl.gh .tt{color:var(--mute);font-style:italic}
 .stempty{color:var(--mute);font-size:13px;padding:6px 0;border-top:1px solid var(--rule)}
 #sec-start .plmiss{margin:4px 0 8px}
-.stA{max-width:820px}.stA .stbox{margin:18px 0 8px}
-.stB{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:12px}.stB .stbox{border:1px solid var(--rule);border-radius:10px;padding:12px 14px;background:color-mix(in srgb,var(--panel) 40%,transparent)}
-.stC .stday{border:1px solid var(--rule);border-radius:10px;padding:10px 14px;margin:12px 0 14px}.stC .stday .stdl{display:flex;flex-wrap:wrap;gap:6px}.stC .stday .stdl span{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--rule);border-radius:999px;padding:3px 10px 3px 4px;font-size:13px}.stC .stday .stdl span.gh{border-style:dashed;color:var(--mute)}
-.stC .stcols{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:22px}.stC .stcols .stbox+.stbox{margin-top:16px}
-@media(max-width:1000px){.stB,.stC .stcols{grid-template-columns:minmax(0,1fr)}}
+.stB{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:12px}@media(max-width:1000px){.stB{grid-template-columns:minmax(0,1fr)}}.stB .stbox{border:1px solid var(--rule);border-radius:10px;padding:12px 14px;background:color-mix(in srgb,var(--panel) 40%,transparent)}
 #sec-start{display:none}
 @media(min-width:1001px){body[data-view=start] main{grid-template-columns:minmax(0,1fr)}body[data-view=start] #sec-news,body[data-view=start] #sec-res,body[data-view=start] #sec-ev,body[data-view=start] #sec-plan,body[data-view=start] .rail{display:none!important}body[data-view=start] #sec-start{display:block}body[data-view=start] #sec-start>*{max-width:1250px}}
 @media(max-width:1000px){#sec-start{display:block}}
@@ -704,7 +703,7 @@ body[data-view=plan] #methodik{display:none}
 </head>
 <body data-view="start">
 <header>
-<h1>BBW Newsradar</h1>
+<h1>BBW Redaktionstool</h1>
 <nav class="dtabs" aria-label="Bereiche"><button data-v="start" aria-current="true">Start</button><button data-v="news" aria-current="false">News</button><button data-v="res" aria-current="false">Ergebnisse</button></nav>
 <div class="status" id="status"><span>Lade Daten …</span></div>
 <button id="pushbtn" class="iconbtn" title="Push-Nachrichten aufs Handy" aria-label="Push-Nachrichten aufs Handy"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></button><button id="aibtn" class="iconbtn" title="KI-Erkenntnisse aus Noten und Kommentaren" aria-label="KI-Erkenntnisse aus Noten und Kommentaren"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1 2V16h5.2v-.2c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></svg><i class="ainew" id="ainew" hidden></i></button><button id="briefbtn" title="Morgen-Briefing öffnen" hidden>Briefing</button><button id="reload" title="Neuen Datenlauf starten" aria-label="Aktualisieren"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg><span class="rl">Aktualisieren</span></button>
@@ -712,7 +711,7 @@ body[data-view=plan] #methodik{display:none}
 <nav class="mtabs" aria-label="Bereiche"><button data-p="start" aria-current="true">Start</button><button data-p="0">News</button><button data-p="1">Ergebnisse</button></nav>
 
 <main>
-<section class="col" id="sec-start" aria-labelledby="h-start"><div class="colhead sthead"><h2 id="h-start">Heute</h2><span id="stv"></span></div><div id="stbody"><p class="empty">Wird geladen.</p></div></section>
+<section class="col" id="sec-start" aria-labelledby="h-start"><div class="colhead sthead"><h2 id="h-start">Heute</h2></div><div id="stbody"><p class="empty">Wird geladen.</p></div></section>
 <section class="col" id="sec-news" aria-labelledby="h-news">
 <div class="colhead">
 <h2 id="h-news">News <small id="n-news"></small></h2>
@@ -1293,39 +1292,44 @@ ${also.length?`<div class="pgrp">Auch stark</div><div class="also">${also.map(l=
 document.querySelector('.sub').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;rview=b.dataset.v;document.querySelectorAll('.sub button').forEach(x=>x.setAttribute('aria-selected',x===b));$('rlist').hidden=rview!=='games';$('glist').hidden=rview!=='ger';$('rDe').parentElement.hidden=rview!=='games';renderRes()});
 
 // ---------- Startseite: das Wichtigste aus News, Ergebnissen und Themenplan ----------
-let stV=localStorage.getItem('bbw-startv')||'A';
+
 const stGo=v=>{setView(v);const m=document.querySelector('.mtabs [data-p="'+(v==='news'?'0':v==='res'?'1':v)+'"]');if(m&&innerWidth<=760)m.click();window.scrollTo({top:0})};
-function stNews(){if(!D)return[];return D.items.filter(x=>!covd(x)&&!isRemoved(x)&&!merk[x.id]&&(x.breaking||x.tier==='top'||x.tier==='wichtig')).sort((a,b)=>(!!b.breaking-!!a.breaking)||b.score-a.score).slice(0,6)}
+function stNews(){if(!D)return[];return D.items.filter(x=>!covd(x)&&!isRemoved(x)&&!merk[x.id]&&(x.breaking||x.tier==='top'||x.tier==='wichtig')).sort((a,b)=>(!!b.breaking-!!a.breaking)||b.score-a.score).slice(0,5)}
 const stRecent=(t,h)=>t&&Date.now()-new Date(t)<h*36e5;
 function stPlayers(){if(!D)return[];const de=(D.germanLines||[]).filter(p=>!p.dnp&&stRecent(p.start,30)).sort((a,b)=>(b.perf||0)-(a.perf||0)).slice(0,5);
   const st=(D.topLines||[]).filter(p=>stRecent(p.start,30)&&!de.some(q=>q.name===p.name)).sort((a,b)=>(b.perf||0)-(a.perf||0)).slice(0,2);return de.concat(st)}
-// letzte NBA-Nacht: alle beendeten Spiele mit Anwurf in der jüngsten Nacht (deutscher Zeit, 18–10 Uhr)
-function stNba(){if(!D)return[];const fin=D.results.filter(g=>g.comp==='NBA'&&g.state==='final'&&stRecent(g.start,48));if(!fin.length)return[];
-  const nacht=g=>{const t=new Date(new Date(g.start).getTime()+10*36e5);return t.toISOString().slice(0,10)},last=fin.map(nacht).sort().pop();
-  return fin.filter(g=>nacht(g)===last).sort((a,b)=>(b.score||0)-(a.score||0))}
+// Die gerade wichtigsten Spiele: laufende und beendete der letzten 24 Stunden (bei Flaute 48), nach Relevanz-Score.
+// Meist ist das die NBA-Nacht; an EuroLeague-, BBL- oder Länderspieltagen rücken diese nach oben.
+function stGames(){if(!D)return{gs:[],t:'Spiele'};const ok=g=>g.state==='final'||g.state==='live'||g.state==='in';
+  // NBA: die jüngste Nacht (Anwurf 18–10 Uhr deutscher Zeit), übrige Wettbewerbe: die letzten 30 Stunden
+  const nacht=g=>new Date(new Date(g.start).getTime()+10*36e5).toISOString().slice(0,10),nba=D.results.filter(g=>g.comp==='NBA'&&ok(g)&&stRecent(g.start,48)),last=nba.filter(g=>g.state==='final').map(nacht).sort().pop()||'';
+  let gs=nba.filter(g=>nacht(g)>=last)  /* letzte Nacht mit Endergebnissen, dazu was gerade läuft */.concat(D.results.filter(g=>g.comp!=='NBA'&&ok(g)&&stRecent(g.start,30)));
+  gs=gs.slice().sort((a,b)=>(b.state!=='final')-(a.state!=='final')||(b.score||0)-(a.score||0)).slice(0,8);
+  const cs=[...new Set(gs.map(g=>g.comp))],t=cs.length===1&&cs[0]==='NBA'?'NBA-Nacht':cs.length===1?cs[0]:'Wichtigste Spiele';
+  return{gs,t,mix:cs.length>1}}
 const stNewsRow=x=>`<a class="stn${x.breaking?' brk':''}" href="${esc(safeUrl(x.link))}" target="_blank" rel="noopener"><span class="s">${x.breaking?'!':x.score}</span><span class="t">${esc(x.aiTitle||x.title)}</span><small>${esc([x.source,ago(Date.now()-x.newestH*36e5),x.comp].filter(Boolean).join(' · '))}</small></a>`;
-const stPlRow=p=>`<div class="stp${p.de?' de':''}"><span><b>${esc(p.name)}</b> <small style="display:inline;color:var(--mute)">${esc(p.team)}</small></span><span class="tg">${esc(p.tag||p.pts+' PTS')}</span><small>${esc(p.text)} · ${p.won?'Sieg':'Niederlage'} ${esc(p.result||'')} gegen ${esc(p.opp||'')}</small></div>`;
-function stGameRow(g){const hw=g.home.score>g.away.score,de=(D.germanLines||[]).filter(p=>p.key===g.key&&!p.dnp);
-  const sd=(t,w,r)=>`<span class="${w?'w':''}">${r?'':tLogo(t.name,t.logo)}${esc(t.short||t.name)}${r?tLogo(t.name,t.logo):''}</span>`;
-  return `<a class="stg${de.length?' de':''}" href="${esc(safeUrl(g.link||''))}" target="_blank" rel="noopener">${sd(g.away,!hw,0)}<span class="r">${g.away.score}:${g.home.score}${g.ot?' n.V.':''}</span>${sd(g.home,hw,1)}${de.length?`<span class="gd">${esc(de.map(p=>p.name.split(' ').pop()+' '+p.pts).join(' · '))}</span>`:''}</a>`}
+const stPlLogo=p=>p.comp==='NCAA'?`<span class="tlg stcol" title="${esc(p.team)} (College)">🎓</span>`:tLogo(p.team,p.logo);
+const stPlRow=p=>`<div class="stp${p.de?' de':''}"><span>${stPlLogo(p)}<b>${esc(p.name)}</b> <small style="display:inline;color:var(--mute)">${esc(p.team)}</small></span><span class="tg">${esc(p.tag||p.pts+' PTS')}</span><small>${esc(p.text)} · ${p.won?'Sieg':'Niederlage'} ${esc(p.result||'')} gegen ${esc(p.opp||'')}</small></div>`;
+// einheitlich: [Wettbewerb] Gast/Heim links mit Logo · Ergebnis mittig · Heim/Gast rechts mit Logo; Sieger fett, Deutsche darunter
+function stGameRow(g,mix){const us=g.comp==='NBA'||g.comp==='NCAA'||g.comp==='G League'||g.comp==='WNBA',L=us?g.away:g.home,R=us?g.home:g.away;
+  const de=(D.germanLines||[]).filter(p=>p.key===g.key&&!p.dnp),c=g.comp==='Nationalteam'?'Nationalteams':g.comp,lg=LOGO[c];
+  const live=g.state!=='final',wl=!live&&L.score>R.score,wr=!live&&R.score>L.score;
+  return `<a class="stg${de.length?' de':''}${mix?' mix':''}" href="${esc(safeUrl(g.link||''))}" target="_blank" rel="noopener">${mix?(lg?`<span class="lg lg-${lg[0]}">${lg[1]}</span>`:`<span class="lg wlgx">${esc(c.slice(0,4))}</span>`):''}`
+    +`<span class="tl${wl?' w':''}">${tLogo(L.name,L.logo)}<em>${esc(L.short||L.name)}</em></span><span class="r${live?' rl':''}">${L.score}:${R.score}${g.ot?'<small> n.V.</small>':''}${live?'<small> live</small>':''}</span><span class="tr${wr?' w':''}"><em>${esc(R.short||R.name)}</em>${tLogo(R.name,R.logo)}</span>`
+    +`${de.length?`<span class="gd">${esc(de.map(p=>p.name.split(' ').pop()+' '+p.pts).join(' · '))}</span>`:''}</a>`}
 function stPlan(){if(!PL)return{rows:[],miss:''};const d=plToday(),ents=plEntries(),mine=ents.filter(e=>e.datum===d),taken=new Set(ents.filter(e=>e.ki).map(e=>e.ki));
   return{rows:mine.concat(plFest(d,mine,new Set(taken))).sort(plOrd),miss:plMissHtml(d,mine)}}
 const stPlanRow=x=>x.fest?`<div class="stpl gh"><span class="ppill" style="--fc:${plFC(x.format)}">${esc(plFN(x.format)||'Textart')}</span><span class="tt">${esc(plGhT(x))}</span><span class="who">Vorschlag</span></div>`
   :`<div class="stpl"><span class="ppill" style="--fc:${plFC(x.format)}">${esc(plFN(x.format)||'Textart')}</span><span class="tt">${esc(x.titel)}</span><span class="who">${esc(x.autor||'ohne Autor')} · ${esc(plStand(x)[0])}</span></div>`;
 function stBox(k,title,n,body,go){return `<section class="stbox st-${k}"><h3>${title}${n!=null?` <small>${n}</small>`:''}${go?`<button data-stgo="${go}">alle →</button>`:''}</h3>${body}</section>`}
 function renderStart(){const el=$('stbody');if(!el||!D)return;
-  $('stv').innerHTML=`<span class="stv"><span>Entwurf</span>${['A','B','C'].map(v=>`<button data-stv="${v}" aria-pressed="${stV===v}" title="${{A:'Liste',B:'Kacheln',C:'Tagesbrief'}[v]}">${v}</button>`).join('')}</span>`;
-  const N=stNews(),P=stPlayers(),G=stNba(),L=stPlan(),em=t=>`<p class="stempty">${t}</p>`;
+  const N=stNews(),P=stPlayers(),G=stGames(),L=stPlan(),em=t=>`<p class="stempty">${t}</p>`;
   const news=stBox('news','Offene News',N.length,N.length?N.map(stNewsRow).join(''):em('Nichts Wichtiges offen.'),'news');
   const pl=stBox('pl','Topleistungen',null,P.length?P.map(stPlRow).join(''):em('Keine Spiele in den letzten 30 Stunden.'),'res');
-  const nba=stBox('nba','NBA-Nacht',G.length,G.length?G.map(stGameRow).join(''):em('Keine NBA-Spiele in der Nacht.'),'res');
+  const games=stBox('games',esc(G.t),G.gs.length,G.gs.length?G.gs.map(g=>stGameRow(g,G.mix)).join(''):em('Keine Spiele in den letzten Stunden.'),'res');
   const plan=stBox('plan','Themenplan heute',L.rows.length,L.miss+(L.rows.length?L.rows.map(stPlanRow).join(''):em(PL?'Noch nichts geplant.':'Themenplan wird geladen.')),'plan');
-  if(stV==='B')el.innerHTML=`<div class="stB">${plan}${news}${nba}${pl}</div>`;
-  else if(stV==='C'){const chips=L.rows.map(x=>`<span class="${x.fest?'gh':''}" title="${esc(x.fest?'Vorschlag':(x.autor||'ohne Autor'))}"><i class="ppill" style="--fc:${plFC(x.format)};display:inline-block">${esc(plFN(x.format)||'?')}</i>${esc(x.fest?plGhT(x):x.titel)}</span>`).join('');
-    el.innerHTML=`<div class="stC"><div class="stday stbox"><h3>Themenplan heute <small>${L.rows.length}</small><button data-stgo="plan">Tagesansicht →</button></h3>${L.miss}<div class="stdl">${chips||'<span class="gh">Noch nichts geplant</span>'}</div></div><div class="stcols"><div>${news}</div><div>${nba}${pl}</div></div></div>`}
-  else el.innerHTML=`<div class="stA">${plan}${news}${nba}${pl}</div>`}
+  el.innerHTML=`<div class="stB">${plan}${news}${games}${pl}</div>`}
 document.addEventListener('click',e=>{const pc=e.target.closest('[data-plcomp]');if(pc){const x=plEntries().find(z=>z.id===pc.dataset.plcomp);if(x){plSend(Object.assign({},x,{op:'set',feat:(x.feat||[]).filter(f=>!/^comp:/.test(f)).slice(0,11).concat('comp:'+pc.dataset.c)}));toast('„'+x.titel+'“ zählt jetzt als '+pc.dataset.c+'-Thema')}return}
-  const v=e.target.closest('[data-stv]');if(v){stV=v.dataset.stv;localStorage.setItem('bbw-startv',stV);renderStart();return}
   const g=e.target.closest('[data-stgo]');if(g){if(g.dataset.stgo==='plan'&&typeof plSel!=='undefined'){plSel=plToday();plWeek=plMon(plSel);plMode='tag';renderPlan()}stGo(g.dataset.stgo)}});
 // ---------- Themenplan mit Ereignissen (seit 7.12.2026 für alle sichtbar) ----------
 const EV=true;
