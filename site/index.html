@@ -724,6 +724,7 @@ body[data-view=plan] #methodik{display:none}
 .psugc .sd{margin-top:8px;font-size:12.5px}.psugc:hover{border-color:color-mix(in srgb,var(--fc) 60%,var(--rule))}
 .plsort .plsep{margin-left:14px}.plsort select{font:inherit;font-size:12.5px;padding:2px 6px;border:1px solid var(--rule);border-radius:6px;background:var(--bg);color:var(--ink)}
 .planl{grid-template-columns:20px minmax(0,1fr) auto!important}.planl .evico{font-size:15px;line-height:1;margin-top:2px;width:20px;text-align:center;flex:none}
+.toast .plwhy{font:inherit;font-size:12px;padding:2px 8px;border-radius:10px;border:1px solid;background:transparent;color:inherit;opacity:.8;cursor:pointer}.toast .plwhy:hover{opacity:1}
 </style>
 </head>
 <body data-view="start">
@@ -1575,7 +1576,10 @@ const plMark=x=>{const l=plTg[x.id],s=x.mark;if(l&&(!s||l.t>=s.t))return l;retur
 // Rückgängig: letzte Änderung im Themenplan (Löschen, Verschieben, Übernehmen, Verwerfen, Archivieren) 8 Sekunden lang umkehrbar
 let plUndo=null,plTT=0;
 function plUndoSet(old,neu,fb){plUndo={old:(old||[]).map(x=>Object.assign({},x)),neu:neu||[],fb:fb||null,at:Date.now()}}
-function plToast(msg,undo){const e=$('toast');clearTimeout(plTT);e.textContent=msg;e.classList.toggle('undo',!!undo);
+// Schnellgründe beim Verwerfen: Kapazität (zählt nicht negativ) oder Relevanz
+const PLWHY=['Keine Zeit','Schon abgedeckt','Zu speziell','Passt nicht zu uns'],PLWHY0=['Keine Zeit','Schon abgedeckt'];
+function plToast(msg,undo,why){const e=$('toast');clearTimeout(plTT);e.textContent=msg;e.classList.toggle('undo',!!undo);
+  if(why)PLWHY.forEach(r=>{const b=document.createElement('button');b.className='plwhy';b.dataset.plwhy=why;b.textContent=r;e.appendChild(b)});
   if(undo){const b=document.createElement('button');b.id='plundo';b.textContent='Rückgängig';e.appendChild(b)}
   e.classList.add('on');plTT=setTimeout(()=>{e.classList.remove('on','undo');if(undo)plUndo=null},undo?8000:2000)}
 function plUndoRun(){const u=plUndo;plUndo=null;$('toast').classList.remove('on','undo');if(!u)return;
@@ -1584,15 +1588,17 @@ function plUndoRun(){const u=plUndo;plUndo=null;$('toast').classList.remove('on'
     fetch('https://ntfy.sh/'+D.feedbackTopic,{method:'POST',body:JSON.stringify(Object.assign({id:s.id,kind:'thema',feat:s.feat||[],title:s.titel,score:s.score??null},patch))}).catch(()=>{});renderPlan()}
   toast('Rückgängig gemacht')}
 document.addEventListener('click',e=>{if(e.target.id==='plundo'){e.preventDefault();plUndoRun()}});
-function plFb(x,patch,msg){
+document.addEventListener('click',e=>{const wy=e.target.closest('[data-plwhy]');if(!wy)return;const s=plSugs()[wy.dataset.plwhy],r=wy.textContent;
+  if(s)plFb(s,{reasons:[r]},r+(PLWHY0.includes(r)?' · zählt nicht als „nicht relevant“':' · zählt als nicht relevant'))});
+function plFb(x,patch,msg,why){
   const cur=plMark(x);let g=patch.grade!==undefined?(cur.grade===patch.grade?0:patch.grade):undefined;
   plTg[x.id]=Object.assign({},cur,patch,g!==undefined?{grade:g}:{}, {t:Math.floor(Date.now()/1000)});try{localStorage.setItem('bbw-thgrade',JSON.stringify(plTg))}catch(e){}
   const body={id:x.id,kind:'thema',feat:x.feat||[],title:x.titel,score:x.score??null};
-  if(g!==undefined)body.grade=g;if(patch.comment!==undefined)body.comment=patch.comment;if(patch.done!==undefined)body.done=patch.done;if(patch.removed!==undefined)body.removed=patch.removed;
+  if(g!==undefined)body.grade=g;if(patch.comment!==undefined)body.comment=patch.comment;if(patch.done!==undefined)body.done=patch.done;if(patch.removed!==undefined)body.removed=patch.removed;if(patch.reasons!==undefined)body.reasons=patch.reasons;
   if((patch.done===true||patch.removed===true)&&!(plUndo&&Date.now()-plUndo.at<1000))plUndoSet([],[],[x,patch.done===true?{done:false}:{removed:false}]);
   else if(plUndo&&(patch.done===true||patch.removed===true))plUndo.fb=[x,patch.done===true?{done:false}:{removed:false}];
   const und=(patch.done===true||patch.removed===true)&&!!plUndo;
-  fetch('https://ntfy.sh/'+D.feedbackTopic,{method:'POST',body:JSON.stringify(body)}).then(r=>r.ok?plToast(msg,und):toast('Nicht gespeichert, bitte erneut versuchen')).catch(()=>toast('Nicht gespeichert, bitte erneut versuchen'));
+  fetch('https://ntfy.sh/'+D.feedbackTopic,{method:'POST',body:JSON.stringify(body)}).then(r=>r.ok?plToast(msg,und,why):toast('Nicht gespeichert, bitte erneut versuchen')).catch(()=>toast('Nicht gespeichert, bitte erneut versuchen'));
   renderPlan();
 }
 function plGrade(x,f){return `<div class="fbrow"><span>Note:</span><span class="grades" role="group" aria-label="Note von 1 sofort umsetzen bis 6 unpassend">${[1,2,3,4,5,6].map(n=>`<button data-plg="${n}" data-id="${esc(x.id)}" aria-pressed="${f.grade===n}" title="${n===1?'sofort umsetzen':n===6?'unpassend':'Note '+n}">${n}</button>`).join('')}</span><button data-plc="${esc(x.id)}">${f.comment?'Kommentar ändern':'Kommentar'}</button>${f.comment?`<span class="mycmt">„${esc(f.comment)}“</span>`:''}</div>
@@ -1783,8 +1789,9 @@ const PLST_SP=[['','Idee'],['angefragt','angefragt'],['unautorisiert','unautoris
 function plStMenu(e,today){if(e.online)return `<span class="pst2 ok">✓ online</span>`;
   if(e.datum==='speicher'){const k=({termin:'angefragt',recherche:'angefragt',gefuehrt:'unautorisiert',schreiben:'unautorisiert',fertig:'autorisiert'})[e.status]||(PLST_SP.some(([x])=>x===(e.status||''))?(e.status||''):''),l=PLST_SP.find(([x])=>x===k)[1],c=k==='autorisiert'?'ok':k==='angefragt'?'wait':k==='unautorisiert'?'work':'none';
     return `<span class="pfmw psw" tabindex="0"><span class="pst2 ${c}">${k?'●':'○'} ${esc(l)}</span><span class="pfmenu" role="menu">${PLST_SP.map(([x,v])=>`<button role="menuitem" data-plstset="${esc(e.id)}" data-s="${x}"${x===k?' aria-current="true"':''}>${esc(v)}</button>`).join('')}</span></span>`}
-  const[s,c,sy]=plStand(e),ov=today&&e.datum<today,k=plSt3(e.status);
-  return `<span class="pfmw psw" tabindex="0"><span class="pst2 ${ov&&!e.status?'late':c}">${sy} ${ov&&!e.status?'seit '+esc(plDayName(e.datum)):esc(s)}</span><span class="pfmenu" role="menu">${PLST3.map(([x,v])=>`<button role="menuitem" data-plstset="${esc(e.id)}" data-s="${x}"${x===k?' aria-current="true"':''}>${esc(v)}</button>`).join('')}<small class="pfnote">„online“ setzt sich mit der Artikel-ID selbst</small></span></span>`}
+  const[s,c,sy]=plStand(e),ov=today&&e.datum<today,k=plSt3(e.status),lg=ov&&!e.status,gr=PLGRUND.find(([x])=>x===e.grund);
+  return `<span class="pfmw psw" tabindex="0"><span class="pst2 ${lg?'late':c}"${lg&&gr?` title="Liegen geblieben: ${esc(gr[1])}"`:''}>${sy} ${lg?'seit '+esc(plDayName(e.datum))+(gr?' · '+esc(gr[2]):''):esc(s)}</span><span class="pfmenu" role="menu">${PLST3.map(([x,v])=>`<button role="menuitem" data-plstset="${esc(e.id)}" data-s="${x}"${x===k?' aria-current="true"':''}>${esc(v)}</button>`).join('')}${lg?`<small class="pfnote">Liegen geblieben, weil …</small>`+PLGRUND.map(([x,v])=>`<button role="menuitem" class="sub" data-plgrund="${esc(e.id)}" data-g="${x}"${x===e.grund?' aria-current="true"':''}>${esc(v)}</button>`).join(''):''}<small class="pfnote">„online“ setzt sich mit der Artikel-ID selbst</small></span></span>`}
+const PLGRUND=[['zeit','keine Zeit','keine Zeit'],['aktuell','nicht mehr aktuell','überholt'],['relevanz','doch nicht relevant','irrelevant']];
 function plRowC(e,today){const push=!e.online&&(e.verschoben>=2||e.datum<plAdd(today,-3)),rc=plStand(e)[1];
   return `<div class="prow${rc==='ok'||rc==='work'?' r-'+rc:''}" draggable="true" data-pldrag="${esc(e.id)}" data-plgk="${esc(e.datum)}" data-plord="a"><span class="grip" aria-hidden="true">⋮⋮</span>${plPill(e)}<span class="ptc">${plTitleHtml(e)}</span>${plAutMenu(e)}`
     +`<input class="pid2${e.artikel?'':' none'}" data-plidin="${esc(e.id)}" value="${esc(e.artikel||'')}" placeholder="ID" inputmode="numeric" maxlength="9" aria-label="Artikel-ID">${plStMenu(e,today)}`
@@ -2048,7 +2055,8 @@ document.addEventListener('click',e=>{
   const mv=e.target.closest('[data-plmv]');if(mv){const x=plEntries().find(z=>z.id===mv.dataset.plmv);if(!x)return;plMove(x.id,plAdd(x.datum,+mv.dataset.n));return}
   const del=e.target.closest('[data-pldel]');if(del){const x=plEntries().find(z=>z.id===del.dataset.pldel);if(!x)return;plUndoSet([x]);plSend({op:'del',id:x.id});plToast('Gelöscht',true);return}
   const ok=e.target.closest('[data-plok]');if(ok){plTakeSug(ok.dataset.plok,ok.dataset.plokd||plSel);return}
-  const no=e.target.closest('[data-plno]');if(no){const s=plSugs()[no.dataset.plno];if(s)plFb(s,{removed:true},'Verworfen, zählt im Lernen als nicht relevant');return}
+  const no=e.target.closest('[data-plno]');if(no){const s=plSugs()[no.dataset.plno];if(s)plFb(s,{removed:true},'Verworfen · Grund?',s.id);return}
+  const gx=e.target.closest('[data-plgrund]');if(gx){const x=plEntries().find(z=>z.id===gx.dataset.plgrund);if(x){const g=x.grund===gx.dataset.g?'':gx.dataset.g;plSend(Object.assign({},x,{op:'set',grund:g}));toast(g?'Grund gespeichert':'Grund entfernt')}document.activeElement&&document.activeElement.blur();return}
   const op=e.target.closest('[data-plopen]');if(op){const k=op.dataset.plopen;plOpen.has(k)?plOpen.delete(k):plOpen.add(k);renderPlan();return}
   const g=e.target.closest('[data-plg]');if(g){const s=plSugs()[g.dataset.id];if(s){plFb(s,{grade:+g.dataset.plg},'Gespeichert, fließt in den nächsten Lauf ein')}return}
   const c=e.target.closest('[data-plc]');if(c){const f=document.getElementById('plc-'+c.dataset.plc);f.hidden=!f.hidden;if(!f.hidden)f.querySelector('input').focus()}

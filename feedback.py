@@ -27,6 +27,7 @@ CFG = json.load(open(os.path.join(HERE, "config.json"), encoding="utf-8"))
 TOPIC = CFG["feedback"]["topic"]
 OLD = {"done": 2, "later": 2, "no": 5}  # alte Knöpfe -> Note
 COMPONENTS = ["G", "K", "T", "S", "Q", "C"]
+NEUTRAL = {"Keine Zeit", "Schon abgedeckt"}  # Verwerfen aus Kapazitätsgründen
 
 
 def load():
@@ -59,7 +60,7 @@ def pull():
             parts = {k: float(v) for k, v in (e.get("parts") or {}).items() if k in COMPONENTS + ["R"] and isinstance(v, (int, float))}
             db["events"].append({"mid": m["id"], "t": m["time"], "id": str(e["id"])[:40], "kind": e.get("kind", "news"),
                                  "grade": grade, "label": e.get("label"), "comment": str(e.get("comment") or "")[:500],
-                                 "feat": [str(f)[:80] for f in e.get("feat", [])][:20], "parts": parts,
+                                 "feat": [str(f)[:80] for f in e.get("feat", [])][:30], "parts": parts,
                                  "title": str(e.get("title", ""))[:200], "score": e.get("score"), "done": done, "removed": removed,
                                  "reasons": reasons, "ki": e.get("ki") if e.get("ki") in (1, 2, 3, 4, 5, 6) else None})
             db["since"] = max(int(db.get("since") or 0), int(m["time"]))
@@ -128,7 +129,9 @@ class Learner:
         # Von der Redaktion als umgesetzt markiert (ohne Note) = klares Zeichen „relevant“ (wie Note 2)
         graded += [{"grade": 2, "feat": e["feat"], "parts": e["parts"], "w": 1.0} for e in self.state.values() if e["done"] and not e["grade"]]
         # Aus den Vorschlägen gestrichen (ohne Note) = „überhaupt nicht relevant“ (wie Note 6)
-        graded += [{"grade": 6, "feat": e["feat"], "parts": e["parts"], "w": 1.0} for e in self.state.values() if e["removed"] and not e["grade"]]
+        # Grund „Keine Zeit“ / „Schon abgedeckt“ = Kapazität, kein Relevanzurteil -> zählt nicht negativ
+        graded += [{"grade": 6, "feat": e["feat"], "parts": e["parts"], "w": 1.0} for e in self.state.values()
+                   if e["removed"] and not e["grade"] and not (e.get("reasons") and set(e["reasons"]) <= NEUTRAL)]
         # Leser-Hits (von der Redaktion eingetragene Top-Artikel des Tages): Top 5 wie Note 1, sonst wie Note 2
         if kind == "news":
             try:

@@ -247,9 +247,9 @@ def pull_entries(cfg, db):
                 ent[eid] = {"id": eid, "t": t, "datum": str(e.get("datum", ""))[:10], "titel": str(e.get("titel", ""))[:200],
                             "format": fmt_norm(e.get("format")),
                             "artikel": re.sub(r"\D", "", str(e.get("artikel") or ""))[:9], "ki": str(e.get("ki") or "")[:40],
-                            "feat": [str(f)[:80] for f in (e.get("feat") or [])][:12], "verschoben": min(99, int(e.get("verschoben") or 0)),
+                            "feat": [str(f)[:80] for f in (e.get("feat") or [])][:24], "verschoben": min(99, int(e.get("verschoben") or 0)),
                             "status": e.get("status") if e.get("status") in ("idee", "recherche", "angefragt", "termin", "gefuehrt", "schreiben", "fertig", "unautorisiert", "autorisiert") else "",
-                            "autor": str(e.get("autor") or "")[:60],
+                            "autor": str(e.get("autor") or "")[:60], "grund": e.get("grund") if e.get("grund") in ("zeit", "aktuell", "relevanz") else "",
                             "prio": bool(e.get("prio")), "seit": int(e.get("seit") or (ent.get(eid) or {}).get("seit") or 0),
                             "notiz": str(e.get("notiz") or "")[:1000], "links": str(e.get("links") or "")[:600], "kontakt": str(e.get("kontakt") or "")[:200],
                             "c": int(e.get("c") or (ent.get(eid) or {}).get("c") or (ent.get(eid) or {}).get("t") or t)}
@@ -333,9 +333,65 @@ def learn_from_entries(cfg, db):
 
 
 UMSETZUNG = os.path.join(HERE, "data", "umsetzung.json")
+KTX = ("tag:", "phase:")   # Kontext-Merkmale (werden je Tag neu gesetzt, nie aus alten Merkmalen übernommen)
 
 
-def umsetzung_lernen(cfg, db, vor=None):
+def saison_phase(d, anker):
+    """Saisonphase eines Tages (NBA-Kalender als Taktgeber): hauptrunde, playoffs, draft-fa, sommerpause, vorbereitung."""
+    d = date.fromisoformat(d) if isinstance(d, str) else d
+    def a(k, md):
+        return next((date.fromisoformat(v) for v in anker.get(k, []) if v[:4] == str(d.year)), date(d.year, *md))
+    if d <= a("nba_ende", (4, 12)):
+        return "hauptrunde"
+    if d <= a("finals_ende", (6, 20)):
+        return "playoffs"
+    if d <= date(d.year, 7, 20):
+        return "draft-fa"
+    if d < date(d.year, 9, 1):
+        return "sommerpause"
+    return "vorbereitung" if d < a("nba_start", (10, 21)) else "hauptrunde"
+
+
+def kontext(d, alle, anker):
+    """Tageskontext als Lernmerkmale: Wochenende, NBA-freier Tag (US-Datum), EuroLeague mit deutschem Klub, BBL, Nationalteam,
+    Deutscher im Topspiel, Saisonphase."""
+    dd = date.fromisoformat(d)
+    nxt = (dd + timedelta(days=1)).isoformat()
+    heute, morgen = alle.get(d) or [], alle.get(nxt) or []
+    ph = saison_phase(dd, anker)
+    f = ["tag:wochenende" if dd.weekday() >= 5 else "tag:werktag", "phase:" + ph]
+    nba = any(g["comp"] == "NBA" and (g.get("zeit") or "99") >= "12:00" for g in heute) or any(g["comp"] == "NBA" and "" < (g.get("zeit") or "") < "12:00" for g in morgen)
+    # nur wenn der Spielplan um den Tag herum überhaupt NBA-Spiele kennt (sonst fehlen schlicht die Daten)
+    abgedeckt = dd <= TODAY + timedelta(days=14) and any(g["comp"] == "NBA" for k in range(-3, 4) for g in alle.get((dd + timedelta(days=k)).isoformat()) or [])
+    if not nba and abgedeckt and ph in ("hauptrunde", "playoffs"):
+        f.append("tag:nba-frei")
+    if any(g["comp"] == "EuroLeague" and re.search(DE_KLUBS, g["home"] + " " + g["away"], re.I) for g in heute):
+        f.append("tag:euroleague")
+    if any(g["comp"] in ("BBL", "BBL-Pokal") for g in heute):
+        f.append("tag:bbl")
+    if any(g["comp"] == "Nationalteam" for g in heute):
+        f.append("tag:dbb")
+    if any(g.get("deutsche") and (g.get("score") or 0) >= 80 for g in heute):
+        f.append("tag:de-topspiel")
+    return f
+
+
+def kreuz(ctx, feat):
+    """Je Saisonphase getrennt lernen: Format, Typ und Wettbewerb zusätzlich mit der Phase verknüpft (z. B. phase:playoffs|fmt:Analyse);
+    am Wochenende zusätzlich das Format."""
+    ph = next((c for c in ctx if c.startswith("phase:")), None)
+    out = [ph + "|" + f for f in feat if ph and re.match(r"(fmt|typ|comp):", f)]
+    if "tag:wochenende" in ctx:
+        out += ["tag:wochenende|" + f for f in feat if f.startswith("fmt:")]
+    return out
+
+
+def mit_kontext(feat, ctx):
+    base = [f for f in feat or [] if not f.startswith(KTX)]
+    return list(dict.fromkeys(base + ctx + kreuz(ctx, base)))
+
+
+def umsetzung_lernen(cfg, db, vor=None, alle=None, anker=None):
     """Lernen aus dem, was die Redaktion tatsächlich umsetzt – und was nicht (kind „thema“, je Thema ein Ereignis „umg-…“,
     das bei geändertem Ausgang neu geschrieben wird; die neueste Note zählt):
     - erschienen (Artikel online oder Artikel-ID eingetragen, Stand „fertig“)          -> wie Note 1
@@ -343,6 +399,9 @@ def umsetzung_lernen(cfg, db, vor=None):
       oft fehlt nur die Zeit, darum kein hartes Urteil)
     - mindestens dreimal verschoben und nicht erschienen                             -> wie Note 4
     - Idee ins Archiv gelegt (bewusst nicht gemacht)                                 -> wie Note 5
+    Grund beim Liegenlassen (Stand-Menü): „keine Zeit“ / „nicht mehr aktuell“ -> kein Urteil (Kapazität, kein Relevanzsignal),
+    „doch nicht relevant“ -> wie Note 5.
+    Jedes Ereignis trägt den Tageskontext seines Termins (Wochenende, NBA-frei, Saisonphase …), so lernt der Plan je Phase getrennt.
     - KI-Vorschlag an mindestens 3 Tagen gezeigt, nie übernommen, nie bewertet       -> wie Note 4
     Zusätzlich je Merkmal (Format, Wettbewerb, Typ …) die Umsetzungsquote für die Übersicht (data/umsetzung.json)."""
     import feedback
@@ -352,18 +411,33 @@ def umsetzung_lernen(cfg, db, vor=None):
     letzt = {}
     for ev in fb["events"]:
         if str(ev.get("mid", "")).startswith("umg-"):
-            letzt[ev["mid"]] = ev.get("grade")
+            letzt[ev["mid"]] = (ev.get("grade"), sorted(f for f in ev.get("feat") or [] if f.startswith(KTX)))
     st = load(UMSETZUNG, {"gezeigt": {}, "quote": {}})
     heute = TODAY.isoformat()
     vorbei = (TODAY - timedelta(days=2)).isoformat()
+    # Tageskontext festhalten, solange der Tag aktuell ist (später fehlen die Spiele im Feed)
+    kx = st.setdefault("kontext", {})
+    alle, anker = alle or {}, anker or {}
+    gestern = (TODAY - timedelta(days=1)).isoformat()
+    for d in sorted(set(alle) | set(vor or {})):
+        if re.match(r"\d{4}-\d\d-\d\d$", d) and gestern <= d <= (TODAY + timedelta(days=60)).isoformat():
+            kx[d] = kontext(d, alle, anker)
+    st["kontext"] = {d: v for d, v in kx.items() if d >= (TODAY - timedelta(days=150)).isoformat()}
+    def ctx_von(d):
+        if d in st["kontext"]:
+            return st["kontext"][d]
+        if re.match(r"\d{4}-\d\d-\d\d$", d or ""):
+            return ["tag:wochenende" if date.fromisoformat(d).weekday() >= 5 else "tag:werktag", "phase:" + saison_phase(d, anker)]
+        return ["phase:" + saison_phase(TODAY, anker)]
     neu, ausgang = 0, {}
     def schreib(mid, eid, grade, feat, titel):
         nonlocal neu
-        if letzt.get(mid) == grade:
+        key = (grade, sorted(f for f in feat if f.startswith(KTX)))
+        if letzt.get(mid) == key or grade == 0 and letzt.get(mid, (0,))[0] in (0, None):
             return
         fb["events"].append({"mid": mid, "t": int(time.time()), "id": eid, "kind": "thema", "grade": grade, "label": None, "comment": "",
                              "feat": feat, "parts": {}, "title": titel, "score": None, "done": None, "removed": None, "reasons": None, "ki": None})
-        letzt[mid] = grade
+        letzt[mid] = key
         neu += 1
     for e in db.get("eintraege", {}).values():
         if e.get("geloescht") or not e.get("titel"):
@@ -373,6 +447,7 @@ def umsetzung_lernen(cfg, db, vor=None):
             feat = feat + ["fmt:" + fmt_norm(e.get("format") or "Feature")]
         eid = e.get("ki") or e["id"]   # übernommene Vorschläge lernen unter der Vorschlags-ID (gleiche Merkmale wie beim Vorschlagen)
         d = e.get("datum", "")
+        feat = mit_kontext(feat, ctx_von(d))
         if e.get("online") or e.get("artikel") and d and d <= heute or e.get("status") == "fertig":
             g, k = 1, "erschienen"
         elif d == "archiv":
@@ -383,6 +458,10 @@ def umsetzung_lernen(cfg, db, vor=None):
             g, k = 4, "oft verschoben"
         else:
             continue   # noch offen oder in der Themenfindung: kein Urteil
+        if k != "erschienen" and e.get("grund") in ("zeit", "aktuell"):
+            g, k = 0, "keine Zeit"   # Kapazität statt Relevanz: früheres Urteil zurücknehmen, nicht negativ lernen
+        elif k != "erschienen" and e.get("grund") == "relevanz":
+            g = 5
         schreib("umg-" + e["id"], eid, g, feat, e["titel"])
         ausgang[e["id"]] = (k, feat)
     # Vorschläge, die gezeigt, aber nie genommen wurden
@@ -403,6 +482,8 @@ def umsetzung_lernen(cfg, db, vor=None):
     q = st.get("quote", {})
     erledigt = st.setdefault("entschieden", {})
     for eid, (k, feat) in ausgang.items():
+        if k == "keine Zeit":
+            erledigt.pop(eid, None); continue
         erledigt[eid] = {"k": k, "feat": [f for f in feat if re.match(r"(fmt|comp|typ):", f)], "t": int(time.time())}
     q = defaultdict(lambda: [0, 0])
     for v in erledigt.values():
@@ -798,10 +879,17 @@ def suggestions(cfg, days, games, feed, ereig, themen, L):
     except Exception as e:
         print("Brücke News → Themen fehlgeschlagen:", str(e)[:80])
         ns, heiss = set(), {}
+    anker = saison_anker(cfg, games)
     for d in out:
+        ctx = kontext(d, alle, anker)
         for s in out[d]:
+            alt = set(s.get("feat") or [])
+            s["feat"] = mit_kontext(s.get("feat"), ctx)
             if L and s["typ"] not in ("KI-Thema", "Wochenend-Slide"):  # KI-Themen sind schon in themen.py angepasst
                 pts, why = L.adjust(s["feat"], s["titel"])
+                s["score"] = max(0, min(99, round(s["score"] + pts)))
+            elif L:  # KI-Themen: nur der Tageskontext (Wochenende, Saisonphase …) kommt hier noch dazu
+                pts, why = L.adjust([f for f in s["feat"] if f not in alt], "")
                 s["score"] = max(0, min(99, round(s["score"] + pts)))
             if heiss and s["typ"] not in ("SEO", "Nachdreh"):
                 ks = (bruecke.woerter(s["titel"]) | {bruecke._key(str(f).split(":", 1)[1].split()[-1]) for f in s.get("feat", []) if re.match(r"(ger|team|spieler|star):", str(f))}) & set(heiss)
@@ -1267,12 +1355,13 @@ def run():
     start = min(TODAY.replace(day=1), TODAY - timedelta(days=TODAY.weekday()))
     days = [(start + timedelta(days=k)).isoformat() for k in range((month_end(TODAY, 1) - start).days + 1)]  # aktueller und nächster Monat
     vor = suggestions(cfg, [d for d in days if d >= TODAY.isoformat()], games, feed, load(EREIG, {}), load(THEMEN, {}), L)
+    past = past_games(feed)
     try:  # was wir umsetzen und was nicht, fließt in den nächsten Lauf ein
-        umg, quote = umsetzung_lernen(cfg, db, vor)
+        sp = {k: (past.get(k) or []) + [g for g in (games.get(k) or []) if g["key"] not in {x["key"] for x in past.get(k) or []}] for k in set(past) | set(games)}
+        umg, quote = umsetzung_lernen(cfg, db, vor, sp, saison_anker(cfg, games))
     except Exception as e:
         umg, quote = 0, {}
         print("Themenplan: Lernen aus der Umsetzung fehlgeschlagen:", str(e)[:120])
-    past = past_games(feed)
     # vergangene Spiele (mit Ergebnis) bleiben stehen, angesetzte kommen dazu
     misch = lambda d: sorted((past.get(d) or []) + [g for g in (games.get(d) or []) if g["key"] not in {x["key"] for x in past.get(d) or []}], key=lambda g: (g.get("zeit") or "99", -(g.get("score") or 0)))
     tage = {d: {"spiele": misch(d), "vorschlaege": vor.get(d, []), "wochenende": date.fromisoformat(d).weekday() >= 5} for d in days}
