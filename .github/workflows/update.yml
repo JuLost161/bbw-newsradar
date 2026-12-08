@@ -89,37 +89,41 @@ jobs:
         run: python gaps.py ${{ inputs.regeln_jetzt && '--jetzt' || '' }}
 
       - name: Wochenbilanz (montags)
-        run: python weekly.py || echo "Wochenbilanz nicht erstellt"
+        run: python weekly.py || { echo "Wochenbilanz nicht erstellt"; echo "Wochenbilanz" >> .lauf_fehler; }
 
       - name: Ereignis-Kalender (Meilensteine, Geburtstage, Termine)
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-        run: python ereignisse.py || echo "Ereignisse nicht erstellt"
+        run: python ereignisse.py || { echo "Ereignisse nicht erstellt"; echo "Ereignis-Kalender" >> .lauf_fehler; }
 
       - name: Themen-Radar (KI-Themen)
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-        run: python themen.py || echo "Themen nicht erstellt"
+        run: python themen.py || { echo "Themen nicht erstellt"; echo "Themen-Radar" >> .lauf_fehler; }
 
       - name: Themenplan
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-        run: python plan.py || echo "Themenplan nicht erstellt"
+        run: python plan.py || { echo "Themenplan nicht erstellt"; echo "Themenplan" >> .lauf_fehler; }
 
       - name: Morgen-Briefing (ab 6 Uhr)
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-        run: python briefing.py || echo "Briefing nicht erstellt"
+        run: python briefing.py || { echo "Briefing nicht erstellt"; echo "Morgen-Briefing" >> .lauf_fehler; }
 
       - name: Merkliste abgleichen
-        run: python merk.py || echo "Merkliste nicht abgeglichen"
+        run: python merk.py || { echo "Merkliste nicht abgeglichen"; echo "Merkliste" >> .lauf_fehler; }
 
       - name: Push aufs Handy (Breaking, Top-Themen, Briefing)
-        run: python push.py || echo "Push nicht verschickt"
+        run: python push.py || { echo "Push nicht verschickt"; echo "Push" >> .lauf_fehler; }
+
+      - name: Lauf-Status für die Seite (stille Fehler, veraltete Daten)
+        if: ${{ !cancelled() }}
+        run: python status.py || true
 
       - name: Feedback dauerhaft speichern
         run: |
@@ -157,6 +161,18 @@ jobs:
         run: |
           git fetch -q origin main
           git checkout FETCH_HEAD -- $(git ls-tree -r --name-only FETCH_HEAD site/)
+
+      # Seite mit den neuen Daten einmal im Browser laden; ist sie fehlerhaft, bleibt die bisherige Fassung online
+      # (die Daten werden trotzdem aktualisiert) und oben auf der Seite erscheint ein Hinweis
+      - name: Seitentest
+        id: seitentest
+        continue-on-error: true
+        run: pip install --quiet playwright && python tests/seitentest.py
+      - name: Fehlerhafte Seite nicht ausliefern
+        if: steps.seitentest.outcome == 'failure'
+        run: |
+          curl -fsS "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/index.html?t=$(date +%s)" -o site/index.html || true
+          echo "Seitentest" >> .lauf_fehler; python status.py || true
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

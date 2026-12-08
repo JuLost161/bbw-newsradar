@@ -44,6 +44,14 @@ jobs:
           # ohne Meldungen keine Seite: lieber abbrechen als eine leere Seite ausliefern
           python3 -c "import json; d=json.load(open('site/feed.json')); assert d['items'], 'feed.json leer'"
 
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # Seite einmal im Browser laden und alle Reiter durchklicken; bei einem JavaScript-Fehler bleibt die alte Fassung online
+      - name: Seitentest
+        run: pip install --quiet playwright && python tests/seitentest.py
+
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site

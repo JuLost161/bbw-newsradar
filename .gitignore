@@ -11,3 +11,5 @@ site/themen.json
 site/ereignisse.json
 site/plan_rest.json
 site/logos.json
+site/status.json
+.lauf_fehler
