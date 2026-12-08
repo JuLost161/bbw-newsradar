@@ -4668,5 +4668,26 @@
 "C": 0
 },
 "score": 40
+},
+{
+"id": "a110410969",
+"t": "2026-12-08T20:06:26.178539+00:00",
+"title": "Leading teams in Anthony Davis trade sweepstakes revealed",
+"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BasketNews.com",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 8,
+"C": 15
+},
+"score": 47
 }
 ]
