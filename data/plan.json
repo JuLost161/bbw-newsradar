@@ -300,7 +300,7 @@
 },
 "loop-1fb770ac": {
 "id": "loop-1fb770ac",
-"t": 1796673021053,
+"t": 1796689184563,
 "datum": "speicher",
 "titel": "Bent Leuchten über College und BBL-Rückkehr (plus Rostock im EuroCup)",
 "format": "Interview",
@@ -308,9 +308,14 @@
 "ki": "loop",
 "feat": [],
 "verschoben": 0,
-"status": "fertig",
+"status": "unautorisiert",
 "autor": "Julius Ostendorf",
-"c": 1796669875956
+"prio": false,
+"seit": 0,
+"notiz": "",
+"links": "",
+"kontakt": "",
+"c": 1796673075833
 },
 "loop-0de5cddc": {
 "id": "loop-0de5cddc",
@@ -327,7 +332,7 @@
 },
 "loop-479c373b": {
 "id": "loop-479c373b",
-"t": 1796669875956,
+"t": 1796689164038,
 "datum": "speicher",
 "titel": "Ivan Kharchenkov",
 "format": "Interview",
@@ -336,7 +341,13 @@
 "feat": [],
 "verschoben": 0,
 "status": "termin",
-"autor": "Robert Arndt"
+"autor": "Robert Arndt",
+"prio": false,
+"seit": 0,
+"notiz": "",
+"links": "",
+"kontakt": "",
+"c": 1796669875956
 },
 "loop-93c82e74": {
 "id": "loop-93c82e74",
@@ -384,16 +395,8 @@
 },
 "loop-91098722": {
 "id": "loop-91098722",
-"t": 1796669875956,
-"datum": "speicher",
-"titel": "David Krämer",
-"format": "Interview",
-"artikel": "",
-"ki": "loop",
-"feat": [],
-"verschoben": 0,
-"status": "",
-"autor": "Julius Ostendorf"
+"t": 1796689178247,
+"geloescht": true
 },
 "loop-690fb231": {
 "id": "loop-690fb231",
@@ -441,16 +444,8 @@
 },
 "loop-2f42f95e": {
 "id": "loop-2f42f95e",
-"t": 1796669875956,
-"datum": "speicher",
-"titel": "Sebastian Herrera",
-"format": "Interview",
-"artikel": "",
-"ki": "loop",
-"feat": [],
-"verschoben": 0,
-"status": "",
-"autor": "Julius Ostendorf"
+"t": 1796689179368,
+"geloescht": true
 },
 "loop-0a0cf586": {
 "id": "loop-0a0cf586",
@@ -890,5 +885,5 @@
 "kontakt": ""
 }
 },
-"since": 1796673021
+"since": 1796689184
 }
