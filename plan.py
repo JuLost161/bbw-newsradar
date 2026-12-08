@@ -707,11 +707,27 @@ def suggestions(cfg, days, games, feed, ereig, themen, L):
     spaeter_ideen(cfg, days, alle, ereig, out)
     vorlauf_titel(out, feed)
     belege(out, feed)
+    try:  # Brücke News → Themenplan: Spieler/Teams, die gerade in gut bewerteten News stehen, heben passende Vorschläge an
+        import bruecke
+        ns = bruecke.namen(feed)
+        heiss = bruecke.hitze(feed, ns)
+    except Exception as e:
+        print("Brücke News → Themen fehlgeschlagen:", str(e)[:80])
+        ns, heiss = set(), {}
     for d in out:
         for s in out[d]:
             if L and s["typ"] not in ("KI-Thema", "Wochenend-Slide"):  # KI-Themen sind schon in themen.py angepasst
                 pts, why = L.adjust(s["feat"], s["titel"])
                 s["score"] = max(0, min(99, round(s["score"] + pts)))
+            if heiss and s["typ"] not in ("SEO", "Nachdreh"):
+                ks = (bruecke.woerter(s["titel"]) | {bruecke._key(str(f).split(":", 1)[1].split()[-1]) for f in s.get("feat", []) if re.match(r"(ger|team|spieler|star):", str(f))}) & set(heiss)
+                if ks:
+                    k = max(ks, key=lambda k: heiss[k][0])
+                    pts = min(8, round(8 * sum(heiss[x][0] for x in ks)))
+                    if pts:
+                        s["score"] = max(0, min(99, s["score"] + pts))
+                        s["warum"] = s.get("warum", []) + ["Gerade in den News (+%d): „%s“" % (pts, heiss[k][1][:90])]
+                        s["feat"] = s.get("feat", []) + ["news:heiss"]
             if L:
                 s["mark"] = L.mark(s["id"])
         out[d].sort(key=lambda s: -s["score"])

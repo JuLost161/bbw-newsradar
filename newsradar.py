@@ -416,6 +416,12 @@ def main():
     global LEARN
     import feedback
     LEARN = feedback.Learner("news")
+    try:
+        import bruecke
+        PLAN_BEGRIFFE = bruecke.plan_begriffe()
+    except Exception as e:
+        print("Brücke Themenplan → News fehlgeschlagen:", str(e)[:80])
+        PLAN_BEGRIFFE = {}
     BAL = source_balance(LEARN)
     t0 = time.time()
     raw, ok, failed = load_sources()
@@ -491,6 +497,12 @@ def main():
         if all(BAL.get(x["source"], {}).get("aus") for x in c["items"]) and not LEARN.mark(cid): continue  # abgeschaltete Quelle
         feats = ["comp:" + s["comp"], "type:" + s["type"], "src:" + lead["source"]] + ["ger:" + g for g in s["ger"]] + ["star:" + x for x in s["stars"]]
         L, why = LEARN.adjust(feats, lead["title"])
+        # Brücke Themenplan → News: Meldungen zu Spielern/Teams, über die wir gerade schreiben, rücken nach oben
+        pk = (bruecke.woerter(lead["title"]) | {bruecke._key(g.split()[-1]) for g in s["ger"] + s["stars"]}) & set(PLAN_BEGRIFFE) if PLAN_BEGRIFFE else set()
+        if pk:
+            k = sorted(pk)[0]
+            L += 6
+            why = list(why) + [["Im Themenplan: „%s“" % PLAN_BEGRIFFE[k][:80], 6]]
         rivals = [x for x in c["items"] if RIVAL.search(x["source"])]
         rx_ex = next((x for x in rivals if EXCL.search(x["title"])), None)
         X = 10 if rx_ex else 0  # Exklusives der Konkurrenz: mit Quellenangabe nachdrehen

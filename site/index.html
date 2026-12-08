@@ -1313,8 +1313,7 @@ function stGames(){if(!D)return{gs:[],t:'Spiele'};const ok=g=>g.state==='final'|
   const up=(D.upcoming||[]).filter(u=>!da.has(u.key)&&new Date(u.start)>Date.now()&&new Date(u.start)-Date.now()<=4*36e5).sort((a,b)=>new Date(a.start)-new Date(b.start)).slice(0,3)
     .map(u=>({key:u.key,comp:u.comp,state:'pre',start:u.start,link:u.link,home:T(u.home),away:T(u.away),de:u.germans.home.concat(u.germans.away)}));
   gs=gs.slice(0,8-up.length).concat(up);
-  const cs=[...new Set(gs.map(g=>g.comp))],t=cs.length===1&&cs[0]==='NBA'?'NBA-Nacht':cs.length===1?cs[0]:'Wichtigste Spiele';
-  return{gs,t,mix:cs.length>1}}
+  return{gs,t:'Wichtigste Spiele',mix:true}}
 const stNewsRow=x=>`<a class="stn${x.breaking?' brk':''}" href="${esc(safeUrl(x.link))}" target="_blank" rel="noopener"><span class="s">${x.breaking?'!':x.score}</span><span class="t">${esc(x.aiTitle||x.title)}</span><small>${esc([x.source,ago(Date.now()-x.newestH*36e5),x.comp].filter(Boolean).join(' · '))}</small></a>`;
 const stPlLogo=p=>p.comp==='NCAA'?`<span class="tlg stcol" title="${esc(p.team)} (College)">🎓</span>`:tLogo(p.team,p.logo);
 const stPlRow=p=>`<div class="stp${p.de?' de':''}"><span>${stPlLogo(p)}<b>${esc(p.name)}</b> <small style="display:inline;color:var(--mute)">${esc(p.team)}</small></span><span class="tg">${esc(p.tag||p.pts+' PTS')}</span><small>${esc(p.text)} · ${p.won?'Sieg':'Niederlage'} ${esc(p.result||'')} gegen ${esc(p.opp||'')}</small></div>`;
