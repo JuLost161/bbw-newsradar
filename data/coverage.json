@@ -2811,5 +2811,68 @@
 "C": 10
 },
 "score": 31
+},
+{
+"id": "96de41014e",
+"t": "2026-12-08T07:18:19.545837+00:00",
+"title": "Steph Curry scores 47 in return from torn oblique in Warriors win: 'He's better than ever'",
+"bbw": "Auf den Spuren von Michael Jordan: Curry sorgt für nächsten Meilenstein",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:The Athletic",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 10,
+"C": 15
+},
+"score": 97
+},
+{
+"id": "88a3ba3707",
+"t": "2026-12-08T07:18:19.545837+00:00",
+"title": "L'ailier de Toronto Scottie Barnes bat le record de la saison avec 54 points contre Charlotte",
+"bbw": "NBA - Dennis Schröder gibt Hornets-Comeback - Gala von Scottie Barnes rettet die Raptors",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:L'Équipe (Basket)",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 8,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 4,
+"C": 15
+},
+"score": 84
+},
+{
+"id": "67aca32d17",
+"t": "2026-12-08T07:18:19.545837+00:00",
+"title": "Sources: Buss family expected to sell Lakers stake to Josh Kushner, Bob Iger",
+"bbw": "Lakers-Drama vor Ende? Buss-Familie will wohl restliche Anteile verkaufen",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ESPN"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 9,
+"C": 15
+},
+"score": 57
 }
 ]
