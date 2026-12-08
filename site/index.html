@@ -737,11 +737,12 @@ body[data-view=plan] #methodik{display:none}
 .vlsc{max-height:330px;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}.vlcols{align-items:start}
 .stgest{font-style:normal;font-size:10.5px;color:var(--mute);border:1px solid var(--rule);border-radius:8px;padding:0 5px;margin-right:6px;vertical-align:1px}.stp.gest{opacity:.85}
 /* Kontrast (Variante B + Wettbewerbsfarben): getönter Seitengrund, Inhalte als Karten */
-:root{--page:light-dark(#e9ecf0,#0b0d10);--bg:light-dark(#ffffff,#1a1e24);--panel:light-dark(#f1efeb,#242a32);--rule:light-dark(#dad6cf,#30363f);--shc:light-dark(rgba(20,30,45,.09),rgba(0,0,0,.5))}
+:root{--page:light-dark(#d9dee5,#050607);--bg:light-dark(#ffffff,#1d232b);--panel:light-dark(#f0f2f5,#283039);--rule:light-dark(#c9d0d9,#3a434e);--shc:light-dark(rgba(15,25,40,.16),rgba(0,0,0,.7))}
 body{background:var(--page)}header{background:var(--bg)}.colhead{background:var(--page)}
 .potn{background:color-mix(in srgb,var(--or) 12%,var(--bg))}
 .pl{padding:12px 14px;margin:0 0 10px}
-.stB .stbox,.item,.rbox,.plsugs,.pltm,.pl{background:var(--bg);border:1px solid var(--rule);border-radius:10px;box-shadow:0 1px 3px var(--shc)}
+.stB .stbox,.item,.rbox,.plsugs,.pltm,.pl,.wcol{background:var(--bg);border:1px solid var(--rule);border-radius:10px;box-shadow:0 1px 2px var(--shc),0 3px 10px var(--shc)}
+.wcol.we{background:color-mix(in srgb,var(--panel) 55%,var(--bg))}.wcol.today{border:2px solid var(--or)}
 .item{padding:12px 14px;margin:0 0 10px}
 .stB .stbox{padding:12px 14px}
 .stg,.prow.cc{border-left:3px solid var(--cc,transparent);padding-left:8px}
