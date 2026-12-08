@@ -332,6 +332,41 @@ def learn_from_entries(cfg, db):
     return added
 
 
+def leser_format(t):
+    """Textart und Anlass eines Leser-Hits aus der Headline (grob)."""
+    tl = t.lower()
+    fmt = "SEO" if re.search(r"wer zeigt|live im tv|im stream|übertragung", tl) else "Analyse" if re.search(r"analyse|probleme|warum|was hinter", tl) else "Kommentar" if "kommentar" in tl else \
+        "Interview" if "interview" in tl else "Slide" if re.search(r"\b(ranking|top \d+|gewinner und verlierer)\b", tl) else "Feature"
+    anlass = "geburtstag" if re.search(r"wird \d{2}\b|geburtstag", tl) else "jahrestag" if re.search(r"\d+ jahre (nach|seit)|jahrestag|\b(19|20)\d\d\b", tl) else None
+    return fmt, anlass
+
+
+def leser_hits(tage=30):
+    """Leser-Hits ohne Nachrichtenanlass (Features, Analysen, Storys) als Signal für den Themenplan:
+    Top 5 des Tages wie Note 1, sonst wie Note 2. Gibt es dazu einen Eintrag im Themenplan, gelten dessen Merkmale."""
+    import reader
+    cfg = json.load(open(os.path.join(HERE, "config.json"), encoding="utf-8"))
+    stars = {k for k in cfg.get("stars", {}) if " " in k} | set(cfg.get("verletzungen", {}).get("stars", []))
+    ents = [e for e in load(DATA, {"eintraege": {}}).get("eintraege", {}).values() if not e.get("geloescht")]
+    cut = (TODAY - timedelta(days=tage)).isoformat()
+    out = []
+    for d, v in sorted(reader.load().get("days", {}).items()):
+        if d < cut:
+            continue
+        for rang, a in enumerate(v.get("items", [])):
+            if a.get("news", True):
+                continue
+            e = next((e for e in ents if reader.same(a["titel"], (e.get("online") or {}).get("headline") or e["titel"])), None)
+            if e:
+                feat = entry_features(cfg, e, stars)
+            else:
+                fmt, anlass = leser_format(a["titel"])
+                feat = entry_features(cfg, {"titel": a["titel"], "format": fmt}, stars) + (["anlass:" + anlass] if anlass else [])
+            feat = [f for f in feat if f != "quelle:plan"] + ["quelle:leser"]
+            out.append({"id": "leser-%s-%d" % (d, rang), "grade": 1 if rang < 5 else 2, "feat": feat, "parts": {}, "titel": a["titel"]})
+    return out
+
+
 UMSETZUNG = os.path.join(HERE, "data", "umsetzung.json")
 KTX = ("tag:", "phase:")   # Kontext-Merkmale (werden je Tag neu gesetzt, nie aus alten Merkmalen übernommen)
 
@@ -423,6 +458,8 @@ def merkmal_text(ft):
         return {"krise": "Teams in der Krise", "hoch": "Teams im Höhenflug", "wende": "Wendepunkte"}.get(v, v)
     if k == "anlass":
         return {"meilenstein": "Meilensteine", "spiel": "Spieltags-Storys", "geburtstag": "Geburtstage", "jahrestag": "Jahrestage"}.get(v, "Anlass " + v)
+    if ft == "quelle:leser":
+        return "Themen wie gut gelesene Features"
     if ft == "news:heiss":
         return "Themen aus den aktuellen News"
     return v or ft

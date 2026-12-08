@@ -24,6 +24,18 @@ def norm(s):
     return "".join(c for c in s if not unicodedata.combining(c)).replace("ß", "ss").lower().strip()
 
 
+_DEK = None
+
+
+def de_klub(team):
+    """Deutscher Klub oder deutsches Nationalteam: dort braucht es in den Spielzeilen keinen deutschen Spieler als Beispiel."""
+    global _DEK
+    if _DEK is None:
+        _DEK = [norm(k) for k in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "config.json"), encoding="utf-8"))["german_clubs"] if len(norm(k)) >= 5]
+    t = norm(team)
+    return "germany" in t or "deutschland" in t or any(k in t for k in _DEK)
+
+
 def get(url, as_json=True):
     with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=25) as r:
         b = r.read().decode("utf-8", "ignore")
@@ -533,6 +545,7 @@ def run(cfg):
                 "home": {k: g["home"][k] for k in ("name", "short", "score", "record")}, "away": {k: g["away"][k] for k in ("name", "short", "score", "record")},
                 "note": g.get("note", ""), "link": g.get("link") or g.get("bbw") or "", "bbw": g.get("bbw"), "covered": bool(g.get("covered")),
                 "boxscore": bool(g.get("players")), "top": top_lines(g), **a}
+        item["deKlub"] = [g[sd]["name"] for sd in ("home", "away") if g["comp"] in DOMESTIC or de_klub(g[sd]["name"])]
         out.append(item)
         for l in a["germans"]:  # wer zuletzt für welches Team gespielt hat -> erwartete Deutsche in der Vorschau
             if not l["dnp"]:
@@ -660,6 +673,9 @@ def preview(rc, ger_team, star_team, alle_el=False):
         if not (hg or ag or D or u["comp"] in DOMESTIC or u["comp"] == "NBA" or (u["comp"] == "EuroLeague" and (top or alle_el))):
             continue
         score = min(100, round((W + D + min(24, 8 * len(hg + ag)) + min(10, 5 * len(stars))) * 1.5))
+        # Deutsche nur nennen, wenn sie bei einem nicht-deutschen Klub spielen (bei ALBA, Vechta & Co. ist das selbstverständlich)
+        dom = u["comp"] in DOMESTIC
+        hg, ag = ([] if dom or de_klub(u["home"]) else hg), ([] if dom or de_klub(u["away"]) else ag)
         out.append({**u, "germans": {"home": hg[:3], "away": ag[:3]}, "stars": stars[:3], "score": score})
     return sorted(out, key=lambda x: x["start"])
 

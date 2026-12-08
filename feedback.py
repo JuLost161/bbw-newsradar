@@ -141,6 +141,15 @@ class Learner:
                 self.reader_hits = len(hit)
             except Exception:
                 self.reader_hits = 0
+        # Themenplan: gut gelesene Features, Analysen und Storys (Leser-Hits ohne Nachrichtenanlass) wie Note 1 bzw. 2
+        if kind == "thema":
+            try:
+                import plan
+                hit = [h for h in plan.leser_hits() if h["id"] not in self.state]
+                graded += [dict(h, w=1.0) for h in hit]
+                self.reader_hits = len(hit)
+            except Exception:
+                self.reader_hits = 0
         # Umgesetzte Artikel als stilles Signal „relevant“ (Note 2), sofern die Redaktion das Thema nicht selbst benotet hat.
         # Nicht umgesetzte Themen zählen bewusst nicht negativ, weil oft nur die Kapazität fehlt.
         self.covered = 0

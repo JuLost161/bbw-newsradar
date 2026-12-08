@@ -106,6 +106,87 @@
      "news": false
     }
    ]
+  },
+  "2026-12-07": {
+   "at": 1796732515,
+   "zeitraum": "Top 15 des Tages, von der Redaktion als Screenshot geschickt",
+   "items": [
+    {
+     "titel": "Basketball: NBA-Legende Tony Allen zweifelt an Victor Wembanyamas Basketball-IQ",
+     "aufrufe": 8032,
+     "news": true
+    },
+    {
+     "titel": "30-Punkte-Gala: Hannes Steinbach überzeugt weiter in der G League",
+     "aufrufe": 5216,
+     "news": true
+    },
+    {
+     "titel": "Basketball - Die NBA entdeckt \"Fourth Quarter Franz\": Wagner erklärt sein Erfolgsgeheimnis",
+     "aufrufe": 3590,
+     "news": true
+    },
+    {
+     "titel": "NBA - Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
+     "aufrufe": 2814,
+     "news": true
+    },
+    {
+     "titel": "NBA - Nikola Jokic und Denver Nuggets hinken Ansprüchen hinterher: Die vielen Probleme in der Analyse",
+     "aufrufe": 2176,
+     "news": false
+    },
+    {
+     "titel": "Basketball, Paukenschlag: NBA-Europe-Verhandlungen vor dem Ende - kommt jetzt der Alleingang?",
+     "aufrufe": 2091,
+     "news": true
+    },
+    {
+     "titel": "NBA - Stephen Currys Sohn Canon nennt Jamal Cain von den Orlando Magic als Lieblingsspieler",
+     "aufrufe": 2074,
+     "news": true
+    },
+    {
+     "titel": "NBA - Dirk Nowitzki räumt ein: Dallas Mavericks hatten Glück mit Zeitpunkt der Heat-Finals - 2011",
+     "aufrufe": 1850,
+     "news": true
+    },
+    {
+     "titel": "Basketball-NBA: AJ Dybantsa übertrumpft LeBron James, Alperen Sengün überragt bei hitzigem Duell - Nikola Jokic glänzt",
+     "aufrufe": 1422,
+     "news": true
+    },
+    {
+     "titel": "Larry Bird wird 70: Wie die Celtics-Legende Gegner und NBA in den Wahnsinn trieb",
+     "aufrufe": 1293,
+     "news": false
+    },
+    {
+     "titel": "\"Hebt das Spiel auf neues Niveau\": Tristan da Silva adelt Franz Wagner",
+     "aufrufe": 1273,
+     "news": true
+    },
+    {
+     "titel": "Basketball - \"Die NBA wusste davon\": Lebenslang gesperrter Spieler Jontay Porter erhebt brisante Vorwürfe",
+     "aufrufe": 1114,
+     "news": true
+    },
+    {
+     "titel": "NBA - Was selbst Cooper Flagg nicht gelang: AJ Dybantsa knackt LeBron-James-Rekord",
+     "aufrufe": 830,
+     "news": true
+    },
+    {
+     "titel": "NBA - \"Da hatte ich Angst\": Beate Wagner über Moritz Wagners Start bei LeBron James' Los Angeles Lakers",
+     "aufrufe": 745,
+     "news": true
+    },
+    {
+     "titel": "Historische 20-Millionen-Dollar-Spende: Michael Jordan hilft ehemaligen NBA-Profis",
+     "aufrufe": 584,
+     "news": true
+    }
+   ]
   }
  }
 }
