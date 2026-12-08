@@ -87,35 +87,35 @@
  },
  {
   "day": "2026-12-08",
-  "at": "2026-12-08T01:39+01:00",
+  "at": "2026-12-08T11:41+01:00",
   "comments": 45,
-  "grades": 41,
-  "covered": 148,
+  "grades": 50,
+  "covered": 183,
   "findings": [
-   "Alles mit Dirk Nowitzki ist Spitze: Seine zwei Artikel waren die meistgelesenen des Tages, ein Zitat von ihm bekam Note 1 und lag trotzdem 38 Punkte zu niedrig.",
-   "Starke O-Töne zählen mehr als der Name: Dejounte Murrays deutliche Worte zu Gerüchten über seinen Charakter (Note 2) und Iversons „worst injury of my career“ (Note 2) lagen rund 30 Punkte zu niedrig.",
-   "Videos ohne O-Töne, Live-Scores, Vorberichte und Bildergalerien werden durchweg gestrichen oder mit Note 6 bewertet – auch bei deutschen Spielern wie Hartenstein oder Moritz Wagner.",
-   "Ungewöhnliche Ereignisse rund um die NBA laufen gut: der Tribünensturz eines Fans, Paul Georges Streit mit einem Fan und die Meisterring-Übergabe an Trump wurden alle umgesetzt.",
-   "Veraltete Meldungen fallen durch, auch wenn das Thema passt: Ein zwei Tage alter Steinbach-Bericht bekam nur Note 5, ein halbes Jahr alter Transfer und ein Rückblick auf ein zehn Jahre altes Spiel wurden gestrichen."
+   "Dirk Nowitzki ist das stärkste Leserthema: Die beiden meistgelesenen Artikel (18.485 und 12.591 Aufrufe) drehten sich um ihn, und sein Zitat zur Heat-Serie bekam Note 1, lag aber 38 Punkte zu niedrig.",
+   "Große Geschichten abseits des Spielfelds werden durchweg mit Note 2 bewertet und aus vielen Quellen umgesetzt: Jordans 20-Millionen-Spende, Jontay Porters Wettbeichte, der Lakers-Besitzerwechsel und der Tribünensturz in ",
+   "Videoclips ohne O-Töne, Live-Stände, Matchup-Vorschauen, Bildergalerien und Team-Übersichtsseiten bekommen ausnahmslos Note 6 oder werden gestrichen, auch mit Hartenstein oder Moritz Wagner im Titel.",
+   "Veraltete Inhalte fallen unabhängig vom Thema durch: ein einen Monat alter Clip, ein halbes Jahr alter Transfer und ein Rückblick auf ein zehn Jahre altes Spiel wurden gestrichen oder mit 6 bewertet.",
+   "NBA Europe bleibt ein Topthema: Das Exklusivstück von The Athletic bekam Note 1 und wurde als 'Paukenschlag' umgesetzt, auch Nebenstimmen wie Fenerbahces Manager sind mindestens Note 3 wert."
   ],
   "added": [
    {
-    "points": -6.0,
-    "reason": "Einsatz-Updates zu Spielern, die weder Star sind noch in einem für uns wichtigen Team spielen (Meleek Thomas), bekamen Note 5 und lagen zu hoch."
+    "points": 6.0,
+    "reason": "Der deutsche Hornets-Rookie Christian Anderson ist ein Leserthema (Naz-Reid-Forderung an ihn auf Rang 11, eigener Artikel zum 'deutschen Dilemma der Hornets')."
    },
    {
-    "points": 8.0,
-    "reason": "Spieler, die sich mit klaren Worten gegen Gerüchte wehren (Dejounte Murray: Note 2, 35 Punkte zu niedrig, zweifach umgesetzt), und Gerüchte-Sammlungen zu Stars "
+    "points": 10.0,
+    "reason": "Jordan wird oft nicht als Star erkannt; seine 20-Millionen-Spende wurde aus vier Quellen umgesetzt, ein Jordan-Zitat bekam Note 2."
    }
   ],
   "removed": [
    {
-    "points": 8.0,
-    "reason": "Der Wettskandal um Jontay Porter bekam Note 2 und wurde gleich mehrfach umgesetzt."
+    "points": 6.0,
+    "reason": "Debüts neu getradeter Spieler (Dejounte Murray, Jalen Green) bekamen Note 3 und lagen zu niedrig."
    },
    {
-    "points": 3.0,
-    "reason": "Tatum-Themen werden mehrfach umgesetzt, auch rund um sein Comeback."
+    "points": 12.0,
+    "reason": "Außergewöhnliche Vorfälle mit Fans (Sturz von der Tribüne, Paul Georges Streit mit einem Fan) bekamen Note 2, wurden umgesetzt und lagen rund 29 Punkte zu niedr"
    }
   ],
   "changed": []

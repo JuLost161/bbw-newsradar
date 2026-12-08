@@ -171,8 +171,8 @@
 },
 "wk50-09": {
 "id": "wk50-09",
-"t": 1796723606294,
-"datum": "2026-12-08",
+"t": 1796725813322,
+"datum": "2026-12-09",
 "titel": "Bent Leuchten",
 "format": "Feature",
 "artikel": "1279129",
@@ -180,7 +180,7 @@
 "feat": [
 "comp:BBL"
 ],
-"verschoben": 1,
+"verschoben": 2,
 "status": "fertig",
 "autor": "Julius Ostendorf",
 "prio": false,
@@ -1105,7 +1105,7 @@
 "geloescht": true
 }
 },
-"since": 1796725565,
+"since": 1796725813,
 "auto_nein": [
 "auto-seo-bbl-2008405"
 ]

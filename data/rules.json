@@ -373,6 +373,15 @@
  },
  {
   "if": [
+   "title:Christian Anderson"
+  ],
+  "unless": [],
+  "points": 6.0,
+  "reason": "Der deutsche Hornets-Rookie Christian Anderson ist ein Leserthema (Naz-Reid-Forderung an ihn auf Rang 11, eigener Artikel zum 'deutschen Dilemma der Hornets').",
+  "kind": "news"
+ },
+ {
+  "if": [
    "title:NBA",
    "title:Europe"
   ],
@@ -390,7 +399,7 @@
    "title:Europe"
   ],
   "points": 15.0,
-  "reason": "Verhandlungen zwischen NBA und EuroLeague gehören zum Thema NBA Europe; ein Artikel dazu bekam Note 1 und lag 27 Punkte zu niedrig.",
+  "reason": "Verhandlungen zwischen NBA und EuroLeague gehören zum Thema NBA Europe; ein Artikel dazu bekam Note 1 und lag 33 Punkte zu niedrig.",
   "kind": "news"
  },
  {
@@ -490,6 +499,17 @@
   "unless": [],
   "points": 10.0,
   "reason": "Michael Jordan ist eine sehr relevante Persönlichkeit für die Redaktion; ein Thema zu ihm bekam Note 2 und lag 13 Punkte zu niedrig.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "title:Michael Jordan"
+  ],
+  "unless": [
+   "star:Michael Jordan"
+  ],
+  "points": 10.0,
+  "reason": "Jordan wird oft nicht als Star erkannt; seine 20-Millionen-Spende wurde aus vier Quellen umgesetzt, ein Jordan-Zitat bekam Note 2.",
   "kind": "news"
  },
  {
@@ -620,26 +640,6 @@
   "unless": [],
   "points": 7.0,
   "reason": "Trade-Planungen und Trade-Ziele von Teams (Bulls, 76ers, Warriors) bekommen Note 2-3, lagen teils deutlich zu niedrig und werden regelmäßig umgesetzt.",
-  "kind": "news"
- },
- {
-  "if": [
-   "comp:NBA",
-   "title:debut"
-  ],
-  "unless": [],
-  "points": 6.0,
-  "reason": "Debüts neu getradeter Spieler (Dejounte Murray, Jalen Green) bekamen Note 3 und lagen zu niedrig.",
-  "kind": "news"
- },
- {
-  "if": [
-   "comp:NBA",
-   "title:fan"
-  ],
-  "unless": [],
-  "points": 12.0,
-  "reason": "Außergewöhnliche Vorfälle mit Fans (Sturz von der Tribüne, Paul Georges Streit mit einem Fan) bekamen Note 2, wurden umgesetzt und lagen rund 29 Punkte zu niedr",
   "kind": "news"
  }
 ]
