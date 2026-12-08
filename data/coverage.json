@@ -4877,5 +4877,47 @@
 "C": 0
 },
 "score": 34
+},
+{
+"id": "2d1717a8ec",
+"t": "2026-12-08T21:54:36.594337+00:00",
+"title": "‘There Have Been No Extension Talks’ – Shams Charania Pours Cold Water On Anthony Davis’ Wizards Future, Names 3 ‘Leading Suitors’",
+"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:Yahoo Sports",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 20,
+"S": 8,
+"Q": 6,
+"C": 0
+},
+"score": 38
+},
+{
+"id": "e62422b4d2",
+"t": "2026-12-08T21:54:36.594337+00:00",
+"title": "Warriors’ past Anthony Davis pursuits give Wizards trade rumors real credibility",
+"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Blue Man Hoop",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 36
 }
 ]
