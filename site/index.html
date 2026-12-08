@@ -730,7 +730,7 @@ body[data-view=plan] #methodik{display:none}
 .psugc .plern{margin:3px 0 0;font-size:11.5px;line-height:1.35;color:var(--mute);opacity:.85;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:help}.psugc .plern .up{color:var(--good)}.psugc .plern .dn{color:var(--warn)}
 .ums .bar{height:6px;background:var(--rule);border-radius:3px;position:relative}.ums .bar span{position:absolute;top:0;bottom:0;background:var(--or);border-radius:3px}.ums{display:grid;grid-template-columns:auto 1fr auto;gap:5px 10px;align-items:center;font-size:13px;margin:2px 0 8px}.ums b{font-weight:500;color:var(--mute);font-size:12.5px;white-space:nowrap}.ums-h{margin:6px 0 2px;font-weight:600}
 #themebtn .ic-moon{display:none}.is-dark #themebtn .ic-sun{display:none}.is-dark #themebtn .ic-moon{display:inline}
-.vls{font:600 12px Inter,sans-serif;white-space:nowrap;align-self:center}.vls.bad{color:var(--bad)}.vls.warn{color:var(--warn)}.vls.ok{color:var(--good)}.vlr a{text-decoration:none}.vlr a:hover{text-decoration:underline}.vlneu{font-size:10.5px;font-weight:700;color:var(--or);border:1px solid var(--or);border-radius:8px;padding:0 5px;vertical-align:1px}.vlsub{margin:10px 0 0;font-size:11.5px;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}.vlmore summary{font-size:12.5px;color:var(--mute);cursor:pointer;padding:6px 0 0}
+.vls{font:600 12px Inter,sans-serif;white-space:nowrap;align-self:center}.vls.bad{color:var(--bad)}.vls.warn{color:var(--warn)}.vls.ok{color:var(--good)}.vlr a{text-decoration:none}.vlr a:hover{text-decoration:underline}.vlneu{font-size:10.5px;font-weight:700;color:var(--or);border:1px solid var(--or);border-radius:8px;padding:0 5px;vertical-align:1px}.stB .st-vl{grid-column:1/-1}.vlcols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}@media(max-width:700px){.vlcols{grid-template-columns:minmax(0,1fr)}.vlcols>div+div{margin-top:12px}}.vlsub small{text-transform:none;letter-spacing:0}.vlsub{margin:4px 0 2px;font-size:11.5px;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}.vlmore summary{font-size:12.5px;color:var(--mute);cursor:pointer;padding:6px 0 0}
 </style>
 </head>
 <body data-view="start">
@@ -1434,9 +1434,10 @@ function vlRow(s){const nx=vlNext(s.team),zu=[s.grund,s.rueckkehr&&s.stufe>=3?'R
   return `<div class="stp vlr${s.deutsch?' de':''}" title="${esc(s.info||'')}"><span>${tLogo(s.team,LOGOS[s.team])}${s.link?`<a href="${esc(safeUrl(s.link))}" target="_blank" rel="noopener"><b>${esc(s.name)}</b></a>`:`<b>${esc(s.name)}</b>`} <small style="display:inline;color:var(--mute)">${esc(s.team)}</small>${s.neu?' <span class="vlneu">neu</span>':''}</span><span class="vls ${vlKl(s)}">${esc(s.status)}</span>${zu?`<small>${esc(zu)}</small>`:''}</div>`}
 function stVerl(){if(!VL)return '<p class="stempty">Wird geladen.</p>';
   const de=VL.spieler.filter(s=>s.deutsch),st=VL.spieler.filter(s=>!s.deutsch),fit=VL.fit||[];
-  return (de.length?de.map(vlRow).join(''):'<p class="stempty">Alle deutschen NBA-Profis fit.</p>')
-    +fit.map(f=>`<div class="stp vlr${f.deutsch?' de':''}"><span><b>${esc(f.name)}</b> <small style="display:inline;color:var(--mute)">${esc(f.team)}</small></span><span class="vls ok">wieder fit</span><small>zuletzt: ${esc(f.vorher||'')}</small></div>`).join('')
-    +(st.length?`<p class="vlsub">Stars</p>${st.slice(0,5).map(vlRow).join('')}${st.length>5?`<details class="vlmore"><summary>${st.length-5} weitere Stars</summary>${st.slice(5).map(vlRow).join('')}</details>`:''}`:'')}
+  const fitRow=f=>`<div class="stp vlr${f.deutsch?' de':''}"><span><b>${esc(f.name)}</b> <small style="display:inline;color:var(--mute)">${esc(f.team)}</small></span><span class="vls ok">wieder fit</span><small>zuletzt: ${esc(f.vorher||'')}</small></div>`;
+  const links=(de.length?de.map(vlRow).join(''):'<p class="stempty">Alle deutschen NBA-Profis fit.</p>')+fit.filter(f=>f.deutsch).map(fitRow).join('');
+  const rechts=(st.length?st.slice(0,6).map(vlRow).join('')+(st.length>6?`<details class="vlmore"><summary>${st.length-6} weitere Stars</summary>${st.slice(6).map(vlRow).join('')}</details>`:''):'<p class="stempty">Alle Stars fit.</p>')+fit.filter(f=>!f.deutsch).map(fitRow).join('');
+  return `<div class="vlcols"><div><p class="vlsub">Deutsche Spieler <small>${de.length}</small></p>${links}</div><div><p class="vlsub">Stars <small>${st.length}</small></p>${rechts}</div></div>`}
 function stBox(k,title,n,body,go){return `<section class="stbox st-${k}"><h3>${title}${n!=null?` <small>${n}</small>`:''}${go?`<button data-stgo="${go}">alle →</button>`:''}</h3>${body}</section>`}
 function renderStart(){const el=$('stbody');if(!el||!D)return;
   const N=stNews(),P=stPlayers(),G=stGames(),L=stPlan(),em=t=>`<p class="stempty">${t}</p>`;
@@ -1445,7 +1446,7 @@ function renderStart(){const el=$('stbody');if(!el||!D)return;
   const games=stBox('games',esc(G.t),G.gs.length,G.gs.length?G.gs.map(g=>stGameRow(g,G.mix)).join(''):em('Heute noch keine Spiele.'),'res');
   const plan=stBox('plan','Themenplan heute',L.rows.length,L.miss+(L.rows.length?L.rows.map(stPlanRow).join(''):em(PL?'Noch nichts geplant.':'Themenplan wird geladen.')),'plan');
   const vl=stBox('vl','Verletzungen',VL?VL.spieler.length:null,stVerl(),null);
-  el.innerHTML=`<div class="stB">${games}${pl}${vl}${plan}${news}</div>`}
+  el.innerHTML=`<div class="stB">${games}${pl}${news}${plan}${vl}</div>`}
 document.addEventListener('click',e=>{const pc=e.target.closest('[data-plcomp]');if(pc){const x=plEntries().find(z=>z.id===pc.dataset.plcomp);if(x){plSend(Object.assign({},x,{op:'set',feat:(x.feat||[]).filter(f=>!/^comp:/.test(f)).slice(0,11).concat('comp:'+pc.dataset.c)}));toast('„'+x.titel+'“ zählt jetzt als '+pc.dataset.c+'-Thema')}return}
   const g=e.target.closest('[data-stgo]');if(g){if(g.dataset.stgo==='plan'&&typeof plSel!=='undefined'){plSel=plToday();plWeek=plMon(plSel);plMode='tag';renderPlan()}stGo(g.dataset.stgo)}});
 // ---------- Themenplan mit Ereignissen (seit 7.12.2026 für alle sichtbar) ----------
