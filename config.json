@@ -132,6 +132,18 @@
       "url": "https://meridiansport.rs/feed/",
       "q": 4,
       "basket": false
+    },
+    {
+      "name": "Fred Katz (Bluesky)",
+      "url": "https://bsky.app/profile/fredkatz.bsky.social/rss",
+      "q": 8,
+      "basket": true
+    },
+    {
+      "name": "Mike Vorkunov (Bluesky)",
+      "url": "https://bsky.app/profile/mikevorkunov.bsky.social/rss",
+      "q": 8,
+      "basket": true
     }
   ],
   "google_news": [
@@ -144,6 +156,67 @@
       "q": "site:theringer.com NBA when:2d",
       "lang": "en",
       "q_score": 7
+    },
+    {
+      "q": "site:apnews.com NBA when:2d",
+      "lang": "en",
+      "q_score": 9,
+      "nur_nba": true
+    },
+    {
+      "q": "site:sports.yahoo.com NBA when:2d",
+      "lang": "en",
+      "q_score": 8,
+      "nur_nba": true
+    },
+    {
+      "q": "site:nba.com/news when:2d",
+      "lang": "en",
+      "q_score": 8,
+      "basket": true
+    },
+    {
+      "q": "site:latimes.com Lakers when:2d",
+      "lang": "en",
+      "q_score": 7,
+      "nur_nba": true
+    },
+    {
+      "q": "site:nbcsports.com NBA when:2d",
+      "lang": "en",
+      "q_score": 7,
+      "nur_nba": true
+    },
+    {
+      "q": "site:usatoday.com/story/sports/nba when:2d",
+      "lang": "en",
+      "q_score": 7,
+      "ohne_quelle": " Wire$",
+      "basket": true
+    },
+    {
+      "q": "site:si.com/nba when:2d",
+      "lang": "en",
+      "q_score": 6,
+      "basket": true
+    },
+    {
+      "q": "site:forbes.com NBA when:2d",
+      "lang": "en",
+      "q_score": 5,
+      "nur_nba": true
+    },
+    {
+      "q": "site:bostonglobe.com Celtics when:3d",
+      "lang": "en",
+      "q_score": 7,
+      "nur_nba": true
+    },
+    {
+      "q": "site:basketballnews.com when:3d",
+      "lang": "en",
+      "q_score": 5,
+      "basket": true
     },
     {
       "q": "site:espn.com NBA when:2d",
@@ -1075,7 +1148,10 @@
   },
   "ignore_sources": [
     "懂球帝",
-    "dongqiudi.com", "HoopsHype", "hoopshype.com"],
+    "dongqiudi.com",
+    "HoopsHype",
+    "hoopshype.com"
+  ],
   "club_sources": [
     "FC Bayern",
     "ALBA BERLIN",
@@ -1572,5 +1648,51 @@
     "Die bunten Besitzer der EuroLeague",
     "Trinchieri und PAOK"
   ],
-  "verletzungen": {"stars": ["Luka Doncic", "LeBron James", "Victor Wembanyama", "Cooper Flagg", "Stephen Curry", "Nikola Jokic", "Giannis Antetokounmpo", "Shai Gilgeous-Alexander", "Jayson Tatum", "Anthony Edwards", "Jalen Brunson", "James Harden", "Joel Embiid", "Kevin Durant", "Anthony Davis", "Ja Morant", "Tyrese Haliburton", "Paolo Banchero", "Donovan Mitchell", "Devin Booker", "Kawhi Leonard", "Jimmy Butler", "Damian Lillard", "Trae Young", "Tyrese Maxey", "Cade Cunningham", "Jaylen Brown", "Domantas Sabonis", "Karl-Anthony Towns", "Zion Williamson", "Jalen Williams", "Chet Holmgren", "Evan Mobley", "De'Aaron Fox", "LaMelo Ball", "Alperen Sengun", "Dylan Harper", "Kon Knueppel", "Caitlin Clark", "A'ja Wilson", "Paige Bueckers", "Breanna Stewart", "Napheesa Collier"]}
+  "verletzungen": {
+    "stars": [
+      "Luka Doncic",
+      "LeBron James",
+      "Victor Wembanyama",
+      "Cooper Flagg",
+      "Stephen Curry",
+      "Nikola Jokic",
+      "Giannis Antetokounmpo",
+      "Shai Gilgeous-Alexander",
+      "Jayson Tatum",
+      "Anthony Edwards",
+      "Jalen Brunson",
+      "James Harden",
+      "Joel Embiid",
+      "Kevin Durant",
+      "Anthony Davis",
+      "Ja Morant",
+      "Tyrese Haliburton",
+      "Paolo Banchero",
+      "Donovan Mitchell",
+      "Devin Booker",
+      "Kawhi Leonard",
+      "Jimmy Butler",
+      "Damian Lillard",
+      "Trae Young",
+      "Tyrese Maxey",
+      "Cade Cunningham",
+      "Jaylen Brown",
+      "Domantas Sabonis",
+      "Karl-Anthony Towns",
+      "Zion Williamson",
+      "Jalen Williams",
+      "Chet Holmgren",
+      "Evan Mobley",
+      "De'Aaron Fox",
+      "LaMelo Ball",
+      "Alperen Sengun",
+      "Dylan Harper",
+      "Kon Knueppel",
+      "Caitlin Clark",
+      "A'ja Wilson",
+      "Paige Bueckers",
+      "Breanna Stewart",
+      "Napheesa Collier"
+    ]
+  }
 }

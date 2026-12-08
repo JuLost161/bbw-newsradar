@@ -192,6 +192,11 @@ def load_sources():
              "it": "hl=it&gl=IT&ceid=IT:it", "fr": "hl=fr&gl=FR&ceid=FR:fr"}[g["lang"]]
         u = "https://news.google.com/rss/search?q=" + urllib.parse.quote(g["q"]) + "&" + p
         jobs.append(("Google News: " + g["q"], u, g["q_score"], g.get("basket", False), True))
+    # Allgemeine Medien (AP, USA Today, Boston Globe …): nur Artikel mit NBA-Bezug im Titel, Fanseiten raus
+    gopt = {"Google News: " + g["q"]: g for g in CFG["google_news"] if g.get("nur_nba") or g.get("ohne_quelle")}
+    namen = set(CFG["stars"]) | set(CFG.get("verletzungen", {}).get("stars", []))
+    namen |= {n.split()[-1] for n in namen if " " in n and len(n.split()[-1]) >= 6}   # Nachnamen wie „Antetokounmpo“
+    NBA_TITEL = re.compile(r"\bNBA\b|All-Star|" + NBA_TEAMS + "|" + "|".join(r"\b%s\b" % re.escape(k) for k in sorted(namen, key=len, reverse=True) if len(k) >= 5), re.I)
     items, ok, failed = [], [], []
     def run(job):
         name, url, q, basket, is_g = job
@@ -214,6 +219,8 @@ def load_sources():
                     title = title[: -len(it["gsource"]) - 3]
                 title = re.sub(r"\s+[-|]\s+(SZ\.de|Sport|BILD|SPORT1)$", "", title).strip()
                 if re.search(r"[\u3040-\u30ff\u4e00-\u9fff\uac00-\ud7af\u0400-\u04ff]", title): continue
+                go = gopt.get(name)
+                if go and ((go.get("nur_nba") and not NBA_TITEL.search(title)) or (go.get("ohne_quelle") and re.search(go["ohne_quelle"], src))): continue
                 own = bool(OWN.search(src))
                 qq = q if not is_g else src_quality(src, q)
                 if is_g: it["desc"] = ""
