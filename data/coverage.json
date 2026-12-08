@@ -2874,5 +2874,25 @@
 "C": 15
 },
 "score": 57
+},
+{
+"id": "25cdb04666",
+"t": "2026-12-08T07:38:30.110088+00:00",
+"title": "Scottie Barnes nella storia dei Raptors: 54 punti contro Charlotte, eguagliato il record di franchigia",
+"bbw": "NBA - Dennis Schröder gibt Hornets-Comeback - Gala von Scottie Barnes rettet die Raptors",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:Pianeta Basket"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 31
 }
 ]
