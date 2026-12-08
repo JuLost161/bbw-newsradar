@@ -420,6 +420,62 @@
 "phase:hauptrunde|comp:NBA"
 ],
 "titel": "Emirates NBA Cup: Meinung zur Debatte"
+},
+"th-ni-kibarnesstelltrapt": {
+"tage": [
+"2026-12-08"
+],
+"feat": [
+"typ:slide",
+"fmt:Slide",
+"idee:neu",
+"idee:kibarnesstelltrapt",
+"comp:NBA",
+"tag:werktag",
+"phase:hauptrunde",
+"phase:hauptrunde|typ:slide",
+"phase:hauptrunde|fmt:Slide",
+"phase:hauptrunde|comp:NBA",
+"news:heiss"
+],
+"titel": "Barnes stellt Raptors-Rekord ein: Die Punkte-Rekorde aller 30 NBA-Franchises"
+},
+"th-ni-kifranzwagnergeehr": {
+"tage": [
+"2026-12-08"
+],
+"feat": [
+"typ:slide",
+"fmt:Slide",
+"idee:neu",
+"idee:kifranzwagnergeehr",
+"comp:NBA",
+"tag:werktag",
+"phase:hauptrunde",
+"phase:hauptrunde|typ:slide",
+"phase:hauptrunde|fmt:Slide",
+"phase:hauptrunde|comp:NBA",
+"news:heiss"
+],
+"titel": "Franz Wagner geehrt: Alle deutschen NBA-Spieler der Woche"
+},
+"th-ni-kispielerderwoched": {
+"tage": [
+"2026-12-08"
+],
+"feat": [
+"typ:slide",
+"fmt:Slide",
+"idee:neu",
+"idee:kispielerderwoched",
+"comp:NBA",
+"tag:werktag",
+"phase:hauptrunde",
+"phase:hauptrunde|typ:slide",
+"phase:hauptrunde|fmt:Slide",
+"phase:hauptrunde|comp:NBA"
+],
+"titel": "Spieler der Woche: Die Rekordhalter der Player-of-the-Week-Auszeichnung"
 }
 },
 "quote": {
@@ -457,7 +513,7 @@
 "typ:team",
 "fmt:Analyse"
 ],
-"t": 1796753977
+"t": 1796755147
 },
 "wk50-01": {
 "k": "erschienen",
@@ -466,7 +522,7 @@
 "typ:team",
 "fmt:Feature"
 ],
-"t": 1796753977
+"t": 1796755147
 },
 "wk50-02": {
 "k": "erschienen",
@@ -475,7 +531,7 @@
 "typ:team",
 "fmt:Feature"
 ],
-"t": 1796753977
+"t": 1796755147
 },
 "wk50-03": {
 "k": "erschienen",
@@ -485,7 +541,7 @@
 "fmt:Slide",
 "fmt:Slide-Update"
 ],
-"t": 1796753977
+"t": 1796755147
 },
 "wk50-04": {
 "k": "erschienen",
@@ -494,7 +550,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1796753977
+"t": 1796755147
 },
 "wk50-06": {
 "k": "erschienen",
@@ -504,7 +560,7 @@
 "fmt:Slide",
 "fmt:Slide-Update"
 ],
-"t": 1796753977
+"t": 1796755147
 },
 "wk50-07": {
 "k": "erschienen",
@@ -513,7 +569,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1796753977
+"t": 1796755147
 },
 "wk50-09": {
 "k": "erschienen",
@@ -522,7 +578,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1796753977
+"t": 1796755147
 },
 "wk50-05": {
 "k": "erschienen",
@@ -531,7 +587,7 @@
 "typ:geschichte",
 "fmt:Analyse"
 ],
-"t": 1796753977
+"t": 1796755147
 }
 },
 "kontext": {

@@ -197,8 +197,8 @@
    "src:SSBCrack"
   ],
   "unless": [],
-  "points": -12.0,
-  "reason": "SSBCrack liefert Spielvorschauen mit oft veralteten Infos; die Vorschau mit Schröders längst beendetem Ausfall wurde gestrichen und lag 50 Punkte zu hoch.",
+  "points": -20,
+  "reason": "SSBCrack liefert Spielvorschauen mit oft veralteten Infos; die Vorschau mit Schröders längst beendetem Ausfall wurde gestrichen und lag trotz Abzug noch 50 Punk",
   "kind": "news"
  },
  {
@@ -249,7 +249,7 @@
    "ger:Hartenstein"
   ],
   "points": -9.0,
-  "reason": "Spielzusammenfassungen ohne deutschen Bezug bekommen durchweg Note 5, auch mit Stars (Wizards/Davis gegen Knicks lag 16 Punkte zu hoch); nur Reaktionen mit star",
+  "reason": "Spielzusammenfassungen ohne deutschen Bezug bekommen durchweg Note 5, auch mit Stars (Wizards/Davis gegen Knicks lag 16 Punkte zu hoch).",
   "kind": "news"
  },
  {
@@ -272,9 +272,11 @@
   "if": [
    "ger:Iisalo"
   ],
-  "unless": [],
+  "unless": [
+   "star:Wembanyama"
+  ],
   "points": -8.0,
-  "reason": "Ein Ex-BBL-Trainer wie Iisalo allein schafft keinen echten Deutschland-Bezug; der NBA-Cup-Spielbericht mit ihm lag 18 Punkte zu hoch (Note 5).",
+  "reason": "Ein Ex-BBL-Trainer wie Iisalo allein schafft keinen echten Deutschland-Bezug (NBA-Cup-Spielbericht Note 5); seine Aussagen über Wembanyama wurden dagegen umgese",
   "kind": "news"
  },
  {
@@ -436,6 +438,44 @@
  },
  {
   "if": [
+   "ger:Steinbach"
+  ],
+  "unless": [
+   "title:Highlight",
+   "title:Highlights",
+   "title:dunk"
+  ],
+  "points": 6.0,
+  "reason": "Hannes Steinbach ist ein Leserhit (Rang 2 und Rang 5 an zwei Tagen); die Redaktion nennt ihn ausdrücklich sehr relevant, solange die Meldung aktuell ist.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "comp:NBA",
+   "title:Magic"
+  ],
+  "unless": [
+   "ger:Franz Wagner",
+   "ger:Wagner",
+   "ger:Tristan da Silva",
+   "title:Matchup",
+   "title:Square Off"
+  ],
+  "points": 6.0,
+  "reason": "Die Magic sind für uns ein sehr relevantes Team: Postgame mit Sweeney (Note 2), Banchero-Ausfall (Note 3) und Currys Sohn als Fan von Jamal Cain (Note 2) lagen ",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "title:Dejounte Murray"
+  ],
+  "unless": [],
+  "points": 8.0,
+  "reason": "Themen zu Dejounte Murray lagen mehrfach zu niedrig: sein starkes Zitat über Charaktervorwürfe bekam Note 2 (35 Punkte zu niedrig), sein Suns-Debüt Note 3.",
+  "kind": "news"
+ },
+ {
+  "if": [
    "title:NBA",
    "title:Europe"
   ],
@@ -464,6 +504,50 @@
   "unless": [],
   "points": 8.0,
   "reason": "Exklusivstücke von The Athletic zu NBA Europe stuft die Redaktion als sehr relevant ein (Note 1).",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "comp:NBA",
+   "title:Las Vegas"
+  ],
+  "unless": [],
+  "points": 8.0,
+  "reason": "Die NBA-Erweiterung (Las-Vegas-Franchise für 12,5 Milliarden) wurde aus mehreren Quellen umgesetzt.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "comp:NBA",
+   "title:expansion"
+  ],
+  "unless": [],
+  "points": 8.0,
+  "reason": "Themen zur NBA-Erweiterung (Las Vegas, Seattle) wurden umgesetzt und sind ein großes Liga-Thema.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "title:Dybantsa"
+  ],
+  "unless": [
+   "title:Highlight",
+   "title:Highlights"
+  ],
+  "points": 6.0,
+  "reason": "AJ Dybantsas Rekord vor LeBron wurde umgesetzt und lief zweimal unter den meistgelesenen Artikeln.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "title:Flagg"
+  ],
+  "unless": [
+   "title:Highlight",
+   "title:Highlights"
+  ],
+  "points": 5.0,
+  "reason": "Historische Leistungen von Top-Rookies wie Cooper Flagg ('Das gelang bisher nur LeBron') landeten auf Rang 6 der Leserzahlen.",
   "kind": "news"
  },
  {
@@ -530,7 +614,7 @@
    "title:best"
   ],
   "points": 5.0,
-  "reason": "Aussagen über Superstar Doncic (Green über seine Defensive: Note 2) und seine Verletzung wurden gut benotet bzw. umgesetzt; reine Spielzusammenfassungen sind ni",
+  "reason": "Aussagen über Superstar Doncic (Green über seine Defensive: Note 2) und seine Verletzung wurden gut benotet bzw. umgesetzt; reine Spielzusammenfassungen nicht.",
   "kind": "news"
  },
  {
@@ -543,7 +627,7 @@
    "title:loss"
   ],
   "points": 5.0,
-  "reason": "Trade-Gerüchte um Anthony Davis bekamen Note 2-3 und wurden aus mehreren Quellen umgesetzt; seine Spielberichte dagegen Note 5.",
+  "reason": "Trade-Gerüchte um Anthony Davis bekamen Note 2-3 und wurden aus über 30 Quellen umgesetzt; seine Spielberichte dagegen Note 5.",
   "kind": "news"
  },
  {
@@ -557,73 +641,6 @@
   ],
   "points": 6.0,
   "reason": "Trade-Pläne und -Ziele (76ers suchen Center, Warriors/Porzingis, Bulls vor der Deadline) bekamen Note 2-3 und lagen bis zu 17 Punkte zu niedrig, auch ohne Stars",
-  "kind": "news"
- },
- {
-  "if": [
-   "title:debut"
-  ],
-  "unless": [],
-  "points": 7.0,
-  "reason": "Debüts nach Trades (Dejounte Murray bei den Suns, Jalen Green bei den Pelicans) bekamen Note 3 und lagen bis zu 11 Punkte zu niedrig.",
-  "kind": "news"
- },
- {
-  "if": [
-   "title:gambling"
-  ],
-  "unless": [],
-  "points": 10.0,
-  "reason": "Der Wettskandal um Jontay Porter bekam Note 2 und wurde aus fünf Quellen umgesetzt; große Skandale abseits des Spielfelds interessieren die Leser.",
-  "kind": "news"
- },
- {
-  "if": [
-   "title:Buss"
-  ],
-  "unless": [],
-  "points": 12.0,
-  "reason": "Der Eigentümerstreit der Buss-Familie bei den Lakers bekam Note 2, lag 22 Punkte zu niedrig und wurde mehrfach umgesetzt.",
-  "kind": "news"
- },
- {
-  "if": [
-   "comp:NBA",
-   "title:Trump"
-  ],
-  "unless": [],
-  "points": 8.0,
-  "reason": "Die Übergabe des Knicks-Meisterrings an Trump wurde aus sechs Quellen umgesetzt; politisch aufgeladene NBA-Themen sind relevant.",
-  "kind": "news"
- },
- {
-  "if": [
-   "comp:NBA",
-   "title:fan"
-  ],
-  "unless": [],
-  "points": 8.0,
-  "reason": "Außergewöhnliche Zwischenfälle mit Fans (Sturz von der Tribüne: Note 2, 29 Punkte zu niedrig; Paul George gegen Fan) wurden umgesetzt.",
-  "kind": "news"
- },
- {
-  "if": [
-   "star:Michael Jordan"
-  ],
-  "unless": [],
-  "points": 10.0,
-  "reason": "Michael Jordan ist eine sehr relevante Persönlichkeit für die Redaktion; ein Thema zu ihm bekam Note 2 und lag 13 Punkte zu niedrig.",
-  "kind": "news"
- },
- {
-  "if": [
-   "title:Michael Jordan"
-  ],
-  "unless": [
-   "star:Michael Jordan"
-  ],
-  "points": 10.0,
-  "reason": "Jordan wird oft nicht als Star erkannt; seine 20-Millionen-Spende wurde aus vier Quellen umgesetzt, ein Jordan-Zitat bekam Note 2.",
   "kind": "news"
  }
 ]

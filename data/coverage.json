@@ -4420,5 +4420,85 @@
 "C": 0
 },
 "score": 27
+},
+{
+"id": "8e5fd73061",
+"t": "2026-12-08T18:35:57.832788+00:00",
+"title": "NBA rumors: Walmart heiress in line to be owner of Las Vegas franchise with total $12.5 billion price tag",
+"bbw": "Entscheidung über NBA-Expansion naht: Walmart-Erbin wohl vor Zuschlag für Las Vegas",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Yahoo Sports"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 6,
+"C": 15
+},
+"score": 50
+},
+{
+"id": "6d79827c09",
+"t": "2026-12-08T18:35:57.832788+00:00",
+"title": "Espansione NBA a un passo: 10,5 miliardi per Las Vegas, Seattle verso il ritorno. Si punta al 2029/30",
+"bbw": "Entscheidung über NBA-Expansion naht: Walmart-Erbin wohl vor Zuschlag für Las Vegas",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Pianeta Basket"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 29
+},
+{
+"id": "625a3e1e12",
+"t": "2026-12-08T18:35:57.832788+00:00",
+"title": "Le conseil des gouverneurs de la NBA pourrait rendre sa décision à la mi-décembre concernant les propriétaires des nouvelles franchises de Las Vegas et Seattle",
+"bbw": "Entscheidung über NBA-Expansion naht: Walmart-Erbin wohl vor Zuschlag für Las Vegas",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:L'Équipe (Basket)"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 26
+},
+{
+"id": "8ccb4e7e04",
+"t": "2026-12-08T18:35:57.832788+00:00",
+"title": "NBA's Potential Las Vegas Team Expected At $10.5 Billion Valuation",
+"bbw": "Entscheidung über NBA-Expansion naht: Walmart-Erbin wohl vor Zuschlag für Las Vegas",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yardbarker"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 25
 }
 ]

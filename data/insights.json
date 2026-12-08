@@ -87,33 +87,55 @@
  },
  {
   "day": "2026-12-08",
-  "at": "2026-12-08T15:44+01:00",
-  "comments": 47,
-  "grades": 51,
-  "covered": 192,
+  "at": "2026-12-08T19:34+01:00",
+  "comments": 49,
+  "grades": 52,
+  "covered": 195,
   "findings": [
-   "Außergewöhnliche Geschichten abseits des Spielfelds (Jontay Porters Wettskandal, Eigentümerstreit der Buss-Familie, Trump-Meisterring, Fan-Sturz in Cleveland) bekamen Note 2, lagen bis zu 29 Punkte zu niedrig und wurden ",
-   "Aktualität entscheidet: Veraltete Inhalte wurden gestrichen oder schlecht benotet, auch bei Top-Spielern. Beispiele sind Schröders bereits beendeter Ausfall, ein halbes Jahr alter Wechsel, ein Spielrückblick von vor zehn",
-   "Trade-Gerüchte und Kaderpläne (76ers suchen Center, Raptors/Lopez, Warriors/Porzingis, Davis) bekommen durchweg Note 2–3, auch wenn kein Superstar beteiligt ist.",
-   "Starke, klare O-Töne heben Themen ohne deutschen Bezug auf Note 2 (Murray zu Charakter-Vorwürfen, Iverson zu seiner schlimmsten Verletzung, Mitchells Wutausbruch). Mittelmäßige Zitate von nur mäßig bekannten Stars reiche",
-   "Videos ohne O-Töne, Live-Ticker, Vorberichte und BBL-Spielberichte bleiben bei Note 6 oder werden gestrichen, auch mit deutschem Spieler."
+   "Die Trade-Gerüchte um Anthony Davis wurden aus über 30 Quellen zu einem Artikel gebündelt und liefen auf Rang 4 der Leserzahlen; Trades zu Stars bleiben das stärkste Thema neben den Deutschen.",
+   "Clips, Live-Ticker, Vorberichte und Bildergalerien bekamen durchweg Note 6 oder wurden gestrichen, auch bei Hartenstein und Moritz Wagner; nur Videos mit O-Tönen wie Postgame-Interviews kommen an.",
+   "Veraltete Inhalte fallen durch, auch mit deutschem Bezug: Schröders längst beendeter Ausfall, der halbes Jahr alte Theis-Wechsel und ein zwei Tage altes Steinbach-Spiel wurden gestrichen oder schlecht benotet.",
+   "Starke, klare O-Töne heben auch Spieler ohne Star-Status nach oben: Dejounte Murray und Allen Iverson bekamen Note 2 und lagen rund 30 Punkte zu niedrig.",
+   "Bei den Lesern dominieren Nowitzki (Rang 1 und 2), Wembanyama und Hannes Steinbach, der an zwei Tagen unter den Top 5 war."
   ],
   "added": [
    {
-    "points": -15.0,
-    "reason": "Vorberichte wie 'da Silva And Magic Square Off Against Cavaliers' enthalten keine neuen Infos (Note 6)."
-   },
-   {
-    "points": -12.0,
-    "reason": "SSBCrack liefert Spielvorschauen mit oft veralteten Infos; die Vorschau mit Schröders längst beendetem Ausfall wurde gestrichen und lag 50 Punkte zu hoch."
+    "points": -8.0,
+    "reason": "Ein Ex-BBL-Trainer wie Iisalo allein schafft keinen echten Deutschland-Bezug (NBA-Cup-Spielbericht Note 5); seine Aussagen über Wembanyama wurden dagegen umgese"
    },
    {
     "points": 6.0,
-    "reason": "Persönliche Rückblicke mit O-Tönen (Draymond Green über Poole, Franz Wagner über 'Fourth Quarter Franz', Curry über seine Rückkehr) wurden mehrfach umgesetzt."
+    "reason": "Hannes Steinbach ist ein Leserhit (Rang 2 und Rang 5 an zwei Tagen); die Redaktion nennt ihn ausdrücklich sehr relevant, solange die Meldung aktuell ist."
    },
    {
     "points": 6.0,
-    "reason": "Trade-Pläne und -Ziele (76ers suchen Center, Warriors/Porzingis, Bulls vor der Deadline) bekamen Note 2-3 und lagen bis zu 17 Punkte zu niedrig, auch ohne Stars"
+    "reason": "Die Magic sind für uns ein sehr relevantes Team: Postgame mit Sweeney (Note 2), Banchero-Ausfall (Note 3) und Currys Sohn als Fan von Jamal Cain (Note 2) lagen "
+   },
+   {
+    "points": 8.0,
+    "reason": "Themen zu Dejounte Murray lagen mehrfach zu niedrig: sein starkes Zitat über Charaktervorwürfe bekam Note 2 (35 Punkte zu niedrig), sein Suns-Debüt Note 3."
+   },
+   {
+    "points": 8.0,
+    "reason": "Die NBA-Erweiterung (Las-Vegas-Franchise für 12,5 Milliarden) wurde aus mehreren Quellen umgesetzt."
+   },
+   {
+    "points": 8.0,
+    "reason": "Themen zur NBA-Erweiterung (Las Vegas, Seattle) wurden umgesetzt und sind ein großes Liga-Thema."
+   },
+   {
+    "points": 6.0,
+    "reason": "AJ Dybantsas Rekord vor LeBron wurde umgesetzt und lief zweimal unter den meistgelesenen Artikeln."
+   },
+   {
+    "points": 5.0,
+    "reason": "Historische Leistungen von Top-Rookies wie Cooper Flagg ('Das gelang bisher nur LeBron') landeten auf Rang 6 der Leserzahlen."
+   }
+  ],
+  "removed": [
+   {
+    "points": -8.0,
+    "reason": "Ein Ex-BBL-Trainer wie Iisalo allein schafft keinen echten Deutschland-Bezug; der NBA-Cup-Spielbericht mit ihm lag 18 Punkte zu hoch (Note 5)."
    },
    {
     "points": 7.0,
@@ -134,46 +156,22 @@
    {
     "points": 8.0,
     "reason": "Außergewöhnliche Zwischenfälle mit Fans (Sturz von der Tribüne: Note 2, 29 Punkte zu niedrig; Paul George gegen Fan) wurden umgesetzt."
-   }
-  ],
-  "removed": [
-   {
-    "points": 5.0,
-    "reason": "Flagg-Meilensteine werden umgesetzt und gehören zu den meistgelesenen Artikeln."
-   },
-   {
-    "points": 5.0,
-    "reason": "Flagg-Meilensteine werden umgesetzt und gehören zu den meistgelesenen Artikeln (Kurzform)."
-   },
-   {
-    "points": -12.0,
-    "reason": "FanDuel-Meldungen sind meist reine Vorberichte ohne neue Infos und damit wenig relevant, auch mit deutschem Spieler."
-   },
-   {
-    "points": -4.0,
-    "reason": "Normale Verletzungsupdates zu Spielern ohne Star-Status oder deutschen Bezug sind wenig relevant (meist Note 4-5)."
-   },
-   {
-    "points": -6.0,
-    "reason": "Einsatz-Updates zu Spielern, die weder Star sind noch in einem für uns wichtigen Team spielen (Meleek Thomas), bekamen Note 5 und lagen zu hoch."
    },
    {
     "points": 10.0,
-    "reason": "Die Magic sind durch Franz Wagner und da Silva ein Kernteam. Ihre Ausfallmeldungen (z. B. Banchero) bekamen Note 3 und lagen 15 Punkte zu niedrig."
+    "reason": "Michael Jordan ist eine sehr relevante Persönlichkeit für die Redaktion; ein Thema zu ihm bekam Note 2 und lag 13 Punkte zu niedrig."
    },
    {
-    "points": 3.0,
-    "reason": "Banchero-Themen stuft die Redaktion durchweg als mittel relevant ein (Note 3)."
-   },
-   {
-    "points": 8.0,
-    "reason": "Hannes Steinbach ist ein Leser-Magnet (Rang 2 und 5 der meistgelesenen Artikel) und wird regelmäßig umgesetzt, sofern die Meldung aktuell ist."
-   },
-   {
-    "points": 8.0,
-    "reason": "Hannes Steinbach ist ein Leser-Magnet und wird regelmäßig umgesetzt (Schreibweise mit Vornamen)."
+    "points": 10.0,
+    "reason": "Jordan wird oft nicht als Star erkannt; seine 20-Millionen-Spende wurde aus vier Quellen umgesetzt, ein Jordan-Zitat bekam Note 2."
    }
   ],
-  "changed": []
+  "changed": [
+   {
+    "reason": "SSBCrack liefert Spielvorschauen mit oft veralteten Infos; die Vorschau mit Schröders längst beendetem Ausfall wurde gestrichen und lag trotz Abzug noch 50 Punk",
+    "from": -12.0,
+    "points": -20
+   }
+  ]
  }
 ]

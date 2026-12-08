@@ -3522,13 +3522,6 @@
 "text": "Trotz MBC-Sieges liegt Alba weiter hinter den Playoff-Plätzen. Das sei aber aktuell nur zweitrangig. Dennoch sind Siege wichtig für die Entwicklung. Der nächste soll in der Champions League folgen."
 },
 {
-"url": "https://www.basketball-world.news/artikel/nba-europe-verhandlungen-vor-dem-ende-kommt-jetzt-der-alleingang-1278898",
-"title": "NBA-Europe-Verhandlungen vor dem Ende - kommt jetzt der Alleingang?",
-"datum": "2026-12-07",
-"typ": "Article",
-"text": "Die EuroLeague hat der NBA einen Gegenvorschlag für eine gemeinsame Europaliga geschickt. Laut The Athletic sind die Forderungen kaum mit den NBA-Plänen vereinbar, NBA-Vize Mark Tatum verhandelt nun direkt mit einzelnen Klubs. Betroffen ist auch der FC Bayern."
-},
-{
 "url": "https://www.basketball-world.news/artikel/nowitzki-raeumt-ein-mavericks-hatten-glueck-mit-zeitpunkt-der-heat-finals-1278985",
 "title": "Nowitzki räumt ein: Mavericks hatten Glück mit Zeitpunkt der Heat-Finals",
 "datum": "2026-12-07",
@@ -3571,11 +3564,11 @@
 "text": "Die New York Knicks werden ihren NBA-Titel nicht gemeinsam mit Donald Trump im Weißen Haus feiern. Eigentümer James Dolan stattet dem US-Präsidenten dennoch einen Besuch ab und überreicht ihm einen Meisterring sowie ein personalisiertes Trikot."
 },
 {
-"url": "bbw:1279034",
-"title": "Offensivfeuerwerk und 30 Ulmer Ballverluste: Bamberg feiern deutlichen Auswärtssieg",
-"datum": "2026-12-07",
-"typ": "FixtureReport",
-"text": "Die Bamberg Baskets haben im Ligaklassiker ein deutliches Ausrufezeichen gesetzt. Das Team von Trainer Jesus Ramirez dominierte ratiopharm Ulm nahezu über die gesamte Spielzeit und feierte einen überzeugenden 105:84-Auswärtssieg."
+"url": "https://www.basketball-world.news/artikel/instagram-spinnerei-bamberg-co-ueber-ziele-und-seinen-ungewoehnlichen-trainerweg-1274561",
+"title": "\"Instagram-Spinnerei\": Bamberg-Co über Ziele und seinen ungewöhnlichen Trainerweg",
+"datum": "2026-12-08",
+"typ": "Article",
+"text": "Ludwigsburg, Taiwan, Bayern München und jetzt Bamberg: Lars Masell hat in den letzten Jahren mehr erlebt als manch anderer Trainer in einer ganzen Karriere. Im exklusiven Interview spricht der Assistenztrainer der Oberfranken über seine ungewöhnliche Reise und die vielen Erlebnisse dabei."
 },
 {
 "url": "https://www.basketball-world.news/slideshow/wemby-klopft-an-die-besten-aktiven-shot-blocker-der-nba-1278580",
@@ -3583,6 +3576,20 @@
 "datum": "2026-12-08",
 "typ": "Slideshow",
 "text": "Die NBA hat schon einige elitäre Ringbeschützer und Shot-Blocker gesehen. Aber wer sind die aktuell in der NBA aktiven Spieler mit den meisten Blocks? Victor Wembanyama (709 Blocks) verfehlt die Top 20 derzeit noch knapp."
+},
+{
+"url": "https://www.basketball-world.news/artikel/nba-europe-verhandlungen-vor-dem-ende-kommt-jetzt-der-alleingang-1278898",
+"title": "NBA-Europe-Verhandlungen vor dem Ende - kommt jetzt der Alleingang?",
+"datum": "2026-12-08",
+"typ": "Article",
+"text": "Die EuroLeague hat der NBA einen Gegenvorschlag für eine gemeinsame Europaliga geschickt. Laut The Athletic sind die Forderungen kaum mit den NBA-Plänen vereinbar, NBA-Vize Mark Tatum verhandelt nun direkt mit einzelnen Klubs. Betroffen ist auch der FC Bayern."
+},
+{
+"url": "bbw:1279034",
+"title": "Offensivfeuerwerk und 30 Ulmer Ballverluste: Bamberg feiert deutlichen Auswärtssieg",
+"datum": "2026-12-08",
+"typ": "FixtureReport",
+"text": "Die Bamberg Baskets haben im Ligaklassiker ein deutliches Ausrufezeichen gesetzt. Das Team von Trainer Jesus Ramirez dominierte ratiopharm Ulm nahezu über die gesamte Spielzeit und feierte einen überzeugenden 105:84-Auswärtssieg."
 },
 {
 "url": "bbw:1279045",
@@ -3701,11 +3708,25 @@
 "title": "Nach 47-Punkte-Gala: Curry auf Kurs zur effizientesten Saison der NBA-Geschichte",
 "datum": "2026-12-08",
 "typ": "Article",
-"text": ""
+"text": "Stephen Curry hat sich mit 47 Punkten aus seiner Verletzungspause zurückgemeldet und den Golden State Warriors einen knappen Sieg in New Orleans beschert. Die Wurfquoten des 38-Jährigen sind historisch: Er steuert auf die effizienteste Saison der NBA-Geschichte zu."
 },
 {
 "url": "https://www.basketball-world.news/artikel/brisanter-bericht-erhebt-schwere-vorwuerfe-gegen-sohn-von-pelicans-boss-dumars-1279230",
 "title": "Brisanter Bericht erhebt schwere Vorwürfe gegen Sohn von Pelicans-Boss Dumars",
+"datum": "2026-12-08",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/iisalo-schwaermt-von-wemby-vielleicht-die-beste-saison-aller-zeiten-1279274",
+"title": "Iisalo schwärmt von Wemby: \"Vielleicht die beste Saison aller Zeiten\"",
+"datum": "2026-12-08",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/entscheidung-ueber-nba-expansion-naht-walmart-erbin-wohl-vor-zuschlag-fuer-las-vegas-1279279",
+"title": "Entscheidung über NBA-Expansion naht: Walmart-Erbin wohl vor Zuschlag für Las Vegas",
 "datum": "2026-12-08",
 "typ": "Article",
 "text": ""
@@ -3959,11 +3980,11 @@
 },
 "acb-105468": {
 "datum": "2026-12-08",
-"gs": 0.7,
+"gs": -0.8,
 "pts": 0,
 "comp": "Ausland",
 "team": "Valencia Basket",
-"text": "0 Pkt, 0 Reb, 1 Ast, 0/0 FG in 3 Min."
+"text": "0 Pkt, 1 Reb, 1 Ast, 0/2 FG in 9 Min."
 }
 },
 "Karim Jallow": {
@@ -4286,7 +4307,8 @@
 "2026-12-08": 1
 },
 "Steinbach": {
-"2026-12-07": 1
+"2026-12-07": 1,
+"2026-12-08": 1
 },
 "Joel Embiid": {
 "2026-12-07": 3

@@ -1,5 +1,5 @@
 {
-"since": 1796739076,
+"since": 1796754720,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -5610,6 +5610,146 @@
 "title": "Wie die EuroLeague die NBA in eine Ecke manövriert hat",
 "score": null,
 "done": true,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "ZSu5UAl9OTCD",
+"t": 1796754499,
+"id": "8e5fd73061",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Yahoo Sports"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 12.0,
+"S": 0.0,
+"Q": 6.0,
+"C": 15.0
+},
+"title": "NBA rumors: Walmart heiress in line to be owner of Las Vegas franchise with total $12.5 billion price tag",
+"score": 74,
+"done": true,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "6aX0GQ6l4SJ2",
+"t": 1796754597,
+"id": "e83bcdc77c",
+"kind": "news",
+"grade": 2,
+"label": null,
+"comment": "",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:Eurohoops"
+],
+"parts": {
+"G": 0.0,
+"K": 11.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 8.0,
+"C": 0.0
+},
+"title": "Patty Mills stuck in the USA, could miss next EuroLeague game",
+"score": 37,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "hxJKf0JVAWJG",
+"t": 1796754630,
+"id": "e83bcdc77c",
+"kind": "news",
+"grade": 2,
+"label": null,
+"comment": "außergewöhnlich, kurios, dazu betrifft es einen ehemaligen NBA-Champion",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:Eurohoops"
+],
+"parts": {
+"G": 0.0,
+"K": 11.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 8.0,
+"C": 0.0
+},
+"title": "Patty Mills stuck in the USA, could miss next EuroLeague game",
+"score": 37,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "YJc7iYRLlDaf",
+"t": 1796754643,
+"id": "6d79827c09",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Pianeta Basket"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 16.0,
+"S": 0.0,
+"Q": 4.0,
+"C": 0.0
+},
+"title": "Espansione NBA a un passo: 10,5 miliardi per Las Vegas, Seattle verso il ritorno. Si punta al 2029/30",
+"score": 36,
+"done": true,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "4AawDQWMkCH7",
+"t": 1796754720,
+"id": "d50daff196",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "Der KI-Titel: \"Trade-Gedankenspiel: Kristaps Porzingis zu den Warriors\" macht hier keinen Sinn. Porzingis spielt bereits bei den Warriors",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Heavy.com"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 4.0,
+"C": 0.0
+},
+"title": "Warriors Trade Pitch Turns Kristaps Porzingis Into $112 Million Star After Shams Report",
+"score": 41,
+"done": null,
 "removed": null,
 "reasons": null,
 "ki": null
