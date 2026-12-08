@@ -699,6 +699,16 @@ body[data-view=plan] #methodik{display:none}
 #sec-start{display:none}
 @media(min-width:1001px){body[data-view=start] main{grid-template-columns:minmax(0,1fr)}body[data-view=start] #sec-news,body[data-view=start] #sec-res,body[data-view=start] #sec-ev,body[data-view=start] #sec-plan,body[data-view=start] .rail{display:none!important}body[data-view=start] #sec-start{display:block}body[data-view=start] #sec-start>*{max-width:1250px}}
 @media(max-width:1000px){#sec-start{display:block}}
+/* Breite Bildschirme: Fläche nutzen statt fester Maximalbreite */
+@media(min-width:1500px){
+  body[data-view=news] #sec-news>*,body[data-view=start] #sec-start>*,body[data-view=plan] #sec-plan>*,body[data-view=ev] #sec-ev>*{max-width:none}
+  body[data-view=news] #list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:44px;align-items:start}
+  body[data-view=news] .ntop,body[data-view=news] .termine,body[data-view=news] #merk{max-width:none}
+}
+@media(min-width:1700px){body[data-view=start] .stB{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(min-width:2600px){body[data-view=news] #list{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* Vorschläge-Leiste nur so hoch wie die Wochenansicht, Rest scrollt in der Leiste */
+.plwkwrap{align-items:stretch}.plwkwrap>.plside{align-self:stretch;contain:size;position:static;max-height:none;overflow-y:auto}
 </style>
 </head>
 <body data-view="start">
@@ -2050,13 +2060,14 @@ document.addEventListener('submit',e=>{
 setInterval(()=>{if(EV&&!document.hidden&&PL)syncPlan()},120000);
 // Mobil: Wischen zwischen News und Ergebnissen, Reiterleiste und Punkte synchron halten
 (()=>{
-  const main=document.querySelector('main'),tabs=[...document.querySelectorAll('.mtabs button')],dots=[...document.querySelectorAll('.mdots i')];
-  const mark=i=>{tabs.forEach((b,j)=>b.setAttribute('aria-current',j===i));dots.forEach((d,j)=>d.classList.toggle('on',j===i))};
+  // Reiter und Punkte erst beim Klick abfragen: „Themenplan“ wird später eingefügt
+  const main=document.querySelector('main'),tabs=()=>[...document.querySelectorAll('.mtabs button')],dots=()=>[...document.querySelectorAll('.mdots i')];
+  const mark=i=>{tabs().forEach((b,j)=>b.setAttribute('aria-current',j===i));dots().forEach((d,j)=>d.classList.toggle('on',j===i))};
   main.addEventListener('scroll',()=>mark(Math.round(main.scrollLeft/Math.max(1,main.clientWidth))),{passive:true});
-  tabs.forEach((b,i)=>b.addEventListener('click',()=>{
+  document.querySelector('.mtabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const i=tabs().indexOf(b);
     const x=i*main.clientWidth;main.scrollTo({left:x,behavior:'smooth'});
     setTimeout(()=>{if(Math.abs(main.scrollLeft-x)>4)main.scrollLeft=x;mark(i)},450);  // Rückfall, falls der Browser nicht animiert
-  }));
+  });
   // Die Filter liegen im klebenden Spaltenkopf (eigene Ebene); geöffnet wandern sie an body, sonst überdeckt sie der Schleier.
   const home=new Map();
   const close=()=>{document.querySelectorAll('.filters.open').forEach(f=>{f.classList.remove('open');const h=home.get(f);if(h)h.p.insertBefore(f,h.n)});$('sheetbg').hidden=true};
