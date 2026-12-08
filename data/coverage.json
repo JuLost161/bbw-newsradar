@@ -3247,5 +3247,26 @@
 "C": 0
 },
 "score": 31
+},
+{
+"id": "a619137944",
+"t": "2026-12-08T13:22:59.880304+00:00",
+"title": "Raptors Get Major Update on Trading for Anthony Davis",
+"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:heavy.com",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 30
 }
 ]

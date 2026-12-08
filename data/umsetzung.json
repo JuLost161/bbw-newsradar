@@ -332,6 +332,24 @@
 "phase:hauptrunde|comp:NBA"
 ],
 "titel": "Coaches auf dem Hot Seat: Welcher Trainer als Nächstes gehen könnte"
+},
+"th-tm-fcbarcelona-kr": {
+"tage": [
+"2026-12-08"
+],
+"feat": [
+"typ:team",
+"fmt:Analyse",
+"team:FC Barcelona",
+"comp:EuroLeague",
+"lage:krise",
+"tag:werktag",
+"phase:hauptrunde",
+"phase:hauptrunde|typ:team",
+"phase:hauptrunde|fmt:Analyse",
+"phase:hauptrunde|comp:EuroLeague"
+],
+"titel": "Vier Niederlagen in Folge: Barças Favoritenrolle wackelt"
 }
 },
 "quote": {
@@ -369,7 +387,7 @@
 "typ:team",
 "fmt:Analyse"
 ],
-"t": 1796735093
+"t": 1796736338
 },
 "wk50-01": {
 "k": "erschienen",
@@ -378,7 +396,7 @@
 "typ:team",
 "fmt:Feature"
 ],
-"t": 1796735093
+"t": 1796736338
 },
 "wk50-02": {
 "k": "erschienen",
@@ -387,7 +405,7 @@
 "typ:team",
 "fmt:Feature"
 ],
-"t": 1796735093
+"t": 1796736338
 },
 "wk50-03": {
 "k": "erschienen",
@@ -397,7 +415,7 @@
 "fmt:Slide",
 "fmt:Slide-Update"
 ],
-"t": 1796735093
+"t": 1796736338
 },
 "wk50-04": {
 "k": "erschienen",
@@ -406,7 +424,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1796735093
+"t": 1796736338
 },
 "wk50-06": {
 "k": "erschienen",
@@ -416,7 +434,7 @@
 "fmt:Slide",
 "fmt:Slide-Update"
 ],
-"t": 1796735093
+"t": 1796736338
 },
 "wk50-07": {
 "k": "erschienen",
@@ -425,7 +443,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1796735093
+"t": 1796736338
 },
 "wk50-09": {
 "k": "erschienen",
@@ -434,7 +452,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1796735093
+"t": 1796736338
 }
 },
 "kontext": {
