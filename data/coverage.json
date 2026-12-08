@@ -2432,5 +2432,45 @@
 "C": 0
 },
 "score": 26
+},
+{
+"id": "f4670027f3",
+"t": "2026-12-08T02:56:46.770914+00:00",
+"title": "NBA: Jontay Porter spricht über angebliche Wett-Einsätze in Millionenhöhe",
+"bbw": "\"Die NBA wusste davon\": Lebenslang gesperrter Spieler erhebt brisante Vorwürfe",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Spiegel"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 7,
+"C": 15
+},
+"score": 78
+},
+{
+"id": "90eab9e334",
+"t": "2026-12-08T02:56:46.770914+00:00",
+"title": "Cleveland Cavaliers vs. Orlando Magic - December 06, 2026",
+"bbw": "Wagner-Gala im Schlussviertel: Orlando setzt Siegesserie in Cleveland fort",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Bleacher Report"
+],
+"parts": {
+"G": 16,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 6
+},
+"score": 27
 }
 ]
