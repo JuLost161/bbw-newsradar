@@ -219,6 +219,8 @@ def load_sources():
                     title = title[: -len(it["gsource"]) - 3]
                 title = re.sub(r"\s+[-|]\s+(SZ\.de|Sport|BILD|SPORT1)$", "", title).strip()
                 if re.search(r"[\u3040-\u30ff\u4e00-\u9fff\uac00-\ud7af\u0400-\u04ff]", title): continue
+                # abgeschnittene Zitat-Schnipsel (HoopsHype, auch über Yahoo weiterverbreitet) und reine Fan-Reaktionen ohne Inhalt
+                if re.search(r"(…|\.\.\.)$", title) or re.search(r"\bFans (React|Pile On|Scoff|Blast|Roast|Erupt)", title): continue
                 go = gopt.get(name)
                 if go and ((go.get("nur_nba") and not NBA_TITEL.search(title)) or (go.get("ohne_quelle") and re.search(go["ohne_quelle"], src))): continue
                 own = bool(OWN.search(src))
