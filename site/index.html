@@ -1301,9 +1301,9 @@ function stPlayers(){if(!D)return[];const de=(D.germanLines||[]).filter(p=>!p.dn
 // Die gerade wichtigsten Spiele: laufende und beendete der letzten 24 Stunden (bei Flaute 48), nach Relevanz-Score.
 // Meist ist das die NBA-Nacht; an EuroLeague-, BBL- oder Länderspieltagen rücken diese nach oben.
 function stGames(){if(!D)return{gs:[],t:'Spiele'};const ok=g=>g.state==='final'||g.state==='live'||g.state==='in';
-  // NBA: die jüngste Nacht (Anwurf 18–10 Uhr deutscher Zeit), übrige Wettbewerbe: die letzten 30 Stunden
-  const nacht=g=>new Date(new Date(g.start).getTime()+10*36e5).toISOString().slice(0,10),nba=D.results.filter(g=>g.comp==='NBA'&&ok(g)&&stRecent(g.start,48)),last=nba.filter(g=>g.state==='final').map(nacht).sort().pop()||'';
-  let gs=nba.filter(g=>nacht(g)>=last)  /* letzte Nacht mit Endergebnissen, dazu was gerade läuft */.concat(D.results.filter(g=>g.comp!=='NBA'&&ok(g)&&stRecent(g.start,30)));
+  // nur Spiele von heute (deutscher Zeit): NBA-Nacht, die heute früh endet (Anwurf ab 12 Uhr am Vortag), übrige Wettbewerbe mit Anwurf heute
+  const bd=t=>new Date(t).toLocaleDateString('sv-SE',{timeZone:'Europe/Berlin'}),heute=bd(Date.now()),tag=g=>bd(new Date(g.start).getTime()+(/^(NBA|NCAA|G League|WNBA)$/.test(g.comp)?12*36e5:0));
+  let gs=D.results.filter(g=>ok(g)&&tag(g)===heute);
   gs=gs.slice().sort((a,b)=>(b.state!=='final')-(a.state!=='final')||(b.score||0)-(a.score||0)).slice(0,8);
   const cs=[...new Set(gs.map(g=>g.comp))],t=cs.length===1&&cs[0]==='NBA'?'NBA-Nacht':cs.length===1?cs[0]:'Wichtigste Spiele';
   return{gs,t,mix:cs.length>1}}
@@ -1326,7 +1326,7 @@ function renderStart(){const el=$('stbody');if(!el||!D)return;
   const N=stNews(),P=stPlayers(),G=stGames(),L=stPlan(),em=t=>`<p class="stempty">${t}</p>`;
   const news=stBox('news','Offene News',N.length,N.length?N.map(stNewsRow).join(''):em('Nichts Wichtiges offen.'),'news');
   const pl=stBox('pl','Topleistungen',null,P.length?P.map(stPlRow).join(''):em('Keine Spiele in den letzten 30 Stunden.'),'res');
-  const games=stBox('games',esc(G.t),G.gs.length,G.gs.length?G.gs.map(g=>stGameRow(g,G.mix)).join(''):em('Keine Spiele in den letzten Stunden.'),'res');
+  const games=stBox('games',esc(G.t),G.gs.length,G.gs.length?G.gs.map(g=>stGameRow(g,G.mix)).join(''):em('Heute noch keine Spiele.'),'res');
   const plan=stBox('plan','Themenplan heute',L.rows.length,L.miss+(L.rows.length?L.rows.map(stPlanRow).join(''):em(PL?'Noch nichts geplant.':'Themenplan wird geladen.')),'plan');
   el.innerHTML=`<div class="stB">${plan}${news}${games}${pl}</div>`}
 document.addEventListener('click',e=>{const pc=e.target.closest('[data-plcomp]');if(pc){const x=plEntries().find(z=>z.id===pc.dataset.plcomp);if(x){plSend(Object.assign({},x,{op:'set',feat:(x.feat||[]).filter(f=>!/^comp:/.test(f)).slice(0,11).concat('comp:'+pc.dataset.c)}));toast('„'+x.titel+'“ zählt jetzt als '+pc.dataset.c+'-Thema')}return}
