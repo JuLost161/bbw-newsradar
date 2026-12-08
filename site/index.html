@@ -712,6 +712,11 @@ body[data-view=plan] #methodik{display:none}
 .plgms{margin-top:18px}.plgmsb{columns:400px;column-gap:28px}.plgmsb .plgrp{break-inside:auto}.plgmsb .plsec{break-after:avoid}.plgmsb .plgrp>*:not(.plsec){break-inside:avoid}
 .plg .plgc{width:auto;min-width:28px;height:15px;padding:0 4px;margin:0 6px 0 0;font-size:8.5px;border-radius:3px;vertical-align:1px}
 @media(min-width:1001px){.plgrid{align-items:stretch}.plgrid>.pltm{contain:size;overflow-y:auto;min-height:320px}}
+.psugc{border:1px solid var(--rule);border-left:3px solid var(--fc);border-radius:7px;padding:8px 10px 7px;margin:0 0 7px;background:color-mix(in srgb,var(--panel) 55%,transparent);cursor:grab}
+.psugc .h{display:flex;gap:10px;align-items:flex-start}.psugc .tt{flex:1;font-weight:650;font-size:14px;line-height:1.3}.psugc .sc{font:700 18px/1 "Barlow Condensed",sans-serif;color:var(--mute)}
+.psugc .w{margin:4px 0 0;font-size:12px;line-height:1.35;color:var(--mute);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.psugc .f{display:flex;align-items:center;gap:6px;margin-top:6px}.psugc .f .sp{flex:1}.psugc .plk{text-decoration:none;font-size:12px}
+.psugc .sd{margin-top:8px;font-size:12.5px}.psugc:hover{border-color:color-mix(in srgb,var(--fc) 60%,var(--rule))}
 </style>
 </head>
 <body data-view="start">
@@ -1728,6 +1733,13 @@ function plSugRow(s){
       +(s.parts?`<div class="plbars">${[['daten','Daten'],['nachrichten','Nachrichten'],['luecke','Lücke bei uns'],['timing','Timing']].map(([k,l])=>`<div><span>${l}</span><i><b style="width:${Math.max(0,Math.min(100,s.parts[k]||0))}%"></b></i></div>`).join('')}</div>`:'')+plGrade(s,f)+`</div>`:'')+`</div>`;
 }
 // Vorschlag als schlanke Zeile: Textart, Titel (Begründung im Tooltip), Score, Übernehmen/Verwerfen/Details
+// Vorschlag als Karte (rechte Spalte der Tagesansicht): Titel über die ganze Breite, darunter Grund und Aktionen
+function plSugCard(s,d){const open=plOpen.has(s.id),o=open?plSugRow(s):'',k=o.indexOf('<div class="sd">'),w=(s.warum||[]).find(x=>!/^Schlagzeile:/.test(x))||'';
+  return `<div class="psugc${open?' open':''}" draggable="true" data-plsugdrag="${esc(s.id)}" title="Auf einen Tag ziehen" style="--fc:${plFC(s.format)}"><div class="h"><b class="tt">${esc(s.titel)}</b><span class="sc" title="Score">${s.score}</span></div>`
+    +(w?`<p class="w" title="${esc((s.warum||[]).join('\n'))}">${esc(w)}</p>`:'')
+    +`<div class="f"><span class="ppill" style="--fc:${plFC(s.format)}">${esc(plFN(s.format)||'Textart')}</span>${s.link?`<a class="plk" href="${esc(safeUrl(s.link))}" target="_blank" rel="noopener" title="Beleg / Einstieg">🔗</a>`:''}<span class="sp"></span>`
+    +`<button class="pic ok" data-plokd="${esc(d)}" data-plok="${esc(s.id)}" title="Übernehmen">+</button><button class="pic" data-plno="${esc(s.id)}" title="Verwerfen">×</button><button class="pic" data-plopen="${esc(s.id)}" title="Details und Note">${open?'▴':'▾'}</button></div>`
+    +(k>=0?o.slice(k,o.length-6):'')+`</div>`}
 function plSugRowC(s){const open=plOpen.has(s.id),o=open?plSugRow(s):'',k=o.indexOf('<div class="sd">');
   return `<div class="psug${open?' open':''}" draggable="true" data-plsugdrag="${esc(s.id)}" title="Auf einen Tag ziehen"><span class="ppill" style="--fc:${plFC(s.format)}">${esc(plFN(s.format)||'Textart')}</span><span class="tt" title="${esc([s.typ].concat(s.warum||[]).join(' · '))}">${esc(s.titel)}${s.link?`<a class="plk" href="${esc(safeUrl(s.link))}" target="_blank" rel="noopener" title="Beleg / Einstieg">🔗</a>`:''}</span><span class="sc">${s.score}</span>`
     +`<span class="sacts"><button class="pic ok" data-plok="${esc(s.id)}" title="Übernehmen">+</button><button class="pic" data-plno="${esc(s.id)}" title="Verwerfen">×</button><button class="pic" data-plopen="${esc(s.id)}" title="Details und Note">${open?'▴':'▾'}</button></span>`
@@ -1860,8 +1872,8 @@ function plWeekHtml(byDay,today,taken){
 function plPanelHtml(byDay,taken){
   const T=(PL.tage||{})[plSel]||{vorschlaege:[]},sugs=(T.vorschlaege||[]).filter(s=>!taken.has(s.id)&&!plMark(s).removed&&!plMark(s).done).slice(0,5),sp=(byDay.speicher||[]).sort((a,b)=>(b.c||b.t)-(a.c||a.t));
   const lu=(E&&E.bestand&&E.bestand.luecken)||[];
-  const tabs=plMode==='woche'?[['ideen','Themenfindung',sp.length]]:[['vor','Vorschläge',sugs.length],['ideen','Themenfindung',sp.length]];
-  const tk=plMode==='woche'?(plTab?'ideen':''):plTab;
+  const tabs=[['ideen','Themenfindung',sp.length]];  // Vorschläge stehen in der Tagesansicht rechts neben den Themen
+  const tk=plTab?'ideen':'';
   let h=`<div class="pltabs" role="tablist">${tabs.map(([k,l,n])=>`<button role="tab" data-pltab="${k}" aria-selected="${tk===k}"${k==='ideen'?' data-pldrop="speicher"':''}>${l}${n!==''?` <b>${n}</b>`:''}</button>`).join('')}</div>`;
   if(!tk)return h;
   h+=`<div class="plpanel">`;
@@ -1927,7 +1939,7 @@ function renderPlan(){
   // Spiele unter die Themen; daneben Anlässe und alle Vorschläge des Tages (beste zuerst), Spalte so hoch wie die Themen, scrollbar
   const gm=`<div class="plgms"><div class="plhd"><h3>Spiele</h3><span class="hint">${gs.length}</span></div><div class="plgmsb">${plGamesHtml(gs,ents,next)}</div></div>`;  // über die volle Breite
   const top3=(T.vorschlaege||[]).filter(s=>!taken.has(s.id)&&!plMark(s).removed&&!plMark(s).done&&!/^(Nachdreh|SEO)$/.test(plFN(s.format))).sort((a,b)=>(b.score||0)-(a.score||0));
-  let tm=plAnlHtml(ents)+(top3.length?`<div class="plhd"><h3>Vorschläge</h3><span class="hint">${top3.length}</span></div>`+top3.map(s=>plSugRowC(s).replace('data-plok=','data-plokd="'+plSel+'" data-plok=')).join(''):'');
+  let tm=plAnlHtml(ents)+(top3.length?`<div class="plhd"><h3>Vorschläge</h3><span class="hint">${top3.length}</span></div>`+top3.map(s=>plSugCard(s,plSel)).join(''):'');
   h+=`<div class="plgrid"><div class="plcol">${th}</div><div class="plcol pltm">${tm}</div></div>`+gm+plPanelHtml(byDay,taken)+plDrawer();
   $('plbody').innerHTML=h;
 }
@@ -2000,7 +2012,7 @@ document.addEventListener('click',e=>{
     if(gho.dataset.pld){plGhOpen.add(id)}else{plGhOpen.has(id)?plGhOpen.delete(id):plGhOpen.add(id);renderPlan();return}}
   const slu=e.target.closest('[data-plslu]');if(slu){const l=((E&&E.bestand&&E.bestand.luecken)||[])[+slu.dataset.plslu];if(l){plSave({titel:l.titel,format:'Slide',feat:['fmt:Slide']});toast('Slide auf '+plDayName(plSel)+' gelegt')}return}
   const so=e.target.closest('[data-plspsort]');if(so){plSpSort=so.dataset.plspsort;renderPlan();return}
-  const tb=e.target.closest('[data-pltab]');if(tb){plTab=plMode==='woche'?(plTab?'':'ideen'):plTab===tb.dataset.pltab?'':tb.dataset.pltab;renderPlan();return}
+  const tb=e.target.closest('[data-pltab]');if(tb){plTab=plTab?'':'ideen';renderPlan();return}
   const as=e.target.closest('[data-plautset]');if(as){const x=plEntries().find(z=>z.id===as.dataset.plautset);let a=as.dataset.a;if(a==='__andere'){a=(prompt('Name der Autorin / des Autors')||'').trim().slice(0,60);if(!a){document.activeElement&&document.activeElement.blur();return}}if(x){plSend(Object.assign({},x,{op:'set',autor:a}));toast(a?'Autor: '+a:'Autor entfernt')}document.activeElement&&document.activeElement.blur();return}
   const sx=e.target.closest('[data-plstset]');if(sx){const x=plEntries().find(z=>z.id===sx.dataset.plstset);if(x){plSend(Object.assign({},x,{op:'set',status:sx.dataset.s}));toast('Stand: '+(sx.dataset.s?(x.datum==='speicher'?PLST[sx.dataset.s]:(PLST3.find(([k])=>k===sx.dataset.s)||[0,PLST[sx.dataset.s]])[1]):(x&&x.datum==='speicher'?'Idee':'offen')))}document.activeElement&&document.activeElement.blur();return}
   const w=e.target.closest('[data-plw]');if(w){plWeek=plAdd(plWeek,+w.dataset.plw);plSel=plAdd(plSel,+w.dataset.plw);plEdit='';renderPlan();return}
