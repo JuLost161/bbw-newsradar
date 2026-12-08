@@ -1,42 +1,14 @@
 {
- "day": "2026-12-07",
- "at": "2026-12-07T08:28+01:00",
+ "day": "2026-12-08",
+ "at": "2026-12-08T06:04+01:00",
  "stats": {
-  "eigene": 27,
-  "getroffen": 3,
-  "weit_unten": 4,
-  "verpasst": 9,
-  "eigenformat": 11
+  "eigene": 124,
+  "getroffen": 21,
+  "weit_unten": 5,
+  "verpasst": 17,
+  "eigenformat": 81
  },
  "missed": [
-  {
-   "title": "Nach Podcast-Eklat: Josh Hart entschuldigt sich bei seiner Ehefrau und schwarzen Frauen",
-   "url": "https://www.basketball-world.news/artikel/nach-podcast-eklat-josh-hart-entschuldigt-sich-bei-seiner-ehefrau-und-schwarzen-frauen-1278328"
-  },
-  {
-   "title": "Empörung um nächste Sparmaßnahme: Portland-Boss streicht Gratis-Tickets für Benachteiligte",
-   "url": "https://www.basketball-world.news/artikel/empoerung-um-naechste-sparmassnahme-portland-boss-streicht-gratis-tickets-fuer-benachteiligte-1278346"
-  },
-  {
-   "title": "Achillessehne nicht vergessen: Warum für Tatum alles \"Kopfsache\" bleibt",
-   "url": "https://www.basketball-world.news/artikel/achillessehne-nicht-vergessen-warum-fuer-tatum-alles-kopfsache-bleibt-1278325"
-  },
-  {
-   "title": "Mit 38: Ex-Mavs-Champion unterschreibt noch einmal in der EuroLeague",
-   "url": "https://www.basketball-world.news/artikel/mit-38-ex-mavs-champion-unterschreibt-noch-einmal-in-der-euroleague-1278385"
-  },
-  {
-   "title": "\"Hebt das Spiel auf neues Niveau\": da Silva adelt Wagner",
-   "url": "https://www.basketball-world.news/artikel/hebt-das-spiel-auf-neues-niveau-da-silva-adelt-wagner-1278275"
-  },
-  {
-   "title": "Offiziell: Nationalspieler Weidemann wechselt nach Spanien",
-   "url": "https://www.basketball-world.news/artikel/offiziell-nationalspieler-weidemann-wechselt-nach-spanien-1275647"
-  },
-  {
-   "title": "\"War nicht so schwer\": Aminu verrät das plötzliche Dreiergeheimnis Bonns",
-   "url": "https://www.basketball-world.news/artikel/war-nicht-so-schwer-aminu-verraet-das-ploetzliche-dreiergeheimnis-bonns-1278652"
-  },
   {
    "title": "Widersprüchliche Berichte: Itoudis bei Hapoel vor Entlassung?",
    "url": "https://www.basketball-world.news/artikel/widerspruechliche-berichte-itoudis-bei-hapoel-vor-entlassung-1278708"
@@ -46,43 +18,111 @@
    "url": "https://www.basketball-world.news/artikel/30-punkte-gala-steinbach-ueberzeugt-weiter-in-der-g-league-1278672"
   },
   {
-   "title": "Das sind die Halbfinals im NBA Cup",
-   "url": "https://www.basketball-world.news/artikel/das-sind-die-halbfinals-im-nba-cup-1275782",
-   "radar": "NBA Cup Semifinals Set As Celtics, Grizzlies Advance",
+   "title": "Basketball - China-Abenteuer beendet: Ex-All-Star D'Angelo Russell weckt Interesse aus Europa und der NBA",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdnNqVGpTUFhQaFUtZG1EQXpVWjNITW5sNE1uN21kNmIzT1hWTkRNeXpjWG5YR2Y0cmhfWW9ucFhfc2FjLVp1QzVoQTNzNFpaNTZZOFJrS2dORm5hQWN0X1lwU3lIVXd4NEpEcHUyd2ltUFdNMmhEa0tNTWN2ckowamVsbXF0Qzk0VXZLYWQzb1RxdVVTMzcxMUhHN0Rzb1IwTkQ4SGFlODV1OFhITUl6WTkwTmNyNVkwTER4RmhMZVM2QQ?oc=5"
+  },
+  {
+   "title": "NBA - Stephen Currys Sohn Canon nennt Jamal Cain von den Orlando Magic als Lieblingsspieler",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNS1RMV2pON0I3TnN0R203dHFiUmJxeEkyTHBiUG1zSWtmQUx2RDBCOTk4b0dyNnVQNG9aYVEzcTFXZ3RFWlUxS2h3VUR5cDNuUkhFUEY2X0QzeTNLOUJESWRuTktYSmJGd3JmUXBpV25oVmVYQTBkNU93Qmd2cDM2YmdwbTlQUVJua0NaWkVGUm9FU3VFbElESm9tejB1MG9tcjd5MDVnTHhEMnJaYlFvV0pmTGswWkFYbzNFR2Q1V1k0M2RPNElIY0RGTTExdTJ4NG13?oc=5"
+  },
+  {
+   "title": "China-Abenteuer beendet: Ex-All-Star weckt Interesse aus Europa und der NBA",
+   "url": "https://www.basketball-world.news/artikel/china-abenteuer-beendet-ex-all-star-weckt-interesse-aus-europa-und-der-nba-1278780"
+  },
+  {
+   "title": "Nicht Wagner oder Banchero: Dieser Orlando-Star ist der Lieblingsspieler von Currys Sohn",
+   "url": "https://www.basketball-world.news/artikel/nicht-wagner-oder-banchero-dieser-orlando-star-ist-der-lieblingsspieler-von-currys-sohn-1278786"
+  },
+  {
+   "title": "Schreckmoment in Spanien: Sengfelder-Mitspieler auf der Bank kollabiert",
+   "url": "https://www.basketball-world.news/artikel/schreckmoment-in-spanien-sengfelder-mitspieler-auf-der-bank-kollabiert-1278796"
+  },
+  {
+   "title": "BBL - Prozess statt Platzierung: Wieso Alba Berlin nicht \"besessen sein\" will",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZ1V5NTUtbXNYSzl4UHdPQU1RNUJhZ1JvN3lndjVJY2VCMkFWVkxfb2hsRGpUS1J0OGtuNWdZeXhVQlM3aThjb0pkY25LbFY4TURLdmotVnNZMDMzTFZsN0lFQWdrLVZ2TkhSOXRFcE1mYzE3a19UMzhlR2VXbGEzQW9ydXV5RHRkc0xMVFUwcWZJS3FmU0hTdW9EQVVGTEQ3bThHR2xTSlBQQWV5TXZkYg?oc=5"
+  },
+  {
+   "title": "Prozess statt Platzierung: Wieso Alba nicht \"besessen sein\" will",
+   "url": "https://www.basketball-world.news/artikel/prozess-statt-platzierung-wieso-alba-nicht-besessen-sein-will-1278853"
+  },
+  {
+   "title": "NBA - Dirk Nowitzki räumt ein: Dallas Mavericks hatten Glück mit Zeitpunkt der Heat-Finals - 2011",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONWd4aDV4MHE1N3g0aVRQNTZZUDFnckZPb3lTLVVkRFZQalNxSlI4am14UzY0SjUwNF9YVzB3VXpkMjF5eEg0S285TXQtUDVkeEpVLXY3V1lmR1FWY1k5WE81UExYTmV0dTM4TjRxVXBwejJqNl9MVzZhVnJXT24tSEVvTjdnemFsMlJBVzlsWWg2a05pODN2UlNXMW9EYW05NThJUUlnVTdSZXpiMmNWTHRaWjFDTEJ1MUFKWjBnbVc?oc=5"
+  },
+  {
+   "title": "\"Da hatte ich Angst\": Beate Wagner über Moritz' Start bei LeBrons Lakers",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMVhpRXA2T0l6VDBsQjlTc3hjMlQ4SHZNMFNOR1lfdDlyekJ1NXMxekJObVZkNjNkSXRsNjRHMHNRMXFsNGxDWWR0am1rTjZDVGRGRGtpVVFBTnJ0Y1FCZlM3aU44UjI2b0NRUG4zZTVzNGt2QjRmSG0zdHpEZVVnUW9SSXVPQ0JyUGV0TVVta0drcWxJazhPVC1kLWNDSDBINzF5U0dxNnpaMlItdnY4MWVKSTlPVkhWQUZJ?oc=5"
+  },
+  {
+   "title": "Nowitzki räumt ein: Mavericks hatten Glück mit Zeitpunkt der Heat-Finals",
+   "url": "https://www.basketball-world.news/artikel/nowitzki-raeumt-ein-mavericks-hatten-glueck-mit-zeitpunkt-der-heat-finals-1278985"
+  },
+  {
+   "title": "Historische 20-Millionen-Dollar-Spende: Michael Jordan hilft ehemaligen NBA-Profis",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOURjN0ZkaGYwTHNWSFVocWQ0dDFGMGlOcElpRFFPRzhGWURfNk93LVFQQmh5SGVoSmtPZDhWZGRXUDNVRHhEWkJOZUVmWks3RDB6M2wzQ3hwcTZ5S3hFM043RG1rVUpXQkNibUE3SGZmb2czbnVuYkpBZTF4ckZTRm5STHhNTk5EckZtZE1QcEMxVzk3Y1RwRVpmWXIwSFNEelI1SnJteUVIRTR6UGdnRHBJb0QzNVVRWVNIM0dQc1g?oc=5"
+  },
+  {
+   "title": "NBA: Donte DiVincenzo vor Comeback? Minnesota Timberwolves schicken Guard in die G League",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaTVJTU92SWJEckIwVXBTcGNYWGxOeldkWVpfcXd2T2Y1Qm9tUXNlaXdxMVBUb0ZzUVVnMnhtYlUwd1JaY1A4bWFYSUdTdmtDbTFJTzhEd3dhUGZMNFh0NmFMUDFveUNnUERma043YnZhN253TTZnNVpobU5DNV9NemZmc21rWVhvbnJ2YllwemdYQ0hNbEpZaFY4MDZPM0ZpZ3AyYUFJNldFYmFfNm9nUDhnS3M1RWFP?oc=5"
+  },
+  {
+   "title": "Historische 20-Millionen-Dollar-Spende: Jordan hilft ehemaligen NBA-Profis",
+   "url": "https://www.basketball-world.news/artikel/historische-20-millionen-dollar-spende-jordan-hilft-ehemaligen-nba-profis-1279004"
+  },
+  {
+   "title": "DiVincenzo vor Comeback? Timberwolves schicken Guard in die G League",
+   "url": "https://www.basketball-world.news/artikel/divincenzo-vor-comeback-timberwolves-schicken-guard-in-die-g-league-1279009"
+  },
+  {
+   "title": "\"Von einem Auto überfahren worden\": Zwischenfall bremst Ulm-Youngster Milicic",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQWZ3X1NzOUhpY2dVbVYzeDd6SW14Y3FmMVkzNkVtTnBhMjAzWUdTbGp1TVdWbHA3ODVjenh3Y3ZmOVJCUnlEcVZpWlN0dnhxblhEdThieGNjLUczMl8xd0gxT1prN0pMd2thZHJLOGYxTXl4bWhxTTZWNjF1Tk9tWHotNTdkZTh4R0JFWVRvZ1dPeks2eVF6Z1huQURhcFVwRXVXMW1ybW5ENFUzSWVsVXV2T0dPQjhzSFc0anJHWGFwYkE?oc=5"
+  },
+  {
+   "title": "NBA - Franz Wagner mit Gala im Schlussviertel: Orlando Magic setzen Siegesserie in Cleveland fort",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUVdjdDRZdlVYVzVvSmtsaW5KMWZ6eGNRM2ZOZ0JIX3N5QmF4dkpJbUdUQzRkbnhmcjFRVEhRSWxoV2hMWmNNQ3NCdUJraXgxTEdXQlBsRGdXQ3MtaFktOWU5TDRpQ2N3R0FfbDh6WFctcjFyajc3WXhpWXdIdWU4TFZpTWs3Zi0tbDU4SVdXX0xkdw?oc=5",
+   "radar": "NBA: Franz Wagner scores 21 of his 37 points in fourth quarter to lead Magic to victory",
+   "score": 34
+  },
+  {
+   "title": "Caruso tragisch in den Schlusssekunden: Lakers gewinnen Krimi in OKC",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMzFpcWJZRjRxazktWGdzSmpRS0pxbUVTMFZsVy1La2xhaFZ1NGNhbVV3eFlQS0VBMUxwaUtKTzFvNUk3RWZ6ZkF1Tjk3YTRRQVZzYjVOeGdWSklHUHp0b0xPeWRSNXpkaWhjdTBjVmhWUndTSUZsZHd1aXR1U2JJNVdNS0c4UU9PMXF6a3pfQk53WXRfc2lpYm5YSnUtcktkZ2NXeA?oc=5",
+   "radar": "Luka Doncic, Austin Reaves get the best of OKC as Thunder fall below .500",
+   "score": 33
+  },
+  {
+   "title": "NBA - Dennis Schröder vor früherem Comeback bei den Charlotte Hornets gegen die Toronto Raptors",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZ3VXNW5zN1RjLXJ5Tm9ObUl2aXVaMV9iQWU5TU1xYnFIc0N3Z3NEV3RMbmliUGZUbEJZd2hadzFNTnNrdm1oT2V5cENhV0x2ZXhEM3huNF9Ra2hQM0pKYzdVT0J2ck4yRnBlZlVYb3hLSnR4aldETDRUVHhKX3lQbHBPd0hRN2luaWR0MkNBejRFdmlrRjV1andiTkhKT2wzekRlSTc1WWlJWjk1T3BCSWhjWlJQTXZMaTNEUHhvMVJiZmtE?oc=5",
+   "radar": "\"Endlich zurück\": Dennis Schröder steht vor Comeback für die Charlotte Hornets",
+   "score": 39
+  },
+  {
+   "title": "Die NBA entdeckt \"Fourth Quarter Franz\": Wagner erklärt sein Erfolgsgeheimnis",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTWs4djU1aUoxM1RYaDUwMFJXUFhlenNqbHktdm9sQ0NOQkJLd2llR3psa1lKRTZ2bnozSVNrUHlCMTJqcjg4TnVMZ2YtNWI0WUhfbExjc3hBVEFTbVl6YWoyaHB0RGhaX3kyRkVOSm5PTEwzT0h4VF9CMzNsRTRIQllncV9hQjNUZHppZG1zOHdSZ1FLVDltNTExcHROSlJLYllOYUJjTzRoUThCbXY2MEdXODlyeE1yS2hPQVlsTWhPOU0?oc=5",
+   "radar": "Nur Luka Doncic ist in einer Kategorie besser: Franz Wagner hat in der NBA einen neuen Spitznamen",
    "score": 32
   },
   {
-   "title": "Hitzige Szene im NBA-Cup: Paul George geht auf Pistons-Fan los",
-   "url": "https://www.basketball-world.news/artikel/hitzige-szene-im-nba-cup-paul-george-geht-auf-pistons-fan-los-1278318",
-   "radar": "Paul George explains 'watch your mouth' incident with Pistons fan",
-   "score": 30
-  },
-  {
-   "title": "Pikanter Bericht: Nuggets-Frust bei Jokic wächst wohl weiter",
-   "url": "https://www.basketball-world.news/artikel/pikanter-bericht-nuggets-frust-bei-jokic-waechst-wohl-weiter-1278327",
-   "radar": "Jokic's frustration with Nuggets reaches a new level, per NBA reporter",
-   "score": 25
-  },
-  {
-   "title": "Nach Gratulation zu Dreier-Meilenstein: Curry verrät kuriose Antwort von Thompson",
-   "url": "https://www.basketball-world.news/artikel/nach-gratulation-zu-dreier-meilenstein-curry-verraet-kuriose-antwort-von-thompson-1278324",
-   "radar": "Steph Curry sends message to Klay Thompson after Ray Allen milestone, gets hilarious reply",
-   "score": 35
+   "title": "Plötzlich geht es ganz schnell: Schröders Comeback doch früher als gedacht",
+   "url": "https://www.basketball-world.news/artikel/ploetzlich-geht-es-ganz-schnell-schroeders-comeback-doch-frueher-als-gedacht-1278793",
+   "radar": "\"Endlich zurück\": Dennis Schröder steht vor Comeback für die Charlotte Hornets",
+   "score": 39
   }
  ],
  "hints": [
-  "Dem Radar fehlen Transfer- und Trainermeldungen aus dem europäischen Basketball: Der Wechsel von Weidemann nach Spanien, die Itoudis-Gerüchte bei Hapoel und die EuroLeague-Unterschrift des Ex-Mavs-Champions wurden alle verpasst.",
-  "Aufreger abseits des Spielfelds in der NBA fehlen, etwa der Podcast-Eklat um Josh Hart, die Ticket-Sparmaßnahme in Portland und die Tatum-Geschichte zur Achillessehne.",
-  "Zitate und Nachberichte aus der BBL nach den Spielen (z. B. Aminu zur Dreierquote in Bonn) und aus der NBA (da Silva über Wagner) kommen nicht im Radar an.",
-  "Bei Steinbach hatte das Radar nur ein älteres G-League-Spiel, nicht die aktuelle 30-Punkte-Partie."
+  "G-League-Meldungen fehlen: Steinbachs 30-Punkte-Spiel und DiVincenzos Abstellung zum G-League-Team tauchen im Radar nicht auf.",
+  "Deutsche Legionäre in Europa (Sengfelder in Spanien) und Trainernews aus der EuroLeague/Israel (Itoudis bei Hapoel) wurden trotz vorhandener Suchanfrage verpasst.",
+  "Themen aus HoopsHype-Sammelmeldungen wie 'And-Ones' (D'Angelo Russell nach China, Jordans 20-Millionen-Spende) gehen unter, weil das Radar nur das erste Thema daraus übersetzt.",
+  "BBL-nahe Personalgeschichten (Ulm-Talent Milicic, Alba-Interview, Nowitzki-Aussagen, Beate Wagner) fehlen. Hier fehlen deutschsprachige Interview- und Boulevardquellen."
  ],
  "added": {
   "queries": [
-   "site:sportando.basketball when:2d",
-   "Itoudis OR \"Hapoel Tel Aviv\" basketball when:2d",
-   "Weidemann Basketball when:3d"
+   "\"G League\" (Steinbach OR DiVincenzo OR assigned) when:2d",
+   "Sengfelder OR \"deutsche Basketballer\" Europa when:3d",
+   "\"D'Angelo Russell\" OR \"Michael Jordan\" NBA when:2d"
   ],
-  "people": {}
+  "people": {
+   "Sengfelder": 22
+  }
  },
  "queries": [
   {
@@ -99,7 +139,34 @@
    "q": "Weidemann Basketball when:3d",
    "lang": "de",
    "day": "2026-12-07"
+  },
+  {
+   "q": "\"G League\" (Steinbach OR DiVincenzo OR assigned) when:2d",
+   "lang": "en",
+   "day": "2026-12-08"
+  },
+  {
+   "q": "Sengfelder OR \"deutsche Basketballer\" Europa when:3d",
+   "lang": "de",
+   "day": "2026-12-08"
+  },
+  {
+   "q": "\"D'Angelo Russell\" OR \"Michael Jordan\" NBA when:2d",
+   "lang": "en",
+   "day": "2026-12-08"
   }
  ],
- "people": {}
+ "people": {
+  "Sengfelder": 22
+ },
+ "history": [
+  {
+   "day": "2026-12-08",
+   "eigene": 124,
+   "getroffen": 21,
+   "weit_unten": 5,
+   "verpasst": 17,
+   "eigenformat": 81
+  }
+ ]
 }

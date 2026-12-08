@@ -2517,5 +2517,46 @@
 "C": 0
 },
 "score": 58
+},
+{
+"id": "c474e6fa3b",
+"t": "2026-12-08T05:01:38.964455+00:00",
+"title": "Steph Curry’s wife Ayesha leaks his injury return status ahead of Warriors game",
+"bbw": "NBA - Golden State Warriors hoffen auf Rückkehr von Stephen Curry gegen die New Orleans Pelicans",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:New York Post",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 8,
+"Q": 6,
+"C": 0
+},
+"score": 29
+},
+{
+"id": "05d1019bf5",
+"t": "2026-12-08T05:01:38.964455+00:00",
+"title": "Orlando Magic Best Plays vs. Cleveland Cavaliers",
+"bbw": "NBA - Franz Wagner mit Gala im Schlussviertel: Orlando Magic setzen Siegesserie in Cleveland fort",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NBA.com"
+],
+"parts": {
+"G": 16,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 15
+},
+"score": 26
 }
 ]
