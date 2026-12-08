@@ -709,9 +709,6 @@ body[data-view=plan] #methodik{display:none}
 @media(min-width:2600px){body[data-view=news] #list{grid-template-columns:repeat(3,minmax(0,1fr))}}
 /* Vorschläge-Leiste nur so hoch wie die Wochenansicht, Rest scrollt in der Leiste */
 .plwkwrap{align-items:stretch}.plwkwrap>.plside{align-self:stretch;contain:size;position:static;max-height:none;overflow-y:auto}
-/* Woche: Themen direkt unter dem Datum, Spiele darunter (keine Lücke unter den Themen) */
-@media(min-width:761px){.plwk .wcol{grid-row:auto;display:flex;flex-direction:column;gap:5px}.plwk .wtop{min-height:0}.plwk .wgs{border-bottom:0;border-top:1px solid var(--rule);padding:6px 0 0;margin:2px 0 0}}
-.wanl{--fc:var(--or)}
 </style>
 </head>
 <body data-view="start">
@@ -1836,17 +1833,14 @@ function plWeekGames(d){const all=(((PL.tage||{})[d]||{}).spiele||[]),nba=all.fi
   return `<div class="wgs">${nba?`<button class="wg wgn" data-pld="${d}" title="NBA-Spiele in der Tagesansicht"><span class="lg lg-nba">NBA</span><span class="wn">${nba} ${nba===1?'Spiel':'Spiele'}</span></button>`:''}${top.map(row).join('')}</div>`}
 let plSide=localStorage.getItem('bbw-plside')!=='0';
 function plSideHtml(byDay,taken){const today=plToday(),days=[...Array(7)].map((_,i)=>plAdd(plWeek,i)).filter(d=>d>=today);
-  // die drei besten offenen Vorschläge der Woche (nach Score) und die Anlässe der Woche
-  const seen=new Set(),all=[];for(const d of days)for(const s of (((PL.tage||{})[d]||{}).vorschlaege||[]))if(!seen.has(s.id)&&!taken.has(s.id)&&!plMark(s).removed&&!plMark(s).done&&!/^(Nachdreh|SEO)$/.test(plFN(s.format))){seen.add(s.id);all.push([d,s])}
-  const top=all.sort((a,b)=>(b[1].score||0)-(a[1].score||0)).slice(0,3);
-  const inPl=new Set(plEntries().map(e=>e.ki).filter(Boolean)),anl=days.flatMap(d=>plEvs(d).filter(x=>!inPl.has('ev-'+x.id)).slice(0,3).map(x=>[d,x]));
-  const n=top.length+anl.length;
+  const per=d=>(((PL.tage||{})[d]||{}).vorschlaege||[]).filter(s=>!taken.has(s.id)&&!plMark(s).removed&&!plMark(s).done).slice(0,4);
+  const n=days.reduce((a,d)=>a+per(d).length,0);
   if(!plSide)return `<button class="plsidec" data-plside="1" title="Vorschläge einblenden">Vorschläge · ${n}</button>`;
-  let h=`<aside class="plside"><h4>Vorschläge <small>${n} <button data-plside="1" title="Seitenleiste ausblenden" aria-label="Seitenleiste ausblenden">›</button></small></h4>`;
-  if(top.length)h+=`<h5 class="wsday">Die besten drei</h5>`+top.map(([d,x])=>`<div class="wcard wsug" style="--fc:${plFC(x.format)}" draggable="true" data-plsugdrag="${esc(x.id)}" title="${esc([x.titel,x.typ].concat(x.warum||[]).join('\n'))}"><b>${esc(x.titel)}</b><span><em class="wft">${esc(plFN(x.format)||'Textart')} · ${esc(plDayName(d))}</em><button class="pic ok" data-plok="${esc(x.id)}" data-plokd="${d}" title="Auf ${esc(plDayName(d))} legen">+</button><button class="pic" data-plno="${esc(x.id)}" title="Verwerfen">×</button></span></div>`).join('');
-  if(anl.length)h+=`<h5 class="wsday">Anlässe</h5>`+anl.map(([d,x])=>`<div class="wcard wsug wanl" title="${esc([x.titel,evTyp(x)].concat(x.grund?[x.grund]:[]).join('\n'))}"><b>${esc(x.kurz||x.titel)}</b><span><em class="wft">${esc(evTyp(x)||'Anlass')} · ${esc(plDayName(d))}</em><button class="pic ok" data-planl="${esc(x.id)}" title="Als Thema auf ${esc(plDayName(d))} eintragen">+</button></span></div>`).join('');
+  let h=`<aside class="plside"><h4>Vorschläge <small>${n} <button data-plside="1" title="Seitenleiste ausblenden" aria-label="Seitenleiste ausblenden">›</button></small></h4><p class="hint">Auf einen Tag ziehen oder mit + auf den genannten Tag legen</p>`;
+  for(const d of days){const ss=per(d);if(!ss.length)continue;
+    h+=`<h5 class="wsday">${esc(plDayName(d))}</h5>`+ss.map(x=>`<div class="wcard wsug" style="--fc:${plFC(x.format)}" draggable="true" data-plsugdrag="${esc(x.id)}" title="${esc([x.titel,x.typ].concat(x.warum||[]).join('\n'))}"><b>${esc(x.titel)}</b><span><em class="wft">${esc(plFN(x.format)||'Textart')}</em><button class="pic ok" data-plok="${esc(x.id)}" data-plokd="${d}" title="Auf ${esc(plDayName(d))} legen">+</button><button class="pic" data-plno="${esc(x.id)}" title="Verwerfen">×</button></span></div>`).join('')}
   if(!n)h+='<p class="hint">Keine offenen Vorschläge in dieser Woche.</p>';
-  return h+`<p class="hint">Auf einen Tag ziehen oder mit + eintragen · alle Vorschläge in der Tagesansicht</p><div class="wsdrop" data-pldrop="speicher">⤓ Thema hierher ziehen: in die Themenfindung</div></aside>`}
+  return h+`<div class="wsdrop" data-pldrop="speicher">⤓ Thema hierher ziehen: in die Themenfindung</div></aside>`}
 let plWG=localStorage.getItem('bbw-plwg')!=='0',plDense=localStorage.getItem('bbw-pldense')!=='0',plPastOpen=false;
 function plWeekHtml(byDay,today,taken){
   const cols=[...Array(7)].map((_,i)=>plAdd(plWeek,i)<today&&!plPastOpen?'minmax(64px,.35fr)':'minmax(0,1fr)').join(' ');
@@ -1854,9 +1848,9 @@ function plWeekHtml(byDay,today,taken){
   for(let i=0;i<7;i++){const d=plAdd(plWeek,i),l=(byDay[d]||[]).slice().sort(plOrd),ev=plEvs(d);
     if(d<today&&!plPastOpen){const ok=l.filter(e=>plStand(e)[1]==='ok').length;
       h+=`<div class="wcol past pastc${plWE(d)?' we':''}" data-pldrop="${d}" data-plpast="1" title="${esc(l.map(e=>e.titel).join('\n'))}\n(klicken: vergangene Tage aufklappen)"><div class="wdh"><b>${esc(plDayName(d))}</b><span class="wpsum${ok<l.length?' open':''}">${ok}/${l.length} ✓</span></div><div></div><div></div></div>`;continue}
-    h+=`<div class="wcol${d===today?' today':''}${plWE(d)?' we':''}${d<today?' past':''}" data-pldrop="${d}"><button class="wdh" data-pld="${d}" title="Tagesansicht"><b>${esc(plDayName(d))}${d===today?'<em class="wtoday">Heute</em>':''}</b><span>${ev.length?`<i class="wev" title="Anlass: ${esc(ev.map(x=>x.titel).join('\n'))}">★</i>`:''}${l.length}</span></button><div class="wtop">`
+    h+=`<div class="wcol${d===today?' today':''}${plWE(d)?' we':''}${d<today?' past':''}" data-pldrop="${d}"><button class="wdh" data-pld="${d}" title="Tagesansicht"><b>${esc(plDayName(d))}${d===today?'<em class="wtoday">Heute</em>':''}</b><span>${ev.length?`<i class="wev" title="Anlass: ${esc(ev.map(x=>x.titel).join('\n'))}">★</i>`:''}${l.length}</span></button>`+(plWeekGames(d)||'<div class="wgs"></div>')+`<div class="wtop">`
      +l.concat(d>=today?plFest(d,l,taken):[]).sort(plOrd).map(x=>x.fest?(x=>`<div class="wcard wghost" style="--fc:${plFC(x.format)}" data-pld="${d}"${['slide','bbl','nba','nba2'].includes(x.fest)?` data-plghopen="${esc(x.id)}"`:''} title="${esc(x.titel)} · ${esc((x.warum||[]).join(' · '))}"><b>${esc(x.kurz?(PLROLLE[x.fest]||plFN(x.format))+' · '+x.kurz:plGhT(x))}</b><span><em>✦ Vorschlag</em></span></div>`)(x):(e=>{const[s,c,sy]=plStand(e),noid=!e.artikel&&!e.online&&d<=today;return `<div class="wcard w-${c}" style="--fc:${plFC(e.format)}" draggable="true" data-pldrag="${esc(e.id)}" data-plgk="${d}" data-plord="a" data-pldet="${esc(e.id)}" title="${esc(e.titel)}\n${esc(plFN(e.format))}${e.autor?' · '+esc(e.autor):''} · ${esc(s)}${e.artikel?' · ID '+esc(e.artikel):''} · klicken für Details"><b>${esc(wt(e))}</b><span><em class="wft">${esc(plFN(e.format)||'Textart')}</em>${noid?'<em class="wnoid" title="Artikel-ID fehlt">#?</em>':''}<em>${e.autor?plIni(e.autor):''}</em><em class="${c}">${sy}</em></span><small class="wprint">${esc([e.autor||'ohne Autor',s,e.artikel?'ID '+e.artikel:''].filter(Boolean).join(' · '))}</small></div>`})(x)).join('')
-     +`<button class="wadd" data-pld="${d}" data-pladdfocus="1" aria-label="Thema für ${esc(plDayName(d))}">+</button></div>${plWeekGames(d)||''}</div>`}
+     +`<button class="wadd" data-pld="${d}" data-pladdfocus="1" aria-label="Thema für ${esc(plDayName(d))}">+</button></div></div>`}
   return h+`</div>`}
 function plPanelHtml(byDay,taken){
   const T=(PL.tage||{})[plSel]||{vorschlaege:[]},sugs=(T.vorschlaege||[]).filter(s=>!taken.has(s.id)&&!plMark(s).removed&&!plMark(s).done).slice(0,5),sp=(byDay.speicher||[]).sort((a,b)=>(b.c||b.t)-(a.c||a.t));
