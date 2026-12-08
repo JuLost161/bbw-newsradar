@@ -84,5 +84,40 @@
   ],
   "removed": [],
   "changed": []
+ },
+ {
+  "day": "2026-12-08",
+  "at": "2026-12-08T01:39+01:00",
+  "comments": 45,
+  "grades": 41,
+  "covered": 148,
+  "findings": [
+   "Alles mit Dirk Nowitzki ist Spitze: Seine zwei Artikel waren die meistgelesenen des Tages, ein Zitat von ihm bekam Note 1 und lag trotzdem 38 Punkte zu niedrig.",
+   "Starke O-Töne zählen mehr als der Name: Dejounte Murrays deutliche Worte zu Gerüchten über seinen Charakter (Note 2) und Iversons „worst injury of my career“ (Note 2) lagen rund 30 Punkte zu niedrig.",
+   "Videos ohne O-Töne, Live-Scores, Vorberichte und Bildergalerien werden durchweg gestrichen oder mit Note 6 bewertet – auch bei deutschen Spielern wie Hartenstein oder Moritz Wagner.",
+   "Ungewöhnliche Ereignisse rund um die NBA laufen gut: der Tribünensturz eines Fans, Paul Georges Streit mit einem Fan und die Meisterring-Übergabe an Trump wurden alle umgesetzt.",
+   "Veraltete Meldungen fallen durch, auch wenn das Thema passt: Ein zwei Tage alter Steinbach-Bericht bekam nur Note 5, ein halbes Jahr alter Transfer und ein Rückblick auf ein zehn Jahre altes Spiel wurden gestrichen."
+  ],
+  "added": [
+   {
+    "points": -6.0,
+    "reason": "Einsatz-Updates zu Spielern, die weder Star sind noch in einem für uns wichtigen Team spielen (Meleek Thomas), bekamen Note 5 und lagen zu hoch."
+   },
+   {
+    "points": 8.0,
+    "reason": "Spieler, die sich mit klaren Worten gegen Gerüchte wehren (Dejounte Murray: Note 2, 35 Punkte zu niedrig, zweifach umgesetzt), und Gerüchte-Sammlungen zu Stars "
+   }
+  ],
+  "removed": [
+   {
+    "points": 8.0,
+    "reason": "Der Wettskandal um Jontay Porter bekam Note 2 und wurde gleich mehrfach umgesetzt."
+   },
+   {
+    "points": 3.0,
+    "reason": "Tatum-Themen werden mehrfach umgesetzt, auch rund um sein Comeback."
+   }
+  ],
+  "changed": []
  }
 ]

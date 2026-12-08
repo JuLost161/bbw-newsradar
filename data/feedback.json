@@ -1,5 +1,5 @@
 {
-"since": 1796679642,
+"since": 1796689580,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -4597,6 +4597,54 @@
 "removed": null,
 "reasons": null,
 "ki": 1
+},
+{
+"mid": "1OoQIVrjKB7J",
+"t": 1796689392,
+"id": "th-tm-orlandomagic-we",
+"kind": "thema",
+"grade": null,
+"label": null,
+"comment": "",
+"feat": [
+"typ:team",
+"fmt:Analyse",
+"team:Orlando Magic",
+"comp:NBA",
+"lage:wende",
+"ger:Franz Wagner",
+"ger:Tristan da Silva"
+],
+"parts": {},
+"title": "Magic im Aufwind: Was hinter vier Siegen in Folge mit Franz Wagner steckt",
+"score": 98,
+"done": null,
+"removed": true,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "pd4SdbROn3LE",
+"t": 1796689580,
+"id": "vs-franzwagner-espn-nba-401937108",
+"kind": "thema",
+"grade": null,
+"label": null,
+"comment": "",
+"feat": [
+"typ:person",
+"fmt:Story",
+"ger:Franz Wagner",
+"comp:NBA",
+"anlass:spiel"
+],
+"parts": {},
+"title": "Franz Wagner gegen die Bulls: Player of the Week fordert mehr Defensive von Orlando",
+"score": 85,
+"done": null,
+"removed": true,
+"reasons": null,
+"ki": null
 }
 ]
 }

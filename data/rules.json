@@ -540,6 +540,20 @@
  },
  {
   "if": [
+   "comp:NBA",
+   "title:availability"
+  ],
+  "unless": [
+   "star:*",
+   "ger:*",
+   "title:Magic"
+  ],
+  "points": -6.0,
+  "reason": "Einsatz-Updates zu Spielern, die weder Star sind noch in einem für uns wichtigen Team spielen (Meleek Thomas), bekamen Note 5 und lagen zu hoch.",
+  "kind": "news"
+ },
+ {
+  "if": [
    "title:Magic",
    "type:Verletzung"
   ],
@@ -589,6 +603,18 @@
  {
   "if": [
    "comp:NBA",
+   "title:rumors"
+  ],
+  "unless": [
+   "title:trade"
+  ],
+  "points": 8.0,
+  "reason": "Spieler, die sich mit klaren Worten gegen Gerüchte wehren (Dejounte Murray: Note 2, 35 Punkte zu niedrig, zweifach umgesetzt), und Gerüchte-Sammlungen zu Stars ",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "comp:NBA",
    "title:trade"
   ],
   "unless": [],
@@ -614,24 +640,6 @@
   "unless": [],
   "points": 12.0,
   "reason": "Außergewöhnliche Vorfälle mit Fans (Sturz von der Tribüne, Paul Georges Streit mit einem Fan) bekamen Note 2, wurden umgesetzt und lagen rund 29 Punkte zu niedr",
-  "kind": "news"
- },
- {
-  "if": [
-   "title:gambling"
-  ],
-  "unless": [],
-  "points": 8.0,
-  "reason": "Der Wettskandal um Jontay Porter bekam Note 2 und wurde gleich mehrfach umgesetzt.",
-  "kind": "news"
- },
- {
-  "if": [
-   "star:Jayson Tatum"
-  ],
-  "unless": [],
-  "points": 3.0,
-  "reason": "Tatum-Themen werden mehrfach umgesetzt, auch rund um sein Comeback.",
   "kind": "news"
  }
 ]

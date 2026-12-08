@@ -2392,5 +2392,25 @@
 "C": 0
 },
 "score": 26
+},
+{
+"id": "7ee5866708",
+"t": "2026-12-08T00:40:42.574887+00:00",
+"title": "Knicks owner Dolan gives Trump championship ring; staffers still waiting",
+"bbw": "NBA: Knicks-Besitzer James Dolan überreicht Donald Trump Meisterring - Team bleibt fern",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ESPN"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 9,
+"C": 6
+},
+"score": 25
 }
 ]
