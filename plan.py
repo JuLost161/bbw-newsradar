@@ -1092,11 +1092,62 @@ def wochenziel(cfg, db, vor):
 
 
 # ---------------------------------------------------------------- Lauf
+LIGA = os.path.join(HERE, ".cache", "liga.json")
+LIGEN = ("NBA", "BBL", "EuroLeague", "EuroCup", "Nationalteam", "College", "Sonstiges")
+LSYS = ("Du ordnest Arbeitstitel einer deutschen Basketball-Redaktion (basketball-world.news, Saison 2026/27) dem Wettbewerb zu, um den es geht. "
+        "Spieler, Trainer und Teams erkennst du am Namen (z. B. „Dylan Harper“ → NBA, „Steinbach“ → College, „Alba“ → BBL). "
+        "Geht es um mehrere Wettbewerbe, nimm den wichtigsten. Ist es nicht erkennbar, antworte „Sonstiges“.")
+LSCHEMA = {"type": "object", "properties": {"liste": {"type": "array", "items": {"type": "object", "properties": {
+    "titel": {"type": "string"}, "liga": {"type": "string", "enum": list(LIGEN)}}, "required": ["titel", "liga"]}}}, "required": ["liste"]}
+
+
+def liga_erkennen(db):
+    """Selbst eingetragene Themen haben keinen Wettbewerb: Claude ordnet den Titel zu (zwischengespeichert je Titel),
+    damit die Tagesziele (NBA-Thema, BBL-Thema) ein eingetragenes Thema auch ohne Teamnamen im Titel erkennen.
+    Eine Zuordnung von Hand auf der Seite (feat „comp:…“) hat Vorrang."""
+    cache = load(LIGA, {})
+    ab = (TODAY - timedelta(days=3)).isoformat()
+    offen = [e for e in db.get("eintraege", {}).values() if not e.get("geloescht") and e.get("titel")
+             and (e.get("datum", "") >= ab or e.get("datum") == "speicher") and not any(str(f).startswith("comp:") for f in e.get("feat") or [])]
+    neu = sorted({e["titel"] for e in offen if e["titel"] not in cache})[:40]
+    if neu:
+        try:
+            import llm
+            if llm.available():
+                res = llm.ask_json(LSYS, json.dumps(neu, ensure_ascii=False), LSCHEMA)
+                for r in res.get("liste", []):
+                    if r.get("titel") in neu and r.get("liga") in LIGEN:
+                        cache[r["titel"]] = r["liga"]
+                os.makedirs(os.path.dirname(LIGA), exist_ok=True)
+                json.dump(cache, open(LIGA, "w", encoding="utf-8"), ensure_ascii=False)
+        except Exception as e:
+            print("Wettbewerb der Einträge ohne Claude:", str(e)[:100])
+    n = 0
+    for e in offen:
+        l = cache.get(e["titel"])
+        if l and l != "Sonstiges":
+            e["feat"] = (e.get("feat") or [])[:11] + ["comp:" + l]
+            n += 1
+    return n
+
+
+def nba_namen(feed):
+    """Nachnamen aktueller NBA-Spieler aus den Ergebnissen (Topscorer, Deutsche, Stars) – für die sofortige Erkennung auf der Seite."""
+    ns = set()
+    for g in feed.get("results", []):
+        if g.get("comp") == "NBA":
+            ns |= {p["name"] for p in g.get("top", [])}
+    ns |= {p["name"] for p in feed.get("germanLines", []) + feed.get("topLines", []) if p.get("comp") == "NBA"}
+    ln = {n.split()[-1] for n in ns if n and len(n.split()[-1]) >= 5 and n.split()[-1].lower() not in ("junior", "jr.", "iii")}
+    return sorted(re.escape(x.lower()) for x in ln)
+
+
 def run():
     cfg = json.load(open(os.path.join(HERE, "config.json"), encoding="utf-8"))
     db = load(DATA, {"eintraege": {}})
     new = pull_entries(cfg, db)
     link_articles(db)
+    liga_erkennen(db)
     try:
         gelernt = learn_from_entries(cfg, db)
     except Exception as e:
@@ -1146,7 +1197,7 @@ def run():
             g["lh"], g["la"] = logo_for(g["home"], g["comp"], lg, idx), logo_for(g["away"], g["comp"], lg, idx)
     os.makedirs(os.path.dirname(DATA), exist_ok=True)
     json.dump(db, open(DATA, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
-    out = {"stand": NOW.isoformat(timespec="minutes"), "formate": FORMATE, "autoren": cfg.get("autoren", []), "tage": tage, "nba_relevant": top[2], "ziel_regex": zr, "nba_regex": r"\bnba\b|" + nba_re,
+    out = {"stand": NOW.isoformat(timespec="minutes"), "formate": FORMATE, "autoren": cfg.get("autoren", []), "tage": tage, "nba_relevant": top[2], "ziel_regex": zr, "nba_regex": r"\bnba\b|" + nba_re + "".join("|\\b%s\\b" % x for x in nba_namen(feed)),
            "eintraege": sorted([e for e in db["eintraege"].values() if not e.get("geloescht")], key=lambda e: (e["datum"], e["t"])),
            "geloescht": [e["id"] for e in db["eintraege"].values() if e.get("geloescht")],
            # eigene Schlagzeilen (nur Titel, Datum, ID) für die Doppel-Warnung beim Eintragen
