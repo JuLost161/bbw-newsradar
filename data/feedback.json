@@ -1,5 +1,5 @@
 {
-"since": 1796738186,
+"since": 1796739076,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -5489,6 +5489,79 @@
 "title": "Dirk Nowitzki admits fortunate timing against Heat",
 "score": null,
 "done": true,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "iiJB3f5TbGbd",
+"t": 1796738666,
+"id": "74e00cbdc3",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "",
+"feat": [],
+"parts": {},
+"title": "Magic: Franz Wagner sieht Orlando trotz 37 Punkten noch weit von Elite-Defense entfernt",
+"score": 67,
+"done": true,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "XzfkNR46gFkj",
+"t": 1796739076,
+"id": "cab83b12ed",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:BasketNews.com",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 12.0,
+"S": 10.0,
+"Q": 8.0,
+"C": 0.0
+},
+"title": "Stephen Curry on pace for the most efficient season in NBA history",
+"score": 70,
+"done": true,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "umg-wk50-09",
+"t": 1796739986,
+"id": "wk50-09",
+"kind": "thema",
+"grade": 1,
+"label": null,
+"comment": "",
+"feat": [
+"comp:BBL",
+"typ:geschichte",
+"fmt:Feature",
+"tag:werktag",
+"phase:hauptrunde",
+"phase:hauptrunde|comp:BBL",
+"phase:hauptrunde|typ:geschichte",
+"phase:hauptrunde|fmt:Feature"
+],
+"parts": {},
+"title": "Bent Leuchten",
+"score": null,
+"done": null,
 "removed": null,
 "reasons": null,
 "ki": null

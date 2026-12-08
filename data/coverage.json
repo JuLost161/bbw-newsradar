@@ -3375,5 +3375,47 @@
 "C": 0
 },
 "score": 40
+},
+{
+"id": "ec4ab1351f",
+"t": "2026-12-08T14:24:13.480571+00:00",
+"title": "Davis is a target for the Raptors, who want to see …",
+"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:HoopsHype"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 8,
+"C": 6
+},
+"score": 61
+},
+{
+"id": "cab83b12ed",
+"t": "2026-12-08T14:24:13.480571+00:00",
+"title": "Stephen Curry on pace for the most efficient season in NBA history",
+"bbw": "NBA - Stephen Curry nach 47-Punkte-Gala auf Kurs zur effizientesten Saison der NBA-Geschichte",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:BasketNews.com",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 8,
+"C": 0
+},
+"score": 48
 }
 ]
