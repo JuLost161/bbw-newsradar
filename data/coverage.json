@@ -2914,5 +2914,25 @@
 "C": 0
 },
 "score": 30
+},
+{
+"id": "f64d79fb98",
+"t": "2026-12-08T08:11:12.734933+00:00",
+"title": "Donald Trump: New York Knicks schicken Trikot und Meisterring statt Besuch ins Weiße Haus",
+"bbw": "NBA: Knicks-Besitzer James Dolan überreicht Donald Trump Meisterring - Team bleibt fern",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Spiegel"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 0
+},
+"score": 27
 }
 ]
