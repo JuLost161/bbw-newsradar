@@ -176,6 +176,7 @@ label.chk input{width:16px;height:16px;accent-color:var(--or)}
 @media(max-width:760px){#aibtn{min-height:30px}}
 .ainew{position:absolute;top:3px;right:3px;width:8px;height:8px;border-radius:50%;background:var(--or)}
 .aicard li{display:block}.aicard .pt{font:700 17px/1 "Barlow Condensed",sans-serif;display:inline-block;min-width:34px}
+.qwwrap{overflow-x:auto}.qwt{border-collapse:collapse;font-size:13px;width:100%;margin:4px 0 10px}.qwt th,.qwt td{text-align:right;padding:4px 8px;border-bottom:1px solid var(--rule);white-space:nowrap}.qwt th:first-child,.qwt td:first-child{text-align:left;white-space:normal}.qwt th{font-weight:600;color:var(--mute)}.qwm td{opacity:.6}.qwu{color:var(--good,#43a047)}.qwm .qwu{color:var(--bad,#e53935)}
 .aicard .pt.up{color:#43a047}.aicard .pt.dn{color:#e53935}
 .aicard .wg{display:grid;grid-template-columns:auto 1fr auto;gap:6px 10px;align-items:center;font-size:14px;margin-top:6px}
 .aicard .wg .bar{height:6px;background:var(--rule);border-radius:3px;position:relative}.aicard .wg .bar span{position:absolute;top:0;bottom:0;background:var(--or);border-radius:3px}
@@ -755,7 +756,11 @@ body{background:var(--page)}header{background:var(--bg)}.colhead{background:var(
 @media(max-width:1150px){.stB.stRow{grid-auto-columns:calc((100% - 14px)/2)}}
 @media(max-width:700px){.stB.stRow{grid-auto-columns:88%}}
 .stB.stWide{grid-template-columns:minmax(0,1fr)}
-.strw{position:relative;margin-top:12px}.stnav{display:flex;justify-content:flex-end;gap:6px;margin:-6px 0 6px}.stnav[hidden]{display:none}
+.strw{position:relative;margin-top:12px}.stbar{display:flex;justify-content:flex-end;align-items:center;gap:10px;margin:-6px 0 6px}.stnav{display:flex;gap:6px}
+.stcfgb{min-height:0;height:26px;padding:0 10px;border:1px solid var(--rule);border-radius:6px;background:var(--bg);color:var(--mute);font:600 12.5px/1 Inter,sans-serif;cursor:pointer}.stcfgb[aria-expanded=true]{color:var(--ink);border-color:var(--or)}
+.stcfg{position:absolute;right:0;top:28px;z-index:30;width:min(340px,calc(100vw - 32px));background:var(--bg);border:1px solid var(--rule);border-radius:10px;box-shadow:0 1px 2px var(--shc),0 3px 10px var(--shc);padding:10px 14px;font-size:14px}
+.stcfg p{margin:6px 0 4px;font-weight:600;font-size:12.5px;color:var(--mute)}.stcfg ul{list-style:none;margin:0;padding:0}.stcfg li{display:flex;justify-content:space-between;align-items:center;padding:3px 0;border-bottom:1px solid var(--rule)}
+.stcfg li span{display:flex;gap:4px}.stcfg li button,.stcfg>button{min-height:0;height:26px;min-width:28px;padding:0 8px;border:1px solid var(--rule);border-radius:6px;background:var(--panel);color:var(--ink);cursor:pointer}.stcfg li button:disabled{opacity:.3;cursor:default}.stcfg>button{margin-top:8px;font-size:12.5px}.stnav[hidden]{display:none}
 @media(max-width:1000px){.mtabs button{font-size:16px;padding:0 4px;white-space:nowrap;min-width:0}}@media(max-width:420px){.mtabs button{font-size:14.5px}}
 @media(max-width:1440px) and (min-width:1001px){header{gap:6px 14px}.dtabs button{font-size:17px;padding:0 8px}}
 @media(max-width:1120px) and (min-width:1001px){header h1{font-size:24px}.dtabs button{font-size:16px;padding:0 6px}header{gap:6px 10px}}
@@ -932,7 +937,7 @@ function showAI(){
   $('ai-body').innerHTML=`<h2 id="ai-h">Was die KI gelernt hat</h2>
 <div class="bd">${h?`Letzte Analyse ${esc(day(h.at))} · ${h.comments} Kommentare · ${h.grades} Noten ohne Kommentar · ${h.covered} umgesetzte Themen`:`Bisher ${L.graded||0} benotete Themen und ${L.comments||0} Kommentare. Die nächste Tagesanalyse läuft ab 5 Uhr.`}</div>
 ${h?`<h3>Erkenntnisse</h3>${findings(h)}${changes(h)}`:''}
-${readerHtml()}${umsHtml()}${weekHtml()}${gapsHtml()}${abroadHtml()}${balHtml()}${dropHtml()}
+${readerHtml()}${umsHtml()}${weekHtml()}${gapsHtml()}${abroadHtml()}${qwHtml()}${balHtml()}${dropHtml()}
 <h3>Aktive Regeln (${R.length})</h3>${R.length?`<ul>${R.map(r=>`<li>${pt(r.points)}${esc(r.reason)}</li>`).join('')}</ul>`:'<p class="bd">Noch keine Regeln.</p>'}
 <h3>Gewichtung der Bausteine</h3><p class="bd">1,00 = Standard. Gelernt aus ${L.graded||0} Noten${L.covered?' und '+L.covered+' umgesetzten Themen':''}${(L.graded||0)<8?'; die Gewichte passen sich ab 8 Noten an':''}.</p>
 <div class="wg">${Object.keys(WN).filter(k=>W[k]!==undefined).map(k=>`<span>${WN[k]}</span><div class="bar"><span style="left:${Math.min(50,W[k]/1.6*50)}%;right:${100-Math.max(50,W[k]/1.6*50)}%"></span></div><b>×${fmtW(W[k])}</b>`).join('')}</div>
@@ -992,6 +997,15 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-rule]');if
 function abroadHtml(){
   const a=D.abroad||{},P=a.players||[];if(!P.length)return '';
   return `<details><summary>Deutsche Profis im Ausland: ${P.length} Namen werden automatisch verfolgt</summary><ul>${P.map(p=>`<li>${esc(p.name)} <small>${[p.club,p.liga].filter(Boolean).map(esc).join(' · ')}</small></li>`).join('')}</ul><p class="bd">Wöchentlich von der KI zusammengestellt; nur Namen, zu denen es in den letzten 30 Tagen Meldungen gab. Vereinsangaben nach KI-Wissen, bitte nicht ungeprüft übernehmen.</p></details>`;
+}
+// Quellen-Woche (quellen.py): Themen je Quelle in 7 Tagen, davon wichtig/top, Noten, umgesetzt; neue Quellen zuerst
+function qwHtml(){
+  const q=D.quellenWoche||{},Q=(q.quellen||[]).filter(r=>r.neu||r.stark||r.noten||r.umgesetzt);if(!Q.length)return '';
+  const neu=Q.filter(r=>r.neu),alt=Q.filter(r=>!r.neu),seit=q.seit?new Date(q.seit).toLocaleDateString('de-DE',{day:'numeric',month:'numeric'}):'';
+  const row=r=>`<tr${r.urteil==='nur Masse'?' class="qwm"':''}><td>${esc(r.name)}${r.urteil?` <small class="qwu">${r.urteil==='liefert'?'✓ liefert':'nur Masse'}</small>`:''}</td><td>${r.themen}</td><td>${r.stark}</td><td>${r.noten?`${r.noten} · Ø ${String(r.schnitt).replace('.',',')}`:'–'}</td><td>${r.umgesetzt||'–'}</td><td>${r.gestrichen||'–'}</td></tr>`;
+  const t=rs=>`<div class="qwwrap"><table class="qwt"><thead><tr><th>Quelle</th><th>Themen</th><th>wichtig/top</th><th>Noten</th><th>umgesetzt</th><th>gestrichen</th></tr></thead><tbody>${rs.map(row).join('')}</tbody></table></div>`;
+  return `<h3>Quellen der letzten ${q.tage||7} Tage</h3><p class="bd">Je Quelle: an wie vielen Themen sie beteiligt war und, wo sie Leitquelle oder Erstmelder war, wie viele davon wichtig oder top wurden und was ihr benotet, umgesetzt oder gestrichen habt. „Nur Masse“ = mindestens 10 Themen, aber keins wichtig, gut benotet oder umgesetzt.${q.tage<7?` Erst ${q.tage} Tag${q.tage>1?'e':''} Daten, aussagekräftig nach einer Woche.`:''}</p>`
+    +(neu.length?`<p class="bd ums-h">Neu seit ${seit}</p>`+t(neu):'')+(alt.length?`<details><summary>Übrige Quellen mit wichtigen, benoteten oder umgesetzten Themen (${alt.length})</summary>${t(alt)}</details>`:'');
 }
 function balHtml(){
   const B=Object.entries(D.sourceBalance||{}).filter(([,v])=>v.punkte||v.aus).sort((a,b)=>b[1].punkte-a[1].punkte);
@@ -1498,7 +1512,23 @@ function renderStart(){const el=$('stbody');if(!el||!D)return;
   const M=PL?stPlanTag(plAdd(plToday(),1)):[];
   const plan=stBox('plan','Themenplan heute',L.rows.length,L.miss+(L.rows.length?L.rows.map(stPlanRow).join(''):em(PL?'Noch nichts geplant.':'Themenplan wird geladen.'))+(M.length?`<p class="vlsub" style="margin-top:12px">Morgen <small>${M.length}</small></p>`+M.map(stPlanRow).join(''):''),'plan');
   const vl=stBox('vl','Verletzungen',VL?VL.spieler.length:null,stVerl(),null);
-  el.innerHTML=`<div class="strw"><div class="stnav" hidden><button data-stnav="-1" aria-label="Vorherige Kacheln">‹</button><button data-stnav="1" aria-label="Weitere Kacheln">›</button></div><div class="stB stRow">${games}${pl}${news}${plan}</div></div><div class="stB stWide">${vl}${stAward()}</div>`;stNavSync()}
+  const T={games,pl,news,plan,vl,award:stAward()},C=stCfg(),row=C.o.filter(k=>ST_ROW.includes(k)&&!C.h.includes(k)),wide=C.o.filter(k=>!ST_ROW.includes(k)&&!C.h.includes(k));
+  el.innerHTML=`<div class="strw"><div class="stbar"><button class="stcfgb" data-stcfg aria-expanded="${stCfgOpen}">Kacheln anordnen</button><div class="stnav" hidden><button data-stnav="-1" aria-label="Vorherige Kacheln">‹</button><button data-stnav="1" aria-label="Weitere Kacheln">›</button></div></div>${stCfgOpen?stCfgHtml(C):''}<div class="stB stRow">${row.map(k=>T[k]).join('')||'<p class="stempty">Alle Kacheln ausgeblendet. Über „Kacheln anordnen“ wieder einblenden.</p>'}</div></div><div class="stB stWide">${wide.map(k=>T[k]).join('')}</div>`;stNavSync()}
+// Startseite anordnen: Reihenfolge und ausgeblendete Kacheln bleiben im Browser gespeichert (bbw-sttiles)
+const ST_ROW=['games','pl','news','plan'],ST_ALL=[...ST_ROW,'vl','award'],ST_NAME={games:'Spiele',pl:'Topleistungen',news:'Offene News',plan:'Themenplan',vl:'Verletzungen',award:'65-Spiele-Regel'};
+let stCfgOpen=false;
+function stCfg(){let c={};try{c=JSON.parse(localStorage.getItem('bbw-sttiles')||'{}')}catch(e){}
+  const o=(c.o||[]).filter(k=>ST_ALL.includes(k));ST_ALL.forEach(k=>{if(!o.includes(k))o.push(k)});return {o,h:(c.h||[]).filter(k=>ST_ALL.includes(k))}}
+function stCfgSave(c){localStorage.setItem('bbw-sttiles',JSON.stringify(c));renderStart()}
+function stCfgHtml(C){const grp=ks=>ks.map((k,i)=>`<li><label><input type="checkbox" data-stvis="${k}"${C.h.includes(k)?'':' checked'}> ${ST_NAME[k]}</label><span><button data-stmv="${k}" data-d="-1" aria-label="${ST_NAME[k]} nach vorn"${i?'':' disabled'}>↑</button><button data-stmv="${k}" data-d="1" aria-label="${ST_NAME[k]} nach hinten"${i<ks.length-1?'':' disabled'}>↓</button></span></li>`).join('');
+  return `<div class="stcfg"><p>Kachelreihe <small>(↑ = weiter vorn)</small></p><ul>${grp(C.o.filter(k=>ST_ROW.includes(k)))}</ul><p>Darunter, volle Breite</p><ul>${grp(C.o.filter(k=>!ST_ROW.includes(k)))}</ul><button data-streset>Standard wiederherstellen</button></div>`}
+document.addEventListener('click',e=>{
+  if(e.target.closest('[data-stcfg]')){stCfgOpen=!stCfgOpen;renderStart();return}
+  if(stCfgOpen&&!e.target.closest('.stcfg')){stCfgOpen=false;renderStart()}
+  if(e.target.closest('[data-streset]')){localStorage.removeItem('bbw-sttiles');renderStart();return}
+  const m=e.target.closest('[data-stmv]');if(!m)return;const C=stCfg(),k=m.dataset.stmv,grp=C.o.filter(x=>ST_ROW.includes(x)===ST_ROW.includes(k)),i=grp.indexOf(k),j=i+(+m.dataset.d);
+  if(j<0||j>=grp.length)return;[grp[i],grp[j]]=[grp[j],grp[i]];C.o=ST_ROW.includes(k)?[...grp,...C.o.filter(x=>!ST_ROW.includes(x))]:[...C.o.filter(x=>ST_ROW.includes(x)),...grp];stCfgSave(C)});
+document.addEventListener('change',e=>{const v=e.target.closest('[data-stvis]');if(!v)return;const C=stCfg(),k=v.dataset.stvis;C.h=v.checked?C.h.filter(x=>x!==k):[...C.h,k];stCfgSave(C)});
 // Kachelreihe: passen nicht alle vier nebeneinander, wird gewischt bzw. mit den Pfeilen geblättert (nie untereinander)
 function stNavSync(){const r=document.querySelector('.stRow'),n=document.querySelector('.stnav');if(!r||!n)return;const over=r.scrollWidth>r.clientWidth+4;n.hidden=!over;
   if(over){n.children[0].disabled=r.scrollLeft<4;n.children[1].disabled=r.scrollLeft+r.clientWidth>=r.scrollWidth-4}}

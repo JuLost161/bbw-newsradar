@@ -229,6 +229,23 @@ def load_sources():
                 items.append({**it, "title": title, "source": src, "q": qq, "basket": basket, "feed": name, "own": own})
     return items, ok, failed
 
+QUOTES = str.maketrans({"’": "'", "‘": "'", "“": '"', "”": '"', "„": '"', "–": "-", "—": "-"})
+
+def cap_sources(clusters):
+    """Massenquellen begrenzen (config „quellen_limit“, z. B. Yahoo Sports: 12): Themen, die NUR aus dieser Quelle
+    kommen, bleiben mit den besten N je Lauf drin. Themen, die auch andere Quellen melden, zählen nicht mit."""
+    lim = CFG.get("quellen_limit", {})
+    if not lim: return clusters, {}
+    used, out, cut = {}, [], {}
+    for c in sorted(clusters, key=lambda c: -max(x["base"] for x in c["items"])):
+        srcs = {x["source"] for x in c["items"]}
+        if len(srcs) == 1 and (s := next(iter(srcs))) in lim:
+            used[s] = used.get(s, 0) + 1
+            if used[s] > lim[s]:
+                cut[s] = cut.get(s, 0) + 1; continue
+        out.append(c)
+    return out, cut
+
 BBW_API = {}  # Zustand der Schlagzeilen-Schnittstelle (für feed.json, zur Fehlersuche)
 def bbw_recent():
     out = []
@@ -443,7 +460,7 @@ def main():
         if len(it["title"].split()) < 4: continue
         if it["title"].startswith(("🔁", "Reposted", "RT @")): continue  # reine Reposts ohne eigenen Inhalt
         if it.get("source") in IGNORE_SRC or any(d in (it.get("link") or "") for d in IGNORE_DOM): continue  # Aggregatoren, die nur abschreiben
-        key = norm(it["title"]).lower()[:90]
+        key = re.sub(r"[\W_]+", " ", norm(it["title"]).lower().translate(QUOTES)).strip()[:90]  # ’ und ' gelten als gleich
         if key in seen: continue
         seen.add(key)
         if it.get("own"):
@@ -484,6 +501,7 @@ def main():
         clusters, kstat = dedupe.split_clusters(clusters)
     except Exception as e:
         kstat = {"fehler": str(e)[:120]}
+    clusters, kstat["gekappt"] = cap_sources(clusters)
     bbw = bbw_recent() + own_items
     out = []
     for c in clusters:
@@ -700,7 +718,13 @@ def main():
     for x in out:
         x.pop("articleDesc", None)
         x.pop("_text", None)  # Artikeltexte bleiben intern
-    res = {"generated": NOW.isoformat(), "runtimeSec": round(time.time() - t0, 1), "articlesScanned": len(items),
+    try:  # Quellen-Bilanz der letzten 7 Tage (Themen, davon wichtig/top, Noten, umgesetzt)
+        import quellen
+        QW = quellen.bilanz(quellen.record(out, NOW), LEARN.state, set(CFG.get("quellen_neu", {}).get("namen", [])))
+        QW["seit"] = CFG.get("quellen_neu", {}).get("seit")
+    except Exception as e:
+        QW = {"fehler": str(e)[:100]}
+    res = {"generated": NOW.isoformat(), "quellenWoche": QW, "runtimeSec": round(time.time() - t0, 1), "articlesScanned": len(items),
            "sourcesOk": ok, "sourcesFailed": failed, "bbwChecked": len(bbw), "bbwApi": BBW_API, "feedbackTopic": CFG["feedback"]["topic"], "learning": {"graded": LEARN.n, "covered": LEARN.covered, "weights": LEARN.weights, "insights": insights_recent(), "readerHits": getattr(LEARN, "reader_hits", 0), "reader": (lambda d: [{"day": k, **v} for k, v in sorted(d.items())][-1:] if d else [])(__import__("reader").load().get("days", {})), "weekly": (__import__("weekly").load(os.path.join(HERE, "data", "weekly.json"), []))[-4:][::-1], "comments": sum(1 for e in __import__("feedback").latest().values() if e["comment"]), "rules": [{k: r[k] for k in ("if", "unless", "points", "reason")} for r in LEARN.rules]}, "dateCheck": vstat, "summaryStatus": sstat, "dedupeStatus": dstat, "clusterCheck": kstat, "breakingCheck": bstat, "articleText": astat, "judgeStatus": jstat, "abroad": {"week": ABROAD.get("week"), "players": [{k: p[k] for k in ("name", "club", "liga")} for p in ABROAD.get("players", [])]}, "sourceBalance": BAL, "gaps": {k: GAPS.get(k) for k in ("day", "at", "stats", "missed", "hints", "added")}, "coverageCheck": cstat, "followupCheck": fstat, "originCheck": ostat, "items": out[:160]}
     try:
         import results

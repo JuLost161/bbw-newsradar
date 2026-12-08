@@ -17,6 +17,10 @@ Du bekommst Themen mit id und Schlagzeilen. Finde Gruppen von Themen, die über 
 Nicht zusammenfassen: verschiedene Nachrichten über denselben Spieler oder dasselbe Team (z. B. Curry-Verletzung und Curry-Spotify-Liste,
 Banchero-Trade-Idee und Banchero-Verletzung), verschiedene Spiele, allgemeine Analysen gegenüber konkreten Meldungen,
 neue Entwicklungen einer Geschichte (neues Spiel, neuer Fakt, nächster Schritt eines Transfers oder einer Verletzung) gegenüber der älteren Meldung.
+Zusammenfassen dagegen: dieselbe Insider-Meldung (z. B. von Shams Charania), die andere Seiten aufgreifen oder kommentieren;
+dieselbe Nachricht in verschiedenen Sprachen (z. B. deutsche und englische Schlagzeile zur selben Auszeichnung);
+Meinungsstücke, Trade-Ideen und Gerüchte-Sammlungen OHNE neuen Fakt zur selben laufenden Transfer-Saga (z. B. mehrere Texte
+„Warum Team X Anthony Davis holen sollte“) – sie gehören zur stärksten Meldung dieser Saga.
 Gib nur Gruppen mit mindestens zwei ids zurück. Im Zweifel nicht zusammenfassen."""
 
 SCHEMA = {
@@ -154,13 +158,16 @@ weiteren Schlagzeile desselben Bündels, wenn vorhanden mit dem Anfang der Artik
 (dasselbe Ereignis, dieselbe Aussage, dieselbe Verletzung, derselbe Trade, dasselbe Spiel).
 Derselbe Spieler oder dasselbe Team allein reicht NICHT: „Curry verrät den Lieblingsspieler seines Sohnes“ und
 „Curry über seine Bindung zum verletzten Jimmy Butler“ sind verschiedene Nachrichten. Auch eine neue Entwicklung derselben Geschichte
-(ein weiteres Spiel, ein neuer Fakt, der nächste Schritt eines Transfers, eine neue Diagnose) ist eine EIGENE Nachricht: false. Im Zweifel false."""
+(ein weiteres Spiel, ein neuer Fakt, der nächste Schritt eines Transfers, eine neue Diagnose) ist eine EIGENE Nachricht: false.
+true dagegen auch bei: derselben Insider-Meldung, die eine andere Seite aufgreift oder kommentiert; derselben Nachricht in einer anderen
+Sprache; einem Meinungsstück, einer Trade-Idee oder Gerüchte-Sammlung OHNE neuen Fakt zur selben laufenden Transfer-Saga wie die Leitmeldung.
+Im Zweifel false."""
 SPLIT_SCHEMA = COVER_SCHEMA
 
 
 def _pkey(a, b):
     import hashlib
-    return hashlib.sha1((a + "\n" + b).encode()).hexdigest()[:16]
+    return hashlib.sha1(("v2\n" + a + "\n" + b).encode()).hexdigest()[:16]  # v2: neue Regeln (Insider, Sprachen, Sagen) ab 8.12.2026
 
 
 def check_pairs(pairs):

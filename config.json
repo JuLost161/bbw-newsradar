@@ -1694,5 +1694,27 @@
       "Breanna Stewart",
       "Napheesa Collier"
     ]
+  },
+  "quellen_limit": {
+    "Yahoo Sports": 12
+  },
+  "quellen_neu": {
+    "seit": "2026-12-08",
+    "namen": [
+      "Yahoo Sports",
+      "NBA.com",
+      "Sports Illustrated",
+      "USA Today",
+      "New York Post",
+      "BasketballNews.com",
+      "NBC Sports",
+      "AP News",
+      "Forbes",
+      "The Boston Globe",
+      "Los Angeles Times",
+      "The Ringer",
+      "Fred Katz (Bluesky)",
+      "Mike Vorkunov (Bluesky)"
+    ]
   }
 }
