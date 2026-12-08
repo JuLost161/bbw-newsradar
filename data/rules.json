@@ -69,6 +69,24 @@
  },
  {
   "if": [
+   "title:Best Plays"
+  ],
+  "unless": [],
+  "points": -12.0,
+  "reason": "Zusammenschnitte der besten Szenen sind Highlight-Videos ohne O-Töne und ohne News-Charakter.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "title:giocate"
+  ],
+  "unless": [],
+  "points": -15.0,
+  "reason": "Top-Plays-Sammlungen wie 'Le 10 migliori giocate della notte NBA' bekamen Note 6 und lagen 17 Punkte zu hoch.",
+  "kind": "news"
+ },
+ {
+  "if": [
    "title:and-1"
   ],
   "unless": [],
@@ -139,6 +157,15 @@
  },
  {
   "if": [
+   "title:en directo"
+  ],
+  "unless": [],
+  "points": -20,
+  "reason": "Spanische Live-Ticker ('Barcelona - Lleida, en directo') wurden wegen fehlenden News-Charakters gestrichen.",
+  "kind": "news"
+ },
+ {
+  "if": [
    "title:Matchup"
   ],
   "unless": [],
@@ -203,8 +230,8 @@
    "ger:Schröder",
    "ger:Hartenstein"
   ],
-  "points": -6.0,
-  "reason": "Spielzusammenfassungen ohne deutschen Bezug (z. B. Knicks-Niederlagen, Lakers in OKC) werden durchweg mit Note 5 bewertet; Spiele deckt die Redaktion selbst ab.",
+  "points": -9.0,
+  "reason": "Spielzusammenfassungen ohne deutschen Bezug bekommen durchweg Note 5, auch mit Stars (Wizards/Davis gegen Knicks lag 16 Punkte zu hoch); nur Reaktionen mit O-Tö",
   "kind": "news"
  },
  {
@@ -463,7 +490,7 @@
   ],
   "unless": [],
   "points": 8.0,
-  "reason": "Wembanyama-Themen werden gut benotet (auch Kritik an ihm: Note 2), regelmäßig umgesetzt und viel gelesen.",
+  "reason": "Wembanyama-Themen werden gut benotet (auch Kritik an ihm: Note 2, Rang 1 der Leserzahlen), regelmäßig umgesetzt und viel gelesen.",
   "kind": "news"
  },
  {
@@ -596,50 +623,19 @@
    "ger:Steinbach"
   ],
   "unless": [],
-  "points": 6.0,
-  "reason": "Deutsche Youngster wie Steinbach sind sehr relevant und werden viel gelesen (Rang 5), sofern die Meldung aktuell ist.",
+  "points": 8.0,
+  "reason": "Hannes Steinbach ist ein Leser-Magnet (Rang 2 und 5 der meistgelesenen Artikel) und wird regelmäßig umgesetzt, sofern die Meldung aktuell ist.",
   "kind": "news"
  },
  {
   "if": [
-   "comp:NBA",
-   "type:Rekord"
-  ],
-  "unless": [],
-  "points": 4.0,
-  "reason": "Rekorde und historische Meilensteine werden regelmäßig umgesetzt und sind ein Schwerpunkt der eigenen Schlagzeilen.",
-  "kind": "news"
- },
- {
-  "if": [
-   "comp:NBA",
-   "type:Gerücht"
-  ],
-  "unless": [],
-  "points": 6.0,
-  "reason": "Trade-Gerüchte und starke Aussagen zu Gerüchten werden gut benotet (Note 2) und lagen zuletzt zu niedrig.",
-  "kind": "news"
- },
- {
-  "if": [
-   "comp:NBA",
-   "title:rumors"
+   "ger:Hannes Steinbach"
   ],
   "unless": [
-   "title:trade"
+   "ger:Steinbach"
   ],
   "points": 8.0,
-  "reason": "Spieler, die sich mit klaren Worten gegen Gerüchte wehren (Dejounte Murray: Note 2, 35 Punkte zu niedrig, zweifach umgesetzt), und Gerüchte-Sammlungen zu Stars ",
-  "kind": "news"
- },
- {
-  "if": [
-   "comp:NBA",
-   "title:trade"
-  ],
-  "unless": [],
-  "points": 7.0,
-  "reason": "Trade-Planungen und Trade-Ziele von Teams (Bulls, 76ers, Warriors) bekommen Note 2-3, lagen teils deutlich zu niedrig und werden regelmäßig umgesetzt.",
+  "reason": "Hannes Steinbach ist ein Leser-Magnet und wird regelmäßig umgesetzt (Schreibweise mit Vornamen).",
   "kind": "news"
  }
 ]
