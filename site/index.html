@@ -731,6 +731,8 @@ body[data-view=plan] #methodik{display:none}
 .ums .bar{height:6px;background:var(--rule);border-radius:3px;position:relative}.ums .bar span{position:absolute;top:0;bottom:0;background:var(--or);border-radius:3px}.ums{display:grid;grid-template-columns:auto 1fr auto;gap:5px 10px;align-items:center;font-size:13px;margin:2px 0 8px}.ums b{font-weight:500;color:var(--mute);font-size:12.5px;white-space:nowrap}.ums-h{margin:6px 0 2px;font-weight:600}
 #themebtn .ic-moon{display:none}.is-dark #themebtn .ic-sun{display:none}.is-dark #themebtn .ic-moon{display:inline}
 .vls{font:600 12px Inter,sans-serif;white-space:nowrap;align-self:center}.vls.bad{color:var(--bad)}.vls.warn{color:var(--warn)}.vls.ok{color:var(--good)}.vlr a{text-decoration:none}.vlr a:hover{text-decoration:underline}.vlneu{font-size:10.5px;font-weight:700;color:var(--or);border:1px solid var(--or);border-radius:8px;padding:0 5px;vertical-align:1px}.stB .st-vl{grid-column:1/-1}.vlcols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}@media(max-width:700px){.vlcols{grid-template-columns:minmax(0,1fr)}.vlcols>div+div{margin-top:12px}}.vlsub small{text-transform:none;letter-spacing:0}.vlsub{margin:4px 0 2px;font-size:11.5px;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}.vlmore summary{font-size:12.5px;color:var(--mute);cursor:pointer;padding:6px 0 0}
+.stB .st-aw{grid-column:1/-1}.awcols{grid-template-columns:repeat(3,minmax(0,1fr))}@media(max-width:1000px){.awcols{grid-template-columns:minmax(0,1fr)}.awcols>div+div{margin-top:12px}}.awsub{font:12px Inter,sans-serif;color:var(--mute)}.awinfo{margin:0 0 8px;font-size:12.5px;color:var(--mute);line-height:1.4}
+.awr{position:relative}.aws{font:600 12px Inter,sans-serif;white-space:nowrap;align-self:center;color:var(--good)}.aw-knapp .aws{color:var(--warn)}.aw-raus .aws{color:var(--bad)}.aw-raus b{color:var(--mute)}.awbar{grid-column:1/-1;display:block;height:3px;background:var(--rule);border-radius:2px;margin-top:4px}.awbar>i{display:block;height:100%;border-radius:2px;background:var(--good)}.aw-knapp .awbar>i{background:var(--warn)}.aw-raus .awbar>i{background:var(--bad)}
 </style>
 </head>
 <body data-view="start">
@@ -1424,7 +1426,18 @@ const stPlanRow=x=>x.fest?`<div class="stpl gh"><span class="ppill" style="--fc:
   :`<div class="stpl"><span class="ppill" style="--fc:${plFC(x.format)}">${esc(plFN(x.format)||'Textart')}</span><span class="tt">${esc(x.titel)}</span><span class="who">${esc(x.autor||'ohne Autor')} · ${esc(plStand(x)[0])}</span></div>`;
 // Verletzungsmonitor (verletzungen.py): alle Deutschen mit Status, dazu Stars anderer Nationen (NBA/WNBA-Listen bei ESPN)
 let VL=null;
-function loadVerl(){fetch('verletzungen.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{VL=j;renderStart()}).catch(()=>{})}
+function loadVerl(){fetch('verletzungen.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{VL=j;renderStart()}).catch(()=>{});
+  fetch('award65.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{AW=j;renderStart()}).catch(()=>{})}
+// 65-Spiele-Regel (award65.py): wer kommt für MVP, All-NBA & Co. noch in Frage
+let AW=null;
+function awRow(s){const v=VL&&VL.spieler.find(x=>x.name===s.name),fr=Math.min(100,Math.round(s.verpasst/(AW.saison-AW.marke)*100));
+  const rechts=s.status==='raus'?'raus':s.status==='erreicht'?'65 erreicht':s.spielraum===0?'darf keins mehr verpassen':`darf noch ${s.spielraum} verpassen`;
+  const zu=[`${s.gewertet} von ${s.teamspiele} Spielen gewertet`,`${s.verpasst} verpasst`,s.unter20&&s.gespielt>s.gewertet?`${s.gespielt-s.gewertet} unter 20 Min.`:'',v?`verletzt: ${v.status}${v.rueckkehr&&v.stufe>=3?' bis ca. '+vlDat(v.rueckkehr):''}`:''].filter(Boolean).join(' · ');
+  return `<div class="stp awr aw-${s.status}"><span>${tLogo(s.team,LOGOS[s.team])}<b>${esc(s.name)}</b> <small style="display:inline;color:var(--mute)">${esc(s.team)}</small></span><span class="aws">${esc(rechts)}</span><small>${esc(zu)}</small><i class="awbar"><i style="width:${fr}%"></i></i></div>`}
+function stAward(){if(!AW||!AW.spieler.length)return '';
+  const raus=AW.spieler.filter(s=>s.status==='raus'),kn=AW.spieler.filter(s=>s.status==='knapp'),ok=AW.spieler.filter(s=>s.status==='ok'||s.status==='erreicht');
+  const col=(t,xs,leer,n)=>`<div><p class="vlsub">${t} <small>${xs.length}</small></p>${xs.length?xs.slice(0,n).map(awRow).join('')+(xs.length>n?`<details class="vlmore"><summary>${xs.length-n} weitere</summary>${xs.slice(n).map(awRow).join('')}</details>`:''):`<p class="stempty">${leer}</p>`}</div>`;
+  return stBox('aw','65-Spiele-Regel <small class="awsub">NBA-Awards</small>',null,`<p class="awinfo">Für MVP, All-NBA, DPOY & Co. zählen nur Spieler mit mindestens ${AW.marke} gewerteten Spielen (ab 20 Minuten; bis zu zwei Spiele mit 15–20 Min. zählen mit). Bei ${AW.saison} Spielen darf ein Star also höchstens ${AW.saison-AW.marke} verpassen.</p><div class="vlcols awcols">${col('Keine Awards mehr möglich',raus,'Noch kein Star raus.',8)}${col('Wird knapp (höchstens 5 Spiele Luft)',kn,'Gerade niemand.',8)}${col('Im Soll',ok,'',8)}</div>`,null)}
 const vlKl=s=>s.stufe>=4?'bad':s.stufe>=2?'warn':'ok';
 const vlDat=iso=>{const d=new Date(iso+'T12:00:00');return d-Date.now()>60*864e5?d.toLocaleDateString('de-DE',{month:'short',year:'numeric'}):d.toLocaleDateString('de-DE',{day:'numeric',month:'numeric'})};
 function vlNext(team){const now=Date.now(),g=(D&&D.upcoming||[]).filter(g=>(g.home===team||g.away===team)&&new Date(g.start)>now-3*36e5&&new Date(g.start)-now<36*36e5).sort((a,b)=>new Date(a.start)-new Date(b.start))[0];
@@ -1449,7 +1462,7 @@ function renderStart(){const el=$('stbody');if(!el||!D)return;
   const games=stBox('games',esc(G.t),G.gs.length,G.gs.length?G.gs.map(g=>stGameRow(g,G.mix)).join(''):em('Heute noch keine Spiele.'),'res');
   const plan=stBox('plan','Themenplan heute',L.rows.length,L.miss+(L.rows.length?L.rows.map(stPlanRow).join(''):em(PL?'Noch nichts geplant.':'Themenplan wird geladen.')),'plan');
   const vl=stBox('vl','Verletzungen',VL?VL.spieler.length:null,stVerl(),null);
-  el.innerHTML=`<div class="stB">${games}${pl}${news}${plan}${vl}</div>`}
+  el.innerHTML=`<div class="stB">${games}${pl}${news}${plan}${vl}${stAward()}</div>`}
 document.addEventListener('click',e=>{const pc=e.target.closest('[data-plcomp]');if(pc){const x=plEntries().find(z=>z.id===pc.dataset.plcomp);if(x){plSend(Object.assign({},x,{op:'set',feat:(x.feat||[]).filter(f=>!/^comp:/.test(f)).slice(0,11).concat('comp:'+pc.dataset.c)}));toast('„'+x.titel+'“ zählt jetzt als '+pc.dataset.c+'-Thema')}return}
   const g=e.target.closest('[data-stgo]');if(g){if(g.dataset.stgo==='plan'&&typeof plSel!=='undefined'){plSel=plToday();plWeek=plMon(plSel);plMode='tag';renderPlan()}stGo(g.dataset.stgo)}});
 // ---------- Themenplan mit Ereignissen (seit 7.12.2026 für alle sichtbar) ----------

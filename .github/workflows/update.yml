@@ -85,6 +85,9 @@ jobs:
       - name: Verletzungsmonitor (NBA/WNBA, Deutsche und Stars)
         run: python verletzungen.py || { echo "Verletzungen nicht abgerufen"; echo "Verletzungsmonitor" >> .lauf_fehler; }
 
+      - name: 65-Spiele-Regel (NBA-Awards, alle 3 Stunden)
+        run: python award65.py || { echo "65-Spiele-Regel nicht berechnet"; echo "65-Spiele-Regel" >> .lauf_fehler; }
+
       - name: Lücken-Analyse (einmal täglich ab 6 Uhr)
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
