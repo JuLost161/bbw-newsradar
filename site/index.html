@@ -252,15 +252,9 @@ th{font-size:12px;color:var(--mute);font-weight:600}
 td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 /* ---------- Mobilansicht: News als Startseite, Ergebnisse per Wischen ---------- */
 .mtabs,.mdots,.mfilt,.sheetbg{display:none}
-@media(max-width:760px){
+@media(max-width:1000px){
   html,body{height:100%;overflow:hidden}
   body{display:flex!important;flex-direction:column;height:100dvh}
-  header{padding:8px 14px 6px;gap:2px 10px;border-top-width:5px;border-bottom-width:1px}
-  header h1{font-size:22px}
-  .status{font-size:11.5px;gap:2px 10px;flex-basis:100%;order:3}
-  .status span:nth-child(3){display:none}
-  #reload{min-height:30px;padding:0 8px;margin-left:auto;font-size:0;gap:0}
-  #reload svg{width:16px;height:16px}
   .mtabs{display:flex;border-bottom:1px solid var(--rule)}
   .mtabs button{flex:1;border:0;border-bottom:3px solid transparent;border-radius:0;min-height:38px;font:700 17px "Barlow Condensed",sans-serif;color:var(--mute);background:none}
   .mtabs button[aria-current=true]{color:var(--ink);border-bottom-color:var(--or)}
@@ -283,6 +277,14 @@ td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
   .mdots i{width:7px;height:7px;border-radius:50%;background:var(--rule)}
   .mdots i.on{background:var(--ink)}
   details.method{display:none}
+}
+@media(max-width:760px){
+  header{padding:8px 14px 6px;gap:2px 10px;border-top-width:5px;border-bottom-width:1px}
+  header h1{font-size:22px}
+  .status{font-size:11.5px;gap:2px 10px;flex-basis:100%;order:3}
+  .status span:nth-child(3){display:none}
+  #reload{min-height:30px;padding:0 8px;margin-left:auto;font-size:0;gap:0}
+  #reload svg{width:16px;height:16px}
   .item{grid-template-columns:minmax(0,1fr);padding:11px 0}
   .sc{text-align:left;display:flex;align-items:baseline;gap:8px;font-size:26px}
   .sc small{display:inline;margin:0}
@@ -297,7 +299,7 @@ td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 }
 .toast{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:9px 15px;border-radius:6px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:9}
 .toast.on{opacity:1}.toast.undo{pointer-events:auto;display:flex;gap:12px;align-items:center;z-index:70}.toast #plundo{background:none;border:0;color:var(--or);font:700 14px Inter,sans-serif;cursor:pointer;padding:0}
-@media(max-width:1000px){body{display:block}main{display:block}.col{overflow:visible}.col+.col{border-left:0;border-top:2px solid var(--ink)}.colhead{top:0}.mwrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:1000px){.mwrap{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:560px){.item{grid-template-columns:minmax(0,1fr)}.sc{text-align:left;display:flex;align-items:baseline;gap:8px;font-size:30px}.sc small{display:inline;margin:0}}
 .dtabs,.rail{display:none}
 .pushsteps li{margin:6px 0}.pushtopic{display:flex;gap:8px;align-items:center;margin-top:6px;flex-wrap:wrap}.pushtopic code{font-size:13px;padding:4px 8px;border:1px solid var(--rule);border-radius:4px;word-break:break-all}
@@ -1391,7 +1393,7 @@ document.querySelector('.sub').addEventListener('click',e=>{const b=e.target.clo
 
 // ---------- Startseite: das Wichtigste aus News, Ergebnissen und Themenplan ----------
 
-const stGo=v=>{setView(v);const m=document.querySelector('.mtabs [data-p="'+(v==='news'?'0':v==='res'?'1':v)+'"]');if(m&&innerWidth<=760)m.click();window.scrollTo({top:0})};
+const stGo=v=>{setView(v);const m=document.querySelector('.mtabs [data-p="'+(v==='news'?'0':v==='res'?'1':v)+'"]');if(m&&innerWidth<=1000)m.click();window.scrollTo({top:0})};
 // Startseite: je Kachel mehr Einträge, die Kachel scrollt in sich (zuerst Breaking und Top/Wichtig, dann die übrigen nach Score)
 const STR={top:0,wichtig:1};
 function stNews(){if(!D)return[];return D.items.filter(x=>!covd(x)&&!isRemoved(x)&&!merk[x.id]&&(x.breaking||x.tier in STR||x.score>=50)).sort((a,b)=>(!!b.breaking-!!a.breaking)||((STR[a.tier]??2)-(STR[b.tier]??2))||b.score-a.score).slice(0,25)}
@@ -2191,9 +2193,11 @@ setInterval(()=>{if(EV&&!document.hidden&&PL)syncPlan()},120000);
   const main=document.querySelector('main'),tabs=()=>[...document.querySelectorAll('.mtabs button')],dots=()=>[...document.querySelectorAll('.mdots i')];
   const mark=i=>{tabs().forEach((b,j)=>b.setAttribute('aria-current',j===i));dots().forEach((d,j)=>d.classList.toggle('on',j===i))};
   main.addEventListener('scroll',()=>mark(Math.round(main.scrollLeft/Math.max(1,main.clientWidth))),{passive:true});
+  // Nach dem Wischen/Antippen genau auf eine Seite einrasten (Tablet-Breite: der Browser bleibt sonst teils ein paar Pixel daneben stehen)
+  main.addEventListener('scrollend',()=>{const w=main.clientWidth;if(getComputedStyle(main).display!=='flex'||!w)return;const x=Math.round(main.scrollLeft/w)*w;if(Math.abs(main.scrollLeft-x)>1)main.scrollLeft=x});
   document.querySelector('.mtabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const i=tabs().indexOf(b);
-    const x=i*main.clientWidth;main.scrollTo({left:x,behavior:'smooth'});
-    setTimeout(()=>{if(Math.abs(main.scrollLeft-x)>4)main.scrollLeft=x;mark(i)},450);  // Rückfall, falls der Browser nicht animiert
+    const x=i*main.clientWidth;main.scrollLeft=x;mark(i);   // direkt springen: animiert schießt der Browser auf Tablet-Breite teils über die Seite hinaus
+    setTimeout(()=>{if(Math.abs(main.scrollLeft-x)>1)main.scrollLeft=x;mark(i)},120);
   });
   // Die Filter liegen im klebenden Spaltenkopf (eigene Ebene); geöffnet wandern sie an body, sonst überdeckt sie der Schleier.
   const home=new Map();
