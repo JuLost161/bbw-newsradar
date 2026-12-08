@@ -2791,5 +2791,25 @@
 "C": 0
 },
 "score": 28
+},
+{
+"id": "897498b016",
+"t": "2026-12-08T06:58:13.297555+00:00",
+"title": "NBA says it was unaware of Jontay Porter’s gambling before his ‘misconduct’ as a player",
+"bbw": "Wusste die NBA von Porters Spielsucht? Liga wehrt sich gegen Vorwürfe",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:Orlando Sentinel"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 0,
+"Q": 8,
+"C": 10
+},
+"score": 31
 }
 ]
