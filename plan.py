@@ -381,9 +381,69 @@ def kreuz(ctx, feat):
     am Wochenende zusätzlich das Format."""
     ph = next((c for c in ctx if c.startswith("phase:")), None)
     out = [ph + "|" + f for f in feat if ph and re.match(r"(fmt|typ|comp):", f)]
-    if "tag:wochenende" in ctx:
-        out += ["tag:wochenende|" + f for f in feat if f.startswith("fmt:")]
+    for t in ctx:   # Tageskontext × Format (z. B. tag:nba-frei|fmt:Feature)
+        if t.startswith("tag:") and t != "tag:werktag":
+            out += [t + "|" + f for f in feat if f.startswith("fmt:")]
     return out
+
+
+def lernbar(feat):
+    """Für die Bewertung: der reine Tageskontext (gilt für alle Vorschläge eines Tages gleich) zählt nicht, nur seine Verknüpfungen
+    mit Format, Typ und Wettbewerb – sonst schiebt er alle Vorschläge pauschal hoch oder runter."""
+    return [f for f in feat if not (f.startswith(KTX) and "|" not in f)]
+
+
+FMT_PL = {"Analyse": "Analysen", "Interview": "Interviews", "Porträt": "Porträts", "Slide": "Slides", "Slide-Update": "Slide-Updates", "Feature": "Features",
+          "Story": "Storys", "Nachdreh": "Nachdrehs", "SEO": "SEO-Artikel", "Kommentar": "Kommentare", "Hintergrund": "Hintergründe", "Vorbericht": "Vorberichte"}
+TYP_PL = {"person": "Personen-Themen", "team": "Team-Themen", "geschichte": "Geschichten", "slide": "Slides", "nachdreh": "Nachdrehs", "seo": "SEO-Artikel"}
+PHASE_TXT = {"hauptrunde": "in der Hauptrunde", "playoffs": "in den Playoffs", "draft-fa": "rund um Draft und Free Agency",
+             "sommerpause": "in der Sommerpause", "vorbereitung": "in der Saisonvorbereitung"}
+TAG_TXT = {"wochenende": "am Wochenende", "werktag": "unter der Woche", "nba-frei": "an NBA-freien Tagen", "euroleague": "an EuroLeague-Spieltagen",
+           "bbl": "an BBL-Spieltagen", "dbb": "an Länderspieltagen", "de-topspiel": "an Tagen mit deutschem Topspiel"}
+
+
+def merkmal_text(ft):
+    """Lernmerkmal in Klartext für die Vorschlagskarte („Analysen in der Hauptrunde“)."""
+    if "|" in ft:
+        a, b = ft.split("|", 1)
+        k, v = a.split(":", 1)
+        return "%s %s" % (merkmal_text(b), PHASE_TXT.get(v, v) if k == "phase" else TAG_TXT.get(v, v))
+    k, _, v = ft.partition(":")
+    if k == "fmt":
+        return FMT_PL.get(v, v)
+    if k == "typ":
+        return TYP_PL.get(v, v)
+    if k == "comp":
+        return v + "-Themen"
+    if k == "phase":
+        return "Themen " + PHASE_TXT.get(v, v)
+    if k == "tag":
+        return "Themen " + TAG_TXT.get(v, v)
+    if k == "lage":
+        return {"krise": "Teams in der Krise", "hoch": "Teams im Höhenflug", "wende": "Wendepunkte"}.get(v, v)
+    if k == "anlass":
+        return {"meilenstein": "Meilensteine", "spiel": "Spieltags-Storys", "geburtstag": "Geburtstage", "jahrestag": "Jahrestage"}.get(v, "Anlass " + v)
+    if ft == "news:heiss":
+        return "Themen aus den aktuellen News"
+    return v or ft
+
+
+def lern_info(L, s):
+    """Was der Algorithmus zu diesem Vorschlag gelernt hat: Gesamtwert und bis zu drei Gründe in Klartext (nur ab ±2 Punkten)."""
+    tot, why = L.adjust(lernbar(s["feat"]), s["titel"])
+    if abs(tot) < 2 or not why:
+        return None
+    g = []
+    for ft, d in why:
+        if ft.startswith("Regel: "):
+            t = ft[7:]
+        elif ft.startswith("Themenplan seit 2024"):
+            t = "Häufig im Themenplan seit 2024: " + ", ".join(w.strip()[:1].upper() + w.strip()[1:] for w in ft.split(":", 1)[1].split(","))
+        else:
+            t = merkmal_text(ft) + (" oft umgesetzt" if d > 0 else " selten umgesetzt")
+        g.append({"t": t, "p": round(d)})
+    g.sort(key=lambda x: (-(x["p"] * tot > 0), -abs(x["p"])))   # zuerst der stärkste Grund in Richtung des Gesamtwerts
+    return {"p": round(tot), "g": g}
 
 
 def mit_kontext(feat, ctx):
@@ -886,10 +946,10 @@ def suggestions(cfg, days, games, feed, ereig, themen, L):
             alt = set(s.get("feat") or [])
             s["feat"] = mit_kontext(s.get("feat"), ctx)
             if L and s["typ"] not in ("KI-Thema", "Wochenend-Slide"):  # KI-Themen sind schon in themen.py angepasst
-                pts, why = L.adjust(s["feat"], s["titel"])
+                pts, why = L.adjust(lernbar(s["feat"]), s["titel"])
                 s["score"] = max(0, min(99, round(s["score"] + pts)))
             elif L:  # KI-Themen: nur der Tageskontext (Wochenende, Saisonphase …) kommt hier noch dazu
-                pts, why = L.adjust([f for f in s["feat"] if f not in alt], "")
+                pts, why = L.adjust(lernbar([f for f in s["feat"] if f not in alt]), "")
                 s["score"] = max(0, min(99, round(s["score"] + pts)))
             if heiss and s["typ"] not in ("SEO", "Nachdreh"):
                 ks = (bruecke.woerter(s["titel"]) | {bruecke._key(str(f).split(":", 1)[1].split()[-1]) for f in s.get("feat", []) if re.match(r"(ger|team|spieler|star):", str(f))}) & set(heiss)
@@ -902,6 +962,7 @@ def suggestions(cfg, days, games, feed, ereig, themen, L):
                         s["feat"] = s.get("feat", []) + ["news:heiss"]
             if L:
                 s["mark"] = L.mark(s["id"])
+                s["gelernt"] = lern_info(L, s)
         out[d].sort(key=lambda s: -s["score"])
     return out
 
@@ -1397,7 +1458,7 @@ def run():
             g["lh"], g["la"] = logo_for(g["home"], g["comp"], lg, idx), logo_for(g["away"], g["comp"], lg, idx)
     os.makedirs(os.path.dirname(DATA), exist_ok=True)
     json.dump(db, open(DATA, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
-    out = {"stand": NOW.isoformat(timespec="minutes"), "formate": FORMATE, "autoren": cfg.get("autoren", []), "tage": tage, "umsetzung": {"neu": umg, "quote": quote}, "nba_relevant": top[2], "ziel_regex": zr, "nba_regex": r"\bnba\b|" + nba_re + "".join("|\\b%s\\b" % x for x in nba_namen(feed)),
+    out = {"stand": NOW.isoformat(timespec="minutes"), "formate": FORMATE, "autoren": cfg.get("autoren", []), "tage": tage, "umsetzung": {"neu": umg, "quote": quote, "entscheidungen": (L.n + L.done) if L else 0}, "nba_relevant": top[2], "ziel_regex": zr, "nba_regex": r"\bnba\b|" + nba_re + "".join("|\\b%s\\b" % x for x in nba_namen(feed)),
            "eintraege": sorted([e for e in db["eintraege"].values() if not e.get("geloescht")], key=lambda e: (e["datum"], e["t"])),
            "geloescht": [e["id"] for e in db["eintraege"].values() if e.get("geloescht")],
            # eigene Schlagzeilen (nur Titel, Datum, ID) für die Doppel-Warnung beim Eintragen

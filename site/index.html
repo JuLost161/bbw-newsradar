@@ -726,6 +726,8 @@ body[data-view=plan] #methodik{display:none}
 .planl{grid-template-columns:20px minmax(0,1fr) auto!important}.planl .evico{font-size:15px;line-height:1;margin-top:2px;width:20px;text-align:center;flex:none}
 .toast .plwhy{font:inherit;font-size:12px;padding:2px 8px;border-radius:10px;border:1px solid;background:transparent;color:inherit;opacity:.8;cursor:pointer}.toast .plwhy:hover{opacity:1}
 .hwarn{margin-left:8px}.hwarn .hw{font-size:12px;color:var(--warn);font-weight:600}.hwarn .pfmenu{left:auto;right:0;min-width:240px;max-width:340px}.hwi{display:block;font-size:12.5px;color:var(--ink);padding:4px 6px;line-height:1.35}.hwi+.hwi{border-top:1px solid var(--rule)}
+.psugc .plern{margin:3px 0 0;font-size:11.5px;line-height:1.35;color:var(--mute);opacity:.85;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:help}.psugc .plern .up{color:var(--good)}.psugc .plern .dn{color:var(--warn)}
+.ums .bar{height:6px;background:var(--rule);border-radius:3px;position:relative}.ums .bar span{position:absolute;top:0;bottom:0;background:var(--or);border-radius:3px}.ums{display:grid;grid-template-columns:auto 1fr auto;gap:5px 10px;align-items:center;font-size:13px;margin:2px 0 8px}.ums b{font-weight:500;color:var(--mute);font-size:12.5px;white-space:nowrap}.ums-h{margin:6px 0 2px;font-weight:600}
 </style>
 </head>
 <body data-view="start">
@@ -896,13 +898,24 @@ function showAI(){
   $('ai-body').innerHTML=`<h2 id="ai-h">Was die KI gelernt hat</h2>
 <div class="bd">${h?`Letzte Analyse ${esc(day(h.at))} · ${h.comments} Kommentare · ${h.grades} Noten ohne Kommentar · ${h.covered} umgesetzte Themen`:`Bisher ${L.graded||0} benotete Themen und ${L.comments||0} Kommentare. Die nächste Tagesanalyse läuft ab 5 Uhr.`}</div>
 ${h?`<h3>Erkenntnisse</h3>${findings(h)}${changes(h)}`:''}
-${readerHtml()}${weekHtml()}${gapsHtml()}${abroadHtml()}${balHtml()}${dropHtml()}
+${readerHtml()}${umsHtml()}${weekHtml()}${gapsHtml()}${abroadHtml()}${balHtml()}${dropHtml()}
 <h3>Aktive Regeln (${R.length})</h3>${R.length?`<ul>${R.map(r=>`<li>${pt(r.points)}${esc(r.reason)}</li>`).join('')}</ul>`:'<p class="bd">Noch keine Regeln.</p>'}
 <h3>Gewichtung der Bausteine</h3><p class="bd">1,00 = Standard. Gelernt aus ${L.graded||0} Noten${L.covered?' und '+L.covered+' umgesetzten Themen':''}${(L.graded||0)<8?'; die Gewichte passen sich ab 8 Noten an':''}.</p>
 <div class="wg">${Object.keys(WN).filter(k=>W[k]!==undefined).map(k=>`<span>${WN[k]}</span><div class="bar"><span style="left:${Math.min(50,W[k]/1.6*50)}%;right:${100-Math.max(50,W[k]/1.6*50)}%"></span></div><b>×${fmtW(W[k])}</b>`).join('')}</div>
 ${I.length>1?`<details><summary>Frühere Analysen</summary>${I.slice(1).map(x=>`<h3>${esc(day(x.at))}</h3>${findings(x)}${changes(x)}`).join('')}</details>`:''}`;
   $('ai').hidden=false;$('ai').scrollTop=0;$('ai-close').focus({preventScroll:true});
   if(h)localStorage.setItem('bbw-ai-seen',h.at);$('ainew').hidden=true;
+}
+// Umsetzungsquote (plan.py umsetzung_lernen): Anteil geplanter Themen, die wirklich erschienen sind, je Textart und Wettbewerb
+const UMS_FMT={Analyse:'Analysen',Interview:'Interviews','Porträt':'Porträts',Slide:'Slides','Slide-Update':'Slide-Updates',Feature:'Features',Story:'Storys',Nachdreh:'Nachdrehs',SEO:'SEO-Artikel',Kommentar:'Kommentare'};
+function umsHtml(){
+  const u=typeof PL!=='undefined'&&PL&&PL.umsetzung,q=(u&&u.quote)||{};
+  const rows=pre=>Object.entries(q).filter(([k])=>k.startsWith(pre)).map(([k,v])=>[k.slice(pre.length),v]).sort((a,b)=>(b[1].erschienen+b[1].nicht)-(a[1].erschienen+a[1].nicht));
+  const tab=(t,xs,lab)=>xs.length?`<p class="bd ums-h">${t}</p><div class="ums">${xs.map(([k,v])=>{const n=v.erschienen+v.nicht,pc=Math.round(v.quote*100);
+    return `<span>${esc(lab(k))}</span><div class="bar"><span style="left:0;right:${100-pc}%"></span></div><b>${v.erschienen} von ${n} · ${pc} %</b>`}).join('')}</div>`:'';
+  const f=rows('fmt:'),c=rows('comp:');
+  return `<h3>Umsetzung im Themenplan</h3><p class="bd">Wie viele geplante Themen wirklich erschienen sind (gezählt ab drei entschiedenen Themen je Textart oder Wettbewerb). Liegen gebliebene Themen mit Grund „keine Zeit“ oder „nicht mehr aktuell“ zählen nicht mit.</p>`
+    +(f.length||c.length?tab('Textarten',f,k=>UMS_FMT[k]||k)+tab('Wettbewerbe',c,k=>k):'<p class="bd">Noch zu wenige entschiedene Themen.</p>');
 }
 // Lücken-Analyse (gaps.py), Quellen-Bilanz und vom KI-Urteil aussortierte Meldungen
 function gapsHtml(){
@@ -1755,14 +1768,18 @@ function plSugRow(s){
 }
 // Vorschlag als schlanke Zeile: Textart, Titel (Begründung im Tooltip), Score, Übernehmen/Verwerfen/Details
 // Vorschlag als Karte (rechte Spalte der Tagesansicht): Titel über die ganze Breite, darunter Grund und Aktionen
+// Was der Algorithmus zu einem Vorschlag gelernt hat (plan.py lern_info): eine leise Zeile, Details beim Darüberfahren
+const plLernTip=g=>g?`Gelernt: ${g.p>0?'+':''}${g.p} Punkte, vor allem:\n`+g.g.map(x=>`${x.p>0?'+':''}${x.p}  ${x.t}`).join('\n')+(PL.umsetzung&&PL.umsetzung.entscheidungen?`\naus ${PL.umsetzung.entscheidungen} Entscheidungen der Redaktion`:''):'';
+const plLernHtml=s=>{const g=s.gelernt;if(!g||!g.g.length)return '';const up=g.p>0;
+  return `<p class="plern" title="${esc(plLernTip(g))}"><span class="${up?'up':'dn'}">${up?'▲ +':'▼ −'}${Math.abs(g.p)}</span> ${esc(g.g[0].t)}</p>`};
 function plSugCard(s,d){const open=plOpen.has(s.id),o=open?plSugRow(s):'',k=o.indexOf('<div class="sd">'),w=(s.warum||[]).find(x=>!/^Schlagzeile:/.test(x))||'';
   return `<div class="psugc${open?' open':''}" draggable="true" data-plsugdrag="${esc(s.id)}" title="Auf einen Tag ziehen" style="--fc:${plFC(s.format)}"><div class="h"><b class="tt">${esc(s.titel)}</b><span class="sc" title="Score">${s.score}</span></div>`
-    +(w?`<p class="w" title="${esc((s.warum||[]).join('\n'))}">${esc(w)}</p>`:'')
+    +(w?`<p class="w" title="${esc((s.warum||[]).join('\n'))}">${esc(w)}</p>`:'')+plLernHtml(s)
     +`<div class="f"><span class="ppill" style="--fc:${plFC(s.format)}">${esc(plFN(s.format)||'Textart')}</span>${s.link?`<a class="plk" href="${esc(safeUrl(s.link))}" target="_blank" rel="noopener" title="Beleg / Einstieg">🔗</a>`:''}<span class="sp"></span>`
     +`<button class="pic ok" data-plokd="${esc(d)}" data-plok="${esc(s.id)}" title="Übernehmen">+</button><button class="pic" data-plno="${esc(s.id)}" title="Verwerfen">×</button><button class="pic" data-plopen="${esc(s.id)}" title="Details und Note">${open?'▴':'▾'}</button></div>`
     +(k>=0?o.slice(k,o.length-6):'')+`</div>`}
 function plSugRowC(s){const open=plOpen.has(s.id),o=open?plSugRow(s):'',k=o.indexOf('<div class="sd">');
-  return `<div class="psug${open?' open':''}" draggable="true" data-plsugdrag="${esc(s.id)}" title="Auf einen Tag ziehen"><span class="ppill" style="--fc:${plFC(s.format)}">${esc(plFN(s.format)||'Textart')}</span><span class="tt" title="${esc([s.typ].concat(s.warum||[]).join(' · '))}">${esc(s.titel)}${s.link?`<a class="plk" href="${esc(safeUrl(s.link))}" target="_blank" rel="noopener" title="Beleg / Einstieg">🔗</a>`:''}</span><span class="sc">${s.score}</span>`
+  return `<div class="psug${open?' open':''}" draggable="true" data-plsugdrag="${esc(s.id)}" title="Auf einen Tag ziehen"><span class="ppill" style="--fc:${plFC(s.format)}">${esc(plFN(s.format)||'Textart')}</span><span class="tt" title="${esc([s.typ].concat(s.warum||[]).join(' · '))}">${esc(s.titel)}${s.link?`<a class="plk" href="${esc(safeUrl(s.link))}" target="_blank" rel="noopener" title="Beleg / Einstieg">🔗</a>`:''}</span><span class="sc"${s.gelernt?` title="${esc('Score '+s.score+'\n'+plLernTip(s.gelernt))}"`:''}>${s.score}</span>`
     +`<span class="sacts"><button class="pic ok" data-plok="${esc(s.id)}" title="Übernehmen">+</button><button class="pic" data-plno="${esc(s.id)}" title="Verwerfen">×</button><button class="pic" data-plopen="${esc(s.id)}" title="Details und Note">${open?'▴':'▾'}</button></span>`
     +(k>=0?o.slice(k,o.length-6):'')+`</div>`}
 // Feste Routine-Artikel (SEO, Nachdreh, BBL Mo/Fr, Slide, NBA Mo–Fr) stehen als blasse Zeilen direkt in der Tagesliste

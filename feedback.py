@@ -204,12 +204,16 @@ class Learner:
         out = []
         if self.n + self.covered * IMPLICIT + getattr(self, "done", 0) >= 3:
             m = 4.0
-            for ft in set(feats):
+            def rate(ft, ref):
                 p, n = self.f.get(ft, (0, 0))
-                if p + n < 0.5:
-                    continue
-                rate = (p + m * self.r0) / (p + n + m)
-                out.append((ft, 30 * (rate - self.r0)))
+                return None if p + n < 0.5 else (p + m * ref) / (p + n + m)
+            for ft in set(feats):
+                # Verknüpfte Merkmale (z. B. phase:playoffs|fmt:Analyse) zählen nur, soweit sie vom Grundmerkmal abweichen
+                pb, nb = self.f.get(ft.split("|", 1)[1], (0, 0)) if "|" in ft else (0, 0)
+                ref = pb / (pb + nb) if pb + nb >= 0.5 else self.r0
+                r = rate(ft, ref)
+                if r is not None:
+                    out.append((ft, 30 * (r - ref)))
         hs = sorted(((ft, self.hist[ft]) for ft in set(feats) if ft in self.hist), key=lambda x: -x[1])
         if hs:
             out.append(("Themenplan seit 2024: " + ", ".join(ft.split(":", 1)[1] for ft, _ in hs[:2]), max(-8, min(8, sum(p for _, p in hs)))))
