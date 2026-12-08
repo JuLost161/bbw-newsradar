@@ -723,6 +723,7 @@ body[data-view=plan] #methodik{display:none}
 .psugc .f{display:flex;align-items:center;gap:6px;margin-top:6px}.psugc .f .sp{flex:1}.psugc .plk{text-decoration:none;font-size:12px}
 .psugc .sd{margin-top:8px;font-size:12.5px}.psugc:hover{border-color:color-mix(in srgb,var(--fc) 60%,var(--rule))}
 .plsort .plsep{margin-left:14px}.plsort select{font:inherit;font-size:12.5px;padding:2px 6px;border:1px solid var(--rule);border-radius:6px;background:var(--bg);color:var(--ink)}
+.planl{grid-template-columns:20px minmax(0,1fr) auto!important}.planl .evico{font-size:15px;line-height:1;margin-top:2px;width:20px;text-align:center;flex:none}
 </style>
 </head>
 <body data-view="start">
@@ -1419,7 +1420,9 @@ const EVLEG=[['Meilenstein','Meilenstein'],['Geburtstag','Geburtstag'],['Jahrest
 const EVART={update:'Update','neu':'Neu anlegen','aufwärmen':'Aufwärmen'};
 const evTyp=x=>x.typ==='Legende'?'Geburtstag':x.typ;
 const evMark=x=>{const l=evGb[x.id],s=x.mark;if(l&&(!s||l.t>=s.t))return l;return s||{}};
-const evIsDone=x=>{const l=evDn[x.id],s=x.mark;if(l&&(!s||!s.dt||l.t>=s.dt))return l.on;if(s&&s.dt)return !!s.done;return !!x.auto_done};
+// Icons je Anlassart; Geburtstage kann man nicht abhaken (sie sind kein Auftrag, nur ein Anlass)
+const EVICO={Geburtstag:'🎂',Legende:'🎂',Meilenstein:'🏆',Jahrestag:'⏳',Termin:'📅','Slide-Idee':'💡',Auffrischen:'🔄'},evIco=t=>`<span class="evico" title="${esc(t)}" aria-hidden="true">${EVICO[t]||'•'}</span>`,evNoDone=x=>evTyp(x)==='Geburtstag';
+const evIsDone=x=>{if(evNoDone(x))return false;const l=evDn[x.id],s=x.mark;if(l&&(!s||!s.dt||l.t>=s.dt))return l.on;if(s&&s.dt)return !!s.done;return !!x.auto_done};
 const evD=iso=>new Date(iso+'T12:00:00').toLocaleDateString('de-DE',{weekday:'short',day:'numeric',month:'short'});
 const evISO=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
 const evToday=()=>evISO(new Date());
@@ -1449,9 +1452,9 @@ function evSpiel(g){
 }
 function evRow(x,inPanel){
   const f=evMark(x),dn=evIsDone(x),t=evTyp(x);
-  return `<div class="evrow${dn?' isdone':''}"><span class="evtyp c-${esc(t)}">${esc(t)}</span><div><div class="evt">${x.jetzt?'<span class="now">Gerade passiert: </span>':''}${esc(x.titel)}</div>${x.detail?`<div class="evd">${esc(x.detail)}</div>`:''}${evSpiel(x.spiel)}${evSugHtml(x)}`
+  return `<div class="evrow${dn?' isdone':''}"><span class="evtyp c-${esc(t)}">${EVICO[t]?EVICO[t]+' ':''}${esc(t)}</span><div><div class="evt">${x.jetzt?'<span class="now">Gerade passiert: </span>':''}${esc(x.titel)}</div>${x.detail?`<div class="evd">${esc(x.detail)}</div>`:''}${evSpiel(x.spiel)}${evSugHtml(x)}`
     +(x.auto_done?`<div class="evd evauto">✓ Automatisch erkannt: Slide am ${esc(evD(x.auto_done.datum))} erschienen${x.auto_done.headline?' („'+esc(x.auto_done.headline)+'“)':''}</div>`:'')
-    +`<div class="evacts"><button data-evdone="${esc(x.id)}" aria-pressed="${dn}">${dn?'Umgesetzt ✓':'Umgesetzt'}</button>${evOpen.has(x.id)?'':`<button class="evrate" data-evopen="${esc(x.id)}">${f.grade?'Note '+f.grade+(f.comment?' · Kommentar':'')+' · ändern':'Bewerten'}</button>`}</div>`
+    +`<div class="evacts">${evNoDone(x)?'':`<button data-evdone="${esc(x.id)}" aria-pressed="${dn}">${dn?'Umgesetzt ✓':'Umgesetzt'}</button>`}${evOpen.has(x.id)?'':`<button class="evrate" data-evopen="${esc(x.id)}">${f.grade?'Note '+f.grade+(f.comment?' · Kommentar':'')+' · ändern':'Bewerten'}</button>`}</div>`
     +`${evOpen.has(x.id)?evGrade(x.id,f):''}</div><span class="evsc">${x.score}</span></div>`;
 }
 function renderMonth(){
@@ -1642,12 +1645,12 @@ function plAnlMatch(x,ents){
 function plAnlRow(x,ents){
   const f=evMark(x),dn=evIsDone(x),t=evTyp(x),inPl=plAnlMatch(x,ents),hl=(x.idee&&x.idee.headline)||x.headline,sug=evSugHtml(x);
   const det=t==='Geburtstag'?'':x.detail;  // bei Geburtstagen reicht der Name
-  return `<div class="planl c-${esc(t)}${dn&&!inPl?' isdone':''}"><i class="dot c-${esc(t)}" title="${esc(t)}"></i><div class="ab"><span class="tt">${x.jetzt?'<span class="now">Gerade passiert: </span>':''}${esc(x.titel)}</span>`
+  return `<div class="planl c-${esc(t)}${dn&&!inPl?' isdone':''}">${evIco(t)}<div class="ab"><span class="tt">${x.jetzt?'<span class="now">Gerade passiert: </span>':''}${esc(x.titel)}</span>`
     +(det?` <span class="evd">${esc(det)}</span>`:'')
     +(inPl?` <span class="evauto">✓ im Plan</span>`:x.auto_done?` <span class="evauto">✓ Slide erschienen</span>`:'')
     +(sug?`<details class="plsl"><summary>${hl?'Slide: „'+esc(hl)+'“':'Slide-Vorschlag'}</summary>${sug}</details>`:'')
     +(evOpen.has(x.id)?evGrade(x.id,f):'')+`</div>`
-    +`<span class="aa">${inPl?'':`<button data-planl="${esc(x.id)}" title="Als Thema eintragen">+</button>`}<button data-evdone="${esc(x.id)}" aria-pressed="${dn}" title="Erledigt">✓</button><button class="evrate" data-evopen="${esc(x.id)}" title="Bewerten">${f.grade?'Note '+f.grade:'Note'}</button></span></div>`;
+    +`<span class="aa">${inPl?'':`<button data-planl="${esc(x.id)}" title="Als Thema eintragen">+</button>`}${evNoDone(x)?'':`<button data-evdone="${esc(x.id)}" aria-pressed="${dn}" title="Erledigt">✓</button>`}<button class="evrate" data-evopen="${esc(x.id)}" title="Bewerten">${f.grade?'Note '+f.grade:'Note'}</button></span></div>`;
 }
 function plAnlHtml(ents){
   if(!E)return'';const xs=plEvs(plSel),und=plSel===plToday()?E.ereignisse.filter(x=>!x.datum):[];
@@ -1894,7 +1897,7 @@ function plPanelHtml(byDay,taken){
       stk=e=>({termin:'angefragt',recherche:'angefragt',gefuehrt:'unautorisiert',schreiben:'unautorisiert',fertig:'autorisiert'})[e.status]||(PLST_SP.some(([x])=>x===(e.status||''))?(e.status||''):''),
       si=e=>PLST_SP.findIndex(([x])=>x===stk(e)),key=e=>byA?(e.autor||''):stk(e),lab=e=>byA?(e.autor||'Ohne Autor'):PLST_SP[si(e)][1];
     // Filter nach Autor: nur die Ideen einer Person (oder ohne Autor)
-    const auts=[...new Set(sp.map(e=>e.autor||''))].sort((a,b)=>!a-!b||a.localeCompare(b,'de')),fa=plSpAut&&auts.includes(plSpAut==='__ohne'?'':plSpAut)?plSpAut:'',spv=fa?sp.filter(e=>(e.autor||'')===(fa==='__ohne'?'':fa)):sp;
+    const auts=[...new Set(sp.map(e=>e.autor||''))].sort((a,b)=>ai(a)-ai(b)||a.localeCompare(b,'de')),fa=plSpAut&&auts.includes(plSpAut==='__ohne'?'':plSpAut)?plSpAut:'',spv=fa?sp.filter(e=>(e.autor||'')===(fa==='__ohne'?'':fa)):sp;
     const srt=spv.slice().sort((a,b)=>(byA?(ai(a.autor)-ai(b.autor)||(a.autor||'').localeCompare(b.autor||'','de')):(si(a)-si(b)))||(!!b.prio-!!a.prio)||(b.c||b.t)-(a.c||a.t));let last=null;
     h+=plAddForm(true)+`<div class="plsort"><span>Ordnen:</span><button data-plspsort="autor" aria-pressed="${byA}">Autor</button><button data-plspsort="stand" aria-pressed="${!byA}">Zustand</button><span class="plsep">Autor:</span><select data-plspaut aria-label="Nach Autor filtern"><option value="">Alle (${sp.length})</option>${auts.map(a=>`<option value="${esc(a||'__ohne')}"${(a||'__ohne')===fa?' selected':''}>${esc(a||'Ohne Autor')} (${sp.filter(x=>(x.autor||'')===a).length})</option>`).join('')}</select></div><div data-pldrop="speicher">`
      +srt.map(e=>{let g='';if(key(e)!==last){last=key(e);g=`<h5 class="plh5">${esc(lab(e))} <b>${spv.filter(x=>key(x)===last).length}</b></h5>`}return g+plRowSp(e,key(e))}).join('')+`</div>`;
