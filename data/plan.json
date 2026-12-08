@@ -87,7 +87,7 @@
 },
 "wk50-05": {
 "id": "wk50-05",
-"t": 1796689401176,
+"t": 1796740330278,
 "datum": "2026-12-08",
 "titel": "Dylan Harper",
 "format": "Analyse",
@@ -97,8 +97,9 @@
 "comp:NBA"
 ],
 "verschoben": 0,
-"status": "",
+"status": "fertig",
 "autor": "Ole Frerks",
+"grund": "",
 "prio": false,
 "seit": 0,
 "notiz": "",
@@ -1106,7 +1107,7 @@
 "geloescht": true
 }
 },
-"since": 1796739361,
+"since": 1796740330,
 "auto_nein": [
 "auto-seo-bbl-2008405"
 ]

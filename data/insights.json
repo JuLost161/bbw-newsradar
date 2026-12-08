@@ -87,64 +87,93 @@
  },
  {
   "day": "2026-12-08",
-  "at": "2026-12-08T13:42+01:00",
-  "comments": 46,
+  "at": "2026-12-08T15:44+01:00",
+  "comments": 47,
   "grades": 51,
-  "covered": 186,
+  "covered": 192,
   "findings": [
-   "Außergewöhnliche Vorfälle rund ums Spiel sind gefragt: Der Fan, der in Cleveland von der Tribüne stürzte, bekam Note 2 und wurde trotzdem 29 Punkte zu niedrig eingestuft; auch Paul Georges Streit mit einem Fan wurde umge",
-   "Spielzusammenfassungen ohne deutschen Bezug bleiben bei Note 5, auch mit Stars wie Anthony Davis oder Doncic. Nur starke O-Töne nach dem Spiel (Mitchell, Brunson) heben sie auf Note 2 bis 3.",
-   "Hannes Steinbach gehört zu den meistgelesenen Themen (Rang 2 und 5), aber nur mit frischen Meldungen: Ein zwei Tage altes G-League-Spiel bekam Note 5.",
-   "Hintergründe abseits des Spielfelds wie der Verkauf der Lakers, der Knicks-Meisterring für Trump oder der Wettskandal um Jontay Porter wurden aus vielen Quellen umgesetzt und mit Note 2 bewertet.",
-   "Sammlungen der besten Szenen und spanische Live-Ticker werden konsequent aussortiert (Note 6 bzw. gestrichen)."
+   "Außergewöhnliche Geschichten abseits des Spielfelds (Jontay Porters Wettskandal, Eigentümerstreit der Buss-Familie, Trump-Meisterring, Fan-Sturz in Cleveland) bekamen Note 2, lagen bis zu 29 Punkte zu niedrig und wurden ",
+   "Aktualität entscheidet: Veraltete Inhalte wurden gestrichen oder schlecht benotet, auch bei Top-Spielern. Beispiele sind Schröders bereits beendeter Ausfall, ein halbes Jahr alter Wechsel, ein Spielrückblick von vor zehn",
+   "Trade-Gerüchte und Kaderpläne (76ers suchen Center, Raptors/Lopez, Warriors/Porzingis, Davis) bekommen durchweg Note 2–3, auch wenn kein Superstar beteiligt ist.",
+   "Starke, klare O-Töne heben Themen ohne deutschen Bezug auf Note 2 (Murray zu Charakter-Vorwürfen, Iverson zu seiner schlimmsten Verletzung, Mitchells Wutausbruch). Mittelmäßige Zitate von nur mäßig bekannten Stars reiche",
+   "Videos ohne O-Töne, Live-Ticker, Vorberichte und BBL-Spielberichte bleiben bei Note 6 oder werden gestrichen, auch mit deutschem Spieler."
   ],
   "added": [
    {
-    "points": -12.0,
-    "reason": "Zusammenschnitte der besten Szenen sind Highlight-Videos ohne O-Töne und ohne News-Charakter."
-   },
-   {
     "points": -15.0,
-    "reason": "Top-Plays-Sammlungen wie 'Le 10 migliori giocate della notte NBA' bekamen Note 6 und lagen 17 Punkte zu hoch."
+    "reason": "Vorberichte wie 'da Silva And Magic Square Off Against Cavaliers' enthalten keine neuen Infos (Note 6)."
    },
    {
-    "points": -20,
-    "reason": "Spanische Live-Ticker ('Barcelona - Lleida, en directo') wurden wegen fehlenden News-Charakters gestrichen."
+    "points": -12.0,
+    "reason": "SSBCrack liefert Spielvorschauen mit oft veralteten Infos; die Vorschau mit Schröders längst beendetem Ausfall wurde gestrichen und lag 50 Punkte zu hoch."
+   },
+   {
+    "points": 6.0,
+    "reason": "Persönliche Rückblicke mit O-Tönen (Draymond Green über Poole, Franz Wagner über 'Fourth Quarter Franz', Curry über seine Rückkehr) wurden mehrfach umgesetzt."
+   },
+   {
+    "points": 6.0,
+    "reason": "Trade-Pläne und -Ziele (76ers suchen Center, Warriors/Porzingis, Bulls vor der Deadline) bekamen Note 2-3 und lagen bis zu 17 Punkte zu niedrig, auch ohne Stars"
+   },
+   {
+    "points": 7.0,
+    "reason": "Debüts nach Trades (Dejounte Murray bei den Suns, Jalen Green bei den Pelicans) bekamen Note 3 und lagen bis zu 11 Punkte zu niedrig."
+   },
+   {
+    "points": 10.0,
+    "reason": "Der Wettskandal um Jontay Porter bekam Note 2 und wurde aus fünf Quellen umgesetzt; große Skandale abseits des Spielfelds interessieren die Leser."
+   },
+   {
+    "points": 12.0,
+    "reason": "Der Eigentümerstreit der Buss-Familie bei den Lakers bekam Note 2, lag 22 Punkte zu niedrig und wurde mehrfach umgesetzt."
+   },
+   {
+    "points": 8.0,
+    "reason": "Die Übergabe des Knicks-Meisterrings an Trump wurde aus sechs Quellen umgesetzt; politisch aufgeladene NBA-Themen sind relevant."
+   },
+   {
+    "points": 8.0,
+    "reason": "Außergewöhnliche Zwischenfälle mit Fans (Sturz von der Tribüne: Note 2, 29 Punkte zu niedrig; Paul George gegen Fan) wurden umgesetzt."
+   }
+  ],
+  "removed": [
+   {
+    "points": 5.0,
+    "reason": "Flagg-Meilensteine werden umgesetzt und gehören zu den meistgelesenen Artikeln."
+   },
+   {
+    "points": 5.0,
+    "reason": "Flagg-Meilensteine werden umgesetzt und gehören zu den meistgelesenen Artikeln (Kurzform)."
+   },
+   {
+    "points": -12.0,
+    "reason": "FanDuel-Meldungen sind meist reine Vorberichte ohne neue Infos und damit wenig relevant, auch mit deutschem Spieler."
+   },
+   {
+    "points": -4.0,
+    "reason": "Normale Verletzungsupdates zu Spielern ohne Star-Status oder deutschen Bezug sind wenig relevant (meist Note 4-5)."
+   },
+   {
+    "points": -6.0,
+    "reason": "Einsatz-Updates zu Spielern, die weder Star sind noch in einem für uns wichtigen Team spielen (Meleek Thomas), bekamen Note 5 und lagen zu hoch."
+   },
+   {
+    "points": 10.0,
+    "reason": "Die Magic sind durch Franz Wagner und da Silva ein Kernteam. Ihre Ausfallmeldungen (z. B. Banchero) bekamen Note 3 und lagen 15 Punkte zu niedrig."
+   },
+   {
+    "points": 3.0,
+    "reason": "Banchero-Themen stuft die Redaktion durchweg als mittel relevant ein (Note 3)."
+   },
+   {
+    "points": 8.0,
+    "reason": "Hannes Steinbach ist ein Leser-Magnet (Rang 2 und 5 der meistgelesenen Artikel) und wird regelmäßig umgesetzt, sofern die Meldung aktuell ist."
    },
    {
     "points": 8.0,
     "reason": "Hannes Steinbach ist ein Leser-Magnet und wird regelmäßig umgesetzt (Schreibweise mit Vornamen)."
    }
   ],
-  "removed": [
-   {
-    "points": 4.0,
-    "reason": "Rekorde und historische Meilensteine werden regelmäßig umgesetzt und sind ein Schwerpunkt der eigenen Schlagzeilen."
-   },
-   {
-    "points": 6.0,
-    "reason": "Trade-Gerüchte und starke Aussagen zu Gerüchten werden gut benotet (Note 2) und lagen zuletzt zu niedrig."
-   },
-   {
-    "points": 8.0,
-    "reason": "Spieler, die sich mit klaren Worten gegen Gerüchte wehren (Dejounte Murray: Note 2, 35 Punkte zu niedrig, zweifach umgesetzt), und Gerüchte-Sammlungen zu Stars "
-   },
-   {
-    "points": 7.0,
-    "reason": "Trade-Planungen und Trade-Ziele von Teams (Bulls, 76ers, Warriors) bekommen Note 2-3, lagen teils deutlich zu niedrig und werden regelmäßig umgesetzt."
-   }
-  ],
-  "changed": [
-   {
-    "reason": "Spielzusammenfassungen ohne deutschen Bezug bekommen durchweg Note 5, auch mit Stars (Wizards/Davis gegen Knicks lag 16 Punkte zu hoch); nur Reaktionen mit O-Tö",
-    "from": -6.0,
-    "points": -9.0
-   },
-   {
-    "reason": "Hannes Steinbach ist ein Leser-Magnet (Rang 2 und 5 der meistgelesenen Artikel) und wird regelmäßig umgesetzt, sofern die Meldung aktuell ist.",
-    "from": 6.0,
-    "points": 8.0
-   }
-  ]
+  "changed": []
  }
 ]

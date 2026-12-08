@@ -185,6 +185,24 @@
  },
  {
   "if": [
+   "title:Square Off"
+  ],
+  "unless": [],
+  "points": -15.0,
+  "reason": "Vorberichte wie 'da Silva And Magic Square Off Against Cavaliers' enthalten keine neuen Infos (Note 6).",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "src:SSBCrack"
+  ],
+  "unless": [],
+  "points": -12.0,
+  "reason": "SSBCrack liefert Spielvorschauen mit oft veralteten Infos; die Vorschau mit Schröders längst beendetem Ausfall wurde gestrichen und lag 50 Punkte zu hoch.",
+  "kind": "news"
+ },
+ {
+  "if": [
    "title:NEWS",
    "title:MEDIA"
   ],
@@ -231,7 +249,7 @@
    "ger:Hartenstein"
   ],
   "points": -9.0,
-  "reason": "Spielzusammenfassungen ohne deutschen Bezug bekommen durchweg Note 5, auch mit Stars (Wizards/Davis gegen Knicks lag 16 Punkte zu hoch); nur Reaktionen mit O-Tö",
+  "reason": "Spielzusammenfassungen ohne deutschen Bezug bekommen durchweg Note 5, auch mit Stars (Wizards/Davis gegen Knicks lag 16 Punkte zu hoch); nur Reaktionen mit star",
   "kind": "news"
  },
  {
@@ -339,6 +357,15 @@
   "unless": [],
   "points": 8.0,
   "reason": "Starke Erinnerungen von Legenden (Iverson über seine schlimmste Verletzung) bekamen Note 2 und lagen 27 Punkte zu niedrig.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "title:reflects"
+  ],
+  "unless": [],
+  "points": 6.0,
+  "reason": "Persönliche Rückblicke mit O-Tönen (Draymond Green über Poole, Franz Wagner über 'Fourth Quarter Franz', Curry über seine Rückkehr) wurden mehrfach umgesetzt.",
   "kind": "news"
  },
  {
@@ -521,6 +548,66 @@
  },
  {
   "if": [
+   "comp:NBA",
+   "title:trade"
+  ],
+  "unless": [
+   "type:Spiel",
+   "star:Anthony Davis"
+  ],
+  "points": 6.0,
+  "reason": "Trade-Pläne und -Ziele (76ers suchen Center, Warriors/Porzingis, Bulls vor der Deadline) bekamen Note 2-3 und lagen bis zu 17 Punkte zu niedrig, auch ohne Stars",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "title:debut"
+  ],
+  "unless": [],
+  "points": 7.0,
+  "reason": "Debüts nach Trades (Dejounte Murray bei den Suns, Jalen Green bei den Pelicans) bekamen Note 3 und lagen bis zu 11 Punkte zu niedrig.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "title:gambling"
+  ],
+  "unless": [],
+  "points": 10.0,
+  "reason": "Der Wettskandal um Jontay Porter bekam Note 2 und wurde aus fünf Quellen umgesetzt; große Skandale abseits des Spielfelds interessieren die Leser.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "title:Buss"
+  ],
+  "unless": [],
+  "points": 12.0,
+  "reason": "Der Eigentümerstreit der Buss-Familie bei den Lakers bekam Note 2, lag 22 Punkte zu niedrig und wurde mehrfach umgesetzt.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "comp:NBA",
+   "title:Trump"
+  ],
+  "unless": [],
+  "points": 8.0,
+  "reason": "Die Übergabe des Knicks-Meisterrings an Trump wurde aus sechs Quellen umgesetzt; politisch aufgeladene NBA-Themen sind relevant.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "comp:NBA",
+   "title:fan"
+  ],
+  "unless": [],
+  "points": 8.0,
+  "reason": "Außergewöhnliche Zwischenfälle mit Fans (Sturz von der Tribüne: Note 2, 29 Punkte zu niedrig; Paul George gegen Fan) wurden umgesetzt.",
+  "kind": "news"
+ },
+ {
+  "if": [
    "star:Michael Jordan"
   ],
   "unless": [],
@@ -537,105 +624,6 @@
   ],
   "points": 10.0,
   "reason": "Jordan wird oft nicht als Star erkannt; seine 20-Millionen-Spende wurde aus vier Quellen umgesetzt, ein Jordan-Zitat bekam Note 2.",
-  "kind": "news"
- },
- {
-  "if": [
-   "star:Cooper Flagg"
-  ],
-  "unless": [],
-  "points": 5.0,
-  "reason": "Flagg-Meilensteine werden umgesetzt und gehören zu den meistgelesenen Artikeln.",
-  "kind": "news"
- },
- {
-  "if": [
-   "star:Flagg"
-  ],
-  "unless": [
-   "star:Cooper Flagg"
-  ],
-  "points": 5.0,
-  "reason": "Flagg-Meilensteine werden umgesetzt und gehören zu den meistgelesenen Artikeln (Kurzform).",
-  "kind": "news"
- },
- {
-  "if": [
-   "src:FanDuel",
-   "type:Meldung"
-  ],
-  "unless": [],
-  "points": -12.0,
-  "reason": "FanDuel-Meldungen sind meist reine Vorberichte ohne neue Infos und damit wenig relevant, auch mit deutschem Spieler.",
-  "kind": "news"
- },
- {
-  "if": [
-   "comp:NBA",
-   "type:Verletzung"
-  ],
-  "unless": [
-   "ger:Moritz Wagner",
-   "ger:Franz Wagner",
-   "ger:Wagner",
-   "ger:Hartenstein",
-   "ger:Isaiah Hartenstein"
-  ],
-  "points": -4.0,
-  "reason": "Normale Verletzungsupdates zu Spielern ohne Star-Status oder deutschen Bezug sind wenig relevant (meist Note 4-5).",
-  "kind": "news"
- },
- {
-  "if": [
-   "comp:NBA",
-   "title:availability"
-  ],
-  "unless": [
-   "star:*",
-   "ger:*",
-   "title:Magic"
-  ],
-  "points": -6.0,
-  "reason": "Einsatz-Updates zu Spielern, die weder Star sind noch in einem für uns wichtigen Team spielen (Meleek Thomas), bekamen Note 5 und lagen zu hoch.",
-  "kind": "news"
- },
- {
-  "if": [
-   "title:Magic",
-   "type:Verletzung"
-  ],
-  "unless": [],
-  "points": 10.0,
-  "reason": "Die Magic sind durch Franz Wagner und da Silva ein Kernteam. Ihre Ausfallmeldungen (z. B. Banchero) bekamen Note 3 und lagen 15 Punkte zu niedrig.",
-  "kind": "news"
- },
- {
-  "if": [
-   "star:Paolo Banchero"
-  ],
-  "unless": [],
-  "points": 3.0,
-  "reason": "Banchero-Themen stuft die Redaktion durchweg als mittel relevant ein (Note 3).",
-  "kind": "news"
- },
- {
-  "if": [
-   "ger:Steinbach"
-  ],
-  "unless": [],
-  "points": 8.0,
-  "reason": "Hannes Steinbach ist ein Leser-Magnet (Rang 2 und 5 der meistgelesenen Artikel) und wird regelmäßig umgesetzt, sofern die Meldung aktuell ist.",
-  "kind": "news"
- },
- {
-  "if": [
-   "ger:Hannes Steinbach"
-  ],
-  "unless": [
-   "ger:Steinbach"
-  ],
-  "points": 8.0,
-  "reason": "Hannes Steinbach ist ein Leser-Magnet und wird regelmäßig umgesetzt (Schreibweise mit Vornamen).",
   "kind": "news"
  }
 ]

@@ -5565,6 +5565,32 @@
 "removed": null,
 "reasons": null,
 "ki": null
+},
+{
+"mid": "umg-wk50-05",
+"t": 1796741323,
+"id": "wk50-05",
+"kind": "thema",
+"grade": 1,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"typ:geschichte",
+"fmt:Analyse",
+"tag:werktag",
+"phase:hauptrunde",
+"phase:hauptrunde|comp:NBA",
+"phase:hauptrunde|typ:geschichte",
+"phase:hauptrunde|fmt:Analyse"
+],
+"parts": {},
+"title": "Dylan Harper",
+"score": null,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
 }
 ]
 }

@@ -3417,5 +3417,48 @@
 "C": 0
 },
 "score": 48
+},
+{
+"id": "44cd0ea633",
+"t": "2026-12-08T14:46:01.392237+00:00",
+"title": "Latest Anthony Davis Trade News Could Be Good for Celtics",
+"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yahoo Sports",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 6,
+"C": 0
+},
+"score": 41
+},
+{
+"id": "e2432fc855",
+"t": "2026-12-08T14:46:01.392237+00:00",
+"title": "Steve Kerr, entraîneur de Golden State, après les 47 points de Stephen Curry : « C'est un trésor national »",
+"bbw": "NBA - Stephen Curry nach 47-Punkte-Gala auf Kurs zur effizientesten Saison der NBA-Geschichte",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:L'Équipe (Basket)",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 33
 }
 ]
