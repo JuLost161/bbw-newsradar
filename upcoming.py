@@ -21,5 +21,7 @@ def add(key, comp, start, home, away, note="", link=""):
     if start.tzinfo is None:
         start = start.replace(tzinfo=timezone.utc)
     now, until = window()
-    if now < start <= until and home and away:
+    # bis 3 h nach Anwurf behalten, solange die Quelle das Spiel noch als „nicht begonnen“ meldet (verspäteter
+    # Anwurf, Live-Daten hängen nach) – sonst fehlt es in Vorschau und Ergebnissen gleichzeitig
+    if now - timedelta(hours=3) < start <= until and home and away:
         UP[key] = {"key": key, "comp": comp, "start": start.isoformat(), "home": home, "away": away, "note": note or "", "link": link or ""}

@@ -1319,9 +1319,13 @@ function stGames(){if(!D)return{gs:[],t:'Spiele'};const ok=g=>g.state==='final'|
   gs=gs.slice().sort((a,b)=>(b.state!=='final')-(a.state!=='final')||(b.score||0)-(a.score||0));
   // dazu, was in den nächsten vier Stunden beginnt (höchstens drei, nach Anwurf)
   const da=new Set(gs.map(g=>g.key)),T=t=>({name:t,short:'',score:''});
-  const up=(D.upcoming||[]).filter(u=>!da.has(u.key)&&new Date(u.start)>Date.now()&&new Date(u.start)-Date.now()<=4*36e5).sort((a,b)=>new Date(a.start)-new Date(b.start)).slice(0,3)
-    .map(u=>({key:u.key,comp:u.comp,state:'pre',start:u.start,link:u.link,home:T(u.home),away:T(u.away),de:u.germans.home.concat(u.germans.away)}));
-  gs=gs.slice(0,8-up.length).concat(up);
+  // gleiches Spiel auch dann erkennen, wenn Vorschau und Ergebnis verschiedene Schlüssel haben
+  const nm=t=>String(t||'').toLowerCase().split(' ').pop(),drin=u=>da.has(u.key)||gs.some(g=>nm(g.home.name)===nm(u.home)&&nm(g.away.name)===nm(u.away));
+  const mk=(u,x)=>Object.assign({key:u.key,comp:u.comp,state:'pre',start:u.start,link:u.link,home:T(u.home),away:T(u.away),de:u.germans.home.concat(u.germans.away)},x);
+  // schon angepfiffen, aber noch ohne Zwischenstand in den Ergebnissen (bis 3 h nach Anwurf): trotzdem zeigen
+  const los=(D.upcoming||[]).filter(u=>!drin(u)&&new Date(u.start)<=Date.now()&&Date.now()-new Date(u.start)<3*36e5&&tag({comp:u.comp,start:u.start})===heute).map(u=>mk(u,{begonnen:true}));
+  const up=(D.upcoming||[]).filter(u=>!drin(u)&&new Date(u.start)>Date.now()&&new Date(u.start)-Date.now()<=4*36e5).sort((a,b)=>new Date(a.start)-new Date(b.start)).slice(0,3).map(u=>mk(u));
+  gs=gs.concat(los).slice(0,Math.max(8-up.length,gs.length+los.length)).concat(up);
   // Stufe 4: zu wenig? Weniger relevante Spiele von heute (Auslandsligen, ProA, G League, College ohne Deutsche)
   if(gs.length<5)gs=gs.concat((D.reserve||[]).filter(g=>stTag(g)===heute&&!gs.some(x=>x.key===g.key)).slice(0,5-gs.length));
   // Stufe 5: immer noch zu wenig? Die nächsten Spiele später am Tag (über die vier Stunden hinaus), mit Anwurfzeit
@@ -1341,7 +1345,7 @@ function stGameRow(g,mix){const us=g.comp==='NBA'||g.comp==='NCAA'||g.comp==='G 
   const pre=g.state==='pre',live=g.state!=='final'&&!pre,wl=!live&&!pre&&L.score>R.score,wr=!live&&!pre&&R.score>L.score;
   if(pre&&g.de&&g.de.length)de.push(...g.de.map(n=>({name:n,pts:''})));
   return `<a class="stg${de.length?' de':''}${mix?' mix':''}" href="${esc(safeUrl(g.link||''))}" target="_blank" rel="noopener">${mix?(lg?`<span class="lg lg-${lg[0]}">${lg[1]}</span>`:`<span class="lg wlgx">${esc(c.slice(0,4))}</span>`):''}`
-    +`<span class="tl${wl?' w':''}">${tLogo(L.name,L.logo)}<em>${esc(L.short||L.name)}</em></span><span class="r${live?' rl':''}${pre?' rp':''}">${pre?new Date(g.start).toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/Berlin'}):L.score+':'+R.score}${g.ot?'<small> n.V.</small>':''}${live?'<small> live</small>':''}</span><span class="tr${wr?' w':''}"><em>${esc(R.short||R.name)}</em>${tLogo(R.name,R.logo)}</span>`
+    +`<span class="tl${wl?' w':''}">${tLogo(L.name,L.logo)}<em>${esc(L.short||L.name)}</em></span><span class="r${live?' rl':''}${pre?' rp':''}">${pre?new Date(g.start).toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/Berlin'})+(g.begonnen?'<small> läuft</small>':''):L.score+':'+R.score}${g.ot?'<small> n.V.</small>':''}${live?'<small> live</small>':''}</span><span class="tr${wr?' w':''}"><em>${esc(R.short||R.name)}</em>${tLogo(R.name,R.logo)}</span>`
     +`${de.length?`<span class="gd">${esc(de.map(p=>(p.name.split(' ').pop()+' '+p.pts).trim()).join(' · '))}</span>`:''}</a>`}
 function stPlan(){if(!PL)return{rows:[],miss:''};const d=plToday(),ents=plEntries(),mine=ents.filter(e=>e.datum===d),taken=new Set(ents.filter(e=>e.ki).map(e=>e.ki));
   return{rows:mine.concat(plFest(d,mine,new Set(taken))).sort(plOrd),miss:plMissHtml(d,mine)}}
@@ -1354,7 +1358,7 @@ function renderStart(){const el=$('stbody');if(!el||!D)return;
   const pl=stBox('pl','Topleistungen',null,P.length?P.map(stPlRow).join(''):em('Heute noch keine Leistungen.'),'res');
   const games=stBox('games',esc(G.t),G.gs.length,G.gs.length?G.gs.map(g=>stGameRow(g,G.mix)).join(''):em('Heute noch keine Spiele.'),'res');
   const plan=stBox('plan','Themenplan heute',L.rows.length,L.miss+(L.rows.length?L.rows.map(stPlanRow).join(''):em(PL?'Noch nichts geplant.':'Themenplan wird geladen.')),'plan');
-  el.innerHTML=`<div class="stB">${plan}${news}${games}${pl}</div>`}
+  el.innerHTML=`<div class="stB">${games}${pl}${plan}${news}</div>`}
 document.addEventListener('click',e=>{const pc=e.target.closest('[data-plcomp]');if(pc){const x=plEntries().find(z=>z.id===pc.dataset.plcomp);if(x){plSend(Object.assign({},x,{op:'set',feat:(x.feat||[]).filter(f=>!/^comp:/.test(f)).slice(0,11).concat('comp:'+pc.dataset.c)}));toast('„'+x.titel+'“ zählt jetzt als '+pc.dataset.c+'-Thema')}return}
   const g=e.target.closest('[data-stgo]');if(g){if(g.dataset.stgo==='plan'&&typeof plSel!=='undefined'){plSel=plToday();plWeek=plMon(plSel);plMode='tag';renderPlan()}stGo(g.dataset.stgo)}});
 // ---------- Themenplan mit Ereignissen (seit 7.12.2026 für alle sichtbar) ----------
