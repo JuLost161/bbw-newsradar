@@ -4730,5 +4730,68 @@
 "C": 0
 },
 "score": 29
+},
+{
+"id": "1cf85ecc22",
+"t": "2026-12-08T20:46:27.833929+00:00",
+"title": "Reporting for NBA Today -- with no extension talks to come between the Wizards and Anthony Davis, trade routes are expected for the 10-time All-Star:",
+"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:Shams Charania (via Bluesky)",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 20,
+"S": 8,
+"Q": 10,
+"C": 15
+},
+"score": 52
+},
+{
+"id": "9b4155584b",
+"t": "2026-12-08T20:46:27.833929+00:00",
+"title": "Wizards' stance on Anthony Davis extension opens door for a Blazers trade",
+"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:Rip City Project",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 20,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 35
+},
+{
+"id": "c89adbb054",
+"t": "2026-12-08T20:46:27.833929+00:00",
+"title": "3 teams are pursuing an Anthony Davis trade",
+"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yardbarker",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 33
 }
 ]
