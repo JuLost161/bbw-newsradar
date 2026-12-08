@@ -2934,5 +2934,25 @@
 "C": 0
 },
 "score": 27
+},
+{
+"id": "e2010d36be",
+"t": "2026-12-08T08:31:22.027036+00:00",
+"title": "Scottie Barnes opens up after historic 54-point night",
+"bbw": "NBA - Dennis Schröder gibt Hornets-Comeback - Gala von Scottie Barnes rettet die Raptors",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:TalkBasket"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 5,
+"C": 0
+},
+"score": 34
 }
 ]
