@@ -3980,11 +3980,11 @@
 },
 "acb-105468": {
 "datum": "2026-12-08",
-"gs": -0.8,
+"gs": -0.5,
 "pts": 0,
 "comp": "Ausland",
 "team": "Valencia Basket",
-"text": "0 Pkt, 1 Reb, 1 Ast, 0/2 FG in 9 Min."
+"text": "0 Pkt, 2 Reb, 1 Ast, 0/2 FG in 11 Min."
 }
 },
 "Karim Jallow": {
@@ -4300,7 +4300,7 @@
 },
 "Anthony Davis": {
 "2026-12-07": 12,
-"2026-12-08": 22
+"2026-12-08": 24
 },
 "Wemby": {
 "2026-12-07": 1,

@@ -4500,5 +4500,68 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "078a7b1690",
+"t": "2026-12-08T18:54:11.898947+00:00",
+"title": "Steph Curry Joins Klay Thompson After Historic Feat in Return",
+"bbw": "Auf den Spuren von Michael Jordan: Curry sorgt für nächsten Meilenstein",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:Yahoo Sports",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 6,
+"C": 15
+},
+"score": 92
+},
+{
+"id": "488331c1fc",
+"t": "2026-12-08T18:54:11.898947+00:00",
+"title": "Raptors Trade Pitch Lands Anthony Davis After Shams Report",
+"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Heavy.com",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 33
+},
+{
+"id": "e07f6cde23",
+"t": "2026-12-08T18:54:11.898947+00:00",
+"title": "Insider Gives Obvious Answer to Suns, Anthony Davis Trade Buzz",
+"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Sports Illustrated",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 33
 }
 ]
