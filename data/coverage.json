@@ -2954,5 +2954,47 @@
 "C": 0
 },
 "score": 34
+},
+{
+"id": "26aea41420",
+"t": "2026-12-08T08:51:28.786582+00:00",
+"title": "Steph Curry reflects on 47-point return from injury",
+"bbw": "Curry explodiert bei seiner Rückkehr - Warriors überstehen Krimi in New Orleans",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:TalkBasket",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 8,
+"Q": 5,
+"C": 15
+},
+"score": 79
+},
+{
+"id": "1fc4a5831c",
+"t": "2026-12-08T08:51:28.786582+00:00",
+"title": "Curry rientra con 47 punti, Bassey firma il colpo a New Orleans",
+"bbw": "Curry explodiert bei seiner Rückkehr - Warriors überstehen Krimi in New Orleans",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Sportando",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 7,
+"C": 0
+},
+"score": 34
 }
 ]
