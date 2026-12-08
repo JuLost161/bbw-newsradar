@@ -3016,5 +3016,48 @@
 "C": 15
 },
 "score": 66
+},
+{
+"id": "47d476330a",
+"t": "2026-12-08T09:31:50.263515+00:00",
+"title": "Scottie Barnes after hearing that he was 1 point shy …",
+"bbw": "NBA - Dennis Schröder gibt Hornets-Comeback - Gala von Scottie Barnes rettet die Raptors",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:HoopsHype"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 6
+},
+"score": 29
+},
+{
+"id": "ac3c715e38",
+"t": "2026-12-08T09:31:50.263515+00:00",
+"title": "Warriors star Stephen Curry joins elite club with LeBron James, Michael Jordan in big return performance vs. Pelicans",
+"bbw": "Auf den Spuren von Michael Jordan: Curry sorgt für nächsten Meilenstein",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ClutchPoints",
+"star:LeBron",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 25
 }
 ]
