@@ -3185,5 +3185,67 @@
 "C": 15
 },
 "score": 43
+},
+{
+"id": "b9e86e10f0",
+"t": "2026-12-08T12:09:13.496952+00:00",
+"title": "Draymond Green reflects on Jordan Poole beef: 'He was a lot more mature than me'",
+"bbw": "Einstiger Faustschlag gegen Poole beschäftigt Green: \"Ich war der Unreife\"",
+"feat": [
+"comp:NBA",
+"type:Aufreger/Kurioses",
+"src:The Athletic"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 14,
+"S": 0,
+"Q": 10,
+"C": 15
+},
+"score": 46
+},
+{
+"id": "03e2453666",
+"t": "2026-12-08T12:09:13.496952+00:00",
+"title": "Shams' Inside Pass: NBA buzz on Anthony Davis, Pelicans, expansion, trades",
+"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ESPN",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 9,
+"C": 0
+},
+"score": 36
+},
+{
+"id": "8f73413b73",
+"t": "2026-12-08T12:09:13.496952+00:00",
+"title": "Warriors coach uses 2-word truth bomb to sum up Steph Curry’s greatness",
+"bbw": "Curry explodiert bei seiner Rückkehr - Warriors überstehen Krimi in New Orleans",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:New York Post",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 6,
+"C": 0
+},
+"score": 31
 }
 ]

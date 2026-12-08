@@ -3578,15 +3578,78 @@
 "text": "Die Bamberg Baskets haben im Ligaklassiker ein deutliches Ausrufezeichen gesetzt. Das Team von Trainer Jesus Ramirez dominierte ratiopharm Ulm nahezu über die gesamte Spielzeit und feierte einen überzeugenden 105:84-Auswärtssieg."
 },
 {
+"url": "bbw:1279051",
+"title": "Schröder gibt Hornets-Comeback - Barnes-Gala rettet die Raptors",
+"datum": "2026-12-08",
+"typ": "FixtureReport",
+"text": "Dennis Schröder hat sein Comeback für die Charlotte Hornets gegeben. Bei den Toronto Raptors unterliegen die Hornets knapp, weil für die Kanadier Scottie Barnes mit 54 Punkten eine Gala hinlegt."
+},
+{
+"url": "bbw:1279055",
+"title": "Curry explodiert bei seiner Rückkehr - Warriors überstehen Krimi in New Orleans",
+"datum": "2026-12-08",
+"typ": "FixtureReport",
+"text": "Stephen Curry hat sich nach neun verpassten Spielen mit einer Gala zurückgemeldet. Beim knappen 120:119-Auswärtssieg der Golden State Warriors in New Orleans erzielte der Superstar 47 Punkte."
+},
+{
 "url": "https://www.basketball-world.news/artikel/zum-zweiten-mal-in-seiner-karriere-franz-wagner-erhaelt-nba-auszeichnung-1279057",
 "title": "Zum zweiten Mal in seiner Karriere: Franz Wagner erhält NBA-Auszeichnung",
+"datum": "2026-12-08",
+"typ": "Article",
+"text": "Franz Wagner ist für seine starken Leistungen ausgezeichnet worden. Zum zweiten Mal in seiner NBA-Karriere wurde der Berliner zum Spieler der Woche gewählt."
+},
+{
+"url": "https://www.basketball-world.news/artikel/auf-den-spuren-von-michael-jordan-curry-sorgt-fuer-naechsten-meilenstein-1279060",
+"title": "Auf den Spuren von Michael Jordan: Curry sorgt für nächsten Meilenstein",
+"datum": "2026-12-08",
+"typ": "Article",
+"text": "Stephen Curry hat sich mit einer historischen Gala aus seiner Verletzungspause zurückgemeldet. Vor dem Warriors-Star war eine solche Leistung im Alter von mindestens 38 Jahren erst drei NBA-Spielern gelungen."
+},
+{
+"url": "https://www.basketball-world.news/videos/105-punkte-und-20-steals-bamberg-demontiert-ulm-im-ligaklassiker-1279045",
+"title": "105 Punkte und 20 Steals: Bamberg demontiert Ulm im Ligaklassiker",
 "datum": "2026-12-08",
 "typ": "Article",
 "text": ""
 },
 {
-"url": "https://www.basketball-world.news/artikel/auf-den-spuren-von-michael-jordan-curry-sorgt-fuer-naechsten-meilenstein-1279060",
-"title": "Auf den Spuren von Michael Jordan: Curry sorgt für nächsten Meilenstein",
+"url": "https://www.basketball-world.news/artikel/magic-wieder-eine-defensivmacht-wagner-erklaert-die-trendwende-1279074",
+"title": "Magic wieder eine Defensivmacht? Wagner erklärt die Trendwende",
+"datum": "2026-12-08",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/einstige-staerke-wird-zur-schwaeche-haben-die-knicks-ihre-magie-verloren-1279090",
+"title": "Einstige Stärke wird zur Schwäche: Haben die Knicks ihre Magie verloren?",
+"datum": "2026-12-08",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/einstiger-faustschlag-gegen-poole-beschaeftigt-green-ich-war-der-unreife-1279095",
+"title": "Einstiger Faustschlag gegen Poole beschäftigt Green: \"Ich war der Unreife\"",
+"datum": "2026-12-08",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/auf-serbisch-nba-youngster-outet-sich-als-partizan-fan-1279130",
+"title": "Auf Serbisch: NBA-Youngster outet sich als Partizan-Fan",
+"datum": "2026-12-08",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/historische-pleitenserie-und-zoff-mit-ex-nba-star-bei-barca-brennt-der-baum-1279135",
+"title": "Historische Pleitenserie und Zoff mit Ex-NBA-Star: Bei Barca brennt der Baum",
+"datum": "2026-12-08",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/dylan-harper-bei-den-spurs-das-zweite-alien-1279153",
+"title": "Dylan Harper bei den Spurs: Das zweite Alien",
 "datum": "2026-12-08",
 "typ": "Article",
 "text": ""
@@ -4280,6 +4343,9 @@
 "2026-12-08": 1
 },
 "SGA": {
+"2026-12-08": 1
+},
+"Expansion": {
 "2026-12-08": 1
 }
 },
