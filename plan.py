@@ -1079,6 +1079,8 @@ def run():
     lg = {k: v for k, v in lg.items() if nurl[v] < 3}  # Platzhalterbild des Kalenders (viele Klubs, ein Bild) weglassen
     idx = [(k, logo_tokens(k)) for k in lg]
     idx = [(k, t) for k, t in idx if t]
+    # alle Teamlogos für die Spieleübersichten der Seite (Ergebnisse, Vorschau, Themenplan)
+    json.dump(lg, open(OUT.replace("plan.json", "logos.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     for t in tage.values():
         for g in t["spiele"]:
             g["wichtig"] = wichtig(g, top)

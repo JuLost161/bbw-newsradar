@@ -584,6 +584,36 @@ body[data-view=plan] #methodik{display:none}
 /* Kopf: Datenstand als Punkt */
 .hst{display:inline-flex;align-items:center;gap:2px;font-size:12.5px;color:var(--mute);cursor:default}.hst b{color:var(--ink);font-weight:600}
 #reload .rl{margin-left:2px}@media(max-width:1300px){#reload .rl{display:none}#reload{padding:0 9px}}
+/* Themenfindung als Seitenleiste neben der Woche */
+.plwkwrap{display:grid;grid-template-columns:minmax(0,1fr) 230px;gap:10px;align-items:start}.plwkwrap.noside{grid-template-columns:minmax(0,1fr) 34px}
+.plside{position:sticky;top:48px;max-height:calc(100vh - 150px);overflow:auto;border:1px solid var(--rule);border-radius:8px;padding:8px;background:color-mix(in srgb,var(--panel) 50%,transparent)}
+.plside h4{display:flex;justify-content:space-between;align-items:baseline;margin:0 0 6px;font:700 15px "Barlow Condensed",sans-serif}.plside h4 small{font:12px Inter,sans-serif;color:var(--mute)}
+.plside h4 button{all:unset;cursor:pointer;color:var(--mute);font-size:14px;padding:0 3px}.plside .hint{font-size:11.5px;margin:0 0 6px}
+.plside .wcard{margin-bottom:5px}.plside .wcard.prio b::before{content:"★ ";color:#d9a400}
+.plsidec{all:unset;cursor:pointer;writing-mode:vertical-rl;transform:rotate(180deg);border:1px solid var(--rule);border-radius:8px;padding:12px 6px;font:700 14px "Barlow Condensed",sans-serif;color:var(--mute);position:sticky;top:48px}
+.plsidec:hover,.plsidec.dropok{color:var(--or);border-color:var(--or)}
+/* Platzhalter beim Laden */
+.plsk{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;margin-top:14px}.plsk div{display:flex;flex-direction:column;gap:6px;border:1px solid var(--rule);border-radius:8px;padding:8px;min-height:220px}
+.plsk i{display:block;height:38px;border-radius:5px;background:linear-gradient(90deg,var(--panel) 0%,color-mix(in srgb,var(--panel) 50%,var(--rule)) 50%,var(--panel) 100%);background-size:200% 100%;animation:plsk 1.3s linear infinite}
+.plsk i:first-child{height:14px;width:55%}@keyframes plsk{to{background-position:-200% 0}}@media(prefers-reduced-motion:reduce){.plsk i{animation:none}}
+.plsk0{height:30px;border-radius:6px;background:var(--panel);width:60%}
+.wprint{display:none}
+@media print{
+ @page{size:A4 landscape;margin:10mm}
+ :root{--bg:#fff;--ink:#111;--mute:#555;--rule:#bbb;--panel:#fff}
+ body,html{background:#fff!important;color:#111!important;height:auto!important;overflow:visible!important}
+ header,.mtabs,#sec-news,#sec-res,#sec-ev,#methodik,.toast,.plopts,.plkeys,.plmode,.plnav button,.plziel,.pleg,.plquick,.pltabs,.plpanel,.plside,.plsidec,.wgs,.wghost,.wadd,.wthin,.wev,.pldrw,.pldrwbg,#n-plan{display:none!important}
+ main{display:block!important;overflow:visible!important}#sec-plan{display:block!important;overflow:visible!important;padding:0!important;max-width:none}#sec-plan>*{max-width:none!important}
+ .plbar2{position:static;border:0;padding:0 0 6px}.plnav b{font-size:20px}
+ .plwkwrap{display:block}.plwk{grid-template-columns:repeat(7,minmax(0,1fr))!important;grid-template-rows:auto!important;gap:6px}
+ .wcol{display:block!important;break-inside:avoid;border:1px solid #999;opacity:1!important;background:#fff!important;min-height:0}
+ .wcard{background:#fff!important;border:1px solid #ccc;border-left:4px solid var(--fc);break-inside:avoid;margin-bottom:4px;color:#111;box-shadow:none}
+ .wcard b{-webkit-line-clamp:unset!important;display:block!important;color:#111!important}.wcard span{color:#333}.wcard .wprint{display:block;font-size:10px;color:#333;margin-top:2px}
+ .wtoday{background:none;color:#111;border:1px solid #111}}
+.tlg{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;object-fit:contain;background:#fff;border-radius:4px;padding:1px;box-sizing:border-box;vertical-align:-5px;margin:0 5px 0 0;flex:none}
+.tlg.tflag{background:none;padding:0;font-size:16px;font-style:normal;line-height:1}.tlg.tlx{font:700 7.5px Inter,sans-serif;font-style:normal;color:var(--ink);background:var(--panel);border:1px solid var(--rule)}
+.game .tlg{width:24px;height:24px;margin:0 6px}.game .tlg.tflag{font-size:20px}.pm .tlg{width:18px;height:18px;vertical-align:-4px}.rrow .tlg{width:16px;height:16px;vertical-align:-3px;margin-right:3px}
+.wtls .tlg{width:18px;height:18px;margin:0}.wtls .tlg.de{outline:2px solid var(--or);outline-offset:0}
 .pacts .pic.pmv2{display:none}@media(pointer:coarse){.pacts .pic.pmv2{display:inline-flex}}.prow.dbefore,.wcard.dbefore{box-shadow:inset 0 3px 0 var(--or)}.prow.dafter,.wcard.dafter{box-shadow:inset 0 -3px 0 var(--or)}.prow .grip:hover{color:var(--or)}.prow .grip{cursor:grab;color:var(--mute);font-size:12px;letter-spacing:-2px;user-select:none}
 .prow.sp{grid-template-columns:12px 84px minmax(0,1fr) 28px 104px 76px}.prow.sp .ptc{display:flex;align-items:baseline;gap:6px}.pstar{background:none;border:0;padding:0;cursor:pointer;color:var(--mute);font-size:15px;line-height:1}.pstar.on{color:#d9a400}
 .page{font-size:11.5px;color:var(--mute);white-space:nowrap;margin-left:auto}.page.old{color:var(--warn)}.plarch{display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:12.5px;color:var(--mute);margin:10px 0;padding:8px 10px;border:1px dashed var(--rule);border-radius:6px}.plarch button{font-size:12.5px}
@@ -622,6 +652,7 @@ body[data-view=plan] #methodik{display:none}
 .plpanel .pladd2{margin:0 0 4px}
 .plpanel{padding:10px 0 4px}.plpsub{font-size:12px;color:var(--mute);margin:0 0 6px}
 .plpanel .cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.plpanel h5{margin:0 0 4px;font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--mute)}.plpanel ul{margin:0;padding-left:18px;font-size:13px}
+@media(max-width:1100px) and (min-width:761px){.plwkwrap{grid-template-columns:minmax(0,1fr) 34px}.plwkwrap .plside{display:none}}
 @media(max-width:1000px) and (min-width:761px){.plwk{grid-template-columns:repeat(7,minmax(150px,1fr))!important;overflow-x:auto;padding-bottom:6px}}
 @media(max-width:1000px){
  .prow{grid-template-columns:76px minmax(0,1fr) 28px 96px;row-gap:4px}.prow .grip,.prow .pid2,.prow.sp .grip{display:none}.prow .pacts{opacity:1;grid-column:1/-1;justify-content:flex-start}
@@ -633,7 +664,7 @@ body[data-view=plan] #methodik{display:none}
  .wgs{flex-direction:row;flex-wrap:wrap;gap:4px 10px}.wtop{min-height:0}.wadd{opacity:1}.wcard{padding:9px 10px;font-size:14px}.wcard span{font-size:12px}
  .pst2,.paw .vav{min-height:34px;display:inline-flex;align-items:center}.paw .vav{width:34px;height:34px}.pfmenu button{min-height:40px}
  .plbar2{top:-12px}.plkeys{display:none}.plopts [data-plopt=dense]{display:none}
- #plbody{touch-action:pan-y}}
+ #plbody{touch-action:pan-y}.plwkwrap{display:block}.plside,.plsidec{display:none}.plopts [data-plprint]{display:none}}
 @media(min-width:1001px){body[data-view=plan] main{grid-template-columns:minmax(0,1fr)}body[data-view=plan] #sec-news,body[data-view=plan] #sec-res,body[data-view=plan] #sec-ev{display:none}body[data-view=plan] #sec-plan{display:block}body[data-view=plan] #sec-plan>*{max-width:1250px}}
 </style>
 </head>
@@ -701,7 +732,7 @@ body[data-view=plan] #methodik{display:none}
 </section>
 <section class="col" id="sec-plan" aria-labelledby="h-plan">
 <div class="colhead"><h2 id="h-plan">Themenplan <small id="n-plan"></small></h2></div>
-<div id="plbody"><p class="empty">Themenplan wird geladen.</p></div>
+<div id="plbody" aria-busy="true"><div class="plsk0"></div><div class="plsk"><div><i></i><i></i><i></i><i></i></div><div><i></i><i></i><i></i><i></i></div><div><i></i><i></i><i></i><i></i></div><div><i></i><i></i><i></i><i></i></div><div><i></i><i></i><i></i><i></i></div><div><i></i><i></i><i></i><i></i></div><div><i></i><i></i><i></i><i></i></div></div></div>
 </section>
 </main>
 
@@ -1103,7 +1134,7 @@ function renderRail(){
   const hm=d=>new Date(d).toLocaleString('de-DE',{weekday:'short',hour:'2-digit',minute:'2-digit',timeZone:'Europe/Berlin'});
   const ger=u=>[...((u.germans||{}).home||[]),...((u.germans||{}).away||[])];
   const L=(D.germanLines||[]).filter(l=>!l.dnp&&Date.now()-new Date(l.start)<36*36e5).sort((a,b)=>(b.perf||0)-(a.perf||0)).slice(0,5);
-  r.innerHTML=`<div class="rbox"><h3>Nächste Spiele</h3>${up.slice(0,7).map(u=>`<div class="rrow"><span><small>${esc(hm(u.start))}</small> ${esc(u.home)} – ${esc(u.away)}</span><span class="${ger(u).length?'de':''}">${esc(ger(u).join(', ')||u.comp)}</span></div>`).join('')||'<p class="meta">Keine Spiele in den nächsten drei Tagen.</p>'}<button class="rmore" data-go="next">Alle ${up.length} Spiele →</button></div>
+  r.innerHTML=`<div class="rbox"><h3>Nächste Spiele</h3>${up.slice(0,7).map(u=>`<div class="rrow"><span><small>${esc(hm(u.start))}</small> ${tLogo(u.home)}${esc(u.home)} – ${tLogo(u.away)}${esc(u.away)}</span><span class="${ger(u).length?'de':''}">${esc(ger(u).join(', ')||u.comp)}</span></div>`).join('')||'<p class="meta">Keine Spiele in den nächsten drei Tagen.</p>'}<button class="rmore" data-go="next">Alle ${up.length} Spiele →</button></div>
 <div class="rbox"><h3>Deutsche zuletzt</h3>${L.map(l=>`<div class="rrow"><span class="de">${esc(l.name)}</span><span><small>${esc(l.comp)}</small> ${esc(l.tag||l.pts+' PTS')}</span></div>`).join('')||'<p class="meta">Keine Einsätze in den letzten 36 Stunden.</p>'}<button class="rmore" data-go="ger">Alle Ergebnisse →</button></div>`;
 }
 function setView(v){document.body.dataset.view=v;document.querySelectorAll('.dtabs button').forEach(b=>b.setAttribute('aria-current',b.dataset.v===v))}
@@ -1113,6 +1144,22 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(!
   if(b.dataset.go==='next'){daySel='next';dayAuto=false}
   renderDays();renderRes();$('sec-res').scrollTop=0});
 (()=>{const mq=matchMedia('(min-width:1001px)'),place=()=>{const m=$('merk');if(mq.matches)$('railmerk').appendChild(m);else $('list').before(m)};mq.addEventListener('change',place);place()})();
+// ---------- Teamlogos (alle Teams, aus logos.json; Nationalteams als Flagge) ----------
+let LOGOS={},LOGIX=null;const LOGC=new Map();
+const tNorm=n=>(n||'').toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/ß/g,'ss');
+const TSTOP=new Set('fc bc kk sc tv bk cb basketball basket baskets club the de der of'.split(' '));
+const tToks=n=>tNorm(n).split(/[^a-z0-9]+/).map(w=>w.replace(/(?<=[aou])e/g,'')).filter(w=>w.length>1&&!TSTOP.has(w));
+const FLAGC={germany:'DE',deutschland:'DE',france:'FR',frankreich:'FR',spain:'ES',spanien:'ES',serbia:'RS',serbien:'RS',italy:'IT',italien:'IT',greece:'GR',griechenland:'GR',lithuania:'LT',litauen:'LT',slovenia:'SI',slowenien:'SI',croatia:'HR',kroatien:'HR',turkey:'TR',turkiye:'TR',turkei:'TR',latvia:'LV',lettland:'LV',poland:'PL',polen:'PL',israel:'IL',montenegro:'ME',finland:'FI',finnland:'FI',austria:'AT',osterreich:'AT',switzerland:'CH',schweiz:'CH',netherlands:'NL',niederlande:'NL',belgium:'BE',belgien:'BE','czech republic':'CZ',czechia:'CZ',tschechien:'CZ',sweden:'SE',schweden:'SE',denmark:'DK',danemark:'DK',estonia:'EE',estland:'EE',bosnia:'BA','bosnia and herzegovina':'BA',bosnien:'BA',georgia:'GE',georgien:'GE',ukraine:'UA',hungary:'HU',ungarn:'HU',portugal:'PT',iceland:'IS',island:'IS','great britain':'GB',grossbritannien:'GB',usa:'US','united states':'US',canada:'CA',kanada:'CA',australia:'AU',australien:'AU',bulgaria:'BG',bulgarien:'BG',romania:'RO',rumanien:'RO',slovakia:'SK',slowakei:'SK','north macedonia':'MK',nordmazedonien:'MK',cyprus:'CY',zypern:'CY',luxembourg:'LU',luxemburg:'LU',palestine:'PS',bahrain:'BH',kazakhstan:'KZ',uae:'AE','united arab emirates':'AE',chile:'CL','dominican republic':'DO','puerto rico':'PR',uruguay:'UY','costa rica':'CR',guyana:'GY',panama:'PA',bahamas:'BS',nicaragua:'NI',jamaica:'JM','sri lanka':'LK',kuwait:'KW',brazil:'BR',brasilien:'BR',colombia:'CO',argentina:'AR',argentinien:'AR',mexico:'MX',mexiko:'MX',venezuela:'VE',ecuador:'EC',paraguay:'PY',peru:'PE',cuba:'CU',kuba:'CU','el salvador':'SV',guatemala:'GT',honduras:'HN',china:'CN',japan:'JP',korea:'KR','south korea':'KR',philippines:'PH',philippinen:'PH',indonesia:'ID',iran:'IR',jordan:'JO',jordanien:'JO',lebanon:'LB',libanon:'LB',qatar:'QA',katar:'QA','saudi arabia':'SA',syria:'SY',iraq:'IQ',india:'IN',indien:'IN','new zealand':'NZ',neuseeland:'NZ',guam:'GU',nigeria:'NG',senegal:'SN',egypt:'EG',agypten:'EG','south sudan':'SS',angola:'AO',cameroon:'CM',kamerun:'CM','ivory coast':'CI',"cote d'ivoire":'CI',mali:'ML',tunisia:'TN',tunesien:'TN',rwanda:'RW',uganda:'UG','cape verde':'CV',kenya:'KE',morocco:'MA',marokko:'MA',libya:'LY',guinea:'GN','dr congo':'CD',madagascar:'MG',mongolia:'MN',uzbekistan:'UZ',taiwan:'TW','chinese taipei':'TW','hong kong':'HK',thailand:'TH',malaysia:'MY',singapore:'SG',vietnam:'VN',belarus:'BY',russia:'RU',russland:'RU',armenia:'AM',azerbaijan:'AZ',albania:'AL',albanien:'AL',moldova:'MD',ireland:'IE',irland:'IE',norway:'NO',norwegen:'NO',malta:'MT',andorra:'AD',cyprus:'CY'};
+const FLAG={};for(const[k,c]of Object.entries(FLAGC))FLAG[k]=String.fromCodePoint(...[...c].map(ch=>0x1F1A5+ch.charCodeAt(0)));
+function teamLogo(name,url){if(url)return url;if(!name)return '';if(LOGC.has(name))return LOGC.get(name);let r=LOGOS[name]||'';
+  if(!r&&Object.keys(LOGOS).length){if(!LOGIX)LOGIX=Object.entries(LOGOS).map(([k,v])=>[tToks(k),v]).filter(x=>x[0].length);
+    const q=tToks(name);let best=0;if(q.length)for(const[t,v]of LOGIX){const o=q.filter(w=>t.includes(w)).length;if(!o)continue;const sc=o/Math.min(q.length,t.length)+o/Math.max(q.length,t.length)/10;if(o===Math.min(q.length,t.length)&&sc>best){best=sc;r=v}}}
+  LOGC.set(name,r);return r}
+// Logo-Bild (oder Flagge, oder Kürzel) zu einem Team
+function tLogo(name,url,cls){const f=FLAG[tNorm(name).replace(/\s+(women|frauen|u\d+)$/,'')];if(f)return `<i class="tlg tflag${cls?' '+cls:''}" title="${esc(name)}">${f}</i>`;
+  const u=teamLogo(name,url),ab=esc((name||'').replace(/^(FC|BC|KK|SC|TV|CB|BK)\s+/i,'').slice(0,3).toUpperCase());
+  return u?`<img class="tlg${cls?' '+cls:''}" src="${esc(safeUrl(u))}" alt="" title="${esc(name)}" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('i'),{className:'tlg tlx',textContent:'${ab}'}))">`:`<i class="tlg tlx${cls?' '+cls:''}" title="${esc(name)}">${ab}</i>`}
+fetch('logos.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).then(j=>{LOGOS=j||{};LOGIX=null;LOGC.clear();try{D&&renderRes();const rl=$('rlist');rl&&D&&daySel==='next'&&renderPreview(rl,false)}catch(_){}try{typeof renderPlan==='function'&&renderPlan()}catch(_){}}).catch(()=>{});
 // ---------- Ergebnisse ----------
 const BALL='<svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.5" fill="#e2571c" stroke="#7a2b08" stroke-width="1.2"/><path d="M1.5 12h21M12 1.5v21M4.6 4.6c3.2 3.2 3.2 11.6 0 14.8M19.4 4.6c-3.2 3.2-3.2 11.6 0 14.8" fill="none" stroke="#7a2b08" stroke-width="1.2"/></svg>';
 const LOGO={'NBA':['nba','NBA'],'BBL':['bbl','BBL'],'BBL-Pokal':['pokal','BBL<small>POKAL</small>'],'EuroLeague':['el','EL'],'EuroCup':['ec','EC'],'Champions League':['bcl','BCL'],'FIBA Europe Cup':['fec','FEC'],'Nationalteams':['nat','FIBA'],'NCAA':['ncaa','NCAA'],'G League':['gl','G-L'],'WNBA':['wnba','WNBA'],'DBBL':['dbbl','DBBL']};
@@ -1148,7 +1195,7 @@ function renderPreview(el,onlyGer){
     if(grp!==last){html+=`<p class="pgrp">${esc(grp)}</p>`;last=grp}
     const ger=[...u.germans.home,...u.germans.away];
     const t=new Date(u.start).toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/Berlin'});
-    const title=`${esc(u.home)} – ${esc(u.away)}`;
+    const title=`${tLogo(u.home)}${esc(u.home)} – ${tLogo(u.away)}${esc(u.away)}`;
     html+=`<div class="prow"><span class="pt">${esc(t)}</span>${logo({comp:u.comp,home:{name:u.home},away:{name:u.away}})}<div><div class="pm">${u.link?`<a href="${esc(safeUrl(u.link))}" target="_blank" rel="noopener">${title}</a>`:title}</div>
 <div class="pd">${ger.length?`<span class="de">${esc(ger.join(', '))}</span>`:''}${ger.length&&u.stars.length?' · ':''}${u.stars.length?'★ '+esc(u.stars.join(', ')):''}${(ger.length||u.stars.length)&&u.note?' · ':''}${esc(u.note||'')}</div></div>
 <span class="ps">${u.score}<small>Vorschau</small></span></div>`;
@@ -1170,14 +1217,14 @@ function renderRes(){
     if($('rSort').value)L=[...L].sort((a,b)=>gEnd(b)-gEnd(a));
     $('rlist').innerHTML=L.length?L.map(g=>{
       const hw=g.home.score>g.away.score,fin=g.state==='final';
-      const nm=(s,w)=>`<span class="${fin&&!w?'l':''}">${esc(s.short||s.name)}</span>`;
+      const nm=(s,w)=>`<span class="${fin&&!w?'l':''}">${esc(s.short||s.name)}</span>`,tl=s=>tLogo(s.name,s.logo);
       const gn=new Set(g.germans.map(l=>l.name.toLowerCase()));
       const tops=(g.top||[]).filter(p=>!gn.has(p.name.toLowerCase()));
       const ger=g.germans.filter(l=>!l.dnp);
       return `<article class="item ${tierOf(g.score)}">
 <div class="sc">${g.score}<small>${esc(g.comp)}</small></div>
 <div>
-<div class="game">${logo(g)}${g.state==='live'?'<span class="live">LIVE</span>':''}${nm(g.home,hw)}<span class="r">${g.home.score}:${g.away.score}${g.ot?' n.V.':''}</span>${nm(g.away,!hw)}</div>
+<div class="game">${logo(g)}${g.state==='live'?'<span class="live">LIVE</span>':''}${tl(g.home)}${nm(g.home,hw)}<span class="r">${g.home.score}:${g.away.score}${g.ot?' n.V.':''}</span>${nm(g.away,!hw)}${tl(g.away)}</div>
 <div class="meta">${esc(when(g))}${g.note?' · '+esc(g.note):''}${g.covered?' · <span class="ok">Bericht bei uns online</span>':''}</div>
 ${ger.length?`<ul class="glines">${ger.slice(0,3).map(l=>`<li><span class="de">${esc(l.name)}</span>: ${esc(l.text)}${l.tags&&l.tags.length?' · '+esc(l.tags.join(', ')):''}</li>`).join('')}${ger.length>3?`<li class="meta">+ ${ger.length-3} weitere Deutsche im Einsatz</li>`:''}</ul>`:''}
 ${tops.length?`<p class="tops">Topscorer: ${tops.slice(0,4).map(p=>`<b>${esc(p.name)}</b> ${p.pts}`).join(' · ')}</p>`:''}
@@ -1462,7 +1509,7 @@ const plThin=(d,list)=>d>=plToday()&&(plWE(d)?!list.some(e=>e.format==='Slide'):
 // deutscher Bezug: deutscher Klub, deutsche Spieler oder Nationalteam
 const plDeRel=g=>!!((g.de_klub||[]).length||(g.deutsche||[]).length||/deutschland|germany/i.test(g.home+' '+g.away));
 function plGameRow(g,ents,next){
-  const sd=plDeSide(g),tm=side=>`<span${(g.de_klub||[]).includes(side)?' class="dk"':''}>${sd.includes(side)&&g[side==='home'?'lh':'la']?plTL(g[side],g[side==='home'?'lh':'la']).replace('class="wtl"','class="wtl gtl"'):''}${esc(g[side])}</span>`,names=`${tm('home')} – ${tm('away')}`;
+  const tm=side=>`<span${(g.de_klub||[]).includes(side)?' class="dk"':''}>${tLogo(g[side],g[side==='home'?'lh':'la'])}${esc(g[side])}</span>`,names=`${tm('home')} – ${tm('away')}`;
   const de=plDeRel(g);
   return `<div class="plg${de?' imp':''}" title="${esc(g.home+' – '+g.away+' · '+g.comp+(g.note?' · '+g.note:''))}"><span class="z">${esc(g.ergebnis||g.zeit||'–')}</span><div class="gm">${g.link?`<a href="${esc(safeUrl(g.link))}" target="_blank" rel="noopener">${names}</a>`:names}</div>`
     +`<span class="gc">${esc(g.note&&g.gruppe!=='BBL'?g.note:g.comp)}</span>${g.deutsche.length?`<span class="gde">${esc(g.deutsche.join(', '))}</span>`:''}</div>`;
@@ -1618,8 +1665,14 @@ function plWeekGames(d){const all=(((PL.tage||{})[d]||{}).spiele||[]),nba=all.fi
   const top=gs.slice(0,4).sort((a,b)=>(a.zeit||'99').localeCompare(b.zeit||'99'));
   if(!nba&&!gs.length)return '';
   const row=g=>{const c=g.comp==='Nationalteam'?'Nationalteams':g.comp,l=LOGO[c],sd=plDeSide(g),ger=/deutschland|germany/i.test(g.home+' '+g.away);
-    return `<div class="wg" title="${esc((g.ergebnis||g.zeit||'')+' · '+g.home+' – '+g.away+' · '+g.comp+(g.deutsche.length?' · '+g.deutsche.join(', '):''))}">${l?`<span class="lg lg-${l[0]}${l[0]==='nat'&&ger?' ger':''}">${l[1]}</span>`:`<span class="lg wlgx">${esc(g.comp.slice(0,4))}</span>`}<span class="wtls">${sd.map(x=>plTL(g[x],g[x==='home'?'lh':'la'])).join('')}</span><small>${esc(g.ergebnis||g.zeit||'')}</small></div>`};
+    return `<div class="wg" title="${esc((g.ergebnis||g.zeit||'')+' · '+g.home+' – '+g.away+' · '+g.comp+(g.deutsche.length?' · '+g.deutsche.join(', '):''))}">${l?`<span class="lg lg-${l[0]}${l[0]==='nat'&&ger?' ger':''}">${l[1]}</span>`:`<span class="lg wlgx">${esc(g.comp.slice(0,4))}</span>`}<span class="wtls">${['home','away'].map(x=>tLogo(g[x],g[x==='home'?'lh':'la'],sd.includes(x)?'de':'')).join('')}</span><small>${esc(g.ergebnis||g.zeit||'')}</small></div>`};
   return `<div class="wgs">${nba?`<button class="wg wgn" data-pld="${d}" title="NBA-Spiele in der Tagesansicht"><span class="lg lg-nba">NBA</span><span class="wn">${nba} ${nba===1?'Spiel':'Spiele'}</span></button>`:''}${top.map(row).join('')}${gs.length>4?`<button class="wgm" data-pld="${d}">+${gs.length-4} weitere</button>`:''}</div>`}
+let plSide=localStorage.getItem('bbw-plside')!=='0';
+function plSideHtml(byDay){const sp=(byDay.speicher||[]).slice().sort((a,b)=>(!!b.prio-!!a.prio)||(b.c||b.t)-(a.c||a.t));
+  if(!plSide)return `<button class="plsidec" data-plside="1" data-pldrop="speicher" title="Themenfindung einblenden (auch Ablage: hierher ziehen)">Themenfindung · ${sp.length}</button>`;
+  return `<aside class="plside" data-pldrop="speicher"><h4>Themenfindung <small>${sp.length} <button data-plside="1" title="Seitenleiste ausblenden" aria-label="Seitenleiste ausblenden">›</button></small></h4><p class="hint">Auf einen Tag ziehen · Thema hierher ziehen legt es zurück</p>`
+   +sp.map(e=>`<div class="wcard${e.prio?' prio':''}" style="--fc:${plFC(e.format)}" draggable="true" data-pldrag="${esc(e.id)}" data-pldet="${esc(e.id)}" title="${esc(e.titel)}\n${esc(plFN(e.format)||'ohne Textart')}${e.autor?' · '+esc(e.autor):''} · ${esc(plAlter(e))}"><b>${esc(e.titel)}</b><span><em class="wft">${esc(plFN(e.format)||'Idee')}</em><em>${e.autor?plIni(e.autor):''}</em><em>${esc(plAlter(e))}</em></span></div>`).join('')
+   +(sp.length?'':'<p class="hint">Keine Ideen ohne Termin.</p>')+`</aside>`}
 let plWG=localStorage.getItem('bbw-plwg')!=='0',plDense=localStorage.getItem('bbw-pldense')!=='0',plPastOpen=false;
 function plWeekHtml(byDay,today,taken){
   const cols=[...Array(7)].map((_,i)=>plAdd(plWeek,i)<today&&!plPastOpen?'minmax(64px,.35fr)':'minmax(0,1fr)').join(' ');
@@ -1628,7 +1681,7 @@ function plWeekHtml(byDay,today,taken){
     if(d<today&&!plPastOpen){const ok=l.filter(e=>plStand(e)[1]==='ok').length;
       h+=`<div class="wcol past pastc${plWE(d)?' we':''}" data-pldrop="${d}" data-plpast="1" title="${esc(l.map(e=>e.titel).join('\n'))}\n(klicken: vergangene Tage aufklappen)"><div class="wdh"><b>${esc(plDayName(d))}</b><span class="wpsum${ok<l.length?' open':''}">${ok}/${l.length} ✓</span></div><div></div><div></div></div>`;continue}
     h+=`<div class="wcol${d===today?' today':''}${plWE(d)?' we':''}${d<today?' past':''}" data-pldrop="${d}"><button class="wdh" data-pld="${d}" title="Tagesansicht"><b>${esc(plDayName(d))}${d===today?'<em class="wtoday">Heute</em>':''}</b><span>${thin?`<i class="wthin" title="${plWE(d)?'Slide fehlt':'Wenig geplant'}">!</i>`:''}${ev.length?`<i class="wev" title="Anlass: ${esc(ev.map(x=>x.titel).join('\n'))}">★</i>`:''}${l.length}</span></button>`+(plWeekGames(d)||'<div class="wgs"></div>')+`<div class="wtop">`
-     +l.map(e=>{const[s,c,sy]=plStand(e),noid=!e.artikel&&!e.online&&d<=today;return `<div class="wcard w-${c}" style="--fc:${plFC(e.format)}" draggable="true" data-pldrag="${esc(e.id)}" data-plgk="${d}" data-plord="a" data-pldet="${esc(e.id)}" title="${esc(e.titel)}\n${esc(plFN(e.format))}${e.autor?' · '+esc(e.autor):''} · ${esc(s)}${e.artikel?' · ID '+esc(e.artikel):''} · klicken für Details"><b>${esc(wt(e))}</b><span><em class="wft">${esc(plFN(e.format)||'Textart')}</em>${noid?'<em class="wnoid" title="Artikel-ID fehlt">#?</em>':''}<em>${e.autor?plIni(e.autor):''}</em><em class="${c}">${sy}</em></span></div>`}).join('')
+     +l.map(e=>{const[s,c,sy]=plStand(e),noid=!e.artikel&&!e.online&&d<=today;return `<div class="wcard w-${c}" style="--fc:${plFC(e.format)}" draggable="true" data-pldrag="${esc(e.id)}" data-plgk="${d}" data-plord="a" data-pldet="${esc(e.id)}" title="${esc(e.titel)}\n${esc(plFN(e.format))}${e.autor?' · '+esc(e.autor):''} · ${esc(s)}${e.artikel?' · ID '+esc(e.artikel):''} · klicken für Details"><b>${esc(wt(e))}</b><span><em class="wft">${esc(plFN(e.format)||'Textart')}</em>${noid?'<em class="wnoid" title="Artikel-ID fehlt">#?</em>':''}<em>${e.autor?plIni(e.autor):''}</em><em class="${c}">${sy}</em></span><small class="wprint">${esc([e.autor||'ohne Autor',s,e.artikel?'ID '+e.artikel:''].filter(Boolean).join(' · '))}</small></div>`}).join('')
      +(d>=today?plFest(d,l,taken).map(x=>`<div class="wcard wghost" style="--fc:${plFC(x.format)}" data-pld="${d}"${['slide','bbl','nba'].includes(x.fest)?` data-plghopen="${esc(x.id)}"`:''} title="${esc(x.titel)} · ${esc((x.warum||[]).join(' · '))}"><b>${esc(x.kurz?(PLROLLE[x.fest]||plFN(x.format))+' · '+x.kurz:plGhT(x))}</b><span><em>✦ Vorschlag</em></span></div>`).join(''):'')
      +`<button class="wadd" data-pld="${d}" data-pladdfocus="1" aria-label="Thema für ${esc(plDayName(d))}">+</button></div></div>`}
   return h+`</div>`}
@@ -1683,10 +1736,10 @@ function renderPlan(){
   const taken=new Set(ents.filter(e=>e.ki).map(e=>e.ki));
   const step=plMode==='tag'?1:7,lbl=plMode==='tag'?plDayName(plSel,true):plMode==='woche'?`KW ${plKW(plWeek)} <small>${plShort(plWeek)}–${plShort(plAdd(plWeek,6))}</small>`:'';
   let h=`<div class="plbar2">${plMode==='monat'?'<span></span>':`<span class="plnav"><button data-plstep="-${step}" aria-label="Zurück">‹</button><b>${lbl}</b><button data-plstep="${step}" aria-label="Weiter">›</button>${plMode==='tag'&&plSel!==today||plMode==='woche'&&plWeek!==plMon(today)?`<button class="plnow" data-plnow="1">Heute</button>`:''}</span>`}`
-    +`${plMode==='monat'?'':plZielHtml(ents)}${plMode==='woche'?`<span class="plopts"><button data-plopt="wg" aria-pressed="${plWG}" title="Spiele in den Tagesspalten zeigen">Spiele</button><button data-plopt="dense" aria-pressed="${plDense}" title="Titel auf zwei Zeilen kürzen">Kompakt</button>${today>plWeek?`<button data-plopt="past" aria-pressed="${plPastOpen}" title="Vergangene Tage voll zeigen">Vergangene Tage</button>`:''}</span>`:''}<span class="plkeys" title="Tastenkürzel"><kbd>←</kbd><kbd>→</kbd> <kbd>T</kbd><kbd>W</kbd><kbd>M</kbd> <kbd>N</kbd></span><span class="plmode" role="group" aria-label="Ansicht">${[['tag','Tag'],['woche','Woche'],['monat','Monat']].map(([k,l])=>`<button data-plmode="${k}" aria-pressed="${plMode===k}">${l}</button>`).join('')}</span></div>`;
+    +`${plMode==='monat'?'':plZielHtml(ents)}${plMode==='woche'?`<span class="plopts"><button data-plopt="wg" aria-pressed="${plWG}" title="Spiele in den Tagesspalten zeigen">Spiele</button><button data-plopt="dense" aria-pressed="${plDense}" title="Titel auf zwei Zeilen kürzen">Kompakt</button><button data-plprint="1" title="Wochenplan drucken oder als PDF sichern (Querformat)">Drucken</button>${today>plWeek?`<button data-plopt="past" aria-pressed="${plPastOpen}" title="Vergangene Tage voll zeigen">Vergangene Tage</button>`:''}</span>`:''}<span class="plkeys" title="Tastenkürzel"><kbd>←</kbd><kbd>→</kbd> <kbd>T</kbd><kbd>W</kbd><kbd>M</kbd> <kbd>N</kbd></span><span class="plmode" role="group" aria-label="Ansicht">${[['tag','Tag'],['woche','Woche'],['monat','Monat']].map(([k,l])=>`<button data-plmode="${k}" aria-pressed="${plMode===k}">${l}</button>`).join('')}</span></div>`;
   $('n-plan').textContent=`${ents.filter(e=>e.datum>=plWeek&&e.datum<plAdd(plWeek,7)).length} Themen diese Woche`;
   if(plMode==='monat'){$('plbody').innerHTML=h+plMonthHtml(byDay)+plLegend()+plDrawer();return}
-  if(plMode==='woche'){$('plbody').innerHTML=h+plWeekHtml(byDay,today,taken)+plFmtLeg()+plQuickHtml()+plPanelHtml(byDay,taken)+plDrawer();return}
+  if(plMode==='woche'){$('plbody').innerHTML=h+`<div class="plwkwrap${plSide?'':' noside'}">${plWeekHtml(byDay,today,taken)}${plSideHtml(byDay)}</div>`+plFmtLeg()+plQuickHtml()+plPanelHtml(byDay,taken)+plDrawer();return}
   // Tag: Wochenleiste zum Springen und Ablegen, links Tabelle, rechts Anlässe und Spiele
   h+=`<div class="plweek plweek7">`;
   for(let i=0;i<7;i++){const d=plAdd(plWeek,i),list=byDay[d]||[],thin=plThin(d,list);
@@ -1747,6 +1800,8 @@ document.addEventListener('click',e=>{
   const qg=e.target.closest('[data-plqgo]');if(qg){const xs=$('plqt').value.split('\n').map(plParse).filter(Boolean);if(!xs.length)return;
     const ids=xs.map(x=>plSave({titel:x.titel,datum:x.datum,format:x.format,autor:x.autor,artikel:x.artikel}));plUndoSet([],ids);plToast(xs.length===1?'1 Thema eingetragen':xs.length+' Themen eingetragen',true);return}
   const po=e.target.closest('[data-plopt]');if(po){const k=po.dataset.plopt;if(k==='wg'){plWG=!plWG;localStorage.setItem('bbw-plwg',plWG?'1':'0')}else if(k==='dense'){plDense=!plDense;localStorage.setItem('bbw-pldense',plDense?'1':'0')}else plPastOpen=!plPastOpen;renderPlan();return}
+  const sd=e.target.closest('[data-plside]');if(sd){plSide=!plSide;localStorage.setItem('bbw-plside',plSide?'1':'0');renderPlan();return}
+  const prn=e.target.closest('[data-plprint]');if(prn){window.print();return}
   const pp=e.target.closest('[data-plpast]');if(pp){plPastOpen=true;renderPlan();return}
   const pr=e.target.closest('[data-plprio]');if(pr){const x=plEntries().find(z=>z.id===pr.dataset.plprio);if(x){plSend(Object.assign({},x,{op:'set',prio:!x.prio}));toast(x.prio?'Markierung entfernt':'Als wichtig markiert')}return}
   const aa=e.target.closest('[data-plarchall]');if(aa){const xs=plEntries().filter(z=>z.datum==='speicher'&&plStill(z));plUndoSet(xs);xs.forEach(x=>plSend(Object.assign({},x,{op:'set',datum:'archiv'})));plToast(xs.length+' Ideen archiviert',true);return}
@@ -1803,6 +1858,17 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&plDet){plDet='';ren
   const k=e.key;if(k==='ArrowLeft'||k==='ArrowRight'){if(plMode==='monat')return;e.preventDefault();const n=(k==='ArrowLeft'?-1:1)*(plMode==='tag'?1:7);plSel=plAdd(plSel,n);plWeek=plMon(plSel);renderPlan();return}
   const m={t:'tag',w:'woche',m:'monat'}[k.toLowerCase()];if(m){plMode=m;if(m==='monat'){const x=new Date(plSel+'T12:00');plMonth=new Date(x.getFullYear(),x.getMonth(),1)}renderPlan();return}
   if(k.toLowerCase()==='n'){e.preventDefault();if(plMode!=='tag'){plMode='tag';renderPlan()}setTimeout(()=>{const i=document.querySelector('#pladd input');i&&i.focus()},30)}});
+const plRM=matchMedia('(prefers-reduced-motion: reduce)');
+function plRects(){const m=new Map();if(plRM.matches)return m;document.querySelectorAll('#plbody [data-pldrag]').forEach(el=>{const r=el.getBoundingClientRect();if(r.width)m.set(el.dataset.pldrag,r)});return m}
+function plFlip(old){if(!old.size)return;const els=[...document.querySelectorAll('#plbody [data-pldrag]')];let same=0;els.forEach(el=>old.has(el.dataset.pldrag)&&same++);
+  if(same<Math.min(old.size,els.length)*.6||els.length>250)return;  // andere Woche/Ansicht: kein Gleiten
+  for(const el of els){const a=old.get(el.dataset.pldrag),b=el.getBoundingClientRect();
+    if(!a){if(b.width)el.animate([{opacity:0,transform:'scale(.97)'},{opacity:1,transform:'none'}],{duration:220,easing:'ease-out'});continue}
+    const dx=a.left-b.left,dy=a.top-b.top;if(Math.abs(dx)>2||Math.abs(dy)>2)el.animate([{transform:`translate(${dx}px,${dy}px)`},{transform:'none'}],{duration:260,easing:'cubic-bezier(.2,.7,.3,1)'})}}
+{const raw=renderPlan;renderPlan=function(){const r=plRects();raw();$('plbody').removeAttribute('aria-busy');plFlip(r)}}
+let plPrintKeep=null;
+window.addEventListener('beforeprint',()=>{if(!PL||plMode!=='woche')return;plPrintKeep=[plPastOpen,plDense];plPastOpen=true;plDense=false;renderPlan()});
+window.addEventListener('afterprint',()=>{if(!plPrintKeep)return;[plPastOpen,plDense]=plPrintKeep;plPrintKeep=null;renderPlan()});
 // Handy: wischen wechselt Tag (Tagesansicht) oder Woche
 let plTX=null;document.addEventListener('touchstart',e=>{const b=e.target.closest&&e.target.closest('#plbody');plTX=b&&!e.target.closest('input,textarea,select,.plweek,.pldrw')?[e.touches[0].clientX,e.touches[0].clientY]:null},{passive:true});
 document.addEventListener('touchend',e=>{if(!plTX||plMode==='monat')return;const t=e.changedTouches[0],dx=t.clientX-plTX[0],dy=t.clientY-plTX[1];plTX=null;
