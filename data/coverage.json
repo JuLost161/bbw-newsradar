@@ -3120,5 +3120,48 @@
 "C": 15
 },
 "score": 63
+},
+{
+"id": "8ec3ee31cb",
+"t": "2026-12-08T11:31:19.654503+00:00",
+"title": "Große Ehre für Franz Wagner: Deutscher NBA-Star für herausragende Form ausgezeichnet",
+"bbw": "Basketball - Zum zweiten Mal in seiner Karriere: Franz Wagner erhält NBA-Auszeichnung zum Spieler der Woche",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:SPOX",
+"ger:Franz Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 15
+},
+"score": 73
+},
+{
+"id": "74e00cbdc3",
+"t": "2026-12-08T11:31:19.654503+00:00",
+"title": "Franz Wagner says Magic are not close to elite defense",
+"bbw": "Orlando Magic wieder eine Defensivmacht? Franz Wagner erklärt die Trendwende",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:TalkBasket",
+"ger:Franz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 6,
+"S": 0,
+"Q": 5,
+"C": 0
+},
+"score": 27
 }
 ]
