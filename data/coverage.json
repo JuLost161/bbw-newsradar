@@ -2598,5 +2598,90 @@
 "C": 15
 },
 "score": 28
+},
+{
+"id": "1dbde51e5d",
+"t": "2026-12-08T05:48:20.422158+00:00",
+"title": "Steph Curry scores 47 points in return from torn oblique in Warriors' win over Pelicans",
+"bbw": "Curry explodiert bei seiner Rückkehr - Warriors überstehen Krimi in New Orleans",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:The Athletic",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 8,
+"Q": 10,
+"C": 15
+},
+"score": 68
+},
+{
+"id": "0f6e4e0471",
+"t": "2026-12-08T05:48:20.422158+00:00",
+"title": "Orlando Magic's Franz Wagner Named NBA Eastern Conference Player of the Week",
+"bbw": "Basketball - Zum zweiten Mal in seiner Karriere: Franz Wagner erhält NBA-Auszeichnung zum Spieler der Woche",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NBA.com",
+"ger:Deutschland-Bezug",
+"ger:Franz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 15
+},
+"score": 42
+},
+{
+"id": "2489174539",
+"t": "2026-12-08T05:48:20.422158+00:00",
+"title": "Warriors starters tonight at Pelicans Steph Curry Brandin Podziemski Gui Santos Yaxel Lendeborg Draymond Green",
+"bbw": "Curry explodiert bei seiner Rückkehr - Warriors überstehen Krimi in New Orleans",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Anthony Slater (Bluesky)",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 8,
+"C": 0
+},
+"score": 34
+},
+{
+"id": "8c903dd440",
+"t": "2026-12-08T05:48:20.422158+00:00",
+"title": "Golden State Warriors vs New Orleans Pelicans Dec 7, 2026 NBA Blueprint",
+"bbw": "Curry explodiert bei seiner Rückkehr - Warriors überstehen Krimi in New Orleans",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NBA.com"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 10
+},
+"score": 27
 }
 ]
