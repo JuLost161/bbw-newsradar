@@ -1543,7 +1543,8 @@
 "el-gp:Lonnie Walker IV": 55,
 "el-gp:Mckinley Wright IV": 53,
 "el-pts-de:Nick Weiler-Babb": 1442,
-"el-pts-de:Oscar da Silva": 937
+"el-pts-de:Oscar da Silva": 937,
+"pts-de:Christian Anderson": 128
 },
 "snapshots": {
 "pts": {
@@ -1891,7 +1892,8 @@
 "Maxi Kleber",
 "Daniel Theis",
 "Tristan da Silva",
-"Ariel Hukporti"
+"Ariel Hukporti",
+"Christian Anderson"
 ]
 },
 "el-pts": {
@@ -2291,6 +2293,7 @@
 "af-el-3pm-1165347": "2026-12-07",
 "af-el-gp-1079385": "2026-12-07",
 "af-el-pts-de-1077406": "2026-12-07",
-"fp-2027-02-21": "2026-12-08"
+"fp-2027-02-21": "2026-12-08",
+"ms-pts-de-christian_anderson-ariel_hukporti": "2026-12-08"
 }
 }

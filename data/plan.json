@@ -171,7 +171,7 @@
 },
 "wk50-09": {
 "id": "wk50-09",
-"t": 1796689603856,
+"t": 1796693756676,
 "datum": "2026-12-11",
 "titel": "Bent Leuchten",
 "format": "Feature",
@@ -181,7 +181,7 @@
 "comp:BBL"
 ],
 "verschoben": 1,
-"status": "",
+"status": "schreiben",
 "autor": "Julius Ostendorf",
 "prio": false,
 "seit": 0,
@@ -1098,9 +1098,14 @@
 "id": "pmxdyx5l5t16",
 "t": 1796690153361,
 "geloescht": true
+},
+"pmxe124gnyfa": {
+"id": "pmxe124gnyfa",
+"t": 1796693745967,
+"geloescht": true
 }
 },
-"since": 1796693693,
+"since": 1796693756,
 "auto_nein": [
 "auto-seo-bbl-2008405"
 ]
