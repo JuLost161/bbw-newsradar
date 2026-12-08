@@ -1,5 +1,5 @@
 {
-"since": 1796730491,
+"since": 1796730910,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -5329,6 +5329,34 @@
 "reasons": [
 "Kein News-Charakter"
 ],
+"ki": null
+},
+{
+"mid": "eNEqjRWRiyY6",
+"t": 1796730910,
+"id": "7d223ada3e",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Eurohoops"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 8.0,
+"C": 0.0
+},
+"title": "Jeanie Buss exits governor role as Lakers settle family ownership dispute",
+"score": 38,
+"done": true,
+"removed": null,
+"reasons": null,
 "ki": null
 }
 ]

@@ -3163,5 +3163,27 @@
 "C": 0
 },
 "score": 27
+},
+{
+"id": "1bb847aa26",
+"t": "2026-12-08T11:56:00.121736+00:00",
+"title": "Luka Doncic spricht über Schockmoment: \"Dann hätte ich nicht weitergespielt!\"",
+"bbw": "\"Wäre es mein linkes Bein gewesen\": Doncic gibt Einblick in Verletzungsschreck",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:SPOX",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 15
+},
+"score": 43
 }
 ]
