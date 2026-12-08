@@ -3100,5 +3100,25 @@
 "C": 0
 },
 "score": 30
+},
+{
+"id": "7b741030cf",
+"t": "2026-12-08T10:52:16.673091+00:00",
+"title": "\"They haven't been forgotten\" - Michael Jordan makes $20 million move to help former NBA players in need",
+"bbw": "Historische 20-Millionen-Dollar-Spende: Michael Jordan hilft ehemaligen NBA-Profis",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yahoo Sports"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 6,
+"C": 15
+},
+"score": 63
 }
 ]
