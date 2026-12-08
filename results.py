@@ -478,14 +478,15 @@ def run(cfg):
                 g["bbw"] = c["url"]; g["covered"] = c["tab"] == "bericht"; break
     # Kalenderspiele ohne eigene Quelle (BBL, ProA, BCL, FEC, Auslandsligen)
     own = {"nba", "euroleague", "eurocup"} | official
+    reserve_raw = []  # weniger relevante Spiele (ohne Deutsche, ProA/ProB): füllen auf der Startseite die Kachel „Wichtigste Spiele“ auf
     for c in cal:
         if c["league"] in own or not c["score"]:
             continue
         comp = BBW_COMP.get(c["league"], "Ausland")
-        if comp in ("Ausland", "G League") and not any(norm(k) in norm(c["home"] + " " + c["away"]) for k in rc["clubs_with_germans"]):
-            continue  # Auslandsligen nur, wenn ein Klub mit deutschem Spieler beteiligt ist
+        reserve_only = comp in ("Ausland", "G League") and not any(norm(k) in norm(c["home"] + " " + c["away"]) for k in rc["clubs_with_germans"])
+        # Auslandsligen nur, wenn ein Klub mit deutschem Spieler beteiligt ist – sonst nur als Reserve für die Startseite
         start = datetime.fromisoformat(c["day"]).replace(hour=19, tzinfo=BERLIN)
-        games.append({"key": "bbw-" + c["fid"], "src": "bbw", "comp": comp, "start": start.isoformat(), "state": "live" if c["live"] else "final",
+        (reserve_raw if reserve_only else games).append({"key": "bbw-" + c["fid"], "src": "bbw", "comp": comp, "start": start.isoformat(), "state": "live" if c["live"] else "final",
                       "ot": c["ot"], "home": {"name": c["home"], "short": c["home"], "score": c["score"][0], "record": ""},
                       "away": {"name": c["away"], "short": c["away"], "score": c["score"][1], "record": ""},
                       "note": c["label"].split(",", 1)[-1].strip() if comp == "Ausland" else "", "link": c["url"], "bbw": c["url"],
@@ -502,11 +503,13 @@ def run(cfg):
         if start < since:
             continue
         if g["comp"] in ("ProA", "ProB"):
+            reserve_raw.append(g)
             continue  # ProA/ProB sind für die Ergebnisliste nicht relevant
         a = assess(g, rc, G, now)
         # G League, College und Auslandsligen: nur relevant, wenn ein Deutscher gespielt hat – und nur seine Leistung zählt
         if g["comp"] in ONLY_GERMANS:
             if not any(not l["dnp"] for l in a["germans"]):
+                reserve_raw.append(g)
                 continue
             a["parts"]["S"] = a["parts"]["X"] = a["parts"]["B"] = 0
             a["parts"]["W"] = 6  # Grundwert: ein Deutscher war im Einsatz
@@ -577,8 +580,29 @@ def run(cfg):
             by_day[d].append(p)
     tops = sorted((p for v in by_day.values() for p in v), key=lambda p: -p["perf"])
     ger_team = remember_teams(ger_team)
+    # Reserve: nur laufende und beendete Spiele der letzten 30 Stunden, nach Wettbewerb (Europa vor USA-Unterbau), höchstens 15
+    rang = {"Ausland": 0, "ProA": 1, "G League": 2, "NCAA": 3, "ProB": 4}
+    reserve = []
+    # Dubletten raus (dasselbe Spiel aus Ligaquelle und BBW-Kalender, falsch einsortierte NBA-Spiele im Kalender): Ligaquelle gewinnt
+    seen = [(tokens(x["home"]["name"]), tokens(x["away"]["name"])) for x in out]
+    dup = lambda h, a: any((h & sh and a & sa) or (h & sa and a & sh) for sh, sa in seen)
+    for g in sorted(reserve_raw, key=lambda g: g.get("src") == "bbw"):
+        th, ta = tokens(g["home"]["name"]), tokens(g["away"]["name"])
+        if not th or not ta or dup(th, ta):
+            continue
+        seen.append((th, ta))
+        try:
+            st = datetime.fromisoformat(g["start"].replace("Z", "+00:00"))
+        except Exception:
+            continue
+        if st < now - timedelta(hours=30) or g.get("state") not in ("final", "live", "in"):
+            continue
+        reserve.append({"key": g["key"], "comp": g["comp"], "state": g["state"], "start": g["start"], "ot": g.get("ot", False), "reserve": True,
+                        "home": {k: g["home"].get(k, "") for k in ("name", "short", "score")}, "away": {k: g["away"].get(k, "") for k in ("name", "short", "score")},
+                        "note": g.get("note", ""), "link": g.get("link") or g.get("bbw") or "", "score": 0})
+    reserve.sort(key=lambda g: (rang.get(g["comp"], 5), g["start"]))
     return {"results": out[: rc["max_games"]], "germanLines": germans, "topLines": tops, "upcoming": preview(rc, ger_team, star_team),
-            "resultSources": status}
+            "reserve": reserve[:15], "resultSources": status}
 
 
 def remember_teams(ger_team, days=45):

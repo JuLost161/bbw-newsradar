@@ -1313,15 +1313,22 @@ function stGames(){if(!D)return{gs:[],t:'Spiele'};const ok=g=>g.state==='final'|
   const up=(D.upcoming||[]).filter(u=>!da.has(u.key)&&new Date(u.start)>Date.now()&&new Date(u.start)-Date.now()<=4*36e5).sort((a,b)=>new Date(a.start)-new Date(b.start)).slice(0,3)
     .map(u=>({key:u.key,comp:u.comp,state:'pre',start:u.start,link:u.link,home:T(u.home),away:T(u.away),de:u.germans.home.concat(u.germans.away)}));
   gs=gs.slice(0,8-up.length).concat(up);
+  // Stufe 4: zu wenig? Weniger relevante Spiele von heute (Auslandsligen, ProA, G League, College ohne Deutsche)
+  if(gs.length<5)gs=gs.concat((D.reserve||[]).filter(g=>stTag(g)===heute&&!gs.some(x=>x.key===g.key)).slice(0,5-gs.length));
+  // Stufe 5: immer noch zu wenig? Die nächsten Spiele später am Tag (über die vier Stunden hinaus), mit Anwurfzeit
+  if(gs.length<5){const da2=new Set(gs.map(g=>g.key));gs=gs.concat((D.upcoming||[]).filter(u=>!da2.has(u.key)&&new Date(u.start)>Date.now()&&stBd(u.start)===heute).sort((a,b)=>new Date(a.start)-new Date(b.start)).slice(0,5-gs.length)
+    .map(u=>({key:u.key,comp:u.comp,state:'pre',spaet:true,start:u.start,link:u.link,home:T(u.home),away:T(u.away),de:u.germans.home.concat(u.germans.away)})))}
   return{gs,t:'Wichtigste Spiele',mix:true}}
 const stNewsRow=x=>`<a class="stn${x.breaking?' brk':''}" href="${esc(safeUrl(x.link))}" target="_blank" rel="noopener"><span class="s">${x.breaking?'!':x.score}</span><span class="t">${esc(x.aiTitle||x.title)}</span><small>${esc([x.source,ago(Date.now()-x.newestH*36e5),x.comp].filter(Boolean).join(' · '))}</small></a>`;
+// Auslandsligen: Kürzel aus dem Liganamen
+const stLiga=n=>{const m=[[/s(ü|u)per lig/i,'BSL'],[/aba/i,'ABA'],[/lega basket|serie a/i,'LBA'],[/endesa|acb/i,'ACB'],[/winner|ligat/i,'ISR'],[/lnb|betclic|pro a/i,'LNB'],[/vtb/i,'VTB'],[/greek|stoiximan|basket league/i,'GBL'],[/lkl|lietuv/i,'LKL'],[/plk|orlen/i,'PLK']].find(([r])=>r.test(n||''));return m?m[1]:(n||'Ausl').slice(0,4)};
 const stPlLogo=p=>p.comp==='NCAA'?`<span class="tlg stcol" title="${esc(p.team)} (College)">🎓</span>`:tLogo(p.team,p.logo);
 const stPlRow=p=>`<div class="stp${p.de?' de':''}"><span>${stPlLogo(p)}<b>${esc(p.name)}</b> <small style="display:inline;color:var(--mute)">${esc(p.team)}</small></span><span class="tg">${esc(p.tag||p.pts+' PTS')}</span><small>${esc(p.text)} · ${stLive(p)?'<span class="stlive">läuft</span> '+esc(p.result||'')+' gegen '+esc(p.opp||''):(p.won?'Sieg':'Niederlage')+' '+esc(p.result||'')+' gegen '+esc(p.opp||'')}</small></div>`;
 // Spiel läuft noch: kein Sieg/Niederlage, sondern „läuft“ mit Zwischenstand
 const stLive=p=>{const g=D&&D.results.find(r=>r.key===p.key);return !!g&&g.state!=='final'};
 // einheitlich: [Wettbewerb] Gast/Heim links mit Logo · Ergebnis mittig · Heim/Gast rechts mit Logo; Sieger fett, Deutsche darunter
 function stGameRow(g,mix){const us=g.comp==='NBA'||g.comp==='NCAA'||g.comp==='G League'||g.comp==='WNBA',L=us?g.away:g.home,R=us?g.home:g.away;
-  const de=(D.germanLines||[]).filter(p=>p.key===g.key&&!p.dnp),c=g.comp==='Nationalteam'?'Nationalteams':g.comp,lg=LOGO[c];
+  const de=(D.germanLines||[]).filter(p=>p.key===g.key&&!p.dnp),c=g.comp==='Nationalteam'?'Nationalteams':g.comp==='Ausland'?stLiga(g.note):g.comp,lg=LOGO[c];
   const pre=g.state==='pre',live=g.state!=='final'&&!pre,wl=!live&&!pre&&L.score>R.score,wr=!live&&!pre&&R.score>L.score;
   if(pre&&g.de&&g.de.length)de.push(...g.de.map(n=>({name:n,pts:''})));
   return `<a class="stg${de.length?' de':''}${mix?' mix':''}" href="${esc(safeUrl(g.link||''))}" target="_blank" rel="noopener">${mix?(lg?`<span class="lg lg-${lg[0]}">${lg[1]}</span>`:`<span class="lg wlgx">${esc(c.slice(0,4))}</span>`):''}`
