@@ -332,6 +332,90 @@ def learn_from_entries(cfg, db):
     return added
 
 
+UMSETZUNG = os.path.join(HERE, "data", "umsetzung.json")
+
+
+def umsetzung_lernen(cfg, db, vor=None):
+    """Lernen aus dem, was die Redaktion tatsächlich umsetzt – und was nicht (kind „thema“, je Thema ein Ereignis „umg-…“,
+    das bei geändertem Ausgang neu geschrieben wird; die neueste Note zählt):
+    - erschienen (Artikel online oder Artikel-ID eingetragen, Stand „fertig“)          -> wie Note 1
+    - Termin seit 2 Tagen vorbei, nichts erschienen                                  -> wie Note 4 (leicht negativ:
+      oft fehlt nur die Zeit, darum kein hartes Urteil)
+    - mindestens dreimal verschoben und nicht erschienen                             -> wie Note 4
+    - Idee ins Archiv gelegt (bewusst nicht gemacht)                                 -> wie Note 5
+    - KI-Vorschlag an mindestens 3 Tagen gezeigt, nie übernommen, nie bewertet       -> wie Note 4
+    Zusätzlich je Merkmal (Format, Wettbewerb, Typ …) die Umsetzungsquote für die Übersicht (data/umsetzung.json)."""
+    import feedback
+    th = load(THEMEN, {})
+    stars = {f[5:] for x in th.get("themen", []) for f in x.get("feat", []) if f.startswith("star:") and " " in f} | {k for k in cfg.get("stars", {}) if " " in k}
+    fb = feedback.load()
+    letzt = {}
+    for ev in fb["events"]:
+        if str(ev.get("mid", "")).startswith("umg-"):
+            letzt[ev["mid"]] = ev.get("grade")
+    st = load(UMSETZUNG, {"gezeigt": {}, "quote": {}})
+    heute = TODAY.isoformat()
+    vorbei = (TODAY - timedelta(days=2)).isoformat()
+    neu, ausgang = 0, {}
+    def schreib(mid, eid, grade, feat, titel):
+        nonlocal neu
+        if letzt.get(mid) == grade:
+            return
+        fb["events"].append({"mid": mid, "t": int(time.time()), "id": eid, "kind": "thema", "grade": grade, "label": None, "comment": "",
+                             "feat": feat, "parts": {}, "title": titel, "score": None, "done": None, "removed": None, "reasons": None, "ki": None})
+        letzt[mid] = grade
+        neu += 1
+    for e in db.get("eintraege", {}).values():
+        if e.get("geloescht") or not e.get("titel"):
+            continue
+        feat = list(dict.fromkeys([f for f in (e.get("feat") or []) + entry_features(cfg, e, stars) if not f.startswith("quelle:")]))
+        if not any(f.startswith("fmt:") for f in feat):
+            feat = feat + ["fmt:" + fmt_norm(e.get("format") or "Feature")]
+        eid = e.get("ki") or e["id"]   # übernommene Vorschläge lernen unter der Vorschlags-ID (gleiche Merkmale wie beim Vorschlagen)
+        d = e.get("datum", "")
+        if e.get("online") or e.get("artikel") and d and d <= heute or e.get("status") == "fertig":
+            g, k = 1, "erschienen"
+        elif d == "archiv":
+            g, k = 5, "archiviert"
+        elif re.match(r"\d{4}-", d) and d <= vorbei:
+            g, k = 4, "liegen geblieben"
+        elif (e.get("verschoben") or 0) >= 3:
+            g, k = 4, "oft verschoben"
+        else:
+            continue   # noch offen oder in der Themenfindung: kein Urteil
+        schreib("umg-" + e["id"], eid, g, feat, e["titel"])
+        ausgang[e["id"]] = (k, feat)
+    # Vorschläge, die gezeigt, aber nie genommen wurden
+    genommen = {e.get("ki") for e in db.get("eintraege", {}).values() if e.get("ki")}
+    bewertet = {k for k, v in feedback.latest(fb).items() if v.get("kind") == "thema"}
+    gz = st.get("gezeigt", {})
+    for x in (vor or {}).get(heute, []):
+        if x.get("typ") in ("SEO", "Nachdreh") or x.get("format") in ("SEO", "Nachdreh"):
+            continue
+        g = gz.setdefault(x["id"], {"tage": [], "feat": x.get("feat", []), "titel": x.get("titel", "")})
+        if heute not in g["tage"]:
+            g["tage"] = (g["tage"] + [heute])[-10:]
+    for sid, g in gz.items():
+        if len(g["tage"]) >= 3 and sid not in genommen and sid not in bewertet:
+            schreib("umg-sug-" + sid, sid, 4, g["feat"], g["titel"])
+    st["gezeigt"] = {k: v for k, v in gz.items() if v["tage"] and v["tage"][-1] >= (TODAY - timedelta(days=30)).isoformat()}
+    # Umsetzungsquote je Merkmal (gleitend über alle bisher entschiedenen Themen)
+    q = st.get("quote", {})
+    erledigt = st.setdefault("entschieden", {})
+    for eid, (k, feat) in ausgang.items():
+        erledigt[eid] = {"k": k, "feat": [f for f in feat if re.match(r"(fmt|comp|typ):", f)], "t": int(time.time())}
+    q = defaultdict(lambda: [0, 0])
+    for v in erledigt.values():
+        for f in v["feat"]:
+            q[f][0 if v["k"] == "erschienen" else 1] += 1
+    st["quote"] = {f: {"erschienen": a, "nicht": b, "quote": round(a / (a + b), 2)} for f, (a, b) in sorted(q.items()) if a + b >= 3}
+    os.makedirs(os.path.dirname(UMSETZUNG), exist_ok=True)
+    json.dump(st, open(UMSETZUNG, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    if neu:
+        json.dump(fb, open(feedback.PATH, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    return neu, st["quote"]
+
+
 # ---------------------------------------------------------------- Saison-Fahrplan (wiederkehrende Serien)
 SAISON = os.path.join(HERE, ".cache", "saison.json")
 ANKER_NAME = {"nba_start": "NBA-Saisonstart", "nba_mitte": "Hälfte der NBA-Hauptrunde", "nba_ende": "Ende der NBA-Hauptrunde", "play_in": "Play-In",
@@ -1183,6 +1267,11 @@ def run():
     start = min(TODAY.replace(day=1), TODAY - timedelta(days=TODAY.weekday()))
     days = [(start + timedelta(days=k)).isoformat() for k in range((month_end(TODAY, 1) - start).days + 1)]  # aktueller und nächster Monat
     vor = suggestions(cfg, [d for d in days if d >= TODAY.isoformat()], games, feed, load(EREIG, {}), load(THEMEN, {}), L)
+    try:  # was wir umsetzen und was nicht, fließt in den nächsten Lauf ein
+        umg, quote = umsetzung_lernen(cfg, db, vor)
+    except Exception as e:
+        umg, quote = 0, {}
+        print("Themenplan: Lernen aus der Umsetzung fehlgeschlagen:", str(e)[:120])
     past = past_games(feed)
     # vergangene Spiele (mit Ergebnis) bleiben stehen, angesetzte kommen dazu
     misch = lambda d: sorted((past.get(d) or []) + [g for g in (games.get(d) or []) if g["key"] not in {x["key"] for x in past.get(d) or []}], key=lambda g: (g.get("zeit") or "99", -(g.get("score") or 0)))
@@ -1219,7 +1308,7 @@ def run():
             g["lh"], g["la"] = logo_for(g["home"], g["comp"], lg, idx), logo_for(g["away"], g["comp"], lg, idx)
     os.makedirs(os.path.dirname(DATA), exist_ok=True)
     json.dump(db, open(DATA, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
-    out = {"stand": NOW.isoformat(timespec="minutes"), "formate": FORMATE, "autoren": cfg.get("autoren", []), "tage": tage, "nba_relevant": top[2], "ziel_regex": zr, "nba_regex": r"\bnba\b|" + nba_re + "".join("|\\b%s\\b" % x for x in nba_namen(feed)),
+    out = {"stand": NOW.isoformat(timespec="minutes"), "formate": FORMATE, "autoren": cfg.get("autoren", []), "tage": tage, "umsetzung": {"neu": umg, "quote": quote}, "nba_relevant": top[2], "ziel_regex": zr, "nba_regex": r"\bnba\b|" + nba_re + "".join("|\\b%s\\b" % x for x in nba_namen(feed)),
            "eintraege": sorted([e for e in db["eintraege"].values() if not e.get("geloescht")], key=lambda e: (e["datum"], e["t"])),
            "geloescht": [e["id"] for e in db["eintraege"].values() if e.get("geloescht")],
            # eigene Schlagzeilen (nur Titel, Datum, ID) für die Doppel-Warnung beim Eintragen
