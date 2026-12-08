@@ -1,5 +1,5 @@
 {
-"since": 1796724134,
+"since": 1796730491,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -5271,6 +5271,64 @@
 "done": null,
 "removed": null,
 "reasons": null,
+"ki": null
+},
+{
+"mid": "EUvtfRNTiIJX",
+"t": 1796730119,
+"id": "4bf7dd792b",
+"kind": "news",
+"grade": 6,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Sportando"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 7.0,
+"C": 0.0
+},
+"title": "Le 10 migliori giocate della notte NBA | 7 dicembre 2026",
+"score": 36,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "vDsnpU973e1z",
+"t": 1796730491,
+"id": "78d56bbb05",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "Gestrichen: Kein News-Charakter",
+"feat": [
+"comp:EuroLeague",
+"type:Spiel",
+"src:AS (Baloncesto)"
+],
+"parts": {
+"G": 0.0,
+"K": 11.0,
+"T": 8.0,
+"S": 0.0,
+"Q": 4.0,
+"C": 0.0
+},
+"title": "Barcelona - iLerna Lleida, en directo: Liga Endesa de baloncesto 2026-27 en vivo hoy",
+"score": 34,
+"done": null,
+"removed": true,
+"reasons": [
+"Kein News-Charakter"
+],
 "ki": null
 }
 ]
