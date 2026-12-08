@@ -1,0 +1,422 @@
+{
+"gezeigt": {
+"th-tm-orlandomagic-we": {
+"tage": [
+"2026-12-08"
+],
+"feat": [
+"typ:team",
+"fmt:Analyse",
+"team:Orlando Magic",
+"comp:NBA",
+"lage:wende",
+"ger:Franz Wagner",
+"ger:Tristan da Silva",
+"news:heiss"
+],
+"titel": "Orlando Magic im Aufwind: Vier Siege in Folge – wie weit trägt der Lauf?"
+},
+"th-st-stephencurry": {
+"tage": [
+"2026-12-08"
+],
+"feat": [
+"typ:geschichte",
+"fmt:Analyse",
+"star:Stephen Curry",
+"comp:NBA",
+"news:heiss"
+],
+"titel": "Curry-Comeback mit 47 Punkten: Was die Gala für die Warriors bedeutet"
+},
+"th-tm-recoletassaludsanp-kr": {
+"tage": [
+"2026-12-08"
+],
+"feat": [
+"typ:team",
+"fmt:Analyse",
+"team:Recoletas Salud San Pablo Burgos",
+"comp:EuroCup",
+"lage:krise",
+"ger:Christian Sengfelder"
+],
+"titel": "Sengfelders Burgos in der Krise: Sieben Pleiten in Folge im EuroCup"
+},
+"th-tm-ldlcasvelvilleurba-kr": {
+"tage": [
+"2026-12-08"
+],
+"feat": [
+"typ:team",
+"fmt:Analyse",
+"team:LDLC ASVEL Villeurbanne",
+"comp:EuroLeague",
+"lage:krise"
+],
+"titel": "ASVEL im freien Fall: Sechs Niederlagen in Folge – was läuft schief?"
+},
+"iv-ms-el-pts-de-dylan_osetkowski-": {
+"tage": [
+"2026-12-08"
+],
+"feat": [
+"typ:person",
+"fmt:Interview",
+"ger:Dylan Osetkowski",
+"anlass:meilenstein"
+],
+"titel": "Interview anfragen: Dylan Osetkowski – knackt die 500-Punkte-Marke (12.12.)"
+},
+"th-ni-kifranzwagnermit37": {
+"tage": [
+"2026-12-08"
+],
+"feat": [
+"typ:slide",
+"fmt:Slide",
+"idee:neu",
+"idee:kifranzwagnermit37",
+"comp:NBA",
+"news:heiss"
+],
+"titel": "Franz Wagner mit 37 Punkten: Die besten Einzelspiele deutscher NBA-Spieler"
+},
+"th-ni-kivongiannisbisdon": {
+"tage": [
+"2026-12-08"
+],
+"feat": [
+"typ:slide",
+"fmt:Slide",
+"idee:neu",
+"idee:kivongiannisbisdon",
+"comp:NBA",
+"news:heiss"
+],
+"titel": "Von Giannis bis Doncic: MVPs und Superstars, die per Trade das Team wechselten"
+},
+"th-ni-verletzt": {
+"tage": [
+"2026-12-08"
+],
+"feat": [
+"typ:slide",
+"fmt:Slide",
+"idee:neu",
+"idee:verletzt",
+"comp:NBA"
+],
+"titel": "Verletzungsmonitor: Diese Stars fehlen gerade"
+},
+"th-st-deutschlandbezug": {
+"tage": [
+"2026-12-08"
+],
+"feat": [
+"typ:geschichte",
+"fmt:Analyse",
+"star:Deutschland-Bezug",
+"comp:NBA",
+"news:heiss"
+],
+"titel": "Franz Wagner ist Spieler der Woche: Was die Auszeichnung über seine Form verrät"
+},
+"th-dylanosetkowski-int": {
+"tage": [
+"2026-12-08"
+],
+"feat": [
+"typ:person",
+"fmt:Interview",
+"ger:Dylan Osetkowski",
+"comp:Ausland",
+"anlass",
+"luecke:hoch",
+"form:stark"
+],
+"titel": "Dylan Osetkowski im Interview: Was hinter der 500-Punkte-Marke steckt"
+},
+"th-tm-laclippers-kr": {
+"tage": [
+"2026-12-08"
+],
+"feat": [
+"typ:team",
+"fmt:Analyse",
+"team:LA Clippers",
+"comp:NBA",
+"lage:krise"
+],
+"titel": "Clippers-Absturz bei 5-17: Vom Favoriten zum Sorgenkind der NBA"
+},
+"th-tm-parisbasketball-we": {
+"tage": [
+"2026-12-08"
+],
+"feat": [
+"typ:team",
+"fmt:Analyse",
+"team:Paris Basketball",
+"comp:EuroLeague",
+"lage:wende",
+"news:heiss"
+],
+"titel": "Paris Basketball nicht zu stoppen: Acht Siege in Folge – wie gut ist das Team?"
+},
+"th-ni-kiwembyauftiteljag": {
+"tage": [
+"2026-12-08"
+],
+"feat": [
+"typ:slide",
+"fmt:Slide",
+"idee:neu",
+"idee:kiwembyauftiteljag",
+"comp:NBA"
+],
+"titel": "Wemby auf Titeljagd? Alle Sieger und MVPs des NBA Cups"
+},
+"th-st-lebron": {
+"tage": [
+"2026-12-08"
+],
+"feat": [
+"typ:geschichte",
+"fmt:Analyse",
+"star:LeBron",
+"comp:NBA",
+"news:heiss"
+],
+"titel": "LeBron: Einordnung der Lage"
+},
+"th-st-haliburton": {
+"tage": [
+"2026-12-08"
+],
+"feat": [
+"typ:geschichte",
+"fmt:Analyse",
+"star:Haliburton",
+"comp:NBA",
+"news:heiss"
+],
+"titel": "Haliburton: Einordnung der Lage"
+},
+"th-ni-mvp": {
+"tage": [
+"2026-12-08"
+],
+"feat": [
+"typ:slide",
+"fmt:Slide",
+"idee:neu",
+"idee:mvp",
+"comp:NBA"
+],
+"titel": "MVP-Ranking: Wer im Rennen vorne liegt"
+},
+"th-st-wembanyama": {
+"tage": [
+"2026-12-08"
+],
+"feat": [
+"typ:geschichte",
+"fmt:Analyse",
+"star:Wembanyama",
+"comp:NBA",
+"news:heiss"
+],
+"titel": "Wembanyama: Einordnung der Lage"
+},
+"th-moritzwagner-ana": {
+"tage": [
+"2026-12-08"
+],
+"feat": [
+"typ:person",
+"fmt:Analyse",
+"ger:Moritz Wagner",
+"comp:NBA",
+"news:heiss"
+],
+"titel": "Moritz Wagner: Was hinter der Entwicklung steckt"
+},
+"th-st-tradedeadline": {
+"tage": [
+"2026-12-08"
+],
+"feat": [
+"typ:geschichte",
+"fmt:Analyse",
+"star:Trade Deadline",
+"comp:NBA"
+],
+"titel": "Trade Deadline: Einordnung der Lage"
+},
+"th-st-nbaeurope": {
+"tage": [
+"2026-12-08"
+],
+"feat": [
+"typ:geschichte",
+"fmt:Kommentar",
+"star:NBA Europe",
+"comp:NBA"
+],
+"titel": "NBA Europe gegen EuroLeague: Warum eine Einigung in weite Ferne rückt"
+},
+"th-sl-1207395": {
+"tage": [
+"2026-12-08"
+],
+"feat": [
+"typ:slide",
+"fmt:Slide-Update",
+"liste:pts-de",
+"liga:NBA"
+],
+"titel": "Deutsche All-Time Scoring List (1207395) auffrischen"
+},
+"th-mathieugrujicic-int": {
+"tage": [
+"2026-12-08"
+],
+"feat": [
+"typ:person",
+"fmt:Interview",
+"ger:Mathieu Grujicic",
+"comp:NCAA"
+],
+"titel": "Mathieu Grujicic im Gespräch"
+},
+"th-dennisschroder-ana": {
+"tage": [
+"2026-12-08"
+],
+"feat": [
+"typ:person",
+"fmt:Analyse",
+"ger:Dennis Schroder",
+"comp:NBA"
+],
+"titel": "Dennis Schroder: Was hinter der Entwicklung steckt"
+},
+"th-hannessteinbach-ana": {
+"tage": [
+"2026-12-08"
+],
+"feat": [
+"typ:person",
+"fmt:Analyse",
+"ger:Hannes Steinbach",
+"comp:G League",
+"form:stark"
+],
+"titel": "Hannes Steinbach: Was hinter der Entwicklung steckt"
+}
+},
+"quote": {
+"comp:BBL": {
+"erschienen": 3,
+"nicht": 0,
+"quote": 1.0
+},
+"comp:NBA": {
+"erschienen": 4,
+"nicht": 0,
+"quote": 1.0
+},
+"fmt:Feature": {
+"erschienen": 5,
+"nicht": 0,
+"quote": 1.0
+},
+"typ:geschichte": {
+"erschienen": 3,
+"nicht": 0,
+"quote": 1.0
+},
+"typ:team": {
+"erschienen": 3,
+"nicht": 0,
+"quote": 1.0
+}
+},
+"entschieden": {
+"wk50-00": {
+"k": "erschienen",
+"feat": [
+"comp:NBA",
+"typ:team",
+"fmt:Analyse"
+],
+"t": 1796725730
+},
+"wk50-01": {
+"k": "erschienen",
+"feat": [
+"comp:BBL",
+"typ:team",
+"fmt:Feature"
+],
+"t": 1796725730
+},
+"wk50-02": {
+"k": "erschienen",
+"feat": [
+"comp:NBA",
+"typ:team",
+"fmt:Feature"
+],
+"t": 1796725730
+},
+"wk50-03": {
+"k": "erschienen",
+"feat": [
+"comp:EuroLeague",
+"typ:slide",
+"fmt:Slide",
+"fmt:Slide-Update"
+],
+"t": 1796725730
+},
+"wk50-04": {
+"k": "erschienen",
+"feat": [
+"comp:NBA",
+"typ:geschichte",
+"fmt:Feature"
+],
+"t": 1796725730
+},
+"wk50-06": {
+"k": "erschienen",
+"feat": [
+"comp:NBA",
+"typ:slide",
+"fmt:Slide",
+"fmt:Slide-Update"
+],
+"t": 1796725730
+},
+"wk50-07": {
+"k": "erschienen",
+"feat": [
+"comp:BBL",
+"typ:geschichte",
+"fmt:Feature"
+],
+"t": 1796725730
+},
+"wk50-09": {
+"k": "erschienen",
+"feat": [
+"comp:BBL",
+"typ:geschichte",
+"fmt:Feature"
+],
+"t": 1796725730
+}
+}
+}

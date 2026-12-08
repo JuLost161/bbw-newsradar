@@ -464,7 +464,7 @@
 },
 "loop-1fb770ac": {
 "id": "loop-1fb770ac",
-"t": 1796689184563,
+"t": 1796725565292,
 "datum": "speicher",
 "titel": "Bent Leuchten über College und BBL-Rückkehr (plus Rostock im EuroCup)",
 "format": "Interview",
@@ -474,7 +474,7 @@
 "comp:BBL"
 ],
 "verschoben": 0,
-"status": "unautorisiert",
+"status": "autorisiert",
 "autor": "Julius Ostendorf",
 "prio": false,
 "seit": 0,
@@ -1105,7 +1105,7 @@
 "geloescht": true
 }
 },
-"since": 1796723606,
+"since": 1796725565,
 "auto_nein": [
 "auto-seo-bbl-2008405"
 ]

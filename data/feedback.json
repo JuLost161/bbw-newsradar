@@ -4731,6 +4731,180 @@
 "removed": null,
 "reasons": null,
 "ki": null
+},
+{
+"mid": "umg-wk50-00",
+"t": 1796725730,
+"id": "wk50-00",
+"kind": "thema",
+"grade": 1,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"typ:team",
+"fmt:Analyse",
+"team:Denver Nuggets",
+"lage:krise"
+],
+"parts": {},
+"title": "Die Nuggets-Krise",
+"score": null,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "umg-wk50-01",
+"t": 1796725730,
+"id": "wk50-01",
+"kind": "thema",
+"grade": 1,
+"label": null,
+"comment": "",
+"feat": [
+"comp:BBL",
+"typ:team",
+"fmt:Feature",
+"lage:krise"
+],
+"parts": {},
+"title": "Abstiegskampf in der BBL",
+"score": null,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "umg-wk50-02",
+"t": 1796725730,
+"id": "wk50-02",
+"kind": "thema",
+"grade": 1,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"typ:team",
+"fmt:Feature",
+"team:Orlando Magic"
+],
+"parts": {},
+"title": "Magic aktuell",
+"score": null,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "umg-wk50-03",
+"t": 1796725730,
+"id": "wk50-03",
+"kind": "thema",
+"grade": 1,
+"label": null,
+"comment": "",
+"feat": [
+"comp:EuroLeague",
+"typ:slide",
+"fmt:Slide",
+"fmt:Slide-Update"
+],
+"parts": {},
+"title": "Beste europäische Scorer",
+"score": null,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "umg-wk50-04",
+"t": 1796725730,
+"id": "wk50-04",
+"kind": "thema",
+"grade": 1,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"typ:geschichte",
+"fmt:Feature"
+],
+"parts": {},
+"title": "REPUB: Legende Larry Bird",
+"score": null,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "umg-wk50-06",
+"t": 1796725730,
+"id": "wk50-06",
+"kind": "thema",
+"grade": 1,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"typ:slide",
+"fmt:Slide",
+"fmt:Slide-Update"
+],
+"parts": {},
+"title": "Beste aktive Shotblocker",
+"score": null,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "umg-wk50-07",
+"t": 1796725730,
+"id": "wk50-07",
+"kind": "thema",
+"grade": 1,
+"label": null,
+"comment": "",
+"feat": [
+"comp:BBL",
+"typ:geschichte",
+"fmt:Feature"
+],
+"parts": {},
+"title": "Lars Masell",
+"score": null,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "umg-wk50-09",
+"t": 1796725730,
+"id": "wk50-09",
+"kind": "thema",
+"grade": 1,
+"label": null,
+"comment": "",
+"feat": [
+"comp:BBL",
+"typ:geschichte",
+"fmt:Feature"
+],
+"parts": {},
+"title": "Bent Leuchten",
+"score": null,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
 }
 ]
 }
