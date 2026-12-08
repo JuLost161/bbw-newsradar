@@ -3718,22 +3718,43 @@
 "text": "Laut The Athletic sorgt Jordan Dumars, Sohn von Pelicans-Basketballchef Joe Dumars, intern für Unmut. Der 35-Jährige soll mit jungen Spielern feiern gehen und sich in Vertragsgespräche eingemischt haben. Dabei predigt sein Vater seit seinem Amtsantritt Disziplin."
 },
 {
+"url": "bbw:1279258",
+"title": "Trotz Schwächephasen: Frankfurt gewinnt dank Mintz-Gala in Litauen",
+"datum": "2026-12-08",
+"typ": "FixtureReport",
+"text": "Die Skyliners Frankfurt haben im EuroCup im litauischen Siauliai einen knappen, aber dennoch verdienten Erfolg feiern können. Dabei überstanden die Hessen eine schwächere Phase zu Beginn des letzten Viertels. Großen Anteil am Sieg hatte Judah Mintz."
+},
+{
 "url": "https://www.basketball-world.news/artikel/iisalo-schwaermt-von-wemby-vielleicht-die-beste-saison-aller-zeiten-1279274",
 "title": "Iisalo schwärmt von Wemby: \"Vielleicht die beste Saison aller Zeiten\"",
 "datum": "2026-12-08",
 "typ": "Article",
-"text": ""
+"text": "Vor dem Halbfinale im NBA Cup hebt Grizzlies-Coach Tuomas Iisalo Victor Wembanyama auf eine historische Stufe. Den Druck schiebt der frühere BBL-Erfolgstrainer zugleich klar den San Antonio Spurs zu - sein Überraschungsteam habe nichts zu verlieren."
 },
 {
 "url": "https://www.basketball-world.news/artikel/entscheidung-ueber-nba-expansion-naht-walmart-erbin-wohl-vor-zuschlag-fuer-las-vegas-1279279",
 "title": "Entscheidung über NBA-Expansion naht: Walmart-Erbin wohl vor Zuschlag für Las Vegas",
 "datum": "2026-12-08",
 "typ": "Article",
-"text": ""
+"text": "Die NBA steht offenbar kurz vor der Vergabe ihres Expansionsteams in Las Vegas. Favoriten sind laut ESPN Walmart-Erbin Nancy Walton Laurie und ihr Ehemann Bill Laurie. Der Preis würde inklusive neuer Arena im zweistelligen Milliardenbereich liegen."
 },
 {
 "url": "https://www.basketball-world.news/artikel/visaprobleme-ex-nba-champion-mills-sitzt-in-den-usa-fest-1279288",
 "title": "Visaprobleme: Ex-NBA-Champion Mills sitzt in den USA fest",
+"datum": "2026-12-08",
+"typ": "Article",
+"text": "ASVEL Villeurbanne muss in der EuroLeague wohl ein weiteres Spiel ohne Patty Mills auskommen. Der Australier steckt wegen eines Visaproblems in den USA fest. Ausgerechnet der beste Scorer fehlt dem Tabellenvorletzten damit im Kampf um den Anschluss."
+},
+{
+"url": "https://www.basketball-world.news/videos/highlights-von-bc-siauliai-skyliners-frankfurt-1279301",
+"title": "Highlights von BC Siauliai - Skyliners Frankfurt",
+"datum": "2026-12-08",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/videos/highlights-von-neptunas-klaipeda-chemnitz-99ers-1279316",
+"title": "Highlights von Neptunas Klaipeda - Chemnitz 99ers",
 "datum": "2026-12-08",
 "typ": "Article",
 "text": ""
@@ -4271,7 +4292,7 @@
 "LeBron": {
 "2026-12-07": 12,
 "2026-12-08": 13,
-"2026-12-09": 4
+"2026-12-09": 5
 },
 "Banchero": {
 "2026-12-07": 5
@@ -4279,7 +4300,7 @@
 "Paolo Banchero": {
 "2026-12-07": 5,
 "2026-12-08": 2,
-"2026-12-09": 2
+"2026-12-09": 3
 },
 "Giannis": {
 "2026-12-07": 3,
@@ -4305,7 +4326,7 @@
 "Stephen Curry": {
 "2026-12-07": 27,
 "2026-12-08": 32,
-"2026-12-09": 16
+"2026-12-09": 17
 },
 "Jalen Brunson": {
 "2026-12-07": 5,
@@ -4321,7 +4342,7 @@
 "Anthony Davis": {
 "2026-12-07": 12,
 "2026-12-08": 31,
-"2026-12-09": 11
+"2026-12-09": 21
 },
 "Wemby": {
 "2026-12-07": 1,
@@ -4356,7 +4377,7 @@
 "Isaiah Hartenstein": {
 "2026-12-07": 2,
 "2026-12-08": 3,
-"2026-12-09": 3
+"2026-12-09": 4
 },
 "Hartenstein": {
 "2026-12-07": 1
@@ -4469,7 +4490,7 @@
 "Haliburton": {
 "2026-12-07": 1,
 "2026-12-08": 15,
-"2026-12-09": 13
+"2026-12-09": 14
 },
 "Bundestrainer": {
 "2026-12-08": 1,
@@ -4487,7 +4508,7 @@
 },
 "Expansion": {
 "2026-12-08": 10,
-"2026-12-09": 10
+"2026-12-09": 11
 },
 "ProA": {
 "2026-12-08": 1,

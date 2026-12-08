@@ -4981,5 +4981,47 @@
 "C": 15
 },
 "score": 77
+},
+{
+"id": "54c31405a7",
+"t": "2026-12-08T23:19:16.457212+00:00",
+"title": "New NBA Trade Rumors on Warriors 'Intensely' Looking at Moves amid Anthony Davis Links",
+"bbw": "Nächster Mega-Trade? Davis wohl vor erneutem Wechsel",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Bleacher Report",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 7,
+"C": 15
+},
+"score": 49
+},
+{
+"id": "ef25001f3e",
+"t": "2026-12-08T23:19:16.457212+00:00",
+"title": "Raptors Cautiously Waiting to Make Major Move Despite Anthony Davis Rumors",
+"bbw": "Nächster Mega-Trade? Davis wohl vor erneutem Wechsel",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Sports Illustrated",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 4,
+"C": 15
+},
+"score": 48
 }
 ]
