@@ -2472,5 +2472,50 @@
 "C": 6
 },
 "score": 27
+},
+{
+"id": "68f4a33c52",
+"t": "2026-12-08T04:41:21.252989+00:00",
+"title": "Scottie Barnes' 54 points tie Raptors record, pass Luka Dončić's for NBA season high",
+"bbw": "NBA - Dennis Schröder gibt Hornets-Comeback - Gala von Scottie Barnes rettet die Raptors",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:The Athletic",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 8,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 10,
+"C": 15
+},
+"score": 59
+},
+{
+"id": "4ece85a496",
+"t": "2026-12-08T04:41:21.252989+00:00",
+"title": "NBA Roundup: Injury-hit Heat fall without Giannis; Curry, Schroder return",
+"bbw": "NBA - Dennis Schröder gibt Hornets-Comeback - Gala von Scottie Barnes rettet die Raptors",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Eurohoops",
+"ger:Schröder",
+"star:Curry",
+"star:Giannis"
+],
+"parts": {
+"G": 32,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 8,
+"C": 0
+},
+"score": 58
 }
 ]
