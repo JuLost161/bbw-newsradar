@@ -2894,5 +2894,25 @@
 "C": 0
 },
 "score": 31
+},
+{
+"id": "6978c564d1",
+"t": "2026-12-08T07:58:36.313983+00:00",
+"title": "Staying Hot: Barnes matches Raptors record with 54 points, now fourth in NBA scoring",
+"bbw": "NBA - Dennis Schröder gibt Hornets-Comeback - Gala von Scottie Barnes rettet die Raptors",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:battlefordsNOW"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 30
 }
 ]
