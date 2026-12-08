@@ -4793,5 +4793,47 @@
 "C": 0
 },
 "score": 33
+},
+{
+"id": "aee069311d",
+"t": "2026-12-08T21:14:16.541008+00:00",
+"title": "Mavericks’ Anthony Davis Trade Haul Shaped by Injuries After Wait",
+"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Yardbarker",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 37
+},
+{
+"id": "5ae4348253",
+"t": "2026-12-08T21:14:16.541008+00:00",
+"title": "3 NBA Teams 'Leading' Candidates For Anthony Davis Trade",
+"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yardbarker",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 33
 }
 ]
