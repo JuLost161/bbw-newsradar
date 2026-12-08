@@ -136,10 +136,14 @@
   ],
   "google_news": [
     {
-      "q": "site:hoopshype.com when:2d",
+      "q": "site:nypost.com NBA when:2d",
       "lang": "en",
-      "q_score": 8,
-      "basket": true
+      "q_score": 7
+    },
+    {
+      "q": "site:theringer.com NBA when:2d",
+      "lang": "en",
+      "q_score": 7
     },
     {
       "q": "site:espn.com NBA when:2d",
@@ -1071,8 +1075,7 @@
   },
   "ignore_sources": [
     "懂球帝",
-    "dongqiudi.com"
-  ],
+    "dongqiudi.com", "HoopsHype", "hoopshype.com"],
   "club_sources": [
     "FC Bayern",
     "ALBA BERLIN",
