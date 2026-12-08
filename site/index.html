@@ -689,7 +689,7 @@ body[data-view=plan] #methodik{display:none}
 .stp{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 10px;padding:7px 0;border-top:1px solid var(--rule);font-size:13.5px}.stp b{font-weight:700}.stp .tg{font:700 15px "Barlow Condensed",sans-serif;color:var(--or);white-space:nowrap}.stp small{grid-column:1/-1;color:var(--mute);font-size:11.5px}.stp.de b{color:var(--or)}
 .stg{display:grid;grid-template-columns:minmax(0,1fr) 64px minmax(0,1fr);gap:2px 8px;align-items:center;padding:6px 4px;border-top:1px solid var(--rule);font-size:13.5px;text-decoration:none;color:var(--ink)}.stg.mix{grid-template-columns:38px minmax(0,1fr) 64px minmax(0,1fr)}
 .stg .tl,.stg .tr{display:flex;align-items:center;gap:7px;min-width:0;color:var(--mute)}.stg .tr{justify-content:flex-end;text-align:right}.stg em{font-style:normal;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.stg .w{color:var(--ink);font-weight:700}
-.stg .r{font:700 16px "Barlow Condensed",sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap;text-align:center}.stg .r.rl{color:var(--or)}.stg .r small{font-size:11px}.stg .tlg{width:20px;height:20px;flex:0 0 20px}.stg .lg{font-size:9.5px;justify-self:start}
+.stg .r{font:700 16px "Barlow Condensed",sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap;text-align:center}.stg .r.rl{color:var(--or)}.stg .r.rp{color:var(--mute);font-weight:600}.stg .r small{font-size:11px}.stg .tlg{width:20px;height:20px;flex:0 0 20px}.stg .lg{font-size:9.5px;justify-self:start}
 .stg.de{background:color-mix(in srgb,var(--or) 7%,transparent)}.stg .gd{grid-column:1/-1;font-size:11.5px;color:var(--or);font-weight:600;text-align:center}
 .stp .tlg{width:18px;height:18px;vertical-align:-4px;margin-right:6px}.stp .stcol{display:inline-flex;align-items:center;justify-content:center;font-size:13px;font-style:normal}
 .stpl{display:grid;grid-template-columns:96px minmax(0,1fr) auto;gap:8px;align-items:center;padding:6px 0;border-top:1px solid var(--rule);font-size:14px}.stpl .who{font-size:12px;color:var(--mute)}.stpl.gh .tt{color:var(--mute);font-style:italic}
@@ -1295,16 +1295,24 @@ document.querySelector('.sub').addEventListener('click',e=>{const b=e.target.clo
 
 const stGo=v=>{setView(v);const m=document.querySelector('.mtabs [data-p="'+(v==='news'?'0':v==='res'?'1':v)+'"]');if(m&&innerWidth<=760)m.click();window.scrollTo({top:0})};
 function stNews(){if(!D)return[];return D.items.filter(x=>!covd(x)&&!isRemoved(x)&&!merk[x.id]&&(x.breaking||x.tier==='top'||x.tier==='wichtig')).sort((a,b)=>(!!b.breaking-!!a.breaking)||b.score-a.score).slice(0,5)}
+// „heute“ in der Redaktion: US-Spiele zählen zum Morgen nach der Nacht (Anwurf ab 12 Uhr am Vortag), alle anderen zum Tag des Anwurfs (deutsche Zeit)
+const stBd=t=>new Date(t).toLocaleDateString('sv-SE',{timeZone:'Europe/Berlin'}),stHeute=()=>stBd(Date.now());
+const stTag=g=>g.start?stBd(new Date(g.start).getTime()+(/^(NBA|NCAA|G League|WNBA)$/.test(g.comp)?12*36e5:0)):'';
 const stRecent=(t,h)=>t&&Date.now()-new Date(t)<h*36e5;
-function stPlayers(){if(!D)return[];const de=(D.germanLines||[]).filter(p=>!p.dnp&&stRecent(p.start,30)).sort((a,b)=>(b.perf||0)-(a.perf||0)).slice(0,5);
-  const st=(D.topLines||[]).filter(p=>stRecent(p.start,30)&&!de.some(q=>q.name===p.name)).sort((a,b)=>(b.perf||0)-(a.perf||0)).slice(0,2);return de.concat(st)}
+function stPlayers(){if(!D)return[];const h=stHeute(),de=(D.germanLines||[]).filter(p=>!p.dnp&&stTag(p)===h).sort((a,b)=>(b.perf||0)-(a.perf||0)).slice(0,5);
+  const st=(D.topLines||[]).filter(p=>stTag(p)===h&&!de.some(q=>q.name===p.name)).sort((a,b)=>(b.perf||0)-(a.perf||0)).slice(0,2);return de.concat(st)}
 // Die gerade wichtigsten Spiele: laufende und beendete der letzten 24 Stunden (bei Flaute 48), nach Relevanz-Score.
 // Meist ist das die NBA-Nacht; an EuroLeague-, BBL- oder Länderspieltagen rücken diese nach oben.
 function stGames(){if(!D)return{gs:[],t:'Spiele'};const ok=g=>g.state==='final'||g.state==='live'||g.state==='in';
   // nur Spiele von heute (deutscher Zeit): NBA-Nacht, die heute früh endet (Anwurf ab 12 Uhr am Vortag), übrige Wettbewerbe mit Anwurf heute
-  const bd=t=>new Date(t).toLocaleDateString('sv-SE',{timeZone:'Europe/Berlin'}),heute=bd(Date.now()),tag=g=>bd(new Date(g.start).getTime()+(/^(NBA|NCAA|G League|WNBA)$/.test(g.comp)?12*36e5:0));
+  const heute=stHeute(),tag=stTag;
   let gs=D.results.filter(g=>ok(g)&&tag(g)===heute);
-  gs=gs.slice().sort((a,b)=>(b.state!=='final')-(a.state!=='final')||(b.score||0)-(a.score||0)).slice(0,8);
+  gs=gs.slice().sort((a,b)=>(b.state!=='final')-(a.state!=='final')||(b.score||0)-(a.score||0));
+  // dazu, was in den nächsten vier Stunden beginnt (höchstens drei, nach Anwurf)
+  const da=new Set(gs.map(g=>g.key)),T=t=>({name:t,short:'',score:''});
+  const up=(D.upcoming||[]).filter(u=>!da.has(u.key)&&new Date(u.start)>Date.now()&&new Date(u.start)-Date.now()<=4*36e5).sort((a,b)=>new Date(a.start)-new Date(b.start)).slice(0,3)
+    .map(u=>({key:u.key,comp:u.comp,state:'pre',start:u.start,link:u.link,home:T(u.home),away:T(u.away),de:u.germans.home.concat(u.germans.away)}));
+  gs=gs.slice(0,8-up.length).concat(up);
   const cs=[...new Set(gs.map(g=>g.comp))],t=cs.length===1&&cs[0]==='NBA'?'NBA-Nacht':cs.length===1?cs[0]:'Wichtigste Spiele';
   return{gs,t,mix:cs.length>1}}
 const stNewsRow=x=>`<a class="stn${x.breaking?' brk':''}" href="${esc(safeUrl(x.link))}" target="_blank" rel="noopener"><span class="s">${x.breaking?'!':x.score}</span><span class="t">${esc(x.aiTitle||x.title)}</span><small>${esc([x.source,ago(Date.now()-x.newestH*36e5),x.comp].filter(Boolean).join(' · '))}</small></a>`;
@@ -1313,10 +1321,11 @@ const stPlRow=p=>`<div class="stp${p.de?' de':''}"><span>${stPlLogo(p)}<b>${esc(
 // einheitlich: [Wettbewerb] Gast/Heim links mit Logo · Ergebnis mittig · Heim/Gast rechts mit Logo; Sieger fett, Deutsche darunter
 function stGameRow(g,mix){const us=g.comp==='NBA'||g.comp==='NCAA'||g.comp==='G League'||g.comp==='WNBA',L=us?g.away:g.home,R=us?g.home:g.away;
   const de=(D.germanLines||[]).filter(p=>p.key===g.key&&!p.dnp),c=g.comp==='Nationalteam'?'Nationalteams':g.comp,lg=LOGO[c];
-  const live=g.state!=='final',wl=!live&&L.score>R.score,wr=!live&&R.score>L.score;
+  const pre=g.state==='pre',live=g.state!=='final'&&!pre,wl=!live&&!pre&&L.score>R.score,wr=!live&&!pre&&R.score>L.score;
+  if(pre&&g.de&&g.de.length)de.push(...g.de.map(n=>({name:n,pts:''})));
   return `<a class="stg${de.length?' de':''}${mix?' mix':''}" href="${esc(safeUrl(g.link||''))}" target="_blank" rel="noopener">${mix?(lg?`<span class="lg lg-${lg[0]}">${lg[1]}</span>`:`<span class="lg wlgx">${esc(c.slice(0,4))}</span>`):''}`
-    +`<span class="tl${wl?' w':''}">${tLogo(L.name,L.logo)}<em>${esc(L.short||L.name)}</em></span><span class="r${live?' rl':''}">${L.score}:${R.score}${g.ot?'<small> n.V.</small>':''}${live?'<small> live</small>':''}</span><span class="tr${wr?' w':''}"><em>${esc(R.short||R.name)}</em>${tLogo(R.name,R.logo)}</span>`
-    +`${de.length?`<span class="gd">${esc(de.map(p=>p.name.split(' ').pop()+' '+p.pts).join(' · '))}</span>`:''}</a>`}
+    +`<span class="tl${wl?' w':''}">${tLogo(L.name,L.logo)}<em>${esc(L.short||L.name)}</em></span><span class="r${live?' rl':''}${pre?' rp':''}">${pre?new Date(g.start).toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/Berlin'}):L.score+':'+R.score}${g.ot?'<small> n.V.</small>':''}${live?'<small> live</small>':''}</span><span class="tr${wr?' w':''}"><em>${esc(R.short||R.name)}</em>${tLogo(R.name,R.logo)}</span>`
+    +`${de.length?`<span class="gd">${esc(de.map(p=>(p.name.split(' ').pop()+' '+p.pts).trim()).join(' · '))}</span>`:''}</a>`}
 function stPlan(){if(!PL)return{rows:[],miss:''};const d=plToday(),ents=plEntries(),mine=ents.filter(e=>e.datum===d),taken=new Set(ents.filter(e=>e.ki).map(e=>e.ki));
   return{rows:mine.concat(plFest(d,mine,new Set(taken))).sort(plOrd),miss:plMissHtml(d,mine)}}
 const stPlanRow=x=>x.fest?`<div class="stpl gh"><span class="ppill" style="--fc:${plFC(x.format)}">${esc(plFN(x.format)||'Textart')}</span><span class="tt">${esc(plGhT(x))}</span><span class="who">Vorschlag</span></div>`
@@ -1325,7 +1334,7 @@ function stBox(k,title,n,body,go){return `<section class="stbox st-${k}"><h3>${t
 function renderStart(){const el=$('stbody');if(!el||!D)return;
   const N=stNews(),P=stPlayers(),G=stGames(),L=stPlan(),em=t=>`<p class="stempty">${t}</p>`;
   const news=stBox('news','Offene News',N.length,N.length?N.map(stNewsRow).join(''):em('Nichts Wichtiges offen.'),'news');
-  const pl=stBox('pl','Topleistungen',null,P.length?P.map(stPlRow).join(''):em('Keine Spiele in den letzten 30 Stunden.'),'res');
+  const pl=stBox('pl','Topleistungen',null,P.length?P.map(stPlRow).join(''):em('Heute noch keine Leistungen.'),'res');
   const games=stBox('games',esc(G.t),G.gs.length,G.gs.length?G.gs.map(g=>stGameRow(g,G.mix)).join(''):em('Heute noch keine Spiele.'),'res');
   const plan=stBox('plan','Themenplan heute',L.rows.length,L.miss+(L.rows.length?L.rows.map(stPlanRow).join(''):em(PL?'Noch nichts geplant.':'Themenplan wird geladen.')),'plan');
   el.innerHTML=`<div class="stB">${plan}${news}${games}${pl}</div>`}
