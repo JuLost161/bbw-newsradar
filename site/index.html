@@ -709,7 +709,12 @@ body[data-view=plan] #methodik{display:none}
 @media(min-width:2600px){body[data-view=news] #list{grid-template-columns:repeat(3,minmax(0,1fr))}}
 /* Vorschläge-Leiste nur so hoch wie die Wochenansicht, Rest scrollt in der Leiste */
 .plwkwrap{align-items:stretch}.plwkwrap>.plside{align-self:stretch;contain:size;position:static;max-height:none;overflow-y:auto}
-.plgms{margin-top:18px}.plgmsb{columns:400px;column-gap:28px}.plgmsb .plgrp{break-inside:auto}.plgmsb .plsec{break-after:avoid}.plgmsb .plgrp>*:not(.plsec){break-inside:avoid}
+/* Spiele der Tagesansicht: je Wettbewerb ein Raster gleich großer Karten, zeilenweise */
+.plgms{margin-top:18px}.plgmsb .plgrp{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:6px 12px;margin-bottom:12px}
+.plgmsb .plsec{grid-column:1/-1;margin:4px 0 0}
+.plgmsb .plg{background:var(--bg);border:1px solid var(--rule);border-left:4px solid var(--rule);border-radius:0 6px 6px 0;margin:0;grid-template-columns:62px minmax(0,1fr);align-content:start;align-items:baseline;gap:2px 8px;padding:7px 10px;min-height:52px;box-sizing:border-box}
+.plgmsb .plg .z{font-size:13.5px}.plgmsb .plg .gm{font-size:13.5px;line-height:1.35}
+.plgmsb .plg.imp{border-left-color:var(--or)}.plgmsb .plg .gc,.plgmsb .plg .gde{grid-column:2;font-size:11.5px;line-height:1.3}.plgmsb .plg .gc{color:var(--mute)}
 .plg .plgc{width:auto;min-width:28px;height:15px;padding:0 4px;margin:0 6px 0 0;font-size:8.5px;border-radius:3px;vertical-align:1px}
 @media(min-width:1001px){.plgrid{align-items:stretch}.plgrid>.pltm{contain:size;overflow-y:auto;min-height:320px}}
 .psugc{border:1px solid var(--rule);border-left:3px solid var(--fc);border-radius:7px;padding:8px 10px 7px;margin:0 0 7px;background:color-mix(in srgb,var(--panel) 55%,transparent);cursor:grab}

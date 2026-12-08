@@ -208,7 +208,7 @@ def past_games(feed):
     """Relevante Ergebnisse der letzten Tage (für die Tage der laufenden Woche, die schon vorbei sind)."""
     out = defaultdict(list)
     for g in feed.get("results", []):
-        if g.get("score", 0) < 35:
+        if g.get("score", 0) < 35 and g["comp"] not in ("NBA", "EuroLeague", "EuroCup", "Champions League", "FIBA Europe Cup", "BBL", "BBL-Pokal", "Nationalteam"):
             continue
         d = berlin_day(g["start"])
         out[d.date().isoformat()].append({"key": g["key"], "comp": g["comp"], "zeit": d.strftime("%H:%M"), "home": g["home"]["name"], "away": g["away"]["name"],
@@ -1184,7 +1184,9 @@ def run():
     days = [(start + timedelta(days=k)).isoformat() for k in range((month_end(TODAY, 1) - start).days + 1)]  # aktueller und nächster Monat
     vor = suggestions(cfg, [d for d in days if d >= TODAY.isoformat()], games, feed, load(EREIG, {}), load(THEMEN, {}), L)
     past = past_games(feed)
-    tage = {d: {"spiele": games.get(d) or past.get(d) or [], "vorschlaege": vor.get(d, []), "wochenende": date.fromisoformat(d).weekday() >= 5} for d in days}
+    # vergangene Spiele (mit Ergebnis) bleiben stehen, angesetzte kommen dazu
+    misch = lambda d: sorted((past.get(d) or []) + [g for g in (games.get(d) or []) if g["key"] not in {x["key"] for x in past.get(d) or []}], key=lambda g: (g.get("zeit") or "99", -(g.get("score") or 0)))
+    tage = {d: {"spiele": misch(d), "vorschlaege": vor.get(d, []), "wochenende": date.fromisoformat(d).weekday() >= 5} for d in days}
     top = nba_top(cfg, db, games)
     zr = wochenziel(cfg, db, vor)
     alle_sp = {k: (past.get(k) or []) + [g for g in (games.get(k) or []) if g["key"] not in {x["key"] for x in past.get(k) or []}] for k in set(past) | set(games)}
