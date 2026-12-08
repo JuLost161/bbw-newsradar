@@ -2728,5 +2728,68 @@
 "C": 0
 },
 "score": 49
+},
+{
+"id": "ae747619c4",
+"t": "2026-12-08T06:28:34.067446+00:00",
+"title": "Scottie Barnes (Toronto) bat le record de la saison en NBA avec 54 points contre Charlotte",
+"bbw": "NBA - Dennis Schröder gibt Hornets-Comeback - Gala von Scottie Barnes rettet die Raptors",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:L'Équipe (Basket)",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 8,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 4,
+"C": 15
+},
+"score": 84
+},
+{
+"id": "b19bf25ac4",
+"t": "2026-12-08T06:28:34.067446+00:00",
+"title": "Curry, 'national treasure,' returns from 9-game absence, nets 47 in Warriors' win",
+"bbw": "Curry explodiert bei seiner Rückkehr - Warriors überstehen Krimi in New Orleans",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:ESPN",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 8,
+"Q": 9,
+"C": 0
+},
+"score": 32
+},
+{
+"id": "167f317cfb",
+"t": "2026-12-08T06:28:34.067446+00:00",
+"title": "Barnes’ career-high 54 leads Raptors to rout Hornets",
+"bbw": "NBA - Dennis Schröder gibt Hornets-Comeback - Gala von Scottie Barnes rettet die Raptors",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:TalkBasket"
+],
+"parts": {
+"G": 8,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 5,
+"C": 0
+},
+"score": 28
 }
 ]
