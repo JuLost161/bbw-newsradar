@@ -683,11 +683,16 @@ def main():
         sstat = summarize.add_summaries(out[:160])
     except Exception as e:
         sstat = {"fehler": str(e)[:100]}
+    try:  # HoopsHype bündelt nur: Originalquelle (X-Post, ESPN …) per Google-News-Suche, ohne hoopshype.com abzurufen
+        import origin
+        ostat = origin.finde(out[:160], fetch, parse_items, tokens, caps, src_quality)
+    except Exception as e:
+        ostat = {"fehler": str(e)[:100]}
     for x in out:
         x.pop("articleDesc", None)
         x.pop("_text", None)  # Artikeltexte bleiben intern
     res = {"generated": NOW.isoformat(), "runtimeSec": round(time.time() - t0, 1), "articlesScanned": len(items),
-           "sourcesOk": ok, "sourcesFailed": failed, "bbwChecked": len(bbw), "bbwApi": BBW_API, "feedbackTopic": CFG["feedback"]["topic"], "learning": {"graded": LEARN.n, "covered": LEARN.covered, "weights": LEARN.weights, "insights": insights_recent(), "readerHits": getattr(LEARN, "reader_hits", 0), "reader": (lambda d: [{"day": k, **v} for k, v in sorted(d.items())][-1:] if d else [])(__import__("reader").load().get("days", {})), "weekly": (__import__("weekly").load(os.path.join(HERE, "data", "weekly.json"), []))[-4:][::-1], "comments": sum(1 for e in __import__("feedback").latest().values() if e["comment"]), "rules": [{k: r[k] for k in ("if", "unless", "points", "reason")} for r in LEARN.rules]}, "dateCheck": vstat, "summaryStatus": sstat, "dedupeStatus": dstat, "clusterCheck": kstat, "breakingCheck": bstat, "articleText": astat, "judgeStatus": jstat, "abroad": {"week": ABROAD.get("week"), "players": [{k: p[k] for k in ("name", "club", "liga")} for p in ABROAD.get("players", [])]}, "sourceBalance": BAL, "gaps": {k: GAPS.get(k) for k in ("day", "at", "stats", "missed", "hints", "added")}, "coverageCheck": cstat, "followupCheck": fstat, "items": out[:160]}
+           "sourcesOk": ok, "sourcesFailed": failed, "bbwChecked": len(bbw), "bbwApi": BBW_API, "feedbackTopic": CFG["feedback"]["topic"], "learning": {"graded": LEARN.n, "covered": LEARN.covered, "weights": LEARN.weights, "insights": insights_recent(), "readerHits": getattr(LEARN, "reader_hits", 0), "reader": (lambda d: [{"day": k, **v} for k, v in sorted(d.items())][-1:] if d else [])(__import__("reader").load().get("days", {})), "weekly": (__import__("weekly").load(os.path.join(HERE, "data", "weekly.json"), []))[-4:][::-1], "comments": sum(1 for e in __import__("feedback").latest().values() if e["comment"]), "rules": [{k: r[k] for k in ("if", "unless", "points", "reason")} for r in LEARN.rules]}, "dateCheck": vstat, "summaryStatus": sstat, "dedupeStatus": dstat, "clusterCheck": kstat, "breakingCheck": bstat, "articleText": astat, "judgeStatus": jstat, "abroad": {"week": ABROAD.get("week"), "players": [{k: p[k] for k in ("name", "club", "liga")} for p in ABROAD.get("players", [])]}, "sourceBalance": BAL, "gaps": {k: GAPS.get(k) for k in ("day", "at", "stats", "missed", "hints", "added")}, "coverageCheck": cstat, "followupCheck": fstat, "originCheck": ostat, "items": out[:160]}
     try:
         import results
         res.update(results.run(CFG))
