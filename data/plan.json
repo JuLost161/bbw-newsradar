@@ -902,7 +902,7 @@
 "t": 1796685957317,
 "c": 1796685957317,
 "datum": "2026-12-10",
-"titel": "Wer zeigt Armani Olimpia Milan – FC Bayern München heute live im TV und Stream?",
+"titel": "Übertragung Mailand – Bayern",
 "format": "SEO",
 "artikel": "",
 "ki": "seo-el-E2026-153",
@@ -948,33 +948,15 @@
 },
 "auto-seo-bbl-2008405": {
 "id": "auto-seo-bbl-2008405",
-"t": 1796685957319,
-"c": 1796685957319,
-"datum": "2026-12-12",
-"titel": "Wer zeigt Fitness First Würzburg Baskets – FC Bayern München Basketball heute live im TV und Stream?",
-"format": "SEO",
-"artikel": "",
-"ki": "seo-bbl-2008405",
-"feat": [
-"typ:seo",
-"fmt:SEO",
-"comp:BBL-Pokal",
-"team:Fitness First Würzburg Baskets"
-],
-"verschoben": 0,
-"status": "",
-"autor": "",
-"auto": true,
-"notiz": "",
-"links": "https://netto-bbl-pokal.de/spiele/2008405",
-"kontakt": ""
+"t": 1796691591570,
+"geloescht": true
 },
 "auto-seo-el-E2026-166": {
 "id": "auto-seo-el-E2026-166",
 "t": 1796685957320,
 "c": 1796685957320,
 "datum": "2026-12-15",
-"titel": "Wer zeigt Real Madrid – FC Bayern München heute live im TV und Stream?",
+"titel": "Übertragung Real Madrid – Bayern",
 "format": "SEO",
 "artikel": "",
 "ki": "seo-el-E2026-166",
@@ -1003,5 +985,8 @@
 "geloescht": true
 }
 },
-"since": 1796690346
+"since": 1796690346,
+"auto_nein": [
+"auto-seo-bbl-2008405"
+]
 }
