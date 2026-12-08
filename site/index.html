@@ -1919,7 +1919,10 @@ function renderPlan(){
   const fx=plFest(plSel,mine,taken),rows=mine.concat(fx).sort(plOrd);
   let th=plMissHtml(plSel,mine)+`<div class="ptab" data-pldrop="${plSel}">${rows.map(x=>x.fest?plGhostRow(x):plRowC(x,today)).join('')}${rows.length?'':'<p class="empty">Noch nichts geplant.</p>'}</div>`+plEntryHtml();
   const gs=(T.spiele||[]).slice().sort((a,b)=>(a.zeit||'99').localeCompare(b.zeit||'99'));
-  let tm=plAnlHtml(ents)+`<div class="plhd"><h3>Spiele</h3><span class="hint">${gs.length}</span></div>`+plGamesHtml(gs,ents,next);
+  // Spiele unter die Themen; daneben nur Anlässe und die drei besten Vorschläge des Tages
+  th+=`<div class="plhd"><h3>Spiele</h3><span class="hint">${gs.length}</span></div>`+plGamesHtml(gs,ents,next);
+  const top3=(T.vorschlaege||[]).filter(s=>!taken.has(s.id)&&!plMark(s).removed&&!plMark(s).done&&!/^(Nachdreh|SEO)$/.test(plFN(s.format))).sort((a,b)=>(b.score||0)-(a.score||0)).slice(0,3);
+  let tm=plAnlHtml(ents)+(top3.length?`<div class="plhd"><h3>Beste Vorschläge</h3><span class="hint">${top3.length}</span></div>`+top3.map(s=>plSugRowC(s).replace('data-plok=','data-plokd="'+plSel+'" data-plok=')).join(''):'');
   h+=`<div class="plgrid"><div class="plcol">${th}</div><div class="plcol pltm">${tm}</div></div>`+plPanelHtml(byDay,taken)+plDrawer();
   $('plbody').innerHTML=h;
 }
