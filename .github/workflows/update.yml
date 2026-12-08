@@ -11,6 +11,9 @@ on:
         default: false
   push:
     branches: [main]
+    paths-ignore:              # reine Änderungen an der Seite veröffentlicht site.yml in Sekunden, ohne Datenlauf
+      - "site/**"
+      - ".github/workflows/site.yml"
 
 permissions:
   contents: write
@@ -147,6 +150,13 @@ jobs:
             git commit --allow-empty -m "Zeitplan wach halten"
             git push
           fi
+
+      # Seite selbst (index.html, Icons) immer in der neuesten Fassung von main ausliefern,
+      # falls während des Laufs eine Seiten-Änderung veröffentlicht wurde
+      - name: Neueste Fassung der Seite holen
+        run: |
+          git fetch -q origin main
+          git checkout FETCH_HEAD -- $(git ls-tree -r --name-only FETCH_HEAD site/)
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

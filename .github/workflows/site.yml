@@ -1,0 +1,63 @@
+name: Seite veröffentlichen
+
+# Änderungen an der Seite (site/index.html, Icons) gehen ohne Datenlauf in Sekunden online.
+# Die Daten (feed.json, plan.json …) werden unverändert von der Live-Seite übernommen;
+# der nächste Datenlauf (update.yml) erneuert sie wie gewohnt.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "site/**"
+      - ".github/workflows/site.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: seite
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - id: pages
+        uses: actions/configure-pages@v5
+
+      - name: Aktuelle Daten von der Live-Seite übernehmen
+        env:
+          BASE: ${{ steps.pages.outputs.base_url }}
+        run: |
+          # alle erzeugten Dateien der Seite stehen in .gitignore (site/…)
+          for f in $(grep -E '^site/[^*]+$' .gitignore | sed 's#^site/##'); do
+            if curl -fsS --retry 3 "$BASE/$f?t=$(date +%s)" -o "site/$f"; then echo "übernommen: $f"; else rm -f "site/$f"; echo "fehlt live: $f"; fi
+          done
+          # ohne Meldungen keine Seite: lieber abbrechen als eine leere Seite ausliefern
+          python3 -c "import json; d=json.load(open('site/feed.json')); assert d['items'], 'feed.json leer'"
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - id: deploy
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - if: steps.deploy.outcome == 'failure'
+        run: sleep 10
+      - id: deploy2
+        if: steps.deploy.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - if: steps.deploy.outcome == 'failure' && steps.deploy2.outcome == 'failure'
+        run: sleep 35
+      - if: steps.deploy.outcome == 'failure' && steps.deploy2.outcome == 'failure'
+        uses: actions/deploy-pages@v4
