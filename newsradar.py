@@ -65,7 +65,7 @@ SOURCE_COMP = {"Hoops Rumors": "NBA", "The Stein Line": "NBA", "CBS Sports NBA":
                "Eurohoops": "EuroLeague", "Sportando": "EuroLeague", "TalkBasket": "EuroLeague", "DBB": "Nationalteams",
                "2. Basketball-Bundesliga": "ProA/DBBL", "Sportschau": "BBL", "Spiegel": "BBL"}
 
-NBA_DE = re.compile(r"Franz Wagner|Moritz Wagner|da Silva|Hartenstein|Schr[öo]e?der|Kleber|Hukporti|Steinbach", 0)
+NBA_DE = re.compile(r"Franz Wagner|Moritz Wagner|da Silva|Hartenstein|Schr[öo]e?der|Kleber|Hukporti|Steinbach|Christian Anderson", 0)
 BASKET = re.compile(r"basketball|basket|baloncesto|pallacanestro|basketbol|Liga Endesa|\bACB\b|\bLBA\b|Betclic|\bNBA\b|EuroLeague|\bBBL\b|\bDBB\b|dunk|rebound|three-pointer|Dreier|Korb|point guard|Playoffs|" + NBA_TEAMS, re.I)
 
 TYPES = [  # (Typ, Punkte, Regex) – stärkster Treffer zählt

@@ -199,7 +199,7 @@
       "q_score": 6
     },
     {
-      "q": "Hornets (Schroder OR Steinbach) when:2d",
+      "q": "Hornets (Schroder OR Steinbach OR \"Christian Anderson\") when:2d",
       "lang": "en",
       "q_score": 6
     },
@@ -783,6 +783,7 @@
     "Kayil": 26,
     "Weidemann": 24,
     "Ariel Hukporti": 24,
+    "Christian Anderson": 26,
     "Lukosius": 20,
     "Leonie Fiebich": 28,
     "Satou Sabally": 28,
@@ -967,6 +968,8 @@
       "Maxi Kleber": 0.7,
       "Ariel Hukporti": 0.6,
       "Hannes Steinbach": 0.65,
+      "Christian Anderson": 0.65,
+      "Christian Anderson Jr.": 0.65,
       "Jack Kayil": 0.65,
       "Daniel Theis": 0.7,
       "Isaac Bonga": 0.65,

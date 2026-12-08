@@ -282,7 +282,7 @@ def nba_boards(slides):
     # Deutsche NBA-Scorer: Stand aus der eigenen Slide 1207395, aktive Spieler live von ESPN
     try:
         rows = own_slide("1207395")
-        extra = [n for n in ("Franz Wagner", "Moritz Wagner", "Dennis Schröder", "Isaiah Hartenstein", "Daniel Theis", "Maxi Kleber", "Tristan da Silva", "Ariel Hukporti")
+        extra = [n for n in ("Franz Wagner", "Moritz Wagner", "Dennis Schröder", "Isaiah Hartenstein", "Daniel Theis", "Maxi Kleber", "Tristan da Silva", "Ariel Hukporti", "Christian Anderson")
                  if norm(n) not in {norm(r["name"]) for r in rows}]
         entries = [{"name": r["name"], "val": r["val"], "active": r["aktiv"]} for r in rows] + [{"name": n, "val": 0, "active": True} for n in extra]
         for p in entries:
