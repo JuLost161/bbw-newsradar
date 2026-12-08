@@ -3334,5 +3334,46 @@
 "C": 0
 },
 "score": 30
+},
+{
+"id": "57f7f5e47e",
+"t": "2026-12-08T14:04:02.565912+00:00",
+"title": "Buss family near deal to sell Lakers ownership stake, Jeanie would no longer be governor: Sources",
+"bbw": "Lakers-Drama vor Ende? Buss-Familie will wohl restliche Anteile verkaufen",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Athletic"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 10,
+"C": 15
+},
+"score": 58
+},
+{
+"id": "525ccbc04e",
+"t": "2026-12-08T14:04:02.565912+00:00",
+"title": "Warriors, Raptors, Hawks in the mix for Anthony Davis",
+"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:HoopsHype",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 8,
+"C": 0
+},
+"score": 40
 }
 ]
