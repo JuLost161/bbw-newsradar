@@ -3576,6 +3576,20 @@
 "datum": "2026-12-07",
 "typ": "FixtureReport",
 "text": "Die Bamberg Baskets haben im Ligaklassiker ein deutliches Ausrufezeichen gesetzt. Das Team von Trainer Jesus Ramirez dominierte ratiopharm Ulm nahezu über die gesamte Spielzeit und feierte einen überzeugenden 105:84-Auswärtssieg."
+},
+{
+"url": "https://www.basketball-world.news/artikel/zum-zweiten-mal-in-seiner-karriere-franz-wagner-erhaelt-nba-auszeichnung-1279057",
+"title": "Zum zweiten Mal in seiner Karriere: Franz Wagner erhält NBA-Auszeichnung",
+"datum": "2026-12-08",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/auf-den-spuren-von-michael-jordan-curry-sorgt-fuer-naechsten-meilenstein-1279060",
+"title": "Auf den Spuren von Michael Jordan: Curry sorgt für nächsten Meilenstein",
+"datum": "2026-12-08",
+"typ": "Article",
+"text": ""
 }
 ],
 "spiele": {
@@ -4105,7 +4119,7 @@
 },
 "Moritz Wagner": {
 "2026-12-07": 28,
-"2026-12-08": 24
+"2026-12-08": 27
 },
 "Curry": {
 "2026-12-07": 27,
@@ -4113,7 +4127,7 @@
 },
 "Stephen Curry": {
 "2026-12-07": 27,
-"2026-12-08": 18
+"2026-12-08": 19
 },
 "Jalen Brunson": {
 "2026-12-07": 5,
@@ -4220,7 +4234,7 @@
 },
 "Mumbru": {
 "2026-12-07": 3,
-"2026-12-08": 1
+"2026-12-08": 3
 },
 "Ja Morant": {
 "2026-12-07": 1,

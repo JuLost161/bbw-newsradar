@@ -2683,5 +2683,50 @@
 "C": 10
 },
 "score": 27
+},
+{
+"id": "f7b90947a9",
+"t": "2026-12-08T06:08:41.992195+00:00",
+"title": "Stephen Curry tucks in 47 in return: “Things worked out”",
+"bbw": "Curry explodiert bei seiner Rückkehr - Warriors überstehen Krimi in New Orleans",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Eurohoops",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 8,
+"C": 15
+},
+"score": 83
+},
+{
+"id": "8edb9fb3db",
+"t": "2026-12-08T06:08:41.992195+00:00",
+"title": "Stephen Curry makes NBA history in injury comeback game, joins LeBron and Jordan",
+"bbw": "Auf den Spuren von Michael Jordan: Curry sorgt für nächsten Meilenstein",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:BasketNews.com",
+"star:LeBron",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 8,
+"C": 0
+},
+"score": 49
 }
 ]
