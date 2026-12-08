@@ -1135,6 +1135,35 @@
 "links": "",
 "kontakt": "",
 "c": 1796742626741
+},
+"auto-nd-el-E2026-166": {
+"id": "auto-nd-el-E2026-166",
+"t": 1796770927995,
+"c": 1796770927995,
+"datum": "2026-12-16",
+"titel": "Nachdreh: Real Madrid – FC Bayern München",
+"format": "Nachdreh",
+"artikel": "",
+"ki": "nd-el-E2026-166",
+"feat": [
+"typ:nachdreh",
+"fmt:Nachdreh",
+"comp:EuroLeague",
+"tag:werktag",
+"phase:hauptrunde",
+"tag:bbl",
+"phase:hauptrunde|typ:nachdreh",
+"phase:hauptrunde|fmt:Nachdreh",
+"phase:hauptrunde|comp:EuroLeague",
+"tag:bbl|fmt:Nachdreh"
+],
+"verschoben": 0,
+"status": "",
+"autor": "",
+"auto": true,
+"notiz": "",
+"links": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOM1kxNmd3SUtTVENKeUc3SXJtOV85ZDVHNkhTMDJ2R21QYS1mdVgwMnA5T3VfMmV6dUtJbUNoeDZyWHRjZk51N3gxbnY5V1NoQlQ5SDM4eHlpdVVDbV84bFVOXzBNRElxeTI1MFd6dGRnMmVkaTQxbXBFYS13X3NEUnl3ZFpsenBsVkdDWmR4SjM2dEM4dndoakd1YS1QU0ZYTFA3VzBwanBIQy1Ocmw1NGtR?oc=5",
+"kontakt": ""
 }
 },
 "since": 1796742626,
