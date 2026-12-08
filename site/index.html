@@ -691,7 +691,7 @@ body[data-view=plan] #methodik{display:none}
 .stg .tl,.stg .tr{display:flex;align-items:center;gap:7px;min-width:0;color:var(--mute)}.stg .tr{justify-content:flex-end;text-align:right}.stg em{font-style:normal;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.stg .w{color:var(--ink);font-weight:700}
 .stg .r{font:700 16px "Barlow Condensed",sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap;text-align:center}.stg .r.rl{color:var(--or)}.stg .r.rp{color:var(--mute);font-weight:600}.stg .r small{font-size:11px}.stg .tlg{width:20px;height:20px;flex:0 0 20px}.stg .lg{font-size:9.5px;justify-self:start}
 .stg.de{background:color-mix(in srgb,var(--or) 7%,transparent)}.stg .gd{grid-column:1/-1;font-size:11.5px;color:var(--or);font-weight:600;text-align:center}
-.stp .tlg{width:18px;height:18px;vertical-align:-4px;margin-right:6px}.stp .stcol{display:inline-flex;align-items:center;justify-content:center;font-size:13px;font-style:normal}
+.stp .stlive{color:var(--or);font-weight:700}.stp .tlg{width:18px;height:18px;vertical-align:-4px;margin-right:6px}.stp .stcol{display:inline-flex;align-items:center;justify-content:center;font-size:13px;font-style:normal}
 .stpl{display:grid;grid-template-columns:96px minmax(0,1fr) auto;gap:8px;align-items:center;padding:6px 0;border-top:1px solid var(--rule);font-size:14px}.stpl .who{font-size:12px;color:var(--mute)}.stpl.gh .tt{color:var(--mute);font-style:italic}
 .stempty{color:var(--mute);font-size:13px;padding:6px 0;border-top:1px solid var(--rule)}
 #sec-start .plmiss{margin:4px 0 8px}
@@ -1316,7 +1316,9 @@ function stGames(){if(!D)return{gs:[],t:'Spiele'};const ok=g=>g.state==='final'|
   return{gs,t:'Wichtigste Spiele',mix:true}}
 const stNewsRow=x=>`<a class="stn${x.breaking?' brk':''}" href="${esc(safeUrl(x.link))}" target="_blank" rel="noopener"><span class="s">${x.breaking?'!':x.score}</span><span class="t">${esc(x.aiTitle||x.title)}</span><small>${esc([x.source,ago(Date.now()-x.newestH*36e5),x.comp].filter(Boolean).join(' · '))}</small></a>`;
 const stPlLogo=p=>p.comp==='NCAA'?`<span class="tlg stcol" title="${esc(p.team)} (College)">🎓</span>`:tLogo(p.team,p.logo);
-const stPlRow=p=>`<div class="stp${p.de?' de':''}"><span>${stPlLogo(p)}<b>${esc(p.name)}</b> <small style="display:inline;color:var(--mute)">${esc(p.team)}</small></span><span class="tg">${esc(p.tag||p.pts+' PTS')}</span><small>${esc(p.text)} · ${p.won?'Sieg':'Niederlage'} ${esc(p.result||'')} gegen ${esc(p.opp||'')}</small></div>`;
+const stPlRow=p=>`<div class="stp${p.de?' de':''}"><span>${stPlLogo(p)}<b>${esc(p.name)}</b> <small style="display:inline;color:var(--mute)">${esc(p.team)}</small></span><span class="tg">${esc(p.tag||p.pts+' PTS')}</span><small>${esc(p.text)} · ${stLive(p)?'<span class="stlive">läuft</span> '+esc(p.result||'')+' gegen '+esc(p.opp||''):(p.won?'Sieg':'Niederlage')+' '+esc(p.result||'')+' gegen '+esc(p.opp||'')}</small></div>`;
+// Spiel läuft noch: kein Sieg/Niederlage, sondern „läuft“ mit Zwischenstand
+const stLive=p=>{const g=D&&D.results.find(r=>r.key===p.key);return !!g&&g.state!=='final'};
 // einheitlich: [Wettbewerb] Gast/Heim links mit Logo · Ergebnis mittig · Heim/Gast rechts mit Logo; Sieger fett, Deutsche darunter
 function stGameRow(g,mix){const us=g.comp==='NBA'||g.comp==='NCAA'||g.comp==='G League'||g.comp==='WNBA',L=us?g.away:g.home,R=us?g.home:g.away;
   const de=(D.germanLines||[]).filter(p=>p.key===g.key&&!p.dnp),c=g.comp==='Nationalteam'?'Nationalteams':g.comp,lg=LOGO[c];
