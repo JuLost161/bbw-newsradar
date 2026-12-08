@@ -4919,5 +4919,46 @@
 "C": 0
 },
 "score": 36
+},
+{
+"id": "62236bace1",
+"t": "2026-12-08T22:42:26.147497+00:00",
+"title": "Wemby May Be Having 'Best Season in NBA History,' Grizzlies HC Says Ahead of NBA Cup Semifinals",
+"bbw": "NBA Cup - Tuomas Iisalo schwärmt von Victor Wembanyama: \"Vielleicht die beste Saison aller Zeiten\"",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:Bleacher Report",
+"star:Wemby"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 7,
+"C": 15
+},
+"score": 72
+},
+{
+"id": "8d090600d0",
+"t": "2026-12-08T22:42:26.147497+00:00",
+"title": "NBA expansion talks HEATING! + All 6 Buss siblings agree to sell Lakers",
+"bbw": "Lakers-Drama vor Ende? Buss-Familie will wohl restliche Anteile verkaufen",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:ESPN"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 20,
+"S": 0,
+"Q": 9,
+"C": 15
+},
+"score": 66
 }
 ]
