@@ -3987,11 +3987,11 @@
 },
 "acb-105468": {
 "datum": "2026-12-08",
-"gs": 8.2,
+"gs": 8.9,
 "pts": 9,
 "comp": "Ausland",
 "team": "Valencia Basket",
-"text": "9 Pkt, 3 Reb, 1 Ast, 3/6 FG, 3/4 Dreier in 16 Min."
+"text": "9 Pkt, 3 Reb, 2 Ast, 3/6 FG, 3/4 Dreier in 20 Min."
 }
 },
 "Karim Jallow": {
@@ -4005,11 +4005,11 @@
 },
 "el-U2026-130": {
 "datum": "2026-12-08",
-"gs": -2.7,
+"gs": -3.1,
 "pts": 0,
 "comp": "EuroCup",
 "team": "BAGLIETTO DERTHONA TORTONA",
-"text": "0 Pkt, 1 Reb, 1 Ast, 0/1 FG, 0/1 Dreier in 07 Min."
+"text": "0 Pkt, 1 Reb, 1 Ast, 0/1 FG, 0/1 Dreier in 08 Min."
 }
 },
 "Nick Weiler-Babb": {
@@ -4315,7 +4315,7 @@
 },
 "Anthony Davis": {
 "2026-12-07": 12,
-"2026-12-08": 24
+"2026-12-08": 26
 },
 "Wemby": {
 "2026-12-07": 1,

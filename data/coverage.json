@@ -4647,5 +4647,26 @@
 "C": 0
 },
 "score": 27
+},
+{
+"id": "216d72d6da",
+"t": "2026-12-08T19:34:39.992959+00:00",
+"title": "Anthony Davis trade market opens as extension talks stall",
+"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Yardbarker",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 40
 }
 ]

@@ -1,5 +1,5 @@
 {
-"since": 1796754720,
+"since": 1796758462,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -5750,6 +5750,63 @@
 "title": "Warriors Trade Pitch Turns Kristaps Porzingis Into $112 Million Star After Shams Report",
 "score": 41,
 "done": null,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "PQ4ZZmagBG5r",
+"t": 1796757971,
+"id": "90aac2b035",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yahoo Sports",
+"star:Curry"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 4.0,
+"S": 8.0,
+"Q": 6.0,
+"C": 0.0
+},
+"title": "Warriors’ Steve Kerr calls Steph Curry ‘national treasure’ after 47 points vs. Pelicans",
+"score": 67,
+"done": true,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "uV5HTWt1mA4n",
+"t": 1796758462,
+"id": "8003b05c56",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Eurohoops"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 8.0,
+"C": 15.0
+},
+"title": "Michael Jordan donates $20 million to support former NBA and ABA players",
+"score": 57,
+"done": true,
 "removed": null,
 "reasons": null,
 "ki": null
