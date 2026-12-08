@@ -8,7 +8,9 @@
 "format": "Analyse",
 "artikel": "1278812",
 "ki": "",
-"feat": [],
+"feat": [
+"comp:NBA"
+],
 "online": {
 "datum": "2026-12-07",
 "headline": "Nuggets hinken Ansprüchen hinterher: Jokic und die vielen Probleme in Denver"
@@ -22,7 +24,9 @@
 "format": "Feature",
 "artikel": "1278615",
 "ki": "",
-"feat": [],
+"feat": [
+"comp:BBL"
+],
 "verschoben": 0,
 "status": "",
 "autor": "",
@@ -40,7 +44,9 @@
 "format": "Feature",
 "artikel": "1278775",
 "ki": "",
-"feat": [],
+"feat": [
+"comp:NBA"
+],
 "online": {
 "datum": "2026-12-07",
 "headline": "Die NBA entdeckt \"Fourth Quarter Franz\": Wagner erklärt sein Erfolgsgeheimnis"
@@ -54,7 +60,9 @@
 "format": "Slide",
 "artikel": "1148995",
 "ki": "",
-"feat": [],
+"feat": [
+"comp:EuroLeague"
+],
 "online": {
 "datum": "2026-12-07",
 "headline": "Doncic schluckt Schrempf: Die besten europäischen Scorer in der NBA aller Zeiten"
@@ -68,7 +76,9 @@
 "format": "Feature",
 "artikel": "1246696",
 "ki": "",
-"feat": [],
+"feat": [
+"comp:NBA"
+],
 "verschoben": 0,
 "online": {
 "datum": "2026-12-07",
@@ -83,7 +93,9 @@
 "format": "Analyse",
 "artikel": "",
 "ki": "",
-"feat": [],
+"feat": [
+"comp:NBA"
+],
 "verschoben": 0,
 "status": "",
 "autor": "Ole Frerks",
@@ -102,7 +114,9 @@
 "format": "Slide",
 "artikel": "1278580",
 "ki": "",
-"feat": []
+"feat": [
+"comp:NBA"
+]
 },
 "wk50-07": {
 "id": "wk50-07",
@@ -112,7 +126,9 @@
 "format": "Feature",
 "artikel": "1274561",
 "ki": "",
-"feat": [],
+"feat": [
+"comp:BBL"
+],
 "verschoben": 0,
 "status": "",
 "autor": "Lukas Hetterich",
@@ -150,7 +166,9 @@
 "format": "Feature",
 "artikel": "",
 "ki": "",
-"feat": [],
+"feat": [
+"comp:BBL"
+],
 "verschoben": 1,
 "status": "",
 "autor": "Julius Ostendorf",
@@ -169,7 +187,9 @@
 "format": "Analyse",
 "artikel": "",
 "ki": "",
-"feat": [],
+"feat": [
+"comp:EuroLeague"
+],
 "verschoben": 0,
 "status": "",
 "autor": "Robert Arndt",
@@ -207,7 +227,9 @@
 "format": "Slide",
 "artikel": "",
 "ki": "",
-"feat": [],
+"feat": [
+"comp:NBA"
+],
 "verschoben": 0,
 "status": "",
 "autor": "",
@@ -283,7 +305,9 @@
 "format": "Feature",
 "artikel": "",
 "ki": "",
-"feat": [],
+"feat": [
+"comp:NBA"
+],
 "verschoben": 0,
 "status": "",
 "autor": "Robert Arndt",
@@ -302,7 +326,9 @@
 "format": "Slide",
 "artikel": "",
 "ki": "",
-"feat": [],
+"feat": [
+"comp:NBA"
+],
 "verschoben": 0,
 "status": "",
 "autor": "Robert Arndt",
@@ -321,7 +347,9 @@
 "format": "Feature",
 "artikel": "",
 "ki": "",
-"feat": []
+"feat": [
+"comp:EuroLeague"
+]
 },
 "wk50-19": {
 "id": "wk50-19",
@@ -336,7 +364,9 @@
 "format": "Feature",
 "artikel": "",
 "ki": "",
-"feat": []
+"feat": [
+"comp:NBA"
+]
 },
 "wk50-21": {
 "id": "wk50-21",
@@ -346,7 +376,9 @@
 "format": "Feature",
 "artikel": "",
 "ki": "",
-"feat": [],
+"feat": [
+"comp:BBL"
+],
 "verschoben": 0,
 "status": "",
 "autor": "Julius Ostendorf",
@@ -375,7 +407,9 @@
 "format": "Slide",
 "artikel": "",
 "ki": "",
-"feat": []
+"feat": [
+"comp:NBA"
+]
 },
 "wk50-24": {
 "id": "wk50-24",
@@ -385,7 +419,9 @@
 "format": "Slide",
 "artikel": "",
 "ki": "",
-"feat": []
+"feat": [
+"comp:NBA"
+]
 },
 "pmxdki4swrek": {
 "id": "pmxdki4swrek",
@@ -413,7 +449,9 @@
 "format": "Interview",
 "artikel": "",
 "ki": "loop",
-"feat": [],
+"feat": [
+"comp:BBL"
+],
 "verschoben": 0,
 "status": "unautorisiert",
 "autor": "Julius Ostendorf",
@@ -445,7 +483,9 @@
 "format": "Interview",
 "artikel": "",
 "ki": "loop",
-"feat": [],
+"feat": [
+"comp:College"
+],
 "verschoben": 0,
 "status": "termin",
 "autor": "Robert Arndt",
@@ -495,7 +535,9 @@
 "format": "Feature",
 "artikel": "",
 "ki": "loop",
-"feat": [],
+"feat": [
+"comp:EuroLeague"
+],
 "verschoben": 0,
 "status": "",
 "autor": "Jendrik Schulte"
@@ -513,7 +555,9 @@
 "format": "Feature",
 "artikel": "",
 "ki": "loop",
-"feat": [],
+"feat": [
+"comp:NBA"
+],
 "verschoben": 0,
 "status": "",
 "autor": "Lukas Hetterich"
@@ -526,7 +570,9 @@
 "format": "Slide",
 "artikel": "",
 "ki": "loop",
-"feat": [],
+"feat": [
+"comp:College"
+],
 "verschoben": 0,
 "status": "",
 "autor": "Sam Müller"
@@ -562,7 +608,9 @@
 "format": "Analyse",
 "artikel": "",
 "ki": "loop",
-"feat": [],
+"feat": [
+"comp:NBA"
+],
 "verschoben": 0,
 "status": "",
 "autor": "Lukas Hetterich"
@@ -575,7 +623,9 @@
 "format": "Slide",
 "artikel": "",
 "ki": "loop",
-"feat": [],
+"feat": [
+"comp:NBA"
+],
 "verschoben": 0,
 "status": "",
 "autor": "Sam Müller"
@@ -619,7 +669,9 @@
 "format": "Feature",
 "artikel": "",
 "ki": "loop",
-"feat": [],
+"feat": [
+"comp:Nationalteam"
+],
 "verschoben": 0,
 "status": "",
 "autor": "Julius Ostendorf"
@@ -637,7 +689,9 @@
 "format": "Interview",
 "artikel": "",
 "ki": "loop",
-"feat": [],
+"feat": [
+"comp:BBL"
+],
 "verschoben": 0,
 "status": "",
 "autor": "Sam Müller"
@@ -650,7 +704,9 @@
 "format": "Analyse",
 "artikel": "",
 "ki": "loop",
-"feat": [],
+"feat": [
+"comp:NBA"
+],
 "verschoben": 0,
 "status": "",
 "autor": "Gianluca Fraccalvieri"
@@ -663,7 +719,9 @@
 "format": "Kommentar",
 "artikel": "",
 "ki": "loop",
-"feat": [],
+"feat": [
+"comp:NBA"
+],
 "verschoben": 0,
 "status": "",
 "autor": "Julius Ostendorf"
@@ -681,7 +739,9 @@
 "format": "Feature",
 "artikel": "",
 "ki": "loop",
-"feat": [],
+"feat": [
+"comp:College"
+],
 "verschoben": 0,
 "status": "",
 "autor": "Sam Müller"
@@ -720,7 +780,9 @@
 "format": "Slide",
 "artikel": "",
 "ki": "loop",
-"feat": [],
+"feat": [
+"comp:EuroLeague"
+],
 "verschoben": 0,
 "status": "",
 "autor": "Lukas Hetterich"
@@ -733,7 +795,9 @@
 "format": "Slide",
 "artikel": "",
 "ki": "loop",
-"feat": [],
+"feat": [
+"comp:NBA"
+],
 "verschoben": 0,
 "status": ""
 },
@@ -757,7 +821,9 @@
 "format": "Slide",
 "artikel": "",
 "ki": "loop",
-"feat": [],
+"feat": [
+"comp:NBA"
+],
 "verschoben": 0,
 "status": ""
 },
@@ -769,7 +835,9 @@
 "format": "Slide",
 "artikel": "",
 "ki": "loop",
-"feat": [],
+"feat": [
+"comp:NBA"
+],
 "verschoben": 0,
 "status": "",
 "autor": "Gianluca Fraccalvieri"
@@ -808,7 +876,9 @@
 "format": "Interview",
 "artikel": "",
 "ki": "loop",
-"feat": [],
+"feat": [
+"comp:BBL"
+],
 "verschoben": 0,
 "status": ""
 },
@@ -846,7 +916,9 @@
 "format": "Interview",
 "artikel": "",
 "ki": "loop",
-"feat": [],
+"feat": [
+"comp:EuroLeague"
+],
 "verschoben": 0,
 "status": "",
 "autor": "Jendrik Schulte",
@@ -878,7 +950,9 @@
 "format": "Interview",
 "artikel": "",
 "ki": "loop",
-"feat": [],
+"feat": [
+"comp:BBL"
+],
 "verschoben": 0,
 "status": "",
 "autor": "Lukas Hetterich"
@@ -891,7 +965,9 @@
 "format": "Feature",
 "artikel": "",
 "ki": "",
-"feat": [],
+"feat": [
+"comp:BBL"
+],
 "verschoben": 0,
 "status": "",
 "autor": "Julius Ostendorf",
@@ -948,7 +1024,7 @@
 },
 "auto-seo-bbl-2008405": {
 "id": "auto-seo-bbl-2008405",
-"t": 1796691591570,
+"t": 1796691722077,
 "geloescht": true
 },
 "auto-seo-el-E2026-166": {
