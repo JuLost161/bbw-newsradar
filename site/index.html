@@ -28,7 +28,7 @@ button:hover{border-color:var(--ink)}
 select,input[type=search],input[type=text]{font:14px Inter,sans-serif;padding:6px 8px;min-height:36px;border:1px solid var(--rule);border-radius:4px;background:var(--bg);color:var(--ink)}
 header{border-top:8px solid var(--or);padding:12px max(2vw,14px) 10px;border-bottom:2px solid var(--ink);display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px}
 header h1{font-size:clamp(26px,3vw,34px)}
-.status{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px;color:var(--mute);flex:1 1 20em}
+.status{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px;color:var(--mute);flex:1 1 auto;min-width:0}
 .status b{color:var(--ink);font-weight:600}
 .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--good);margin-right:5px}
 .dot.old{background:var(--warn)}
@@ -708,7 +708,7 @@ body[data-view=plan] #methodik{display:none}
   body[data-view=news] #list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:44px;align-items:start}
   body[data-view=news] .ntop,body[data-view=news] .termine,body[data-view=news] #merk{max-width:none}
 }
-@media(min-width:1700px){body[data-view=start] .stB{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
 @media(min-width:2600px){body[data-view=news] #list{grid-template-columns:repeat(3,minmax(0,1fr))}}
 /* Vorschläge-Leiste nur so hoch wie die Wochenansicht, Rest scrollt in der Leiste */
 .plwkwrap{align-items:stretch}.plwkwrap>.plside{align-self:stretch;contain:size;position:static;max-height:none;overflow-y:auto}
@@ -749,6 +749,18 @@ body{background:var(--page)}header{background:var(--bg)}.colhead{background:var(
 .stB .stbox{padding:12px 14px}
 .stg,.prow.cc{border-left:3px solid var(--cc,transparent);padding-left:8px}
 .item[style*="--cc"]{border-left:4px solid var(--cc)}
+.stB.stRow{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:calc((100% - 42px)/4);overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:thin;padding:2px 2px 8px;margin-top:0}
+.stB.stRow>.stbox{scroll-snap-align:start;min-width:0}
+@media(max-width:1500px){.stB.stRow{grid-auto-columns:calc((100% - 28px)/3)}}
+@media(max-width:1150px){.stB.stRow{grid-auto-columns:calc((100% - 14px)/2)}}
+@media(max-width:700px){.stB.stRow{grid-auto-columns:88%}}
+.stB.stWide{grid-template-columns:minmax(0,1fr)}
+.strw{position:relative;margin-top:12px}.stnav{display:flex;justify-content:flex-end;gap:6px;margin:-6px 0 6px}.stnav[hidden]{display:none}
+@media(max-width:1000px){.mtabs button{font-size:16px;padding:0 4px;white-space:nowrap;min-width:0}}@media(max-width:420px){.mtabs button{font-size:14.5px}}
+@media(max-width:1440px) and (min-width:1001px){header{gap:6px 14px}.dtabs button{font-size:17px;padding:0 8px}}
+@media(max-width:1120px) and (min-width:1001px){header h1{font-size:24px}.dtabs button{font-size:16px;padding:0 6px}header{gap:6px 10px}}
+@media(max-width:340px){.mtabs button{font-size:13px;padding:0 2px}}
+.stnav button{min-height:0;width:30px;height:26px;padding:0;border:1px solid var(--rule);border-radius:6px;background:var(--bg);color:var(--ink);font:700 16px/1 Inter,sans-serif;cursor:pointer;box-shadow:0 1px 2px var(--shc)}.stnav button:disabled{opacity:.35;cursor:default}
 </style>
 </head>
 <body data-view="start">
@@ -1486,7 +1498,14 @@ function renderStart(){const el=$('stbody');if(!el||!D)return;
   const M=PL?stPlanTag(plAdd(plToday(),1)):[];
   const plan=stBox('plan','Themenplan heute',L.rows.length,L.miss+(L.rows.length?L.rows.map(stPlanRow).join(''):em(PL?'Noch nichts geplant.':'Themenplan wird geladen.'))+(M.length?`<p class="vlsub" style="margin-top:12px">Morgen <small>${M.length}</small></p>`+M.map(stPlanRow).join(''):''),'plan');
   const vl=stBox('vl','Verletzungen',VL?VL.spieler.length:null,stVerl(),null);
-  el.innerHTML=`<div class="stB">${games}${pl}${news}${plan}${vl}${stAward()}</div>`}
+  el.innerHTML=`<div class="strw"><div class="stnav" hidden><button data-stnav="-1" aria-label="Vorherige Kacheln">‹</button><button data-stnav="1" aria-label="Weitere Kacheln">›</button></div><div class="stB stRow">${games}${pl}${news}${plan}</div></div><div class="stB stWide">${vl}${stAward()}</div>`;stNavSync()}
+// Kachelreihe: passen nicht alle vier nebeneinander, wird gewischt bzw. mit den Pfeilen geblättert (nie untereinander)
+function stNavSync(){const r=document.querySelector('.stRow'),n=document.querySelector('.stnav');if(!r||!n)return;const over=r.scrollWidth>r.clientWidth+4;n.hidden=!over;
+  if(over){n.children[0].disabled=r.scrollLeft<4;n.children[1].disabled=r.scrollLeft+r.clientWidth>=r.scrollWidth-4}}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-stnav]');if(!b)return;const r=document.querySelector('.stRow'),c=r.querySelector('.stbox');
+  r.scrollBy({left:(+b.dataset.stnav)*((c?c.getBoundingClientRect().width:300)+14),behavior:'smooth'})});
+document.addEventListener('scroll',e=>{if(e.target.classList&&e.target.classList.contains('stRow'))stNavSync()},true);
+addEventListener('resize',()=>stNavSync());
 document.addEventListener('click',e=>{const pc=e.target.closest('[data-plcomp]');if(pc){const x=plEntries().find(z=>z.id===pc.dataset.plcomp);if(x){plSend(Object.assign({},x,{op:'set',feat:(x.feat||[]).filter(f=>!/^comp:/.test(f)).slice(0,11).concat('comp:'+pc.dataset.c)}));toast('„'+x.titel+'“ zählt jetzt als '+pc.dataset.c+'-Thema')}return}
   const g=e.target.closest('[data-stgo]');if(g){if(g.dataset.stgo==='plan'&&typeof plSel!=='undefined'){plSel=plToday();plWeek=plMon(plSel);plMode='tag';renderPlan()}stGo(g.dataset.stgo)}});
 // ---------- Themenplan mit Ereignissen (seit 7.12.2026 für alle sichtbar) ----------
