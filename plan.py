@@ -911,7 +911,7 @@ def bbl_ideen(cfg):
 
 
 def tagesziele(cfg, d, games):
-    """Redaktionsziele je Tag: täglich eine Slide; Mo–Fr ein NBA-Thema, an NBA-spielfreien Werktagen zwei;
+    """Redaktionsziele je Tag: täglich eine Slide; Mo–Fr ein NBA-Thema, an NBA-spielfreien Werktagen (US-Spieltag) zwei;
     BBL-Thema an den bbl_tage (Mo/Fr), außer in der Saisonpause (kein BBL-Spiel binnen zehn Tagen davor oder danach)."""
     rt = cfg.get("routine", {})
     dd = date.fromisoformat(d)
@@ -919,8 +919,11 @@ def tagesziele(cfg, d, games):
     games = games or {}
     z = {"slide": 1}
     if wd < 5:
-        bekannt = any(games.get(k) for k in games if k >= d)   # nur werten, wenn der Spielplan so weit reicht
-        nba = any(g.get("comp") == "NBA" for g in games.get(d, []))
+        # NBA-Spieltag = US-Datum: Spiele mit Anwurf in der deutschen Nacht (vor 12 Uhr) gehören zum Vortag
+        morgen = (dd + timedelta(days=1)).isoformat()
+        bekannt = any(games.get(k) for k in games if k > d)   # nur werten, wenn der Spielplan so weit reicht
+        nba = any(g.get("comp") == "NBA" and (g.get("zeit") or "12:00") >= "12:00" for g in games.get(d, [])) \
+            or any(g.get("comp") == "NBA" and (g.get("zeit") or "12:00") < "12:00" for g in games.get(morgen, []))
         z["nba"] = 1 if nba or not bekannt else 2
     if wd in rt.get("bbl_tage", [0, 4]):
         von, bis = (dd - timedelta(days=10)).isoformat(), (dd + timedelta(days=10)).isoformat()
@@ -931,7 +934,7 @@ def tagesziele(cfg, d, games):
     return z
 
 
-def routine(cfg, vor, themen=None, games=None):
+def routine(cfg, vor, themen=None, games=None, alle_sp=None):
     """Artikel, die wir immer machen, wandern als feste Vorschläge in die Tagesliste (Feld „fest“ je Tag):
     SEO zu Spielen von Bayern/DBB (und deutschen EuroLeague-Klubs), Nachdreh nach Bayern in der EuroLeague und nach DBB-Spielen,
     BBL-Thema am Montag und Freitag, die tägliche Slide und Mo–Fr ein NBA-Thema. Gibt es kein passendes Thema, steht ein Platzhalter da.
@@ -994,7 +997,7 @@ def routine(cfg, vor, themen=None, games=None):
                 take(s, "nachdreh")
         frei = lambda: [s for s in xs if s["id"] not in used and s["format"] not in ("Nachdreh", "SEO")]
         rollen = [("slide", "Slide", "Slide des Tages", lambda s: s["format"] in ("Slide", "Slide-Update"))]
-        z = tagesziele(cfg, d, games)
+        z = tagesziele(cfg, d, alle_sp or games)
         if z.get("bbl"):
             rollen.append(("bbl", "Feature", "BBL-Thema", lambda s: comp(s) == "BBL"))
         for i in range(z.get("nba", 0)):
@@ -1184,8 +1187,8 @@ def run():
     tage = {d: {"spiele": games.get(d) or past.get(d) or [], "vorschlaege": vor.get(d, []), "wochenende": date.fromisoformat(d).weekday() >= 5} for d in days}
     top = nba_top(cfg, db, games)
     zr = wochenziel(cfg, db, vor)
-    alle_sp = dict(past, **{k: v for k, v in games.items() if v})
-    fest = routine(cfg, vor, load(THEMEN, {}), games)
+    alle_sp = {k: (past.get(k) or []) + [g for g in (games.get(k) or []) if g["key"] not in {x["key"] for x in past.get(k) or []}] for k in set(past) | set(games)}
+    fest = routine(cfg, vor, load(THEMEN, {}), games, alle_sp)
     entdoppeln(db, vor, fest)
     auto = auto_eintragen(cfg, db, fest)
     for d in days:

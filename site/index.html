@@ -1596,7 +1596,7 @@ let plNbaRe=null;const plIsNba=e=>{const c=plComp(e);if(c)return c==='NBA';if(!p
 const plIsBbl=e=>{const c=plComp(e);if(c)return c==='BBL'||c==='BBL-Pokal';return plZiel(e)==='bbl'};
 function plMissing(d,l){const z=((PL.tage||{})[d]||{}).ziele;if(!z||d<plToday())return null;const m=[],ok=[];
   const nn=l.filter(plIsNba).length,sl=l.filter(e=>plFN(e.format)==='Slide').length,bb=l.filter(plIsBbl).length;
-  if(z.nba){const lab=z.nba>1?'zwei NBA-Themen (heute keine NBA-Spiele)':'ein NBA-Thema';(nn>=z.nba?ok:m).push(nn>=z.nba?lab:lab+(nn?' · '+nn+' von '+z.nba+' geplant':''))}
+  if(z.nba){const lab=z.nba>1?'zwei NBA-Themen (kein NBA-Spieltag)':'ein NBA-Thema';(nn>=z.nba?ok:m).push(nn>=z.nba?lab:lab+(nn?' · '+nn+' von '+z.nba+' geplant':''))}
   if(z.slide)(sl?ok:m).push('mindestens eine Slide');
   if(z.bbl)(bb?ok:m).push('ein BBL-Thema ('+(new Date(d+'T12:00').getDay()===1?'Montag':'Freitag')+')');
   // Themen, die (noch) keinem Wettbewerb zugeordnet sind: per Klick als NBA/BBL zählen lassen
