@@ -1,5 +1,5 @@
 {
-"since": 1796718821,
+"since": 1796722622,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -4674,6 +4674,35 @@
 "removed": null,
 "reasons": null,
 "ki": 3
+},
+{
+"mid": "C0lzfK3Y9K5Z",
+"t": 1796722622,
+"id": "f1a53c40b0",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "",
+"feat": [
+"comp:BBL",
+"type:Transfer offiziell",
+"src:swp.de",
+"ger:Weidemann"
+],
+"parts": {
+"G": 24.0,
+"K": 14.0,
+"T": 20.0,
+"S": 0.0,
+"Q": 4.0,
+"C": 0.0
+},
+"title": "Alle guten Dinge sind drei?: Vechta, Auckland, Lleida – Ex-Ulmer Weidemann wechselt erneut",
+"score": 39,
+"done": true,
+"removed": null,
+"reasons": null,
+"ki": null
 }
 ]
 }
