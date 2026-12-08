@@ -108,7 +108,7 @@
 },
 "wk50-06": {
 "id": "wk50-06",
-"t": 1796661930089,
+"t": 1796693661652,
 "datum": "2026-12-08",
 "titel": "Beste aktive Shotblocker",
 "format": "Slide",
@@ -116,11 +116,20 @@
 "ki": "",
 "feat": [
 "comp:NBA"
-]
+],
+"verschoben": 0,
+"status": "fertig",
+"autor": "",
+"prio": false,
+"seit": 0,
+"notiz": "",
+"links": "",
+"kontakt": "",
+"c": 1796661930089
 },
 "wk50-07": {
 "id": "wk50-07",
-"t": 1796689405220,
+"t": 1796693653758,
 "datum": "2026-12-08",
 "titel": "Lars Masell",
 "format": "Feature",
@@ -130,7 +139,7 @@
 "comp:BBL"
 ],
 "verschoben": 0,
-"status": "",
+"status": "fertig",
 "autor": "Lukas Hetterich",
 "prio": false,
 "seit": 0,
@@ -288,7 +297,7 @@
 },
 "wk50-15": {
 "id": "wk50-15",
-"t": 1796689551036,
+"t": 1796693693827,
 "datum": "2026-12-10",
 "titel": "Wemby/Iisalo",
 "format": "Feature",
@@ -1091,7 +1100,7 @@
 "geloescht": true
 }
 },
-"since": 1796690346,
+"since": 1796693693,
 "auto_nein": [
 "auto-seo-bbl-2008405"
 ]
