@@ -3956,6 +3956,14 @@
 "comp": "Ausland",
 "team": "Valencia Basket",
 "text": "6 Pkt, 5 Reb, 2 Ast, 2/6 FG, 2/6 Dreier in 20 Min."
+},
+"acb-105468": {
+"datum": "2026-12-08",
+"gs": 0.7,
+"pts": 0,
+"comp": "Ausland",
+"team": "Valencia Basket",
+"text": "0 Pkt, 0 Reb, 1 Ast, 0/0 FG in 3 Min."
 }
 },
 "Karim Jallow": {
@@ -4241,7 +4249,7 @@
 },
 "Iisalo": {
 "2026-12-07": 3,
-"2026-12-08": 3
+"2026-12-08": 4
 },
 "Wagner": {
 "2026-12-07": 5
@@ -4271,7 +4279,7 @@
 },
 "Anthony Davis": {
 "2026-12-07": 12,
-"2026-12-08": 20
+"2026-12-08": 22
 },
 "Wemby": {
 "2026-12-07": 1,
@@ -4333,7 +4341,7 @@
 },
 "All-Star": {
 "2026-12-07": 3,
-"2026-12-08": 5
+"2026-12-08": 6
 },
 "Dennis Schroder": {
 "2026-12-07": 5,

@@ -4316,5 +4316,109 @@
 "C": 0
 },
 "score": 31
+},
+{
+"id": "c704ee49f8",
+"t": "2026-12-08T18:16:49.460740+00:00",
+"title": "Why Grizzlies believe NBA Cup pressure is on Victor Wembanyama, Spurs",
+"bbw": "NBA Cup - Tuomas Iisalo schwärmt von Victor Wembanyama: \"Vielleicht die beste Saison aller Zeiten\"",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:Yahoo Sports",
+"star:Wembanyama"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 10,
+"Q": 6,
+"C": 6
+},
+"score": 58
+},
+{
+"id": "e988ccf23c",
+"t": "2026-12-08T18:16:49.460740+00:00",
+"title": "Tuomas Iisalo on Victor Wembanyama: 'We might be witnessing the best season in NBA history'",
+"bbw": "NBA Cup - Tuomas Iisalo schwärmt von Victor Wembanyama: \"Vielleicht die beste Saison aller Zeiten\"",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:Yahoo Sports",
+"ger:Iisalo",
+"star:Wembanyama"
+],
+"parts": {
+"G": 16,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 6,
+"C": 6
+},
+"score": 49
+},
+{
+"id": "8b80e7a837",
+"t": "2026-12-08T18:16:49.460740+00:00",
+"title": "Anthony Davis landing spots: Ranking top fits for star big man as Raptors, Warriors, more emerge as suitors",
+"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:CBS Sports NBA",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 7,
+"C": 0
+},
+"score": 36
+},
+{
+"id": "7df0981b0d",
+"t": "2026-12-08T18:16:49.460740+00:00",
+"title": "Timberwolves Recall Donte DiVincenzo After Same-Day G League Assignment",
+"bbw": "NBA: Donte DiVincenzo vor Comeback? Minnesota Timberwolves schicken Guard in die G League",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yahoo Sports"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 6,
+"C": 0
+},
+"score": 29
+},
+{
+"id": "b6c5bd0506",
+"t": "2026-12-08T18:16:49.460740+00:00",
+"title": "Son of Pelicans VP of basketball operations Joe Dumars reportedly disrupting 'disciplined' culture team is trying to build",
+"bbw": "NBA - Schwere Vorwürfe gegen Jordan Dumars: Sohn von Joe Dumars sorgt bei den New Orleans Pelicans für Unruhe",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Yahoo Sports"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 0,
+"Q": 6,
+"C": 0
+},
+"score": 27
 }
 ]
