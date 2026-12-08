@@ -4207,6 +4207,16 @@
 "team": "Charlotte Hornets",
 "text": "3 Pkt, 0 Reb, 0 Ast, 1/3 FG, 1/2 Dreier in 9 Min."
 }
+},
+"Ismet Akpinar": {
+"el-U2026-142": {
+"datum": "2026-12-08",
+"gs": 4.7,
+"pts": 5,
+"comp": "EuroCup",
+"team": "BAHCESEHIR COLLEGE ISTANBUL",
+"text": "5 Pkt, 0 Reb, 1 Ast, 2/2 FG, 1/1 Dreier in 06 Min."
+}
 }
 },
 "nachrichten": {
@@ -4227,11 +4237,11 @@
 },
 "Giannis": {
 "2026-12-07": 3,
-"2026-12-08": 16
+"2026-12-08": 17
 },
 "Iisalo": {
 "2026-12-07": 3,
-"2026-12-08": 2
+"2026-12-08": 3
 },
 "Wagner": {
 "2026-12-07": 5
@@ -4389,7 +4399,7 @@
 },
 "Haliburton": {
 "2026-12-07": 1,
-"2026-12-08": 13
+"2026-12-08": 14
 },
 "Bundestrainer": {
 "2026-12-08": 1

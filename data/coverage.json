@@ -3979,5 +3979,87 @@
 "C": 6
 },
 "score": 31
+},
+{
+"id": "13ba4d18a7",
+"t": "2026-12-08T16:50:47.703440+00:00",
+"title": "Sources: Buss family set to sell remaining Lakers stake, with Kushner as governor",
+"bbw": "Lakers-Drama vor Ende? Buss-Familie will wohl restliche Anteile verkaufen",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ESPN La Crosse 105.5"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 9,
+"C": 15
+},
+"score": 61
+},
+{
+"id": "2ec9eebce8",
+"t": "2026-12-08T16:50:47.703440+00:00",
+"title": "NBA: Trump bekommt Ring im Wert von 230.000 Euro geschenkt",
+"bbw": "NBA: Knicks-Besitzer James Dolan überreicht Donald Trump Meisterring - Team bleibt fern",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BILD"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 6,
+"C": 15
+},
+"score": 56
+},
+{
+"id": "4b230019e6",
+"t": "2026-12-08T16:50:47.703440+00:00",
+"title": "Hornets' Christian Anderson: Plays reduced role Monday",
+"bbw": "Schröder zurück, Anderson auf der Bank: Das deutsche Dilemma der Hornets",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:CBS Sports",
+"ger:Christian Anderson"
+],
+"parts": {
+"G": 26,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 0
+},
+"score": 32
+},
+{
+"id": "81eb8f0d89",
+"t": "2026-12-08T16:50:47.703440+00:00",
+"title": "NBA News: Insider Reveals What Anthony Davis Wants for His Future as Warriors and Others Circle Around",
+"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:BasketballNews.com",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 32
 }
 ]
