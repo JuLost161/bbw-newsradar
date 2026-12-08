@@ -147,7 +147,9 @@
 "format": "Kommentar",
 "artikel": "",
 "ki": "",
-"feat": [],
+"feat": [
+"comp:College"
+],
 "verschoben": 0,
 "status": "",
 "autor": "Robert Arndt",
@@ -208,7 +210,9 @@
 "format": "Feature",
 "artikel": "",
 "ki": "",
-"feat": [],
+"feat": [
+"comp:BBL"
+],
 "verschoben": 0,
 "status": "",
 "autor": "Julius Ostendorf",
@@ -248,7 +252,9 @@
 "format": "Feature",
 "artikel": "",
 "ki": "",
-"feat": [],
+"feat": [
+"comp:NBA"
+],
 "verschoben": 0,
 "status": "",
 "autor": "Robert Arndt",
@@ -267,7 +273,9 @@
 "format": "Analyse",
 "artikel": "1277757",
 "ki": "",
-"feat": [],
+"feat": [
+"comp:EuroLeague"
+],
 "verschoben": 0,
 "status": "",
 "autor": "Lukas Hetterich",
@@ -286,7 +294,9 @@
 "format": "Feature",
 "artikel": "",
 "ki": "",
-"feat": [],
+"feat": [
+"comp:NBA"
+],
 "verschoben": 0,
 "status": "",
 "autor": "Max Marbeiter",
@@ -397,7 +407,9 @@
 "format": "Slide",
 "artikel": "",
 "ki": "",
-"feat": []
+"feat": [
+"comp:NBA"
+]
 },
 "wk50-23": {
 "id": "wk50-23",
@@ -470,7 +482,9 @@
 "format": "Feature",
 "artikel": "",
 "ki": "loop",
-"feat": [],
+"feat": [
+"comp:BBL"
+],
 "verschoben": 0,
 "status": "angefragt",
 "autor": "Amadeus Wolff"
@@ -504,7 +518,9 @@
 "format": "Analyse",
 "artikel": "",
 "ki": "loop",
-"feat": [],
+"feat": [
+"comp:BBL"
+],
 "verschoben": 0,
 "status": "",
 "autor": "Robert Arndt"
@@ -522,7 +538,9 @@
 "format": "Slide",
 "artikel": "",
 "ki": "loop",
-"feat": [],
+"feat": [
+"comp:NBA"
+],
 "verschoben": 0,
 "status": "",
 "autor": "Gianluca Fraccalvieri"
@@ -656,7 +674,9 @@
 "format": "Analyse",
 "artikel": "",
 "ki": "loop",
-"feat": [],
+"feat": [
+"comp:BBL"
+],
 "verschoben": 0,
 "status": "",
 "autor": "Robert Arndt"
@@ -754,7 +774,9 @@
 "format": "Analyse",
 "artikel": "",
 "ki": "loop",
-"feat": [],
+"feat": [
+"comp:NBA"
+],
 "verschoben": 0,
 "status": "",
 "autor": "Gianluca Fraccalvieri"
@@ -767,7 +789,9 @@
 "format": "Feature",
 "artikel": "",
 "ki": "loop",
-"feat": [],
+"feat": [
+"comp:NBA"
+],
 "verschoben": 0,
 "status": "",
 "autor": "Julius Ostendorf"
@@ -809,7 +833,9 @@
 "format": "Slide",
 "artikel": "",
 "ki": "loop",
-"feat": [],
+"feat": [
+"comp:NBA"
+],
 "verschoben": 0,
 "status": ""
 },
@@ -890,7 +916,9 @@
 "format": "Interview",
 "artikel": "",
 "ki": "loop",
-"feat": [],
+"feat": [
+"comp:BBL"
+],
 "verschoben": 0,
 "status": "",
 "autor": "Amadeus Wolff",
@@ -904,7 +932,9 @@
 "format": "Feature",
 "artikel": "",
 "ki": "loop",
-"feat": [],
+"feat": [
+"comp:BBL"
+],
 "verschoben": 0,
 "status": ""
 },
