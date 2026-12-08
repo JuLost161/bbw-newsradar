@@ -2558,5 +2558,45 @@
 "C": 15
 },
 "score": 26
+},
+{
+"id": "4fd5a690c1",
+"t": "2026-12-08T05:21:41.448594+00:00",
+"title": "“They Haven’t Been Forgotten”: Michael Jordan Issues Statement After $20M Donation for Retired NBA Players’ Health Care",
+"bbw": "Historische 20-Millionen-Dollar-Spende: Michael Jordan hilft ehemaligen NBA-Profis",
+"feat": [
+"comp:NBA",
+"type:Kontroverse",
+"src:شبكة تواصل الإخبارية"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 4,
+"C": 15
+},
+"score": 30
+},
+{
+"id": "8003b05c56",
+"t": "2026-12-08T05:21:41.448594+00:00",
+"title": "Michael Jordan donates $20 million to support former NBA and ABA players",
+"bbw": "Historische 20-Millionen-Dollar-Spende: Michael Jordan hilft ehemaligen NBA-Profis",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Eurohoops"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 15
+},
+"score": 28
 }
 ]
