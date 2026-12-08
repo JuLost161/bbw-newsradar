@@ -717,6 +717,7 @@ body[data-view=plan] #methodik{display:none}
 .psugc .w{margin:4px 0 0;font-size:12px;line-height:1.35;color:var(--mute);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .psugc .f{display:flex;align-items:center;gap:6px;margin-top:6px}.psugc .f .sp{flex:1}.psugc .plk{text-decoration:none;font-size:12px}
 .psugc .sd{margin-top:8px;font-size:12.5px}.psugc:hover{border-color:color-mix(in srgb,var(--fc) 60%,var(--rule))}
+.plsort .plsep{margin-left:14px}.plsort select{font:inherit;font-size:12.5px;padding:2px 6px;border:1px solid var(--rule);border-radius:6px;background:var(--bg);color:var(--ink)}
 </style>
 </head>
 <body data-view="start">
@@ -1526,7 +1527,7 @@ document.addEventListener('click',e=>{
 });
 document.addEventListener('submit',e=>{const f=e.target.closest('[data-evcform]');if(!f)return;e.preventDefault();const v=f.querySelector('input').value.trim();if(v)evFb(f.dataset.evcform,undefined,v)});
 // ---------- Themenplan: Woche, Spiele je Tag, eigene Einträge (ntfy <topic>-plan) und KI-Vorschläge ----------
-let PL=null,TH=null,plSel='',plWeek=null,plMode='woche',plTab='vor',plSpSort='autor',plFixNo=new Set(JSON.parse(localStorage.getItem('bbw-fixno')||'[]')),plMonth=null,plLocal={},plOpen=new Set(),plMore=new Set(),plEdit='',plTg={};
+let PL=null,TH=null,plSel='',plWeek=null,plMode='woche',plTab='vor',plSpSort='autor',plSpAut=localStorage.getItem('bbw-plspaut')||'',plFixNo=new Set(JSON.parse(localStorage.getItem('bbw-fixno')||'[]')),plMonth=null,plLocal={},plOpen=new Set(),plMore=new Set(),plEdit='',plTg={};
 try{plTg=JSON.parse(localStorage.getItem('bbw-thgrade')||'{}')}catch(e){}
 const PLT=()=>D&&D.feedbackTopic?D.feedbackTopic+'-plan':null;
 const plToday=()=>evISO(new Date());
@@ -1887,9 +1888,11 @@ function plPanelHtml(byDay,taken){
   if(tk==='ideen'){const byA=plSpSort!=='stand',AU=PL.autoren||[],ai=a=>!a?9999:AU.includes(a)?AU.indexOf(a):1000,
       stk=e=>({termin:'angefragt',recherche:'angefragt',gefuehrt:'unautorisiert',schreiben:'unautorisiert',fertig:'autorisiert'})[e.status]||(PLST_SP.some(([x])=>x===(e.status||''))?(e.status||''):''),
       si=e=>PLST_SP.findIndex(([x])=>x===stk(e)),key=e=>byA?(e.autor||''):stk(e),lab=e=>byA?(e.autor||'Ohne Autor'):PLST_SP[si(e)][1];
-    const srt=sp.slice().sort((a,b)=>(byA?(ai(a.autor)-ai(b.autor)||(a.autor||'').localeCompare(b.autor||'','de')):(si(a)-si(b)))||(!!b.prio-!!a.prio)||(b.c||b.t)-(a.c||a.t));let last=null;
-    h+=plAddForm(true)+`<div class="plsort"><span>Ordnen:</span><button data-plspsort="autor" aria-pressed="${byA}">Autor</button><button data-plspsort="stand" aria-pressed="${!byA}">Zustand</button></div><div data-pldrop="speicher">`
-     +srt.map(e=>{let g='';if(key(e)!==last){last=key(e);g=`<h5 class="plh5">${esc(lab(e))} <b>${sp.filter(x=>key(x)===last).length}</b></h5>`}return g+plRowSp(e,key(e))}).join('')+`</div>`;
+    // Filter nach Autor: nur die Ideen einer Person (oder ohne Autor)
+    const auts=[...new Set(sp.map(e=>e.autor||''))].sort((a,b)=>!a-!b||a.localeCompare(b,'de')),fa=plSpAut&&auts.includes(plSpAut==='__ohne'?'':plSpAut)?plSpAut:'',spv=fa?sp.filter(e=>(e.autor||'')===(fa==='__ohne'?'':fa)):sp;
+    const srt=spv.slice().sort((a,b)=>(byA?(ai(a.autor)-ai(b.autor)||(a.autor||'').localeCompare(b.autor||'','de')):(si(a)-si(b)))||(!!b.prio-!!a.prio)||(b.c||b.t)-(a.c||a.t));let last=null;
+    h+=plAddForm(true)+`<div class="plsort"><span>Ordnen:</span><button data-plspsort="autor" aria-pressed="${byA}">Autor</button><button data-plspsort="stand" aria-pressed="${!byA}">Zustand</button><span class="plsep">Autor:</span><select data-plspaut aria-label="Nach Autor filtern"><option value="">Alle (${sp.length})</option>${auts.map(a=>`<option value="${esc(a||'__ohne')}"${(a||'__ohne')===fa?' selected':''}>${esc(a||'Ohne Autor')} (${sp.filter(x=>(x.autor||'')===a).length})</option>`).join('')}</select></div><div data-pldrop="speicher">`
+     +srt.map(e=>{let g='';if(key(e)!==last){last=key(e);g=`<h5 class="plh5">${esc(lab(e))} <b>${spv.filter(x=>key(x)===last).length}</b></h5>`}return g+plRowSp(e,key(e))}).join('')+`</div>`;
     const still=sp.filter(plStill),ar=(byDay.archiv||[]).sort((a,b)=>b.t-a.t),aro=plMore.has('archiv');
     if(still.length||ar.length)h+=`<div class="plarch">${still.length?`<span>${still.length} ${still.length===1?'Idee liegt':'Ideen liegen'} seit über 6 Wochen unverändert.</span><button data-plarchall="1">Ins Archiv</button>`:''}${ar.length?`<button data-plmore="archiv">${aro?'Archiv schließen':'Archiv ('+ar.length+')'}</button>`:''}</div>`
       +(aro?ar.map(e=>`<div class="psug"><span class="ppill" style="--fc:${plFC(e.format)}">${esc(plFN(e.format)||'Idee')}</span><span class="tt">${esc(e.titel)}${e.autor?` <small>${esc(e.autor)}</small>`:''}</span><span></span><span class="sacts"><button class="pic ok" data-plunarch="${esc(e.id)}" title="Zurück in die Themenfindung">↩</button><button class="pic" data-pldel="${esc(e.id)}" title="Endgültig löschen">×</button></span></div>`).join(''):'')}
@@ -1979,6 +1982,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.matches&&e.
   if(e.key==='Escape'&&e.target.matches&&e.target.matches('[data-plidin]')){e.target.value=e.target.defaultValue;e.target.blur()}});
 document.addEventListener('change',e=>{if(e.target.matches&&e.target.matches('select.paut')&&e.target.value==='__andere'){const n=(prompt('Name der Autorin / des Autors')||'').trim().slice(0,60),sel=e.target;
     if(n){const o=document.createElement('option');o.textContent=n;sel.insertBefore(o,sel.querySelector('[value=__andere]'));sel.value=n}else{sel.value='';return}}
+  const fa=e.target.closest&&e.target.closest('[data-plspaut]');if(fa){plSpAut=fa.value;localStorage.setItem('bbw-plspaut',plSpAut);renderPlan();return}
   const d=e.target.closest&&e.target.closest('[data-pldate]');if(d&&d.value)plMove(d.dataset.pldate,d.value);
   const ss=e.target.closest&&e.target.closest('[data-plstsel]');if(ss){const x=plEntries().find(z=>z.id===ss.dataset.plstsel);if(x){plSend(Object.assign({},x,{op:'set',status:ss.value}));toast(ss.value?'Stand: '+PLST[ss.value]:'Stand entfernt')}}
   const pi=e.target.closest&&e.target.closest('[data-plidin]');if(pi){const x=plEntries().find(z=>z.id===pi.dataset.plidin),v=pi.value.replace(/\D/g,'');if(x&&v!==(x.artikel||'')){plSend(Object.assign({},x,{op:'set',artikel:v}));toast(v?'ID '+v+' gespeichert':'ID entfernt')}else pi.value=x&&x.artikel||''}
