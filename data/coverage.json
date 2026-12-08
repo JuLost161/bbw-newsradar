@@ -2996,5 +2996,25 @@
 "C": 0
 },
 "score": 34
+},
+{
+"id": "557018a29e",
+"t": "2026-12-08T09:11:51.230156+00:00",
+"title": "NBA Europe, cosa c’è di nuovo nel pezzo di The Athletic: la proposta di Bueno e gli incontri di Tatum",
+"bbw": "NBA-Europe-Verhandlungen vor dem Ende - kommt jetzt der Alleingang?",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Sportando"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 15
+},
+"score": 66
 }
 ]
