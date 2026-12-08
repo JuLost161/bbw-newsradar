@@ -1109,7 +1109,8 @@ def liga_erkennen(db):
     ab = (TODAY - timedelta(days=3)).isoformat()
     offen = [e for e in db.get("eintraege", {}).values() if not e.get("geloescht") and e.get("titel")
              and (e.get("datum", "") >= ab or e.get("datum") == "speicher") and not any(str(f).startswith("comp:") for f in e.get("feat") or [])]
-    neu = sorted({e["titel"] for e in offen if e["titel"] not in cache})[:40]
+    rang = lambda e: (e.get("datum") == "speicher", abs((date.fromisoformat(e["datum"]) - TODAY).days) if e.get("datum") != "speicher" else 0)
+    neu = list(dict.fromkeys(e["titel"] for e in sorted(offen, key=rang) if e["titel"] not in cache))[:60]  # geplante Tage zuerst, dann Themenfindung
     if neu:
         try:
             import llm
