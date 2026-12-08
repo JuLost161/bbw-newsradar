@@ -603,7 +603,7 @@ def remember_teams(ger_team, days=45):
 FULL = {"Tilly": "Christoph Tilly"}  # Nachnamen aus clubs_with_germans ohne Eintrag in german_players
 
 
-def preview(rc, ger_team, star_team):
+def preview(rc, ger_team, star_team, alle_el=False):
     """Spiele der nächsten 72 Stunden mit erwarteten Deutschen/Stars (aus den Einsätzen der letzten 7 Tage) und Vorschau-Score."""
     clubs = {norm(k): v for k, v in json.load(open(os.path.join(HERE, "config.json"), encoding="utf-8"))["german_clubs"].items() if len(norm(k)) >= 5}
     rcfg = json.load(open(os.path.join(HERE, "config.json"), encoding="utf-8"))["results"]
@@ -633,7 +633,7 @@ def preview(rc, ger_team, star_team):
         D = 25 if "germany" in names or "deutschland" in names else round(max([v for k, v in clubs.items() if k in names] or [0]) * 0.6)
         # Nur Relevantes: deutsche Beteiligung (Spieler, Klub, Nationalteam, Ligen in DE), jedes NBA-Spiel, EuroLeague-Topspiele
         top = sum(any(norm(c) in norm(t) for c in rcfg.get("euroleague_top", [])) for t in (u["home"], u["away"])) == 2
-        if not (hg or ag or D or u["comp"] in DOMESTIC or u["comp"] == "NBA" or (u["comp"] == "EuroLeague" and top)):
+        if not (hg or ag or D or u["comp"] in DOMESTIC or u["comp"] == "NBA" or (u["comp"] == "EuroLeague" and (top or alle_el))):
             continue
         score = min(100, round((W + D + min(24, 8 * len(hg + ag)) + min(10, 5 * len(stars))) * 1.5))
         out.append({**u, "germans": {"home": hg[:3], "away": ag[:3]}, "stars": stars[:3], "score": score})

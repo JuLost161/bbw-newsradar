@@ -30,7 +30,7 @@ TSTATE = os.path.join(HERE, "data", "themen_state.json")
 BER = ZoneInfo("Europe/Berlin")
 NOW = datetime.now(BER)
 TODAY = NOW.date()
-FORMATE = ["Nachdreh", "Feature", "Analyse", "Interview", "Kommentar", "Slide", "SEO"]
+FORMATE = ["Nachdreh", "Analyse", "Feature", "Kommentar", "Interview", "Slide", "SEO"]
 FMT_ALT = {"Story": "Feature", "Porträt": "Feature", "Slide-Update": "Slide"}
 
 
@@ -64,7 +64,7 @@ def month_end(d, plus=0):
 
 def schedule(cfg):
     cache = load(SCHED, {})
-    if cache.get("t", 0) > time.time() - 3 * 3600 and cache.get("tag") == TODAY.isoformat() and os.path.exists(LOGOS) and cache.get("v") == 4:
+    if cache.get("t", 0) > time.time() - 3 * 3600 and cache.get("tag") == TODAY.isoformat() and os.path.exists(LOGOS) and cache.get("v") == 5:
         return cache["spiele"]
     import importlib, upcoming, results, ncaa_scan
     horizon = (month_end(TODAY, 1) - TODAY).days + 1  # bis Ende des nächsten Monats vorladen
@@ -85,7 +85,7 @@ def schedule(cfg):
             importlib.import_module("sources." + mod).fetch(now - timedelta(minutes=1), now)
         except Exception as e:
             print("Spielplan-Quelle", mod, "fehlgeschlagen:", str(e)[:80])
-    pv = results.preview(rc, results.remember_teams({}), {})
+    pv = results.preview(rc, results.remember_teams({}), {}, alle_el=True)  # Themenplan: jedes EuroLeague-Spiel
     out = defaultdict(list)
     seen = []
     for u in pv:
@@ -122,7 +122,7 @@ def schedule(cfg):
                 for side in ("home", "away"):
                     g[side] = canon_name(g[side], lg, idx)
     os.makedirs(os.path.dirname(SCHED), exist_ok=True)
-    json.dump({"t": time.time() if kal_ok else time.time() - 3 * 3600 + 900, "v": 4, "tag": TODAY.isoformat(), "spiele": out}, open(SCHED, "w", encoding="utf-8"), ensure_ascii=False)
+    json.dump({"t": time.time() if kal_ok else time.time() - 3 * 3600 + 900, "v": 5, "tag": TODAY.isoformat(), "spiele": out}, open(SCHED, "w", encoding="utf-8"), ensure_ascii=False)
     return out
 
 
@@ -435,6 +435,27 @@ def serien(cfg, days, games):
     return out, anker
 
 
+# Deutsche Kurzformen für Übertragungstitel („Übertragung Mailand – Bayern“)
+SEO_NAME = {"Milan": "Mailand", "Crvena": "Roter Stern", "Barca": "Barcelona", "Real": "Real Madrid", "Hapoel": "Hapoel Tel Aviv",
+            "Maccabi": "Maccabi Tel Aviv", "Berlin": "Alba", "Germany": "Deutschland", "Deutschland": "Deutschland", "Austria": "Österreich",
+            "Croatia": "Kroatien", "Serbia": "Serbien", "Slovenia": "Slowenien", "Lithuania": "Litauen", "Latvia": "Lettland", "Poland": "Polen",
+            "Czechia": "Tschechien", "Czech Republic": "Tschechien", "Sweden": "Schweden", "Denmark": "Dänemark", "Netherlands": "Niederlande",
+            "Belgium": "Belgien", "Spain": "Spanien", "Italy": "Italien", "France": "Frankreich", "Greece": "Griechenland", "Turkey": "Türkei",
+            "Israel": "Israel", "Bosnia and Herzegovina": "Bosnien", "Montenegro": "Montenegro", "Georgia": "Georgien", "Finland": "Finnland",
+            "Estonia": "Estland", "Hungary": "Ungarn", "Romania": "Rumänien", "Bulgaria": "Bulgarien", "Ukraine": "Ukraine", "Iceland": "Island",
+            "Switzerland": "Schweiz", "Portugal": "Portugal", "Great Britain": "Großbritannien", "Slovakia": "Slowakei", "Cyprus": "Zypern",
+            "North Macedonia": "Nordmazedonien", "Luxembourg": "Luxemburg", "Ireland": "Irland", "Norway": "Norwegen", "USA": "USA"}
+
+def seo_name(n):
+    n = (n or "").strip()
+    if n in SEO_NAME:
+        return SEO_NAME[n]
+    k = kurzname(n)
+    return SEO_NAME.get(k.strip(), k.strip())
+
+def seo_titel(home, away):
+    return "Übertragung %s – %s" % (seo_name(home), seo_name(away))
+
 def de_name(n):
     """Deutsche Schreibweise für Titel (die Quellen liefern „FC Bayern Munich“)."""
     return re.sub(r"\bMunich\b", "München", n or "")
@@ -612,17 +633,17 @@ def suggestions(cfg, days, games, feed, ereig, themen, L):
             out[d].append({"id": ("nd-" + g["key"])[:40], "typ": "Nachdreh", "format": "Nachdreh", "titel": "Nachdreh: %s – %s" % (de_name(g["home"]), de_name(g["away"])),
                            "warum": ["Spiel %s (%s %s)" % (am, g["comp"], g.get("ergebnis") or g["zeit"])] + (["Deutsche: " + ", ".join(g["deutsche"][:3])] if g["deutsche"] else []),
                            "score": min(95, 40 + g["score"] // 2), "link": g.get("link", ""), "kurz": "%s – %s" % (kurzname(g["home"]), kurzname(g["away"])), "feat": ["typ:nachdreh", "fmt:Nachdreh", "comp:" + g["comp"]] + ["ger:" + n for n in g["deutsche"][:3]]})
-    # SEO am Spieltag: „Wer zeigt …?“ zu jedem EuroLeague-Spiel eines deutschen Klubs (in der Redaktion Routine, ~220-mal im Plan)
+    # SEO am Spieltag: „Übertragung Mailand – Bayern“ zu jedem EuroLeague-Spiel eines deutschen Klubs und zum Nationalteam (in der Redaktion Routine, ~220-mal im Plan)
     for d in days:
         for g in alle.get(d, []):
             rt = cfg.get("routine", {})
             el = g["comp"] == "EuroLeague" and re.search(DE_KLUBS, g["home"] + " " + g["away"], re.I)
-            fix = re.search(rt.get("teams", r"bayern|m(ü|ue|u)nchen|munich"), g["home"] + " " + g["away"], re.I) or g["comp"] in rt.get("wettbewerbe", ["Nationalteam"])
+            fix = g["comp"] in rt.get("wettbewerbe", ["Nationalteam"])   # Bayern in BBL/Pokal: keine Übertragungsartikel
             if g.get("ergebnis") or not (el or fix):
                 continue
             klub = next((t for t in (g["home"], g["away"]) if re.search(DE_KLUBS + "|deutschland|germany", t, re.I)), g["home"])
-            out[d].append({"id": ("seo-" + g["key"])[:40], "typ": "SEO", "format": "SEO", "titel": "Wer zeigt %s – %s heute live im TV und Stream?" % (de_name(g["home"]), de_name(g["away"])),
-                           "warum": ["%s-Spiel mit %s%s" % (g["comp"], de_name(klub), ", " + g["zeit"] + " Uhr" if g.get("zeit") else ""), "Routine: SEO zu Spielen von Bayern, DBB und deutschen EuroLeague-Klubs"],
+            out[d].append({"id": ("seo-" + g["key"])[:40], "typ": "SEO", "format": "SEO", "titel": seo_titel(g["home"], g["away"]),
+                           "warum": ["%s-Spiel mit %s%s" % (g["comp"], de_name(klub), ", " + g["zeit"] + " Uhr" if g.get("zeit") else ""), "Routine: Übertragungsartikel zu EuroLeague-Spielen deutscher Klubs und zum Nationalteam"],
                            "score": 72, "link": g.get("link", ""), "kurz": "%s – %s" % (kurzname(g["home"]), kurzname(g["away"])), "feat": ["typ:seo", "fmt:SEO", "comp:" + g["comp"], "team:" + klub]})
     # Vorlauf-Storys: Deutsche vor ihrem Spiel (Nachtspiele schon am Vortag), je Spieler höchstens einmal in 4 Tagen
     prom = cfg.get("results", {}).get("german_players", {})
@@ -873,6 +894,27 @@ def bbl_ideen(cfg):
     return out
 
 
+def tagesziele(cfg, d, games):
+    """Redaktionsziele je Tag: täglich eine Slide; Mo–Fr ein NBA-Thema, an NBA-spielfreien Werktagen zwei;
+    BBL-Thema an den bbl_tage (Mo/Fr), außer in der Saisonpause (kein BBL-Spiel binnen zehn Tagen davor oder danach)."""
+    rt = cfg.get("routine", {})
+    dd = date.fromisoformat(d)
+    wd = dd.weekday()
+    games = games or {}
+    z = {"slide": 1}
+    if wd < 5:
+        bekannt = any(games.get(k) for k in games if k >= d)   # nur werten, wenn der Spielplan so weit reicht
+        nba = any(g.get("comp") == "NBA" for g in games.get(d, []))
+        z["nba"] = 1 if nba or not bekannt else 2
+    if wd in rt.get("bbl_tage", [0, 4]):
+        von, bis = (dd - timedelta(days=10)).isoformat(), (dd + timedelta(days=10)).isoformat()
+        bbl = [k for k in games if von <= k <= bis and any(g.get("comp") in ("BBL", "BBL-Pokal") for g in games[k])]
+        sicht = [k for k in games if k >= bis]   # Spielplan reicht nicht bis zum Ende des Fensters: keine Pause annehmen
+        if bbl or not sicht:
+            z["bbl"] = 1
+    return z
+
+
 def routine(cfg, vor, themen=None, games=None):
     """Artikel, die wir immer machen, wandern als feste Vorschläge in die Tagesliste (Feld „fest“ je Tag):
     SEO zu Spielen von Bayern/DBB (und deutschen EuroLeague-Klubs), Nachdreh nach Bayern in der EuroLeague und nach DBB-Spielen,
@@ -894,6 +936,7 @@ def routine(cfg, vor, themen=None, games=None):
     pool = [x for x in sorted(pool, key=lambda x: -x.get("score", 0)) if not (x["titel"] in seen or seen.add(x["titel"]))]
     TEXT = ("Feature", "Analyse", "Story", "Porträt", "Interview", "Kommentar")
     passt = {"nba": lambda s: comp(s) == "NBA" and s["format"] in TEXT,
+             "nba2": lambda s: comp(s) == "NBA" and s["format"] in TEXT,
              "bbl": lambda s: (comp(s) == "BBL" or not comp(s) and re.search(DE_KLUBS, s["titel"], re.I)) and s["format"] in TEXT,
              "bbl2": lambda s: (comp(s) in ("BBL", "BBL-Pokal") or re.search(DE_KLUBS, s["titel"], re.I)) and s["format"] in TEXT,
              "slide": lambda s: s["format"] in ("Slide", "Slide-Update")}
@@ -935,10 +978,12 @@ def routine(cfg, vor, themen=None, games=None):
                 take(s, "nachdreh")
         frei = lambda: [s for s in xs if s["id"] not in used and s["format"] not in ("Nachdreh", "SEO")]
         rollen = [("slide", "Slide", "Slide des Tages", lambda s: s["format"] in ("Slide", "Slide-Update"))]
-        if wd in rt.get("bbl_tage", [0, 4]):
+        z = tagesziele(cfg, d, games)
+        if z.get("bbl"):
             rollen.append(("bbl", "Feature", "BBL-Thema", lambda s: comp(s) == "BBL"))
-        if wd < 5:
-            rollen.append(("nba", "Analyse", "NBA-Thema", lambda s: comp(s) == "NBA" and s["format"] not in ("Slide", "Slide-Update")))
+        for i in range(z.get("nba", 0)):
+            rollen.append(("nba" if i == 0 else "nba2", "Analyse", "NBA-Thema" if i == 0 else "2. NBA-Thema (spielfreier Tag)",
+                           lambda s: comp(s) == "NBA" and s["format"] not in ("Slide", "Slide-Update")))
         for rolle, fmt, name, ok in rollen:
             c = next((s for s in frei() if ok(s)), None)
             if c:
@@ -977,7 +1022,7 @@ def entdoppeln(db, vor, fest):
         return True
     for d in sorted(set(vor) | set(fest)):
         fest[d] = [x for x in fest.get(d, []) if x.get("platzhalter") or x["fest"] in ("seo", "nachdreh") or frisch(x, d)
-                   or not x.update(platzhalter=True, titel={"slide": "Slide des Tages", "bbl": "BBL-Thema", "nba": "NBA-Thema"}.get(x["fest"], x["titel"]))]
+                   or not x.update(platzhalter=True, titel={"slide": "Slide des Tages", "bbl": "BBL-Thema", "nba": "NBA-Thema", "nba2": "2. NBA-Thema (spielfreier Tag)"}.get(x["fest"], x["titel"]))]
         for x in fest[d]:
             if x.get("ideen"):
                 x["ideen"] = [i for i in x["ideen"] if i["id"] not in geplant and _tnorm(i["titel"]) not in geplant]
@@ -990,6 +1035,18 @@ def auto_eintragen(cfg, db, fest):
     if not cfg.get("routine", {}).get("auto_eintragen", True):
         return 0
     ent = db.setdefault("eintraege", {})
+    # Altbestand: lange „Wer zeigt …“-Titel kürzen, unbearbeitete Bayern-SEO zu BBL/Pokal entfernen (nur noch EuroLeague)
+    for eid, e in list(ent.items()):
+        if not eid.startswith("auto-seo-") or e.get("geloescht"):
+            continue
+        frisch = not e.get("status") and not e.get("autor") and not e.get("artikel")
+        if frisch and not eid.startswith("auto-seo-el-") and e.get("datum", "") >= TODAY.isoformat() and not any(f == "comp:Nationalteam" for f in e.get("feat") or []):
+            ent[eid] = {"id": eid, "t": int(time.time() * 1000), "geloescht": True}
+            db.setdefault("auto_nein", []).append(eid)
+            continue
+        m = re.match(r"Wer zeigt (.+?) – (.+?) heute live im TV und Stream\?$", e.get("titel", ""))
+        if m:
+            e["titel"] = seo_titel(m.group(1).replace("München", "Munich"), m.group(2).replace("München", "Munich"))
     nein = set(db.get("auto_nein", []))
     schon = {e.get("ki") for e in ent.values() if e.get("ki")}
     bis = (TODAY + timedelta(days=7)).isoformat()
@@ -1059,12 +1116,14 @@ def run():
     tage = {d: {"spiele": games.get(d) or past.get(d) or [], "vorschlaege": vor.get(d, []), "wochenende": date.fromisoformat(d).weekday() >= 5} for d in days}
     top = nba_top(cfg, db, games)
     zr = wochenziel(cfg, db, vor)
+    alle_sp = dict(past, **{k: v for k, v in games.items() if v})
     fest = routine(cfg, vor, load(THEMEN, {}), games)
     entdoppeln(db, vor, fest)
     auto = auto_eintragen(cfg, db, fest)
     for d in days:
         tage[d]["vorschlaege"] = vor.get(d, [])
         tage[d]["fest"] = fest.get(d, [])
+        tage[d]["ziele"] = tagesziele(cfg, d, alle_sp)
         for x in tage[d]["vorschlaege"] + tage[d]["fest"]:
             x["format"] = fmt_norm(x.get("format")) or "Feature"
     for e in db["eintraege"].values():

@@ -603,7 +603,7 @@
   "_fahrplan_hinweis": "Jährlich wiederkehrende Termine mit den Slides, die dazu wieder laufen. Datum je Saison anpassen; 'vorlauf' = Tage vorher erinnern.",
   "_autoren_hinweis": "Vorauswahl im Themenplan (Autorenzeile). Reihenfolge = Reihenfolge im Auswahlmenü und in der Themenfindung; über „andere …“ lässt sich jeder Name eintippen.",
   "routine": {
-    "_hinweis": "Feste Artikel direkt in der Tagesliste: SEO zu Spielen dieser Teams/Wettbewerbe (plus deutsche EuroLeague-Klubs), Nachdreh nach Bayern in der EuroLeague und nach diesen Wettbewerben, BBL-Thema an bbl_tage (0 = Montag, 4 = Freitag), täglich eine Slide, Mo–Fr ein NBA-Thema.",
+    "_hinweis": "Feste Artikel direkt in der Tagesliste: Übertragungsartikel (SEO) zu EuroLeague-Spielen deutscher Klubs und zu den Wettbewerben unten (Bayern in BBL/Pokal: keine), Nachdreh nach Bayern in der EuroLeague und nach diesen Wettbewerben, BBL-Thema an bbl_tage (0 = Montag, 4 = Freitag, nicht in der Saisonpause), täglich eine Slide, Mo–Fr ein NBA-Thema (an NBA-spielfreien Werktagen zwei).",
     "teams": "bayern|m(ü|ue|u)nchen|munich",
     "wettbewerbe": [
       "Nationalteam"
