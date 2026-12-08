@@ -3709,5 +3709,89 @@
 "C": 15
 },
 "score": 25
+},
+{
+"id": "901e957887",
+"t": "2026-12-08T15:31:44.848399+00:00",
+"title": "Warriors’ Steve Kerr underscores Stephen Curry’s value after cooking Pelicans in return",
+"bbw": "NBA - Stephen Curry nach 47-Punkte-Gala auf Kurs zur effizientesten Saison der NBA-Geschichte",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yahoo Sports",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 6,
+"C": 0
+},
+"score": 43
+},
+{
+"id": "44851d13a6",
+"t": "2026-12-08T15:31:44.848399+00:00",
+"title": "‘What a joke of an owner’: Knicks blasted for ’embarrassing behavior’ after Donald Trump report",
+"bbw": "NBA: Knicks-Besitzer James Dolan überreicht Donald Trump Meisterring - Team bleibt fern",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:Yahoo Sports"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 6,
+"S": 0,
+"Q": 6,
+"C": 0
+},
+"score": 35
+},
+{
+"id": "36a6311e2d",
+"t": "2026-12-08T15:31:44.848399+00:00",
+"title": "The Nuggets’ Clock Is Ticking to Find Answers for Nikola Jokić",
+"bbw": "NBA - Nikola Jokic und Denver Nuggets hinken Ansprüchen hinterher: Die vielen Probleme in der Analyse",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Sports Illustrated",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 28
+},
+{
+"id": "a564fd4d43",
+"t": "2026-12-08T15:31:44.848399+00:00",
+"title": "Exclusive | Trump gifted Knicks jersey, first NBA championship ring during White House visit",
+"bbw": "NBA: Knicks-Besitzer James Dolan überreicht Donald Trump Meisterring - Team bleibt fern",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:New York Post"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 6,
+"C": 10
+},
+"score": 25
 }
 ]
