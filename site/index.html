@@ -1433,7 +1433,10 @@ function vlNext(team){const now=Date.now(),g=(D&&D.upcoming||[]).filter(g=>(g.ho
 function vlRow(s){const nx=vlNext(s.team),zu=[s.grund,s.rueckkehr&&s.stufe>=3?'Rückkehr ca. '+vlDat(s.rueckkehr):'',nx?'nächstes Spiel '+nx:''].filter(Boolean).join(' · ');
   return `<div class="stp vlr${s.deutsch?' de':''}" title="${esc(s.info||'')}"><span>${tLogo(s.team,LOGOS[s.team])}${s.link?`<a href="${esc(safeUrl(s.link))}" target="_blank" rel="noopener"><b>${esc(s.name)}</b></a>`:`<b>${esc(s.name)}</b>`} <small style="display:inline;color:var(--mute)">${esc(s.team)}</small>${s.neu?' <span class="vlneu">neu</span>':''}</span><span class="vls ${vlKl(s)}">${esc(s.status)}</span>${zu?`<small>${esc(zu)}</small>`:''}</div>`}
 function stVerl(){if(!VL)return '<p class="stempty">Wird geladen.</p>';
-  const de=VL.spieler.filter(s=>s.deutsch),st=VL.spieler.filter(s=>!s.deutsch),fit=VL.fit||[];
+  // nach Rückkehr sortiert: wer am ehesten zurückkommt, steht oben (ohne Datum = fraglich/kurzfristig zuerst, Saison-Aus ganz unten)
+  const rk=s=>[s.stufe>=5?1:0,s.rueckkehr||'',s.stufe,s.name];
+  const sortRk=xs=>xs.sort((a,b)=>{const x=rk(a),y=rk(b);for(let i=0;i<x.length;i++){if(x[i]<y[i])return -1;if(x[i]>y[i])return 1}return 0});
+  const de=sortRk(VL.spieler.filter(s=>s.deutsch)),st=sortRk(VL.spieler.filter(s=>!s.deutsch)),fit=VL.fit||[];
   const fitRow=f=>`<div class="stp vlr${f.deutsch?' de':''}"><span><b>${esc(f.name)}</b> <small style="display:inline;color:var(--mute)">${esc(f.team)}</small></span><span class="vls ok">wieder fit</span><small>zuletzt: ${esc(f.vorher||'')}</small></div>`;
   const links=(de.length?de.map(vlRow).join(''):'<p class="stempty">Alle deutschen NBA-Profis fit.</p>')+fit.filter(f=>f.deutsch).map(fitRow).join('');
   const rechts=(st.length?st.slice(0,6).map(vlRow).join('')+(st.length>6?`<details class="vlmore"><summary>${st.length-6} weitere Stars</summary>${st.slice(6).map(vlRow).join('')}</details>`:''):'<p class="stempty">Alle Stars fit.</p>')+fit.filter(f=>!f.deutsch).map(fitRow).join('');
