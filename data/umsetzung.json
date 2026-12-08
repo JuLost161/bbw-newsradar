@@ -403,6 +403,23 @@
 "phase:hauptrunde|comp:NBA"
 ],
 "titel": "Expansion: Einordnung der Lage"
+},
+"th-st-emiratesnbacup": {
+"tage": [
+"2026-12-08"
+],
+"feat": [
+"typ:geschichte",
+"fmt:Kommentar",
+"star:Emirates NBA Cup",
+"comp:NBA",
+"tag:werktag",
+"phase:hauptrunde",
+"phase:hauptrunde|typ:geschichte",
+"phase:hauptrunde|fmt:Kommentar",
+"phase:hauptrunde|comp:NBA"
+],
+"titel": "Emirates NBA Cup: Meinung zur Debatte"
 }
 },
 "quote": {
@@ -440,7 +457,7 @@
 "typ:team",
 "fmt:Analyse"
 ],
-"t": 1796745485
+"t": 1796746574
 },
 "wk50-01": {
 "k": "erschienen",
@@ -449,7 +466,7 @@
 "typ:team",
 "fmt:Feature"
 ],
-"t": 1796745485
+"t": 1796746574
 },
 "wk50-02": {
 "k": "erschienen",
@@ -458,7 +475,7 @@
 "typ:team",
 "fmt:Feature"
 ],
-"t": 1796745485
+"t": 1796746574
 },
 "wk50-03": {
 "k": "erschienen",
@@ -468,7 +485,7 @@
 "fmt:Slide",
 "fmt:Slide-Update"
 ],
-"t": 1796745485
+"t": 1796746574
 },
 "wk50-04": {
 "k": "erschienen",
@@ -477,7 +494,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1796745485
+"t": 1796746574
 },
 "wk50-06": {
 "k": "erschienen",
@@ -487,7 +504,7 @@
 "fmt:Slide",
 "fmt:Slide-Update"
 ],
-"t": 1796745485
+"t": 1796746574
 },
 "wk50-07": {
 "k": "erschienen",
@@ -496,7 +513,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1796745485
+"t": 1796746574
 },
 "wk50-09": {
 "k": "erschienen",
@@ -505,7 +522,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1796745485
+"t": 1796746574
 },
 "wk50-05": {
 "k": "erschienen",
@@ -514,7 +531,7 @@
 "typ:geschichte",
 "fmt:Analyse"
 ],
-"t": 1796745485
+"t": 1796746574
 }
 },
 "kontext": {
@@ -619,20 +636,24 @@
 ],
 "2026-12-28": [
 "tag:werktag",
-"phase:hauptrunde"
+"phase:hauptrunde",
+"tag:bbl"
 ],
 "2026-12-29": [
 "tag:werktag",
-"phase:hauptrunde"
+"phase:hauptrunde",
+"tag:bbl"
 ],
 "2026-12-30": [
 "tag:werktag",
 "phase:hauptrunde",
-"tag:euroleague"
+"tag:euroleague",
+"tag:bbl"
 ],
 "2026-12-31": [
 "tag:werktag",
-"phase:hauptrunde"
+"phase:hauptrunde",
+"tag:bbl"
 ],
 "2027-01-01": [
 "tag:werktag",
@@ -640,15 +661,18 @@
 ],
 "2027-01-02": [
 "tag:wochenende",
-"phase:hauptrunde"
+"phase:hauptrunde",
+"tag:bbl"
 ],
 "2027-01-03": [
 "tag:wochenende",
-"phase:hauptrunde"
+"phase:hauptrunde",
+"tag:bbl"
 ],
 "2027-01-04": [
 "tag:werktag",
-"phase:hauptrunde"
+"phase:hauptrunde",
+"tag:bbl"
 ],
 "2027-01-05": [
 "tag:werktag",
@@ -665,15 +689,18 @@
 "2027-01-08": [
 "tag:werktag",
 "phase:hauptrunde",
-"tag:euroleague"
+"tag:euroleague",
+"tag:bbl"
 ],
 "2027-01-09": [
 "tag:wochenende",
-"phase:hauptrunde"
+"phase:hauptrunde",
+"tag:bbl"
 ],
 "2027-01-10": [
 "tag:wochenende",
-"phase:hauptrunde"
+"phase:hauptrunde",
+"tag:bbl"
 ],
 "2027-01-11": [
 "tag:werktag",
@@ -697,19 +724,23 @@
 ],
 "2027-01-15": [
 "tag:werktag",
-"phase:hauptrunde"
+"phase:hauptrunde",
+"tag:bbl"
 ],
 "2027-01-16": [
 "tag:wochenende",
-"phase:hauptrunde"
+"phase:hauptrunde",
+"tag:bbl"
 ],
 "2027-01-17": [
 "tag:wochenende",
-"phase:hauptrunde"
+"phase:hauptrunde",
+"tag:bbl"
 ],
 "2027-01-18": [
 "tag:werktag",
-"phase:hauptrunde"
+"phase:hauptrunde",
+"tag:bbl"
 ],
 "2027-01-19": [
 "tag:werktag",
@@ -717,7 +748,8 @@
 ],
 "2027-01-20": [
 "tag:werktag",
-"phase:hauptrunde"
+"phase:hauptrunde",
+"tag:bbl"
 ],
 "2027-01-21": [
 "tag:werktag",
@@ -726,15 +758,18 @@
 ],
 "2027-01-22": [
 "tag:werktag",
-"phase:hauptrunde"
+"phase:hauptrunde",
+"tag:bbl"
 ],
 "2027-01-23": [
 "tag:wochenende",
-"phase:hauptrunde"
+"phase:hauptrunde",
+"tag:bbl"
 ],
 "2027-01-24": [
 "tag:wochenende",
-"phase:hauptrunde"
+"phase:hauptrunde",
+"tag:bbl"
 ],
 "2027-01-25": [
 "tag:werktag",
@@ -746,7 +781,8 @@
 ],
 "2027-01-27": [
 "tag:werktag",
-"phase:hauptrunde"
+"phase:hauptrunde",
+"tag:bbl"
 ],
 "2027-01-28": [
 "tag:werktag",
@@ -756,15 +792,18 @@
 ],
 "2027-01-29": [
 "tag:werktag",
-"phase:hauptrunde"
+"phase:hauptrunde",
+"tag:bbl"
 ],
 "2027-01-30": [
 "tag:wochenende",
-"phase:hauptrunde"
+"phase:hauptrunde",
+"tag:bbl"
 ],
 "2027-01-31": [
 "tag:wochenende",
-"phase:hauptrunde"
+"phase:hauptrunde",
+"tag:bbl"
 ],
 "2027-02-01": [
 "tag:werktag",

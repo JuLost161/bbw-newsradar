@@ -3877,5 +3877,107 @@
 "C": 0
 },
 "score": 32
+},
+{
+"id": "803c90c043",
+"t": "2026-12-08T16:12:51.081309+00:00",
+"title": "Report: Warriors, Raptors, Hawks eyeing Wizards' Davis",
+"bbw": "Nächster Mega-Trade? Davis wohl vor erneutem Wechsel",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:theScore"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 6,
+"C": 15
+},
+"score": 60
+},
+{
+"id": "a0e5e07e55",
+"t": "2026-12-08T16:12:51.081309+00:00",
+"title": "No Extension Talks Expected For Anthony Davis, Wizards",
+"bbw": "Nächster Mega-Trade? Davis wohl vor erneutem Wechsel",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:Hoops Rumors",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 20,
+"S": 8,
+"Q": 7,
+"C": 6
+},
+"score": 46
+},
+{
+"id": "422278f3ca",
+"t": "2026-12-08T16:12:51.081309+00:00",
+"title": "Golden State Warriors continue to monitor Anthony Davis as potential trade target",
+"bbw": "Nächster Mega-Trade? Davis wohl vor erneutem Wechsel",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Sportando",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 7,
+"C": 6
+},
+"score": 40
+},
+{
+"id": "38a2c56ad8",
+"t": "2026-12-08T16:12:51.081309+00:00",
+"title": "Draymond Green hugs Jordan Poole years after punch: ‘He was a lot more mature than me’",
+"bbw": "Einstiger Faustschlag gegen Poole beschäftigt Green: \"Ich war der Unreife\"",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Athletic"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 10,
+"C": 6
+},
+"score": 33
+},
+{
+"id": "fe20d3123d",
+"t": "2026-12-08T16:12:51.081309+00:00",
+"title": "Joe Dumars wanted to bring discipline to Pelicans. His son may be 'undermining' that goal",
+"bbw": "Brisanter Bericht erhebt schwere Vorwürfe gegen Sohn von Pelicans-Boss Dumars",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Athletic"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 10,
+"C": 6
+},
+"score": 31
 }
 ]
