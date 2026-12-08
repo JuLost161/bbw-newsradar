@@ -4563,5 +4563,89 @@
 "C": 0
 },
 "score": 33
+},
+{
+"id": "5f4860687d",
+"t": "2026-12-08T19:14:43.873400+00:00",
+"title": "3 NBA Teams ‘Leading’ Candidates For Anthony Davis Trade",
+"bbw": "Nächster Mega-Trade? Davis wohl vor erneutem Wechsel",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Spun",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 32
+},
+{
+"id": "ca31b15663",
+"t": "2026-12-08T19:14:43.873400+00:00",
+"title": "47-Punkte-Gala! Curry überragt bei Comeback-Sieg",
+"bbw": "Nach 47-Punkte-Gala: Curry auf Kurs zur effizientesten Saison der NBA-Geschichte",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:SPORT1",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 8,
+"S": 8,
+"Q": 6,
+"C": 0
+},
+"score": 31
+},
+{
+"id": "d7fb945f9e",
+"t": "2026-12-08T19:14:43.873400+00:00",
+"title": "Patty Mills remains in the US due to unexpected issue ahead of EuroLeague Round 16",
+"bbw": "EuroLeague - Patty Mills sitzt wegen Visaproblemen in den USA fest und fehlt ASVEL Villeurbanne",
+"feat": [
+"comp:EuroLeague",
+"type:Kontroverse",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 12,
+"S": 0,
+"Q": 8,
+"C": 6
+},
+"score": 31
+},
+{
+"id": "6b5cd3636a",
+"t": "2026-12-08T19:14:43.873400+00:00",
+"title": "Stephen Curry glückt märchenhaftes Comeback in der NBA - Scottie Barnes schreibt Raptors-Geschichte und zerlegt Schröders Hornets",
+"bbw": "Nach 47-Punkte-Gala: Curry auf Kurs zur effizientesten Saison der NBA-Geschichte",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:SPOX",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 8,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 27
 }
 ]

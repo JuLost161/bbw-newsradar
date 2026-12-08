@@ -3715,7 +3715,7 @@
 "title": "Brisanter Bericht erhebt schwere Vorwürfe gegen Sohn von Pelicans-Boss Dumars",
 "datum": "2026-12-08",
 "typ": "Article",
-"text": ""
+"text": "Laut The Athletic sorgt Jordan Dumars, Sohn von Pelicans-Basketballchef Joe Dumars, intern für Unmut. Der 35-Jährige soll mit jungen Spielern feiern gehen und sich in Vertragsgespräche eingemischt haben. Dabei predigt sein Vater seit seinem Amtsantritt Disziplin."
 },
 {
 "url": "https://www.basketball-world.news/artikel/iisalo-schwaermt-von-wemby-vielleicht-die-beste-saison-aller-zeiten-1279274",
@@ -3727,6 +3727,13 @@
 {
 "url": "https://www.basketball-world.news/artikel/entscheidung-ueber-nba-expansion-naht-walmart-erbin-wohl-vor-zuschlag-fuer-las-vegas-1279279",
 "title": "Entscheidung über NBA-Expansion naht: Walmart-Erbin wohl vor Zuschlag für Las Vegas",
+"datum": "2026-12-08",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/visaprobleme-ex-nba-champion-mills-sitzt-in-den-usa-fest-1279288",
+"title": "Visaprobleme: Ex-NBA-Champion Mills sitzt in den USA fest",
 "datum": "2026-12-08",
 "typ": "Article",
 "text": ""
@@ -3980,11 +3987,11 @@
 },
 "acb-105468": {
 "datum": "2026-12-08",
-"gs": -0.5,
-"pts": 0,
+"gs": 8.2,
+"pts": 9,
 "comp": "Ausland",
 "team": "Valencia Basket",
-"text": "0 Pkt, 2 Reb, 1 Ast, 0/2 FG in 11 Min."
+"text": "9 Pkt, 3 Reb, 1 Ast, 3/6 FG, 3/4 Dreier in 16 Min."
 }
 },
 "Karim Jallow": {
@@ -3995,6 +4002,14 @@
 "comp": "Ausland",
 "team": "Bertram Derthona Tortona",
 "text": "9 Pkt, 4 Reb, 0 Ast, 3/8 FG, 1/2 Dreier in 30 Min."
+},
+"el-U2026-130": {
+"datum": "2026-12-08",
+"gs": -2.7,
+"pts": 0,
+"comp": "EuroCup",
+"team": "BAGLIETTO DERTHONA TORTONA",
+"text": "0 Pkt, 1 Reb, 1 Ast, 0/1 FG, 0/1 Dreier in 07 Min."
 }
 },
 "Nick Weiler-Babb": {
@@ -4429,7 +4444,7 @@
 },
 "Haliburton": {
 "2026-12-07": 1,
-"2026-12-08": 14
+"2026-12-08": 15
 },
 "Bundestrainer": {
 "2026-12-08": 1
@@ -4518,6 +4533,9 @@
 "krise": "2026-12-08"
 },
 "Washington Wizards": {
+"krise": "2026-12-08"
+},
+"Siauliai Basketball": {
 "krise": "2026-12-08"
 }
 }
