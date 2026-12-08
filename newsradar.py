@@ -703,6 +703,11 @@ def main():
     except Exception as e:
         res["perfStatus"] = {"fehler": str(e)[:100]}
     res["termine"] = termine()
+    try:  # Spiel-Links auf die offiziellen Wettbewerbsseiten (nba.com, euroleaguebasketball.net) statt ESPN
+        import offiziell
+        offiziell.verlinke(res.get("results"), res.get("upcoming"), res.get("reserve"), res.get("germanLines"), res.get("topLines"))
+    except Exception as e:
+        print("Offizielle Spiel-Links fehlgeschlagen:", str(e)[:80])
     path = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, "feed.json")
     json.dump(res, open(path, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     print("%d Artikel geprüft, %d Themen bewertet, %d Spiele, %d Quellen ok, %d fehlgeschlagen, %.0fs -> %s" % (len(items), len(out), len(res["results"]), len(ok), len(failed), time.time() - t0, path))

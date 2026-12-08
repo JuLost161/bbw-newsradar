@@ -1464,6 +1464,21 @@ def run():
            # eigene Schlagzeilen (nur Titel, Datum, ID) für die Doppel-Warnung beim Eintragen
            "eigene": [{"t": h["title"][:160], "d": h["datum"], "id": (re.search(r"(\d{6,})$", h["url"]) or [None, ""])[1]}
                       for h in sorted(load(TSTATE, {}).get("eigene", []), key=lambda h: h["datum"], reverse=True) if h.get("typ") != "VideoTeaser"][:400]}
+    try:  # Spiel-Links auf die offiziellen Wettbewerbsseiten (nba.com, euroleaguebasketball.net) statt ESPN – auch in Vorschlägen
+        import offiziell
+        tausch = {}
+        for d, t in tage.items():
+            for g in t["spiele"]:
+                g.setdefault("tag", d)
+            tausch.update(offiziell.verlinke(t["spiele"]))
+            for g in t["spiele"]:
+                g.pop("tag", None)
+        for t in tage.values():
+            for x in t.get("vorschlaege", []) + t.get("fest", []):
+                if x.get("link") in tausch:
+                    x["link"] = tausch[x["link"]]
+    except Exception as e:
+        print("Themenplan: offizielle Spiel-Links fehlgeschlagen:", str(e)[:80])
     # schnell laden: plan.json enthält nur diese und die nächste Woche, der Rest (übrige Tage, eigene Schlagzeilen) kommt aus plan_rest.json nach
     von = (TODAY - timedelta(days=TODAY.weekday())).isoformat()
     bis = (TODAY - timedelta(days=TODAY.weekday()) + timedelta(days=13)).isoformat()
