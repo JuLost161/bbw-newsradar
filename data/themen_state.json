@@ -3884,6 +3884,13 @@
 "datum": "2026-12-09",
 "typ": "Article",
 "text": "Maccabi Tel Aviv hat Nationalspieler Daniel Theis mit einer Geldstrafe belegt. Der deutsche Nationalspieler war nach der Länderspielpause nicht rechtzeitig zum Verein zurückgekehrt."
+},
+{
+"url": "https://www.basketball-world.news/videos/highlights-von-rigas-zelli-rostock-seawolves-1279648",
+"title": "Highlights von Rigas Zelli - Rostock Seawolves",
+"datum": "2026-12-09",
+"typ": "Article",
+"text": ""
 }
 ],
 "spiele": {
@@ -3986,11 +3993,11 @@
 },
 "el-U2026-129": {
 "datum": "2026-12-09",
-"gs": 2.3,
+"gs": 2.2,
 "pts": 3,
 "comp": "EuroCup",
 "team": "RECOLETAS SALUD SAN PABLO BURGOS",
-"text": "3 Pkt, 1 Reb, 0 Ast, 1/2 FG, 1/2 Dreier in 07 Min."
+"text": "3 Pkt, 2 Reb, 0 Ast, 1/4 FG, 1/4 Dreier in 11 Min."
 }
 },
 "Johann Grunloh": {
@@ -4470,11 +4477,11 @@
 "Louis Olinde": {
 "el-U2026-135": {
 "datum": "2026-12-09",
-"gs": -1.0,
+"gs": -2.5,
 "pts": 0,
 "comp": "EuroCup",
 "team": "UMANA REYER VENICE",
-"text": "0 Pkt, 0 Reb, 0 Ast, 0/0 FG in 02 Min."
+"text": "0 Pkt, 0 Reb, 0 Ast, 0/1 FG, 0/1 Dreier in 04 Min."
 }
 }
 },
@@ -4505,7 +4512,7 @@
 "Iisalo": {
 "2026-12-07": 3,
 "2026-12-08": 4,
-"2026-12-09": 4
+"2026-12-09": 5
 },
 "Wagner": {
 "2026-12-07": 5
