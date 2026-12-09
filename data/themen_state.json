@@ -3993,11 +3993,11 @@
 },
 "el-U2026-129": {
 "datum": "2026-12-09",
-"gs": 1.8,
-"pts": 3,
+"gs": 5.5,
+"pts": 7,
 "comp": "EuroCup",
 "team": "RECOLETAS SALUD SAN PABLO BURGOS",
-"text": "3 Pkt, 4 Reb, 0 Ast, 1/4 FG, 1/4 Dreier in 16 Min."
+"text": "7 Pkt, 5 Reb, 0 Ast, 3/6 FG, 1/4 Dreier in 19 Min."
 }
 },
 "Johann Grunloh": {
@@ -4487,11 +4487,21 @@
 "Tim Schneider": {
 "el-U2026-136": {
 "datum": "2026-12-09",
-"gs": 1.7,
-"pts": 2,
+"gs": 6.7,
+"pts": 8,
 "comp": "EuroCup",
 "team": "TURK TELEKOM ANKARA",
-"text": "2 Pkt, 0 Reb, 0 Ast, 1/1 FG in 01 Min."
+"text": "8 Pkt, 0 Reb, 1 Ast, 3/4 FG, 2/3 Dreier in 07 Min."
+}
+},
+"Len Schoormann": {
+"fiba-136232": {
+"datum": "2026-12-09",
+"gs": 2.3,
+"pts": 8,
+"comp": "Champions League",
+"team": "Nanterre 92",
+"text": "8 Pkt, 1 Reb, 1 Ast, 3/9 FG, 1/6 Dreier in 25 Min."
 }
 }
 },
