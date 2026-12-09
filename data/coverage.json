@@ -5837,5 +5837,48 @@
 "C": 0
 },
 "score": 26
+},
+{
+"id": "26f1b4703f",
+"t": "2026-12-09T18:07:40.054060+00:00",
+"title": "Blockbuster Proposal Would Send Paolo Banchero Out West",
+"bbw": "NBA - Trade-Szenarien für Paolo Banchero: Was die Orlando Magic für den Star-Forward bekommen könnten",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NBA Trade Rumors",
+"star:Paolo Banchero",
+"star:Banchero"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 26
+},
+{
+"id": "d4375cf944",
+"t": "2026-12-09T18:07:40.054060+00:00",
+"title": "Wemby leads Spurs to 2nd straight NBA Cup title game",
+"bbw": "Dank Wemby-Gala: Spurs ziehen ins Finale ein - Harper verletzt",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:theScore",
+"star:Wemby"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 6,
+"C": 0
+},
+"score": 22
 }
 ]
