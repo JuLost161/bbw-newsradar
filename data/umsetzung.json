@@ -605,6 +605,69 @@
 "news:heiss"
 ],
 "titel": "Jalen Brunson: Einordnung der Lage"
+},
+"th-ni-kispursoderceltics": {
+"tage": [
+"2026-12-09"
+],
+"feat": [
+"typ:slide",
+"fmt:Slide",
+"idee:neu",
+"idee:kispursoderceltics",
+"comp:NBA",
+"tag:werktag",
+"phase:hauptrunde",
+"tag:nba-frei",
+"phase:hauptrunde|typ:slide",
+"phase:hauptrunde|fmt:Slide",
+"phase:hauptrunde|comp:NBA",
+"tag:nba-frei|fmt:Slide",
+"news:heiss"
+],
+"titel": "Spurs oder Celtics? Alle Sieger und Finalisten des NBA Cups im Überblick"
+},
+"th-ni-kitatumjetztvierte": {
+"tage": [
+"2026-12-09"
+],
+"feat": [
+"typ:slide",
+"fmt:Slide",
+"idee:neu",
+"idee:kitatumjetztvierte",
+"comp:NBA",
+"tag:werktag",
+"phase:hauptrunde",
+"tag:nba-frei",
+"phase:hauptrunde|typ:slide",
+"phase:hauptrunde|fmt:Slide",
+"phase:hauptrunde|comp:NBA",
+"tag:nba-frei|fmt:Slide",
+"news:heiss"
+],
+"titel": "Tatum jetzt Vierter: Die meisten 30-Punkte-Spiele der Celtics-Geschichte"
+},
+"th-ni-kicurrytrotztdemal": {
+"tage": [
+"2026-12-09"
+],
+"feat": [
+"typ:slide",
+"fmt:Slide",
+"idee:neu",
+"idee:kicurrytrotztdemal",
+"comp:NBA",
+"tag:werktag",
+"phase:hauptrunde",
+"tag:nba-frei",
+"phase:hauptrunde|typ:slide",
+"phase:hauptrunde|fmt:Slide",
+"phase:hauptrunde|comp:NBA",
+"tag:nba-frei|fmt:Slide",
+"news:heiss"
+],
+"titel": "Curry trotzt dem Alter: Die meisten 40-Punkte-Spiele von Spielern ab 35 Jahren"
 }
 },
 "quote": {
@@ -642,7 +705,7 @@
 "typ:team",
 "fmt:Analyse"
 ],
-"t": 1796840483
+"t": 1796841761
 },
 "wk50-01": {
 "k": "erschienen",
@@ -651,7 +714,7 @@
 "typ:team",
 "fmt:Feature"
 ],
-"t": 1796840483
+"t": 1796841761
 },
 "wk50-02": {
 "k": "erschienen",
@@ -660,7 +723,7 @@
 "typ:team",
 "fmt:Feature"
 ],
-"t": 1796840483
+"t": 1796841761
 },
 "wk50-03": {
 "k": "erschienen",
@@ -670,7 +733,7 @@
 "fmt:Slide",
 "fmt:Slide-Update"
 ],
-"t": 1796840483
+"t": 1796841761
 },
 "wk50-04": {
 "k": "erschienen",
@@ -679,7 +742,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1796840483
+"t": 1796841761
 },
 "wk50-06": {
 "k": "erschienen",
@@ -689,7 +752,7 @@
 "fmt:Slide",
 "fmt:Slide-Update"
 ],
-"t": 1796840483
+"t": 1796841761
 },
 "wk50-07": {
 "k": "erschienen",
@@ -698,7 +761,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1796840483
+"t": 1796841761
 },
 "wk50-09": {
 "k": "erschienen",
@@ -707,7 +770,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1796840483
+"t": 1796841761
 },
 "wk50-05": {
 "k": "erschienen",
@@ -716,7 +779,7 @@
 "typ:geschichte",
 "fmt:Analyse"
 ],
-"t": 1796840483
+"t": 1796841761
 }
 },
 "kontext": {
