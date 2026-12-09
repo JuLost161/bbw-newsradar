@@ -5044,5 +5044,46 @@
 "C": 15
 },
 "score": 88
+},
+{
+"id": "e83bcdc77c",
+"t": "2026-12-09T02:07:12.852531+00:00",
+"title": "Patty Mills stuck in the USA, could miss next EuroLeague game",
+"bbw": "EuroLeague - Patty Mills sitzt wegen Visaproblemen in den USA fest und fehlt ASVEL Villeurbanne",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:Eurohoops"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 0
+},
+"score": 18
+},
+{
+"id": "41f1805780",
+"t": "2026-12-09T02:07:12.852531+00:00",
+"title": "Curry : « Ça fait plaisir de voir le ballon entrer »",
+"bbw": "Auf den Spuren von Michael Jordan: Curry sorgt für nächsten Meilenstein",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:L'Équipe (Basket)",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 4,
+"C": 15
+},
+"score": 45
 }
 ]
