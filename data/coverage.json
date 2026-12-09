@@ -5482,5 +5482,48 @@
 "C": 0
 },
 "score": 27
+},
+{
+"id": "90deb86fdd",
+"t": "2026-12-09T09:25:31.932863+00:00",
+"title": "NBA Cup winners and losers: Victor Wembanyama, Jayson Tatum take center stage as Spurs-Celtics final awaits",
+"bbw": "Tatum dominiert: Celtics ziehen erstmals in Finale ein",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:CBS Sports NBA",
+"star:Wembanyama",
+"star:Wemby",
+"star:Jayson Tatum"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 7,
+"C": 0
+},
+"score": 40
+},
+{
+"id": "d8d6c95bcb",
+"t": "2026-12-09T09:25:31.932863+00:00",
+"title": "Spurs' Dylan Harper exits Cup semifinal with ankle injury",
+"bbw": "Harper verletzt, anderer Forward ebenfalls raus: Spurs vor Finale mit Personalsorgen",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:NBA.com"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 8,
+"C": 15
+},
+"score": 35
 }
 ]
