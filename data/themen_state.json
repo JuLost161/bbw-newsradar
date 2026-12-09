@@ -3718,18 +3718,18 @@
 "text": "Laut The Athletic sorgt Jordan Dumars, Sohn von Pelicans-Basketballchef Joe Dumars, intern für Unmut. Der 35-Jährige soll mit jungen Spielern feiern gehen und sich in Vertragsgespräche eingemischt haben. Dabei predigt sein Vater seit seinem Amtsantritt Disziplin."
 },
 {
-"url": "bbw:1279258",
-"title": "Trotz Schwächephasen: Frankfurt gewinnt dank Mintz-Gala in Litauen",
-"datum": "2026-12-08",
-"typ": "FixtureReport",
-"text": "Die Skyliners Frankfurt haben im EuroCup im litauischen Siauliai einen knappen, aber dennoch verdienten Erfolg feiern können. Dabei überstanden die Hessen eine schwächere Phase zu Beginn des letzten Viertels. Großen Anteil am Sieg hatte Judah Mintz."
-},
-{
 "url": "https://www.basketball-world.news/artikel/iisalo-schwaermt-von-wemby-vielleicht-die-beste-saison-aller-zeiten-1279274",
 "title": "Iisalo schwärmt von Wemby: \"Vielleicht die beste Saison aller Zeiten\"",
 "datum": "2026-12-08",
 "typ": "Article",
 "text": "Vor dem Halbfinale im NBA Cup hebt Grizzlies-Coach Tuomas Iisalo Victor Wembanyama auf eine historische Stufe. Den Druck schiebt der frühere BBL-Erfolgstrainer zugleich klar den San Antonio Spurs zu - sein Überraschungsteam habe nichts zu verlieren."
+},
+{
+"url": "bbw:1279277",
+"title": "Vechta dominiert gegen Cholet und feiert zweiten BCL-Sieg",
+"datum": "2026-12-08",
+"typ": "FixtureReport",
+"text": "Rasta Vechta hat in der Basketball Champions League einen Heimerfolg gegen Cholet Basket gefeiert. Dabei war es über weite Strecken eine deutliche Angelegenheit, nur zu Beginn des Schlussviertels konnten die Gäste kurzzeitig herankommen."
 },
 {
 "url": "https://www.basketball-world.news/artikel/entscheidung-ueber-nba-expansion-naht-walmart-erbin-wohl-vor-zuschlag-fuer-las-vegas-1279279",
@@ -3746,18 +3746,39 @@
 "text": "ASVEL Villeurbanne muss in der EuroLeague wohl ein weiteres Spiel ohne Patty Mills auskommen. Der Australier steckt wegen eines Visaproblems in den USA fest. Ausgerechnet der beste Scorer fehlt dem Tabellenvorletzten damit im Kampf um den Anschluss."
 },
 {
-"url": "https://www.basketball-world.news/videos/highlights-von-bc-siauliai-skyliners-frankfurt-1279301",
-"title": "Highlights von BC Siauliai - Skyliners Frankfurt",
+"url": "bbw:1279323",
+"title": "Kayil trifft sechs Dreier: Alba siegt in Bosnien und zieht mit Bilbao gleich",
 "datum": "2026-12-08",
-"typ": "Article",
-"text": ""
+"typ": "FixtureReport",
+"text": "Alba Berlin hat in der Basketball Champions League auch das zweite Duell mit Igokea m:tel gewonnen. Beim 98:84 in Laktasi war Jack Kayil mit 27 Punkten der überragende Mann."
 },
 {
-"url": "https://www.basketball-world.news/videos/highlights-von-neptunas-klaipeda-chemnitz-99ers-1279316",
-"title": "Highlights von Neptunas Klaipeda - Chemnitz 99ers",
-"datum": "2026-12-08",
-"typ": "Article",
-"text": ""
+"url": "bbw:1279258",
+"title": "Trotz Schwächephasen: Frankfurt gewinnt dank Mintz-Gala in Litauen",
+"datum": "2026-12-09",
+"typ": "FixtureReport",
+"text": "Die Skyliners Frankfurt haben im EuroCup im litauischen Siauliai einen knappen, aber dennoch verdienten Erfolg feiern können. Dabei überstanden die Hessen eine schwächere Phase zu Beginn des letzten Viertels. Großen Anteil am Sieg hatte Judah Mintz."
+},
+{
+"url": "bbw:1279289",
+"title": "Starker Fleming mit Double-Double: Chemnitz zittert sich in Klaipeda zum Sieg",
+"datum": "2026-12-09",
+"typ": "FixtureReport",
+"text": "Die Niners Chemnitz haben im EuroCup bei Neptunas Klaipeda mit 82:78 gewonnen. Nach einem Fehlstart drehten die Sachsen die Partie, Phlandrous Fleming Jr. glänzte mit 17 Punkten und zwölf Assists."
+},
+{
+"url": "bbw:1279301",
+"title": "Mintz kontert Henderson: Frankfurt gewinnt Krimi in Siauliai",
+"datum": "2026-12-09",
+"typ": "VideoTeaser",
+"text": "Die Skyliners Frankfurt haben einen wichtigen Auswärtserfolg in Litauen gefeiert. Dabei blieb es bis zum Schluss spannend. Zwei Spieler prägten die finalen Momente der Partie."
+},
+{
+"url": "bbw:1279316",
+"title": "Halfcourt-Treffer inklusive: Chemnitz versenkt Klaipeda",
+"datum": "2026-12-09",
+"typ": "VideoTeaser",
+"text": "Die Niners Chemnitz haben im Eurocup den fünften Saisonsieg eingefahren. Phlandrous Fleming Jr. avancierte mit 17 Punkten und zwölf Assists dabei zum Matchwinner - und sorgte außerdem für ein besonderes Highlight."
 }
 ],
 "spiele": {
@@ -3962,11 +3983,11 @@
 },
 "espn-mens-college-basketball-401921736": {
 "datum": "2026-12-09",
-"gs": -0.3,
-"pts": 2,
+"gs": 1.7,
+"pts": 4,
 "comp": "NCAA",
 "team": "Arizona State Sun Devils",
-"text": "2 Pkt, 0 Reb, 0 Ast, 1/1 FG in 3 Min."
+"text": "4 Pkt, 2 Reb, 0 Ast, 2/3 FG in 6 Min."
 }
 },
 "Vincent Neugebauer": {
@@ -4449,7 +4470,7 @@
 "All-Star": {
 "2026-12-07": 3,
 "2026-12-08": 11,
-"2026-12-09": 9
+"2026-12-09": 10
 },
 "Dennis Schroder": {
 "2026-12-07": 5,

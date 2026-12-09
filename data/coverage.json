@@ -5085,5 +5085,26 @@
 "C": 15
 },
 "score": 45
+},
+{
+"id": "3904ee1317",
+"t": "2026-12-09T03:28:47.205055+00:00",
+"title": "Pacific Notes: Murray, Curry, Podziemski, Green, Poole, Clippers",
+"bbw": "Einstiger Faustschlag gegen Poole beschäftigt Green: \"Ich war der Unreife\"",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Hoops Rumors",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 7,
+"C": 0
+},
+"score": 37
 }
 ]
