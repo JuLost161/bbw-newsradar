@@ -5691,5 +5691,26 @@
 "C": 0
 },
 "score": 56
+},
+{
+"id": "3b5ec7500d",
+"t": "2026-12-09T15:16:32.325697+00:00",
+"title": "Maccabi fines Daniel Theis $10,000; center available against Virtus",
+"bbw": "EuroLeague - Ärger für Daniel Theis: Maccabi Tel Aviv verhängt Geldstrafe gegen DBB-Star",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:Sportando",
+"ger:Daniel Theis"
+],
+"parts": {
+"G": 28,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 15
+},
+"score": 36
 }
 ]
