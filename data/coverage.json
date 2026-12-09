@@ -5669,5 +5669,27 @@
 "C": 0
 },
 "score": 28
+},
+{
+"id": "4ccab20ebc",
+"t": "2026-12-09T14:15:26.063278+00:00",
+"title": "Dirk Nowitzki sees scary potential in Victor Wembanyama",
+"bbw": "\"Das ist beängstigend\": Nowitzki staunt über Wembanyama",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:TalkBasket",
+"ger:Nowitzki",
+"star:Wembanyama"
+],
+"parts": {
+"G": 30,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 5,
+"C": 0
+},
+"score": 56
 }
 ]

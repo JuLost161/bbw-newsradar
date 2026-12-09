@@ -3856,6 +3856,27 @@
 "datum": "2026-12-09",
 "typ": "Article",
 "text": "Nachdem die New Orleans Pelicans bereits Dejounte Murray zu den Phoenix Suns getradet haben, könnten möglicherweise weitere Spielerabgänge bevorstehen. Ein prominenter Name bleibt dem Team in jedem Fall erhalten."
+},
+{
+"url": "https://www.basketball-world.news/artikel/clarks-indiana-fever-holen-neuen-gm-von-den-orlando-magic-1279474",
+"title": "Clarks Indiana Fever holen neuen GM - von den Orlando Magic",
+"datum": "2026-12-09",
+"typ": "Article",
+"text": "Die Indiana Fever haben eine neue General Managerin verpflichtet. Sie war zuvor jahrelang bei den Orlando Magic. In Indiana steht für sie direkt eine wichtige Entscheidung an."
+},
+{
+"url": "https://www.basketball-world.news/artikel/das-ist-beaengstigend-nowitzki-staunt-ueber-wembanyama-1279507",
+"title": "\"Das ist beängstigend\": Nowitzki staunt über Wembanyama",
+"datum": "2026-12-09",
+"typ": "Article",
+"text": "Nach dem Finaleinzug im NBA Cup der San Antonio Spurs äußerte sich auch Dirk Nowitzki zum französischen Superstar. Welche Veränderung zu den Vorjahren der Ex-Mavericks-Star feststellt und welche Entwicklung ihm besonders Angst macht."
+},
+{
+"url": "https://www.basketball-world.news/artikel/aerger-fuer-theis-maccabi-verhaengt-geldstrafe-gegen-dbb-star-1279517",
+"title": "Ärger für Theis: Maccabi verhängt Geldstrafe gegen DBB-Star",
+"datum": "2026-12-09",
+"typ": "Article",
+"text": "Maccabi Tel Aviv hat Nationalspieler Daniel Theis mit einer Geldstrafe belegt. Der deutsche Nationalspieler war nach der Länderspielpause nicht rechtzeitig zum Verein zurückgekehrt."
 }
 ],
 "spiele": {
@@ -4679,7 +4700,13 @@
 "2026-12-09": 1
 },
 "Daniel Theis": {
-"2026-12-09": 1
+"2026-12-09": 2
+},
+"Nick Weiler-Babb": {
+"2026-12-09": 2
+},
+"Krämer": {
+"2026-12-09": 2
 }
 },
 "team_lage": {
