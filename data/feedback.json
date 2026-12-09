@@ -1,5 +1,5 @@
 {
-"since": 1796788259,
+"since": 1796816360,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -5957,6 +5957,65 @@
 "removed": true,
 "reasons": [],
 "ki": null
+},
+{
+"mid": "Kh7K6pJtEunU",
+"t": 1796816275,
+"id": "c73746b5c0",
+"kind": "news",
+"grade": 1,
+"label": null,
+"comment": "",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:Eurohoops"
+],
+"parts": {
+"G": 0.0,
+"K": 11.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 8.0,
+"C": 0.0,
+"R": 14.0
+},
+"title": "Silver sets NBA Europe qualifiers, addresses EuroLeague: “Never been commercial success”",
+"score": 68,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": 1
+},
+{
+"mid": "nhJO27YYa557",
+"t": 1796816360,
+"id": "f6fec81342",
+"kind": "news",
+"grade": 3,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:The Athletic",
+"star:Jalen Brunson"
+],
+"parts": {
+"G": 6.0,
+"K": 15.0,
+"T": 6.0,
+"S": 7.0,
+"Q": 10.0,
+"C": 0.0,
+"R": -10.0
+},
+"title": "How Jalen Brunson's once-reliable floater has flopped for the Knicks",
+"score": 70,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": 3
 }
 ]
 }
