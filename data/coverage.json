@@ -5607,5 +5607,67 @@
 "C": 0
 },
 "score": 37
+},
+{
+"id": "603f82cfe5",
+"t": "2026-12-09T13:54:57.611759+00:00",
+"title": "\"Looks like a man amongst kids\" – Victor Wembanyama on fending off all five Grizzlies on one play",
+"bbw": "\"Mann unter Kindern\": Wemby frotzelt gegen die Grizzlies",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yahoo Sports",
+"star:Wembanyama"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 6,
+"C": 15
+},
+"score": 80
+},
+{
+"id": "477db477f5",
+"t": "2026-12-09T13:54:57.611759+00:00",
+"title": "Indiana Fever to hire Orlando Magic exec Becky Bonner as GM",
+"bbw": "Caitlin Clark, WNBA: Indiana Fever holen neuen GM - von den Orlando Magic",
+"feat": [
+"comp:WNBA",
+"type:Meldung",
+"src:The Athletic"
+],
+"parts": {
+"G": 16,
+"K": 6,
+"T": 8,
+"S": 8,
+"Q": 10,
+"C": 15
+},
+"score": 33
+},
+{
+"id": "7c95048ca2",
+"t": "2026-12-09T13:54:57.611759+00:00",
+"title": "Maccabi Tel Aviv: multa da 10mila dollari a Daniel Theis prima della Virtus Bologna",
+"bbw": "EuroLeague - Ärger für Daniel Theis: Maccabi Tel Aviv verhängt Geldstrafe gegen DBB-Star",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:Pianeta Basket",
+"ger:Daniel Theis"
+],
+"parts": {
+"G": 28,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 28
 }
 ]
