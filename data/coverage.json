@@ -5294,5 +5294,26 @@
 "C": 0
 },
 "score": 31
+},
+{
+"id": "6f93ea4ad8",
+"t": "2026-12-09T06:17:14.756642+00:00",
+"title": "Celtics beat Hawks behind Jayson Tatum to reach NBA Cup final",
+"bbw": "NBA Cup - Jayson Tatum dominiert: Celtics ziehen erstmals in Finale ein",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:ESPN",
+"star:Jayson Tatum"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 8,
+"S": 8,
+"Q": 9,
+"C": 10
+},
+"score": 31
 }
 ]
