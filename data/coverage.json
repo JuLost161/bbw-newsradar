@@ -5733,5 +5733,68 @@
 "C": 10
 },
 "score": 29
+},
+{
+"id": "8a74cfb5cb",
+"t": "2026-12-09T16:16:54.780136+00:00",
+"title": "Victor Wembanyama drops 35 as Spurs steamroll Grizzlies to reach NBA Cup final",
+"bbw": "NBA Cup - Tuomas Iisalo schwärmt von Victor Wembanyama: \"Vielleicht die beste Saison aller Zeiten\"",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ESPN",
+"star:Wembanyama"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 9,
+"C": 10
+},
+"score": 34
+},
+{
+"id": "2c40d25e8c",
+"t": "2026-12-09T16:16:54.780136+00:00",
+"title": "Wembanyama travolge Memphis: Spurs di nuovo in finale di NBA Cup",
+"bbw": "NBA Cup - Tuomas Iisalo schwärmt von Victor Wembanyama: \"Vielleicht die beste Saison aller Zeiten\"",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Sportando",
+"star:Wembanyama"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 7,
+"C": 10
+},
+"score": 31
+},
+{
+"id": "ea880ddbc1",
+"t": "2026-12-09T16:16:54.780136+00:00",
+"title": "Vidéo : les 35 points de Victor Wembanyama contre les Memphis Grizzlies, synonymes de qualification en finale de la NBA Cup",
+"bbw": "NBA Cup - Tuomas Iisalo schwärmt von Victor Wembanyama: \"Vielleicht die beste Saison aller Zeiten\"",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:L'Équipe (Basket)",
+"star:Wembanyama"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 30
 }
 ]
