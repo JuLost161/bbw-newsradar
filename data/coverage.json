@@ -5712,5 +5712,26 @@
 "C": 15
 },
 "score": 36
+},
+{
+"id": "eaee1de5c2",
+"t": "2026-12-09T15:56:55.130098+00:00",
+"title": "Tombeurs des Atlanta Hawks, les Boston Celtics se hissent en finale de la NBA Cup pour la première fois",
+"bbw": "Tatum dominiert: Celtics ziehen erstmals in Finale ein",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:L'Équipe (Basket)",
+"star:Jayson Tatum"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 4,
+"C": 10
+},
+"score": 29
 }
 ]
