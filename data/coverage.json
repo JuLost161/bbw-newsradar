@@ -5901,5 +5901,27 @@
 "C": 15
 },
 "score": 55
+},
+{
+"id": "a368358414",
+"t": "2026-12-09T19:19:59.270187+00:00",
+"title": "Grizzlies coach explains why Victor Wembanyama has the 'runway' to be the greatest player of all time",
+"bbw": "NBA Cup - Tuomas Iisalo schwärmt von Victor Wembanyama: \"Vielleicht die beste Saison aller Zeiten\"",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:CBS Sports NBA",
+"ger:Iisalo",
+"star:Wembanyama"
+],
+"parts": {
+"G": 16,
+"K": 15,
+"T": 6,
+"S": 10,
+"Q": 7,
+"C": 0
+},
+"score": 43
 }
 ]
