@@ -5988,5 +5988,25 @@
 "C": 10
 },
 "score": 61
+},
+{
+"id": "fa501bcbdd",
+"t": "2026-12-09T23:37:27.387731+00:00",
+"title": "Former NBA Player apologizes to the Bucks for gambling",
+"bbw": "Wettbetrug in der NBA: Malik Beasley gesteht vor US-Gericht",
+"feat": [
+"comp:NBA",
+"type:Aufreger/Kurioses",
+"src:Sports Illustrated"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 14,
+"S": 0,
+"Q": 4,
+"C": 15
+},
+"score": 64
 }
 ]

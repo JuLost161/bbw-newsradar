@@ -333,6 +333,18 @@
  },
  {
   "if": [
+   "src:Substack"
+  ],
+  "unless": [
+   "ger:Nowitzki",
+   "ger:Schröder"
+  ],
+  "points": -10.0,
+  "reason": "Substack lieferte einen Rückblick auf ein zehn Jahre altes Spiel ohne aktuellen Anlass (Note 6, 21 Punkte zu hoch).",
+  "kind": "news"
+ },
+ {
+  "if": [
    "ger:Nowitzki"
   ],
   "unless": [],
@@ -368,6 +380,73 @@
   "unless": [],
   "points": 6.0,
   "reason": "Persönliche Rückblicke mit O-Tönen (Draymond Green über Poole, Franz Wagner über 'Fourth Quarter Franz', Curry über seine Rückkehr) wurden mehrfach umgesetzt.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "title:Michael Jordan"
+  ],
+  "unless": [
+   "title:Highlight",
+   "title:Highlights"
+  ],
+  "points": 8.0,
+  "reason": "Michael Jordan ist für uns eine sehr relevante Persönlichkeit: Ein Jordan-Zitat bekam Note 2, seine 20-Millionen-Spende wurde aus mehreren Quellen umgesetzt.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "type:Aufreger/Kurioses"
+  ],
+  "unless": [
+   "title:Highlight",
+   "title:Highlights",
+   "title:dunk",
+   "title:jam"
+  ],
+  "points": 5.0,
+  "reason": "Außergewöhnliche und kuriose Geschichten (Green über den Poole-Faustschlag, Porters Wettsucht) wurden mehrfach umgesetzt; ähnliche Kuriositäten wie Patty Mills'",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "comp:NBA",
+   "title:Buss"
+  ],
+  "unless": [],
+  "points": 8.0,
+  "reason": "Der Verkauf der Lakers-Anteile der Familie Buss bekam Note 2 (22 Punkte zu niedrig) und wurde aus mehreren Quellen umgesetzt.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "title:Jontay Porter"
+  ],
+  "unless": [],
+  "points": 8.0,
+  "reason": "Der Wettskandal um Jontay Porter bekam Note 2, wurde umgesetzt und lief unter den meistgelesenen Artikeln.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "comp:NBA",
+   "title:Trump"
+  ],
+  "unless": [],
+  "points": 6.0,
+  "reason": "Die Knicks-Geschichte um Trump und den Meisterring wurde aus vier Quellen umgesetzt.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "title:Dylan Harper"
+  ],
+  "unless": [
+   "title:Highlight",
+   "title:Highlights"
+  ],
+  "points": 6.0,
+  "reason": "Dylan Harper ist ein Thema der Redaktion: eigene Analyse ('Das zweite Alien', Note 1) und seine Verletzung wurde aus mehreren Quellen umgesetzt.",
   "kind": "news"
  },
  {
@@ -566,86 +645,6 @@
   ],
   "points": -12.0,
   "reason": "EuroCup-Stimmen ohne deutschen Klub (z. B. Cameron Houindo) sind für die deutsche Zielgruppe irrelevant und wurden gestrichen.",
-  "kind": "news"
- },
- {
-  "if": [
-   "star:Curry"
-  ],
-  "unless": [
-   "title:Spotify"
-  ],
-  "points": 8.0,
-  "reason": "Curry steht im Fokus, wird durchweg gut benotet und häufig umgesetzt, auch kuriose Geschichten wie über seinen Sohn.",
-  "kind": "news"
- },
- {
-  "if": [
-   "star:Jalen Brunson"
-  ],
-  "unless": [
-   "type:Spiel"
-  ],
-  "points": 10.0,
-  "reason": "Brunson ist ein Superstar bei den Knicks und mit starken Zitaten relevant (Note 2-3); Spielreaktionen nach Niederlagen lagen dagegen 13 Punkte zu hoch.",
-  "kind": "news"
- },
- {
-  "if": [
-   "comp:NBA",
-   "title:Knicks"
-  ],
-  "unless": [],
-  "points": 3.0,
-  "reason": "Die Knicks sind bekannter und polarisierender als die meisten anderen Teams.",
-  "kind": "news"
- },
- {
-  "if": [
-   "star:Wembanyama"
-  ],
-  "unless": [],
-  "points": 8.0,
-  "reason": "Wembanyama-Themen werden gut benotet (auch Kritik an ihm: Note 2, Rang 1 der Leserzahlen), regelmäßig umgesetzt und viel gelesen.",
-  "kind": "news"
- },
- {
-  "if": [
-   "star:Doncic"
-  ],
-  "unless": [
-   "type:Spiel",
-   "title:past",
-   "title:best"
-  ],
-  "points": 5.0,
-  "reason": "Aussagen über Superstar Doncic (Green über seine Defensive: Note 2) und seine Verletzung wurden gut benotet bzw. umgesetzt; reine Spielzusammenfassungen nicht.",
-  "kind": "news"
- },
- {
-  "if": [
-   "star:Anthony Davis"
-  ],
-  "unless": [
-   "type:Spiel",
-   "title:skid",
-   "title:loss"
-  ],
-  "points": 5.0,
-  "reason": "Trade-Gerüchte um Anthony Davis bekamen Note 2-3 und wurden aus über 30 Quellen umgesetzt; seine Spielberichte dagegen Note 5.",
-  "kind": "news"
- },
- {
-  "if": [
-   "comp:NBA",
-   "title:trade"
-  ],
-  "unless": [
-   "type:Spiel",
-   "star:Anthony Davis"
-  ],
-  "points": 6.0,
-  "reason": "Trade-Pläne und -Ziele (76ers suchen Center, Warriors/Porzingis, Bulls vor der Deadline) bekamen Note 2-3 und lagen bis zu 17 Punkte zu niedrig, auch ohne Stars",
   "kind": "news"
  }
 ]
