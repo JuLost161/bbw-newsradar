@@ -2526,46 +2526,7 @@
 ]
 }
 },
-"jetzt": {
-"ms-3pm-stephen_curry-": {
-"t": 1796705001.3310916,
-"e": {
-"id": "ms-3pm-stephen_curry-",
-"typ": "Meilenstein",
-"datum": "2026-12-08",
-"kurz": "Curry 4.300 Dreier",
-"titel": "Stephen Curry hat die 4.300-Dreier-Marke geknackt",
-"detail": "Aktuell 4.300 Dreier",
-"jetzt": true,
-"spiele": null,
-"liga": "NBA",
-"anlass": "Curry knackt die 4.300",
-"feat": [
-"typ:Meilenstein",
-"liste:3pm",
-"art:marke",
-"spieler:Stephen Curry",
-"liga:NBA",
-"top10"
-],
-"slide": {
-"art": "update",
-"id": "1046285",
-"titel": "Meiste Dreier",
-"zuletzt": "2026-12-04",
-"web_titel": "Klay Thompson überholt Ray Allen: Die besten Dreierschützen aller Zeiten"
-},
-"score": 80,
-"mark": null,
-"headline": "Curry knackt die 4.300: Die besten Dreierschützen aller Zeiten",
-"idee": {
-"art": "update",
-"headline": "Klay Thompson knackt die 3.000er-Marke: Die besten Dreierschützen aller Zeiten",
-"begruendung": "Eine runde Rekordmarke eines Stars passt gut zu dieser Liste. Am 15.12. überholt außerdem McCollum Lowry, die Slide lässt sich also zweimal im Dezember aktualisieren."
-}
-}
-}
-},
+"jetzt": {},
 "seit": {
 "ms-pts-demar_derozan-hakeem_olajuwon": "2026-12-07",
 "ms-pts-stephen_curry-demar_derozan": "2026-12-07",
