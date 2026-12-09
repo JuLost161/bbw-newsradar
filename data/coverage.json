@@ -5379,5 +5379,25 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "f941dd33e2",
+"t": "2026-12-09T08:23:32.090600+00:00",
+"title": "4 takeaways: Tatum-led Celtics drop Hawks to advance to NBA Cup Championship",
+"bbw": "NBA Cup - Jayson Tatum dominiert: Celtics ziehen erstmals in Finale ein",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:NBA.com"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 0,
+"Q": 8,
+"C": 15
+},
+"score": 50
 }
 ]
