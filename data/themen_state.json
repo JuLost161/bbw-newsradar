@@ -4252,11 +4252,11 @@
 },
 "espn-mens-college-basketball-401918974": {
 "datum": "2026-12-09",
-"gs": 0.0,
-"pts": 0,
+"gs": 3.7,
+"pts": 4,
 "comp": "NCAA",
 "team": "SMU Mustangs",
-"text": "0 Pkt, 0 Reb, 0 Ast, 0/0 FG in 5 Min."
+"text": "4 Pkt, 1 Reb, 1 Ast, 2/3 FG in 11 Min."
 }
 },
 "Clemens Sokolov": {
@@ -4490,7 +4490,7 @@
 "Emirates NBA Cup": {
 "2026-12-07": 1,
 "2026-12-08": 4,
-"2026-12-09": 2
+"2026-12-09": 5
 },
 "Flagg": {
 "2026-12-07": 1,
