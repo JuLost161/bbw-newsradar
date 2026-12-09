@@ -499,6 +499,26 @@
 "phase:hauptrunde|comp:NBA"
 ],
 "titel": "Spieler der Woche: Die Rekordhalter der Player-of-the-Week-Auszeichnung"
+},
+"th-st-paolobanchero": {
+"tage": [
+"2026-12-09"
+],
+"feat": [
+"typ:geschichte",
+"fmt:Analyse",
+"star:Paolo Banchero",
+"comp:NBA",
+"tag:werktag",
+"phase:hauptrunde",
+"tag:nba-frei",
+"phase:hauptrunde|typ:geschichte",
+"phase:hauptrunde|fmt:Analyse",
+"phase:hauptrunde|comp:NBA",
+"tag:nba-frei|fmt:Analyse",
+"news:heiss"
+],
+"titel": "Paolo Banchero: Einordnung der Lage"
 }
 },
 "quote": {
@@ -536,7 +556,7 @@
 "typ:team",
 "fmt:Analyse"
 ],
-"t": 1796778328
+"t": 1796779507
 },
 "wk50-01": {
 "k": "erschienen",
@@ -545,7 +565,7 @@
 "typ:team",
 "fmt:Feature"
 ],
-"t": 1796778328
+"t": 1796779507
 },
 "wk50-02": {
 "k": "erschienen",
@@ -554,7 +574,7 @@
 "typ:team",
 "fmt:Feature"
 ],
-"t": 1796778328
+"t": 1796779507
 },
 "wk50-03": {
 "k": "erschienen",
@@ -564,7 +584,7 @@
 "fmt:Slide",
 "fmt:Slide-Update"
 ],
-"t": 1796778328
+"t": 1796779507
 },
 "wk50-04": {
 "k": "erschienen",
@@ -573,7 +593,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1796778328
+"t": 1796779507
 },
 "wk50-06": {
 "k": "erschienen",
@@ -583,7 +603,7 @@
 "fmt:Slide",
 "fmt:Slide-Update"
 ],
-"t": 1796778328
+"t": 1796779507
 },
 "wk50-07": {
 "k": "erschienen",
@@ -592,7 +612,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1796778328
+"t": 1796779507
 },
 "wk50-09": {
 "k": "erschienen",
@@ -601,7 +621,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1796778328
+"t": 1796779507
 },
 "wk50-05": {
 "k": "erschienen",
@@ -610,7 +630,7 @@
 "typ:geschichte",
 "fmt:Analyse"
 ],
-"t": 1796778328
+"t": 1796779507
 }
 },
 "kontext": {
