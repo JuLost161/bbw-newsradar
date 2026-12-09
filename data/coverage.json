@@ -5586,5 +5586,26 @@
 "C": 15
 },
 "score": 38
+},
+{
+"id": "aed82812c5",
+"t": "2026-12-09T13:14:44.622353+00:00",
+"title": "Daniel Theis issued a 5-figure fine by Maccabi",
+"bbw": "EuroLeague - Ärger für Daniel Theis: Maccabi Tel Aviv verhängt Geldstrafe gegen DBB-Star",
+"feat": [
+"comp:EuroLeague",
+"type:Kontroverse",
+"src:BasketNews.com",
+"ger:Daniel Theis"
+],
+"parts": {
+"G": 28,
+"K": 11,
+"T": 12,
+"S": 0,
+"Q": 8,
+"C": 0
+},
+"score": 37
 }
 ]
