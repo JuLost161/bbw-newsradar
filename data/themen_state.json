@@ -3993,11 +3993,11 @@
 },
 "el-U2026-129": {
 "datum": "2026-12-09",
-"gs": 2.2,
+"gs": 1.8,
 "pts": 3,
 "comp": "EuroCup",
 "team": "RECOLETAS SALUD SAN PABLO BURGOS",
-"text": "3 Pkt, 2 Reb, 0 Ast, 1/4 FG, 1/4 Dreier in 11 Min."
+"text": "3 Pkt, 4 Reb, 0 Ast, 1/4 FG, 1/4 Dreier in 16 Min."
 }
 },
 "Johann Grunloh": {
@@ -4477,11 +4477,21 @@
 "Louis Olinde": {
 "el-U2026-135": {
 "datum": "2026-12-09",
-"gs": -2.5,
-"pts": 0,
+"gs": 0.9,
+"pts": 3,
 "comp": "EuroCup",
 "team": "UMANA REYER VENICE",
-"text": "0 Pkt, 0 Reb, 0 Ast, 0/1 FG, 0/1 Dreier in 04 Min."
+"text": "3 Pkt, 0 Reb, 0 Ast, 1/2 FG, 1/2 Dreier in 11 Min."
+}
+},
+"Tim Schneider": {
+"el-U2026-136": {
+"datum": "2026-12-09",
+"gs": 1.7,
+"pts": 2,
+"comp": "EuroCup",
+"team": "TURK TELEKOM ANKARA",
+"text": "2 Pkt, 0 Reb, 0 Ast, 1/1 FG in 01 Min."
 }
 }
 },
