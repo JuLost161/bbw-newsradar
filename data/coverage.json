@@ -5190,5 +5190,109 @@
 "C": 0
 },
 "score": 29
+},
+{
+"id": "63023da137",
+"t": "2026-12-09T05:57:06.355705+00:00",
+"title": "Skip Bayless doesn’t understand why Wizards’ Anthony Davis is ‘so coveted’ on trade market",
+"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Yahoo Sports",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 6,
+"C": 15
+},
+"score": 87
+},
+{
+"id": "dd26d92403",
+"t": "2026-12-09T05:57:06.355705+00:00",
+"title": "NBA Roundup: Wemby’s hot start propels Spurs into Cup Final",
+"bbw": "Dank Wemby-Gala: Spurs ziehen ins Finale ein - Harper verletzt",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Eurohoops",
+"star:Wemby"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 8,
+"C": 15
+},
+"score": 66
+},
+{
+"id": "9570c6501b",
+"t": "2026-12-09T05:57:06.355705+00:00",
+"title": "Celtics, Spurs Advance To NBA Cup Final",
+"bbw": "NBA Cup - Jayson Tatum dominiert: Celtics ziehen erstmals in Finale ein",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Hoops Rumors",
+"star:Jayson Tatum"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 7,
+"C": 6
+},
+"score": 61
+},
+{
+"id": "003e18d030",
+"t": "2026-12-09T05:57:06.355705+00:00",
+"title": "Boston Celtics vs Atlanta Hawks Dec 8, 2026 NBA Blueprint",
+"bbw": "NBA Cup - Jayson Tatum dominiert: Celtics ziehen erstmals in Finale ein",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NBA.com"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 15
+},
+"score": 48
+},
+{
+"id": "3c4b333d31",
+"t": "2026-12-09T05:57:06.355705+00:00",
+"title": "NBA Cup winners, losers: Jayson Tatum's shooting, Celtics' pace doom Hawks",
+"bbw": "NBA Cup - Jayson Tatum dominiert: Celtics ziehen erstmals in Finale ein",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:USA Today",
+"star:Jayson Tatum"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 31
 }
 ]
