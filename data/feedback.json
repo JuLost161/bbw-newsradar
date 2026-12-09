@@ -1,5 +1,5 @@
 {
-"since": 1796761903,
+"since": 1796788259,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -5896,6 +5896,67 @@
 "removed": null,
 "reasons": null,
 "ki": 5
+},
+{
+"mid": "ijaNlG0qseFg",
+"t": 1796788242,
+"id": "1a72c960d7",
+"kind": "news",
+"grade": 1,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yahoo Sports",
+"ger:Franz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 40.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 6.0,
+"C": 6.0,
+"R": 7.0
+},
+"title": "Orlando Magic’s Franz Wagner named Eastern Conference player of the week",
+"score": 80,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": 1
+},
+{
+"mid": "e2hG4KwBvg1W",
+"t": 1796788259,
+"id": "1a72c960d7",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "Gestrichen: Schon längst gemacht, Meldung veraltet",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yahoo Sports",
+"ger:Franz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 40.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 6.0,
+"C": 6.0
+},
+"title": "Orlando Magic’s Franz Wagner named Eastern Conference player of the week",
+"score": 80,
+"done": null,
+"removed": true,
+"reasons": [],
+"ki": null
 }
 ]
 }

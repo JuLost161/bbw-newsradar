@@ -173,5 +173,39 @@
     "points": -20
    }
   ]
+ },
+ {
+  "day": "2026-12-09",
+  "at": "2026-12-09T05:09+01:00",
+  "comments": 51,
+  "grades": 52,
+  "covered": 198,
+  "findings": [
+   "Außergewöhnliche und kuriose Vorfälle (Sturz eines Fans von der Tribüne in Cleveland, Patty Mills sitzt wegen Visaproblemen fest) bekamen Note 2 und lagen 23 bis 29 Punkte zu niedrig.",
+   "Veraltete Inhalte werden konsequent gestrichen, auch bei Top-Namen: Schröders längst beendeter Ausfall, ein halbes Jahr alter Theis-Wechsel, ein zehn Jahre alter Spielrückblick und ein zwei Tage altes Steinbach-Spiel.",
+   "Themen rund um das Geschäft der Liga (Lakers-Verkauf der Buss-Familie, TV-Quoten, Erweiterung nach Las Vegas, Jordans 20-Millionen-Spende) lagen 13 bis 29 Punkte zu niedrig und wurden mehrfach umgesetzt.",
+   "Dirk Nowitzki bleibt das stärkste Leserthema (Rang 1 und 2 mit über 18.000 und 12.000 Aufrufen); Videos ohne O-Töne, Live-Ticker und Vorberichte bekommen weiterhin durchweg Note 6."
+  ],
+  "added": [
+   {
+    "points": 20,
+    "reason": "Alles zu Dennis Schröder ist für die Redaktion sehr relevant, aber nicht veraltete SSBCrack-Vorschauen (Schröder-Ausfall längst vorbei: gestrichen)."
+   },
+   {
+    "points": 20,
+    "reason": "Alles zu Dennis Schröder ist für die Redaktion sehr relevant (Schreibweise ohne Umlaut)."
+   }
+  ],
+  "removed": [
+   {
+    "points": 20,
+    "reason": "Alles zu Dennis Schröder ist für die Redaktion sehr relevant."
+   },
+   {
+    "points": 20,
+    "reason": "Alles zu Dennis Schröder ist für die Redaktion sehr relevant (Schreibweise ohne Umlaut)."
+   }
+  ],
+  "changed": []
  }
 ]

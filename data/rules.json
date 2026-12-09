@@ -8,7 +8,7 @@
    "ger:Moritz Wagner"
   ],
   "points": -12.0,
-  "reason": "Bei den Nets zählt vor allem Moritz Wagner. Nets-Themen ohne ihn, etwa zu Nolan Traore, haben kaum deutschen Bezug und lagen zuletzt über 20 Punkte zu hoch.",
+  "reason": "Bei den Nets zählt vor allem Moritz Wagner. Nets-Themen ohne ihn, etwa zu Nolan Traore, haben kaum deutschen Bezug und lagen über 20 Punkte zu hoch.",
   "kind": "news"
  },
  {
@@ -36,7 +36,7 @@
   ],
   "unless": [],
   "points": -18.0,
-  "reason": "Meldungen der Liga sind meist BBL-Spielberichte. Die deckt die Redaktion selbst ab und will sie ganz aus dem Newsfeed haben.",
+  "reason": "Meldungen der Liga sind meist BBL-Spielberichte (Skyliners gegen Löwen: Note 6). Die deckt die Redaktion selbst ab.",
   "kind": "news"
  },
  {
@@ -198,7 +198,7 @@
   ],
   "unless": [],
   "points": -20,
-  "reason": "SSBCrack liefert Spielvorschauen mit oft veralteten Infos; die Vorschau mit Schröders längst beendetem Ausfall wurde gestrichen und lag trotz Abzug noch 50 Punk",
+  "reason": "SSBCrack liefert Spielvorschauen mit oft veralteten Infos; die Vorschau mit Schröders längst beendetem Ausfall wurde gestrichen und lag 50 Punkte zu hoch.",
   "kind": "news"
  },
  {
@@ -374,9 +374,11 @@
   "if": [
    "ger:Schröder"
   ],
-  "unless": [],
+  "unless": [
+   "src:SSBCrack"
+  ],
   "points": 20,
-  "reason": "Alles zu Dennis Schröder ist für die Redaktion sehr relevant.",
+  "reason": "Alles zu Dennis Schröder ist für die Redaktion sehr relevant, aber nicht veraltete SSBCrack-Vorschauen (Schröder-Ausfall längst vorbei: gestrichen).",
   "kind": "news"
  },
  {
@@ -384,7 +386,8 @@
    "ger:Dennis Schroder"
   ],
   "unless": [
-   "ger:Schröder"
+   "ger:Schröder",
+   "src:SSBCrack"
   ],
   "points": 20,
   "reason": "Alles zu Dennis Schröder ist für die Redaktion sehr relevant (Schreibweise ohne Umlaut).",
