@@ -5817,5 +5817,25 @@
 "C": 15
 },
 "score": 74
+},
+{
+"id": "6ac4b6e923",
+"t": "2026-12-09T17:27:27.307567+00:00",
+"title": "Dylan Harper et Keldon Johnson incertains pour la finale de NBA Cup face aux Celtics",
+"bbw": "Harper verletzt, anderer Forward ebenfalls raus: Spurs vor Finale mit Personalsorgen",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:L'Équipe (Basket)"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 26
 }
 ]
