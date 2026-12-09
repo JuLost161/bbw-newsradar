@@ -3959,6 +3959,14 @@
 "comp": "NCAA",
 "team": "Arizona State Sun Devils",
 "text": "6 Pkt, 5 Reb, 0 Ast, 3/5 FG in 26 Min."
+},
+"espn-mens-college-basketball-401921736": {
+"datum": "2026-12-09",
+"gs": -0.3,
+"pts": 2,
+"comp": "NCAA",
+"team": "Arizona State Sun Devils",
+"text": "2 Pkt, 0 Reb, 0 Ast, 1/1 FG in 3 Min."
 }
 },
 "Vincent Neugebauer": {
@@ -4252,11 +4260,11 @@
 },
 "espn-mens-college-basketball-401918974": {
 "datum": "2026-12-09",
-"gs": 3.7,
+"gs": 4.3,
 "pts": 4,
 "comp": "NCAA",
 "team": "SMU Mustangs",
-"text": "4 Pkt, 1 Reb, 1 Ast, 2/3 FG in 11 Min."
+"text": "4 Pkt, 1 Reb, 1 Ast, 2/3 FG in 14 Min."
 }
 },
 "Clemens Sokolov": {
