@@ -5966,5 +5966,27 @@
 "C": 6
 },
 "score": 49
+},
+{
+"id": "d0f1f8a4c5",
+"t": "2026-12-09T22:30:37.560399+00:00",
+"title": "\"The game has slowed down for him\" – Dirk Nowitzki on Victor Wembanyama's biggest improvement",
+"bbw": "\"Das ist beängstigend\": Nowitzki staunt über Wembanyama",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yahoo Sports",
+"ger:Nowitzki",
+"star:Wembanyama"
+],
+"parts": {
+"G": 30,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 6,
+"C": 10
+},
+"score": 61
 }
 ]
