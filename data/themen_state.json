@@ -3767,8 +3767,8 @@
 "text": "Die Orlando Magic sind eines der heißesten Teams der Liga, obwohl Paolo Banchero noch immer verletzt fehlt. Ist das der Zeitpunkt, um womöglich doch über einen Trade nachzudenken. Wir haben diverse Szenarien beleuchtet."
 },
 {
-"url": "https://www.basketball-world.news/artikel/chaos-bei-hapoel-tel-aviv-eine-soeldnertruppe-schafft-sich-selbst-ab-1279097",
-"title": "Chaos bei Hapoel Tel Aviv: Eine Söldnertruppe schafft sich selbst ab",
+"url": "https://www.basketball-world.news/artikel/chaos-bei-hapoel-immer-schlimmer-eine-soeldnertruppe-schafft-sich-selbst-ab-1279097",
+"title": "Chaos bei Hapoel immer schlimmer: Eine Söldnertruppe schafft sich selbst ab",
 "datum": "2026-12-09",
 "typ": "Article",
 "text": "Basketball: Seit einigen Jahren pumpt Ofer Yannay bei Hapoel Tel Aviv viel Geld in den israelischen Arbeiterverein. Derzeit macht der Verein seine größte Krise durch, überall gibt es in der Millionentruppe Brandherde. "
@@ -3886,8 +3886,43 @@
 "text": "Maccabi Tel Aviv hat Nationalspieler Daniel Theis mit einer Geldstrafe belegt. Der deutsche Nationalspieler war nach der Länderspielpause nicht rechtzeitig zum Verein zurückgekehrt."
 },
 {
-"url": "https://www.basketball-world.news/videos/highlights-von-rigas-zelli-rostock-seawolves-1279648",
+"url": "bbw:1279534",
+"title": "Dank überragendem Copeland: Rostock darf im EuroCup weiter hoffen",
+"datum": "2026-12-09",
+"typ": "FixtureReport",
+"text": "Die Rostock Seawolves wahren ihre Chancen auf das Achtelfinale im EuroCup. Zach Copeland führt sein Team in Riga zum wichtigen Sieg."
+},
+{
+"url": "bbw:1279549",
+"title": "Wichtiger Sieg im Achtelfinal-Kampf: Ulm dominiert Manresa",
+"datum": "2026-12-09",
+"typ": "FixtureReport",
+"text": "Basketball: Im Rennen um das Achtelfinale im EuroCup hat rathiopharm Ulm beste Chancen. Um die eigene Ausgangsposition noch mehr zu verbessern würde ein Sieg gegen Manresa extrem helfen."
+},
+{
+"url": "bbw:1279619",
+"title": "Nächster souveräner Sieg: Trier vorzeitig in nächster Runde",
+"datum": "2026-12-09",
+"typ": "FixtureReport",
+"text": "Basketball: Die Gladiators Trier eilen im FIBA Europe Cup von Sieg zu Sieg. Mit einem weiteren Erfolg in Split stehen die Moeslstädter vorzeitig in der nächsten Runde."
+},
+{
+"url": "bbw:1279648",
 "title": "Highlights von Rigas Zelli - Rostock Seawolves",
+"datum": "2026-12-09",
+"typ": "VideoTeaser",
+"text": "Die Highlights des Spiels Rigas Zelli gegen Rostock Seawolves (Eurocup 2026/27, 9. Spieltag)."
+},
+{
+"url": "bbw:1279672",
+"title": "Highlights von ratiopharm Ulm - Basquet Manresa",
+"datum": "2026-12-09",
+"typ": "VideoTeaser",
+"text": "Die Highlights des Spiels ratiopharm Ulm gegen Basquet Manresa (Eurocup 2026/27, 9. Spieltag)."
+},
+{
+"url": "https://www.basketball-world.news/artikel/nach-coup-im-europe-cup-so-geht-es-fuer-trier-international-weiter-1279542",
+"title": "Nach Coup im Europe Cup: So geht es für Trier international weiter",
 "datum": "2026-12-09",
 "typ": "Article",
 "text": ""
@@ -4531,7 +4566,7 @@
 "2026-12-07": 3,
 "2026-12-08": 17,
 "2026-12-09": 12,
-"2026-12-10": 2
+"2026-12-10": 4
 },
 "Iisalo": {
 "2026-12-07": 3,
@@ -4670,7 +4705,7 @@
 "2026-12-07": 1,
 "2026-12-08": 2,
 "2026-12-09": 13,
-"2026-12-10": 6
+"2026-12-10": 8
 },
 "Hannes Steinbach": {
 "2026-12-07": 1,
