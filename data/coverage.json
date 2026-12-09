@@ -5440,5 +5440,47 @@
 "C": 6
 },
 "score": 32
+},
+{
+"id": "d29613db46",
+"t": "2026-12-09T09:03:54.815224+00:00",
+"title": "Dylan Harper Injury: Latest updates as Spurs star exits NBA Cup vs Grizzlies",
+"bbw": "NBA - Dylan Harper verletzt, anderer Forward ebenfalls raus: San Antonio Spurs vor Finale mit Personalsorgen",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 8,
+"C": 10
+},
+"score": 42
+},
+{
+"id": "c90252fd42",
+"t": "2026-12-09T09:03:54.815224+00:00",
+"title": "Dennis Schroder News: Scores eight points in return",
+"bbw": "NBA - Dennis Schröder gibt Hornets-Comeback - Gala von Scottie Barnes rettet die Raptors",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:RotoWire",
+"ger:Dennis Schroder",
+"ger:Dennis Schröder"
+],
+"parts": {
+"G": 34,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 27
 }
 ]
