@@ -3983,11 +3983,11 @@
 },
 "espn-mens-college-basketball-401921736": {
 "datum": "2026-12-09",
-"gs": 1.7,
-"pts": 4,
+"gs": 4.7,
+"pts": 6,
 "comp": "NCAA",
 "team": "Arizona State Sun Devils",
-"text": "4 Pkt, 2 Reb, 0 Ast, 2/3 FG in 6 Min."
+"text": "6 Pkt, 5 Reb, 0 Ast, 3/4 FG in 13 Min."
 }
 },
 "Vincent Neugebauer": {
@@ -4584,6 +4584,9 @@
 "2026-12-09": 1
 },
 "Bayern Munich": {
+"2026-12-09": 1
+},
+"Anthony Edwards": {
 "2026-12-09": 1
 }
 },

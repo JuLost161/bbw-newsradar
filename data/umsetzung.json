@@ -521,6 +521,29 @@
 "news:heiss"
 ],
 "titel": "Paolo Banchero: Einordnung der Lage"
+},
+"th-tm-clevelandcavaliers-kr": {
+"tage": [
+"2026-12-09"
+],
+"feat": [
+"typ:team",
+"fmt:Analyse",
+"team:Cleveland Cavaliers",
+"comp:NBA",
+"lage:krise",
+"ger:Johann Grunloh",
+"ger:Johann Grünloh",
+"tag:werktag",
+"phase:hauptrunde",
+"tag:nba-frei",
+"phase:hauptrunde|typ:team",
+"phase:hauptrunde|fmt:Analyse",
+"phase:hauptrunde|comp:NBA",
+"tag:nba-frei|fmt:Analyse",
+"news:heiss"
+],
+"titel": "Cavaliers bei 10-13: Warum der Favorit nicht in Tritt kommt"
 }
 },
 "quote": {
@@ -558,7 +581,7 @@
 "typ:team",
 "fmt:Analyse"
 ],
-"t": 1796789567
+"t": 1796790692
 },
 "wk50-01": {
 "k": "erschienen",
@@ -567,7 +590,7 @@
 "typ:team",
 "fmt:Feature"
 ],
-"t": 1796789567
+"t": 1796790692
 },
 "wk50-02": {
 "k": "erschienen",
@@ -576,7 +599,7 @@
 "typ:team",
 "fmt:Feature"
 ],
-"t": 1796789567
+"t": 1796790692
 },
 "wk50-03": {
 "k": "erschienen",
@@ -586,7 +609,7 @@
 "fmt:Slide",
 "fmt:Slide-Update"
 ],
-"t": 1796789567
+"t": 1796790692
 },
 "wk50-04": {
 "k": "erschienen",
@@ -595,7 +618,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1796789567
+"t": 1796790692
 },
 "wk50-06": {
 "k": "erschienen",
@@ -605,7 +628,7 @@
 "fmt:Slide",
 "fmt:Slide-Update"
 ],
-"t": 1796789567
+"t": 1796790692
 },
 "wk50-07": {
 "k": "erschienen",
@@ -614,7 +637,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1796789567
+"t": 1796790692
 },
 "wk50-09": {
 "k": "erschienen",
@@ -623,7 +646,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1796789567
+"t": 1796790692
 },
 "wk50-05": {
 "k": "erschienen",
@@ -632,7 +655,7 @@
 "typ:geschichte",
 "fmt:Analyse"
 ],
-"t": 1796789567
+"t": 1796790692
 }
 },
 "kontext": {
