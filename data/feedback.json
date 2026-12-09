@@ -6461,6 +6461,52 @@
 "removed": null,
 "reasons": null,
 "ki": null
+},
+{
+"mid": "umg-sug-th-tm-laclippers-kr",
+"t": 1796859317,
+"id": "th-tm-laclippers-kr",
+"kind": "thema",
+"grade": 4,
+"label": null,
+"comment": "",
+"feat": [
+"typ:team",
+"fmt:Analyse",
+"team:LA Clippers",
+"comp:NBA",
+"lage:krise"
+],
+"parts": {},
+"title": "Clippers-Absturz bei 5-17: Vom Favoriten zum Sorgenkind der NBA",
+"score": null,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "umg-sug-th-st-lebron",
+"t": 1796859317,
+"id": "th-st-lebron",
+"kind": "thema",
+"grade": 4,
+"label": null,
+"comment": "",
+"feat": [
+"typ:geschichte",
+"fmt:Analyse",
+"star:LeBron",
+"comp:NBA",
+"news:heiss"
+],
+"parts": {},
+"title": "LeBron: Einordnung der Lage",
+"score": null,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
 }
 ]
 }

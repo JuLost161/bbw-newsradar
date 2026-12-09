@@ -583,9 +583,11 @@
   "if": [
    "star:Jalen Brunson"
   ],
-  "unless": [],
+  "unless": [
+   "type:Spiel"
+  ],
   "points": 10.0,
-  "reason": "Brunson ist ein Superstar bei den Knicks und damit durchaus relevant (Note 3), auch wenn 'Knicks' nicht in der Schlagzeile steht.",
+  "reason": "Brunson ist ein Superstar bei den Knicks und mit starken Zitaten relevant (Note 2-3); Spielreaktionen nach Niederlagen lagen dagegen 13 Punkte zu hoch.",
   "kind": "news"
  },
  {
