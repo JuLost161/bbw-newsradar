@@ -5337,5 +5337,47 @@
 "C": 0
 },
 "score": 38
+},
+{
+"id": "52f9488d78",
+"t": "2026-12-09T08:03:30.838299+00:00",
+"title": "Tuomas Iisalo sends bold message to Wembanyama, Spurs ahead of NBA Cup Semis",
+"bbw": "NBA Cup - Tuomas Iisalo schwärmt von Victor Wembanyama: \"Vielleicht die beste Saison aller Zeiten\"",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BasketNews.com",
+"ger:Iisalo",
+"star:Wembanyama"
+],
+"parts": {
+"G": 16,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 8,
+"C": 6
+},
+"score": 50
+},
+{
+"id": "ea8bddd383",
+"t": "2026-12-09T08:03:30.838299+00:00",
+"title": "Sogar die Eltern der Spieler sind besorgt: Völliges Chaos bei NBA-Team New Orleans Pelicans",
+"bbw": "NBA - Schwere Vorwürfe gegen Jordan Dumars: Sohn von Joe Dumars sorgt bei den New Orleans Pelicans für Unruhe",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:SPOX"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 25
 }
 ]
