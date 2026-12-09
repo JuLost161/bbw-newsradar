@@ -3983,6 +3983,14 @@
 "comp": "Ausland",
 "team": "Recoletas Salud San Pablo Burgos",
 "text": "12 Pkt, 5 Reb, 2 Ast, 4/7 FG, 2/3 Dreier in 20 Min."
+},
+"el-U2026-129": {
+"datum": "2026-12-09",
+"gs": 2.3,
+"pts": 3,
+"comp": "EuroCup",
+"team": "RECOLETAS SALUD SAN PABLO BURGOS",
+"text": "3 Pkt, 1 Reb, 0 Ast, 1/2 FG, 1/2 Dreier in 07 Min."
 }
 },
 "Johann Grunloh": {
@@ -4458,6 +4466,16 @@
 "team": "Esenler Erokspor",
 "text": "6 Pkt, 2 Reb, 0 Ast, 3/6 FG, 0/1 Dreier in 12 Min."
 }
+},
+"Louis Olinde": {
+"el-U2026-135": {
+"datum": "2026-12-09",
+"gs": -1.0,
+"pts": 0,
+"comp": "EuroCup",
+"team": "UMANA REYER VENICE",
+"text": "0 Pkt, 0 Reb, 0 Ast, 0/0 FG in 02 Min."
+}
 }
 },
 "nachrichten": {
@@ -4508,7 +4526,7 @@
 "Jalen Brunson": {
 "2026-12-07": 5,
 "2026-12-08": 3,
-"2026-12-09": 8
+"2026-12-09": 9
 },
 "DBBL": {
 "2026-12-07": 2
@@ -4729,10 +4747,10 @@
 "2026-12-09": 5
 },
 "Nick Weiler-Babb": {
-"2026-12-09": 3
+"2026-12-09": 4
 },
 "Krämer": {
-"2026-12-09": 3
+"2026-12-09": 4
 },
 "ratiopharm ulm": {
 "2026-12-09": 1
