@@ -4108,11 +4108,11 @@
 },
 "espn-mens-college-basketball-401920431": {
 "datum": "2026-12-09",
-"gs": 13.7,
-"pts": 10,
+"gs": 19.8,
+"pts": 14,
 "comp": "NCAA",
 "team": "Virginia Cavaliers",
-"text": "10 Pkt, 9 Reb, 1 Ast, 6 Blk, 2/5 FG, 0/1 Dreier in 21 Min."
+"text": "14 Pkt, 12 Reb, 2 Ast, 8 Blk, 4/8 FG, 0/2 Dreier in 29 Min."
 }
 },
 "Alec Anigbata": {
@@ -4172,11 +4172,11 @@
 },
 "espn-mens-college-basketball-401920431": {
 "datum": "2026-12-09",
-"gs": -2.8,
+"gs": -3.5,
 "pts": 0,
 "comp": "NCAA",
 "team": "Virginia Cavaliers",
-"text": "0 Pkt, 0 Reb, 1 Ast, 0/3 FG, 0/2 Dreier in 12 Min."
+"text": "0 Pkt, 0 Reb, 1 Ast, 0/4 FG, 0/2 Dreier in 13 Min."
 }
 },
 "Dominykas Pleta": {
@@ -4256,7 +4256,7 @@
 "pts": 0,
 "comp": "NCAA",
 "team": "SMU Mustangs",
-"text": "0 Pkt, 0 Reb, 0 Ast, 0/0 FG in 1 Min."
+"text": "0 Pkt, 0 Reb, 0 Ast, 0/0 FG in 5 Min."
 }
 },
 "Clemens Sokolov": {
@@ -4366,12 +4366,12 @@
 "Anthony Davis": {
 "2026-12-07": 12,
 "2026-12-08": 31,
-"2026-12-09": 21
+"2026-12-09": 29
 },
 "Wemby": {
 "2026-12-07": 1,
 "2026-12-08": 4,
-"2026-12-09": 4
+"2026-12-09": 5
 },
 "Steinbach": {
 "2026-12-07": 1,
@@ -4439,7 +4439,7 @@
 "All-Star": {
 "2026-12-07": 3,
 "2026-12-08": 11,
-"2026-12-09": 3
+"2026-12-09": 9
 },
 "Dennis Schroder": {
 "2026-12-07": 5,
@@ -4547,6 +4547,9 @@
 },
 "Kevin Durant": {
 "2026-12-08": 1,
+"2026-12-09": 1
+},
+"Johann Grünloh": {
 "2026-12-09": 1
 }
 },
