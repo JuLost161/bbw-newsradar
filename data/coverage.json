@@ -6319,5 +6319,25 @@
 "C": 0
 },
 "score": 30
+},
+{
+"id": "56393ac420",
+"t": "2026-12-10T12:43:53.941035+00:00",
+"title": "Adam Silver calls Seattle NBA return a “sure thing”",
+"bbw": "NBA - Seattle-Comeback rückt näher: Fällt schon nächste Woche die Entscheidung?",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:TalkBasket"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 5,
+"C": 6
+},
+"score": 23
 }
 ]
