@@ -210,35 +210,75 @@
  },
  {
   "day": "2026-12-10",
-  "at": "2026-12-10T14:37+01:00",
-  "comments": 52,
-  "grades": 75,
-  "covered": 200,
+  "at": "2026-12-10T18:01+01:00",
+  "comments": 53,
+  "grades": 77,
+  "covered": 203,
   "findings": [
-   "Das Trade-Thema Anthony Davis wurde aus über 40 Meldungen in eigene Artikel umgesetzt und lief auf Rang 4 der meistgelesenen Artikel. Weitere Trade-Gerüchte (Bulls, Warriors) lagen bis zu 17 Punkte zu niedrig.",
-   "Veraltete Inhalte streicht die Redaktion konsequent, auch bei Kernthemen: Schröders längst beendeter Ausfall, Theis' ein halbes Jahr alter Wechsel und Franz Wagners bereits verarbeitete Auszeichnung als Spieler der Woche",
-   "Liga-Themen abseits des Spielfelds lagen 22 bis 29 Punkte zu niedrig und bekamen Note 2: Seattles NBA-Rückkehr, der Rückzug der Familie Buss bei den Lakers und die TV-Quoten.",
-   "Wembanyama zieht bei den Lesern: Tony Allens Kritik an ihm war am 7.12. der meistgelesene Artikel, und Iisalos Lob für ihn wurde aus zahlreichen Quellen umgesetzt.",
-   "Videos ohne O-Töne, Live-Scores, Spielvorberichte und Bildergalerien bekamen durchweg Note 6 oder wurden gestrichen, auch bei deutschen Spielern wie Hartenstein und Moritz Wagner."
+   "Aktualität schlägt deutschen Bezug: Franz Wagners Auszeichnung als Spieler der Woche (schon umgesetzt), ein zwei Tage altes Steinbach-Spiel, ein halbes Jahr alter Theis-Wechsel und ein einen Monat alter Moritz-Wagner-Cli",
+   "Wembanyama ist gerade ein Leserthema: Tony Allens Kritik an ihm war der meistgelesene Artikel des Tages und lag 14 Punkte zu niedrig, Iisalos und Nowitzkis Lob wurden aus vielen Quellen umgesetzt.",
+   "Trade-Gerüchte werden stark aufgegriffen: Die Anthony-Davis-Saga wurde aus über 40 Quellen umgesetzt, Trade-Pläne von Bulls, 76ers und Warriors bekamen Note 2 bis 3.",
+   "Außergewöhnliche Geschichten mit Basketball-Bezug (Fan-Sturz in Cleveland, Patty Mills' Visaprobleme) bekamen Note 2, Lifestyle ohne Basketball-Bezug (Currys Spotify-Liste, Shamet) dagegen Note 5 bis 6.",
+   "Seiten ohne News-Charakter wie Live-Scores, Spielstatistiken, Vorberichte und Team-Startseiten wurden ausnahmslos gestrichen."
   ],
   "added": [
    {
-    "points": 6.0,
-    "reason": "Wettskandale in der NBA sind ein Leserthema: Porters Wettsucht (Note 2, Leser-Top-10) und Malik Beasleys Geständnis wurden umgesetzt."
+    "points": -20,
+    "reason": "Statistik-Seiten wie 'Knicks vs Hornets Game Charts' haben keinen News-Charakter und wurden gestrichen."
    },
    {
-    "points": 10.0,
-    "reason": "Silvers Aussage zur NBA-Rückkehr nach Seattle bekam Note 2, lag 22 Punkte zu niedrig und wurde umgesetzt."
+    "points": -10.0,
+    "reason": "EuroCup-Stimmen der Liga ohne deutschen Bezug (Cameron Houindo) sind für die deutsche Zielgruppe irrelevant und wurden gestrichen."
+   },
+   {
+    "points": 6.0,
+    "reason": "Aussagen über Wembanyama sind ein Leserhit: Tony Allens Kritik bekam Note 2 (14 Punkte zu niedrig) und war Rang 1, Iisalos und Nowitzkis Lob wurden aus vielen Q"
+   },
+   {
+    "points": 5.0,
+    "reason": "Cooper Flaggs Rekord ('Das gelang bisher nur LeBron James') lief auf Rang 6 der meistgelesenen Artikel."
+   },
+   {
+    "points": 4.0,
+    "reason": "LeBron-Bezüge ziehen: Rekorde 'wie nur LeBron' (Flagg, Dybantsa), der Seitenhieb einer Lakers-Legende und Nowitzki über die Finals gegen LeBron liefen gut oder "
+   },
+   {
+    "points": 5.0,
+    "reason": "Trade-Themen sind gefragt: Die Davis-Saga wurde aus über 40 Quellen umgesetzt (Leser-Rang 4), Trade-Pläne von Bulls, 76ers und Warriors bekamen Note 2 bis 3 und"
+   },
+   {
+    "points": 5.0,
+    "reason": "Debüts nach Trades (Dejounte Murray bei den Suns, Jalen Green bei den Pelicans) bekamen Note 3 und lagen 6 bis 11 Punkte zu niedrig."
    }
   ],
   "removed": [
    {
-    "points": 5.0,
-    "reason": "Historische Leistungen von Top-Rookies wie Cooper Flagg ('Das gelang bisher nur LeBron') landeten auf Rang 6 der Leserzahlen."
+    "points": 20,
+    "reason": "Artikel zu NBA Europe sind gerade ein wichtiges Thema und mindestens eine Note 3 wert."
    },
    {
-    "points": -12.0,
-    "reason": "EuroCup-Stimmen ohne deutschen Klub (z. B. Cameron Houindo) sind für die deutsche Zielgruppe irrelevant und wurden gestrichen."
+    "points": 15.0,
+    "reason": "Verhandlungen zwischen NBA und EuroLeague gehören zum Thema NBA Europe; ein Artikel dazu bekam Note 1 und lag 33 Punkte zu niedrig."
+   },
+   {
+    "points": 8.0,
+    "reason": "Exklusivstücke von The Athletic zu NBA Europe stuft die Redaktion als sehr relevant ein (Note 1)."
+   },
+   {
+    "points": 8.0,
+    "reason": "Die NBA-Erweiterung (Las-Vegas-Franchise für 12,5 Milliarden) wurde aus mehreren Quellen umgesetzt."
+   },
+   {
+    "points": 8.0,
+    "reason": "Themen zur NBA-Erweiterung (Las Vegas, Seattle) wurden umgesetzt und sind ein großes Liga-Thema."
+   },
+   {
+    "points": 10.0,
+    "reason": "Silvers Aussage zur NBA-Rückkehr nach Seattle bekam Note 2, lag 22 Punkte zu niedrig und wurde umgesetzt."
+   },
+   {
+    "points": 6.0,
+    "reason": "AJ Dybantsas Rekord vor LeBron wurde umgesetzt und lief zweimal unter den meistgelesenen Artikeln."
    }
   ],
   "changed": []

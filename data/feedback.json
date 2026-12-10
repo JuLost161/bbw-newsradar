@@ -1,5 +1,5 @@
 {
-"since": 1796919176,
+"since": 1796922054,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -6694,6 +6694,81 @@
 },
 "title": "Sources: NBA expansion committee recommends Walmart heiress' $13 billion bid for Vegas team - via @ESPN App",
 "score": 71,
+"done": true,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "BkejfdUjYVuL",
+"t": 1796920905,
+"id": "6d4c9949c1",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "",
+"feat": [],
+"parts": {},
+"title": "Kevin Garnett wählt Victor Wembanyama statt Luka Doncic als MVP",
+"score": 72,
+"done": true,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "yTtyh6T6pbZu",
+"t": 1796921592,
+"id": "910cb459c2",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "Gestrichen: Kein News-Charakter",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NBA.com"
+],
+"parts": {
+"G": 8.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 8.0,
+"C": 10.0
+},
+"title": "New York Knicks vs Charlotte Hornets Dec 10, 2026 Game Charts",
+"score": 35,
+"done": null,
+"removed": true,
+"reasons": [
+"Kein News-Charakter"
+],
+"ki": null
+},
+{
+"mid": "AfXjjnBMEj3F",
+"t": 1796922054,
+"id": "e39cb7c18e",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Shams Charania (via Bluesky)"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 10.0,
+"C": 15.0
+},
+"title": "San Antonio Spurs Sixth Man of the Year Keldon Johnson has sustained a right hamstring strain and will miss at least a few weeks, sources tell ESPN.",
+"score": 56,
 "done": true,
 "removed": null,
 "reasons": null,
