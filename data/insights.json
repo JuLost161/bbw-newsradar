@@ -210,75 +210,35 @@
  },
  {
   "day": "2026-12-10",
-  "at": "2026-12-10T00:35+01:00",
-  "comments": 51,
-  "grades": 71,
-  "covered": 199,
+  "at": "2026-12-10T14:37+01:00",
+  "comments": 52,
+  "grades": 75,
+  "covered": 200,
   "findings": [
-   "Außergewöhnliche und kuriose Geschichten wie der Sturz eines Fans in Cleveland oder Patty Mills' Visaprobleme bekamen Note 2 und lagen 23 bis 29 Punkte zu niedrig.",
-   "Große Persönlichkeiten mit starken O-Tönen ziehen: Nowitzki (Note 1, 38 Punkte zu niedrig), Iverson und Michael Jordan (je Note 2); die Jordan-Spende wurde mehrfach umgesetzt.",
-   "Veraltete Inhalte werden gestrichen, selbst bei deutschen Spielern: Schröders längst beendeter Ausfall, Franz Wagners bereits verarbeitete Auszeichnung und Theis' Wechsel von vor einem halben Jahr flogen raus.",
-   "Geschichten abseits des Spielfelds wie der Lakers-Verkauf der Familie Buss, der Wettskandal um Jontay Porter und Trumps Meisterring wurden aus vielen Quellen umgesetzt und lagen bis zu 22 Punkte zu niedrig.",
-   "Videos ohne O-Töne, Live-Scores, Vorberichte und Bildergalerien bekommen ausnahmslos Note 6 oder werden gestrichen."
+   "Das Trade-Thema Anthony Davis wurde aus über 40 Meldungen in eigene Artikel umgesetzt und lief auf Rang 4 der meistgelesenen Artikel. Weitere Trade-Gerüchte (Bulls, Warriors) lagen bis zu 17 Punkte zu niedrig.",
+   "Veraltete Inhalte streicht die Redaktion konsequent, auch bei Kernthemen: Schröders längst beendeter Ausfall, Theis' ein halbes Jahr alter Wechsel und Franz Wagners bereits verarbeitete Auszeichnung als Spieler der Woche",
+   "Liga-Themen abseits des Spielfelds lagen 22 bis 29 Punkte zu niedrig und bekamen Note 2: Seattles NBA-Rückkehr, der Rückzug der Familie Buss bei den Lakers und die TV-Quoten.",
+   "Wembanyama zieht bei den Lesern: Tony Allens Kritik an ihm war am 7.12. der meistgelesene Artikel, und Iisalos Lob für ihn wurde aus zahlreichen Quellen umgesetzt.",
+   "Videos ohne O-Töne, Live-Scores, Spielvorberichte und Bildergalerien bekamen durchweg Note 6 oder wurden gestrichen, auch bei deutschen Spielern wie Hartenstein und Moritz Wagner."
   ],
   "added": [
    {
-    "points": -10.0,
-    "reason": "Substack lieferte einen Rückblick auf ein zehn Jahre altes Spiel ohne aktuellen Anlass (Note 6, 21 Punkte zu hoch)."
-   },
-   {
-    "points": 8.0,
-    "reason": "Michael Jordan ist für uns eine sehr relevante Persönlichkeit: Ein Jordan-Zitat bekam Note 2, seine 20-Millionen-Spende wurde aus mehreren Quellen umgesetzt."
-   },
-   {
-    "points": 5.0,
-    "reason": "Außergewöhnliche und kuriose Geschichten (Green über den Poole-Faustschlag, Porters Wettsucht) wurden mehrfach umgesetzt; ähnliche Kuriositäten wie Patty Mills'"
-   },
-   {
-    "points": 8.0,
-    "reason": "Der Verkauf der Lakers-Anteile der Familie Buss bekam Note 2 (22 Punkte zu niedrig) und wurde aus mehreren Quellen umgesetzt."
-   },
-   {
-    "points": 8.0,
-    "reason": "Der Wettskandal um Jontay Porter bekam Note 2, wurde umgesetzt und lief unter den meistgelesenen Artikeln."
-   },
-   {
     "points": 6.0,
-    "reason": "Die Knicks-Geschichte um Trump und den Meisterring wurde aus vier Quellen umgesetzt."
+    "reason": "Wettskandale in der NBA sind ein Leserthema: Porters Wettsucht (Note 2, Leser-Top-10) und Malik Beasleys Geständnis wurden umgesetzt."
    },
    {
-    "points": 6.0,
-    "reason": "Dylan Harper ist ein Thema der Redaktion: eigene Analyse ('Das zweite Alien', Note 1) und seine Verletzung wurde aus mehreren Quellen umgesetzt."
+    "points": 10.0,
+    "reason": "Silvers Aussage zur NBA-Rückkehr nach Seattle bekam Note 2, lag 22 Punkte zu niedrig und wurde umgesetzt."
    }
   ],
   "removed": [
    {
-    "points": 8.0,
-    "reason": "Curry steht im Fokus, wird durchweg gut benotet und häufig umgesetzt, auch kuriose Geschichten wie über seinen Sohn."
-   },
-   {
-    "points": 10.0,
-    "reason": "Brunson ist ein Superstar bei den Knicks und damit durchaus relevant (Note 3), auch wenn 'Knicks' nicht in der Schlagzeile steht."
-   },
-   {
-    "points": 3.0,
-    "reason": "Die Knicks sind bekannter und polarisierender als die meisten anderen Teams."
-   },
-   {
-    "points": 8.0,
-    "reason": "Wembanyama-Themen werden gut benotet (auch Kritik an ihm: Note 2, Rang 1 der Leserzahlen), regelmäßig umgesetzt und viel gelesen."
-   },
-   {
     "points": 5.0,
-    "reason": "Aussagen über Superstar Doncic (Green über seine Defensive: Note 2) und seine Verletzung wurden gut benotet bzw. umgesetzt; reine Spielzusammenfassungen nicht."
+    "reason": "Historische Leistungen von Top-Rookies wie Cooper Flagg ('Das gelang bisher nur LeBron') landeten auf Rang 6 der Leserzahlen."
    },
    {
-    "points": 5.0,
-    "reason": "Trade-Gerüchte um Anthony Davis bekamen Note 2-3 und wurden aus über 30 Quellen umgesetzt; seine Spielberichte dagegen Note 5."
-   },
-   {
-    "points": 6.0,
-    "reason": "Trade-Pläne und -Ziele (76ers suchen Center, Warriors/Porzingis, Bulls vor der Deadline) bekamen Note 2-3 und lagen bis zu 17 Punkte zu niedrig, auch ohne Stars"
+    "points": -12.0,
+    "reason": "EuroCup-Stimmen ohne deutschen Klub (z. B. Cameron Houindo) sind für die deutsche Zielgruppe irrelevant und wurden gestrichen."
    }
   ],
   "changed": []

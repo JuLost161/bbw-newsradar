@@ -430,6 +430,20 @@
  {
   "if": [
    "comp:NBA",
+   "title:gambling"
+  ],
+  "unless": [
+   "title:Jontay Porter",
+   "title:Highlight",
+   "title:Highlights"
+  ],
+  "points": 6.0,
+  "reason": "Wettskandale in der NBA sind ein Leserthema: Porters Wettsucht (Note 2, Leser-Top-10) und Malik Beasleys Geständnis wurden umgesetzt.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "comp:NBA",
    "title:Trump"
   ],
   "unless": [],
@@ -610,6 +624,19 @@
  },
  {
   "if": [
+   "comp:NBA",
+   "title:Seattle"
+  ],
+  "unless": [
+   "title:expansion",
+   "title:Las Vegas"
+  ],
+  "points": 10.0,
+  "reason": "Silvers Aussage zur NBA-Rückkehr nach Seattle bekam Note 2, lag 22 Punkte zu niedrig und wurde umgesetzt.",
+  "kind": "news"
+ },
+ {
+  "if": [
    "title:Dybantsa"
   ],
   "unless": [
@@ -618,33 +645,6 @@
   ],
   "points": 6.0,
   "reason": "AJ Dybantsas Rekord vor LeBron wurde umgesetzt und lief zweimal unter den meistgelesenen Artikeln.",
-  "kind": "news"
- },
- {
-  "if": [
-   "title:Flagg"
-  ],
-  "unless": [
-   "title:Highlight",
-   "title:Highlights"
-  ],
-  "points": 5.0,
-  "reason": "Historische Leistungen von Top-Rookies wie Cooper Flagg ('Das gelang bisher nur LeBron') landeten auf Rang 6 der Leserzahlen.",
-  "kind": "news"
- },
- {
-  "if": [
-   "comp:EuroCup/BCL/FEC"
-  ],
-  "unless": [
-   "ger:Skyliners",
-   "ger:BBL",
-   "ger:FC Bayern",
-   "ger:Bayern Basketball",
-   "ger:Telekom Baskets"
-  ],
-  "points": -12.0,
-  "reason": "EuroCup-Stimmen ohne deutschen Klub (z. B. Cameron Houindo) sind für die deutsche Zielgruppe irrelevant und wurden gestrichen.",
   "kind": "news"
  }
 ]

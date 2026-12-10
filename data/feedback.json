@@ -1,5 +1,5 @@
 {
-"since": 1796895407,
+"since": 1796908951,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -6558,6 +6558,67 @@
 "done": null,
 "removed": null,
 "reasons": null,
+"ki": null
+},
+{
+"mid": "9zs26vyAZGj6",
+"t": 1796908932,
+"id": "4ccab20ebc",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:TalkBasket",
+"ger:Nowitzki",
+"star:Wembanyama"
+],
+"parts": {
+"G": 30.0,
+"K": 15.0,
+"T": 4.0,
+"S": 10.0,
+"Q": 5.0,
+"C": 6.0
+},
+"title": "Dirk Nowitzki sees scary potential in Victor Wembanyama",
+"score": 75,
+"done": true,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "Ka9f18Qy6Xin",
+"t": 1796908951,
+"id": "aa8c3914f7",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "Gestrichen: Zu nischig",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:TalkBasket",
+"star:Jalen Brunson"
+],
+"parts": {
+"G": 6.0,
+"K": 15.0,
+"T": 12.0,
+"S": 7.0,
+"Q": 5.0,
+"C": 15.0
+},
+"title": "Jalen Brunson lands a rare honor after making history in New York",
+"score": 68,
+"done": null,
+"removed": true,
+"reasons": [
+"Zu nischig"
+],
 "ki": null
 }
 ]
