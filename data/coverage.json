@@ -6442,5 +6442,26 @@
 "C": 15
 },
 "score": 74
+},
+{
+"id": "8222b364fa",
+"t": "2026-12-10T16:32:35.209120+00:00",
+"title": "Lakers-Legende stänkert gegen „Bürde“ LeBron: „Sie spielen jetzt freier“",
+"bbw": "\"Können freier spielen\": Lakers-Legende mit Seitenhieb gegen LeBron James",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Sport Bild",
+"star:LeBron"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 6,
+"C": 0
+},
+"score": 29
 }
 ]

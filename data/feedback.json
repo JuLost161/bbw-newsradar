@@ -1,5 +1,5 @@
 {
-"since": 1796908951,
+"since": 1796919176,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -6667,6 +6667,34 @@
 "title": "Expansion: Einordnung der Lage",
 "score": null,
 "done": null,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "s7RxkTVFc5pL",
+"t": 1796919176,
+"id": "5a882f7086",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Shams Charania (via Bluesky)"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 10.0,
+"C": 15.0
+},
+"title": "Sources: NBA expansion committee recommends Walmart heiress' $13 billion bid for Vegas team - via @ESPN App",
+"score": 71,
+"done": true,
 "removed": null,
 "reasons": null,
 "ki": null
