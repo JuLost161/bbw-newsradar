@@ -1,5 +1,5 @@
 {
-"since": 1796922054,
+"since": 1796922282,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -6773,6 +6773,245 @@
 "removed": null,
 "reasons": null,
 "ki": null
+},
+{
+"mid": "Dz0Vaj7oIomM",
+"t": 1796922157,
+"id": "5751c8cabb",
+"kind": "news",
+"grade": 2,
+"label": null,
+"comment": "",
+"feat": [
+"comp:EuroCup/BCL/FEC",
+"type:Meldung",
+"src:Eurohoops",
+"ger:Kayil"
+],
+"parts": {
+"G": 26.0,
+"K": 8.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 8.0,
+"C": 0.0,
+"R": 0.0
+},
+"title": "Marciulionis, Kayil, Nichols, Herkenhoff, and Omic named to BCL Team of the Week",
+"score": 42,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": 4
+},
+{
+"mid": "wJEoYsJyzbtP",
+"t": 1796922178,
+"id": "5751c8cabb",
+"kind": "news",
+"grade": 2,
+"label": null,
+"comment": "Note 2, da zwei Deutsche Teil des Teams der Woche sind",
+"feat": [
+"comp:EuroCup/BCL/FEC",
+"type:Meldung",
+"src:Eurohoops",
+"ger:Kayil"
+],
+"parts": {
+"G": 26.0,
+"K": 8.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 8.0,
+"C": 0.0,
+"R": 0.0
+},
+"title": "Marciulionis, Kayil, Nichols, Herkenhoff, and Omic named to BCL Team of the Week",
+"score": 42,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": 4
+},
+{
+"mid": "9kXTTfyaO2nW",
+"t": 1796922188,
+"id": "5751c8cabb",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "",
+"feat": [
+"comp:EuroCup/BCL/FEC",
+"type:Meldung",
+"src:Eurohoops",
+"ger:Kayil"
+],
+"parts": {
+"G": 26.0,
+"K": 8.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 8.0,
+"C": 0.0
+},
+"title": "Marciulionis, Kayil, Nichols, Herkenhoff, and Omic named to BCL Team of the Week",
+"score": 42,
+"done": true,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "gbH7T0PlkxFe",
+"t": 1796922194,
+"id": "a7c18364c7",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "Gestrichen: Kein News-Charakter",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NBA.com"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 8.0,
+"C": 0.0
+},
+"title": "Best NBA Gifts 2026: Holiday ideas for every fan & budget",
+"score": 38,
+"done": null,
+"removed": true,
+"reasons": [
+"Kein News-Charakter"
+],
+"ki": null
+},
+{
+"mid": "1eOw5yYWBI9P",
+"t": 1796922210,
+"id": "70c4203925",
+"kind": "news",
+"grade": 4,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 12.0,
+"S": 0.0,
+"Q": 8.0,
+"C": 6.0,
+"R": -15.0
+},
+"title": "Timberwolves' Donte DiVincenzo named as a player to watch in trade talks",
+"score": 49,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": 5
+},
+{
+"mid": "xITW2lA16Jau",
+"t": 1796922253,
+"id": "1474d481dc",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Athletic",
+"star:Wembanyama",
+"star:Jalen Brunson"
+],
+"parts": {
+"G": 6.0,
+"K": 15.0,
+"T": 4.0,
+"S": 10.0,
+"Q": 10.0,
+"C": 6.0
+},
+"title": "Jalen Brunson’s mom on Wembanyama’s NBA Finals shove: ‘This is disgusting. That’s not basketball’",
+"score": 59,
+"done": true,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "iHBkQoCP0LLN",
+"t": 1796922278,
+"id": "1474d481dc",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Athletic",
+"star:Wembanyama",
+"star:Jalen Brunson"
+],
+"parts": {
+"G": 6.0,
+"K": 15.0,
+"T": 4.0,
+"S": 10.0,
+"Q": 10.0,
+"C": 6.0
+},
+"title": "Jalen Brunson’s mom on Wembanyama’s NBA Finals shove: ‘This is disgusting. That’s not basketball’",
+"score": 59,
+"done": false,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "YRsRhvZwlk3f",
+"t": 1796922282,
+"id": "1474d481dc",
+"kind": "news",
+"grade": 2,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Athletic",
+"star:Wembanyama",
+"star:Jalen Brunson"
+],
+"parts": {
+"G": 6.0,
+"K": 15.0,
+"T": 4.0,
+"S": 10.0,
+"Q": 10.0,
+"C": 6.0,
+"R": 7.0
+},
+"title": "Jalen Brunson’s mom on Wembanyama’s NBA Finals shove: ‘This is disgusting. That’s not basketball’",
+"score": 59,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": 2
 }
 ]
 }
