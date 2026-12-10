@@ -1,5 +1,5 @@
 {
-"since": 1796929708,
+"since": 1796934281,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -7119,6 +7119,66 @@
 "done": true,
 "removed": null,
 "reasons": null,
+"ki": null
+},
+{
+"mid": "fescxrXMN3tn",
+"t": 1796933485,
+"id": "783b3e5af2",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "Gestrichen: Kein News-Charakter",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:Pianeta Basket"
+],
+"parts": {
+"G": 0.0,
+"K": 11.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 4.0,
+"C": 0.0
+},
+"title": "EuroLeague Basketball - Sedicesima giornata: calendario, risultati giovedì, classifica",
+"score": 33,
+"done": null,
+"removed": true,
+"reasons": [
+"Kein News-Charakter"
+],
+"ki": null
+},
+{
+"mid": "B7xKmQLli1j4",
+"t": 1796934281,
+"id": "69c20a61d4",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "Gestrichen: Kein News-Charakter",
+"feat": [
+"comp:EuroLeague",
+"type:Spiel",
+"src:Sportando"
+],
+"parts": {
+"G": 0.0,
+"K": 11.0,
+"T": 8.0,
+"S": 0.0,
+"Q": 7.0,
+"C": 0.0
+},
+"title": "EuroLeague Round 16 | Milano in vantaggio 20-18 sul Bayern",
+"score": 34,
+"done": null,
+"removed": true,
+"reasons": [
+"Kein News-Charakter"
+],
 "ki": null
 }
 ]

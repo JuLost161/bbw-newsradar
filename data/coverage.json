@@ -6710,5 +6710,45 @@
 "C": 0
 },
 "score": 35
+},
+{
+"id": "cdbf7cdc61",
+"t": "2026-12-10T20:30:11.792514+00:00",
+"title": "Le patron de la NBA, Adam Silver, veut s'inspirer de GTA VI pour les retransmissions des rencontres",
+"bbw": "GTA VI Online: Multiplayer kommt wohl nicht vor Sommer 2027",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:L'Équipe (Basket)"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 6
+},
+"score": 30
+},
+{
+"id": "07ab27f94d",
+"t": "2026-12-10T20:30:11.792514+00:00",
+"title": "EuroLeague roundup: Fenerbahce defeats Anadolu Efes in Istanbul derby",
+"bbw": "LIVE! Fenerbahce dominiert Istanbul-Derby - Baskonia schockt Zalgiris",
+"feat": [
+"comp:EuroLeague",
+"type:Spiel",
+"src:Eurohoops"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 8,
+"S": 0,
+"Q": 8,
+"C": 10
+},
+"score": 30
 }
 ]
