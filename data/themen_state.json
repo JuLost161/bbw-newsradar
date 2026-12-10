@@ -4290,11 +4290,11 @@
 },
 "acb-105471": {
 "datum": "2026-12-10",
-"gs": 0.6,
-"pts": 0,
+"gs": 4.7,
+"pts": 4,
 "comp": "Ausland",
 "team": "Unicaja",
-"text": "0 Pkt, 2 Reb, 1 Ast, 0/1 FG, 0/1 Dreier in 8 Min."
+"text": "4 Pkt, 3 Reb, 1 Ast, 2/3 FG, 0/1 Dreier in 12 Min."
 }
 },
 "Ben Defty": {
@@ -4378,11 +4378,11 @@
 },
 "el-E2026-157": {
 "datum": "2026-12-10",
-"gs": -1.3,
+"gs": -2.0,
 "pts": 3,
 "comp": "EuroLeague",
 "team": "VALENCIA BASKET",
-"text": "3 Pkt, 1 Reb, 0 Ast, 1/6 FG, 1/6 Dreier in 16 Min."
+"text": "3 Pkt, 2 Reb, 0 Ast, 1/6 FG, 1/6 Dreier in 17 Min."
 }
 },
 "Karim Jallow": {
@@ -4418,7 +4418,7 @@
 "pts": 9,
 "comp": "EuroLeague",
 "team": "CRVENA ZVEZDA MERIDIANBET BELGRADE",
-"text": "9 Pkt, 2 Reb, 1 Ast, 3/5 FG, 3/4 Dreier in 15 Min."
+"text": "9 Pkt, 2 Reb, 2 Ast, 3/6 FG, 3/5 Dreier in 18 Min."
 }
 },
 "David Krämer": {
