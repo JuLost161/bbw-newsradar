@@ -6507,6 +6507,30 @@
 "removed": null,
 "reasons": null,
 "ki": null
+},
+{
+"mid": "umg-sug-th-tm-parisbasketball-we",
+"t": 1796895275,
+"id": "th-tm-parisbasketball-we",
+"kind": "thema",
+"grade": 4,
+"label": null,
+"comment": "",
+"feat": [
+"typ:team",
+"fmt:Analyse",
+"team:Paris Basketball",
+"comp:EuroLeague",
+"lage:wende",
+"news:heiss"
+],
+"parts": {},
+"title": "Paris Basketball nicht zu stoppen: Acht Siege in Folge – wie gut ist das Team?",
+"score": null,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
 }
 ]
 }

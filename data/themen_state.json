@@ -3940,6 +3940,48 @@
 "datum": "2026-12-09",
 "typ": "Article",
 "text": "Basketball: Malik Beasley hat vor einem US-Bundesgericht eingeräumt, Spiele manipuliert zu haben. Der frühere NBA-Profi wollte damit laut eigener Aussage Wettschulden begleichen."
+},
+{
+"url": "https://www.basketball-world.news/artikel/keine-statue-fuer-lebron-siebenmaliger-nba-champion-sorgt-fuer-aufsehen-1279724",
+"title": "Keine Statue für LeBron? Siebenmaliger NBA-Champion sorgt für Aufsehen",
+"datum": "2026-12-10",
+"typ": "Article",
+"text": "Hat LeBron James eine Statue vor der Arena der Los Angeles Lakers verdient? Der siebenmalige NBA-Champion Robert Horry hat dazu eine klare Meinung."
+},
+{
+"url": "https://www.basketball-world.news/artikel/karma-schlaegt-immer-zurueck-ehemaliger-euroleague-star-rechnet-mit-ex-klubs-ab-1279726",
+"title": "\"Karma schlägt immer zurück\": Ehemaliger EuroLeague-Star rechnet mit Ex-Klubs ab",
+"datum": "2026-12-10",
+"typ": "Article",
+"text": "Nach zwei schwierigen Jahren bei Panathinaikos Athen und Olimpia Mailand dachte Lorenzo Brown sogar über ein Karriereende nach. Jetzt erhebt der Europameister von 2022 schwere Vorwürfe gegen Verantwortliche seiner ehemaligen Klubs."
+},
+{
+"url": "https://www.basketball-world.news/artikel/basketball-wm-in-katar-auf-der-kippe-fiba-reagiert-auf-sicherheitsbedenken-1279727",
+"title": "Basketball-WM in Katar auf der Kippe? FIBA reagiert auf Sicherheitsbedenken",
+"datum": "2026-12-10",
+"typ": "Article",
+"text": "Trotz der angespannten geopolitischen Lage im Nahen Osten hält der Basketball-Weltverband FIBA an der Austragung der Weltmeisterschaft 2027 in Katar fest. Generalsekretär Andreas Zagklis äußerte sich nun auch zu möglichen Sicherheitsbedenken der NBA-Profis."
+},
+{
+"url": "https://www.basketball-world.news/artikel/hartensteins-ungewollte-rolle-bei-den-thunder-einsamer-kaempfer-in-der-zone-1279167",
+"title": "Hartensteins ungewollte Rolle bei den Thunder: Einsamer Kämpfer in der Zone",
+"datum": "2026-12-10",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/brisantes-trade-geruecht-um-schroeder-teamkollegen-reid-will-wohl-weg-1279735",
+"title": "Brisantes Trade-Gerücht um Schröder-Teamkollegen: Reid will wohl weg",
+"datum": "2026-12-10",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/naechster-interessent-fuer-davis-neues-team-bringt-sich-wohl-in-stellung-1279762",
+"title": "Nächster Interessent für Davis: Neues Team bringt sich wohl in Stellung",
+"datum": "2026-12-10",
+"typ": "Article",
+"text": ""
 }
 ],
 "spiele": {
@@ -4895,6 +4937,9 @@
 },
 "James Harden": {
 "2026-12-10": 1
+},
+"Würzburg Baskets": {
+"2026-12-10": 2
 }
 },
 "team_lage": {
