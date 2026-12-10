@@ -3942,6 +3942,13 @@
 "text": "Basketball: Malik Beasley hat vor einem US-Bundesgericht eingeräumt, Spiele manipuliert zu haben. Der frühere NBA-Profi wollte damit laut eigener Aussage Wettschulden begleichen."
 },
 {
+"url": "https://www.basketball-world.news/artikel/krise-chaos-umschwung-wie-mailand-aus-der-krise-fand-1277757",
+"title": "Krise, Chaos, Umschwung: Wie Mailand aus der Krise fand",
+"datum": "2026-12-10",
+"typ": "Article",
+"text": "Neun EuroLeague-Niederlagen in Folge, ein Trainerwechsel und öffentliche Kritik an den eigenen Stars: Olimpia Mailand erlebte einen desaströsen Saisonstart in der EuroLeague. Vor dem Duell mit dem FC Bayern zeigt sich der italienische Meister aber plötzlich wie ausgewechselt."
+},
+{
 "url": "https://www.basketball-world.news/slideshow/einer-uebertrumpft-lebron-die-meisten-top-5-platzierungen-im-mvp-voting-1279152",
 "title": "Einer übertrumpft LeBron: Die meisten Top-5-Platzierungen im MVP-Voting",
 "datum": "2026-12-10",
@@ -4019,22 +4026,22 @@
 "text": "Die Denver Nuggets bleiben in dieser Saison bisher hinter den hohen Erwartungen zurück. Superstar Nikola Jokic lässt dafür keine Ausreden gelten und fordert von seinen Mitspielern mehr Aufopferungsbereitschaft."
 },
 {
-"url": "https://www.basketball-world.news/artikel/krise-chaos-umschwung-wie-mailand-aus-der-krise-fand-1277757",
-"title": "Krise, Chaos, Umschwung: Wie Mailand aus der Krise fand",
-"datum": "2026-12-10",
-"typ": "Article",
-"text": ""
-},
-{
 "url": "https://www.basketball-world.news/artikel/15-jahre-nach-geplatztem-mega-trade-paul-wohl-vor-engagement-bei-den-lakers-1279817",
 "title": "15 Jahre nach geplatztem Mega-Trade: Paul wohl vor Engagement bei den Lakers",
 "datum": "2026-12-10",
 "typ": "Article",
-"text": ""
+"text": "Vor ziemlich genau 15 Jahren scheiterte ein Wechsel von Chris Paul zu den Los Angeles Lakers am Veto des damaligen NBA-Commissioners David Stern. Jetzt könnte der mittlerweile zurückgetretene Superstar doch noch bei der kalifornischen Franchise landen."
 },
 {
 "url": "https://www.basketball-world.news/artikel/seattle-comeback-rueckt-naeher-faellt-schon-naechste-woche-die-entscheidung-1279820",
 "title": "Seattle-Comeback rückt näher: Fällt schon nächste Woche die Entscheidung?",
+"datum": "2026-12-10",
+"typ": "Article",
+"text": "Seit mittlerweile 18 Jahren warten die Basketball-Fans in Seattle auf eine Rückkehr der NBA. Commissioner Adam Silver äußerte sich jetzt sehr optimistisch, allerdings müssen sich die Fans wohl noch etwas länger gedulden."
+},
+{
+"url": "https://www.basketball-world.news/artikel/wer-zeigt-bayern-gegen-mailand-heute-live-im-tv-und-stream-1279890",
+"title": "Wer zeigt Bayern gegen Mailand heute live im TV und Stream?",
 "datum": "2026-12-10",
 "typ": "Article",
 "text": ""
@@ -4687,7 +4694,7 @@
 "2026-12-07": 12,
 "2026-12-08": 13,
 "2026-12-09": 6,
-"2026-12-10": 4
+"2026-12-10": 6
 },
 "Banchero": {
 "2026-12-07": 5
@@ -4966,7 +4973,8 @@
 "2026-12-10": 2
 },
 "Anthony Edwards": {
-"2026-12-09": 1
+"2026-12-09": 1,
+"2026-12-10": 2
 },
 "Referee": {
 "2026-12-09": 8,
