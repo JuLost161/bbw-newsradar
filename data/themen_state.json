@@ -4298,11 +4298,11 @@
 },
 "espn-mens-college-basketball-401926736": {
 "datum": "2026-12-10",
-"gs": 0.0,
-"pts": 4,
+"gs": 6.4,
+"pts": 9,
 "comp": "NCAA",
 "team": "UT Martin Skyhawks",
-"text": "4 Pkt, 3 Reb, 0 Ast, 1/5 FG, 0/1 Dreier in 14 Min."
+"text": "9 Pkt, 3 Reb, 6 Ast, 2/7 FG, 0/2 Dreier in 23 Min."
 }
 },
 "Johann Grünloh": {
@@ -4342,11 +4342,11 @@
 },
 "espn-mens-college-basketball-401920346": {
 "datum": "2026-12-10",
-"gs": 0.0,
-"pts": 0,
+"gs": 1.6,
+"pts": 2,
 "comp": "NCAA",
 "team": "Utah Utes",
-"text": "0 Pkt, 0 Reb, 0 Ast, 0/0 FG in 4 Min."
+"text": "2 Pkt, 3 Reb, 2 Ast, 1/3 FG, 0/1 Dreier in 15 Min."
 }
 },
 "Elias Rapieque": {
@@ -4635,7 +4635,7 @@
 "2026-12-07": 12,
 "2026-12-08": 31,
 "2026-12-09": 29,
-"2026-12-10": 15
+"2026-12-10": 20
 },
 "Wemby": {
 "2026-12-07": 1,
@@ -4812,7 +4812,8 @@
 "2026-12-09": 1
 },
 "Schröder": {
-"2026-12-08": 1
+"2026-12-08": 1,
+"2026-12-10": 1
 },
 "SGA": {
 "2026-12-08": 1,

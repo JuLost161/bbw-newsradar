@@ -6008,5 +6008,27 @@
 "C": 15
 },
 "score": 64
+},
+{
+"id": "c135c50cbe",
+"t": "2026-12-10T02:48:13.569975+00:00",
+"title": "Tuomas Iisalo makes historic claim about Victor Wembanyama",
+"bbw": "NBA Cup - Tuomas Iisalo schwärmt von Victor Wembanyama: \"Vielleicht die beste Saison aller Zeiten\"",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:TalkBasket",
+"ger:Iisalo",
+"star:Wembanyama"
+],
+"parts": {
+"G": 16,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 5,
+"C": 0
+},
+"score": 30
 }
 ]
