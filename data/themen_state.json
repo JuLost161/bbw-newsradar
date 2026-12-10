@@ -4003,6 +4003,13 @@
 "datum": "2026-12-10",
 "typ": "Article",
 "text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/15-jahre-nach-geplatztem-mega-trade-paul-wohl-vor-engagement-bei-den-lakers-1279817",
+"title": "15 Jahre nach geplatztem Mega-Trade: Paul wohl vor Engagement bei den Lakers",
+"datum": "2026-12-10",
+"typ": "Article",
+"text": ""
 }
 ],
 "spiele": {
@@ -4858,7 +4865,8 @@
 "2026-12-08": 1
 },
 "Final Four": {
-"2026-12-07": 1
+"2026-12-07": 1,
+"2026-12-10": 2
 },
 "Deutschland-Bezug": {
 "2026-12-07": 7,

@@ -6279,5 +6279,45 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "2d4d8557a5",
+"t": "2026-12-10T11:23:09.848144+00:00",
+"title": "NBA trade watch: Why Pacers could be sellers, AD’s action plan, Naz Reid buzz, and more",
+"bbw": "Brisantes Trade-Gerücht um Schröder-Teamkollegen: Reid will wohl weg",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:The Athletic"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 0,
+"Q": 10,
+"C": 0
+},
+"score": 32
+},
+{
+"id": "3b488246aa",
+"t": "2026-12-10T11:23:09.848144+00:00",
+"title": "Chris Paul linked to surprising Lakers move under new ownership",
+"bbw": "15 Jahre nach geplatztem Mega-Trade: Paul wohl vor Engagement bei den Lakers",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 0
+},
+"score": 30
 }
 ]
