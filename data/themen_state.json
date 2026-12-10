@@ -4108,11 +4108,11 @@
 },
 "espn-mens-college-basketball-401909530": {
 "datum": "2026-12-10",
-"gs": 6.7,
+"gs": 7.0,
 "pts": 6,
 "comp": "NCAA",
 "team": "Marquette Golden Eagles",
-"text": "6 Pkt, 6 Reb, 1 Ast, 3/5 FG, 0/1 Dreier in 18 Min."
+"text": "6 Pkt, 6 Reb, 2 Ast, 3/5 FG, 0/1 Dreier in 21 Min."
 }
 },
 "Ivan Kharchenkov": {
@@ -4298,11 +4298,11 @@
 },
 "espn-mens-college-basketball-401926736": {
 "datum": "2026-12-10",
-"gs": -0.2,
-"pts": 3,
+"gs": 0.0,
+"pts": 4,
 "comp": "NCAA",
 "team": "UT Martin Skyhawks",
-"text": "3 Pkt, 2 Reb, 0 Ast, 1/4 FG, 0/1 Dreier in 11 Min."
+"text": "4 Pkt, 3 Reb, 0 Ast, 1/5 FG, 0/1 Dreier in 14 Min."
 }
 },
 "Johann Grünloh": {
@@ -4339,6 +4339,14 @@
 "comp": "NCAA",
 "team": "Utah Utes",
 "text": "6 Pkt, 2 Reb, 0 Ast, 2/7 FG, 1/5 Dreier in 33 Min."
+},
+"espn-mens-college-basketball-401920346": {
+"datum": "2026-12-10",
+"gs": 0.0,
+"pts": 0,
+"comp": "NCAA",
+"team": "Utah Utes",
+"text": "0 Pkt, 0 Reb, 0 Ast, 0/0 FG in 4 Min."
 }
 },
 "Elias Rapieque": {
