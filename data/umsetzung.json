@@ -757,6 +757,109 @@
 "tag:euroleague|fmt:Interview"
 ],
 "titel": "Interview anfragen: Christian Anderson – überholt Ariel Hukporti (Platz 10 der Liste der besten deutschen NBA-Scorer) (20.12.)"
+},
+"th-ni-kispursgegenboston": {
+"tage": [
+"2026-12-10"
+],
+"feat": [
+"typ:slide",
+"fmt:Slide",
+"idee:neu",
+"idee:kispursgegenboston",
+"comp:NBA",
+"tag:werktag",
+"phase:hauptrunde",
+"tag:euroleague",
+"phase:hauptrunde|typ:slide",
+"phase:hauptrunde|fmt:Slide",
+"phase:hauptrunde|comp:NBA",
+"tag:euroleague|fmt:Slide",
+"news:heiss"
+],
+"titel": "Spurs gegen Boston im Finale: Alle Sieger und Endspiele des NBA-Cups"
+},
+"th-ni-kidurantodercurryd": {
+"tage": [
+"2026-12-10"
+],
+"feat": [
+"typ:slide",
+"fmt:Slide",
+"idee:neu",
+"idee:kidurantodercurryd",
+"comp:NBA",
+"tag:werktag",
+"phase:hauptrunde",
+"tag:euroleague",
+"phase:hauptrunde|typ:slide",
+"phase:hauptrunde|fmt:Slide",
+"phase:hauptrunde|comp:NBA",
+"tag:euroleague|fmt:Slide",
+"news:heiss"
+],
+"titel": "Durant oder Curry? Die Karrieren der beiden Superstars im Vergleich"
+},
+"th-ni-kilebronoderjordan": {
+"tage": [
+"2026-12-10"
+],
+"feat": [
+"typ:slide",
+"fmt:Slide",
+"idee:neu",
+"idee:kilebronoderjordan",
+"comp:NBA",
+"tag:werktag",
+"phase:hauptrunde",
+"tag:euroleague",
+"phase:hauptrunde|typ:slide",
+"phase:hauptrunde|fmt:Slide",
+"phase:hauptrunde|comp:NBA",
+"tag:euroleague|fmt:Slide",
+"news:heiss"
+],
+"titel": "LeBron oder Jordan? Die GOAT-Debatte im direkten Zahlenvergleich"
+},
+"th-ni-kivonseattlebisvan": {
+"tage": [
+"2026-12-10"
+],
+"feat": [
+"typ:slide",
+"fmt:Slide",
+"idee:neu",
+"idee:kivonseattlebisvan",
+"comp:NBA",
+"tag:werktag",
+"phase:hauptrunde",
+"tag:euroleague",
+"phase:hauptrunde|typ:slide",
+"phase:hauptrunde|fmt:Slide",
+"phase:hauptrunde|comp:NBA",
+"tag:euroleague|fmt:Slide"
+],
+"titel": "Von Seattle bis Vancouver: Alle Umzüge von NBA-Franchises"
+},
+"th-ni-kiexpansiongebuhre": {
+"tage": [
+"2026-12-10"
+],
+"feat": [
+"typ:slide",
+"fmt:Slide",
+"idee:neu",
+"idee:kiexpansiongebuhre",
+"comp:NBA",
+"tag:werktag",
+"phase:hauptrunde",
+"tag:euroleague",
+"phase:hauptrunde|typ:slide",
+"phase:hauptrunde|fmt:Slide",
+"phase:hauptrunde|comp:NBA",
+"tag:euroleague|fmt:Slide"
+],
+"titel": "Expansion-Gebühren im Wandel: Was neue NBA-Teams bislang zahlen mussten"
 }
 },
 "quote": {
@@ -799,7 +902,7 @@
 "typ:team",
 "fmt:Analyse"
 ],
-"t": 1796927410
+"t": 1796928644
 },
 "wk50-01": {
 "k": "erschienen",
@@ -808,7 +911,7 @@
 "typ:team",
 "fmt:Feature"
 ],
-"t": 1796927410
+"t": 1796928644
 },
 "wk50-02": {
 "k": "erschienen",
@@ -817,7 +920,7 @@
 "typ:team",
 "fmt:Feature"
 ],
-"t": 1796927410
+"t": 1796928644
 },
 "wk50-03": {
 "k": "erschienen",
@@ -827,7 +930,7 @@
 "fmt:Slide",
 "fmt:Slide-Update"
 ],
-"t": 1796927410
+"t": 1796928644
 },
 "wk50-04": {
 "k": "erschienen",
@@ -836,7 +939,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1796927410
+"t": 1796928644
 },
 "wk50-06": {
 "k": "erschienen",
@@ -846,7 +949,7 @@
 "fmt:Slide",
 "fmt:Slide-Update"
 ],
-"t": 1796927410
+"t": 1796928644
 },
 "wk50-07": {
 "k": "erschienen",
@@ -855,7 +958,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1796927410
+"t": 1796928644
 },
 "wk50-09": {
 "k": "erschienen",
@@ -864,7 +967,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1796927410
+"t": 1796928644
 },
 "wk50-05": {
 "k": "erschienen",
@@ -873,7 +976,7 @@
 "typ:geschichte",
 "fmt:Analyse"
 ],
-"t": 1796927410
+"t": 1796928644
 },
 "wk50-08": {
 "k": "liegen geblieben",
@@ -882,7 +985,7 @@
 "typ:person",
 "fmt:Kommentar"
 ],
-"t": 1796927410
+"t": 1796928644
 },
 "wk50-14": {
 "k": "erschienen",
@@ -891,7 +994,7 @@
 "typ:team",
 "fmt:Analyse"
 ],
-"t": 1796927410
+"t": 1796928644
 }
 },
 "kontext": {
