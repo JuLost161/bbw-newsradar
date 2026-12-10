@@ -6669,5 +6669,25 @@
 "C": 10
 },
 "score": 43
+},
+{
+"id": "d4de120938",
+"t": "2026-12-10T19:27:45.708755+00:00",
+"title": "Naz Reid seemingly denies report that he requested trade just months into Charlotte Hornets tenure",
+"bbw": "NBA - Brisantes Trade-Gerücht um Dennis-Schröder-Teamkollegen: Naz Reid will die Charlotte Hornets wohl verlassen",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:CBS Sports NBA"
+],
+"parts": {
+"G": 8,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 0
+},
+"score": 27
 }
 ]

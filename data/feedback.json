@@ -1,5 +1,5 @@
 {
-"since": 1796922282,
+"since": 1796929708,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -7031,6 +7031,92 @@
 "title": "Trade Deadline: Einordnung der Lage",
 "score": null,
 "done": null,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "aQKyWZa0vrMi",
+"t": 1796929688,
+"id": "033a11942c",
+"kind": "news",
+"grade": 2,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Sperre/Strafe",
+"src:NBA.com"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 14.0,
+"S": 0.0,
+"Q": 8.0,
+"C": 15.0,
+"R": -13.0
+},
+"title": "Grizzlies' Isaiah Stewart fined $60,000 for improper conduct",
+"score": 47,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": 5
+},
+{
+"mid": "NJIRvKF5Pzyn",
+"t": 1796929706,
+"id": "033a11942c",
+"kind": "news",
+"grade": 2,
+"label": null,
+"comment": "aufgrund der tragweite ist es durchaus relevant",
+"feat": [
+"comp:NBA",
+"type:Sperre/Strafe",
+"src:NBA.com"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 14.0,
+"S": 0.0,
+"Q": 8.0,
+"C": 15.0,
+"R": -13.0
+},
+"title": "Grizzlies' Isaiah Stewart fined $60,000 for improper conduct",
+"score": 47,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": 5
+},
+{
+"mid": "O4s0Ki04Qpoq",
+"t": 1796929708,
+"id": "033a11942c",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Sperre/Strafe",
+"src:NBA.com"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 14.0,
+"S": 0.0,
+"Q": 8.0,
+"C": 15.0
+},
+"title": "Grizzlies' Isaiah Stewart fined $60,000 for improper conduct",
+"score": 47,
+"done": true,
 "removed": null,
 "reasons": null,
 "ki": null
