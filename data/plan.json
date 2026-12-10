@@ -1138,6 +1138,37 @@
 "notiz": "",
 "links": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOM1kxNmd3SUtTVENKeUc3SXJtOV85ZDVHNkhTMDJ2R21QYS1mdVgwMnA5T3VfMmV6dUtJbUNoeDZyWHRjZk51N3gxbnY5V1NoQlQ5SDM4eHlpdVVDbV84bFVOXzBNRElxeTI1MFd6dGRnMmVkaTQxbXBFYS13X3NEUnl3ZFpsenBsVkdDWmR4SjM2dEM4dndoakd1YS1QU0ZYTFA3VzBwanBIQy1Ocmw1NGtR?oc=5",
 "kontakt": ""
+},
+"auto-seo-el-E2026-179": {
+"id": "auto-seo-el-E2026-179",
+"t": 1796943968972,
+"c": 1796943968972,
+"datum": "2026-12-18",
+"titel": "Übertragung Bayern – Panathinaikos",
+"format": "SEO",
+"artikel": "",
+"ki": "seo-el-E2026-179",
+"feat": [
+"typ:seo",
+"fmt:SEO",
+"comp:EuroLeague",
+"team:FC Bayern Munich",
+"tag:werktag",
+"phase:hauptrunde",
+"tag:euroleague",
+"tag:bbl",
+"tag:de-topspiel",
+"phase:hauptrunde|typ:seo",
+"phase:hauptrunde|fmt:SEO",
+"phase:hauptrunde|comp:EuroLeague"
+],
+"verschoben": 0,
+"status": "",
+"autor": "",
+"auto": true,
+"notiz": "",
+"links": "",
+"kontakt": ""
 }
 },
 "since": 1796742626,
