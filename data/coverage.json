@@ -6526,8 +6526,29 @@
 "score": 25
 },
 {
+"id": "72658f3d2e",
+"t": "2026-12-10T18:28:00.368926+00:00",
+"title": "Blazers Among Potential Anthony Davis Suitors?",
+"bbw": "NBA - Nächster Interessent für Anthony Davis: Neues Team bringt sich wohl in Stellung",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Hoops Rumors",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 7,
+"C": 0
+},
+"score": 33
+},
+{
 "id": "2f99005316",
-"t": "2026-12-10T18:24:59.053296+00:00",
+"t": "2026-12-10T18:28:00.368926+00:00",
 "title": "Hornets’ Reid Considered Trade Candidate; Kings Have Interest",
 "bbw": "NBA - Brisantes Trade-Gerücht um Dennis-Schröder-Teamkollegen: Naz Reid will die Charlotte Hornets wohl verlassen",
 "feat": [
@@ -6543,6 +6564,27 @@
 "Q": 7,
 "C": 0
 },
-"score": 32
+"score": 31
+},
+{
+"id": "4bdf490387",
+"t": "2026-12-10T18:28:00.368926+00:00",
+"title": "Anthony Davis Trade Rumors: Warriors, Hawks & Raptors Emerge As Top Suitors",
+"bbw": "NBA - Nächster Interessent für Anthony Davis: Neues Team bringt sich wohl in Stellung",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Stadium Rant",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 4,
+"C": 15
+},
+"score": 26
 }
 ]
