@@ -6483,5 +6483,25 @@
 "C": 15
 },
 "score": 41
+},
+{
+"id": "74631e086f",
+"t": "2026-12-10T17:37:19.023011+00:00",
+"title": "Sources: Spurs' Keldon Johnson to be out a few weeks with hamstring strain",
+"bbw": "NBA - Personalsorgen vor dem Cup-Finale: San Antonio Spurs mehrere Wochen ohne Keldon Johnson",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ESPN"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 9,
+"C": 15
+},
+"score": 35
 }
 ]
