@@ -6792,5 +6792,26 @@
 "C": 0
 },
 "score": 17
+},
+{
+"id": "2baa55b39f",
+"t": "2026-12-10T22:03:00.192503+00:00",
+"title": "Olimpia Milano claim fifth consecutive win by defeating Bayern Munich",
+"bbw": "Euroleague - Auflösungserscheinungen gegen Olimpia Mailand: Krise des FC Bayern Basketball verschärft sich",
+"feat": [
+"comp:EuroLeague",
+"type:Spiel",
+"src:Sportando",
+"ger:Bayern Munich"
+],
+"parts": {
+"G": 30,
+"K": 11,
+"T": 8,
+"S": 0,
+"Q": 7,
+"C": 0
+},
+"score": 25
 }
 ]
