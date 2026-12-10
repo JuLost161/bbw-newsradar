@@ -1,5 +1,5 @@
 {
-"since": 1796856469,
+"since": 1796895407,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -6527,6 +6527,34 @@
 "parts": {},
 "title": "Paris Basketball nicht zu stoppen: Acht Siege in Folge – wie gut ist das Team?",
 "score": null,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "gd3bWg8F4CAZ",
+"t": 1796895407,
+"id": "56393ac420",
+"kind": "news",
+"grade": 2,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:TalkBasket"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 5.0,
+"C": 0.0
+},
+"title": "Adam Silver calls Seattle NBA return a “sure thing”",
+"score": 38,
 "done": null,
 "removed": null,
 "reasons": null,

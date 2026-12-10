@@ -6215,5 +6215,27 @@
 "C": 6
 },
 "score": 25
+},
+{
+"id": "04ea8a73be",
+"t": "2026-12-10T09:51:40.329539+00:00",
+"title": "Nikola Jokic calls out Nuggets’ biggest problem",
+"bbw": "\"Das sind Ausreden\": Jokic spricht Klartext über Nuggets-Probleme",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:TalkBasket",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 5,
+"C": 0
+},
+"score": 31
 }
 ]
