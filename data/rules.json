@@ -349,7 +349,16 @@
   ],
   "unless": [],
   "points": -20,
-  "reason": "Lifestyle-Themen ohne Basketball-Bezug (z. B. 'Spotify Wrapped') sind auch bei Superstars wie Curry irrelevant.",
+  "reason": "Lifestyle-Themen ohne Basketball-Bezug (z. B. 'Spotify Wrapped') sind auch bei Superstars wie Curry irrelevant (Note 6, 53 Punkte zu hoch).",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "title:Gifts"
+  ],
+  "unless": [],
+  "points": -20,
+  "reason": "Geschenke-Ratgeber wie 'Best NBA Gifts 2026' haben keinen News-Charakter und wurden gestrichen.",
   "kind": "news"
  },
  {
@@ -494,7 +503,22 @@
    "title:Live"
   ],
   "points": 6.0,
-  "reason": "Aussagen über Wembanyama sind ein Leserhit: Tony Allens Kritik bekam Note 2 (14 Punkte zu niedrig) und war Rang 1, Iisalos und Nowitzkis Lob wurden aus vielen Q",
+  "reason": "Aussagen über Wembanyama sind ein Leserhit: Tony Allens Kritik bekam Note 2 und war Rang 1, Iisalos und Nowitzkis Lob wurden aus vielen Quellen umgesetzt.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "title:Wembanyama"
+  ],
+  "unless": [
+   "title:Wemby",
+   "title:Highlight",
+   "title:Highlights",
+   "title:Live",
+   "title:dunk"
+  ],
+  "points": 6.0,
+  "reason": "Auch mit vollem Namen ziehen Wembanyama-Themen: Tony Allens Kritik ('Victor Wembanyama's offensive decisions') bekam Note 2, lag 14 Punkte zu niedrig und war Le",
   "kind": "news"
  },
  {
@@ -534,8 +558,22 @@
    "title:Highlights",
    "title:Matchup"
   ],
-  "points": 5.0,
+  "points": 7.0,
   "reason": "Trade-Themen sind gefragt: Die Davis-Saga wurde aus über 40 Quellen umgesetzt (Leser-Rang 4), Trade-Pläne von Bulls, 76ers und Warriors bekamen Note 2 bis 3 und",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "title:Naz Reid"
+  ],
+  "unless": [
+   "title:Highlight",
+   "title:Highlights",
+   "title:dunk",
+   "title:jam"
+  ],
+  "points": 6.0,
+  "reason": "Der Trade-Wunsch von Schröders Teamkollegen Naz Reid wurde aus sechs Quellen umgesetzt; seine Forderung an Christian Anderson lief unter den meistgelesenen Arti",
   "kind": "news"
  },
  {
@@ -553,109 +591,71 @@
  },
  {
   "if": [
-   "ger:Schröder"
-  ],
-  "unless": [
-   "src:SSBCrack"
-  ],
-  "points": 20,
-  "reason": "Alles zu Dennis Schröder ist für die Redaktion sehr relevant, aber nicht veraltete SSBCrack-Vorschauen (Schröder-Ausfall längst vorbei: gestrichen).",
-  "kind": "news"
- },
- {
-  "if": [
-   "ger:Dennis Schroder"
-  ],
-  "unless": [
-   "ger:Schröder",
-   "src:SSBCrack"
-  ],
-  "points": 20,
-  "reason": "Alles zu Dennis Schröder ist für die Redaktion sehr relevant (Schreibweise ohne Umlaut).",
-  "kind": "news"
- },
- {
-  "if": [
-   "ger:Hartenstein"
-  ],
-  "unless": [
-   "title:jam",
-   "title:dunk"
-  ],
-  "points": 15.0,
-  "reason": "Hartenstein-Analysen bekommen Note 2 und lagen zuletzt 25 Punkte zu niedrig; reine Video-Clips sind nicht gemeint.",
-  "kind": "news"
- },
- {
-  "if": [
-   "ger:Moritz Wagner"
-  ],
-  "unless": [
-   "title:and-1",
-   "title:Highlight",
-   "title:Highlights"
-  ],
-  "points": 10.0,
-  "reason": "Meldungen zu Moritz Wagner, auch kurze Verletzungsupdates ('Remains out'), bekommen Note 2 und lagen zu niedrig.",
-  "kind": "news"
- },
- {
-  "if": [
-   "ger:Tristan da Silva"
-  ],
-  "unless": [
-   "src:FanDuel",
-   "title:Matchup"
-  ],
-  "points": 6.0,
-  "reason": "Da Silvas Rekordabend war der dritthäufigst gelesene Artikel, seine Aussagen zu Franz Wagner wurden umgesetzt.",
-  "kind": "news"
- },
- {
-  "if": [
-   "title:Christian Anderson"
+   "title:NBA Europe"
   ],
   "unless": [],
-  "points": 6.0,
-  "reason": "Der deutsche Hornets-Rookie Christian Anderson ist ein Leserthema (Naz-Reid-Forderung an ihn auf Rang 11, eigener Artikel zum 'deutschen Dilemma der Hornets').",
+  "points": 15.0,
+  "reason": "NBA Europe ist laut Redaktion gerade ein wichtiges Thema und mindestens Note 3: Silvers Aussagen bekamen Note 1, Yannier Note 3 (25 Punkte zu niedrig), die Verh",
   "kind": "news"
  },
  {
   "if": [
-   "ger:Steinbach"
+   "title:NBA",
+   "title:EuroLeague"
   ],
   "unless": [
-   "title:Highlight",
-   "title:Highlights",
-   "title:dunk"
+   "title:NBA Europe"
   ],
-  "points": 6.0,
-  "reason": "Hannes Steinbach ist ein Leserhit (Rang 2 und Rang 5 an zwei Tagen); die Redaktion nennt ihn ausdrücklich sehr relevant, solange die Meldung aktuell ist.",
+  "points": 15.0,
+  "reason": "Das Exklusivstück von The Athletic über den möglichen NBA-EuroLeague-Deal bekam Note 1 und lag 33 Punkte zu niedrig; NBA-Europe-Themen tauchen oft ohne den Begr",
   "kind": "news"
  },
  {
   "if": [
    "comp:NBA",
-   "title:Magic"
+   "title:Adam Silver"
   ],
   "unless": [
-   "ger:Franz Wagner",
-   "ger:Wagner",
-   "ger:Tristan da Silva",
-   "title:Matchup",
-   "title:Square Off"
+   "title:NBA Europe"
   ],
-  "points": 6.0,
-  "reason": "Die Magic sind für uns ein sehr relevantes Team: Postgame mit Sweeney (Note 2), Banchero-Ausfall (Note 3) und Currys Sohn als Fan von Jamal Cain (Note 2) lagen ",
+  "points": 10.0,
+  "reason": "Aussagen von NBA-Boss Adam Silver sind relevant: Seine Seattle-Aussage bekam Note 2 (22 Punkte zu niedrig) und wurde umgesetzt.",
   "kind": "news"
  },
  {
   "if": [
-   "title:Dejounte Murray"
+   "comp:NBA",
+   "title:expansion"
   ],
   "unless": [],
   "points": 8.0,
-  "reason": "Themen zu Dejounte Murray lagen mehrfach zu niedrig: sein starkes Zitat über Charaktervorwürfe bekam Note 2 (35 Punkte zu niedrig), sein Suns-Debüt Note 3.",
+  "reason": "Die NBA-Erweiterung (Las Vegas, Seattle) wurde aus mehreren Quellen umgesetzt; Liga-Themen dieser Art lagen deutlich zu niedrig.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "comp:NBA",
+   "title:Seattle"
+  ],
+  "unless": [
+   "title:expansion",
+   "title:Adam Silver"
+  ],
+  "points": 8.0,
+  "reason": "Die Rückkehr der NBA nach Seattle wurde umgesetzt und bekam Note 2 (22 Punkte zu niedrig).",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "comp:EuroCup/BCL/FEC",
+   "ger:*"
+  ],
+  "unless": [
+   "title:Highlight",
+   "title:Highlights"
+  ],
+  "points": 10.0,
+  "reason": "Deutsche Spieler im Europapokal sind relevant: Das BCL-Team der Woche mit Kayil und Herkenhoff bekam Note 2, lag 18 Punkte zu niedrig und wurde umgesetzt.",
   "kind": "news"
  }
 ]

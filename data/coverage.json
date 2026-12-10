@@ -6607,5 +6607,67 @@
 "C": 15
 },
 "score": 67
+},
+{
+"id": "e6e1634e65",
+"t": "2026-12-10T19:09:29.498393+00:00",
+"title": "NBA issue a major fine to key Memphis Grizzlies big man",
+"bbw": "Nach Ausraster gegen Referee: Grizzlies-Center Stewart kommt mit Geldstrafe davon",
+"feat": [
+"comp:NBA",
+"type:Kontroverse",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 8,
+"C": 15
+},
+"score": 63
+},
+{
+"id": "9b5a2038ca",
+"t": "2026-12-10T19:09:29.498393+00:00",
+"title": "Luka Dončić (calf) ruled out Thursday vs. Utah",
+"bbw": "Kann er das durchhalten? Das zweischneidige Schwert der Lakers mit Doncic",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:NBC Sports",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 4,
+"C": 15
+},
+"score": 59
+},
+{
+"id": "2d7dd8885d",
+"t": "2026-12-10T19:09:29.498393+00:00",
+"title": "Spurs are set to miss Keldon Johnson for a while due to an injury",
+"bbw": "Personalsorgen vor dem Cup-Finale: Spurs mehrere Wochen ohne Johnson",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 8,
+"C": 10
+},
+"score": 43
 }
 ]
