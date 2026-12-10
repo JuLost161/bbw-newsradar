@@ -164,12 +164,6 @@
       "basket": true
     },
     {
-      "name": "BeBasket",
-      "url": "https://www.bebasket.fr/feed",
-      "q": 5,
-      "basket": true
-    },
-    {
       "name": "BasketUniverso",
       "url": "https://www.basketuniverso.it/feed",
       "q": 4,
@@ -1773,7 +1767,6 @@
       "Solobasket",
       "Mundo Deportivo (Baloncesto)",
       "Encestando",
-      "BeBasket",
       "BasketUniverso",
       "Basketball Sphere",
       "Jerusalem Post (Sport)",
