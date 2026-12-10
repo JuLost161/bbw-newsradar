@@ -6339,5 +6339,25 @@
 "C": 6
 },
 "score": 23
+},
+{
+"id": "6a8d9b9570",
+"t": "2026-12-10T13:17:10.393098+00:00",
+"title": "Caitlin Clark, Indiana Fever franchise get new GM from Orlando Magic",
+"bbw": "Caitlin Clark, WNBA: Indiana Fever holen neuen GM - von den Orlando Magic",
+"feat": [
+"comp:WNBA",
+"type:Meldung",
+"src:Yahoo Sports"
+],
+"parts": {
+"G": 16,
+"K": 6,
+"T": 8,
+"S": 0,
+"Q": 6,
+"C": 0
+},
+"score": 27
 }
 ]
