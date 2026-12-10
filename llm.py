@@ -29,7 +29,8 @@ def ask_json(system, user, schema, model=None):
     if via() == "Abo":
         prompt = (system + "\n\nAntworte ausschließlich mit einem JSON-Objekt nach diesem Schema, ohne Text davor oder danach:\n"
                   + json.dumps(schema, ensure_ascii=False) + "\n\nEingabe:\n" + user)
-        p = subprocess.run(["claude", "-p", "--output-format", "json", "--max-turns", "1", "--model", model],
+        # ohne Werkzeuge: sonst versucht v. a. Haiku manchmal eine Websuche und bricht nach einem Zug ab (stop_reason tool_use)
+        p = subprocess.run(["claude", "-p", "--output-format", "json", "--max-turns", "1", "--tools", "", "--model", model],
                            input=prompt, capture_output=True, text=True, timeout=600)
         if p.returncode != 0:
             raise RuntimeError("claude-CLI: " + (p.stderr or p.stdout)[:200])
