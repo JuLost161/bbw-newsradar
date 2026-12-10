@@ -6237,5 +6237,47 @@
 "C": 0
 },
 "score": 31
+},
+{
+"id": "b683279283",
+"t": "2026-12-10T10:52:21.642700+00:00",
+"title": "Lakers rule out Luka Doncic vs. Jazz due to calf contusion",
+"bbw": "Kann er das durchhalten? Das zweischneidige Schwert der Lakers mit Doncic",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:ESPN",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 9,
+"C": 15
+},
+"score": 38
+},
+{
+"id": "0c68ae8ac0",
+"t": "2026-12-10T10:52:21.642700+00:00",
+"title": "Naz Reid requests trade, eyes Lakers and Heat, per report",
+"bbw": "Brisantes Trade-Gerücht um Schröder-Teamkollegen: Reid will wohl weg",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:TalkBasket"
+],
+"parts": {
+"G": 8,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 5,
+"C": 0
+},
+"score": 25
 }
 ]
