@@ -201,11 +201,14 @@ def load_sources():
     items, ok, failed = [], [], []
     def run(job):
         name, url, q, basket, is_g = job
-        for attempt in range(2):
+        for attempt in range(4):
             try:
                 return job, parse_items(fetch(url))
             except Exception as e:
-                err = str(e)[:80]; time.sleep(1.5)
+                err = str(e)[:80]
+                if "429" not in err and attempt >= 1: break
+                # Google News drosselt bei vielen Suchen kurz („Too Many Requests“): länger warten, dann erneut
+                time.sleep(8 * (attempt + 1) if "429" in err else 1.5)
         return job, err
     with cf.ThreadPoolExecutor(6) as ex:
         for job, res in ex.map(run, jobs):
