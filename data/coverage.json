@@ -6833,5 +6833,27 @@
 "C": 6
 },
 "score": 25
+},
+{
+"id": "7298850283",
+"t": "2026-12-10T23:19:54.300912+00:00",
+"title": "\"Das ist unglaublich!\" Warum Wembanyama Dirk Nowitzki Angst einjagt",
+"bbw": "\"Das ist beängstigend\": Nowitzki staunt über Wembanyama",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:SPOX",
+"ger:Nowitzki",
+"star:Wembanyama"
+],
+"parts": {
+"G": 30,
+"K": 15,
+"T": 6,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 40
 }
 ]

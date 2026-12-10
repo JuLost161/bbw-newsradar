@@ -322,5 +322,22 @@
    }
   ],
   "changed": []
+ },
+ {
+  "day": "2026-12-11",
+  "at": "2026-12-11T00:18+01:00",
+  "comments": 59,
+  "grades": 88,
+  "covered": 205,
+  "findings": [
+   "Alles rund um NBA Europe und die Verhandlungen mit der EuroLeague lag 12 bis 33 Punkte zu niedrig; die Redaktion sieht solche Artikel derzeit mindestens bei Note 3.",
+   "Außergewöhnliche Geschichten abseits des Spiels – der Fan-Sturz in Cleveland, Patty Mills' Visa-Probleme, Currys Sohn als Jamal-Cain-Fan – lagen 23 bis 29 Punkte zu niedrig.",
+   "Liga-Themen wie Seattle-Rückkehr, Las-Vegas-Expansion, der Buss-Verkauf und TV-Quoten bekamen Note 2 und lagen rund 20 Punkte zu niedrig; sie wurden mehrfach umgesetzt.",
+   "Veraltete Inhalte werden auch bei deutschem Bezug gestrichen: Franz Wagners Player-of-the-Week-Meldung, Theis' Wechsel von vor einem halben Jahr, Schröders längst beendeter Ausfall und ein Monate alter Moritz-Wagner-Clip",
+   "Das Trade-Poker um Anthony Davis wurde aus über 40 Quellen aufgegriffen, während Live-Ticker, Vorberichte, Statistikseiten und Spielclips konsequent gestrichen wurden."
+  ],
+  "added": [],
+  "removed": [],
+  "changed": []
  }
 ]
