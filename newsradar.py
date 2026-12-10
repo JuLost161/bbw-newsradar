@@ -193,7 +193,7 @@ def load_sources():
         u = "https://news.google.com/rss/search?q=" + urllib.parse.quote(g["q"]) + "&" + p
         jobs.append(("Google News: " + g["q"], u, g["q_score"], g.get("basket", False), True))
     # Allgemeine Medien (AP, USA Today, Boston Globe …): nur Artikel mit NBA-Bezug im Titel, Fanseiten raus
-    gopt = {"Google News: " + g["q"]: g for g in CFG["google_news"] if g.get("nur_nba") or g.get("ohne_quelle")}
+    gopt = {"Google News: " + g["q"]: g for g in CFG["google_news"] if g.get("nur_nba") or g.get("ohne_quelle") or g.get("ohne_titel")}
     namen = set(CFG["stars"]) | set(CFG.get("verletzungen", {}).get("stars", []))
     namen |= {n.split()[-1] for n in namen if " " in n and len(n.split()[-1]) >= 6}   # Nachnamen wie „Antetokounmpo“
     NBA_TITEL = re.compile(r"\bNBA\b|All-Star|" + NBA_TEAMS + "|" + "|".join(r"\b%s\b" % re.escape(k) for k in sorted(namen, key=len, reverse=True) if len(k) >= 5), re.I)
@@ -222,7 +222,7 @@ def load_sources():
                 # abgeschnittene Zitat-Schnipsel (HoopsHype, auch über Yahoo weiterverbreitet) und reine Fan-Reaktionen ohne Inhalt
                 if re.search(r"(…|\.\.\.)$", title) or re.search(r"\bFans (React|Pile On|Scoff|Blast|Roast|Erupt)", title): continue
                 go = gopt.get(name)
-                if go and ((go.get("nur_nba") and not NBA_TITEL.search(title)) or (go.get("ohne_quelle") and re.search(go["ohne_quelle"], src))): continue
+                if go and ((go.get("nur_nba") and not NBA_TITEL.search(title)) or (go.get("ohne_quelle") and re.search(go["ohne_quelle"], src)) or (go.get("ohne_titel") and re.search(go["ohne_titel"], title, re.I))): continue
                 own = bool(OWN.search(src))
                 qq = q if not is_g else src_quality(src, q)
                 if is_g: it["desc"] = ""

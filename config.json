@@ -144,6 +144,48 @@
       "url": "https://bsky.app/profile/mikevorkunov.bsky.social/rss",
       "q": 8,
       "basket": true
+    },
+    {
+      "name": "Solobasket",
+      "url": "https://www.solobasket.com/feed",
+      "q": 5,
+      "basket": true
+    },
+    {
+      "name": "Mundo Deportivo (Baloncesto)",
+      "url": "https://www.mundodeportivo.com/rss/baloncesto",
+      "q": 5,
+      "basket": true
+    },
+    {
+      "name": "Encestando",
+      "url": "https://www.encestando.es/feed/",
+      "q": 4,
+      "basket": true
+    },
+    {
+      "name": "BeBasket",
+      "url": "https://www.bebasket.fr/feed",
+      "q": 5,
+      "basket": true
+    },
+    {
+      "name": "BasketUniverso",
+      "url": "https://www.basketuniverso.it/feed",
+      "q": 4,
+      "basket": true
+    },
+    {
+      "name": "Basketball Sphere",
+      "url": "https://basketballsphere.com/feed",
+      "q": 4,
+      "basket": true
+    },
+    {
+      "name": "Jerusalem Post (Sport)",
+      "url": "https://www.jpost.com/rss/rssfeedssports.aspx",
+      "q": 4,
+      "basket": false
     }
   ],
   "google_news": [
@@ -511,6 +553,18 @@
       "q": "Basketball (Interview OR exklusiv) when:3d",
       "lang": "de",
       "q_score": 6
+    },
+    {
+      "q": "site:fiba.basketball/en/news (Germany OR \"Champions League\" OR EuroBasket OR \"World Cup\" OR \"EuroCup Women\" OR \"EuroLeague Women\") when:3d",
+      "lang": "en",
+      "q_score": 6,
+      "basket": true,
+      "ohne_titel": "3x3|Americas|Asia|Africa|Oceania|WBLA|Youth|U1[4-9]|U2[0-3]|Player profile|sitemap|Where to watch|All you need to know"
+    },
+    {
+      "q": "site:dailysabah.com basketball when:3d",
+      "lang": "en",
+      "q_score": 5
     }
   ],
   "_termine_hinweis": "Feste Termine für die Leiste über den News. datum JJJJ-MM-TT, vorlauf = ab wie vielen Tagen vorher sie angezeigt werden (höchstens 21). Bitte ergänzen (Trade Deadline, DBB-Kader, Auslosungen …).",
@@ -1696,7 +1750,8 @@
     ]
   },
   "quellen_limit": {
-    "Yahoo Sports": 12
+    "Yahoo Sports": 12,
+    "Mundo Deportivo (Baloncesto)": 10
   },
   "quellen_neu": {
     "seit": "2026-12-08",
@@ -1714,7 +1769,16 @@
       "Los Angeles Times",
       "The Ringer",
       "Fred Katz (Bluesky)",
-      "Mike Vorkunov (Bluesky)"
+      "Mike Vorkunov (Bluesky)",
+      "Solobasket",
+      "Mundo Deportivo (Baloncesto)",
+      "Encestando",
+      "BeBasket",
+      "BasketUniverso",
+      "Basketball Sphere",
+      "Jerusalem Post (Sport)",
+      "FIBA",
+      "Daily Sabah"
     ]
   }
 }
