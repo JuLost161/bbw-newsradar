@@ -6503,5 +6503,26 @@
 "C": 15
 },
 "score": 35
+},
+{
+"id": "5751c8cabb",
+"t": "2026-12-10T18:20:55.927059+00:00",
+"title": "Marciulionis, Kayil, Nichols, Herkenhoff, and Omic named to BCL Team of the Week",
+"bbw": "BCL - Jack Kayil und Philipp Herkenhoff im Team der Woche der Basketball Champions League",
+"feat": [
+"comp:EuroCup/BCL/FEC",
+"type:Meldung",
+"src:Eurohoops",
+"ger:Kayil"
+],
+"parts": {
+"G": 26,
+"K": 8,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 0
+},
+"score": 25
 }
 ]

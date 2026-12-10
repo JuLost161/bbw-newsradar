@@ -7012,6 +7012,28 @@
 "removed": null,
 "reasons": null,
 "ki": 2
+},
+{
+"mid": "umg-sug-th-st-tradedeadline",
+"t": 1796927046,
+"id": "th-st-tradedeadline",
+"kind": "thema",
+"grade": 4,
+"label": null,
+"comment": "",
+"feat": [
+"typ:geschichte",
+"fmt:Analyse",
+"star:Trade Deadline",
+"comp:NBA"
+],
+"parts": {},
+"title": "Trade Deadline: Einordnung der Lage",
+"score": null,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
 }
 ]
 }
