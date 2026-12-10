@@ -57,7 +57,7 @@ COMP_RULES = [
     ("NCAA", re.compile(r"\bNCAA\b|college basketball|March Madness|\bCollege\b|Duke|Kentucky|Gonzaga|UConn|Virginia Cavaliers|Big Ten|\bSEC\b|\bACC\b", 0)),
     ("Nationalteams", re.compile(r"national team|Nationalmannschaft|Nationalteam|WM-Quali|World Cup qualif|EuroBasket|FIBA World Cup|DBB-Team|DBB-Frauen|Bundestrainer|Länderspiel", re.I)),
     ("EuroCup/BCL/FEC", re.compile(r"EuroCup|Champions League|\bBCL\b|Europe Cup|Eurocup", re.I)),
-    ("EuroLeague", re.compile(r"EuroLeague|Euroleague|Real Madrid|Barcelona|Barça|Barca\b|Panathinaikos|Olympiacos|Olympiakos|Fenerbahce|Fenerbahçe|Efes|Zalgiris|Žalgiris|Partizan|Crvena|Red Star|Roter Stern|Maccabi|Hapoel|Monaco|Virtus|Bologna|Olimpia Milano|Armani|Baskonia|Valencia Basket|Paris Basketball|ASVEL|Dubai Basketball", 0)),
+    ("EuroLeague", re.compile(r"EuroLeague|Euroleague|Eurolega|Evroliga|Ευρωλίγκα|Ολυμπιακ|Παναθηναϊκ|Φενερμπαχ|Ζάλγκιρις|Ρεάλ Μαδρίτης|Μπαρτσελόνα|Μονακό|Παρτίζαν|Ερυθρός Αστέρας|Real Madrid|Barcelona|Barça|Barca\b|Panathinaikos|Olympiacos|Olympiakos|Fenerbahce|Fenerbahçe|Efes|Zalgiris|Žalgiris|Partizan|Crvena|Red Star|Roter Stern|Maccabi|Hapoel|Monaco|Virtus|Bologna|Olimpia Milano|Armani|Baskonia|Valencia Basket|Paris Basketball|ASVEL|Dubai Basketball", 0)),
     ("BBL", re.compile(r"\bBBL\b|Basketball-Bundesliga|Basketball Bundesliga|easyCredit|Bayern|Alba|ALBA|Trier|Telekom Baskets|ulm\b|Ulm\b|Chemnitz|Seawolves|Vechta|Towers|Oldenburg|Ludwigsburg|Würzburg|Jena|Hagen|Braunschweig|Skyliners|Bamberg|Weißenfels|MBC\b", 0)),
     ("NBA", re.compile(r"\bNBA\b|G League|G-League|" + NBA_TEAMS, 0)),
 ]
@@ -66,7 +66,7 @@ SOURCE_COMP = {"Hoops Rumors": "NBA", "The Stein Line": "NBA", "CBS Sports NBA":
                "2. Basketball-Bundesliga": "ProA/DBBL", "Sportschau": "BBL", "Spiegel": "BBL"}
 
 NBA_DE = re.compile(r"Franz Wagner|Moritz Wagner|da Silva|Hartenstein|Schr[öo]e?der|Kleber|Hukporti|Steinbach|Christian Anderson", 0)
-BASKET = re.compile(r"basketball|basket|baloncesto|pallacanestro|basketbol|Liga Endesa|\bACB\b|\bLBA\b|Betclic|\bNBA\b|EuroLeague|\bBBL\b|\bDBB\b|dunk|rebound|three-pointer|Dreier|Korb|point guard|Playoffs|" + NBA_TEAMS, re.I)
+BASKET = re.compile(r"basketball|basket|baloncesto|pallacanestro|basketbol|Eurolega|Evroliga|Evrokup|Eurocup|košark|kosark|μπάσκετ|Ευρωλίγκα|Euroleague|Liga Endesa|\bACB\b|\bLBA\b|Betclic|\bNBA\b|EuroLeague|\bBBL\b|\bDBB\b|dunk|rebound|three-pointer|Dreier|Korb|point guard|Playoffs|" + NBA_TEAMS, re.I)
 
 TYPES = [  # (Typ, Punkte, Regex) – stärkster Treffer zählt
     ("Meinung", 3, re.compile(r"trade idea|mock trade|ranking (the|every)|power rankings|grades|overreaction|predictions?|bold take", re.I)),
@@ -189,7 +189,8 @@ def load_sources():
         extra = []
     for g in CFG["google_news"] + [dict(g, q_score=6) for g in GAPS.get("queries", [])] + extra:
         p = {"en": "hl=en-US&gl=US&ceid=US:en", "de": "hl=de&gl=DE&ceid=DE:de", "es": "hl=es&gl=ES&ceid=ES:es",
-             "it": "hl=it&gl=IT&ceid=IT:it", "fr": "hl=fr&gl=FR&ceid=FR:fr"}[g["lang"]]
+             "it": "hl=it&gl=IT&ceid=IT:it", "fr": "hl=fr&gl=FR&ceid=FR:fr", "el": "hl=el&gl=GR&ceid=GR:el",
+             "sr": "hl=sr&gl=RS&ceid=RS:sr"}[g["lang"]]
         u = "https://news.google.com/rss/search?q=" + urllib.parse.quote(g["q"]) + "&" + p
         jobs.append(("Google News: " + g["q"], u, g["q_score"], g.get("basket", False), True))
     # Allgemeine Medien (AP, USA Today, Boston Globe …): nur Artikel mit NBA-Bezug im Titel, Fanseiten raus

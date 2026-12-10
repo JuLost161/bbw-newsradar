@@ -559,6 +559,32 @@
       "q": "site:dailysabah.com basketball when:3d",
       "lang": "en",
       "q_score": 5
+    },
+    {
+      "q": "site:gazzetta.it basket when:2d",
+      "lang": "it",
+      "q_score": 6,
+      "ohne_titel": "Preview|Dove vedere|in tv\\b|^\\s*$"
+    },
+    {
+      "q": "site:sdna.gr μπάσκετ when:2d",
+      "lang": "el",
+      "q_score": 5,
+      "basket": true,
+      "ohne_titel": "Βαθμολογία|Πρόγραμμα|Αποτελέσματα|^STOIXIMAN|πρωτοσέλιδα"
+    },
+    {
+      "q": "site:gazzetta.gr basketball when:2d",
+      "lang": "el",
+      "q_score": 5,
+      "basket": true,
+      "ohne_titel": "Βαθμολογία|Πρόγραμμα|Αποτελέσματα|πρωτοσέλιδα|βίντεο"
+    },
+    {
+      "q": "site:mozzartsport.com košarka when:2d",
+      "lang": "sr",
+      "q_score": 4,
+      "basket": true
     }
   ],
   "_termine_hinweis": "Feste Termine für die Leiste über den News. datum JJJJ-MM-TT, vorlauf = ab wie vielen Tagen vorher sie angezeigt werden (höchstens 21). Bitte ergänzen (Trade Deadline, DBB-Kader, Auslosungen …).",
@@ -1745,7 +1771,10 @@
   },
   "quellen_limit": {
     "Yahoo Sports": 12,
-    "Mundo Deportivo (Baloncesto)": 10
+    "Mundo Deportivo (Baloncesto)": 10,
+    "SDNA": 8,
+    "Gazzetta.gr": 8,
+    "Mozzart Sport": 8
   },
   "quellen_neu": {
     "seit": "2026-12-08",
@@ -1771,7 +1800,11 @@
       "Basketball Sphere",
       "Jerusalem Post (Sport)",
       "FIBA",
-      "Daily Sabah"
+      "Daily Sabah",
+      "La Gazzetta dello Sport",
+      "SDNA",
+      "Gazzetta.gr",
+      "Mozzart Sport"
     ]
   }
 }
