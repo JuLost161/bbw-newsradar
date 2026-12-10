@@ -6620,6 +6620,56 @@
 "Zu nischig"
 ],
 "ki": null
+},
+{
+"mid": "umg-sug-th-ni-mvp",
+"t": 1796912469,
+"id": "th-ni-mvp",
+"kind": "thema",
+"grade": 4,
+"label": null,
+"comment": "",
+"feat": [
+"typ:slide",
+"fmt:Slide",
+"idee:neu",
+"idee:mvp",
+"comp:NBA"
+],
+"parts": {},
+"title": "MVP-Ranking: Wer im Rennen vorne liegt",
+"score": null,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "umg-sug-th-st-expansion",
+"t": 1796912469,
+"id": "th-st-expansion",
+"kind": "thema",
+"grade": 4,
+"label": null,
+"comment": "",
+"feat": [
+"typ:geschichte",
+"fmt:Analyse",
+"star:Expansion",
+"comp:NBA",
+"tag:werktag",
+"phase:hauptrunde",
+"phase:hauptrunde|typ:geschichte",
+"phase:hauptrunde|fmt:Analyse",
+"phase:hauptrunde|comp:NBA"
+],
+"parts": {},
+"title": "Expansion: Einordnung der Lage",
+"score": null,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
 }
 ]
 }
