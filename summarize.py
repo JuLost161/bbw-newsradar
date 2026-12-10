@@ -65,7 +65,7 @@ def add_summaries(items, limit=60):
                 "artikel": x.get("_text", "")[:1500]}
                for x in todo]
     try:
-        data = llm.ask_json(SYSTEM, json.dumps(payload, ensure_ascii=False), SCHEMA)
+        data = llm.ask_json(SYSTEM, json.dumps(payload, ensure_ascii=False), SCHEMA, model=llm.MODEL_LIGHT)
     except Exception as e:
         return {"neu": 0, "fehler": str(e)[:120], "via": llm.via()}
     got = {s["id"]: s for s in data.get("summaries", []) if s.get("text", "").strip()}

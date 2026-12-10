@@ -85,7 +85,7 @@ def judge(items, learner, headlines):
                 payload = [{"id": x["id"], "schlagzeilen": [x["title"]] + [s["title"] for s in x["sources"] if s["title"] != x["title"]][:3],
                             "quelle": x["source"], "artikel": x.get("_text", "")[:900]} for x in part]
                 try:
-                    data = llm.ask_json(SYSTEM, "PROFIL DER REDAKTION:\n" + prof + "\n\nTHEMEN:\n" + json.dumps(payload, ensure_ascii=False), SCHEMA)
+                    data = llm.ask_json(SYSTEM, "PROFIL DER REDAKTION:\n" + prof + "\n\nTHEMEN:\n" + json.dumps(payload, ensure_ascii=False), SCHEMA, model=llm.MODEL_FAST)
                 except Exception as e:
                     status["fehler"] = str(e)[:120]
                     break

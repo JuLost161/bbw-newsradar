@@ -49,7 +49,7 @@ def merge(out, rescore):
             payload = [{"id": x["id"], "schlagzeilen": [x["title"]] + [s["title"] for s in x["sources"] if s["title"] != x["title"]][:2]}
                        for x in out[:140]]
             try:
-                data = llm.ask_json(SYSTEM, json.dumps(payload, ensure_ascii=False), SCHEMA)
+                data = llm.ask_json(SYSTEM, json.dumps(payload, ensure_ascii=False), SCHEMA, model=llm.MODEL_FAST)
                 known = set(ids)
                 groups = [[i for i in g if i in known] for g in data.get("groups", [])]
                 groups = [g for g in groups if len(g) >= 2]
@@ -135,7 +135,7 @@ def verify_coverage(out, uncover):
         payload = [{"key": key(x), "radar": [x["title"]] + [s["title"] for s in x["sources"][:2] if s["title"] != x["title"]],
                     "unser_artikel": x["covered"]["title"]} for x in todo]
         try:
-            data = llm.ask_json(COVER_SYSTEM, json.dumps(payload, ensure_ascii=False), COVER_SCHEMA)
+            data = llm.ask_json(COVER_SYSTEM, json.dumps(payload, ensure_ascii=False), COVER_SCHEMA, model=llm.MODEL_FAST)
             for c in data.get("checks", []):
                 cache[c["key"]] = bool(c["same"])
         except Exception as e:
@@ -192,7 +192,7 @@ def check_pairs(pairs):
             T = list(todo.values())
             for i in range(0, len(T), 120):
                 try:
-                    data = llm.ask_json(SPLIT_SYSTEM, json.dumps(T[i:i + 120], ensure_ascii=False), SPLIT_SCHEMA)
+                    data = llm.ask_json(SPLIT_SYSTEM, json.dumps(T[i:i + 120], ensure_ascii=False), SPLIT_SCHEMA, model=llm.MODEL_FAST)
                     for ch in data.get("checks", []):
                         if ch["key"] in todo:
                             cache[ch["key"]] = bool(ch["same"])
@@ -258,7 +258,7 @@ def match_coverage(out, bbw, cover):
         radar = [{"id": x["id"], "schlagzeilen": [x["title"]] + [s["title"] for s in x["sources"][:3] if s["title"] != x["title"]][:2]} for x in out[:200]]
         payload = {"eigene_artikel": [{"nr": i, "titel": b["title"]} for i, b in enumerate(todo)], "radar_themen": radar}
         try:
-            data = llm.ask_json(MATCH_SYSTEM, json.dumps(payload, ensure_ascii=False), MATCH_SCHEMA)
+            data = llm.ask_json(MATCH_SYSTEM, json.dumps(payload, ensure_ascii=False), MATCH_SCHEMA, model=llm.MODEL_FAST)
             ids = {x["id"] for x in out}
             for m in data.get("matches", []):
                 if 0 <= m.get("nr", -1) < len(todo):
@@ -314,7 +314,7 @@ def match_followups(out, bbw, now):
         payload = {"eigene_artikel": [{"nr": i, "titel": b["title"], "tag": b["time"].strftime("%d.%m.")} for i, b in enumerate(own)],
                    "radar_themen": [{"id": x["id"], "schlagzeile": x["title"]} for x in todo]}
         try:
-            data = llm.ask_json(FOLLOW_SYSTEM, json.dumps(payload, ensure_ascii=False), FOLLOW_SCHEMA)
+            data = llm.ask_json(FOLLOW_SYSTEM, json.dumps(payload, ensure_ascii=False), FOLLOW_SCHEMA, model=llm.MODEL_FAST)
             for x in todo:
                 cache[x["id"]] = None
             for p in data.get("paare", []):

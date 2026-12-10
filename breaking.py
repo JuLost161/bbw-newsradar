@@ -55,7 +55,7 @@ def classify(items):
                     "relevanz": {"score": x["score"], "deutsch": x.get("german", []), "stars": x.get("stars", [])}} for x in todo]
         for i in range(0, len(payload), 80):
             try:
-                data = llm.ask_json(SYSTEM, json.dumps(payload[i:i + 80], ensure_ascii=False), SCHEMA)
+                data = llm.ask_json(SYSTEM, json.dumps(payload[i:i + 80], ensure_ascii=False), SCHEMA, model=llm.MODEL_FAST)
                 ids = {p["id"] for p in payload[i:i + 80]}
                 for c in data.get("checks", []):
                     if c["id"] in ids:
