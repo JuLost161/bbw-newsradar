@@ -3942,8 +3942,8 @@
 "text": "Basketball: Malik Beasley hat vor einem US-Bundesgericht eingeräumt, Spiele manipuliert zu haben. Der frühere NBA-Profi wollte damit laut eigener Aussage Wettschulden begleichen."
 },
 {
-"url": "https://www.basketball-world.news/slideshow/einer-uebertrumpft-sogar-lebron-die-meisten-top-5-platzierungen-im-mvp-voting-1279152",
-"title": "Einer übertrumpft sogar LeBron: Die meisten Top-5-Platzierungen im MVP-Voting",
+"url": "https://www.basketball-world.news/slideshow/einer-uebertrumpft-lebron-die-meisten-top-5-platzierungen-im-mvp-voting-1279152",
+"title": "Einer übertrumpft LeBron: Die meisten Top-5-Platzierungen im MVP-Voting",
 "datum": "2026-12-10",
 "typ": "Slideshow",
 "text": "Viermal wurde LeBron James in seiner Karriere zum MVP gewählt, dazu kommen zahlreiche Top-5-Platzierungen im Voting für den wertvollsten Spieler der Saison. Aber: Trotz seiner unerhört langen und erfolgreichen Karriere wird er von einem Spieler übertrumpft. Wir blicken auf alle Stars, die mindestens"
@@ -3991,6 +3991,13 @@
 "text": "Die NBA treibt ihre Pläne für eine eigene europäische Basketballliga weiter voran. Commissioner Adam Silver äußerte sich jetzt zu neuen Details und ließ mit einer Aussage über die EuroLeague aufhorchen."
 },
 {
+"url": "https://www.basketball-world.news/artikel/kann-er-das-durchhalten-das-zweischneidige-schwert-der-lakers-mit-doncic-1279753",
+"title": "Kann er das durchhalten? Das zweischneidige Schwert der Lakers mit Doncic",
+"datum": "2026-12-10",
+"typ": "Article",
+"text": "Luka Doncic spielt derzeit eine historische Saison für die Los Angeles Lakers. Sein Workload ist dabei sogar noch größer als in den Jahren bei den Dallas Mavericks. Nun fällt der Slowene trotz Pause verletzt aus. Es stellt sich die Frage: Ist das über eine ganze Saison möglich?"
+},
+{
 "url": "https://www.basketball-world.news/artikel/naechster-interessent-fuer-davis-neues-team-bringt-sich-wohl-in-stellung-1279762",
 "title": "Nächster Interessent für Davis: Neues Team bringt sich wohl in Stellung",
 "datum": "2026-12-10",
@@ -3998,8 +4005,22 @@
 "text": "Die Gerüchte um einen möglichen Trade von Anthony Davis nehmen weiter Fahrt auf. Nachdem zuletzt schon drei NBA-Teams als Interessenten gehandelt wurden, soll sich jetzt eine weitere ambitionierte Franchise mit der Verpflichtung des Superstars beschäftigen."
 },
 {
-"url": "https://www.basketball-world.news/artikel/kann-er-das-durchhalten-das-zweischneidige-schwert-der-lakers-mit-doncic-1279753",
-"title": "Kann er das durchhalten? Das zweischneidige Schwert der Lakers mit Doncic",
+"url": "https://www.basketball-world.news/artikel/schroeder-wegen-anderson-entbehrlich-experte-haelt-naechsten-trade-fuer-denkbar-1279783",
+"title": "Schröder wegen Anderson entbehrlich? Experte hält nächsten Trade für denkbar",
+"datum": "2026-12-10",
+"typ": "Article",
+"text": "Nach überstandener Verletzung muss sich Dennis Schröder bei den Charlotte Hornets auch der Konkurrenz durch Christian Anderson stellen. Basketball-Experte Per Günther hält wegen der aktuellen Situation sogar einen Trade des DBB-Kapitäns für denkbar."
+},
+{
+"url": "https://www.basketball-world.news/artikel/das-sind-ausreden-jokic-spricht-klartext-ueber-nuggets-probleme-1279790",
+"title": "\"Das sind Ausreden\": Jokic spricht Klartext über Nuggets-Probleme",
+"datum": "2026-12-10",
+"typ": "Article",
+"text": "Die Denver Nuggets bleiben in dieser Saison bisher hinter den hohen Erwartungen zurück. Superstar Nikola Jokic lässt dafür keine Ausreden gelten und fordert von seinen Mitspielern mehr Aufopferungsbereitschaft."
+},
+{
+"url": "https://www.basketball-world.news/artikel/krise-chaos-umschwung-wie-mailand-aus-der-krise-fand-1277757",
+"title": "Krise, Chaos, Umschwung: Wie Mailand aus der Krise fand",
 "datum": "2026-12-10",
 "typ": "Article",
 "text": ""
@@ -4007,6 +4028,13 @@
 {
 "url": "https://www.basketball-world.news/artikel/15-jahre-nach-geplatztem-mega-trade-paul-wohl-vor-engagement-bei-den-lakers-1279817",
 "title": "15 Jahre nach geplatztem Mega-Trade: Paul wohl vor Engagement bei den Lakers",
+"datum": "2026-12-10",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/seattle-comeback-rueckt-naeher-faellt-schon-naechste-woche-die-entscheidung-1279820",
+"title": "Seattle-Comeback rückt näher: Fällt schon nächste Woche die Entscheidung?",
 "datum": "2026-12-10",
 "typ": "Article",
 "text": ""
@@ -4911,7 +4939,7 @@
 "Expansion": {
 "2026-12-08": 10,
 "2026-12-09": 11,
-"2026-12-10": 8
+"2026-12-10": 10
 },
 "ProA": {
 "2026-12-08": 1,

@@ -6379,5 +6379,47 @@
 "C": 0
 },
 "score": 29
+},
+{
+"id": "de1948b193",
+"t": "2026-12-10T14:56:54.101715+00:00",
+"title": "Is Luka Doncic playing tonight? Latest update on Lakers' superstar",
+"bbw": "Kann er das durchhalten? Das zweischneidige Schwert der Lakers mit Doncic",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:USA Today",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 15
+},
+"score": 49
+},
+{
+"id": "eb1d563f84",
+"t": "2026-12-10T14:56:54.101715+00:00",
+"title": "What I’m Hearing on NBA trade market: Pacers could be sellers, AD watch, Naz Reid buzz and more",
+"bbw": "Brisantes Trade-Gerücht um Schröder-Teamkollegen: Reid will wohl weg",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:The Athletic"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 10,
+"C": 0
+},
+"score": 34
 }
 ]
