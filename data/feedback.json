@@ -1,5 +1,5 @@
 {
-"since": 1796934281,
+"since": 1796936818,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -7179,6 +7179,93 @@
 "reasons": [
 "Kein News-Charakter"
 ],
+"ki": null
+},
+{
+"mid": "3BQrVW8hhUGI",
+"t": 1796936175,
+"id": "eaea5ada38",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "Gestrichen: Kein News-Charakter",
+"feat": [
+"comp:EuroCup/BCL/FEC",
+"type:Spiel",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0.0,
+"K": 8.0,
+"T": 8.0,
+"S": 0.0,
+"Q": 8.0,
+"C": 0.0
+},
+"title": "Demarcus Marquette Demonia game log 2026-27: BCL",
+"score": 36,
+"done": null,
+"removed": true,
+"reasons": [
+"Kein News-Charakter"
+],
+"ki": null
+},
+{
+"mid": "BaZKjUBuTHXw",
+"t": 1796936818,
+"id": "afa233ef62",
+"kind": "news",
+"grade": 2,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:TalkBasket"
+],
+"parts": {
+"G": 6.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 5.0,
+"C": 0.0,
+"R": 10.0
+},
+"title": "Mitchell Robinson isn’t upset Donald Trump got Knicks ring first",
+"score": 56,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": 2
+},
+{
+"mid": "umg-sug-th-st-jokic",
+"t": 1796937304,
+"id": "th-st-jokic",
+"kind": "thema",
+"grade": 4,
+"label": null,
+"comment": "",
+"feat": [
+"typ:geschichte",
+"fmt:Analyse",
+"star:Jokic",
+"comp:NBA",
+"tag:werktag",
+"phase:hauptrunde",
+"phase:hauptrunde|typ:geschichte",
+"phase:hauptrunde|fmt:Analyse",
+"phase:hauptrunde|comp:NBA",
+"news:heiss"
+],
+"parts": {},
+"title": "Jokic: Einordnung der Lage",
+"score": null,
+"done": null,
+"removed": null,
+"reasons": null,
 "ki": null
 }
 ]

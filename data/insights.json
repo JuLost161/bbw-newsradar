@@ -210,29 +210,91 @@
  },
  {
   "day": "2026-12-10",
-  "at": "2026-12-10T20:08+01:00",
-  "comments": 55,
-  "grades": 80,
-  "covered": 204,
+  "at": "2026-12-10T22:10+01:00",
+  "comments": 59,
+  "grades": 81,
+  "covered": 205,
   "findings": [
-   "NBA Europe ist für die Redaktion gerade ein Top-Thema: Das Exklusivstück von The Athletic und Silvers Aussagen bekamen Note 1 und lagen bis zu 33 Punkte zu niedrig, selbst Nebenstimmen wie Fenerbahces GM gelten als minde",
-   "Liga- und Business-Themen wie Silvers Seattle-Aussage, die eingebrochenen TV-Quoten, die Erweiterung nach Las Vegas und der Buss-Verkauf wurden durchweg mit Note 2 bewertet und lagen über 20 Punkte zu niedrig.",
-   "Außergewöhnliche Geschichten ohne Star- oder Deutschlandbezug (Cavs-Fan stürzt von der Tribüne, Patty Mills sitzt wegen Visa-Problemen in den USA fest) bekamen Note 2 und lagen rund 25 Punkte zu niedrig.",
-   "Veraltete Meldungen werden konsequent gestrichen, selbst bei deutschen Spielern: Franz Wagners Player-of-the-Week-Ehrung, Theis' halbes Jahr alter Wechsel, Schröders längst beendeter Ausfall und ein einen Monat alter Mor",
-   "Videos, Live-Scores, Vorberichte und Service-Inhalte (Geschenke-Ratgeber, Adventskalender, Statistik-Seiten) fallen weiterhin komplett durch, Videos zählen nur mit O-Tönen wie im Magic-Postgame mit Sweeney."
+   "Alles rund um Dennis Schröder ist für die Redaktion sehr relevant: Seine Rückkehr-Meldung bekam Note 1 und lag 26 Punkte zu niedrig, während eine Vorschau mit seinem längst beendeten Ausfall gestrichen wurde.",
+   "Starke, klare Zitate heben auch Themen ohne Deutschland-Bezug: Dejounte Murrays 'That hurt me' (Note 2) lag 35 Punkte zu niedrig, Iversons 'worst injury' 27 Punkte, Brunsons und Greens Aussagen 11 bis 14 Punkte.",
+   "Veraltete Inhalte werden konsequent aussortiert, selbst bei deutschen Spielern: Franz Wagners Player-of-the-Week-Meldung, der ein halbes Jahr alte Theis-Wechsel und ein Monat alter Wagner-Clip wurden gestrichen.",
+   "Außergewöhnliche Vorfälle wie der Sturz eines Cavaliers-Fans oder Patty Mills' Visa-Probleme bekamen Note 2 und lagen 23 bis 29 Punkte zu niedrig.",
+   "Videos, Live-Stände, Spielpläne und Statistik-Seiten bleiben durchweg Note 6, auch Clips von Hartenstein oder Moritz Wagner; echte Nachrichten zu Hartenstein und Moritz Wagner lagen dagegen 10 bis 25 Punkte zu niedrig."
   ],
   "added": [
    {
     "points": -20,
-    "reason": "Geschenke-Ratgeber wie 'Best NBA Gifts 2026' haben keinen News-Charakter und wurden gestrichen."
+    "reason": "Italienische Zwischenstände ('Milano in vantaggio 20-18 sul Bayern') sind Live-Meldungen ohne News-Charakter und wurden gestrichen."
    },
+   {
+    "points": -20,
+    "reason": "Spielplan- und Tabellenseiten ('calendario, risultati, classifica') haben keinen News-Charakter und wurden gestrichen."
+   },
+   {
+    "points": -20,
+    "reason": "Statistik-Seiten wie 'game log 2026-27: BCL' sind keine Artikel und wurden gestrichen."
+   },
+   {
+    "points": 15.0,
+    "reason": "Laut Redaktion ist alles zu Dennis Schröder sehr relevant: Seine Rückkehr-Meldung bekam Note 1 und lag 26 Punkte zu niedrig, sein Comeback und Gerüchte um Teamk"
+   },
+   {
+    "points": 10.0,
+    "reason": "Einordnungen zu Isaiah Hartensteins Rolle bei OKC bekamen Note 2 (25 Punkte zu niedrig) und wurden als eigene Geschichte umgesetzt."
+   },
+   {
+    "points": 8.0,
+    "reason": "Echte Nachrichten zu Moritz Wagner wie sein weiterer Ausfall bekamen Note 2 und lagen 10 Punkte zu niedrig; reine Clips bleiben ausgenommen."
+   },
+   {
+    "points": 6.0,
+    "reason": "Hannes Steinbach ist laut Redaktion ein sehr relevanter deutscher Youngster und lief zweimal unter den meistgelesenen Artikeln (Rang 2 und 5)."
+   },
+   {
+    "points": 6.0,
+    "reason": "Tristan-da-Silva-Geschichten liefen bei den Lesern stark (Rang 3 mit Banes Lob, Rang 7 und 9 mit seinem Lob für Franz Wagner)."
+   },
+   {
+    "points": 8.0,
+    "reason": "Zitat-Meldungen von HoopsHype lagen durchweg zu niedrig: Dejounte Murrays 'That hurt me' (Note 2, 35 Punkte), Brunson (14), Jordan (13), Green über Doncic (11)."
+   },
+   {
+    "points": 6.0,
+    "reason": "Dejounte Murray ist nach seinem Trade ein Thema: Sein starkes Zitat zu Charakter-Gerüchten bekam Note 2, sein Suns-Debüt Note 3, beide lagen zu niedrig."
+   },
+   {
+    "points": 6.0,
+    "reason": "Meldungen über Interessenten im Trade-Poker (z. B. 'leading suitors for Anthony Davis') wurden aus Dutzenden Quellen umgesetzt, auch ohne das Wort 'trade'."
+   },
+   {
+    "points": 8.0,
+    "reason": "Geldstrafen mit Tragweite wurden umgesetzt: Isaiah Stewarts 60.000 Dollar (Note 2, 13 Punkte zu niedrig) und die Strafe gegen Daniel Theis."
+   }
+  ],
+  "removed": [
    {
     "points": 6.0,
     "reason": "Auch mit vollem Namen ziehen Wembanyama-Themen: Tony Allens Kritik ('Victor Wembanyama's offensive decisions') bekam Note 2, lag 14 Punkte zu niedrig und war Le"
    },
    {
+    "points": 5.0,
+    "reason": "Cooper Flaggs Rekord ('Das gelang bisher nur LeBron James') lief auf Rang 6 der meistgelesenen Artikel."
+   },
+   {
+    "points": 4.0,
+    "reason": "LeBron-Bezüge ziehen: Rekorde 'wie nur LeBron' (Flagg, Dybantsa), der Seitenhieb einer Lakers-Legende und Nowitzki über die Finals gegen LeBron liefen gut oder "
+   },
+   {
+    "points": 7.0,
+    "reason": "Trade-Themen sind gefragt: Die Davis-Saga wurde aus über 40 Quellen umgesetzt (Leser-Rang 4), Trade-Pläne von Bulls, 76ers und Warriors bekamen Note 2 bis 3 und"
+   },
+   {
     "points": 6.0,
     "reason": "Der Trade-Wunsch von Schröders Teamkollegen Naz Reid wurde aus sechs Quellen umgesetzt; seine Forderung an Christian Anderson lief unter den meistgelesenen Arti"
+   },
+   {
+    "points": 5.0,
+    "reason": "Debüts nach Trades (Dejounte Murray bei den Suns, Jalen Green bei den Pelicans) bekamen Note 3 und lagen 6 bis 11 Punkte zu niedrig."
    },
    {
     "points": 15.0,
@@ -259,50 +321,6 @@
     "reason": "Deutsche Spieler im Europapokal sind relevant: Das BCL-Team der Woche mit Kayil und Herkenhoff bekam Note 2, lag 18 Punkte zu niedrig und wurde umgesetzt."
    }
   ],
-  "removed": [
-   {
-    "points": 20,
-    "reason": "Alles zu Dennis Schröder ist für die Redaktion sehr relevant, aber nicht veraltete SSBCrack-Vorschauen (Schröder-Ausfall längst vorbei: gestrichen)."
-   },
-   {
-    "points": 20,
-    "reason": "Alles zu Dennis Schröder ist für die Redaktion sehr relevant (Schreibweise ohne Umlaut)."
-   },
-   {
-    "points": 15.0,
-    "reason": "Hartenstein-Analysen bekommen Note 2 und lagen zuletzt 25 Punkte zu niedrig; reine Video-Clips sind nicht gemeint."
-   },
-   {
-    "points": 10.0,
-    "reason": "Meldungen zu Moritz Wagner, auch kurze Verletzungsupdates ('Remains out'), bekommen Note 2 und lagen zu niedrig."
-   },
-   {
-    "points": 6.0,
-    "reason": "Da Silvas Rekordabend war der dritthäufigst gelesene Artikel, seine Aussagen zu Franz Wagner wurden umgesetzt."
-   },
-   {
-    "points": 6.0,
-    "reason": "Der deutsche Hornets-Rookie Christian Anderson ist ein Leserthema (Naz-Reid-Forderung an ihn auf Rang 11, eigener Artikel zum 'deutschen Dilemma der Hornets')."
-   },
-   {
-    "points": 6.0,
-    "reason": "Hannes Steinbach ist ein Leserhit (Rang 2 und Rang 5 an zwei Tagen); die Redaktion nennt ihn ausdrücklich sehr relevant, solange die Meldung aktuell ist."
-   },
-   {
-    "points": 6.0,
-    "reason": "Die Magic sind für uns ein sehr relevantes Team: Postgame mit Sweeney (Note 2), Banchero-Ausfall (Note 3) und Currys Sohn als Fan von Jamal Cain (Note 2) lagen "
-   },
-   {
-    "points": 8.0,
-    "reason": "Themen zu Dejounte Murray lagen mehrfach zu niedrig: sein starkes Zitat über Charaktervorwürfe bekam Note 2 (35 Punkte zu niedrig), sein Suns-Debüt Note 3."
-   }
-  ],
-  "changed": [
-   {
-    "reason": "Trade-Themen sind gefragt: Die Davis-Saga wurde aus über 40 Quellen umgesetzt (Leser-Rang 4), Trade-Pläne von Bulls, 76ers und Warriors bekamen Note 2 bis 3 und",
-    "from": 5.0,
-    "points": 7.0
-   }
-  ]
+  "changed": []
  }
 ]

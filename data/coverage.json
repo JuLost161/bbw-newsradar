@@ -6750,5 +6750,47 @@
 "C": 10
 },
 "score": 30
+},
+{
+"id": "8ea0fa7da4",
+"t": "2026-12-10T21:12:26.366005+00:00",
+"title": "Victor Wembanyama 'intends' to play in NBA Cup final, despite left knee bruise",
+"bbw": "Dank Wemby-Gala: Spurs ziehen ins Finale ein - Harper verletzt",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Athletic",
+"star:Wembanyama",
+"star:Wemby"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 10,
+"C": 15
+},
+"score": 78
+},
+{
+"id": "3a688807e6",
+"t": "2026-12-10T21:12:26.366005+00:00",
+"title": "Adam Silver reveals how GTA VI poses a challenge for the NBA",
+"bbw": "GTA VI Online: Multiplayer kommt wohl nicht vor Sommer 2027",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 0,
+"Q": 8,
+"C": 0
+},
+"score": 17
 }
 ]

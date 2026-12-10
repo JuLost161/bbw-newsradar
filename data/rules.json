@@ -166,6 +166,33 @@
  },
  {
   "if": [
+   "title:in vantaggio"
+  ],
+  "unless": [],
+  "points": -20,
+  "reason": "Italienische Zwischenstände ('Milano in vantaggio 20-18 sul Bayern') sind Live-Meldungen ohne News-Charakter und wurden gestrichen.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "title:calendario"
+  ],
+  "unless": [],
+  "points": -20,
+  "reason": "Spielplan- und Tabellenseiten ('calendario, risultati, classifica') haben keinen News-Charakter und wurden gestrichen.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "title:game log"
+  ],
+  "unless": [],
+  "points": -20,
+  "reason": "Statistik-Seiten wie 'game log 2026-27: BCL' sind keine Artikel und wurden gestrichen.",
+  "kind": "news"
+ },
+ {
+  "if": [
    "title:Game Charts"
   ],
   "unless": [],
@@ -396,6 +423,129 @@
  },
  {
   "if": [
+   "ger:Dennis Schröder"
+  ],
+  "unless": [
+   "src:SSBCrack",
+   "title:Highlight",
+   "title:Highlights",
+   "title:dunk",
+   "title:jam"
+  ],
+  "points": 15.0,
+  "reason": "Laut Redaktion ist alles zu Dennis Schröder sehr relevant: Seine Rückkehr-Meldung bekam Note 1 und lag 26 Punkte zu niedrig, sein Comeback und Gerüchte um Teamk",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "ger:Hartenstein"
+  ],
+  "unless": [
+   "title:jam",
+   "title:dunk",
+   "title:block",
+   "title:and-1",
+   "title:Highlight"
+  ],
+  "points": 10.0,
+  "reason": "Einordnungen zu Isaiah Hartensteins Rolle bei OKC bekamen Note 2 (25 Punkte zu niedrig) und wurden als eigene Geschichte umgesetzt.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "ger:Moritz Wagner"
+  ],
+  "unless": [
+   "title:jam",
+   "title:dunk",
+   "title:block",
+   "title:and-1",
+   "title:Highlight"
+  ],
+  "points": 8.0,
+  "reason": "Echte Nachrichten zu Moritz Wagner wie sein weiterer Ausfall bekamen Note 2 und lagen 10 Punkte zu niedrig; reine Clips bleiben ausgenommen.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "ger:Steinbach"
+  ],
+  "unless": [
+   "title:Highlight",
+   "title:Highlights",
+   "title:dunk"
+  ],
+  "points": 6.0,
+  "reason": "Hannes Steinbach ist laut Redaktion ein sehr relevanter deutscher Youngster und lief zweimal unter den meistgelesenen Artikeln (Rang 2 und 5).",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "ger:Tristan da Silva"
+  ],
+  "unless": [
+   "title:Square Off",
+   "title:Highlight",
+   "title:Highlights",
+   "title:dunk"
+  ],
+  "points": 6.0,
+  "reason": "Tristan-da-Silva-Geschichten liefen bei den Lesern stark (Rang 3 mit Banes Lob, Rang 7 und 9 mit seinem Lob für Franz Wagner).",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "src:HoopsHype",
+   "title::"
+  ],
+  "unless": [
+   "type:Spiel",
+   "title:past"
+  ],
+  "points": 8.0,
+  "reason": "Zitat-Meldungen von HoopsHype lagen durchweg zu niedrig: Dejounte Murrays 'That hurt me' (Note 2, 35 Punkte), Brunson (14), Jordan (13), Green über Doncic (11).",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "title:Dejounte Murray"
+  ],
+  "unless": [
+   "title:Highlight",
+   "title:Highlights",
+   "title:dunk"
+  ],
+  "points": 6.0,
+  "reason": "Dejounte Murray ist nach seinem Trade ein Thema: Sein starkes Zitat zu Charakter-Gerüchten bekam Note 2, sein Suns-Debüt Note 3, beide lagen zu niedrig.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "comp:NBA",
+   "title:suitors"
+  ],
+  "unless": [
+   "title:Highlight",
+   "title:Highlights"
+  ],
+  "points": 6.0,
+  "reason": "Meldungen über Interessenten im Trade-Poker (z. B. 'leading suitors for Anthony Davis') wurden aus Dutzenden Quellen umgesetzt, auch ohne das Wort 'trade'.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "title:fine"
+  ],
+  "unless": [
+   "title:Highlight",
+   "title:Highlights"
+  ],
+  "points": 8.0,
+  "reason": "Geldstrafen mit Tragweite wurden umgesetzt: Isaiah Stewarts 60.000 Dollar (Note 2, 13 Punkte zu niedrig) und die Strafe gegen Daniel Theis.",
+  "kind": "news"
+ },
+ {
+  "if": [
    "title:recalls"
   ],
   "unless": [],
@@ -504,158 +654,6 @@
   ],
   "points": 6.0,
   "reason": "Aussagen über Wembanyama sind ein Leserhit: Tony Allens Kritik bekam Note 2 und war Rang 1, Iisalos und Nowitzkis Lob wurden aus vielen Quellen umgesetzt.",
-  "kind": "news"
- },
- {
-  "if": [
-   "title:Wembanyama"
-  ],
-  "unless": [
-   "title:Wemby",
-   "title:Highlight",
-   "title:Highlights",
-   "title:Live",
-   "title:dunk"
-  ],
-  "points": 6.0,
-  "reason": "Auch mit vollem Namen ziehen Wembanyama-Themen: Tony Allens Kritik ('Victor Wembanyama's offensive decisions') bekam Note 2, lag 14 Punkte zu niedrig und war Le",
-  "kind": "news"
- },
- {
-  "if": [
-   "title:Flagg"
-  ],
-  "unless": [
-   "title:Highlight",
-   "title:Highlights",
-   "title:dunk"
-  ],
-  "points": 5.0,
-  "reason": "Cooper Flaggs Rekord ('Das gelang bisher nur LeBron James') lief auf Rang 6 der meistgelesenen Artikel.",
-  "kind": "news"
- },
- {
-  "if": [
-   "title:LeBron"
-  ],
-  "unless": [
-   "title:Highlight",
-   "title:Highlights",
-   "title:dunk",
-   "title:Live"
-  ],
-  "points": 4.0,
-  "reason": "LeBron-Bezüge ziehen: Rekorde 'wie nur LeBron' (Flagg, Dybantsa), der Seitenhieb einer Lakers-Legende und Nowitzki über die Finals gegen LeBron liefen gut oder ",
-  "kind": "news"
- },
- {
-  "if": [
-   "comp:NBA",
-   "title:trade"
-  ],
-  "unless": [
-   "title:Highlight",
-   "title:Highlights",
-   "title:Matchup"
-  ],
-  "points": 7.0,
-  "reason": "Trade-Themen sind gefragt: Die Davis-Saga wurde aus über 40 Quellen umgesetzt (Leser-Rang 4), Trade-Pläne von Bulls, 76ers und Warriors bekamen Note 2 bis 3 und",
-  "kind": "news"
- },
- {
-  "if": [
-   "title:Naz Reid"
-  ],
-  "unless": [
-   "title:Highlight",
-   "title:Highlights",
-   "title:dunk",
-   "title:jam"
-  ],
-  "points": 6.0,
-  "reason": "Der Trade-Wunsch von Schröders Teamkollegen Naz Reid wurde aus sechs Quellen umgesetzt; seine Forderung an Christian Anderson lief unter den meistgelesenen Arti",
-  "kind": "news"
- },
- {
-  "if": [
-   "comp:NBA",
-   "title:debut"
-  ],
-  "unless": [
-   "title:Highlight",
-   "title:Highlights"
-  ],
-  "points": 5.0,
-  "reason": "Debüts nach Trades (Dejounte Murray bei den Suns, Jalen Green bei den Pelicans) bekamen Note 3 und lagen 6 bis 11 Punkte zu niedrig.",
-  "kind": "news"
- },
- {
-  "if": [
-   "title:NBA Europe"
-  ],
-  "unless": [],
-  "points": 15.0,
-  "reason": "NBA Europe ist laut Redaktion gerade ein wichtiges Thema und mindestens Note 3: Silvers Aussagen bekamen Note 1, Yannier Note 3 (25 Punkte zu niedrig), die Verh",
-  "kind": "news"
- },
- {
-  "if": [
-   "title:NBA",
-   "title:EuroLeague"
-  ],
-  "unless": [
-   "title:NBA Europe"
-  ],
-  "points": 15.0,
-  "reason": "Das Exklusivstück von The Athletic über den möglichen NBA-EuroLeague-Deal bekam Note 1 und lag 33 Punkte zu niedrig; NBA-Europe-Themen tauchen oft ohne den Begr",
-  "kind": "news"
- },
- {
-  "if": [
-   "comp:NBA",
-   "title:Adam Silver"
-  ],
-  "unless": [
-   "title:NBA Europe"
-  ],
-  "points": 10.0,
-  "reason": "Aussagen von NBA-Boss Adam Silver sind relevant: Seine Seattle-Aussage bekam Note 2 (22 Punkte zu niedrig) und wurde umgesetzt.",
-  "kind": "news"
- },
- {
-  "if": [
-   "comp:NBA",
-   "title:expansion"
-  ],
-  "unless": [],
-  "points": 8.0,
-  "reason": "Die NBA-Erweiterung (Las Vegas, Seattle) wurde aus mehreren Quellen umgesetzt; Liga-Themen dieser Art lagen deutlich zu niedrig.",
-  "kind": "news"
- },
- {
-  "if": [
-   "comp:NBA",
-   "title:Seattle"
-  ],
-  "unless": [
-   "title:expansion",
-   "title:Adam Silver"
-  ],
-  "points": 8.0,
-  "reason": "Die Rückkehr der NBA nach Seattle wurde umgesetzt und bekam Note 2 (22 Punkte zu niedrig).",
-  "kind": "news"
- },
- {
-  "if": [
-   "comp:EuroCup/BCL/FEC",
-   "ger:*"
-  ],
-  "unless": [
-   "title:Highlight",
-   "title:Highlights"
-  ],
-  "points": 10.0,
-  "reason": "Deutsche Spieler im Europapokal sind relevant: Das BCL-Team der Woche mit Kayil und Herkenhoff bekam Note 2, lag 18 Punkte zu niedrig und wurde umgesetzt.",
   "kind": "news"
  }
 ]
