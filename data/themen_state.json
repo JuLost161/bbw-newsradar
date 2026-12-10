@@ -4367,6 +4367,14 @@
 "comp": "Ausland",
 "team": "Valencia Basket",
 "text": "9 Pkt, 3 Reb, 2 Ast, 3/6 FG, 3/4 Dreier in 20 Min."
+},
+"el-E2026-157": {
+"datum": "2026-12-10",
+"gs": 1.6,
+"pts": 3,
+"comp": "EuroLeague",
+"team": "VALENCIA BASKET",
+"text": "3 Pkt, 0 Reb, 0 Ast, 1/2 FG, 1/2 Dreier in 03 Min."
 }
 },
 "Karim Jallow": {
@@ -4395,6 +4403,14 @@
 "comp": "EuroLeague",
 "team": "CRVENA ZVEZDA MERIDIANBET BELGRADE",
 "text": "2 Pkt, 4 Reb, 4 Ast, 1/5 FG, 0/2 Dreier in 17 Min."
+},
+"el-E2026-157": {
+"datum": "2026-12-10",
+"gs": -0.7,
+"pts": 0,
+"comp": "EuroLeague",
+"team": "CRVENA ZVEZDA MERIDIANBET BELGRADE",
+"text": "0 Pkt, 0 Reb, 0 Ast, 0/1 FG in 01 Min."
 }
 },
 "David Krämer": {
