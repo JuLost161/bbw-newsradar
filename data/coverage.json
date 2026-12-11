@@ -7166,5 +7166,26 @@
 "C": 6
 },
 "score": 28
+},
+{
+"id": "9c2e676197",
+"t": "2026-12-11T08:19:32.825673+00:00",
+"title": "Franz Wagner scores 24 points in loss to Bulls",
+"bbw": "Orlando Magic - Gala von Neuzugang reicht nicht: Siegesserie reißt gegen die Bulls",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:NBC Sports",
+"ger:Franz Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 8,
+"S": 0,
+"Q": 4,
+"C": 15
+},
+"score": 66
 }
 ]
