@@ -4314,11 +4314,11 @@
 },
 "el-E2026-160": {
 "datum": "2026-12-11",
-"gs": 8.7,
-"pts": 8,
+"gs": 17.1,
+"pts": 14,
 "comp": "EuroLeague",
 "team": "PANATHINAIKOS AKTOR ATHENS",
-"text": "8 Pkt, 2 Reb, 1 Ast, 3/4 FG, 2/2 Dreier in 11 Min."
+"text": "14 Pkt, 4 Reb, 2 Ast, 5/6 FG, 4/4 Dreier in 16 Min."
 }
 },
 "Christian Sengfelder": {
@@ -4340,11 +4340,11 @@
 },
 "acb-105472": {
 "datum": "2026-12-11",
-"gs": -0.8,
-"pts": 0,
+"gs": 0.2,
+"pts": 2,
 "comp": "Ausland",
 "team": "Recoletas Salud San Pablo Burgos",
-"text": "0 Pkt, 0 Reb, 1 Ast, 0/1 FG, 0/1 Dreier in 7 Min."
+"text": "2 Pkt, 0 Reb, 1 Ast, 1/3 FG, 0/2 Dreier in 10 Min."
 }
 },
 "Johann Grunloh": {
@@ -5268,7 +5268,7 @@
 "2026-12-08": 1,
 "2026-12-09": 1,
 "2026-12-10": 2,
-"2026-12-11": 3
+"2026-12-11": 4
 },
 "Johann Grünloh": {
 "2026-12-09": 1,
@@ -5363,6 +5363,12 @@
 },
 "Bamberg Baskets": {
 "2026-12-11": 1
+},
+"Isaac Bonga": {
+"2026-12-11": 1
+},
+"Kobe Bryant": {
+"2026-12-11": 2
 }
 },
 "team_lage": {
