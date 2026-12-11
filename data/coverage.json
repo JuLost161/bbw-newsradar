@@ -7539,5 +7539,49 @@
 "C": 6
 },
 "score": 47
+},
+{
+"id": "baabe34293",
+"t": "2026-12-11T17:35:46.779951+00:00",
+"title": "Aaron Gordon furiously confronts Nikola Jokic after defensive lapse",
+"bbw": "NBA - Streit zwischen Nikola Jokic und Aaron Gordon bei den Denver Nuggets: \"Zeigen nicht die nötige Reife\"",
+"feat": [
+"comp:NBA",
+"type:Aufreger/Kurioses",
+"src:USA Today",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 14,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 38
+},
+{
+"id": "eb72bf14c2",
+"t": "2026-12-11T17:35:46.779951+00:00",
+"title": "Nuggets Notes: Gordon, Jokic, DeRozan, Bagley, More",
+"bbw": "NBA - Streit zwischen Nikola Jokic und Aaron Gordon bei den Denver Nuggets: \"Zeigen nicht die nötige Reife\"",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Hoops Rumors",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 7,
+"C": 0
+},
+"score": 27
 }
 ]
