@@ -7126,5 +7126,45 @@
 "C": 6
 },
 "score": 33
+},
+{
+"id": "7ce748676b",
+"t": "2026-12-11T08:06:10.898056+00:00",
+"title": "Terance Mann traded to Pelicans",
+"bbw": "NBA Trade: New Orleans schnappt sich Porter Jr. von den Nets",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:FantasyPros"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 20,
+"S": 0,
+"Q": 4,
+"C": 15
+},
+"score": 53
+},
+{
+"id": "175074a53d",
+"t": "2026-12-11T08:06:10.898056+00:00",
+"title": "Kenny Atkinson suggests 'everything' is on the table after Cavaliers' 50-point loss to Heat",
+"bbw": "\"Müssen alles hinterfragen\": Cavs kündigen große Veränderungen an",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:The Athletic"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 8,
+"S": 0,
+"Q": 10,
+"C": 6
+},
+"score": 28
 }
 ]
