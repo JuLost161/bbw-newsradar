@@ -7249,5 +7249,28 @@
 "C": 15
 },
 "score": 55
+},
+{
+"id": "9abd3b2117",
+"t": "2026-12-11T10:00:25.989505+00:00",
+"title": "Neuer Trainer für DBB-Star Leonie Fiebich: New York Liberty holen WNBA-Champion",
+"bbw": "WNBY: Neuer Head Coach für Satour Sabally und Leonie Fiebich",
+"feat": [
+"comp:WNBA",
+"type:Trainerwechsel",
+"src:SPOX",
+"ger:DBB",
+"ger:Fiebich",
+"ger:Leonie Fiebich"
+],
+"parts": {
+"G": 32,
+"K": 6,
+"T": 22,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 34
 }
 ]
