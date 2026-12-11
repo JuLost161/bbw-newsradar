@@ -6979,5 +6979,26 @@
 "C": 0
 },
 "score": 9
+},
+{
+"id": "cdef5a02ef",
+"t": "2026-12-11T05:39:05.195538+00:00",
+"title": "Shams: Trail Blazers added to Anthony Davis suitors list",
+"bbw": "NBA - Nächster Interessent für Anthony Davis: Neues Team bringt sich wohl in Stellung",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:El-Balad.com",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 32
 }
 ]
