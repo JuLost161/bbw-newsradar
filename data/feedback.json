@@ -7500,6 +7500,35 @@
 "removed": null,
 "reasons": null,
 "ki": null
+},
+{
+"mid": "umg-sug-th-st-referee",
+"t": 1796954091,
+"id": "th-st-referee",
+"kind": "thema",
+"grade": 4,
+"label": null,
+"comment": "",
+"feat": [
+"typ:geschichte",
+"fmt:Kommentar",
+"star:Referee",
+"comp:NBA",
+"tag:werktag",
+"phase:hauptrunde",
+"tag:nba-frei",
+"phase:hauptrunde|typ:geschichte",
+"phase:hauptrunde|fmt:Kommentar",
+"phase:hauptrunde|comp:NBA",
+"tag:nba-frei|fmt:Kommentar"
+],
+"parts": {},
+"title": "Referee: Meinung zur Debatte",
+"score": null,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
 }
 ]
 }
