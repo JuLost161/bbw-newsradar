@@ -2696,13 +2696,6 @@
 "text": "Tuomas Iisalo sorgt mit den Memphis Grizzlies in dieser Saison für Furore. Jetzt erhält der ehemalige BBL-Erfolgstrainer zum ersten Mal sogar die Auszeichnung zum NBA Coach of the Month."
 },
 {
-"url": "https://www.basketball-world.news/artikel/new-orleans-pelicans-alle-spieler-vertraege-und-gehaelter-1081019",
-"title": "New Orleans Pelicans: Alle Spieler, Verträge und Gehälter",
-"datum": "2026-12-03",
-"typ": "Article",
-"text": "Die Mannschaft der New Orleans Pelicans im Überblick. Dazu findet Ihr hier die Gehälter und Verträge aller Spieler 2026/27."
-},
-{
 "url": "https://www.basketball-world.news/artikel/phoenix-suns-alle-spieler-vertraege-und-gehaelter-1081904",
 "title": "Phoenix Suns: Alle Spieler, Verträge und Gehälter",
 "datum": "2026-12-03",
@@ -4082,6 +4075,20 @@
 "text": "Isaiah Stewart von den Memphis Grizzlies muss nach seinem Auftritt im Halbfinale des NBA Cups keine Sperre absitzen. Die Liga belegt den bereits mehrfach gesperrten Center aber mit einer saftigen Geldstrafe."
 },
 {
+"url": "https://www.basketball-world.news/artikel/brooklyn-nets-alle-spieler-vertraege-und-gehaelter-1078324",
+"title": "Brooklyn Nets: Alle Spieler, Verträge und Gehälter",
+"datum": "2026-12-11",
+"typ": "Article",
+"text": "Die Mannschaft der Brooklyn Nets im Überblick. Dazu findet Ihr hier die Gehälter und Verträge aller Spieler 2026/27."
+},
+{
+"url": "https://www.basketball-world.news/artikel/new-orleans-pelicans-alle-spieler-vertraege-und-gehaelter-1081019",
+"title": "New Orleans Pelicans: Alle Spieler, Verträge und Gehälter",
+"datum": "2026-12-11",
+"typ": "Article",
+"text": "Die Mannschaft der New Orleans Pelicans im Überblick. Dazu findet Ihr hier die Gehälter und Verträge aller Spieler 2026/27."
+},
+{
 "url": "bbw:1279903",
 "title": "Auflösungserscheinungen in Mailand: Bayerns Krise verschärft sich",
 "datum": "2026-12-11",
@@ -4096,32 +4103,39 @@
 "text": "EA7 Emporio Armani Mailand hat gegen den FC Bayern München den fünften Sieg in Folge eingefahren. Der deutsche Vizemeister fand defensiv mal wieder keine Antworten."
 },
 {
-"url": "https://www.basketball-world.news/artikel/brooklyn-nets-alle-spieler-vertraege-und-gehaelter-1078324",
-"title": "Brooklyn Nets: Alle Spieler, Verträge und Gehälter",
+"url": "bbw:1279998",
+"title": "Gala von Neuzugang reicht nicht: Orlandos Siegesserie reißt gegen die Bulls",
 "datum": "2026-12-11",
-"typ": "Article",
-"text": ""
+"typ": "FixtureReport",
+"text": "Die Siegesserie der Orlando Magic ist gegen die Chicago Bulls gerissen, obwohl Neuzugang Kevin Porter Jr. eine Gala von der Bank gezeigt hat. Franz Wagners Wurf wollte dabei mal wieder nicht fallen."
 },
 {
 "url": "https://www.basketball-world.news/artikel/heat-verpassen-cavs-brutale-abreibung-lakers-werfen-sieg-weg-sixers-ausgebuht-1280002",
 "title": "Heat verpassen Cavs brutale Abreibung, Lakers werfen Sieg weg, Sixers ausgebuht",
 "datum": "2026-12-11",
 "typ": "Article",
-"text": ""
+"text": "Fast alle Teams waren in einer NBA-Nacht im Einsatz, die viele Überraschungen bereithielt. Die Miami Heat verpassten den Cleveland Cavaliers eine brutale Abreibung und feierten den zweithöchsten Sieg der Franchise-Geschichte. Die Los Angeles Lakers haben derweil einen sicher geglaubten Sieg in der S"
+},
+{
+"url": "https://www.basketball-world.news/artikel/muessen-alles-hinterfragen-cavs-kuendigen-grosse-veraenderungen-an-1280011",
+"title": "\"Müssen alles hinterfragen\": Cavs kündigen große Veränderungen an",
+"datum": "2026-12-11",
+"typ": "Article",
+"text": "Die Cleveland Cavaliers haben ein Debakel gegen die Miami Heat erlebt, woraufhin Head Coach Kenny Atkinson große Veränderungen angekündigt hat."
 },
 {
 "url": "https://www.basketball-world.news/artikel/naechster-pelicans-trade-new-orleans-schnappt-sich-porter-jr-1280016",
 "title": "Nächster Pelicans-Trade: New Orleans schnappt sich Porter Jr.",
 "datum": "2026-12-11",
 "typ": "Article",
-"text": ""
+"text": "Basketball: Die New Orleans Pelicans und Brooklyn Nets stehen vor einem großen Trade. Michael Porter Jr. soll nach New Orleans wechseln, während Trey Murphy III und Jordan Poole neue Teamkollegen von Moritz Wagner werden."
 },
 {
-"url": "https://www.basketball-world.news/videos/fast-bis-unters-hallendach-fenerbahce-mit-irrer-choreo-vor-derby-gegen-efes-1280040",
+"url": "bbw:1280040",
 "title": "Fast bis unters Hallendach: Fenerbahce mit irrer Choreo vor Derby gegen Efes",
 "datum": "2026-12-11",
-"typ": "Article",
-"text": ""
+"typ": "VideoTeaser",
+"text": "Die Istanbuler Derbys in der EuropLeague sind immer etwas ganz Besonderes, das hat auch Fenerbahce gegen Anadolu Efes gezeigt. Vor der Partie warteten die Fener-Fans mit einer irren Choreo auf."
 }
 ],
 "spiele": {
@@ -4959,7 +4973,7 @@
 "2026-12-08": 10,
 "2026-12-09": 32,
 "2026-12-10": 32,
-"2026-12-11": 22
+"2026-12-11": 23
 },
 "Isaiah Hartenstein": {
 "2026-12-07": 2,
@@ -5171,7 +5185,8 @@
 "2026-12-11": 9
 },
 "DBB": {
-"2026-12-09": 1
+"2026-12-09": 1,
+"2026-12-11": 1
 },
 "Salary Cap": {
 "2026-12-09": 2,
@@ -5214,6 +5229,9 @@
 "Telekom Baskets": {
 "2026-12-10": 1,
 "2026-12-11": 2
+},
+"Leonie Fiebich": {
+"2026-12-11": 1
 }
 },
 "team_lage": {

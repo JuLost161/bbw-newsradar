@@ -7207,5 +7207,26 @@
 "C": 15
 },
 "score": 45
+},
+{
+"id": "0ff0e03e1c",
+"t": "2026-12-11T09:20:05.010718+00:00",
+"title": "Spurs' Victor Wembanyama, Dylan Harper injury updates arrive before Celtics game",
+"bbw": "Harper verletzt, anderer Forward ebenfalls raus: Spurs vor Finale mit Personalsorgen",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Yahoo Sports",
+"star:Wembanyama"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 6,
+"C": 0
+},
+"score": 33
 }
 ]
