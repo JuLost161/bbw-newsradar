@@ -1,5 +1,5 @@
 {
-"since": 1796946183,
+"since": 1796973170,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -7645,6 +7645,64 @@
 "parts": {},
 "title": "Cavaliers bei 10-13: Warum der Favorit nicht in Tritt kommt",
 "score": null,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "2Vtz3VcaOuRG",
+"t": 1796973139,
+"id": "fd96ac1c24",
+"kind": "news",
+"grade": 1,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Athletic"
+],
+"parts": {
+"G": 8.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 10.0,
+"C": 15.0,
+"R": -5.0
+},
+"title": "Pelicans trade Trey Murphy III, Jordan Poole to Nets for Michael Porter Jr. and more: Sources",
+"score": 63,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": 3
+},
+{
+"mid": "KyCpMmYUq8JN",
+"t": 1796973170,
+"id": "dac31174c1",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "Die Meldung gab es schon vor zwei Tagen!",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:BasketEurope.com",
+"ger:Daniel Theis"
+],
+"parts": {
+"G": 28.0,
+"K": 11.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 4.0,
+"C": 0.0
+},
+"title": "Maccabi Tel-Aviv : Daniel Theis puni pour être rentré en retard des Etats-Unis",
+"score": 39,
 "done": null,
 "removed": null,
 "reasons": null,
