@@ -7648,5 +7648,27 @@
 "C": 0
 },
 "score": 26
+},
+{
+"id": "0985f895b8",
+"t": "2026-12-11T19:24:07.009302+00:00",
+"title": "NBA Europe und Euroleague: FC Bayern Basketball zwischen Krise und Zukunftsplan",
+"bbw": "Euroleague - Auflösungserscheinungen gegen Olimpia Mailand: Krise des FC Bayern Basketball verschärft sich",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:Abendzeitung München",
+"ger:Bayern Basketball",
+"ger:FC Bayern"
+],
+"parts": {
+"G": 30,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 0
+},
+"score": 26
 }
 ]

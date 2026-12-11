@@ -4329,6 +4329,14 @@
 "comp": "EuroCup",
 "team": "RECOLETAS SALUD SAN PABLO BURGOS",
 "text": "9 Pkt, 6 Reb, 0 Ast, 4/9 FG, 1/5 Dreier in 27 Min."
+},
+"acb-105472": {
+"datum": "2026-12-11",
+"gs": -0.8,
+"pts": 0,
+"comp": "Ausland",
+"team": "Recoletas Salud San Pablo Burgos",
+"text": "0 Pkt, 0 Reb, 1 Ast, 0/1 FG, 0/1 Dreier in 5 Min."
 }
 },
 "Johann Grunloh": {
@@ -5204,7 +5212,8 @@
 },
 "Bundestrainer": {
 "2026-12-08": 1,
-"2026-12-09": 1
+"2026-12-09": 1,
+"2026-12-11": 1
 },
 "Weidemann": {
 "2026-12-08": 1,
