@@ -7438,5 +7438,25 @@
 "C": 0
 },
 "score": 22
+},
+{
+"id": "0f88a4d822",
+"t": "2026-12-11T14:59:57.888506+00:00",
+"title": "Trey Murphy gives the Nets a legitimate building block entering his prime",
+"bbw": "NBA Trade: New Orleans schnappt sich Porter Jr. von den Nets",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Athletic"
+],
+"parts": {
+"G": 8,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 10,
+"C": 15
+},
+"score": 52
 }
 ]
