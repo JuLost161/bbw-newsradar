@@ -21,12 +21,19 @@ Zusammenfassen dagegen: dieselbe Insider-Meldung (z. B. von Shams Charania), die
 dieselbe Nachricht in verschiedenen Sprachen (z. B. deutsche und englische Schlagzeile zur selben Auszeichnung);
 Meinungsstücke, Trade-Ideen und Gerüchte-Sammlungen OHNE neuen Fakt zur selben laufenden Transfer-Saga (z. B. mehrere Texte
 „Warum Team X Anthony Davis holen sollte“) – sie gehören zur stärksten Meldung dieser Saga.
-Gib nur Gruppen mit mindestens zwei ids zurück. Im Zweifel nicht zusammenfassen."""
+Gib nur Gruppen mit mindestens zwei ids zurück. Im Zweifel nicht zusammenfassen.
+
+Zusätzlich „fortsetzungen“: Gruppen von Themen, die KEINE Doppelung sind, aber dieselbe konkrete Geschichte weitererzählen –
+derselbe Fall, derselbe Transfer, dieselbe Verletzung, dasselbe Verfahren, nur mit einem neuen Schritt (z. B. erst „Spieler X verletzt“,
+dann „X fällt sechs Wochen aus“; erst „Anklage gegen Y“, dann „Y plädiert auf nicht schuldig“; erst „Team Z an Spieler W interessiert“,
+dann „W wechselt zu Z“). Nur dieselbe Person oder dasselbe Team reicht nicht: verschiedene Spiele, verschiedene Verletzungen,
+eine Verletzung und ein Trade-Gerücht desselben Spielers sind getrennte Geschichten. Im Zweifel keine Fortsetzung."""
 
 SCHEMA = {
     "type": "object",
-    "properties": {"groups": {"type": "array", "items": {"type": "array", "items": {"type": "string"}}}},
-    "required": ["groups"], "additionalProperties": False,
+    "properties": {"groups": {"type": "array", "items": {"type": "array", "items": {"type": "string"}}},
+                   "fortsetzungen": {"type": "array", "items": {"type": "array", "items": {"type": "string"}}}},
+    "required": ["groups", "fortsetzungen"], "additionalProperties": False,
 }
 
 
@@ -54,6 +61,10 @@ def merge(out, rescore):
                 groups = [[i for i in g if i in known] for g in data.get("groups", [])]
                 groups = [g for g in groups if len(g) >= 2]
                 db["groups"] = (db["groups"] + groups)[-1500:]
+                chains = [[i for i in g if i in known] for g in data.get("fortsetzungen", [])]
+                chains = [g for g in chains if len(g) >= 2]
+                db["chains"] = (db.get("chains", []) + chains)[-800:]
+                status["fortsetzungen_neu"] = len(chains)
                 db["seen"] = (db["seen"] + new)[-4000:]
                 status["gruppen"] = len(groups)
             except Exception as e:
@@ -87,12 +98,13 @@ def merge(out, rescore):
         keep = [x for x in g if x is lead or pc.get(_pkey(lead["title"], x["title"])) is True]
         split_items += [[x] for x in g if all(x is not k for k in keep)]
         by_root[root] = keep
-    merged, dropped = [], 0
+    merged, dropped, alias = [], 0, {}
     for items in list(by_root.values()) + split_items:
         lead = max(items, key=lambda x: x["score"])
         for x in items:
             if x is lead:
                 continue
+            alias[x["id"]] = lead["id"]
             links = {s["link"] for s in lead["sources"]}
             lead["sources"] += [s for s in x["sources"] if s["link"] not in links]
             lead["german"] = sorted(set(lead["german"]) | set(x["german"]))
@@ -106,7 +118,37 @@ def merge(out, rescore):
         merged.append(lead)
     merged.sort(key=lambda x: -x["score"])
     status["zusammengefuehrt"] = dropped
+    merged, status["als_update"] = attach_updates(merged, db.get("chains", []), alias)
     return merged, status
+
+
+def attach_updates(items, chains, alias):
+    """Fortsetzungen einer Geschichte erscheinen als Update auf einer Karte statt als eigene Karte.
+    Jedes Thema gehört höchstens zu einer (der jüngsten) Fortsetzungsgruppe, damit alte Gruppen keine Ketten bilden.
+    Benotete oder als umgesetzt markierte Themen bleiben eigene Karten."""
+    pos = {x["id"]: x for x in items}
+    owner, groups = {}, []
+    for ch in reversed(chains):
+        ids = list(dict.fromkeys(alias.get(i, i) for i in ch))
+        ids = [i for i in ids if i in pos and i not in owner and not (pos[i].get("fb") or {}).get("grade") and not (pos[i].get("fb") or {}).get("done")]
+        if len(ids) < 2: continue
+        for i in ids: owner[i] = len(groups)
+        groups.append(ids)
+    gone, n = set(), 0
+    for ids in groups:
+        g = [pos[i] for i in ids]
+        lead = max(g, key=lambda x: x["score"])
+        ups = lead.setdefault("updates", [])
+        for x in g:
+            if x is lead: continue
+            t = max(s["time"] for s in x["sources"]) if x["sources"] else x["time"]
+            ups.append({"id": x["id"], "title": x["title"], "aiTitle": x.get("aiTitle"), "source": x["source"], "link": x["link"], "time": t})
+            lead["newestH"] = min(lead["newestH"], x["newestH"])
+            lead["hinweis"] = sorted(set(lead.get("hinweis") or []) | set(x.get("hinweis") or [])) or None
+            gone.add(x["id"]); n += 1
+        ups.sort(key=lambda u: u["time"], reverse=True)
+        del ups[6:]
+    return [x for x in items if x["id"] not in gone], n
 
 
 COVER_CACHE = os.path.join(HERE, ".cache", "coverage_checks.json")

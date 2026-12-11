@@ -1827,5 +1827,11 @@
     "Pau Gasol": 7,
     "Vince Carter": 7,
     "Dwight Howard": 7
+  },
+  "wettbewerb_plaetze": {
+    "EuroLeague": 2,
+    "BBL": 2,
+    "EuroCup/BCL/FEC": 1,
+    "Nationalteams": 1
   }
 }

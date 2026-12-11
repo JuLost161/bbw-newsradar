@@ -70,7 +70,8 @@ NBA_DE = re.compile(r"Franz Wagner|Moritz Wagner|da Silva|Hartenstein|Schr[öo]e
 BASKET = re.compile(r"basketball|basket|baloncesto|pallacanestro|basketbol|Eurolega|Evroliga|Evrokup|Eurocup|košark|kosark|μπάσκετ|Ευρωλίγκα|Euroleague|Liga Endesa|\bACB\b|\bLBA\b|Betclic|\bNBA\b|EuroLeague|\bBBL\b|\bDBB\b|dunk|rebound|three-pointer|Dreier|Korb|point guard|Playoffs|" + NBA_TEAMS, re.I)
 
 TYPES = [  # (Typ, Punkte, Regex) – stärkster Treffer zählt
-    ("Meinung", 3, re.compile(r"trade idea|mock trade|ranking (the|every)|power rankings|grades|overreaction|predictions?|bold take", re.I)),
+    # Meinung, Ranglisten, Trade-Ideen, Noten-Texte: kein neuer Fakt (Abzug im Score, schnellere Alterung)
+    ("Meinung", 3, re.compile(r"trade ideas?|mock trade|trade (targets?|packages?|proposals?|candidates)|landing spots?|ranking (the|every)|rankings?\b|\bgrades?\b|grading|overreactions?|predictions?|bold take|hot take|winners (and|&) losers|takeaways|things (we|to) |observations|mailbag|best (and|&) worst|biggest (surprises|disappointments)|^\d+ (players|teams|trades|reasons|things|moves|takeaways|stars)\b|\b(should|must|needs? to)\b|what if|dream (scenario|trade)|\bverdict\b|Kolumne|Kommentar\b|Meinung\b|\bsollten?\b|op-ed", re.I)),
     ("Transfer offiziell", 20, re.compile(r"\bofficial(ly)?\b|offiziell|\bsigns? (with|a |to |contract|deal|extension|two-|three-|four-|five-|multi)|\bsigned (with|a|to)|\bsigning\b|unterschrieben|agree[sd]? to|\binks?\b|\bextension\b|verlängert|unterschreibt|unterzeichnet|wechselt|verpflichtet|Neuzugang|traded|acquire[sd]?|waive[sd]?|released|entlassen\b.*Spieler|fichaje|\bficha\b|renueva|ufficiale|ingaggia|rinnova|prolonge|\bsigne\b|officiel", re.I)),
     ("Trainerwechsel", 18, re.compile(r"\bfired\b|dismiss|parts ways|head coach.*(hire|named)|Trainer.*(entlassen|gefeuert|trennt)|trennt sich|Trainerwechsel|neuer (Head)?[Cc]oach|neuer Trainer|destituid|destitución|nuevo entrenador|esonerat|nuovo allenatore|limogé|nouvel entraîneur", re.I)),
     ("Verletzung", 16, re.compile(r"injur|out for|sidelined|surgery|torn|sprain|fracture|ACL|Achilles|concussion|Verletz|fällt .*aus|Ausfall|Operation|Kreuzband|ruled? out|rule out|questionable|doubtful|day-to-day|Comeback nach|comeback from injury|return(s|ing)? from|lesión|lesionad|infortunio|blessure|blessé", re.I)),
@@ -83,7 +84,8 @@ TYPES = [  # (Typ, Punkte, Regex) – stärkster Treffer zählt
     ("Spiel", 8, re.compile(r"\bbeat(s)?\b|defeat|\bwin(s)?\b|\bloss\b|rout|edge[sd]? |rally|overtime|buzzer|game recap|siegt|gewinnt|verliert|Niederlage|\bSieg\b|Krimi|Pleite|Erfolg|bezwingt|unterliegt|\d{2,3}[:\-]\d{2,3}", re.I)),
     ("Stimmen/Analyse", 6, re.compile(r"says|said|explains|on why|why |how |what |takeaways|analysis|grades|power rankings|sagt|erklärt|Analyse|warum|wieso|was .* bedeutet", re.I)),
 ]
-NOISE = re.compile(r"fantasy|Practice:|TV & Stream|TV and Stream|^Watch |^Wie |Sendetermin|Pregame|Roster\b|Live Updates|Game Preview|[Ss]chedule|/ 20\d\d-|News and Rumors|Bilder vom|Fotos|Galerie|Bildergalerie|waiver|Livestream|Fan-Infos|injury report|injury update ahead|status (for|vs)|preview|Vorbericht|so sehen Sie|wo läuft|odds|\bbet(s|ting)?\b|picks?\b|prediction|parlay|\bprops?\b|best bets|DFS|how to watch|live stream|tickets?\b|Spielplan|Tipp|Prognose|Quoten|Wettquoten|Liveticker|im TV|im Stream|Übertragung|Game Summary|box score", re.I)
+MEINUNG_NICHT = re.compile(r"per report|reportedly|report:|\breveals?\b|\bsays?\b|\badmits?\b|weighs in|fans (rip|slam|blast)|\bslams?\b|\brips?\b|Shams|Charania|Stein\b", re.I)  # Zitate und Insider-Meldungen sind keine Meinungsstücke
+NOISE = re.compile(r"what does .{0,40} mean|how does .{0,40} work|explained:|fantasy|Practice:|TV & Stream|TV and Stream|^Watch |^Wie |Sendetermin|Pregame|Roster\b|Live Updates|Game Preview|[Ss]chedule|/ 20\d\d-|News and Rumors|Bilder vom|Fotos|Galerie|Bildergalerie|waiver|Livestream|Fan-Infos|injury report|injury update ahead|status (for|vs)|preview|Vorbericht|so sehen Sie|wo läuft|odds|\bbet(s|ting)?\b|picks?\b|prediction|parlay|\bprops?\b|best bets|DFS|how to watch|live stream|tickets?\b|Spielplan|Tipp|Prognose|Quoten|Wettquoten|Liveticker|im TV|im Stream|Übertragung|Game Summary|box score", re.I)
 
 SRC_Q = {"the athletic": 10, "the stein line": 10, "espn": 9, "nba.com": 8, "orlando sentinel": 8, "hoopshype": 8, "basketnews.com": 8, "basketnews": 8,
          "eurohoops": 8, "euroleague basketball": 9, "hoops rumors": 7, "bleacher report": 7, "cbs sports": 7, "the oklahoman": 7, "new york post": 6,
@@ -336,6 +338,7 @@ def score_item(it):
     ttype, T = "Meldung", 4
     for name, pts, r in TYPES:
         if r.search(it["title"]):
+            if name == "Meinung" and MEINUNG_NICHT.search(it["title"]): continue
             ttype, T = name, pts; break
     if ttype == "Transfer offiziell" and next(r for n, p, r in TYPES if n == "Gerücht").search(it["title"]):
         ttype, T = "Gerücht", 12
@@ -347,7 +350,28 @@ def score_item(it):
 
 # Halbwertszeit der Frische in Stunden je Nachrichtentyp: Eilmeldungen veralten schneller als Hintergrund und Stimmen
 HALF = {"Transfer offiziell": 20, "Trainerwechsel": 20, "Verletzung": 18, "Sperre/Strafe": 20, "Spiel": 14, "Gerücht": 24,
-        "Meldung": 30, "Kontroverse": 30, "Aufreger/Kurioses": 30, "Rekord": 36, "Stimmen/Analyse": 48, "Meinung": 60}
+        "Meldung": 30, "Kontroverse": 30, "Aufreger/Kurioses": 30, "Rekord": 36, "Stimmen/Analyse": 48, "Meinung": 20}
+def wettbewerb_plaetze(out):
+    """Feste Plätze: Das stärkste Thema je Wettbewerb (EuroLeague, BBL …) rückt in die oberen 30, wenn es nur knapp
+    dahinter liegt (Baustein W, höchstens 20 Punkte). Sonst verdrängen die vielen NBA-Themen alles andere."""
+    PL, n = CFG.get("wettbewerb_plaetze", {}), CFG.get("wettbewerb_plaetze_oben", 30)
+    if not PL or len(out) <= n: return
+    th, cand = CFG["thresholds"], []
+    for comp, k in PL.items():
+        fehlt = k - sum(1 for x in out[:n] if x["comp"] == comp)
+        # nur echte Neuigkeiten: nicht umgesetzt, kein Meinungsstück, laut KI-Urteil neue Information
+        cand += [x for x in out[n:] if x["comp"] == comp and not x.get("covered") and x["type"] != "Meinung"
+                 and (x.get("ki") or {}).get("neu", True) and not (x.get("ki") or {}).get("note", 3) >= 5][:max(0, fehlt)]
+    if not cand: return
+    cut = out[max(0, n - 1 - len(cand))]["score"]  # so hoch, dass alle hochgezogenen Themen in die oberen n passen
+    for x in cand:
+            gap = cut - x["score"] + 1
+            if 0 < gap <= 20:
+                x["parts"]["W"] = gap
+                x["score"] += gap
+                x["tier"] = "top" if x["score"] >= th["top"] else "wichtig" if x["score"] >= th["wichtig"] else "beobachten" if x["score"] >= th["beobachten"] else "rest"
+    out.sort(key=lambda x: (-x["score"], not x["parts"].get("W")))  # bei Gleichstand vor die übrigen
+
 def freshness(hours, ttype="Meldung"):
     return max(0.4, 0.5 ** (hours / HALF.get(ttype, 30)))
 
@@ -551,6 +575,7 @@ def main():
                 covered = {"title": b["title"], "url": b["url"], "time": b["time"].isoformat() if b.get("time") else None}; break
         P = 0.6 if covered else 1.0
         if lead["s"]["noise"]: P *= 0.45
+        if s["type"] == "Meinung": P *= 0.7  # Meinung, Ranglisten, Trade-Ideen: Platz für echte Meldungen
         score = int(round(min(100, raw_score) * F * P))
         ttype = s["type"]
         if s["comp"] in ("BBL", "BBL-Pokal") and (s["type"] == "Spiel" or BBL_GAME.search(lead["title"])):
@@ -714,9 +739,17 @@ def main():
         jstat["bitte_benoten"] = sum(1 for x in out if x.get("ask"))
     except Exception as e:
         jstat = {"fehler": str(e)[:100]}
+    wettbewerb_plaetze(out)
     try:
         import summarize
         sstat = summarize.add_summaries(out[:160])
+        try:  # deutsche KI-Titel der früheren Karten, die jetzt Updates sind
+            sc = json.load(open(summarize.CACHE2, encoding="utf-8"))
+            for x in out[:160]:
+                for u in x.get("updates") or []:
+                    if (sc.get(u["id"]) or {}).get("t"): u["aiTitle"] = sc[u["id"]]["t"]
+        except Exception:
+            pass
     except Exception as e:
         sstat = {"fehler": str(e)[:100]}
     try:  # HoopsHype bündelt nur: Originalquelle (X-Post, ESPN …) per Google-News-Suche, ohne hoopshype.com abzurufen
