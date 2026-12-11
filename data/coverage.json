@@ -7734,5 +7734,47 @@
 "C": 15
 },
 "score": 77
+},
+{
+"id": "d92bb6570b",
+"t": "2026-12-11T21:26:22.400390+00:00",
+"title": "Reporting for NBA Today on a whirlwind Nets-Pelicans MPJ-Murphy trade agreement and where both teams go from here:",
+"bbw": "NBA Trade: New Orleans schnappt sich Porter Jr. von den Nets",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Shams Charania (via Bluesky)"
+],
+"parts": {
+"G": 8,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 10,
+"C": 15
+},
+"score": 54
+},
+{
+"id": "700187b138",
+"t": "2026-12-11T21:26:22.400390+00:00",
+"title": "Panathinaikos end nearly six-year EuroLeague derby drought against Olympiacos",
+"bbw": "Isaac Bonga überragend: Panathinaikos beendet Horrorserie gegen Olympiakos im Gipfeltreffen",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:BasketNews.com",
+"ger:Bonga",
+"ger:Isaac Bonga"
+],
+"parts": {
+"G": 26,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 6
+},
+"score": 37
 }
 ]
