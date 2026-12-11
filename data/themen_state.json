@@ -4107,6 +4107,14 @@
 "comp": "NBA",
 "team": "Orlando Magic",
 "text": "14 Pkt, 3 Reb, 1 Ast, 5/10 FG, 4/8 Dreier in 30 Min."
+},
+"espn-nba-401937108": {
+"datum": "2026-12-11",
+"gs": 0.0,
+"pts": 0,
+"comp": "NBA",
+"team": "Orlando Magic",
+"text": "0 Pkt, 0 Reb, 0 Ast, 0/0 FG in 1 Min."
 }
 },
 "Franz Wagner": {
@@ -4133,6 +4141,14 @@
 "comp": "NBA",
 "team": "Orlando Magic",
 "text": "37 Pkt, 7 Reb, 7 Ast, 14/21 FG, 2/4 Dreier in 37 Min."
+},
+"espn-nba-401937108": {
+"datum": "2026-12-11",
+"gs": 3.4,
+"pts": 4,
+"comp": "NBA",
+"team": "Orlando Magic",
+"text": "4 Pkt, 0 Reb, 1 Ast, 2/3 FG in 4 Min."
 }
 },
 "Hannes Steinbach": {
@@ -4589,6 +4605,14 @@
 "comp": "NCAA",
 "team": "Iowa State Cyclones",
 "text": "0 Pkt, 0 Reb, 0 Ast, 0/1 FG in 9 Min."
+},
+"espn-mens-college-basketball-401909778": {
+"datum": "2026-12-11",
+"gs": -0.7,
+"pts": 0,
+"comp": "NCAA",
+"team": "Iowa State Cyclones",
+"text": "0 Pkt, 1 Reb, 0 Ast, 0/0 FG in 5 Min."
 }
 },
 "Declan Duru Jr.": {
@@ -4772,7 +4796,7 @@
 "2026-12-08": 17,
 "2026-12-09": 12,
 "2026-12-10": 5,
-"2026-12-11": 1
+"2026-12-11": 3
 },
 "Iisalo": {
 "2026-12-07": 3,
@@ -4919,7 +4943,7 @@
 "2026-12-08": 8,
 "2026-12-09": 3,
 "2026-12-10": 2,
-"2026-12-11": 1
+"2026-12-11": 2
 },
 "Jayson Tatum": {
 "2026-12-07": 1,
@@ -5030,7 +5054,7 @@
 "2026-12-08": 10,
 "2026-12-09": 11,
 "2026-12-10": 14,
-"2026-12-11": 10
+"2026-12-11": 13
 },
 "ProA": {
 "2026-12-08": 1,
