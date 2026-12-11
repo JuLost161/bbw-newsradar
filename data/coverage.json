@@ -7458,5 +7458,45 @@
 "C": 15
 },
 "score": 52
+},
+{
+"id": "db9424094b",
+"t": "2026-12-11T15:35:59.014059+00:00",
+"title": "More Notes On Pelicans/Nets Trade",
+"bbw": "NBA Trade: New Orleans schnappt sich Porter Jr. von den Nets",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Hoops Rumors"
+],
+"parts": {
+"G": 8,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 6
+},
+"score": 29
+},
+{
+"id": "b16bf4c7cb",
+"t": "2026-12-11T15:35:59.014059+00:00",
+"title": "Tomas Masiulis claims Zalgiris deserve boos from fans after Baskonia loss",
+"bbw": "Reaktion auf sportliche Talfahrt: Zalgiris-Trainer Masiulis zurückgetreten",
+"feat": [
+"comp:EuroLeague",
+"type:Spiel",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 8,
+"S": 0,
+"Q": 8,
+"C": 6
+},
+"score": 25
 }
 ]
