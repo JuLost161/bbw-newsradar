@@ -7670,5 +7670,47 @@
 "C": 0
 },
 "score": 26
+},
+{
+"id": "511ebf8839",
+"t": "2026-12-11T19:44:14.186278+00:00",
+"title": "Franz Wagner News: Struggles with turnovers in loss",
+"bbw": "Orlando Magic - Gala von Neuzugang reicht nicht: Siegesserie reißt gegen die Bulls",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:RotoWire",
+"ger:Franz Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 8,
+"S": 0,
+"Q": 4,
+"C": 15
+},
+"score": 64
+},
+{
+"id": "efd813ee0c",
+"t": "2026-12-11T19:44:14.186278+00:00",
+"title": "Cavaliers’ James Harden Issues Stern Warning After Humiliating 50-Point Loss",
+"bbw": "Heat verpassen Cavs brutale Abreibung, Lakers werfen Sieg weg, Sixers ausgebuht",
+"feat": [
+"comp:NBA",
+"type:Kontroverse",
+"src:Yahoo Sports",
+"star:James Harden"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 7,
+"Q": 6,
+"C": 15
+},
+"score": 47
 }
 ]

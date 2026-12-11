@@ -4311,6 +4311,14 @@
 "comp": "Ausland",
 "team": "Panathinaikos",
 "text": "13 Pkt, 5 Reb, 6 Ast, 5/8 FG, 3/5 Dreier in 20 Min."
+},
+"el-E2026-160": {
+"datum": "2026-12-11",
+"gs": 5.3,
+"pts": 6,
+"comp": "EuroLeague",
+"team": "PANATHINAIKOS AKTOR ATHENS",
+"text": "6 Pkt, 1 Reb, 1 Ast, 2/3 FG, 2/2 Dreier in 09 Min."
 }
 },
 "Christian Sengfelder": {
@@ -4930,6 +4938,16 @@
 "team": "Nanterre 92",
 "text": "8 Pkt, 1 Reb, 1 Ast, 3/9 FG, 1/6 Dreier in 25 Min."
 }
+},
+"Daniel Theis": {
+"el-E2026-158": {
+"datum": "2026-12-11",
+"gs": -0.4,
+"pts": 0,
+"comp": "EuroLeague",
+"team": "MACCABI RAPYD TEL AVIV",
+"text": "0 Pkt, 0 Reb, 0 Ast, 0/0 FG in 02 Min."
+}
 }
 },
 "nachrichten": {
@@ -5140,7 +5158,7 @@
 "2026-12-08": 2,
 "2026-12-09": 1,
 "2026-12-10": 1,
-"2026-12-11": 3
+"2026-12-11": 9
 },
 "Cooper Flagg": {
 "2026-12-07": 2,
@@ -5297,7 +5315,7 @@
 },
 "James Harden": {
 "2026-12-10": 1,
-"2026-12-11": 3
+"2026-12-11": 8
 },
 "Würzburg Baskets": {
 "2026-12-10": 2
@@ -5335,7 +5353,7 @@
 "2026-12-11": 4
 },
 "Dwight Howard": {
-"2026-12-11": 1
+"2026-12-11": 2
 },
 "Larry Bird": {
 "2026-12-11": 2
