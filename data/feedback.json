@@ -7529,6 +7529,33 @@
 "removed": null,
 "reasons": null,
 "ki": null
+},
+{
+"mid": "umg-sug-th-st-emiratesnbacup",
+"t": 1796955269,
+"id": "th-st-emiratesnbacup",
+"kind": "thema",
+"grade": 4,
+"label": null,
+"comment": "",
+"feat": [
+"typ:geschichte",
+"fmt:Kommentar",
+"star:Emirates NBA Cup",
+"comp:NBA",
+"tag:werktag",
+"phase:hauptrunde",
+"phase:hauptrunde|typ:geschichte",
+"phase:hauptrunde|fmt:Kommentar",
+"phase:hauptrunde|comp:NBA"
+],
+"parts": {},
+"title": "Emirates NBA Cup: Meinung zur Debatte",
+"score": null,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
 }
 ]
 }
