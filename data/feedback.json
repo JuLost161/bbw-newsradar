@@ -7556,6 +7556,36 @@
 "removed": null,
 "reasons": null,
 "ki": null
+},
+{
+"mid": "umg-sug-th-ni-rookies",
+"t": 1796961013,
+"id": "th-ni-rookies",
+"kind": "thema",
+"grade": 4,
+"label": null,
+"comment": "",
+"feat": [
+"typ:slide",
+"fmt:Slide",
+"idee:neu",
+"idee:rookies",
+"comp:NBA",
+"tag:werktag",
+"phase:hauptrunde",
+"tag:nba-frei",
+"phase:hauptrunde|typ:slide",
+"phase:hauptrunde|fmt:Slide",
+"phase:hauptrunde|comp:NBA",
+"tag:nba-frei|fmt:Slide"
+],
+"parts": {},
+"title": "Rookie-Ranking: Die besten Neulinge der Saison",
+"score": null,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
 }
 ]
 }
