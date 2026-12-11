@@ -230,12 +230,23 @@ class Learner:
         fs, tl = set(feats), title.lower()
         has = lambda c: (c[6:].lower() in tl) if c.startswith("title:") else any(f.startswith(c[:-1]) for f in fs) if c.endswith(":*") else c in fs
         for r in self.rules:
+            if r.get("hinweis"): continue  # Hinweis-Regeln (z. B. Klagerisiko) ändern den Score nicht, siehe hinweise()
             if all(has(c) for c in r.get("if", [])) and not any(has(c) for c in r.get("unless", [])):
                 pts = max(-20, min(20, float(r.get("points", 0))))
                 total += pts
                 out.append(("Regel: " + r.get("reason", "")[:60], pts))
         out.sort(key=lambda x: -abs(x[1]))
         return round(total, 1), [(ft, round(d, 1)) for ft, d in out[:3] if abs(d) >= 0.5]
+
+    def hinweise(self, feats, titles):
+        """Hinweise aus Regeln mit Feld „hinweis“ (statt Punktabzug), geprüft gegen alle Schlagzeilen eines Themas."""
+        fs, tl = set(feats), " | ".join(titles).lower()
+        has = lambda c: (c[6:].lower() in tl) if c.startswith("title:") else any(f.startswith(c[:-1]) for f in fs) if c.endswith(":*") else c in fs
+        out = []
+        for r in self.rules:
+            if r.get("hinweis") and all(has(c) for c in r.get("if", [])) and not any(has(c) for c in r.get("unless", [])) and r["hinweis"] not in out:
+                out.append(r["hinweis"])
+        return out
 
     def mark(self, item_id):
         e = self.state.get(item_id)

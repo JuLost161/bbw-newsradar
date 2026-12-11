@@ -54,7 +54,7 @@ def profile(learner, headlines):
         ex.append(r)
         if len(ex) >= 60:
             break
-    return {"regeln": [r["reason"] + " (%+d)" % r["points"] for r in learner.rules][:40], "beispiele": ex,
+    return {"regeln": [r["reason"] + (" (nur Hinweis an die Redaktion, kein Abzug: Thema normal bewerten)" if r.get("hinweis") else " (%+d)" % r["points"]) for r in learner.rules][:40], "beispiele": ex,
             "unsere_schlagzeilen_3_tage": headlines[-90:], "leser_hits_7_tage": _hits()}
 
 

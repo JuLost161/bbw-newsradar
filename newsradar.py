@@ -49,6 +49,7 @@ for _n in (CFG["results"].get("ncaa_players") or {}):
 PEOPLE = compile_dict(CFG["german_people"])
 CLUBS = compile_dict(CFG["german_clubs"])
 STARS = compile_dict(CFG["stars"])
+LEGENDEN = compile_dict(CFG.get("legenden", {}))  # Legenden im Ruhestand (und ihre Familien, z. B. „Sohn von Dwyane Wade“): prominenter Bezug
 
 NBA_TEAMS = r"Hawks|Celtics|Nets|Hornets|Bulls|Cavaliers|Cavs|Mavericks|Mavs|Nuggets|Pistons|Warriors|Rockets|Pacers|Clippers|Lakers|Grizzlies|Heat|Bucks|Timberwolves|Wolves|Pelicans|Knicks|Thunder|Magic|76ers|Sixers|Suns|Trail Blazers|Blazers|Kings|Spurs|Raptors|Jazz|Wizards"
 COMP_RULES = [
@@ -322,6 +323,9 @@ def score_item(it):
             G = max(G, w)
     S = max([w for n, w, r in STARS if r.search(nt)] or [0])
     stars = [n for n, w, r in STARS if r.search(nt)]
+    leg = [(n, w) for n, w, r in LEGENDEN if r.search(nt)]
+    if leg:
+        S = max(S, max(w for _, w in leg)); stars += [n for n, _ in leg if n not in stars]
     people_hit = any(r.search(nt) for n, w, r in PEOPLE)
     is_basket = it["basket"] or bool(BASKET.search(text)) or people_hit or S > 0
     comp = next((c for c, r in COMP_RULES if r.search(text)), None)
@@ -528,6 +532,7 @@ def main():
         if all(BAL.get(x["source"], {}).get("aus") for x in c["items"]) and not LEARN.mark(cid): continue  # abgeschaltete Quelle
         feats = ["comp:" + s["comp"], "type:" + s["type"], "src:" + lead["source"]] + ["ger:" + g for g in s["ger"]] + ["star:" + x for x in s["stars"]]
         L, why = LEARN.adjust(feats, lead["title"])
+        hw = LEARN.hinweise(feats, [x["title"] for x in c["items"]]) or None
         # Brücke Themenplan → News: Meldungen zu Spielern/Teams, über die wir gerade schreiben, rücken nach oben
         pk = (bruecke.woerter(lead["title"]) | {bruecke._key(g.split()[-1]) for g in s["ger"] + s["stars"]}) & set(PLAN_BEGRIFFE) if PLAN_BEGRIFFE else set()
         if pk:
@@ -564,7 +569,7 @@ def main():
             "score": score, "tier": tier, "title": lead["title"], "link": lead["link"], "source": lead["source"],
             "desc": lead["desc"] if lead["desc"] and not lead["desc"].startswith(lead["title"][:30]) else "",
             "time": lead["time"].isoformat(), "firstSeenH": round(max(x["age"] for x in c["items"]), 1), "newestH": round(newest, 1),
-            "comp": s["comp"], "type": ttype, "german": s["ger"], "stars": s["stars"],
+            "comp": s["comp"], "type": ttype, "german": s["ger"], "stars": s["stars"], "hinweis": hw,
             "parts": {"G": s["G"], "K": s["K"], "T": s["T"], "S": s["S"], "Q": s["Q"], "C": C, "L": L, "B": B, "V": V, "X": X, "F": round(F, 2), "P": P},
             "rival": ({"exklusiv": True, "source": rx_ex["source"], "title": rx_ex["title"], "link": rx_ex["link"]} if rx_ex else
                       {"exklusiv": False, "sources": sorted(set(x["source"] for x in rivals))[:4]} if rivals else None),

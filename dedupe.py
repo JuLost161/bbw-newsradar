@@ -96,6 +96,7 @@ def merge(out, rescore):
             links = {s["link"] for s in lead["sources"]}
             lead["sources"] += [s for s in x["sources"] if s["link"] not in links]
             lead["german"] = sorted(set(lead["german"]) | set(x["german"]))
+            lead["hinweis"] = sorted(set(lead.get("hinweis") or []) | set(x.get("hinweis") or [])) or None
             if not lead.get("covered") and x.get("covered"):
                 lead["covered"] = x["covered"]
             dropped += 1

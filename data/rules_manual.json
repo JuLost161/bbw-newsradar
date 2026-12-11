@@ -49,98 +49,109 @@
    "title:vergewaltig"
   ],
   "unless": [],
-  "points": -15.0,
+  "points": 0,
   "reason": "Loop-Workflow: Finger weg von „bunten“ Themen mit Klagerisiko, erst Rücksprache halten.",
-  "kind": "news"
+  "kind": "news",
+  "hinweis": "Klagerisiko – erst Rücksprache"
  },
  {
   "if": [
    "title:sexuell"
   ],
   "unless": [],
-  "points": -15.0,
+  "points": 0,
   "reason": "Loop-Workflow: Finger weg von „bunten“ Themen mit Klagerisiko, erst Rücksprache halten.",
-  "kind": "news"
+  "kind": "news",
+  "hinweis": "Klagerisiko – erst Rücksprache"
  },
  {
   "if": [
    "title:festgenommen"
   ],
   "unless": [],
-  "points": -15.0,
+  "points": 0,
   "reason": "Loop-Workflow: Finger weg von „bunten“ Themen mit Klagerisiko, erst Rücksprache halten.",
-  "kind": "news"
+  "kind": "news",
+  "hinweis": "Klagerisiko – erst Rücksprache"
  },
  {
   "if": [
    "title:verhaftet"
   ],
   "unless": [],
-  "points": -15.0,
+  "points": 0,
   "reason": "Loop-Workflow: Finger weg von „bunten“ Themen mit Klagerisiko, erst Rücksprache halten.",
-  "kind": "news"
+  "kind": "news",
+  "hinweis": "Klagerisiko – erst Rücksprache"
  },
  {
   "if": [
    "title:anklage"
   ],
   "unless": [],
-  "points": -15.0,
+  "points": 0,
   "reason": "Loop-Workflow: Finger weg von „bunten“ Themen mit Klagerisiko, erst Rücksprache halten.",
-  "kind": "news"
+  "kind": "news",
+  "hinweis": "Klagerisiko – erst Rücksprache"
  },
  {
   "if": [
    "title:häusliche gewalt"
   ],
   "unless": [],
-  "points": -15.0,
+  "points": 0,
   "reason": "Loop-Workflow: Finger weg von „bunten“ Themen mit Klagerisiko, erst Rücksprache halten.",
-  "kind": "news"
+  "kind": "news",
+  "hinweis": "Klagerisiko – erst Rücksprache"
  },
  {
   "if": [
    "title:arrested"
   ],
   "unless": [],
-  "points": -15.0,
+  "points": 0,
   "reason": "Loop-Workflow: Finger weg von „bunten“ Themen mit Klagerisiko, erst Rücksprache halten.",
-  "kind": "news"
+  "kind": "news",
+  "hinweis": "Klagerisiko – erst Rücksprache"
  },
  {
   "if": [
    "title:sexual assault"
   ],
   "unless": [],
-  "points": -15.0,
+  "points": 0,
   "reason": "Loop-Workflow: Finger weg von „bunten“ Themen mit Klagerisiko, erst Rücksprache halten.",
-  "kind": "news"
+  "kind": "news",
+  "hinweis": "Klagerisiko – erst Rücksprache"
  },
  {
   "if": [
    "title:domestic violence"
   ],
   "unless": [],
-  "points": -15.0,
+  "points": 0,
   "reason": "Loop-Workflow: Finger weg von „bunten“ Themen mit Klagerisiko, erst Rücksprache halten.",
-  "kind": "news"
+  "kind": "news",
+  "hinweis": "Klagerisiko – erst Rücksprache"
  },
  {
   "if": [
    "title:lawsuit"
   ],
   "unless": [],
-  "points": -15.0,
+  "points": 0,
   "reason": "Loop-Workflow: Finger weg von „bunten“ Themen mit Klagerisiko, erst Rücksprache halten.",
-  "kind": "news"
+  "kind": "news",
+  "hinweis": "Klagerisiko – erst Rücksprache"
  },
  {
   "if": [
    "title:charged with"
   ],
   "unless": [],
-  "points": -15.0,
+  "points": 0,
   "reason": "Loop-Workflow: Finger weg von „bunten“ Themen mit Klagerisiko, erst Rücksprache halten.",
-  "kind": "news"
+  "kind": "news",
+  "hinweis": "Klagerisiko – erst Rücksprache"
  }
 ]
