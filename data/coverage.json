@@ -7041,5 +7041,90 @@
 "C": 6
 },
 "score": 26
+},
+{
+"id": "82fdd8e7c0",
+"t": "2026-12-11T07:46:07.791405+00:00",
+"title": "Franz Wagner gets the basket plus the foul",
+"bbw": "Orlando Magic - Gala von Neuzugang reicht nicht: Siegesserie reißt gegen die Bulls",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ESPN",
+"ger:Franz Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 9,
+"C": 15
+},
+"score": 63
+},
+{
+"id": "4e09f56d62",
+"t": "2026-12-11T07:46:07.791405+00:00",
+"title": "Kenny Atkinson holds long Cavs teem meeting after 50-point loss vs. Miami Heat",
+"bbw": "\"Müssen alles hinterfragen\": Cavs kündigen große Veränderungen nach Debakel an",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 8,
+"S": 0,
+"Q": 8,
+"C": 10
+},
+"score": 38
+},
+{
+"id": "94ed7af84a",
+"t": "2026-12-11T07:46:07.791405+00:00",
+"title": "Jokic sends message amid growing Nuggets frustration: “I’m not a loser”",
+"bbw": "\"Das sind Ausreden\": Jokic spricht Klartext über Nuggets-Probleme",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Eurohoops",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 8,
+"C": 0
+},
+"score": 37
+},
+{
+"id": "ff0abe1e52",
+"t": "2026-12-11T07:46:07.791405+00:00",
+"title": "Nikola Jokic admits Nuggets still have no answers",
+"bbw": "\"Das sind Ausreden\": Jokic spricht Klartext über Nuggets-Probleme",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:TalkBasket",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 5,
+"C": 6
+},
+"score": 33
 }
 ]
