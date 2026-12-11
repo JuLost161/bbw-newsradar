@@ -7583,5 +7583,48 @@
 "C": 0
 },
 "score": 27
+},
+{
+"id": "6aa926a7a8",
+"t": "2026-12-11T18:44:03.614277+00:00",
+"title": "Anthony Davis preferred trade destinations from Wizards revealed",
+"bbw": "NBA - Brisantes Trade-Gerücht um Dennis-Schröder-Teamkollegen: Naz Reid will die Charlotte Hornets wohl verlassen",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BasketNews.com",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 8,
+"C": 6
+},
+"score": 28
+},
+{
+"id": "28ce1ab565",
+"t": "2026-12-11T18:44:03.614277+00:00",
+"title": "Jokić odigrao drugu najgoru utakmicu u karijeri, Gordon se drao na njega (VIDEO)",
+"bbw": "NBA - Streit zwischen Nikola Jokic und Aaron Gordon bei den Denver Nuggets: \"Zeigen nicht die nötige Reife\"",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Mozzart Sport",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 26
 }
 ]
