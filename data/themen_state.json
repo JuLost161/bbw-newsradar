@@ -4094,6 +4094,13 @@
 "datum": "2026-12-11",
 "typ": "VideoTeaser",
 "text": "EA7 Emporio Armani Mailand hat gegen den FC Bayern München den fünften Sieg in Folge eingefahren. Der deutsche Vizemeister fand defensiv mal wieder keine Antworten."
+},
+{
+"url": "https://www.basketball-world.news/artikel/heat-verpassen-cavs-brutale-abreibung-lakers-werfen-sieg-weg-sixers-ausgebuht-1280002",
+"title": "Heat verpassen Cavs brutale Abreibung, Lakers werfen Sieg weg, Sixers ausgebuht",
+"datum": "2026-12-11",
+"typ": "Article",
+"text": ""
 }
 ],
 "spiele": {
@@ -4930,14 +4937,14 @@
 "2026-12-08": 10,
 "2026-12-09": 32,
 "2026-12-10": 32,
-"2026-12-11": 16
+"2026-12-11": 17
 },
 "Isaiah Hartenstein": {
 "2026-12-07": 2,
 "2026-12-08": 3,
 "2026-12-09": 4,
 "2026-12-10": 3,
-"2026-12-11": 1
+"2026-12-11": 2
 },
 "Hartenstein": {
 "2026-12-07": 1
@@ -5052,7 +5059,8 @@
 "Flagg": {
 "2026-12-07": 1,
 "2026-12-08": 1,
-"2026-12-10": 1
+"2026-12-10": 1,
+"2026-12-11": 1
 },
 "Final Four": {
 "2026-12-07": 1,

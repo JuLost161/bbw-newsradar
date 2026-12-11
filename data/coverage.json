@@ -7000,5 +7000,46 @@
 "C": 0
 },
 "score": 32
+},
+{
+"id": "06d670e1fb",
+"t": "2026-12-11T06:45:45.299650+00:00",
+"title": "Franz Wagner finishes through contact, 12/10/2026",
+"bbw": "Orlando Magic - Gala von Neuzugang reicht nicht: Siegesserie reißt gegen die Bulls",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yahoo Sports",
+"ger:Franz Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 6,
+"C": 15
+},
+"score": 73
+},
+{
+"id": "f7c23063a4",
+"t": "2026-12-11T06:45:45.299650+00:00",
+"title": "Heat beat Cavs by 50 for 2nd-largest win in team history",
+"bbw": "Heat verpassen Cavs brutale Abreibung, Lakers werfen Sieg weg, Sixers ausgebuht",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:theScore"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 6,
+"C": 6
+},
+"score": 26
 }
 ]
