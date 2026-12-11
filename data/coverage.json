@@ -7626,5 +7626,27 @@
 "C": 0
 },
 "score": 26
+},
+{
+"id": "e5220321a6",
+"t": "2026-12-11T19:04:12.468021+00:00",
+"title": "Komentari na vest Jokić odigrao drugu najgoru utakmicu u karijeri, Gordon se drao na njega (VIDEO)",
+"bbw": "NBA - Streit zwischen Nikola Jokic und Aaron Gordon bei den Denver Nuggets: \"Zeigen nicht die nötige Reife\"",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Mozzart Sport",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 26
 }
 ]
