@@ -7498,5 +7498,46 @@
 "C": 6
 },
 "score": 25
+},
+{
+"id": "ed1bbf36dd",
+"t": "2026-12-11T16:55:28.765381+00:00",
+"title": "Sean Sweeney Gets Honest After Orlando Magic Fall to 1-7 at Home",
+"bbw": "Orlando Magic - Gala von Neuzugang reicht nicht: Siegesserie reißt gegen die Bulls",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yahoo Sports"
+],
+"parts": {
+"G": 16,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 6,
+"C": 15
+},
+"score": 63
+},
+{
+"id": "d1edd6aea7",
+"t": "2026-12-11T16:55:28.765381+00:00",
+"title": "New Anthony Davis Trade Rumors Reveal Mystery Teams 'Lurking' in Wizards Talks amid Hawks Buzz",
+"bbw": "NBA - Nächster Interessent für Anthony Davis: Neues Team bringt sich wohl in Stellung",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Bleacher Report",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 7,
+"C": 6
+},
+"score": 47
 }
 ]
