@@ -4206,6 +4206,34 @@
 "datum": "2026-12-11",
 "typ": "Article",
 "text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/mbc-verstaerkt-sich-mit-montenegrischen-nationalspieler-popovic-1280205",
+"title": "MBC verstärkt sich mit montenegrischen Nationalspieler Popovic",
+"datum": "2026-12-11",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/streit-zwischen-jokic-und-gordon-zeigen-nicht-die-noetige-reife-1280208",
+"title": "Streit zwischen Jokic und Gordon: \"Zeigen nicht die nötige Reife\"",
+"datum": "2026-12-11",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/stadt-gibt-gruenes-licht-telekom-dome-in-bonn-soll-erweitert-werden-1280225",
+"title": "Stadt gibt grünes Licht: Telekom Dome in Bonn soll erweitert werden",
+"datum": "2026-12-11",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/streit-bei-hapoel-eskaliert-star-guard-micic-verlaesst-team-1280238",
+"title": "Streit bei Hapoel eskaliert: Star-Guard Micic verlässt Team",
+"datum": "2026-12-11",
+"typ": "Article",
+"text": ""
 }
 ],
 "spiele": {
@@ -5250,7 +5278,7 @@
 "2026-12-08": 10,
 "2026-12-09": 11,
 "2026-12-10": 14,
-"2026-12-11": 13
+"2026-12-11": 14
 },
 "ProA": {
 "2026-12-08": 1,
@@ -5350,7 +5378,7 @@
 "2026-12-11": 10
 },
 "Magic Johnson": {
-"2026-12-11": 4
+"2026-12-11": 5
 },
 "Dwight Howard": {
 "2026-12-11": 2
@@ -5368,10 +5396,10 @@
 "2026-12-11": 3
 },
 "Kobe Bryant": {
-"2026-12-11": 3
+"2026-12-11": 4
 },
 "Hall of Fame": {
-"2026-12-11": 2
+"2026-12-11": 3
 }
 },
 "team_lage": {

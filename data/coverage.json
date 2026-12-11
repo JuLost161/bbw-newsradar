@@ -7776,5 +7776,27 @@
 "C": 6
 },
 "score": 37
+},
+{
+"id": "ef896942c4",
+"t": "2026-12-11T21:50:54.985575+00:00",
+"title": "(VIDEO) Panathinaikos prekinuo crni niz, Isaac Bonga na MVP nivou",
+"bbw": "Bonga überragend: Panathinaikos beendet Horrorserie gegen Olympiakos",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:Basketball Sphere",
+"ger:Bonga",
+"ger:Isaac Bonga"
+],
+"parts": {
+"G": 26,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 26
 }
 ]
