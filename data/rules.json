@@ -447,8 +447,8 @@
    "title:and-1",
    "title:Highlight"
   ],
-  "points": 10.0,
-  "reason": "Einordnungen zu Isaiah Hartensteins Rolle bei OKC bekamen Note 2 (25 Punkte zu niedrig) und wurden als eigene Geschichte umgesetzt.",
+  "points": 15.0,
+  "reason": "Einordnungen zu Isaiah Hartensteins Rolle bei OKC bekamen Note 2 und lagen 25 Punkte zu niedrig; sie wurden als eigene Geschichte umgesetzt.",
   "kind": "news"
  },
  {
@@ -495,6 +495,32 @@
  },
  {
   "if": [
+   "ger:Christian Anderson"
+  ],
+  "unless": [
+   "title:Highlight",
+   "title:Highlights",
+   "title:dunk"
+  ],
+  "points": 6.0,
+  "reason": "Christian Anderson wurde als 'deutsches Dilemma der Hornets' neben Schröder umgesetzt; Naz Reids Forderung an ihn lief unter den meistgelesenen Artikeln.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "comp:EuroCup/BCL/FEC",
+   "ger:*"
+  ],
+  "unless": [
+   "title:game log",
+   "type:Spielbericht"
+  ],
+  "points": 8.0,
+  "reason": "Auszeichnungen deutscher Spieler im Europapokal (Kayil und Herkenhoff im BCL-Team der Woche) bekamen Note 2, lagen 18 Punkte zu niedrig und wurden umgesetzt.",
+  "kind": "news"
+ },
+ {
+  "if": [
    "src:HoopsHype",
    "title::"
   ],
@@ -530,6 +556,49 @@
   ],
   "points": 6.0,
   "reason": "Meldungen über Interessenten im Trade-Poker (z. B. 'leading suitors for Anthony Davis') wurden aus Dutzenden Quellen umgesetzt, auch ohne das Wort 'trade'.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "comp:NBA",
+   "title:trade"
+  ],
+  "unless": [
+   "type:Spiel",
+   "title:Highlight",
+   "title:Highlights",
+   "title:block"
+  ],
+  "points": 4.0,
+  "reason": "Trade-Planungen von Teams lagen zu niedrig (Bulls vor der Deadline Note 3, 17 Punkte; Warriors Note 2, 10 Punkte); Trade-Gerüchte um Davis und Naz Reid wurden v",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "title:Naz Reid"
+  ],
+  "unless": [
+   "title:Highlight",
+   "title:Highlights",
+   "title:dunk"
+  ],
+  "points": 6.0,
+  "reason": "Der Trade-Wunsch von Schröders Teamkollege Naz Reid wurde aus vielen Quellen umgesetzt und lief bei den Lesern.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "title:Wembanyama"
+  ],
+  "unless": [
+   "title:Highlight",
+   "title:Highlights",
+   "title:Live",
+   "title:LIVE",
+   "title:dunk"
+  ],
+  "points": 5.0,
+  "reason": "Aussagen über Wembanyama sind ein Leserhit (Tony Allens Kritik Note 2, 14 Punkte zu niedrig, Rang 1); Lob von Iisalo, Nowitzki und Garnett wurde vielfach umgese",
   "kind": "news"
  },
  {
@@ -596,64 +665,6 @@
   "unless": [],
   "points": 8.0,
   "reason": "Der Verkauf der Lakers-Anteile der Familie Buss bekam Note 2 (22 Punkte zu niedrig) und wurde aus mehreren Quellen umgesetzt.",
-  "kind": "news"
- },
- {
-  "if": [
-   "title:Jontay Porter"
-  ],
-  "unless": [],
-  "points": 8.0,
-  "reason": "Der Wettskandal um Jontay Porter bekam Note 2, wurde umgesetzt und lief unter den meistgelesenen Artikeln.",
-  "kind": "news"
- },
- {
-  "if": [
-   "comp:NBA",
-   "title:gambling"
-  ],
-  "unless": [
-   "title:Jontay Porter",
-   "title:Highlight",
-   "title:Highlights"
-  ],
-  "points": 6.0,
-  "reason": "Wettskandale in der NBA sind ein Leserthema: Porters Wettsucht (Note 2, Leser-Top-10) und Malik Beasleys Geständnis wurden umgesetzt.",
-  "kind": "news"
- },
- {
-  "if": [
-   "comp:NBA",
-   "title:Trump"
-  ],
-  "unless": [],
-  "points": 6.0,
-  "reason": "Die Knicks-Geschichte um Trump und den Meisterring wurde aus vier Quellen umgesetzt.",
-  "kind": "news"
- },
- {
-  "if": [
-   "title:Dylan Harper"
-  ],
-  "unless": [
-   "title:Highlight",
-   "title:Highlights"
-  ],
-  "points": 6.0,
-  "reason": "Dylan Harper ist ein Thema der Redaktion: eigene Analyse ('Das zweite Alien', Note 1) und seine Verletzung wurde aus mehreren Quellen umgesetzt.",
-  "kind": "news"
- },
- {
-  "if": [
-   "title:Wemby"
-  ],
-  "unless": [
-   "title:Highlight",
-   "title:Highlights",
-   "title:Live"
-  ],
-  "points": 6.0,
-  "reason": "Aussagen über Wembanyama sind ein Leserhit: Tony Allens Kritik bekam Note 2 und war Rang 1, Iisalos und Nowitzkis Lob wurden aus vielen Quellen umgesetzt.",
   "kind": "news"
  }
 ]

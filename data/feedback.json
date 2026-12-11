@@ -7616,6 +7616,39 @@
 "removed": null,
 "reasons": null,
 "ki": null
+},
+{
+"mid": "umg-sug-th-tm-clevelandcavaliers-kr",
+"t": 1796963043,
+"id": "th-tm-clevelandcavaliers-kr",
+"kind": "thema",
+"grade": 4,
+"label": null,
+"comment": "",
+"feat": [
+"typ:team",
+"fmt:Analyse",
+"team:Cleveland Cavaliers",
+"comp:NBA",
+"lage:krise",
+"ger:Johann Grunloh",
+"ger:Johann Grünloh",
+"tag:werktag",
+"phase:hauptrunde",
+"tag:nba-frei",
+"phase:hauptrunde|typ:team",
+"phase:hauptrunde|fmt:Analyse",
+"phase:hauptrunde|comp:NBA",
+"tag:nba-frei|fmt:Analyse",
+"news:heiss"
+],
+"parts": {},
+"title": "Cavaliers bei 10-13: Warum der Favorit nicht in Tritt kommt",
+"score": null,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
 }
 ]
 }

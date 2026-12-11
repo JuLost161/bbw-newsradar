@@ -325,19 +325,67 @@
  },
  {
   "day": "2026-12-11",
-  "at": "2026-12-11T00:18+01:00",
+  "at": "2026-12-11T05:18+01:00",
   "comments": 59,
-  "grades": 88,
+  "grades": 93,
   "covered": 205,
   "findings": [
-   "Alles rund um NBA Europe und die Verhandlungen mit der EuroLeague lag 12 bis 33 Punkte zu niedrig; die Redaktion sieht solche Artikel derzeit mindestens bei Note 3.",
-   "Außergewöhnliche Geschichten abseits des Spiels – der Fan-Sturz in Cleveland, Patty Mills' Visa-Probleme, Currys Sohn als Jamal-Cain-Fan – lagen 23 bis 29 Punkte zu niedrig.",
-   "Liga-Themen wie Seattle-Rückkehr, Las-Vegas-Expansion, der Buss-Verkauf und TV-Quoten bekamen Note 2 und lagen rund 20 Punkte zu niedrig; sie wurden mehrfach umgesetzt.",
-   "Veraltete Inhalte werden auch bei deutschem Bezug gestrichen: Franz Wagners Player-of-the-Week-Meldung, Theis' Wechsel von vor einem halben Jahr, Schröders längst beendeter Ausfall und ein Monate alter Moritz-Wagner-Clip",
-   "Das Trade-Poker um Anthony Davis wurde aus über 40 Quellen aufgegriffen, während Live-Ticker, Vorberichte, Statistikseiten und Spielclips konsequent gestrichen wurden."
+   "Das Ringen zwischen NBA Europe und EuroLeague ist ein Top-Thema: Das Exklusivstück von The Athletic bekam Note 1 und lag 33 Punkte zu niedrig, selbst Nebenstimmen wie Fenerbahces GM bekamen Note 3.",
+   "Liga-Business wird deutlich unterschätzt: NBA-Expansion nach Seattle, der Quoteneinbruch bei TNT und die Zukunft von 'Inside the NBA' bekamen Note 2 und lagen 22 bis 29 Punkte zu niedrig.",
+   "Außergewöhnliche Geschichten zählen auch ohne Stars: Der Sturz eines Cavs-Fans, Patty Mills' Visa-Problem und Currys Sohn als Jamal-Cain-Fan bekamen Note 2 und lagen 23 bis 29 Punkte zu niedrig.",
+   "Veraltete Meldungen werden konsequent gestrichen, auch mit Deutschland-Bezug: Franz Wagners längst verarbeitete Auszeichnung, der halbe Jahr alte Theis-Wechsel und Schröders bereits beendeter Ausfall flogen raus.",
+   "Clips, Live-Stände, Vorberichte und Statistikseiten bleiben durchweg Note 6, während Einordnungen zu deutschen NBA-Profis wie Hartenstein Note 2 bekommen."
   ],
-  "added": [],
-  "removed": [],
-  "changed": []
+  "added": [
+   {
+    "points": 6.0,
+    "reason": "Christian Anderson wurde als 'deutsches Dilemma der Hornets' neben Schröder umgesetzt; Naz Reids Forderung an ihn lief unter den meistgelesenen Artikeln."
+   },
+   {
+    "points": 8.0,
+    "reason": "Auszeichnungen deutscher Spieler im Europapokal (Kayil und Herkenhoff im BCL-Team der Woche) bekamen Note 2, lagen 18 Punkte zu niedrig und wurden umgesetzt."
+   },
+   {
+    "points": 4.0,
+    "reason": "Trade-Planungen von Teams lagen zu niedrig (Bulls vor der Deadline Note 3, 17 Punkte; Warriors Note 2, 10 Punkte); Trade-Gerüchte um Davis und Naz Reid wurden v"
+   },
+   {
+    "points": 6.0,
+    "reason": "Der Trade-Wunsch von Schröders Teamkollege Naz Reid wurde aus vielen Quellen umgesetzt und lief bei den Lesern."
+   },
+   {
+    "points": 5.0,
+    "reason": "Aussagen über Wembanyama sind ein Leserhit (Tony Allens Kritik Note 2, 14 Punkte zu niedrig, Rang 1); Lob von Iisalo, Nowitzki und Garnett wurde vielfach umgese"
+   }
+  ],
+  "removed": [
+   {
+    "points": 8.0,
+    "reason": "Der Wettskandal um Jontay Porter bekam Note 2, wurde umgesetzt und lief unter den meistgelesenen Artikeln."
+   },
+   {
+    "points": 6.0,
+    "reason": "Wettskandale in der NBA sind ein Leserthema: Porters Wettsucht (Note 2, Leser-Top-10) und Malik Beasleys Geständnis wurden umgesetzt."
+   },
+   {
+    "points": 6.0,
+    "reason": "Die Knicks-Geschichte um Trump und den Meisterring wurde aus vier Quellen umgesetzt."
+   },
+   {
+    "points": 6.0,
+    "reason": "Dylan Harper ist ein Thema der Redaktion: eigene Analyse ('Das zweite Alien', Note 1) und seine Verletzung wurde aus mehreren Quellen umgesetzt."
+   },
+   {
+    "points": 6.0,
+    "reason": "Aussagen über Wembanyama sind ein Leserhit: Tony Allens Kritik bekam Note 2 und war Rang 1, Iisalos und Nowitzkis Lob wurden aus vielen Quellen umgesetzt."
+   }
+  ],
+  "changed": [
+   {
+    "reason": "Einordnungen zu Isaiah Hartensteins Rolle bei OKC bekamen Note 2 und lagen 25 Punkte zu niedrig; sie wurden als eigene Geschichte umgesetzt.",
+    "from": 10.0,
+    "points": 15.0
+   }
+  ]
  }
 ]
