@@ -7418,5 +7418,25 @@
 "C": 15
 },
 "score": 55
+},
+{
+"id": "ae27503d6b",
+"t": "2026-12-11T14:32:01.852638+00:00",
+"title": "Zalgiris co-owner makes honest reaction after Masiulis exit",
+"bbw": "EuroLeague - Reaktion auf sportliche Talfahrt bei Zalgiris Kaunas: Trainer Masiulis zurückgetreten",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 0
+},
+"score": 22
 }
 ]

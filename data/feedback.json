@@ -1,5 +1,5 @@
 {
-"since": 1796992967,
+"since": 1796999480,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -7849,6 +7849,34 @@
 },
 "title": "Maccabi : amende de 10 000 dollars pour Daniel Theis",
 "score": 37,
+"done": true,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "uUifOg4LH3TJ",
+"t": 1796999480,
+"id": "ae27503d6b",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0.0,
+"K": 11.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 8.0,
+"C": 6.0
+},
+"title": "Zalgiris co-owner makes honest reaction after Masiulis exit",
+"score": 40,
 "done": true,
 "removed": null,
 "reasons": null,
