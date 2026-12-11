@@ -7355,5 +7355,26 @@
 "C": 6
 },
 "score": 26
+},
+{
+"id": "8e5b44e2cd",
+"t": "2026-12-11T13:15:47.949820+00:00",
+"title": "Versuchter Mord! Sohn von Dwyane Wade angeklagt",
+"bbw": "Sohn von NBA-Legende Dwyane Wade wegen versuchten Mordes angeklagt",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:SPORT1",
+"star:Dwyane Wade"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 7,
+"Q": 6,
+"C": 0
+},
+"score": 27
 }
 ]
