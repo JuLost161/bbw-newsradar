@@ -4080,6 +4080,20 @@
 "datum": "2026-12-10",
 "typ": "Article",
 "text": "Isaiah Stewart von den Memphis Grizzlies muss nach seinem Auftritt im Halbfinale des NBA Cups keine Sperre absitzen. Die Liga belegt den bereits mehrfach gesperrten Center aber mit einer saftigen Geldstrafe."
+},
+{
+"url": "bbw:1279903",
+"title": "Auflösungserscheinungen in Mailand: Bayerns Krise verschärft sich",
+"datum": "2026-12-11",
+"typ": "FixtureReport",
+"text": "Der FC Bayern kommt in der Euroleague nicht aus der Krise. Bei Armani Olimpia Mailand kassierten die Münchner nach Pleiten gegen Maccabi und Paris eine deutliche Niederlage, Moses Wright und Leandro Bolmaro trugen die Italiener zum fünften Sieg in Folge."
+},
+{
+"url": "bbw:1279988",
+"title": "Slapstick-\"Eigenkorb\" und Wright-Dominanz: Mailand lässt Bayern keine Chance",
+"datum": "2026-12-11",
+"typ": "VideoTeaser",
+"text": "EA7 Emporio Armani Mailand hat gegen den FC Bayern München den fünften Sieg in Folge eingefahren. Der deutsche Vizemeister fand defensiv mal wieder keine Antworten."
 }
 ],
 "spiele": {
@@ -4260,11 +4274,11 @@
 },
 "espn-nba-401937113": {
 "datum": "2026-12-11",
-"gs": 3.9,
+"gs": 4.6,
 "pts": 4,
 "comp": "NBA",
 "team": "Oklahoma City Thunder",
-"text": "4 Pkt, 6 Reb, 0 Ast, 2/4 FG, 0/1 Dreier in 15 Min."
+"text": "4 Pkt, 6 Reb, 1 Ast, 2/4 FG, 0/1 Dreier in 17 Min."
 }
 },
 "Sananda Fru": {
@@ -4566,7 +4580,7 @@
 "pts": 4,
 "comp": "NCAA",
 "team": "Loyola Chicago Ramblers",
-"text": "4 Pkt, 1 Reb, 0 Ast, 2/5 FG, 0/2 Dreier in 11 Min."
+"text": "4 Pkt, 1 Reb, 0 Ast, 2/5 FG, 0/2 Dreier in 13 Min."
 }
 },
 "Amon Dörries": {
@@ -4941,7 +4955,7 @@
 "2026-12-08": 6,
 "2026-12-09": 4,
 "2026-12-10": 5,
-"2026-12-11": 3
+"2026-12-11": 4
 },
 "Jokić": {
 "2026-12-07": 1
