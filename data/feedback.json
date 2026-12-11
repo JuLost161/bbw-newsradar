@@ -1,5 +1,5 @@
 {
-"since": 1796973170,
+"since": 1796984320,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -7707,6 +7707,123 @@
 "removed": null,
 "reasons": null,
 "ki": null
+},
+{
+"mid": "pysGjTKW5pqo",
+"t": 1796984109,
+"id": "dac31174c1",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:BasketEurope.com",
+"ger:Daniel Theis"
+],
+"parts": {
+"G": 28.0,
+"K": 11.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 4.0,
+"C": 0.0
+},
+"title": "Maccabi Tel-Aviv : Daniel Theis puni pour être rentré en retard des Etats-Unis",
+"score": 36,
+"done": true,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "OsL2GpaApjOG",
+"t": 1796984121,
+"id": "ebbee9d0fd",
+"kind": "news",
+"grade": 1,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Sports Illustrated | DE",
+"ger:Nowitzki"
+],
+"parts": {
+"G": 30.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 4.0,
+"C": 0.0,
+"R": 3.0
+},
+"title": "Dirk Nowitzki im Interview: Sein Leben nach der NBA",
+"score": 85,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": 1
+},
+{
+"mid": "IQSPDaxu7gtw",
+"t": 1796984319,
+"id": "7ce748676b",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "ein Trade ist immer mindestens Note 2, Porter Jr. als ehemaliger NBA-Champion hat nochmal eine höhere Relevanz",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:FantasyPros"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 20.0,
+"S": 0.0,
+"Q": 4.0,
+"C": 15.0,
+"R": 8.0
+},
+"title": "Terance Mann traded to Pelicans",
+"score": 59,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": 2
+},
+{
+"mid": "t7JwTA3W3r7b",
+"t": 1796984320,
+"id": "7ce748676b",
+"kind": "news",
+"grade": 2,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:FantasyPros"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 20.0,
+"S": 0.0,
+"Q": 4.0,
+"C": 15.0,
+"R": 8.0
+},
+"title": "Terance Mann traded to Pelicans",
+"score": 59,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": 2
 }
 ]
 }

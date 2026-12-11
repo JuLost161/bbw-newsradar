@@ -433,7 +433,7 @@
    "title:jam"
   ],
   "points": 15.0,
-  "reason": "Laut Redaktion ist alles zu Dennis Schröder sehr relevant: Seine Rückkehr-Meldung bekam Note 1 und lag 26 Punkte zu niedrig, sein Comeback und Gerüchte um Teamk",
+  "reason": "Laut Redaktion ist alles zu Dennis Schröder sehr relevant: Seine Rückkehr-Meldung bekam Note 1 und lag 26 Punkte zu niedrig.",
   "kind": "news"
  },
  {
@@ -476,7 +476,7 @@
    "title:dunk"
   ],
   "points": 6.0,
-  "reason": "Hannes Steinbach ist laut Redaktion ein sehr relevanter deutscher Youngster und lief zweimal unter den meistgelesenen Artikeln (Rang 2 und 5).",
+  "reason": "Hannes Steinbach ist laut Redaktion ein sehr relevanter deutscher Youngster und lief mehrfach unter den meistgelesenen Artikeln.",
   "kind": "news"
  },
  {
@@ -542,7 +542,7 @@
    "title:dunk"
   ],
   "points": 6.0,
-  "reason": "Dejounte Murray ist nach seinem Trade ein Thema: Sein starkes Zitat zu Charakter-Gerüchten bekam Note 2, sein Suns-Debüt Note 3, beide lagen zu niedrig.",
+  "reason": "Dejounte Murray ist nach seinem Trade ein Thema: Sein starkes Zitat bekam Note 2, sein Suns-Debüt Note 3, beide lagen zu niedrig.",
   "kind": "news"
  },
  {
@@ -555,7 +555,7 @@
    "title:Highlights"
   ],
   "points": 6.0,
-  "reason": "Meldungen über Interessenten im Trade-Poker (z. B. 'leading suitors for Anthony Davis') wurden aus Dutzenden Quellen umgesetzt, auch ohne das Wort 'trade'.",
+  "reason": "Meldungen über Interessenten im Trade-Poker (z. B. 'leading suitors for Anthony Davis') wurden aus Dutzenden Quellen umgesetzt.",
   "kind": "news"
  },
  {
@@ -569,8 +569,8 @@
    "title:Highlights",
    "title:block"
   ],
-  "points": 4.0,
-  "reason": "Trade-Planungen von Teams lagen zu niedrig (Bulls vor der Deadline Note 3, 17 Punkte; Warriors Note 2, 10 Punkte); Trade-Gerüchte um Davis und Naz Reid wurden v",
+  "points": 6.0,
+  "reason": "Laut Redaktion ist ein Trade immer mindestens Note 2 (Pelicans-Nets-Trade Note 1, 17 Punkte zu niedrig); Trade-Planungen und Gerüchte um Davis und Naz Reid wurd",
   "kind": "news"
  },
  {
@@ -598,7 +598,7 @@
    "title:dunk"
   ],
   "points": 5.0,
-  "reason": "Aussagen über Wembanyama sind ein Leserhit (Tony Allens Kritik Note 2, 14 Punkte zu niedrig, Rang 1); Lob von Iisalo, Nowitzki und Garnett wurde vielfach umgese",
+  "reason": "Aussagen über Wembanyama sind ein Leserhit (Tony Allens Kritik Note 2, Rang 1); Lob von Iisalo, Nowitzki und Garnett wurde vielfach umgesetzt.",
   "kind": "news"
  },
  {
@@ -628,7 +628,7 @@
   ],
   "unless": [],
   "points": 6.0,
-  "reason": "Persönliche Rückblicke mit O-Tönen (Draymond Green über Poole, Franz Wagner über 'Fourth Quarter Franz', Curry über seine Rückkehr) wurden mehrfach umgesetzt.",
+  "reason": "Persönliche Rückblicke mit O-Tönen (Green über Poole, Franz Wagner, Curry) wurden mehrfach umgesetzt.",
   "kind": "news"
  },
  {
@@ -654,7 +654,7 @@
    "title:jam"
   ],
   "points": 5.0,
-  "reason": "Außergewöhnliche und kuriose Geschichten (Green über den Poole-Faustschlag, Porters Wettsucht) wurden mehrfach umgesetzt; ähnliche Kuriositäten wie Patty Mills'",
+  "reason": "Außergewöhnliche und kuriose Geschichten (Green über den Poole-Faustschlag, Porters Wettsucht, Patty Mills' Visaprobleme) wurden mehrfach umgesetzt.",
   "kind": "news"
  },
  {
