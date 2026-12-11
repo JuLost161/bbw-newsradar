@@ -1,5 +1,5 @@
 {
-"since": 1796984320,
+"since": 1796992967,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -7824,6 +7824,35 @@
 "removed": null,
 "reasons": null,
 "ki": 2
+},
+{
+"mid": "ldj2s3ijQuwv",
+"t": 1796992967,
+"id": "2c8a5b95fa",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:BasketEurope.com",
+"ger:Daniel Theis"
+],
+"parts": {
+"G": 28.0,
+"K": 11.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 4.0,
+"C": 0.0
+},
+"title": "Maccabi : amende de 10 000 dollars pour Daniel Theis",
+"score": 37,
+"done": true,
+"removed": null,
+"reasons": null,
+"ki": null
 }
 ]
 }

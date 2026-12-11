@@ -7292,5 +7292,26 @@
 "C": 15
 },
 "score": 59
+},
+{
+"id": "4bce46a21e",
+"t": "2026-12-11T12:52:47.198787+00:00",
+"title": "How Victor Wembanyama is separating himself in NBA MVP race",
+"bbw": "NBA - Eine neue Dimension der Dominanz: So historisch ist Victor Wembanyamas Saison",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:USA Today",
+"star:Wembanyama"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 34
 }
 ]
