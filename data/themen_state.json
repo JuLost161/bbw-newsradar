@@ -4047,8 +4047,8 @@
 "text": "Die Dallas Mavericks sind überraschend gut in die Saison gestartet und dürfen sich durchaus Hoffnungen auf die Playoffs machen. Der Umbruch ist dabei noch gar nicht abgeschlossen, womöglich könnten sich die Texaner bald sogar noch einmal verstärken."
 },
 {
-"url": "https://www.basketball-world.news/artikel/wer-zeigt-bayern-gegen-mailand-heute-live-im-tv-und-stream-1279890",
-"title": "Wer zeigt Bayern gegen Mailand heute live im TV und Stream?",
+"url": "https://www.basketball-world.news/artikel/wer-zeigt-bayern-gegen-mailand-jetzt-live-im-tv-und-stream-1279890",
+"title": "Wer zeigt Bayern gegen Mailand jetzt live im TV und Stream?",
 "datum": "2026-12-10",
 "typ": "Article",
 "text": "Der FC Bayern Basketball gastiert am 16. Spieltag der EuroLeague bei EA7 Emporio Armani Mailand. Tip-off ist am Donnerstag, 10. Dezember 2026, um 20:30 Uhr. Alle Infos zur Übertragung im TV und Stream, zu Sendebeginn und Kommentator sowie zur Ausgangslage im Tabellenkeller."
@@ -4065,21 +4065,21 @@
 "title": "Personalsorgen vor dem Cup-Finale: Spurs mehrere Wochen ohne Johnson",
 "datum": "2026-12-10",
 "typ": "Article",
-"text": ""
+"text": "Die San Antonio Spurs müssen im Finale des NBA Cups gegen die Boston Celtics auf Keldon Johnson verzichten. Der amtierende Sixth Man of the Year fällt mit einer Oberschenkelverletzung wochenlang aus - und er ist nicht der einzige Wackelkandidat."
 },
 {
 "url": "https://www.basketball-world.news/artikel/bcl-team-der-woche-kayil-und-herkenhoff-nach-dreier-galas-ausgezeichnet-1279932",
 "title": "BCL-Team der Woche: Kayil und Herkenhoff nach Dreier-Galas ausgezeichnet",
 "datum": "2026-12-10",
 "typ": "Article",
-"text": ""
+"text": "Gleich zwei deutsche Spieler haben es ins Team der Woche der Basketball Champions League geschafft. Jack Kayil von Alba Berlin und Philipp Herkenhoff von Rasta Vechta werden für ihre Auftritte am vorletzten Spieltag der Gruppenphase geehrt."
 },
 {
 "url": "https://www.basketball-world.news/artikel/nach-ausraster-gegen-referee-grizzlies-center-stewart-kommt-mit-geldstrafe-davon-1279944",
 "title": "Nach Ausraster gegen Referee: Grizzlies-Center Stewart kommt mit Geldstrafe davon",
 "datum": "2026-12-10",
 "typ": "Article",
-"text": ""
+"text": "Isaiah Stewart von den Memphis Grizzlies muss nach seinem Auftritt im Halbfinale des NBA Cups keine Sperre absitzen. Die Liga belegt den bereits mehrfach gesperrten Center aber mit einer saftigen Geldstrafe."
 }
 ],
 "spiele": {
@@ -4110,11 +4110,11 @@
 },
 "espn-nba-401937108": {
 "datum": "2026-12-11",
-"gs": 0.3,
-"pts": 2,
+"gs": 3.3,
+"pts": 5,
 "comp": "NBA",
 "team": "Orlando Magic",
-"text": "2 Pkt, 0 Reb, 0 Ast, 1/3 FG, 0/1 Dreier in 6 Min."
+"text": "5 Pkt, 1 Reb, 0 Ast, 2/4 FG, 1/2 Dreier in 13 Min."
 }
 },
 "Franz Wagner": {
@@ -4144,11 +4144,11 @@
 },
 "espn-nba-401937108": {
 "datum": "2026-12-11",
-"gs": 2.3,
-"pts": 4,
+"gs": 9.3,
+"pts": 13,
 "comp": "NBA",
 "team": "Orlando Magic",
-"text": "4 Pkt, 1 Reb, 3 Ast, 2/6 FG, 0/1 Dreier in 12 Min."
+"text": "13 Pkt, 2 Reb, 3 Ast, 6/11 FG, 0/2 Dreier in 18 Min."
 }
 },
 "Hannes Steinbach": {
@@ -4612,7 +4612,7 @@
 "pts": 2,
 "comp": "NCAA",
 "team": "Iowa State Cyclones",
-"text": "2 Pkt, 1 Reb, 0 Ast, 1/1 FG in 6 Min."
+"text": "2 Pkt, 1 Reb, 0 Ast, 1/1 FG in 8 Min."
 }
 },
 "Declan Duru Jr.": {
@@ -4698,11 +4698,11 @@
 },
 "espn-nba-401937107": {
 "datum": "2026-12-11",
-"gs": -1.0,
-"pts": 0,
+"gs": -1.1,
+"pts": 1,
 "comp": "NBA",
 "team": "Charlotte Hornets",
-"text": "0 Pkt, 0 Reb, 1 Ast, 0/1 FG, 0/1 Dreier in 5 Min."
+"text": "1 Pkt, 0 Reb, 1 Ast, 0/2 FG, 0/2 Dreier in 9 Min."
 }
 },
 "Christian Anderson": {
@@ -4724,11 +4724,11 @@
 },
 "espn-nba-401937107": {
 "datum": "2026-12-11",
-"gs": 0.2,
+"gs": -0.5,
 "pts": 2,
 "comp": "NBA",
 "team": "Charlotte Hornets",
-"text": "2 Pkt, 0 Reb, 0 Ast, 1/2 FG, 0/1 Dreier in 6 Min."
+"text": "2 Pkt, 0 Reb, 0 Ast, 1/3 FG, 0/2 Dreier in 7 Min."
 }
 },
 "Ismet Akpinar": {
@@ -4888,7 +4888,7 @@
 "2026-12-08": 27,
 "2026-12-09": 26,
 "2026-12-10": 21,
-"2026-12-11": 8
+"2026-12-11": 10
 },
 "Franz Wagner": {
 "2026-12-07": 3,
@@ -5015,7 +5015,7 @@
 "2026-12-08": 4,
 "2026-12-09": 14,
 "2026-12-10": 2,
-"2026-12-11": 1
+"2026-12-11": 2
 },
 "Flagg": {
 "2026-12-07": 1,
