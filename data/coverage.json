@@ -7228,5 +7228,26 @@
 "C": 0
 },
 "score": 33
+},
+{
+"id": "a35193cd7a",
+"t": "2026-12-11T09:40:06.004353+00:00",
+"title": "Miami senza pietà: Cleveland travolta al ritorno di Giannis",
+"bbw": "\"Müssen alles hinterfragen\": Cavs kündigen große Veränderungen an",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Sportando",
+"star:Giannis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 7,
+"C": 15
+},
+"score": 55
 }
 ]
