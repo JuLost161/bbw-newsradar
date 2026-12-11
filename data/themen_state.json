@@ -4314,11 +4314,11 @@
 },
 "el-E2026-160": {
 "datum": "2026-12-11",
-"gs": 18.4,
+"gs": 19.3,
 "pts": 16,
 "comp": "EuroLeague",
 "team": "PANATHINAIKOS AKTOR ATHENS",
-"text": "16 Pkt, 4 Reb, 2 Ast, 6/7 FG, 4/4 Dreier in 18 Min."
+"text": "16 Pkt, 6 Reb, 3 Ast, 6/7 FG, 4/4 Dreier in 23 Min."
 }
 },
 "Christian Sengfelder": {
@@ -4942,11 +4942,11 @@
 "Daniel Theis": {
 "el-E2026-158": {
 "datum": "2026-12-11",
-"gs": 2.2,
+"gs": 3.1,
 "pts": 3,
 "comp": "EuroLeague",
 "team": "MACCABI RAPYD TEL AVIV",
-"text": "3 Pkt, 3 Reb, 1 Ast, 1/2 FG in 07 Min."
+"text": "3 Pkt, 4 Reb, 1 Ast, 1/2 FG in 09 Min."
 }
 }
 },
@@ -4956,7 +4956,7 @@
 "2026-12-08": 1,
 "2026-12-09": 3,
 "2026-12-10": 4,
-"2026-12-11": 3
+"2026-12-11": 4
 },
 "LeBron": {
 "2026-12-07": 12,
@@ -5368,6 +5368,9 @@
 "2026-12-11": 1
 },
 "Kobe Bryant": {
+"2026-12-11": 3
+},
+"Hall of Fame": {
 "2026-12-11": 2
 }
 },
