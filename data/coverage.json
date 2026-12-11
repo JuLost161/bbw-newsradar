@@ -7187,5 +7187,25 @@
 "C": 15
 },
 "score": 66
+},
+{
+"id": "dfc7165784",
+"t": "2026-12-11T08:59:46.192681+00:00",
+"title": "En NBA, les Detroit Pistons s'offrent le choc de la nuit à Philadelphie",
+"bbw": "\"Schlechteste Saisonleistung\": Nurse zählt Sixers an",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:L'Équipe (Basket)"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 15
+},
+"score": 45
 }
 ]
