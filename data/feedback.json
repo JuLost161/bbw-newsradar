@@ -1,5 +1,5 @@
 {
-"since": 1796936818,
+"since": 1796946183,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -7440,6 +7440,62 @@
 "parts": {},
 "title": "Jalen Brunson: Einordnung der Lage",
 "score": null,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "vTZml4Pfj6aH",
+"t": 1796946181,
+"id": "225a188ea3",
+"kind": "news",
+"grade": 1,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Sun"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 4.0,
+"C": 0.0
+},
+"title": "ESPN gives worrying update on Inside the NBA and Charles Barkley's future",
+"score": 33,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "nmERDwN048cf",
+"t": 1796946183,
+"id": "225a188ea3",
+"kind": "news",
+"grade": 2,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Sun"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 4.0,
+"C": 0.0
+},
+"title": "ESPN gives worrying update on Inside the NBA and Charles Barkley's future",
+"score": 33,
 "done": null,
 "removed": null,
 "reasons": null,
