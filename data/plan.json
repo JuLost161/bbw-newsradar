@@ -1134,6 +1134,37 @@
 "notiz": "",
 "links": "",
 "kontakt": ""
+},
+"auto-nd-el-E2026-179": {
+"id": "auto-nd-el-E2026-179",
+"t": 1797030431059,
+"c": 1797030431059,
+"datum": "2026-12-19",
+"titel": "Nachdreh: FC Bayern München – Panathinaikos AKTOR Athens",
+"format": "Nachdreh",
+"artikel": "",
+"ki": "nd-el-E2026-179",
+"feat": [
+"typ:nachdreh",
+"fmt:Nachdreh",
+"comp:EuroLeague",
+"ger:Isaac Bonga",
+"tag:wochenende",
+"phase:hauptrunde",
+"tag:bbl",
+"phase:hauptrunde|typ:nachdreh",
+"phase:hauptrunde|fmt:Nachdreh",
+"phase:hauptrunde|comp:EuroLeague",
+"tag:wochenende|fmt:Nachdreh",
+"tag:bbl|fmt:Nachdreh"
+],
+"verschoben": 0,
+"status": "",
+"autor": "",
+"auto": true,
+"notiz": "",
+"links": "https://sportando.basketball/en/obradovic-on-bonga-after-the-derby-he-made-just-one-mistake-but-i-wont-tell-you-what-it-was/",
+"kontakt": ""
 }
 },
 "since": 1796742626,
