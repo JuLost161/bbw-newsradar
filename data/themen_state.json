@@ -4314,11 +4314,11 @@
 },
 "el-E2026-160": {
 "datum": "2026-12-11",
-"gs": 5.3,
-"pts": 6,
+"gs": 8.7,
+"pts": 8,
 "comp": "EuroLeague",
 "team": "PANATHINAIKOS AKTOR ATHENS",
-"text": "6 Pkt, 1 Reb, 1 Ast, 2/3 FG, 2/2 Dreier in 09 Min."
+"text": "8 Pkt, 2 Reb, 1 Ast, 3/4 FG, 2/2 Dreier in 11 Min."
 }
 },
 "Christian Sengfelder": {
@@ -4942,11 +4942,11 @@
 "Daniel Theis": {
 "el-E2026-158": {
 "datum": "2026-12-11",
-"gs": -0.4,
-"pts": 0,
+"gs": 1.5,
+"pts": 3,
 "comp": "EuroLeague",
 "team": "MACCABI RAPYD TEL AVIV",
-"text": "0 Pkt, 0 Reb, 0 Ast, 0/0 FG in 02 Min."
+"text": "3 Pkt, 3 Reb, 0 Ast, 1/2 FG in 07 Min."
 }
 }
 },
@@ -5098,7 +5098,7 @@
 "2026-12-08": 6,
 "2026-12-09": 4,
 "2026-12-10": 5,
-"2026-12-11": 18
+"2026-12-11": 19
 },
 "Jokić": {
 "2026-12-07": 1
@@ -5231,7 +5231,7 @@
 "Bundestrainer": {
 "2026-12-08": 1,
 "2026-12-09": 1,
-"2026-12-11": 1
+"2026-12-11": 2
 },
 "Weidemann": {
 "2026-12-08": 1,
@@ -5433,6 +5433,9 @@
 "krise": "2026-12-08"
 },
 "Siauliai Basketball": {
+"krise": "2026-12-11"
+},
+"Besiktas Fuzul Istanbul": {
 "krise": "2026-12-11"
 }
 }
