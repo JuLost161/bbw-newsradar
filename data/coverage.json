@@ -6959,5 +6959,25 @@
 "C": 15
 },
 "score": 45
+},
+{
+"id": "c73746b5c0",
+"t": "2026-12-11T05:19:03.954582+00:00",
+"title": "Silver sets NBA Europe qualifiers, addresses EuroLeague: “Never been commercial success”",
+"bbw": "\"Nie ein kommerzieller Erfolg\": Silver schießt gegen die EuroLeague",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:Eurohoops"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 0
+},
+"score": 9
 }
 ]
