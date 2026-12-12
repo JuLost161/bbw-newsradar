@@ -8285,5 +8285,27 @@
 "C": 0
 },
 "score": 23
+},
+{
+"id": "a4c53f984c",
+"t": "2026-12-12T13:13:48.835944+00:00",
+"title": "NBA's new prize for Dunk Contest winner: A trading card worth $1 million",
+"bbw": "NBA ruft großen Preis für Dunk-Contest-Sieger aus - Lockt das die Stars an?",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Athletic",
+"star:Michael Jordan",
+"star:Kobe Bryant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 7,
+"Q": 10,
+"C": 15
+},
+"score": 30
 }
 ]
