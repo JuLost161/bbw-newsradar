@@ -7839,5 +7839,26 @@
 "C": 10
 },
 "score": 31
+},
+{
+"id": "f810dd336e",
+"t": "2026-12-12T01:02:45.804849+00:00",
+"title": "Wizards rumors: Anthony Davis not discussing extension with Washington amid trade rumors",
+"bbw": "NBA - Nächster Interessent für Anthony Davis: Neues Team bringt sich wohl in Stellung",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:ClutchPoints",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 4,
+"C": 15
+},
+"score": 72
 }
 ]
