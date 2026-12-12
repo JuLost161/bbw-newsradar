@@ -4615,11 +4615,11 @@
 },
 "espn-mens-college-basketball-401909746": {
 "datum": "2026-12-12",
-"gs": 12.1,
+"gs": 13.1,
 "pts": 11,
 "comp": "NCAA",
 "team": "Arizona Wildcats",
-"text": "11 Pkt, 2 Reb, 4 Ast, 5/5 FG, 1/1 Dreier in 18 Min."
+"text": "11 Pkt, 2 Reb, 4 Ast, 5/5 FG, 1/1 Dreier in 19 Min."
 }
 },
 "Simonas Lukosius": {
@@ -5288,7 +5288,8 @@
 },
 "BBL": {
 "2026-12-07": 3,
-"2026-12-11": 2
+"2026-12-11": 2,
+"2026-12-12": 1
 },
 "Skyliners": {
 "2026-12-07": 3,
@@ -5419,7 +5420,8 @@
 "Final Four": {
 "2026-12-07": 1,
 "2026-12-10": 3,
-"2026-12-11": 2
+"2026-12-11": 2,
+"2026-12-12": 1
 },
 "Deutschland-Bezug": {
 "2026-12-07": 7,

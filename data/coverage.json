@@ -8515,5 +8515,26 @@
 "C": 10
 },
 "score": 33
+},
+{
+"id": "f217c288d8",
+"t": "2026-12-12T21:02:59.172991+00:00",
+"title": "Wembanyama, la malédiction des finales continue",
+"bbw": "NBA Cup - Wemby fehlt die Hilfe: Abgezockte Celtics besiegen Spurs",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:L'Équipe (Basket)",
+"star:Wembanyama"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 15
+},
+"score": 68
 }
 ]
