@@ -1,197 +1,118 @@
 {
- "date": "2026-12-11",
- "built": "2026-12-11T06:02+01:00",
- "from": "2026-12-10T22:00+01:00",
- "to": "2026-12-11T06:00+01:00",
- "summary": "Isaiah Hartenstein holt beim Thunder-Sieg gegen die Suns 10 Punkte und 12 Rebounds, Franz Wagner verliert mit Orlando trotz 21 Punkten, Karl-Anthony Towns erzielt 33 Punkte.",
+ "date": "2026-12-12",
+ "built": "2026-12-12T06:17+01:00",
+ "from": "2026-12-11T22:00+01:00",
+ "to": "2026-12-12T06:00+01:00",
+ "summary": "Die Celtics gewinnen den NBA Cup 2026 mit Jayson Tatum als MVP, Wembanyama verliert trotz 30 Punkten und 14 Rebounds, Hannes Steinbach siegt mit 29 Punkten für Greensboro.",
  "themes": [
   {
-   "id": "b668173237",
-   "title": "Magic: Paolo Banchero im Fokus möglicher Trade-Überlegungen",
-   "score": 74,
-   "tier": "top",
-   "source": "bsinews.id",
-   "link": "https://bsinews.id/en/magic-banchero-wagner-trade-pressure",
-   "breaking": null,
-   "covered": false
-  },
-  {
-   "id": "700edf3a0b",
-   "title": "Warriors: Draymond Green fehlt gegen Nuggets wegen Nackenverletzung",
+   "id": "f810dd336e",
+   "title": "Wizards und Anthony Davis verhandeln nicht über Vertragsverlängerung",
    "score": 67,
    "tier": "wichtig",
-   "source": "BasketNews.com",
-   "link": "https://basketnews.com/news-261049-warriors-make-brutal-draymond-green-injury-status-change-vs-jokic-nuggets.html",
+   "source": "ClutchPoints",
+   "link": "https://clutchpoints.com/nba/washington-wizards/wizards-rumors-anthony-davis-not-discussing-extension-washington-trade-rumors",
    "breaking": null,
-   "covered": false
+   "covered": true
   },
   {
-   "id": "perf-f477f395",
-   "title": "Isaiah Hartenstein (Oklahoma City Thunder): 10 Punkte, 12 Rebounds bei Sieg gegen Suns",
-   "score": 63,
-   "tier": "wichtig",
-   "source": "ESPN",
-   "link": "https://www.espn.com/nba/game/_/gameId/401937113/thunder-suns",
-   "breaking": null,
-   "covered": false
-  },
-  {
-   "id": "225a188ea3",
-   "title": "Inside the NBA: ESPN skeptisch zur Zukunft, falls Barkley und Johnson gehen",
-   "score": 60,
-   "tier": "wichtig",
-   "source": "The Sun",
-   "link": "https://www.the-sun.com/sport/17426500/espn-inside-the-nba-charles-barkley/",
-   "breaking": null,
-   "covered": false
-  },
-  {
-   "id": "83a6fba0f6",
-   "title": "Giannis mit 21 Punkten: Heat gewinnen 139:89 gegen die Cavaliers",
-   "score": 59,
+   "id": "8796ad0891",
+   "title": "Wembanyama kritisiert Fehler nach Cup-Finalniederlage: „Das reicht nicht“",
+   "score": 66,
    "tier": "wichtig",
    "source": "Eurohoops",
-   "link": "https://www.eurohoops.net/en/nba-news/2047703/giannis-antetokounmpo-nikola-jokic-nba-european-recap-2/",
+   "link": "https://www.eurohoops.net/en/nba-news/2048372/victor-wembanyama-talks-nba-cup-loss-san-antonio-spurs-nba/",
+   "breaking": null,
+   "covered": false
+  },
+  {
+   "id": "3be22f1bbf",
+   "title": "Celtics Win 2026 NBA Cup; Jayson Tatum Named MVP",
+   "score": 65,
+   "tier": "wichtig",
+   "source": "Hoops Rumors",
+   "link": "https://www.hoopsrumors.com/2026/12/celtics-win-2026-nba-cup-jayson-tatum-named-mvp.html",
+   "breaking": null,
+   "covered": false
+  },
+  {
+   "id": "1e2f1f14b7",
+   "title": "Silver: Seattle bekäme Namen und Geschichte der SuperSonics zurück",
+   "score": 63,
+   "tier": "wichtig",
+   "source": "The Athletic",
+   "link": "https://www.nytimes.com/athletic/7856593/2026/12/11/nba-expansion-seattle-supersonics-adam-silver/",
+   "breaking": null,
+   "covered": false
+  },
+  {
+   "id": "8955bb9b27",
+   "title": "Wembanyama: Habe Frieden mit der Finalniederlage gegen die Knicks geschlossen",
+   "score": 62,
+   "tier": "wichtig",
+   "source": "BasketballNews.com",
+   "link": "https://www.basketballnews.com/news/basketballnews-nba-active-news-i-had-to-make-peace-with-it-victor-wembanyama-opens-up-about-most-painful-loss-in-his-nba-career/",
    "breaking": null,
    "covered": false
   }
  ],
  "stars": [
   {
-   "name": "Karl-Anthony Towns",
-   "team": "New York Knicks",
+   "name": "Victor Wembanyama",
+   "team": "San Antonio Spurs",
    "comp": "NBA",
-   "text": "33 Pkt, 10 Reb, 6 Ast, 3 Stl, 8/16 FG, 3/5 Dreier in 38 Min.",
-   "tag": "33 PTS · Double-Double",
-   "opp": "Hornets",
-   "won": true,
-   "result": "103:114",
-   "link": "https://www.nba.com/games?date=2026-12-10",
-   "perf": 38.0,
-   "de": false
-  },
-  {
-   "name": "Zion Williamson",
-   "team": "New Orleans Pelicans",
-   "comp": "NBA",
-   "text": "31 Pkt, 5 Reb, 6 Ast, 4 Stl, 10/18 FG, 1/3 Dreier in 39 Min.",
-   "tag": "31 PTS",
-   "opp": "Nets",
+   "text": "30 Pkt, 14 Reb, 1 Ast, 12/22 FG, 2/9 Dreier in 39 Min.",
+   "tag": "30 PTS · Double-Double",
+   "opp": "Celtics",
    "won": false,
-   "result": "121:116",
-   "link": "https://www.nba.com/games?date=2026-12-10",
-   "perf": 31.0,
-   "de": false
-  },
-  {
-   "name": "Trae Young",
-   "team": "Washington Wizards",
-   "comp": "NBA",
-   "text": "26 Pkt, 5 Reb, 12 Ast, 8/15 FG, 5/11 Dreier in 33 Min.",
-   "tag": "26 PTS · Double-Double",
-   "opp": "Pacers",
-   "won": true,
-   "result": "106:105",
-   "link": "https://www.nba.com/games?date=2026-12-10",
-   "perf": 29.6,
+   "result": "94:84",
+   "link": "https://www.nba.com/games?date=2026-12-11",
+   "perf": 28.9,
    "de": false
   }
  ],
  "germans": [
   {
-   "name": "Isaiah Hartenstein",
-   "team": "Oklahoma City Thunder",
-   "comp": "NBA",
-   "text": "10 Pkt, 12 Reb, 2 Ast, 5/8 FG, 0/1 Dreier in 29 Min.",
-   "tag": "10 PTS · Double-Double",
-   "opp": "Suns",
+   "name": "Hannes Steinbach",
+   "team": "Greensboro Swarm",
+   "comp": "G League",
+   "text": "29 Pkt, 6 Reb, 0 Ast, 11/13 FG, 0/1 Dreier in 36 Min.",
+   "tag": "29 PTS",
+   "opp": "Maine Celtics",
    "won": true,
-   "result": "104:123",
-   "link": "https://www.nba.com/games?date=2026-12-10",
-   "perf": 11.2,
-   "de": true
-  },
-  {
-   "name": "Franz Wagner",
-   "team": "Orlando Magic",
-   "comp": "NBA",
-   "text": "21 Pkt, 4 Reb, 7 Ast, 8/20 FG, 0/6 Dreier in 38 Min.",
-   "tag": "21 PTS",
-   "opp": "Bulls",
-   "won": false,
-   "result": "101:106",
-   "link": "https://www.nba.com/games?date=2026-12-10",
-   "perf": 10.4,
-   "de": true
-  },
-  {
-   "name": "Tristan da Silva",
-   "team": "Orlando Magic",
-   "comp": "NBA",
-   "text": "5 Pkt, 1 Reb, 0 Ast, 2/6 FG, 1/4 Dreier in 28 Min.",
-   "tag": "5 PTS",
-   "opp": "Bulls",
-   "won": false,
-   "result": "101:106",
-   "link": "https://www.nba.com/games?date=2026-12-10",
-   "perf": 1.5,
-   "de": true
-  },
-  {
-   "name": "Dominykas Pleta",
-   "team": "Iowa State Cyclones",
-   "comp": "NCAA",
-   "text": "3 Pkt, 2 Reb, 0 Ast, 1/1 FG in 16 Min.",
-   "tag": "3 PTS",
-   "opp": "Iowa State",
-   "won": false,
-   "result": "61:73",
-   "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401909778/iowa-state-iowa",
-   "perf": 1.0,
-   "de": true
-  },
-  {
-   "name": "Christian Anderson",
-   "team": "Charlotte Hornets",
-   "comp": "NBA",
-   "text": "2 Pkt, 0 Reb, 0 Ast, 1/3 FG, 0/2 Dreier in 7 Min.",
-   "tag": "2 PTS",
-   "opp": "Knicks",
-   "won": false,
-   "result": "103:114",
-   "link": "https://www.nba.com/games?date=2026-12-10",
-   "perf": -0.5,
-   "de": true
-  },
-  {
-   "name": "Dennis Schroder",
-   "team": "Charlotte Hornets",
-   "comp": "NBA",
-   "text": "1 Pkt, 0 Reb, 2 Ast, 0/3 FG, 0/2 Dreier in 15 Min.",
-   "tag": "1 PTS",
-   "opp": "Knicks",
-   "won": false,
-   "result": "103:114",
-   "link": "https://www.nba.com/games?date=2026-12-10",
-   "perf": -1.1,
-   "de": true
-  },
-  {
-   "name": "Elias Rapieque",
-   "team": "Loyola Chicago Ramblers",
-   "comp": "NCAA",
-   "text": "4 Pkt, 1 Reb, 0 Ast, 2/5 FG, 0/2 Dreier in 13 Min.",
-   "tag": "4 PTS",
-   "opp": "Howard",
-   "won": true,
-   "result": "61:71",
-   "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401927394/loyola-chicago-howard",
-   "perf": -1.3,
+   "result": "108:114",
+   "link": "https://www.espn.com/nba-g-league/boxscore/_/gameId/401914679",
+   "perf": 14.2,
    "de": true
   }
  ],
  "ereignisse": {
-  "top": [],
+  "top": [
+   {
+    "id": "ms-el-3pm-nikola_mirotic-",
+    "typ": "Meilenstein",
+    "titel": "Nikola Mirotic hat die 500-Dreier-Marke geknackt",
+    "score": 68,
+    "slide": "1165347",
+    "headline": "Mirotic knackt die 500: Die meisten Dreier der EL-Geschichte"
+   },
+   {
+    "id": "gb-jorg_lutcke-2026",
+    "typ": "Geburtstag",
+    "titel": "Jörg Lütcke wird 51",
+    "score": 50,
+    "slide": null,
+    "headline": null
+   },
+   {
+    "id": "gb-nick_weiler_babb-2026",
+    "typ": "Geburtstag",
+    "titel": "Nick Weiler-Babb wird 31",
+    "score": 50,
+    "slide": null,
+    "headline": null
+   }
+  ],
   "auffrischen": 1
  }
 }
