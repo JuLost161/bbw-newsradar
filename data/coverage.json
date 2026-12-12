@@ -8224,5 +8224,25 @@
 "C": 10
 },
 "score": 27
+},
+{
+"id": "c002b0f3b0",
+"t": "2026-12-12T12:26:03.054344+00:00",
+"title": "Ex-Bucks guard Kevin Porter Jr. recently signed with a new team",
+"bbw": "NBA Trade: New Orleans schnappt sich Porter Jr. von den Nets",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:Milwaukee Journal Sentinel"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 20,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 28
 }
 ]
