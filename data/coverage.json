@@ -7990,5 +7990,50 @@
 "C": 6
 },
 "score": 61
+},
+{
+"id": "0d76f1de65",
+"t": "2026-12-12T08:00:54.708805+00:00",
+"title": "Nowitzki traut Wagner Großes zu",
+"bbw": "Dirk Nowitzki erklärt: So kann Franz Wagner noch gefährlicher werden",
+"feat": [
+"comp:Sonstiges",
+"type:Meldung",
+"src:SPORT1",
+"ger:Deutschland-Bezug",
+"ger:Franz Wagner",
+"ger:Nowitzki"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 6,
+"C": 6
+},
+"score": 58
+},
+{
+"id": "63c1227e04",
+"t": "2026-12-12T08:00:54.708805+00:00",
+"title": "Keyonte George refroidit les Los Angeles Lakers d'un tir décisif devant leur public",
+"bbw": "Heat verpassen Cavs brutale Abreibung, Lakers werfen Sieg weg, Sixers ausgebuht",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:L'Équipe (Basket)",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 15
+},
+"score": 35
 }
 ]
