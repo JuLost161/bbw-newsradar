@@ -8203,5 +8203,26 @@
 "C": 15
 },
 "score": 70
+},
+{
+"id": "7fa2311d4a",
+"t": "2026-12-12T12:05:57.901433+00:00",
+"title": "Buona la prima all’Unipol Hall: la Virtus batte il Maccabi 100-87",
+"bbw": "Mumbru jubelt, Theis bleibt blass: Bologna überrollt Maccabi",
+"feat": [
+"comp:EuroLeague",
+"type:Spiel",
+"src:Sportando",
+"ger:Mumbru"
+],
+"parts": {
+"G": 30,
+"K": 11,
+"T": 8,
+"S": 0,
+"Q": 7,
+"C": 10
+},
+"score": 27
 }
 ]
