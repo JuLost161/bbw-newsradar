@@ -4236,18 +4236,18 @@
 "text": "Hapoel Tel Aviv beendete zwar die Ergebniskrise mit einem deutlichen Sieg gegen ASVEL, doch hinter den Kulissen brodelt es weiter bei den Israelis. Das Tischtusch mit Star-Guard Vasilije Micic scheint zerschnitten."
 },
 {
+"url": "bbw:1280239",
+"title": "Bonga überragend: Panathinaikos beendet Horrorserie gegen Olympiakos",
+"datum": "2026-12-11",
+"typ": "FixtureReport",
+"text": "Isaac Bonga hat Panathinaikos Athen zum heiß ersehnten Sieg gegen Erzrivale Olympiakos Piräus geführt. Im Gipfeltreffen der EuroLeague war der DBB-Star Mann des Spiels, Panathinaikos setzte sich mit 83:76 durch."
+},
+{
 "url": "https://www.basketball-world.news/artikel/der-ewige-zweite-verrueckter-wemby-lauf-geht-weiter-1227706",
 "title": "Der ewige Zweite: Verrückter Wemby-Lauf geht weiter",
 "datum": "2026-12-12",
 "typ": "Article",
 "text": "Victor Wembanyama ist der vielleicht beste Basketballer der Welt, in seiner Karriere müsste er sich aber bisher schon oft mit dem zweiten Platz zufrieden geben. Dieser Lauf geht nun auch mit der Niederlage im NBA Cup weiter."
-},
-{
-"url": "bbw:1280239",
-"title": "Bonga überragend: Panathinaikos beendet Horrorserie gegen Olympiakos",
-"datum": "2026-12-12",
-"typ": "FixtureReport",
-"text": "Isaac Bonga hat Panathinaikos Athen zum heiß ersehnten Sieg gegen Erzrivale Olympiakos Piräus geführt. Im Gipfeltreffen der EuroLeague war der DBB-Star Mann des Spiels, Panathinaikos setzte sich mit 83:76 durch."
 },
 {
 "url": "bbw:1280307",
@@ -4290,6 +4290,13 @@
 "datum": "2026-12-12",
 "typ": "VideoTeaser",
 "text": "Isaac Bonga war der beste Mann beim Sieg von Panathinaikos über Olympiakos und schwärmte anschließend von seiner Leistung."
+},
+{
+"url": "https://www.basketball-world.news/slideshow/doncic-in-einer-eigenen-liga-die-besten-scorer-des-jahrzehnts-1280228",
+"title": "Doncic in einer eigenen Liga: Die besten Scorer des Jahrzehnts",
+"datum": "2026-12-12",
+"typ": "Slideshow",
+"text": ""
 },
 {
 "url": "https://www.basketball-world.news/videos/pg-13-mit-dem-dagger-ueber-wemby-celtics-bezwingen-spurs-1280336",
@@ -5148,7 +5155,7 @@
 "2026-12-09": 29,
 "2026-12-10": 27,
 "2026-12-11": 11,
-"2026-12-12": 11
+"2026-12-12": 12
 },
 "Wemby": {
 "2026-12-07": 1,

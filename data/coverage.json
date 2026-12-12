@@ -8244,5 +8244,46 @@
 "C": 0
 },
 "score": 28
+},
+{
+"id": "93316bbfce",
+"t": "2026-12-12T12:46:24.777392+00:00",
+"title": "Álex Mumbrú gana por primera vez en la Unipol Hall: la Virtus supera al Maccabi (100-87) antes de visitar al Barça",
+"bbw": "Mumbru jubelt, Theis bleibt blass: Bologna überrollt Maccabi",
+"feat": [
+"comp:EuroLeague",
+"type:Spiel",
+"src:Solobasket",
+"ger:Mumbru"
+],
+"parts": {
+"G": 30,
+"K": 11,
+"T": 8,
+"S": 0,
+"Q": 5,
+"C": 6
+},
+"score": 27
+},
+{
+"id": "063db33c84",
+"t": "2026-12-12T12:46:24.777392+00:00",
+"title": "Fenerbahce cruises on the road, collects fifth straight win",
+"bbw": "Spielstatistik | Pizzabulls Bandirma Bordo - Fenerbahce SK | 11. Spieltag | Basketbol Süper Ligi 2026/27",
+"feat": [
+"comp:EuroLeague",
+"type:Spiel",
+"src:Eurohoops"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 8,
+"S": 0,
+"Q": 8,
+"C": 0
+},
+"score": 23
 }
 ]
