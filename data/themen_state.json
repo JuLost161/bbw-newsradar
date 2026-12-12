@@ -4987,11 +4987,11 @@
 },
 "espn-mens-college-basketball-401922287": {
 "datum": "2026-12-12",
-"gs": 0.2,
+"gs": -0.2,
 "pts": 1,
 "comp": "NCAA",
 "team": "Davidson Wildcats",
-"text": "1 Pkt, 1 Reb, 0 Ast, 0/1 FG in 5 Min."
+"text": "1 Pkt, 1 Reb, 0 Ast, 0/1 FG in 6 Min."
 }
 },
 "Jacob Patrick": {
@@ -5453,7 +5453,8 @@
 "2026-12-08": 15,
 "2026-12-09": 15,
 "2026-12-10": 4,
-"2026-12-11": 5
+"2026-12-11": 5,
+"2026-12-12": 1
 },
 "Bundestrainer": {
 "2026-12-08": 1,

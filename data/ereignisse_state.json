@@ -3478,38 +3478,6 @@
 }
 },
 "jetzt": {
-"ms-el-3pm-nikola_mirotic-": {
-"t": 1796985299.2304015,
-"e": {
-"id": "ms-el-3pm-nikola_mirotic-",
-"typ": "Meilenstein",
-"datum": "2026-12-11",
-"kurz": "EL: Mirotic 500 Dreier",
-"titel": "Nikola Mirotic hat die 500-Dreier-Marke geknackt",
-"detail": "Aktuell 500 Dreier",
-"jetzt": true,
-"spiele": null,
-"liga": "EuroLeague",
-"anlass": "Mirotic knackt die 500",
-"feat": [
-"typ:Meilenstein",
-"liste:el-3pm",
-"art:marke",
-"spieler:Nikola Mirotic",
-"liga:EuroLeague"
-],
-"slide": {
-"art": "update",
-"id": "1165347",
-"titel": "Meiste Dreier in der EuroLeague",
-"zuletzt": "2026-03-08",
-"web_titel": "Obst (noch) abgeschlagen: Die meisten Dreier der EL-Geschichte"
-},
-"score": 78,
-"mark": null,
-"headline": "Mirotic knackt die 500: Die meisten Dreier der EL-Geschichte"
-}
-},
 "ms-el-pts-kostas_sloukas-vassilis_spanoulis": {
 "t": 1797074724.5145373,
 "e": {
