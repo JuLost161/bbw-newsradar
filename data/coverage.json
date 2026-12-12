@@ -8495,5 +8495,25 @@
 "C": 15
 },
 "score": 65
+},
+{
+"id": "7db8b1dba3",
+"t": "2026-12-12T19:14:40.453887+00:00",
+"title": "Silver says NBA Europe plans to be revealed in early 2027",
+"bbw": "\"Planen weiter, nächste Saison zu starten\": Silver hält an NBA Europe fest",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:Yahoo Sports"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 0,
+"Q": 6,
+"C": 10
+},
+"score": 33
 }
 ]
