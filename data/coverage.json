@@ -8307,5 +8307,25 @@
 "C": 15
 },
 "score": 30
+},
+{
+"id": "1e2f1f14b7",
+"t": "2026-12-12T14:14:02.126952+00:00",
+"title": "Adam Silver says Seattle would get SuperSonics name, history back in NBA expansion",
+"bbw": "NBA - Seattle-Comeback rückt näher: Silver bestätigt SuperSonics als Teamname",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:The Athletic"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 10,
+"C": 10
+},
+"score": 36
 }
 ]
