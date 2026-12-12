@@ -4331,11 +4331,11 @@
 },
 "gleague-401914679": {
 "datum": "2026-12-12",
-"gs": 19.7,
-"pts": 25,
+"gs": 21.7,
+"pts": 27,
 "comp": "G League",
 "team": "Greensboro Swarm",
-"text": "25 Pkt, 5 Reb, 0 Ast, 10/12 FG, 0/1 Dreier in 28 Min."
+"text": "27 Pkt, 6 Reb, 0 Ast, 11/13 FG, 0/1 Dreier in 33 Min."
 }
 },
 "Isaac Bonga": {
@@ -5214,7 +5214,8 @@
 "2026-12-08": 12,
 "2026-12-09": 10,
 "2026-12-10": 10,
-"2026-12-11": 2
+"2026-12-11": 2,
+"2026-12-12": 1
 },
 "Tristan da Silva": {
 "2026-12-07": 2,
