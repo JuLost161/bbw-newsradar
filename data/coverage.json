@@ -7903,5 +7903,48 @@
 "C": 0
 },
 "score": 54
+},
+{
+"id": "6c5b95a7f0",
+"t": "2026-12-12T06:22:48.451524+00:00",
+"title": "NBA Trade Rumors: Anthony Davis Braces For Potential Team Switch With Warriors & 2 Other Teams In Mix Amid Murky Contract Situation",
+"bbw": "NBA - Nächster Interessent für Anthony Davis: Neues Team bringt sich wohl in Stellung",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Sportskeeda",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 4,
+"C": 15
+},
+"score": 70
+},
+{
+"id": "6b9ca116ce",
+"t": "2026-12-12T06:22:48.451524+00:00",
+"title": "Komentari na vest Bruka Denvera: Nagetsi primili 142 poena, Jokić kaže da mora da bude bolji",
+"bbw": "Streit zwischen Jokic und Gordon: \"Zeigen nicht die nötige Reife\"",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Mozzart Sport",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 15
+},
+"score": 38
 }
 ]
