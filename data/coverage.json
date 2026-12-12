@@ -8160,5 +8160,48 @@
 "C": 15
 },
 "score": 79
+},
+{
+"id": "64cdee77e5",
+"t": "2026-12-12T09:38:13.421057+00:00",
+"title": "Spurs star Victor Wembanyama overtakes Shai Gilgeous-Alexander for NBA Cup record",
+"bbw": "Der ewige Zweite: Verrückter Wemby-Lauf geht weiter",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:Yahoo Sports",
+"star:Wembanyama",
+"star:Gilgeous-Alexander"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 6,
+"C": 6
+},
+"score": 76
+},
+{
+"id": "b616e9b4db",
+"t": "2026-12-12T09:38:13.421057+00:00",
+"title": "Jayson Tatum gets honest about Celtics hanging NBA Cup banner after MVP triumph",
+"bbw": "Cup-Banner im TD Garden? Celtics-Stars mit klarer Meinung",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BasketNews.com",
+"star:Jayson Tatum"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 8,
+"C": 15
+},
+"score": 70
 }
 ]
