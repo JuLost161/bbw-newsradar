@@ -8598,5 +8598,26 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "1e7a6278ee",
+"t": "2026-12-12T21:43:24.698212+00:00",
+"title": "BBL-Pokal: Bayern sichern sich Heimspiel im Final Four",
+"bbw": "BBL-Pokal: Bayern wackeln, aber kämpfen sich ins Final Four",
+"feat": [
+"comp:BBL",
+"type:Meldung",
+"src:SPORT1",
+"ger:BBL"
+],
+"parts": {
+"G": 22,
+"K": 14,
+"T": 4,
+"S": 0,
+"Q": 6,
+"C": 0
+},
+"score": 28
 }
 ]
