@@ -1263,6 +1263,27 @@
 "news:heiss"
 ],
 "titel": "Scottie Pippen: Einordnung der Lage"
+},
+"th-st-bayernmunich": {
+"tage": [
+"2026-12-12"
+],
+"feat": [
+"typ:geschichte",
+"fmt:Analyse",
+"star:Bayern Munich",
+"comp:EuroLeague",
+"tag:wochenende",
+"phase:hauptrunde",
+"tag:bbl",
+"phase:hauptrunde|typ:geschichte",
+"phase:hauptrunde|fmt:Analyse",
+"phase:hauptrunde|comp:EuroLeague",
+"tag:wochenende|fmt:Analyse",
+"tag:bbl|fmt:Analyse",
+"news:heiss"
+],
+"titel": "Bayern Munich: Einordnung der Lage"
 }
 },
 "quote": {
@@ -1325,7 +1346,7 @@
 "typ:team",
 "fmt:Analyse"
 ],
-"t": 1797086172
+"t": 1797086628
 },
 "wk50-01": {
 "k": "erschienen",
@@ -1334,7 +1355,7 @@
 "typ:team",
 "fmt:Feature"
 ],
-"t": 1797086172
+"t": 1797086628
 },
 "wk50-02": {
 "k": "erschienen",
@@ -1343,7 +1364,7 @@
 "typ:team",
 "fmt:Feature"
 ],
-"t": 1797086172
+"t": 1797086628
 },
 "wk50-03": {
 "k": "erschienen",
@@ -1353,7 +1374,7 @@
 "fmt:Slide",
 "fmt:Slide-Update"
 ],
-"t": 1797086172
+"t": 1797086628
 },
 "wk50-04": {
 "k": "erschienen",
@@ -1362,7 +1383,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1797086172
+"t": 1797086628
 },
 "wk50-06": {
 "k": "erschienen",
@@ -1372,7 +1393,7 @@
 "fmt:Slide",
 "fmt:Slide-Update"
 ],
-"t": 1797086172
+"t": 1797086628
 },
 "wk50-07": {
 "k": "erschienen",
@@ -1381,7 +1402,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1797086172
+"t": 1797086628
 },
 "wk50-09": {
 "k": "erschienen",
@@ -1390,7 +1411,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1797086172
+"t": 1797086628
 },
 "wk50-05": {
 "k": "erschienen",
@@ -1399,7 +1420,7 @@
 "typ:geschichte",
 "fmt:Analyse"
 ],
-"t": 1797086172
+"t": 1797086628
 },
 "wk50-08": {
 "k": "liegen geblieben",
@@ -1408,7 +1429,7 @@
 "typ:person",
 "fmt:Kommentar"
 ],
-"t": 1797086172
+"t": 1797086628
 },
 "wk50-14": {
 "k": "erschienen",
@@ -1417,7 +1438,7 @@
 "typ:team",
 "fmt:Analyse"
 ],
-"t": 1797086172
+"t": 1797086628
 },
 "wk50-10": {
 "k": "liegen geblieben",
@@ -1426,7 +1447,7 @@
 "typ:team",
 "fmt:Analyse"
 ],
-"t": 1797086172
+"t": 1797086628
 },
 "wk50-11": {
 "k": "liegen geblieben",
@@ -1435,7 +1456,7 @@
 "typ:person",
 "fmt:Feature"
 ],
-"t": 1797086172
+"t": 1797086628
 },
 "wk50-12": {
 "k": "liegen geblieben",
@@ -1444,7 +1465,7 @@
 "typ:slide",
 "fmt:Slide"
 ],
-"t": 1797086172
+"t": 1797086628
 },
 "wk50-13": {
 "k": "liegen geblieben",
@@ -1453,7 +1474,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1797086172
+"t": 1797086628
 },
 "wk50-15": {
 "k": "liegen geblieben",
@@ -1462,7 +1483,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1797086172
+"t": 1797086628
 },
 "wk50-16": {
 "k": "liegen geblieben",
@@ -1471,7 +1492,7 @@
 "typ:person",
 "fmt:Feature"
 ],
-"t": 1797086172
+"t": 1797086628
 },
 "wk50-17": {
 "k": "liegen geblieben",
@@ -1480,7 +1501,7 @@
 "typ:slide",
 "fmt:Slide"
 ],
-"t": 1797086172
+"t": 1797086628
 },
 "auto-seo-el-E2026-153": {
 "k": "liegen geblieben",
@@ -1490,7 +1511,7 @@
 "comp:EuroLeague",
 "typ:team"
 ],
-"t": 1797086172
+"t": 1797086628
 }
 },
 "kontext": {

@@ -8327,5 +8327,49 @@
 "C": 10
 },
 "score": 36
+},
+{
+"id": "46228dcaff",
+"t": "2026-12-12T14:41:51.441512+00:00",
+"title": "Michael Porter Jr. trade shows Orlando Magic won't move Paolo Banchero, Franz Wagner",
+"bbw": "NBA Trade: New Orleans schnappt sich Porter Jr. von den Nets",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Orlando Magic Daily",
+"ger:Franz Wagner",
+"ger:Wagner",
+"star:Paolo Banchero",
+"star:Banchero"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 4,
+"C": 15
+},
+"score": 82
+},
+{
+"id": "38977934dc",
+"t": "2026-12-12T14:41:51.441512+00:00",
+"title": "Keyonte George praises Jazz teammate after game winner vs. Lakers",
+"bbw": "Heat verpassen Cavs brutale Abreibung, Lakers werfen Sieg weg, Sixers ausgebuht",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 10
+},
+"score": 19
 }
 ]
