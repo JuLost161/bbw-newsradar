@@ -8118,5 +8118,26 @@
 "C": 0
 },
 "score": 31
+},
+{
+"id": "0b864c10d1",
+"t": "2026-12-12T08:57:43.065315+00:00",
+"title": "Virtus Bologna opens new arena with a 100-point performance",
+"bbw": "Mumbru jubelt, Theis bleibt blass: Bologna überrollt Maccabi",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:Eurohoops",
+"ger:Mumbru"
+],
+"parts": {
+"G": 30,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 6
+},
+"score": 27
 }
 ]
