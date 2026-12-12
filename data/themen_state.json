@@ -4328,6 +4328,14 @@
 "comp": "G League",
 "team": "Greensboro Swarm",
 "text": "30 Pkt, 12 Reb, 0 Ast, 13/17 FG, 1/1 Dreier in 30 Min."
+},
+"gleague-401914679": {
+"datum": "2026-12-12",
+"gs": 0.0,
+"pts": 0,
+"comp": "G League",
+"team": "Greensboro Swarm",
+"text": "0 Pkt, 0 Reb, 0 Ast, 0/0 FG in 1 Min."
 }
 },
 "Isaac Bonga": {
@@ -5410,7 +5418,7 @@
 },
 "Michael Jordan": {
 "2026-12-11": 14,
-"2026-12-12": 9
+"2026-12-12": 10
 },
 "Dwyane Wade": {
 "2026-12-11": 10,
@@ -5425,7 +5433,8 @@
 "2026-12-12": 2
 },
 "Larry Bird": {
-"2026-12-11": 2
+"2026-12-11": 2,
+"2026-12-12": 1
 },
 "Carmelo Anthony": {
 "2026-12-11": 2
@@ -5445,7 +5454,7 @@
 "2026-12-12": 1
 },
 "Bonga": {
-"2026-12-12": 4
+"2026-12-12": 5
 }
 },
 "team_lage": {
