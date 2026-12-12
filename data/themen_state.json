@@ -4241,6 +4241,13 @@
 "datum": "2026-12-11",
 "typ": "FixtureReport",
 "text": "Isaac Bonga hat Panathinaikos Athen zum heiß ersehnten Sieg gegen Erzrivale Olympiakos Piräus geführt. Im Gipfeltreffen der EuroLeague war der DBB-Star Mann des Spiels, Panathinaikos setzte sich mit 83:76 durch."
+},
+{
+"url": "bbw:1280307",
+"title": "Wemby fehlt die Hilfe: Abgezockte Celtics gewinnen NBA Cup",
+"datum": "2026-12-12",
+"typ": "FixtureReport",
+"text": "Die Boston Celtics haben das Finale des NBA Cups verdient für sich entschieden und dürfen zum ersten Mal den begehrten Pokal in die Luft stemmen. Bei den San Antonio Spurs fehlte dem starken Victor Wembanyama die nötige Hilfe."
 }
 ],
 "spiele": {
@@ -5000,7 +5007,7 @@
 "2026-12-09": 3,
 "2026-12-10": 4,
 "2026-12-11": 4,
-"2026-12-12": 4
+"2026-12-12": 5
 },
 "LeBron": {
 "2026-12-07": 12,
@@ -5046,7 +5053,7 @@
 "2026-12-09": 5,
 "2026-12-10": 6,
 "2026-12-11": 14,
-"2026-12-12": 10
+"2026-12-12": 11
 },
 "Curry": {
 "2026-12-07": 27,
@@ -5283,7 +5290,8 @@
 "2026-12-08": 8,
 "2026-12-09": 8,
 "2026-12-10": 1,
-"2026-12-11": 1
+"2026-12-11": 1,
+"2026-12-12": 2
 },
 "Hukporti": {
 "2026-12-07": 1,
