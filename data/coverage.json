@@ -8035,5 +8035,88 @@
 "C": 15
 },
 "score": 35
+},
+{
+"id": "954857f2ab",
+"t": "2026-12-12T08:20:57.659556+00:00",
+"title": "Celtics top Spurs for Boston’s first NBA Cup title in homecoming for Brad Stevens",
+"bbw": "NBA Cup - Wemby fehlt die Hilfe: Abgezockte Celtics besiegen Spurs",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Athletic",
+"star:Jayson Tatum"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 10,
+"C": 15
+},
+"score": 71
+},
+{
+"id": "b404c21d49",
+"t": "2026-12-12T08:20:57.659556+00:00",
+"title": "Celtics' Jayson Tatum says no to raising NBA Cup banner to TD Garden rafters",
+"bbw": "NBA: Cup-Banner im TD Garden? Celtics-Stars mit klarer Meinung",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:ESPN",
+"star:Jayson Tatum"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 8,
+"Q": 9,
+"C": 0
+},
+"score": 35
+},
+{
+"id": "ac28dae5bd",
+"t": "2026-12-12T08:20:57.659556+00:00",
+"title": "\"Ich will mir keinen Ärger einhandeln\": Stars der Boston Celtics lehnen Banner für NBA-Cup-Triumph ab",
+"bbw": "NBA: Cup-Banner im TD Garden? Celtics-Stars mit klarer Meinung",
+"feat": [
+"comp:NBA",
+"type:Kontroverse",
+"src:SPOX"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 32
+},
+{
+"id": "19e5c93514",
+"t": "2026-12-12T08:20:57.659556+00:00",
+"title": "NBA Cup, Jayson Tatum MVP dopo il calvario per l'infortunio: «Ho imparato a dare valore al presente»",
+"bbw": "\"Full Circle Moment\": Emotionaler Tatum zum MVP des NBA Cups gewählt",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Pianeta Basket",
+"star:Jayson Tatum"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 31
 }
 ]
