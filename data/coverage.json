@@ -8536,5 +8536,67 @@
 "C": 15
 },
 "score": 68
+},
+{
+"id": "b0ab174679",
+"t": "2026-12-12T21:23:07.529166+00:00",
+"title": "FC Bayern gegen Würzburg: Spielbericht",
+"bbw": "BBL-Pokal: Bayern wackeln, aber kämpfen sich ins Final Four",
+"feat": [
+"comp:BBL",
+"type:Meldung",
+"src:FC Bayern",
+"ger:FC Bayern"
+],
+"parts": {
+"G": 30,
+"K": 14,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 40
+},
+{
+"id": "d0a7b3a430",
+"t": "2026-12-12T21:23:07.529166+00:00",
+"title": "Zion Williamson's Pelicans Future Updated in New NBA Rumors After Michael Porter Jr. Trade",
+"bbw": "NBA Trade: New Orleans schnappt sich Porter Jr. von den Nets",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Bleacher Report"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 7,
+"C": 6
+},
+"score": 38
+},
+{
+"id": "b2eef89a7a",
+"t": "2026-12-12T21:23:07.529166+00:00",
+"title": "Basketball: FC Bayern und Frankfurt erreichen Pokal-Halbfinale",
+"bbw": "BBL-Pokal LIVE! Bonn oder Frankfurt: Wer schafft es ins Final Four?",
+"feat": [
+"comp:BBL",
+"type:Meldung",
+"src:Volksfreund",
+"ger:FC Bayern"
+],
+"parts": {
+"G": 30,
+"K": 14,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 0
+},
+"score": 25
 }
 ]

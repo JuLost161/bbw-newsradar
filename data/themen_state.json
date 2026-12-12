@@ -4615,11 +4615,11 @@
 },
 "espn-mens-college-basketball-401909746": {
 "datum": "2026-12-12",
-"gs": 13.1,
-"pts": 11,
+"gs": 16.1,
+"pts": 15,
 "comp": "NCAA",
 "team": "Arizona Wildcats",
-"text": "11 Pkt, 2 Reb, 4 Ast, 5/5 FG, 1/1 Dreier in 19 Min."
+"text": "15 Pkt, 2 Reb, 5 Ast, 7/8 FG, 1/2 Dreier in 22 Min."
 }
 },
 "Simonas Lukosius": {
@@ -4984,6 +4984,14 @@
 "comp": "NCAA",
 "team": "Davidson Wildcats",
 "text": "0 Pkt, 0 Reb, 0 Ast, 0/1 FG, 0/1 Dreier in 2 Min."
+},
+"espn-mens-college-basketball-401922287": {
+"datum": "2026-12-12",
+"gs": 0.2,
+"pts": 1,
+"comp": "NCAA",
+"team": "Davidson Wildcats",
+"text": "1 Pkt, 1 Reb, 0 Ast, 0/1 FG in 5 Min."
 }
 },
 "Jacob Patrick": {
@@ -5539,7 +5547,8 @@
 "2026-12-10": 4
 },
 "ratiopharm ulm": {
-"2026-12-09": 1
+"2026-12-09": 1,
+"2026-12-12": 1
 },
 "James Harden": {
 "2026-12-10": 1,
