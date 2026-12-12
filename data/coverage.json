@@ -7946,5 +7946,26 @@
 "C": 15
 },
 "score": 38
+},
+{
+"id": "e057db7d13",
+"t": "2026-12-12T07:00:35.391381+00:00",
+"title": "Celtics' Jayson Tatum named Emirates NBA Cup MVP",
+"bbw": "Wemby fehlt die Hilfe: Abgezockte Celtics gewinnen NBA Cup",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NBA.com",
+"star:Jayson Tatum"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 8,
+"C": 15
+},
+"score": 73
 }
 ]
