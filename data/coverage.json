@@ -8474,5 +8474,26 @@
 "C": 6
 },
 "score": 17
+},
+{
+"id": "92f01f80bc",
+"t": "2026-12-12T18:54:25.010436+00:00",
+"title": "Celtics Beat Wembanyama's Spurs for NBA Cup in the Most Important Game of Their Season",
+"bbw": "NBA Cup - Wemby fehlt die Hilfe: Abgezockte Celtics besiegen Spurs",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:Sports Illustrated",
+"star:Wembanyama"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 8,
+"S": 10,
+"Q": 4,
+"C": 15
+},
+"score": 65
 }
 ]
