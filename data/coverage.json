@@ -8619,5 +8619,26 @@
 "C": 0
 },
 "score": 28
+},
+{
+"id": "847273124f",
+"t": "2026-12-12T23:39:51.588836+00:00",
+"title": "Celtics Notes: Cup Banner, Tatum, George, Conley, Robinson",
+"bbw": "NBA: Cup-Banner im TD Garden? Celtics-Stars mit klarer Meinung",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Hoops Rumors",
+"star:Jayson Tatum"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 7,
+"C": 15
+},
+"score": 58
 }
 ]
