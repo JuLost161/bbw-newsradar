@@ -8391,5 +8391,26 @@
 "C": 0
 },
 "score": 20
+},
+{
+"id": "f7427c9ae9",
+"t": "2026-12-12T16:42:43.637200+00:00",
+"title": "NBA-Cup-Finale: Celtics schocken Wembanyama",
+"bbw": "PG-13 mit dem Dagger über Wemby! Celtics bezwingen Spurs im NBA-Cup-Finale | NBA-Highlights | Video",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:SPORT1",
+"star:Wembanyama"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 6,
+"C": 0
+},
+"score": 38
 }
 ]
