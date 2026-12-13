@@ -9150,5 +9150,26 @@
 "C": 6
 },
 "score": 29
+},
+{
+"id": "8b75fe007c",
+"t": "2026-12-13T12:24:43.389364+00:00",
+"title": "Tony Parker on the sale of ASVEL to the Buss brothers: “We’ve been having a great conversation”",
+"bbw": "Asvel Villeurbanne Lyon: Buss-Brüder vor EuroLeague-Einstieg - 50-Millionen-Deal rückt näher",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:Eurohoops",
+"star:Tony Parker"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 4,
+"S": 7,
+"Q": 8,
+"C": 10
+},
+"score": 35
 }
 ]
