@@ -672,7 +672,8 @@ def main():
     # Artikeltexte (nur intern) für die oberen 60 und alle benoteten Themen: Grundlage für Bündelprüfung, Breaking,
     # Beschreibung, präzisen Titel und Lernanalyse
     def text_targets(L):
-        return L[:60] + [x for x in L[60:] if x.get("fb")]
+        # obere 60, alle benoteten und bis zu 40 weitere mit deutschem Bezug (O-Töne, extras.py)
+        return L[:60] + [x for x in L[60:] if x.get("fb")] + [x for x in L[60:200] if x.get("german") and not x.get("fb")][:40]
     try:
         import articles
         astat = articles.fetch(text_targets(out))
@@ -769,6 +770,17 @@ def main():
             pass
     except Exception as e:
         sstat = {"fehler": str(e)[:100]}
+    try:  # O-Töne deutscher Spieler und Social-Tipp (Instagram)
+        import extras
+        estat = extras.add(out[:160])
+    except Exception as e:
+        estat = {"fehler": str(e)[:100]}
+    try:  # Google Trends Deutschland
+        import trends
+        TR, tstat = trends.load(fetch, NOW)
+        tstat["treffer"] = trends.match(out[:160], TR)
+    except Exception as e:
+        tstat = {"fehler": str(e)[:100]}
     try:  # HoopsHype bündelt nur: Originalquelle (X-Post, ESPN …) per Google-News-Suche, ohne hoopshype.com abzurufen
         import origin
         ostat = origin.finde(out[:160], fetch, parse_items, tokens, caps, src_quality)
@@ -784,7 +796,7 @@ def main():
     except Exception as e:
         QW = {"fehler": str(e)[:100]}
     res = {"generated": NOW.isoformat(), "quellenWoche": QW, "runtimeSec": round(time.time() - t0, 1), "articlesScanned": len(items),
-           "sourcesOk": ok, "sourcesFailed": failed, "bbwChecked": len(bbw), "bbwApi": BBW_API, "feedbackTopic": CFG["feedback"]["topic"], "learning": {"graded": LEARN.n, "covered": LEARN.covered, "weights": LEARN.weights, "insights": insights_recent(), "readerHits": getattr(LEARN, "reader_hits", 0), "reader": (lambda d: [{"day": k, **v} for k, v in sorted(d.items())][-1:] if d else [])(__import__("reader").load().get("days", {})), "weekly": (__import__("weekly").load(os.path.join(HERE, "data", "weekly.json"), []))[-4:][::-1], "comments": sum(1 for e in __import__("feedback").latest().values() if e["comment"]), "rules": [{k: r[k] for k in ("if", "unless", "points", "reason")} for r in LEARN.rules]}, "dateCheck": vstat, "summaryStatus": sstat, "dedupeStatus": dstat, "clusterCheck": kstat, "breakingCheck": bstat, "articleText": astat, "judgeStatus": jstat, "abroad": {"week": ABROAD.get("week"), "players": [{k: p[k] for k in ("name", "club", "liga")} for p in ABROAD.get("players", [])]}, "sourceBalance": BAL, "gaps": {k: GAPS.get(k) for k in ("day", "at", "stats", "missed", "hints", "added")}, "coverageCheck": cstat, "followupCheck": fstat, "originCheck": ostat, "items": out[:160]}
+           "sourcesOk": ok, "sourcesFailed": failed, "bbwChecked": len(bbw), "bbwApi": BBW_API, "feedbackTopic": CFG["feedback"]["topic"], "learning": {"graded": LEARN.n, "covered": LEARN.covered, "weights": LEARN.weights, "insights": insights_recent(), "readerHits": getattr(LEARN, "reader_hits", 0), "reader": (lambda d: [{"day": k, **v} for k, v in sorted(d.items())][-1:] if d else [])(__import__("reader").load().get("days", {})), "weekly": (__import__("weekly").load(os.path.join(HERE, "data", "weekly.json"), []))[-4:][::-1], "comments": sum(1 for e in __import__("feedback").latest().values() if e["comment"]), "rules": [{k: r[k] for k in ("if", "unless", "points", "reason")} for r in LEARN.rules]}, "dateCheck": vstat, "summaryStatus": sstat, "extrasStatus": estat, "trendsStatus": tstat, "dedupeStatus": dstat, "clusterCheck": kstat, "breakingCheck": bstat, "articleText": astat, "judgeStatus": jstat, "abroad": {"week": ABROAD.get("week"), "players": [{k: p[k] for k in ("name", "club", "liga")} for p in ABROAD.get("players", [])]}, "sourceBalance": BAL, "gaps": {k: GAPS.get(k) for k in ("day", "at", "stats", "missed", "hints", "added")}, "coverageCheck": cstat, "followupCheck": fstat, "originCheck": ostat, "items": out[:160]}
     try:
         import results
         res.update(results.run(CFG))

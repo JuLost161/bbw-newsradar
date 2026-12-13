@@ -1,8 +1,8 @@
 """Artikeltexte für die KI-Analyse: Beschreibung, präziser Titel, Bündelprüfung und Lernanalyse.
 
 Für die oberen Themen und alle benoteten Themen wird die Artikelseite einmal geladen und der Anfang des Fließtexts
-(höchstens 2.000 Zeichen) herausgelesen. Die Texte bleiben nur im internen Cache (.cache/articles.json) und landen
-weder in feed.json noch im Repository. Seiten mit Paywall oder Bot-Schutz liefern keinen Text; dann bleibt es bei der
+(höchstens 4.000 Zeichen) herausgelesen. Die Texte bleiben nur im internen Cache (.cache/articles.json) und landen
+weder in feed.json noch im Repository – Ausnahme laut Redaktion: wörtliche Zitate deutscher Spieler (extras.py). Seiten mit Paywall oder Bot-Schutz liefern keinen Text; dann bleibt es bei der
 Schlagzeile (kein Umgehen von Schutzmaßnahmen). Google-News-Links werden hier nicht aufgelöst.
 """
 import html, json, os, re, urllib.request
@@ -11,7 +11,7 @@ import concurrent.futures as cf
 HERE = os.path.dirname(os.path.abspath(__file__))
 CACHE = os.path.join(HERE, ".cache", "articles.json")
 UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"}
-MAXLEN = 2000
+MAXLEN = 4000
 CAPTION = re.compile(r"^[A-ZÄÖÜ .,'-]{3,40}\s[-–]\s[A-Z]+ \d{1,2}:|\((Photo|Foto) by|Getty Images|Imagn|USA TODAY Sports$")
 SKIP = re.compile(r"cookie|newsletter|subscribe|abonn|javascript|advertis|anzeige|all rights reserved|©|sign up|log in|related:|read more|weiterlesen", re.I)
 
