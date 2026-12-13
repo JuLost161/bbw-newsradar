@@ -351,6 +351,16 @@ def score_item(it):
 # Halbwertszeit der Frische in Stunden je Nachrichtentyp: Eilmeldungen veralten schneller als Hintergrund und Stimmen
 HALF = {"Transfer offiziell": 20, "Trainerwechsel": 20, "Verletzung": 18, "Sperre/Strafe": 20, "Spiel": 14, "Gerücht": 24,
         "Meldung": 30, "Kontroverse": 30, "Aufreger/Kurioses": 30, "Rekord": 36, "Stimmen/Analyse": 48, "Meinung": 20}
+NAMENSFOLGE = re.compile(r"[A-ZÄÖÜ][\wäöüÄÖÜßćčšžđ'.-]+(?:\s+[A-ZÄÖÜ][\wäöüÄÖÜßćčšžđ'.-]+)*")
+def nachnamen(t):
+    """Nachnamen in einer Schlagzeile (letztes Wort jeder Namensfolge, ohne Jr./III und Teamnamen): „Michael Porter Jr.“ -> Porter."""
+    out = set()
+    for seq in NAMENSFOLGE.findall(t):
+        w = [x.rstrip(".,'’") for x in seq.split() if x.rstrip(".") not in ("Jr", "Sr", "II", "III", "IV")]
+        if len(w) >= 2 and len(w[-1]) > 3 and not re.fullmatch(NBA_TEAMS, w[-1]) and w[-1] not in CAPSTOP:
+            out.add(w[-1])
+    return out
+
 def wettbewerb_plaetze(out):
     """Feste Plätze: Das stärkste Thema je Wettbewerb (EuroLeague, BBL …) rückt in die oberen 30, wenn es nur knapp
     dahinter liegt (Baustein W, höchstens 20 Punkte). Sonst verdrängen die vielen NBA-Themen alles andere."""
@@ -612,7 +622,7 @@ def main():
             x["tier"] = "top" if x["score"] >= th["top"] else "wichtig" if x["score"] >= th["wichtig"] else "beobachten" if x["score"] >= th["beobachten"] else "rest"
     # Breaking News: Claude entscheidet (breaking.py); ohne Claude nur NBA-Trades per Wortmuster; „known“ = erste Meldung
     TRADE = re.compile(r"\btrad(e|es|ed|ing)\b.*\bto\b|\btraded\b|\bacquir(e|es|ed|ing)\b|\bswap\b|deal (sends|that sends)|agree(d|s)? to (a )?trade|getauscht|Trade perfekt", re.I)
-    NOT_TRADE = re.compile(r"trade (idea|package|target|candidate|market|talks|rumou?rs?|proposal|machine|value|request|deadline)|mock|could|should|would|might|possible|potential|eye|interest|explor|ideas?\b|grade|winners|losers|\?|after (the |his |being )?trad|since (the |his |being )?trad|post-trade|following (the |his )?trade|debut|first game|reunion|return(s|ing)? to|revisit|look back|rumou?rs? about", re.I)
+    NOT_TRADE = re.compile(r"expected to be|\b(un)?likely\b|\bshows?\b|won't|will not|\bopen to\b|weitergeben|trade (idea|package|target|candidate|market|talks|rumou?rs?|proposal|machine|value|request|deadline)|mock|could|should|would|might|possible|potential|eye|interest|explor|ideas?\b|grade|winners|losers|\?|after (the |his |being )?trad|since (the |his |being )?trad|post-trade|following (the |his )?trade|debut|first game|reunion|return(s|ing)? to|revisit|look back|rumou?rs? about", re.I)
     # Die Note der Redaktion setzt den Score direkt in einen festen Bereich (z. B. Note 2 -> mindestens 60).
     BAND = {1: (80, 100), 2: (60, 79), 3: (50, 59), 4: (35, 49), 5: (20, 34), 6: (0, 19)}
     def apply_grade(x):
@@ -687,12 +697,19 @@ def main():
         mark_breaking(x)
     try:  # Breaking = aktuell und dringlich (Trade, Vertrag, Entlassung, schwere Verletzung …), nicht der Score
         import breaking
-        res, bstat = breaking.classify([x for x in out if x["_fresh"]])
+        schon = [h["title"] for h in sorted(breaking.load_hist(), key=lambda h: h["time"], reverse=True)[:30]] + \
+                [b["title"] for b in sorted([b for b in bbw if b.get("time")], key=lambda b: b["time"], reverse=True) if (NOW - b["time"]).total_seconds() < 3 * 86400][:50]
+        res, bstat = breaking.classify([x for x in out if x["_fresh"]], schon)
         if res is not None:
             for x in out:
                 x["breaking"] = res.get(x["id"]) if x["_fresh"] else None
+                # Trade nur, wenn die Hauptschlagzeile den Tausch meldet (nicht „expected to be traded“, „trade shows …“);
+                # schon umgesetzte Themen brauchen keine Eilmarkierung
+                if x["breaking"] == "Trade" and NOT_TRADE.search(x["title"]) or x.get("covered"):
+                    x["breaking"] = None
                 if x["breaking"]:
                     x["known"] = min(s["time"] for s in x["sources"])
+            bstat["als_update"] = breaking.nur_update(out, nachnamen, NOW)
     except Exception as e:
         bstat = {"fehler": str(e)[:100]}
     for x in out:
