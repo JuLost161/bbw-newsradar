@@ -4918,11 +4918,11 @@
 },
 "acb-105474": {
 "datum": "2026-12-13",
-"gs": 6.9,
+"gs": 7.2,
 "pts": 5,
 "comp": "Ausland",
 "team": "Valencia Basket",
-"text": "5 Pkt, 3 Reb, 3 Ast, 3 Stl, 2/5 FG, 1/4 Dreier in 15 Min."
+"text": "5 Pkt, 4 Reb, 3 Ast, 3 Stl, 2/5 FG, 1/4 Dreier in 17 Min."
 }
 },
 "Karim Jallow": {
@@ -4998,11 +4998,11 @@
 },
 "espn-mens-college-basketball-401920386": {
 "datum": "2026-12-13",
-"gs": -1.3,
+"gs": -2.0,
 "pts": 0,
 "comp": "NCAA",
 "team": "Radford Highlanders",
-"text": "0 Pkt, 3 Reb, 1 Ast, 0/5 FG, 0/2 Dreier in 12 Min."
+"text": "0 Pkt, 3 Reb, 1 Ast, 0/6 FG, 0/2 Dreier in 15 Min."
 }
 },
 "Davi Remagen": {
@@ -5050,11 +5050,11 @@
 },
 "espn-mens-college-basketball-401920432": {
 "datum": "2026-12-13",
-"gs": 9.8,
+"gs": 11.4,
 "pts": 6,
 "comp": "NCAA",
 "team": "Virginia Cavaliers",
-"text": "6 Pkt, 8 Reb, 2 Ast, 2/3 FG, 1/1 Dreier in 17 Min."
+"text": "6 Pkt, 12 Reb, 3 Ast, 2/4 FG, 1/2 Dreier in 22 Min."
 }
 },
 "Alec Anigbata": {
@@ -5154,11 +5154,11 @@
 },
 "espn-mens-college-basketball-401920432": {
 "datum": "2026-12-13",
-"gs": 14.0,
+"gs": 14.3,
 "pts": 16,
 "comp": "NCAA",
 "team": "Virginia Cavaliers",
-"text": "16 Pkt, 4 Reb, 1 Ast, 6/9 FG, 4/7 Dreier in 22 Min."
+"text": "16 Pkt, 6 Reb, 1 Ast, 6/10 FG, 4/7 Dreier in 26 Min."
 }
 },
 "Dominykas Pleta": {
@@ -5861,7 +5861,7 @@
 "2026-12-10": 1,
 "2026-12-11": 8,
 "2026-12-12": 2,
-"2026-12-13": 7
+"2026-12-13": 8
 },
 "Würzburg Baskets": {
 "2026-12-10": 2,
@@ -5888,12 +5888,13 @@
 },
 "Phoenix Hagen": {
 "2026-12-11": 1,
-"2026-12-12": 1
+"2026-12-12": 1,
+"2026-12-13": 1
 },
 "Charles Barkley": {
 "2026-12-11": 2,
 "2026-12-12": 1,
-"2026-12-13": 1
+"2026-12-13": 2
 },
 "Michael Jordan": {
 "2026-12-11": 14,
@@ -5972,7 +5973,7 @@
 "2026-12-13": 1
 },
 "Shaquille O'Neal": {
-"2026-12-13": 1
+"2026-12-13": 2
 }
 },
 "team_lage": {
