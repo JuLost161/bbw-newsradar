@@ -9108,5 +9108,47 @@
 "C": 0
 },
 "score": 31
+},
+{
+"id": "f740e2f362",
+"t": "2026-12-13T11:29:44.735903+00:00",
+"title": "Joel Embiid holds himself accountable after 76ers loss",
+"bbw": "\"Beten für ihn\": Magic bangen um Wagner nach Knöchelverletzung",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:BasketNews.com",
+"star:Joel Embiid"
+],
+"parts": {
+"G": 14,
+"K": 15,
+"T": 8,
+"S": 7,
+"Q": 8,
+"C": 15
+},
+"score": 56
+},
+{
+"id": "ee3d64f1a8",
+"t": "2026-12-13T11:29:44.735903+00:00",
+"title": "Magic's leading scorer Wagner exits vs. 76ers with sprained ankle",
+"bbw": "\"Beten für ihn\": Magic bangen um Wagner nach Knöchelverletzung",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:theScore",
+"ger:Wagner"
+],
+"parts": {
+"G": 36,
+"K": 15,
+"T": 16,
+"S": 0,
+"Q": 6,
+"C": 6
+},
+"score": 29
 }
 ]
