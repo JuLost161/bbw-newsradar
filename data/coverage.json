@@ -8806,5 +8806,49 @@
 "C": 6
 },
 "score": 18
+},
+{
+"id": "b3456c430c",
+"t": "2026-12-13T07:22:50.597054+00:00",
+"title": "Orlando et Atlanta gagnent mais perdent leurs stars : Franz Wagner et Jalen Johnson blessés à la cheville",
+"bbw": "NBA: Orlando Magic schlagen die Philadelphia Sixers deutlich - Sorge um Franz Wagner",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:L'Équipe (Basket)",
+"ger:Franz Wagner",
+"ger:Wagner",
+"star:Paolo Banchero",
+"star:Banchero"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 16,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 52
+},
+{
+"id": "115c2671d3",
+"t": "2026-12-13T07:22:50.597054+00:00",
+"title": "Orlando Magic vs. Philadelphia 76ers: Game Highlights",
+"bbw": "NBA: Orlando Magic schlagen die Philadelphia Sixers deutlich - Sorge um Franz Wagner",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ESPN"
+],
+"parts": {
+"G": 16,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 9,
+"C": 15
+},
+"score": 26
 }
 ]
