@@ -8934,5 +8934,49 @@
 "C": 0
 },
 "score": 30
+},
+{
+"id": "0513ba3274",
+"t": "2026-12-13T08:43:34.465165+00:00",
+"title": "Magic coach gives an initial update on Franz Wagner's ankle sprain",
+"bbw": "\"Beten für ihn\": Magic bangen um Wagner nach Knöchelverletzung",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:BasketNews.com",
+"ger:Franz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 16,
+"S": 0,
+"Q": 8,
+"C": 15
+},
+"score": 60
+},
+{
+"id": "a6cfa4be0e",
+"t": "2026-12-13T08:43:34.465165+00:00",
+"title": "Franz Wagner exits game against 76ers with ankle sprain",
+"bbw": "NBA: Orlando Magic schlagen die Philadelphia Sixers deutlich - Sorge um Franz Wagner",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Eurohoops",
+"ger:Deutschland-Bezug",
+"ger:Franz Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 16,
+"S": 0,
+"Q": 8,
+"C": 0
+},
+"score": 48
 }
 ]

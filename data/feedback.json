@@ -8248,6 +8248,29 @@
 "removed": null,
 "reasons": null,
 "ki": null
+},
+{
+"mid": "umg-sug-th-st-deutschlandbezug",
+"t": 1797151589,
+"id": "th-st-deutschlandbezug",
+"kind": "thema",
+"grade": 4,
+"label": null,
+"comment": "",
+"feat": [
+"typ:geschichte",
+"fmt:Analyse",
+"star:Deutschland-Bezug",
+"comp:NBA",
+"news:heiss"
+],
+"parts": {},
+"title": "Franz Wagner ist Spieler der Woche: Was die Auszeichnung über seine Form verrät",
+"score": null,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
 }
 ]
 }
