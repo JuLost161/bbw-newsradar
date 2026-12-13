@@ -4617,6 +4617,14 @@
 "comp": "EuroLeague",
 "team": "PANATHINAIKOS AKTOR ATHENS",
 "text": "16 Pkt, 6 Reb, 3 Ast, 6/7 FG, 4/4 Dreier in 24 Min."
+},
+"gbl-70C1151C": {
+"datum": "2026-12-13",
+"gs": 1.9,
+"pts": 4,
+"comp": "Ausland",
+"team": "Panathinaikos",
+"text": "4 Pkt, 10 Reb, 0 Ast, 1/8 FG, 0/3 Dreier in 25 Min."
 }
 },
 "Christian Sengfelder": {
@@ -5785,7 +5793,7 @@
 "2026-12-10": 1,
 "2026-12-11": 8,
 "2026-12-12": 2,
-"2026-12-13": 5
+"2026-12-13": 6
 },
 "Würzburg Baskets": {
 "2026-12-10": 2,

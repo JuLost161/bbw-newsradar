@@ -365,19 +365,25 @@
  },
  {
   "day": "2026-12-13",
-  "at": "2026-12-13T00:34+01:00",
+  "at": "2026-12-13T17:04+01:00",
   "comments": 61,
-  "grades": 107,
-  "covered": 208,
+  "grades": 112,
+  "covered": 209,
   "findings": [
-   "Alles rund um NBA Europe und die Verhandlungen mit der EuroLeague lag deutlich zu niedrig: Das Exklusivstück von The Athletic bekam Note 1 und lag 33 Punkte daneben, selbst die Fenerbahce-Stimme noch 25 Punkte.",
-   "Themen aus dem Geschäft hinter der Liga werden hoch geschätzt: TV-Quoten, die Zukunft von 'Inside the NBA', der Buss-Verkauf und Silvers Seattle-Aussage bekamen jeweils Note 2 und lagen 22 bis 29 Punkte zu niedrig.",
-   "Veraltete Inhalte werden auch bei deutschen Spielern konsequent gestrichen: Schröders längst beendeter Ausfall, Franz Wagners bereits umgesetzte Auszeichnung, Theis' halbes Jahr alter Wechsel und ein Monat alter Moritz-W",
-   "Außergewöhnliche Geschichten mit Menschen im Mittelpunkt laufen gut: der Sturz eines Fans in Cleveland, Currys Sohn als Jamal-Cain-Fan und Patty Mills' Visaprobleme bekamen Note 2.",
-   "Der Wettskandal (Jontay Porter, Malik Beasley) wurde mehrfach umgesetzt und lief auch bei den Lesern."
+   "NBA-Europe-Themen wurden durchweg zu niedrig eingestuft: das Exklusivstück der Athletic bekam Note 1 und lag 33 Punkte daneben, laut Redaktion ist hier mindestens Note 3 Pflicht.",
+   "Liga-Business und Medienthemen (Seattle-Rückkehr, Einschaltquoten-Einbruch, Zukunft von 'Inside the NBA', Buss-Verkauf) bekamen Note 2 und lagen 22 bis 29 Punkte zu niedrig.",
+   "Aktualität schlägt Deutschland-Bezug: Franz Wagners Spieler-der-Woche-Meldung, der Theis-Wechsel zu den Seawolves und Schröders längst beendeter Ausfall wurden als veraltet gestrichen, ein zwei Tage altes Steinbach-Spiel",
+   "Reine Clips, Vorberichte, Live-Scores und Statistikseiten fliegen weiter konsequent raus – der Hartenstein-Dunk lag 53 Punkte zu hoch.",
+   "Kuriose Geschichten mit Fallhöhe überzeugen: der gestürzte Cavs-Fan, Patty Mills' Visaprobleme und Currys Sohn als Jamal-Cain-Fan bekamen alle Note 2 und lagen 23 bis 29 Punkte zu niedrig."
   ],
   "added": [],
   "removed": [],
-  "changed": []
+  "changed": [
+   {
+    "reason": "Laut Redaktion ist ein Trade immer mindestens Note 2: Pelicans-Nets-Trade Note 1 (17 Punkte zu niedrig), Bulls-Trade-Pläne Note 3 (17 zu niedrig); Gerüchte um D",
+    "from": 6.0,
+    "points": 8.0
+   }
+  ]
  }
 ]
