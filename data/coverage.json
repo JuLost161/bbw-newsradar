@@ -8870,5 +8870,47 @@
 "C": 0
 },
 "score": 29
+},
+{
+"id": "7944e36bdf",
+"t": "2026-12-13T08:03:14.099402+00:00",
+"title": "Curry, Lendeborg, Podziemski lead Warriors past Cavaliers",
+"bbw": "NBA: Christian Anderson überzeugt bei Hornets-Comeback - Steph Curry führt Warriors zum Sieg",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:TalkBasket",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 5,
+"C": 0
+},
+"score": 28
+},
+{
+"id": "753fd830c0",
+"t": "2026-12-13T08:03:14.099402+00:00",
+"title": "Scuffling 76ers booed after 'hard to watch' loss to Magic",
+"bbw": "\"Schwer anzusehen\": Sixers nach nächstem schwachen Auftritt ausgebuht",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:ESPN"
+],
+"parts": {
+"G": 14,
+"K": 15,
+"T": 8,
+"S": 0,
+"Q": 9,
+"C": 0
+},
+"score": 20
 }
 ]
