@@ -1,5 +1,5 @@
 {
-"since": 1797179336,
+"since": 1797192823,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -8388,6 +8388,37 @@
 "removed": null,
 "reasons": null,
 "ki": null
+},
+{
+"mid": "MVtRN64GLbC9",
+"t": 1797192823,
+"id": "ec64f51ec1",
+"kind": "news",
+"grade": 3,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:CBS Sports",
+"ger:Hartenstein",
+"ger:Isaiah Hartenstein"
+],
+"parts": {
+"G": 34.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 7.0,
+"C": 10.0,
+"R": -16.0
+},
+"title": "Thunder's Isaiah Hartenstein: Not playing Sunday",
+"score": 67,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": 4
 }
 ]
 }
