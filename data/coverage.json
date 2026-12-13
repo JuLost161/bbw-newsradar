@@ -9554,5 +9554,47 @@
 "C": 15
 },
 "score": 64
+},
+{
+"id": "115b4eeccd",
+"t": "2026-12-13T21:29:47.627788+00:00",
+"title": "Magic receive clarity on Franz Wagner’s ankle injury, host Sixers next",
+"bbw": "\"Beten für ihn\": Magic bangen um Wagner nach Knöchelverletzung",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Orlando Sentinel",
+"ger:Franz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 16,
+"S": 0,
+"Q": 8,
+"C": 10
+},
+"score": 49
+},
+{
+"id": "9dcaac1ebe",
+"t": "2026-12-13T21:29:47.627788+00:00",
+"title": "Olympiacos resumes McKissic buyout talks, remains interested in Chris Jones",
+"bbw": "EuroLeague: Shaquielle McKissic vor Rückkehr zu Olympiakos Piräus?",
+"feat": [
+"comp:EuroLeague",
+"type:Gerücht",
+"src:Sportando"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 12,
+"S": 0,
+"Q": 7,
+"C": 6
+},
+"score": 25
 }
 ]
