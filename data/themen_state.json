@@ -4467,8 +4467,8 @@
 "text": "Bei Asvel Villeurbanne könnte schon bald eine neue Ära beginnen. Jesse und Joey Buss, die Söhne des langjährigen Lakers-Besitzers Jerry Buss, stehen offenbar kurz vor dem Erwerb einer Mehrheitsbeteiligung am französischen EuroLeague-Klub."
 },
 {
-"url": "https://www.basketball-world.news/artikel/tavares-schreibt-in-spanien-geschichte-1280701",
-"title": "Tavares schreibt in Spanien Geschichte",
+"url": "https://www.basketball-world.news/artikel/tavares-sichert-sich-alleinigen-real-rekord-1280701",
+"title": "Tavares sichert sich alleinigen Real-Rekord",
 "datum": "2026-12-13",
 "typ": "Article",
 "text": "Edy Tavares hat in der spanischen Liga ACB einen neuen Vereinsrekord für seinen Klub Real Madrid aufgestellt. Der 34-Jährige hat für die Königlichen nun die meisten Blocks in der Vereinsgeschichte gesammelt."
@@ -4490,6 +4490,13 @@
 {
 "url": "https://www.basketball-world.news/artikel/nicht-nur-das-scoring-darum-veraendert-currys-rueckkehr-alles-fuer-die-warriors-1280785",
 "title": "Nicht nur das Scoring: Darum verändert Currys Rückkehr \"alles\" für die Warriors",
+"datum": "2026-12-13",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/werden-erste-nba-europe-franchises-im-januar-bekanntgegeben-1280812",
+"title": "Werden erste NBA Europe Franchises im Januar bekanntgegeben?",
 "datum": "2026-12-13",
 "typ": "Article",
 "text": ""
@@ -4675,11 +4682,11 @@
 },
 "acb-105482": {
 "datum": "2026-12-13",
-"gs": -0.7,
+"gs": -2.1,
 "pts": 0,
 "comp": "Ausland",
 "team": "Recoletas Salud San Pablo Burgos",
-"text": "0 Pkt, 2 Reb, 0 Ast, 0/1 FG in 3 Min."
+"text": "0 Pkt, 4 Reb, 0 Ast, 0/1 FG in 8 Min."
 }
 },
 "Johann Grunloh": {
@@ -4911,11 +4918,11 @@
 },
 "acb-105474": {
 "datum": "2026-12-13",
-"gs": 6.3,
+"gs": 6.9,
 "pts": 5,
 "comp": "Ausland",
 "team": "Valencia Basket",
-"text": "5 Pkt, 1 Reb, 2 Ast, 3 Stl, 2/4 FG, 1/3 Dreier in 12 Min."
+"text": "5 Pkt, 3 Reb, 3 Ast, 3 Stl, 2/5 FG, 1/4 Dreier in 15 Min."
 }
 },
 "Karim Jallow": {
@@ -4991,11 +4998,11 @@
 },
 "espn-mens-college-basketball-401920386": {
 "datum": "2026-12-13",
-"gs": -0.5,
+"gs": -1.3,
 "pts": 0,
 "comp": "NCAA",
 "team": "Radford Highlanders",
-"text": "0 Pkt, 1 Reb, 0 Ast, 0/2 FG, 0/1 Dreier in 5 Min."
+"text": "0 Pkt, 3 Reb, 1 Ast, 0/5 FG, 0/2 Dreier in 12 Min."
 }
 },
 "Davi Remagen": {
@@ -5043,11 +5050,11 @@
 },
 "espn-mens-college-basketball-401920432": {
 "datum": "2026-12-13",
-"gs": 7.7,
-"pts": 3,
+"gs": 9.8,
+"pts": 6,
 "comp": "NCAA",
 "team": "Virginia Cavaliers",
-"text": "3 Pkt, 5 Reb, 2 Ast, 1/1 FG, 1/1 Dreier in 13 Min."
+"text": "6 Pkt, 8 Reb, 2 Ast, 2/3 FG, 1/1 Dreier in 17 Min."
 }
 },
 "Alec Anigbata": {
@@ -5147,11 +5154,11 @@
 },
 "espn-mens-college-basketball-401920432": {
 "datum": "2026-12-13",
-"gs": 7.3,
-"pts": 8,
+"gs": 14.0,
+"pts": 16,
 "comp": "NCAA",
 "team": "Virginia Cavaliers",
-"text": "8 Pkt, 3 Reb, 1 Ast, 3/5 FG, 2/4 Dreier in 18 Min."
+"text": "16 Pkt, 4 Reb, 1 Ast, 6/9 FG, 4/7 Dreier in 22 Min."
 }
 },
 "Dominykas Pleta": {
