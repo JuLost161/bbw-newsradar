@@ -4405,11 +4405,11 @@
 },
 "espn-nba-401910092": {
 "datum": "2026-12-13",
-"gs": 0.0,
-"pts": 0,
+"gs": 0.9,
+"pts": 3,
 "comp": "NBA",
 "team": "Orlando Magic",
-"text": "0 Pkt, 0 Reb, 0 Ast, 0/0 FG in 2 Min."
+"text": "3 Pkt, 1 Reb, 0 Ast, 1/4 FG, 1/3 Dreier in 7 Min."
 }
 },
 "Franz Wagner": {
@@ -4447,11 +4447,11 @@
 },
 "espn-nba-401910092": {
 "datum": "2026-12-13",
-"gs": 5.8,
-"pts": 5,
+"gs": 7.5,
+"pts": 6,
 "comp": "NBA",
 "team": "Orlando Magic",
-"text": "5 Pkt, 1 Reb, 3 Ast, 2/2 FG in 5 Min."
+"text": "6 Pkt, 1 Reb, 5 Ast, 2/3 FG in 9 Min."
 }
 },
 "Hannes Steinbach": {
@@ -4481,11 +4481,11 @@
 },
 "gleague-401914687": {
 "datum": "2026-12-13",
-"gs": 8.3,
-"pts": 10,
+"gs": 11.7,
+"pts": 14,
 "comp": "G League",
 "team": "Greensboro Swarm",
-"text": "10 Pkt, 7 Reb, 1 Ast, 5/7 FG in 17 Min."
+"text": "14 Pkt, 7 Reb, 1 Ast, 7/9 FG in 22 Min."
 }
 },
 "Isaac Bonga": {
@@ -4629,11 +4629,11 @@
 },
 "espn-mens-college-basketball-401906797": {
 "datum": "2026-12-12",
-"gs": 9.7,
-"pts": 12,
+"gs": 12.4,
+"pts": 14,
 "comp": "NCAA",
 "team": "Marquette Golden Eagles",
-"text": "12 Pkt, 3 Reb, 1 Ast, 4/7 FG, 1/2 Dreier in 12 Min."
+"text": "14 Pkt, 4 Reb, 2 Ast, 5/8 FG, 1/2 Dreier in 15 Min."
 }
 },
 "Ivan Kharchenkov": {
@@ -4918,6 +4918,14 @@
 "comp": "NCAA",
 "team": "Loyola Chicago Ramblers",
 "text": "4 Pkt, 1 Reb, 0 Ast, 2/5 FG, 0/2 Dreier in 13 Min."
+},
+"espn-mens-college-basketball-401921178": {
+"datum": "2026-12-13",
+"gs": 1.3,
+"pts": 2,
+"comp": "NCAA",
+"team": "Loyola Chicago Ramblers",
+"text": "2 Pkt, 0 Reb, 0 Ast, 0/1 FG, 0/1 Dreier in 3 Min."
 }
 },
 "Amon Dörries": {
@@ -5123,11 +5131,11 @@
 },
 "espn-nba-401910091": {
 "datum": "2026-12-13",
-"gs": 3.7,
-"pts": 5,
+"gs": 9.0,
+"pts": 10,
 "comp": "NBA",
 "team": "Charlotte Hornets",
-"text": "5 Pkt, 0 Reb, 0 Ast, 2/3 FG, 1/1 Dreier in 9 Min."
+"text": "10 Pkt, 4 Reb, 1 Ast, 4/7 FG, 2/2 Dreier in 15 Min."
 }
 },
 "Ismet Akpinar": {

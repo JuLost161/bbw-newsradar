@@ -8661,5 +8661,26 @@
 "C": 15
 },
 "score": 59
+},
+{
+"id": "b284635a11",
+"t": "2026-12-13T01:17:43.481411+00:00",
+"title": "Dwyane Wade's son, Zaire, charged with attempted murder, animal cruelty",
+"bbw": "Sohn von NBA-Legende Dwyane Wade wegen versuchten Mordes angeklagt",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:theScore",
+"star:Dwyane Wade"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 7,
+"Q": 6,
+"C": 10
+},
+"score": 26
 }
 ]
