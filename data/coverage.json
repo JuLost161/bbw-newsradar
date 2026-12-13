@@ -8682,5 +8682,26 @@
 "C": 10
 },
 "score": 26
+},
+{
+"id": "aaabfe7182",
+"t": "2026-12-13T03:28:17.554897+00:00",
+"title": "Zaire Williams, son of Dwyane Wade, has been arrested, charged with attempted murder, animal cruelty",
+"bbw": "Sohn von NBA-Legende Dwyane Wade wegen versuchten Mordes angeklagt",
+"feat": [
+"comp:NBA",
+"type:Kontroverse",
+"src:NBC Sports",
+"star:Dwyane Wade"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 7,
+"Q": 4,
+"C": 6
+},
+"score": 29
 }
 ]
