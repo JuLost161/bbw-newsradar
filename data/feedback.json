@@ -8419,6 +8419,34 @@
 "removed": null,
 "reasons": null,
 "ki": 4
+},
+{
+"mid": "umg-sug-th-isaiahhartenstei-ana",
+"t": 1797195174,
+"id": "th-isaiahhartenstei-ana",
+"kind": "thema",
+"grade": 4,
+"label": null,
+"comment": "",
+"feat": [
+"typ:person",
+"fmt:Analyse",
+"ger:Isaiah Hartenstein",
+"comp:NBA",
+"tag:werktag",
+"phase:hauptrunde",
+"phase:hauptrunde|typ:person",
+"phase:hauptrunde|fmt:Analyse",
+"phase:hauptrunde|comp:NBA",
+"news:heiss"
+],
+"parts": {},
+"title": "Isaiah Hartenstein: Was hinter der Entwicklung steckt",
+"score": null,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
 }
 ]
 }
