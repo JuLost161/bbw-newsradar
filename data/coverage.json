@@ -9769,5 +9769,134 @@
 "C": 0
 },
 "score": 16
+},
+{
+"id": "a591f562a3",
+"t": "2026-12-13T22:23:23.001961+00:00",
+"title": "Sources: Magic's Franz Wagner out at least 7-10 days with ankle sprain",
+"bbw": "\"Beten für ihn\": Magic bangen um Wagner nach Knöchelverletzung",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:ESPN",
+"ger:Franz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 16,
+"S": 0,
+"Q": 9,
+"C": 15
+},
+"score": 51
+},
+{
+"id": "a0b47572e3",
+"t": "2026-12-13T22:23:23.001961+00:00",
+"title": "Magic’s Franz Wagner ankle injury update features 1 silver lining despite expected absence",
+"bbw": "\"Beten für ihn\": Magic bangen um Wagner nach Knöchelverletzung",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:ClutchPoints",
+"ger:Franz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 16,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 42
+},
+{
+"id": "570856720c",
+"t": "2026-12-13T22:23:23.001961+00:00",
+"title": "112 Punkte reichen nicht: Phoenix Hagen scheitert an Albas Dreier-Wahnsinn",
+"bbw": "Gibson-Gala bleibt unbelohnt: Alba gewinnt Spektakel in Hagen",
+"feat": [
+"comp:BBL",
+"type:Meldung",
+"src:WP | Westfalenpost",
+"ger:Phoenix Hagen"
+],
+"parts": {
+"G": 25,
+"K": 14,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 39
+},
+{
+"id": "95b33b9898",
+"t": "2026-12-13T22:23:23.001961+00:00",
+"title": "Franz Wagner Injury: To be re-evaluated in 7-10 days",
+"bbw": "NBA: Orlando Magic schlagen die Philadelphia Sixers deutlich - Sorge um Franz Wagner",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:RotoWire",
+"ger:Franz Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 16,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 39
+},
+{
+"id": "ded27e0101",
+"t": "2026-12-13T22:23:23.001961+00:00",
+"title": "Magic's Franz Wagner: Won't return Saturday",
+"bbw": "\"Beten für ihn\": Magic bangen um Wagner nach Knöchelverletzung",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:CBS Sports",
+"ger:Franz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 6
+},
+"score": 33
+},
+{
+"id": "d2d85cc84c",
+"t": "2026-12-13T22:23:23.001961+00:00",
+"title": "Oded Kattash addresses Daniel Theis situation, reveals Maccabi Tel Aviv injury concerns",
+"bbw": "EuroLeague - Daniel Theis vor Abschied von Maccabi Tel Aviv: Gespräche über Vertragsauflösung",
+"feat": [
+"comp:EuroLeague",
+"type:Verletzung",
+"src:basketballsphere.com",
+"ger:Daniel Theis"
+],
+"parts": {
+"G": 28,
+"K": 11,
+"T": 16,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 30
 }
 ]
