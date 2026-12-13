@@ -4362,11 +4362,32 @@
 "text": "Basketball: Victor Wembanyama, Superstar der San Antonio Spurs, sprach in einem Interview mit Dirk Nowitzki über die verlorenen NBA Finals im Sommer. Besonders die große Enttäuschung des Franzosen war Thema."
 },
 {
+"url": "bbw:1280418",
+"title": "Erste Bonner Heimniederlage zur Unzeit: Frankfurt zieht ins Final Four ein",
+"datum": "2026-12-12",
+"typ": "FixtureReport",
+"text": "Basketball: Die Telekom Baskets Bonn empfangen zum Auftakt des Viertelfinals im BBL-Pokal die Skyliners aus Frankfurt. Die Hessen konnten in der Liga zuletzt drei Spiele in Serie für sich entscheiden. Bonn ist jedoch ähnlich stark in Form. Wer setzt sich am Abend durch und zieht ins Halbfinale ein?"
+},
+{
+"url": "bbw:1280419",
+"title": "Nach Rückstand: Bayern wackeln, aber kämpfen sich ins Final Four",
+"datum": "2026-12-12",
+"typ": "FixtureReport",
+"text": "Basketball: Der FC Bayern Basketball steht im Final Four des BBL-Pokals. Die Münchener kämpfen sich bei den Fitness First Würzburg Baskets nach zwischenzeitlichem Rückstand in die nächste Runde."
+},
+{
 "url": "https://www.basketball-world.news/artikel/hoffnung-fuer-warriors-zeitplan-fuer-butler-rueckkehr-konkretisiert-sich-1280436",
 "title": "Hoffnung für Warriors: Zeitplan für Butler-Rückkehr konkretisiert sich",
 "datum": "2026-12-12",
 "typ": "Article",
 "text": "Basketball: Bereits seit Januar müssen die Golden State Warriors auf Jimmy Butler verzichten. Seitdem fehlt der Forward mit einer Knieverletzung. Nun macht er in der Reha weiter Fortschritte und die Warriors konkretisieren den Zeitplan einer Rückkehr."
+},
+{
+"url": "https://www.basketball-world.news/artikel/anderson-ueberzeugt-bei-hornets-comeback-curry-fuehrt-warriors-zum-sieg-1280587",
+"title": "Anderson überzeugt bei Hornets-Comeback - Curry führt Warriors zum Sieg",
+"datum": "2026-12-13",
+"typ": "Article",
+"text": ""
 }
 ],
 "spiele": {
@@ -5347,7 +5368,8 @@
 "2026-12-07": 3,
 "2026-12-08": 15,
 "2026-12-09": 21,
-"2026-12-12": 12
+"2026-12-12": 12,
+"2026-12-13": 4
 },
 "Wembanyama": {
 "2026-12-07": 6,
@@ -5426,7 +5448,8 @@
 "2026-12-09": 11,
 "2026-12-10": 9,
 "2026-12-11": 9,
-"2026-12-12": 10
+"2026-12-12": 10,
+"2026-12-13": 2
 },
 "Dennis Schroder": {
 "2026-12-07": 5,
@@ -5725,7 +5748,7 @@
 "Kobe Bryant": {
 "2026-12-11": 4,
 "2026-12-12": 8,
-"2026-12-13": 1
+"2026-12-13": 2
 },
 "Hall of Fame": {
 "2026-12-11": 3,
