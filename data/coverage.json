@@ -9022,5 +9022,91 @@
 "C": 15
 },
 "score": 59
+},
+{
+"id": "07eda98b88",
+"t": "2026-12-13T11:09:28.889818+00:00",
+"title": "Franz Wagner Suffers Left Ankle Sprain Saturday",
+"bbw": "\"Beten für ihn\": Magic bangen um Wagner nach Knöchelverletzung",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Hoops Rumors",
+"ger:Franz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 16,
+"S": 0,
+"Q": 7,
+"C": 15
+},
+"score": 47
+},
+{
+"id": "083114d762",
+"t": "2026-12-13T11:09:28.889818+00:00",
+"title": "\"Wir können nur für ihn beten\": Verletzung von Franz Wagner überschattet Sieg der Orlando Magic",
+"bbw": "\"Beten für ihn\": Magic bangen um Wagner nach Knöchelverletzung",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:SPOX",
+"ger:Franz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 16,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 42
+},
+{
+"id": "119cd8c655",
+"t": "2026-12-13T11:09:28.889818+00:00",
+"title": "Sorgen um Franz Wagner nach bösem Umknicken",
+"bbw": "NBA: Orlando Magic schlagen die Philadelphia Sixers deutlich - Sorge um Franz Wagner",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:MOPO",
+"ger:Franz Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 32
+},
+{
+"id": "2540cc809b",
+"t": "2026-12-13T11:09:28.889818+00:00",
+"title": "Franz Wagner gets the hoop and the harm",
+"bbw": "NBA: Orlando Magic schlagen die Philadelphia Sixers deutlich - Sorge um Franz Wagner",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ESPN",
+"ger:Franz Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 9,
+"C": 0
+},
+"score": 31
 }
 ]
