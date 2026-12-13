@@ -8640,5 +8640,26 @@
 "C": 15
 },
 "score": 58
+},
+{
+"id": "d21b9ae3ed",
+"t": "2026-12-12T23:59:57.598143+00:00",
+"title": "Dwyane Wade shares a short message in light of son's criminal charges",
+"bbw": "Sohn von NBA-Legende Dwyane Wade wegen versuchten Mordes angeklagt",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BasketNews.com",
+"star:Dwyane Wade"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 7,
+"Q": 8,
+"C": 15
+},
+"score": 59
 }
 ]
