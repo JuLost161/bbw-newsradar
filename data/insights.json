@@ -385,5 +385,22 @@
     "points": 8.0
    }
   ]
+ },
+ {
+  "day": "2026-12-14",
+  "at": "2026-12-14T00:22+01:00",
+  "comments": 61,
+  "grades": 118,
+  "covered": 210,
+  "findings": [
+   "Alles rund um NBA Europe und das Verhältnis zur EuroLeague ist derzeit Pflichtprogramm: Das Exklusivstück von The Athletic lag 33 Punkte zu niedrig, das Yannier-Interview 25 Punkte.",
+   "Liga-Business abseits des Spielfelds – Lakers-Besitzerwechsel, Seattle-Rückkehr, Expansion, TV-Quoten, 'Inside the NBA' – wurde durchweg mit Note 2 bewertet und lag über 20 Punkte zu niedrig.",
+   "Reine Videoclips, Live-Scores, Vorberichte und Statistikseiten werden konsequent gestrichen, auch wenn deutsche Spieler wie Hartenstein oder Moritz Wagner darin vorkommen.",
+   "Veraltete Inhalte fallen durch, selbst bei Top-Themen: Schröders längst beendeter Ausfall, Franz Wagners bereits verarbeitete Auszeichnung und der halbes Jahr alte Theis-Wechsel wurden gestrichen.",
+   "Starke, klare O-Töne und kuriose Geschichten (Murray 'That hurt me', Iverson, Patty Mills' Visaprobleme, Fan-Sturz in Cleveland) bekamen Note 2, auch ohne Deutschland-Bezug."
+  ],
+  "added": [],
+  "removed": [],
+  "changed": []
  }
 ]

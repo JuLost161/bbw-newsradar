@@ -4107,41 +4107,7 @@
 ]
 }
 },
-"jetzt": {
-"ms-el-pts-kostas_sloukas-vassilis_spanoulis": {
-"t": 1797074724.5145373,
-"e": {
-"id": "ms-el-pts-kostas_sloukas-vassilis_spanoulis",
-"typ": "Meilenstein",
-"datum": "2026-12-12",
-"kurz": "EL: Sloukas → Pl. 4 Pkt",
-"titel": "Kostas Sloukas hat Vassilis Spanoulis überholt, jetzt Platz 4 der ewigen EuroLeague-Punkte-Liste",
-"detail": "Aktuell 4.458 Punkte",
-"jetzt": true,
-"spiele": null,
-"liga": "EuroLeague",
-"anlass": "Sloukas überholt Spanoulis",
-"feat": [
-"typ:Meilenstein",
-"liste:el-pts",
-"art:platz",
-"spieler:Kostas Sloukas",
-"liga:EuroLeague",
-"top10"
-],
-"slide": {
-"art": "update",
-"id": "1259023",
-"titel": "Meiste Punkte in der EuroLeague",
-"zuletzt": "2026-10-08",
-"web_titel": "Ist Mike James noch einzuholen? Die 15 besten Scorer der EuroLeague-Geschichte"
-},
-"score": 95,
-"mark": null,
-"headline": "Sloukas überholt Spanoulis: Die besten Scorer der EuroLeague-Geschichte"
-}
-}
-},
+"jetzt": {},
 "seit": {
 "ms-pts-demar_derozan-hakeem_olajuwon": "2026-12-07",
 "ms-pts-stephen_curry-demar_derozan": "2026-12-07",
