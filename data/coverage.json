@@ -9532,5 +9532,27 @@
 "C": 0
 },
 "score": 21
+},
+{
+"id": "912c0cd270",
+"t": "2026-12-13T20:07:03.457123+00:00",
+"title": "Basketball: Alba Berlin kämpft sich in Hagen ins Final Four",
+"bbw": "Gibson-Gala bleibt unbelohnt: Alba gewinnt Spektakel in Hagen",
+"feat": [
+"comp:BBL",
+"type:Meldung",
+"src:sportschau.de",
+"ger:ALBA BERLIN",
+"ger:Alba Berlin"
+],
+"parts": {
+"G": 28,
+"K": 14,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 15
+},
+"score": 64
 }
 ]
