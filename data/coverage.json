@@ -9382,5 +9382,47 @@
 "C": 0
 },
 "score": 31
+},
+{
+"id": "8a321bb6b9",
+"t": "2026-12-13T16:49:03.618850+00:00",
+"title": "How Celtics Limited Wemby, Shut Spurs Down in NBA Cup Final",
+"bbw": "NBA Cup - Wemby fehlt die Hilfe: Abgezockte Celtics besiegen Spurs",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:Sports Illustrated",
+"star:Wemby"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 25
+},
+{
+"id": "4f4c1d8096",
+"t": "2026-12-13T16:49:03.618850+00:00",
+"title": "Celtics take NBA Cup Championship, with Paul George outdueling Spurs, Wembanyama down stretch",
+"bbw": "PG-13 mit dem Dagger über Wemby! Celtics bezwingen Spurs",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yahoo Sports",
+"star:Wembanyama"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 6,
+"C": 6
+},
+"score": 20
 }
 ]

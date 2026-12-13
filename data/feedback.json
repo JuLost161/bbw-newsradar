@@ -1,5 +1,5 @@
 {
-"since": 1797177515,
+"since": 1797179336,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -8354,6 +8354,36 @@
 },
 "title": "Daniel Theis Reportedly set to leave Maccabi Tel Aviv",
 "score": 58,
+"done": true,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "VWfSlCsdmavs",
+"t": 1797179336,
+"id": "904ea82f75",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Sportando",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 4.0,
+"S": 10.0,
+"Q": 7.0,
+"C": 0.0
+},
+"title": "Steve Kerr on Stephen Curry’s return: “It changes everything”",
+"score": 57,
 "done": true,
 "removed": null,
 "reasons": null,
