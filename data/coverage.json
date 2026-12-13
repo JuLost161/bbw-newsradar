@@ -9964,5 +9964,173 @@
 "C": 0
 },
 "score": 30
+},
+{
+"id": "c17873b454",
+"t": "2026-12-13T23:02:20.868710+00:00",
+"title": "NBA rumors: What's next for Pelicans after Trey Murphy III-Michael Porter Jr. trade, plus Nets eyeing a star?",
+"bbw": "NBA - Jayson Tatum dreht nach der Pause auf: Boston Celtics stoppen Brooklyn Nets bei Debüt von Trey Murphy III",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:CBS Sports NBA"
+],
+"parts": {
+"G": 8,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 7,
+"C": 15
+},
+"score": 55
+},
+{
+"id": "bc53131d98",
+"t": "2026-12-13T23:02:20.868710+00:00",
+"title": "Franz Wagner Injury Update | Orlando Magic",
+"bbw": "\"Beten für ihn\": Magic bangen um Wagner nach Knöchelverletzung",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:NBA.com",
+"ger:Franz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 16,
+"S": 0,
+"Q": 8,
+"C": 0
+},
+"score": 40
+},
+{
+"id": "e11057eb3c",
+"t": "2026-12-13T23:02:20.868710+00:00",
+"title": "BBL-Pokal: Alba Berlin und Chemnitz komplettieren Final Four",
+"bbw": "BBL-Pokal: Bayern wackeln, aber kämpfen sich ins Final Four",
+"feat": [
+"comp:BBL",
+"type:Meldung",
+"src:Berliner Morgenpost",
+"ger:ALBA BERLIN",
+"ger:Alba Berlin",
+"ger:BBL"
+],
+"parts": {
+"G": 28,
+"K": 14,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 0
+},
+"score": 28
+},
+{
+"id": "87827b0c44",
+"t": "2026-12-13T23:02:20.868710+00:00",
+"title": "Mavs Notes: Gafford, Irving, De Larrea, Biberovic, Martin, More",
+"bbw": "NBA: Daumenbruch bei Kyrie Irving - spielt der Mavs-Star trotzdem weiter?",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Hoops Rumors"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 0
+},
+"score": 28
+},
+{
+"id": "2f842af4a3",
+"t": "2026-12-13T23:02:20.868710+00:00",
+"title": "Longtemps endormis, les Boston Celtics disposent des Brooklyn Nets grâce au coup de chaud de Jayson Tatum",
+"bbw": "LIVE! Erstes Spiel seit dem MPJ-Trade: Nets gegen Boston gefordert",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:L'Équipe (Basket)",
+"star:Jayson Tatum"
+],
+"parts": {
+"G": 8,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 27
+},
+{
+"id": "ed46bc28f9",
+"t": "2026-12-13T23:02:20.868710+00:00",
+"title": "Nets Notes: Trade, Murphy, Brown, Randle, Young Players",
+"bbw": "NBA - Jayson Tatum dreht nach der Pause auf: Boston Celtics stoppen Brooklyn Nets bei Debüt von Trey Murphy III",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Hoops Rumors"
+],
+"parts": {
+"G": 8,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 0
+},
+"score": 27
+},
+{
+"id": "a8c7de90c1",
+"t": "2026-12-13T23:02:20.868710+00:00",
+"title": "Lakers focus on refining long-range shooting with hope Luka Doncic will return soon",
+"bbw": "Luka Doncic in einer eigenen Liga: Die besten Scorer des Jahrzehnts",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Los Angeles Times",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 27
+},
+{
+"id": "0b1cb13c37",
+"t": "2026-12-13T23:02:20.868710+00:00",
+"title": "Trey Murphy III reacts to Brooklyn trade",
+"bbw": "NBA - Jayson Tatum dreht nach der Pause auf: Boston Celtics stoppen Brooklyn Nets bei Debüt von Trey Murphy III",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:TalkBasket"
+],
+"parts": {
+"G": 8,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 5,
+"C": 0
+},
+"score": 27
 }
 ]
