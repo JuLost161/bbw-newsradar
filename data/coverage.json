@@ -9618,5 +9618,156 @@
 "C": 15
 },
 "score": 90
+},
+{
+"id": "16054c693b",
+"t": "2026-12-13T22:03:35.483662+00:00",
+"title": "Magic Get Major Franz Wagner Injury News After MRI Results",
+"bbw": "\"Beten für ihn\": Magic bangen um Wagner nach Knöchelverletzung",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Heavy.com",
+"ger:Franz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 16,
+"S": 0,
+"Q": 4,
+"C": 15
+},
+"score": 77
+},
+{
+"id": "03d904f76f",
+"t": "2026-12-13T22:03:35.483662+00:00",
+"title": "Luka Doncic’s Holiday Gift for Lakers Teammates and Staff Goes Viral",
+"bbw": "\"Luka Claus\" beschert die Lakers: Doncic verteilt mehr als 140 Weihnachtsgeschenke",
+"feat": [
+"comp:NBA",
+"type:Aufreger/Kurioses",
+"src:Yahoo Sports",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 14,
+"S": 10,
+"Q": 6,
+"C": 0
+},
+"score": 43
+},
+{
+"id": "e7b4b0181b",
+"t": "2026-12-13T22:03:35.483662+00:00",
+"title": "Franz Wagner Injury Update",
+"bbw": "NBA: Orlando Magic schlagen die Philadelphia Sixers deutlich - Sorge um Franz Wagner",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:NBA.com",
+"ger:Franz Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 16,
+"S": 0,
+"Q": 8,
+"C": 0
+},
+"score": 39
+},
+{
+"id": "e547aa6c92",
+"t": "2026-12-13T22:03:35.483662+00:00",
+"title": "Daniel Theis reportedly in talks to end his Maccabi Tel Aviv deal",
+"bbw": "Paukenschlag: Theis und Maccabi offenbar vor Vertragsauflösung",
+"feat": [
+"comp:EuroLeague",
+"type:Gerücht",
+"src:TalkBasket",
+"ger:Daniel Theis"
+],
+"parts": {
+"G": 28,
+"K": 11,
+"T": 12,
+"S": 0,
+"Q": 5,
+"C": 0
+},
+"score": 33
+},
+{
+"id": "b5572b2df3",
+"t": "2026-12-13T22:03:35.483662+00:00",
+"title": "Basketball: Basketball: Alba Berlin kämpft sich in Hagen ins Final Four",
+"bbw": "Gibson-Gala bleibt unbelohnt: Alba gewinnt Spektakel in Hagen",
+"feat": [
+"comp:BBL",
+"type:Meldung",
+"src:sportschau.de",
+"ger:ALBA BERLIN",
+"ger:Alba Berlin"
+],
+"parts": {
+"G": 28,
+"K": 14,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 6
+},
+"score": 30
+},
+{
+"id": "832baea2c5",
+"t": "2026-12-13T22:03:35.483662+00:00",
+"title": "Luka Doncic si trasforma in Babbo Natale: oltre 250mila dollari di regali ai Lakers",
+"bbw": "\"Luka Claus\" beschert die Lakers: Doncic verteilt mehr als 140 Weihnachtsgeschenke",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Pianeta Basket",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 26
+},
+{
+"id": "f61778945f",
+"t": "2026-12-13T22:03:35.483662+00:00",
+"title": "Celtics players don’t want banner for NBA Cup: 'We only hang championships'",
+"bbw": "Cup-Banner im TD Garden? Celtics-Stars mit klarer Meinung",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Athletic",
+"star:Jayson Tatum"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 10,
+"C": 0
+},
+"score": 16
 }
 ]
