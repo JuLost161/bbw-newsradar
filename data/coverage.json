@@ -8723,5 +8723,88 @@
 "C": 10
 },
 "score": 44
+},
+{
+"id": "0862741cf3",
+"t": "2026-12-13T06:50:42.211867+00:00",
+"title": "Magic forward Franz Wagner exits vs. 76ers with ankle injury",
+"bbw": "NBA: Orlando Magic schlagen die Philadelphia Sixers deutlich - Sorge um Franz Wagner",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:ESPN",
+"ger:Franz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 9,
+"C": 15
+},
+"score": 59
+},
+{
+"id": "b1f536c740",
+"t": "2026-12-13T06:50:42.211867+00:00",
+"title": "Franz Wagner with the hoop & harm, 12/12/2026",
+"bbw": "NBA: Orlando Magic schlagen die Philadelphia Sixers deutlich - Sorge um Franz Wagner",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yahoo Sports",
+"ger:Franz Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 6,
+"C": 0
+},
+"score": 40
+},
+{
+"id": "e94e8d222a",
+"t": "2026-12-13T06:50:42.211867+00:00",
+"title": "Magic thump Sixers, Heat down Knicks",
+"bbw": "NBA: Orlando Magic schlagen die Philadelphia Sixers deutlich - Sorge um Franz Wagner",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yahoo Sports"
+],
+"parts": {
+"G": 16,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 6,
+"C": 6
+},
+"score": 35
+},
+{
+"id": "f1d3e34584",
+"t": "2026-12-13T06:50:42.211867+00:00",
+"title": "NBA: Magic stay hot with wire-to-wire road win over 76ers",
+"bbw": "NBA: Orlando Magic schlagen die Philadelphia Sixers deutlich - Sorge um Franz Wagner",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:GMA Network"
+],
+"parts": {
+"G": 14,
+"K": 15,
+"T": 8,
+"S": 0,
+"Q": 4,
+"C": 6
+},
+"score": 18
 }
 ]
