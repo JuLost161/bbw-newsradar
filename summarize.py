@@ -21,7 +21,13 @@ Regeln:
 - Wenn nur eine Schlagzeile vorliegt, formuliere sie sachlich aus und erfinde keine Details.
 - Englische Quellen ins Deutsche übertragen; Namen von Spielern und Teams unverändert lassen.
 - Wenn ein deutscher Spieler oder Klub vorkommt, ihn nennen.
-- Kein Clickbait, keine Wertungen, keine Anrede."""
+- Kein Clickbait, keine Wertungen, keine Anrede.
+- Titel und Zusammenfassung nennen den EIGENEN neuen Aspekt des Artikels, nicht die bekannte Vorgeschichte. Ist ein Ereignis
+  (Trade, Verletzung, Vertrag) nur Anlass oder Hintergrund, steht es höchstens als Bezug im Titel, nie als Hauptnachricht:
+  „Michael Porter Jr. trade shows Orlando Magic won't move Paolo Banchero, Franz Wagner“ -> „Magic: Trotz Porter-Trade bleiben
+  Banchero und Wagner unantastbar“ (nicht „Nets und Pelicans besiegeln Tausch …“); „Pelicans' next plan on Zion Williamson
+  revealed after Trey Murphy III trade“ -> „Pelicans: Das ist der Plan mit Zion Williamson nach dem Murphy-Trade“.
+- Einordnungen, Meinungen und Gerüchte als solche kennzeichnen („laut Insider“, „könnte“, „Einschätzung“), nie als Tatsache formulieren."""
 
 SCHEMA = {
     "type": "object",
@@ -52,7 +58,8 @@ def add_summaries(items, limit=60):
             x["summary"] = old[x["id"]]
     for x in items:
         apply(x)
-    need = lambda x: x["id"] not in cache or (x.get("_text") and not cache[x["id"]].get("txt"))
+    # v2: Titel nennen den eigenen Aspekt statt der Vorgeschichte – ältere Einträge werden nach und nach neu erstellt
+    need = lambda x: x["id"] not in cache or cache[x["id"]].get("v") != 2 or (x.get("_text") and not cache[x["id"]].get("txt"))
     todo = [x for x in items if need(x)][:limit]
     if not todo:
         return {"neu": 0}
@@ -72,7 +79,7 @@ def add_summaries(items, limit=60):
     for x in todo:
         g = got.get(x["id"])
         if g:
-            cache[x["id"]] = {"s": g["text"].strip(), "t": g.get("titel", "").strip()[:120], "txt": bool(x.get("_text"))}
+            cache[x["id"]] = {"s": g["text"].strip(), "t": g.get("titel", "").strip()[:120], "txt": bool(x.get("_text")), "v": 2}
             apply(x)
     os.makedirs(os.path.dirname(CACHE2), exist_ok=True)
     json.dump(dict(list(cache.items())[-4000:]), open(CACHE2, "w", encoding="utf-8"), ensure_ascii=False)
