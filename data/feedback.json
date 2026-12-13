@@ -8220,6 +8220,34 @@
 "removed": null,
 "reasons": null,
 "ki": null
+},
+{
+"mid": "umg-sug-th-st-gilgeousalexander",
+"t": 1797127209,
+"id": "th-st-gilgeousalexander",
+"kind": "thema",
+"grade": 4,
+"label": null,
+"comment": "",
+"feat": [
+"typ:geschichte",
+"fmt:Analyse",
+"star:Gilgeous-Alexander",
+"comp:NBA",
+"tag:werktag",
+"phase:hauptrunde",
+"phase:hauptrunde|typ:geschichte",
+"phase:hauptrunde|fmt:Analyse",
+"phase:hauptrunde|comp:NBA",
+"news:heiss"
+],
+"parts": {},
+"title": "Gilgeous-Alexander und Hartenstein: Was das 123:104 der Thunder gegen die Suns zeigt",
+"score": null,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
 }
 ]
 }
