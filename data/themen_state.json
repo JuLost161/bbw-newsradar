@@ -4462,6 +4462,14 @@
 "comp": "G League",
 "team": "Greensboro Swarm",
 "text": "29 Pkt, 6 Reb, 0 Ast, 11/13 FG, 0/1 Dreier in 36 Min."
+},
+"gleague-401914687": {
+"datum": "2026-12-13",
+"gs": 5.1,
+"pts": 4,
+"comp": "G League",
+"team": "Greensboro Swarm",
+"text": "4 Pkt, 3 Reb, 1 Ast, 2/3 FG in 8 Min."
 }
 },
 "Isaac Bonga": {
@@ -4605,11 +4613,11 @@
 },
 "espn-mens-college-basketball-401906797": {
 "datum": "2026-12-12",
-"gs": 6.0,
+"gs": 5.3,
 "pts": 7,
 "comp": "NCAA",
 "team": "Marquette Golden Eagles",
-"text": "7 Pkt, 2 Reb, 0 Ast, 2/4 FG, 0/1 Dreier in 5 Min."
+"text": "7 Pkt, 3 Reb, 0 Ast, 2/4 FG, 0/1 Dreier in 8 Min."
 }
 },
 "Ivan Kharchenkov": {
@@ -4915,11 +4923,11 @@
 },
 "espn-mens-college-basketball-401911245": {
 "datum": "2026-12-12",
-"gs": 4.2,
+"gs": 3.4,
 "pts": 7,
 "comp": "NCAA",
 "team": "Richmond Spiders",
-"text": "7 Pkt, 1 Reb, 0 Ast, 2/3 FG, 1/2 Dreier in 9 Min."
+"text": "7 Pkt, 2 Reb, 0 Ast, 2/4 FG, 1/2 Dreier in 11 Min."
 }
 },
 "Nolan Adekunle": {
@@ -5196,7 +5204,8 @@
 "2026-12-09": 12,
 "2026-12-10": 5,
 "2026-12-11": 11,
-"2026-12-12": 7
+"2026-12-12": 7,
+"2026-12-13": 7
 },
 "Iisalo": {
 "2026-12-07": 3,
@@ -5269,7 +5278,7 @@
 "2026-12-10": 11,
 "2026-12-11": 13,
 "2026-12-12": 11,
-"2026-12-13": 2
+"2026-12-13": 9
 },
 "Steinbach": {
 "2026-12-07": 1,
@@ -5292,7 +5301,7 @@
 "2026-12-10": 21,
 "2026-12-11": 10,
 "2026-12-12": 4,
-"2026-12-13": 1
+"2026-12-13": 2
 },
 "Franz Wagner": {
 "2026-12-07": 3,
