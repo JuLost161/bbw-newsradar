@@ -9001,5 +9001,26 @@
 "C": 6
 },
 "score": 40
+},
+{
+"id": "ff5ded032e",
+"t": "2026-12-13T09:54:38.533312+00:00",
+"title": "La pesadilla interminable de Wembanyama: todas las finales que ha perdido el jugador de los Spurs",
+"bbw": "NBA Cup - Wemby fehlt die Hilfe: Abgezockte Celtics besiegen Spurs",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:AS (Baloncesto)",
+"star:Wembanyama"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 15
+},
+"score": 59
 }
 ]
