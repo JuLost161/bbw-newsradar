@@ -3739,13 +3739,6 @@
 "text": "Die vierte Auflage des NBA Cups biegt auf die Zielgerade ein. Nach den Halbfinals stehen mit den Boston Celtics und San Antonio Spurs die beiden Finalisten fest. Titelverteidiger New York Knicks war bereits in der Gruppenphase ausgeschieden."
 },
 {
-"url": "https://www.basketball-world.news/artikel/sky-oder-prime-wer-zeigt-die-nba-heute-live-im-tv-und-stream-1263335",
-"title": "Sky oder Prime: Wer zeigt die NBA heute live im TV und Stream?",
-"datum": "2026-12-09",
-"typ": "Article",
-"text": "Die NBA-Saison 2026/27 ist am 20. Oktober gestartet. Bis zu den Finals im Juni erwartet die Basketballwelt nahezu täglich Spiele. Hier erfahrt Ihr, welche Partien diese Woche bei Sky und Prime Video live im TV und Stream laufen, was die Abos kosten und wann sich der League Pass lohnt."
-},
-{
 "url": "https://www.basketball-world.news/slideshow/da-silva-an-der-spitze-in-einem-bereich-die-besten-schuetzen-nach-zonen-1279017",
 "title": "Da Silva an der Spitze in einem Bereich: Die besten Schützen nach Zonen",
 "datum": "2026-12-09",
@@ -4383,6 +4376,13 @@
 "text": "Hinter jedem NBA-Team stehen Namen, die es geprägt haben. Oft in Form eines Scorers. Unsere Übersicht zeigt die All-Time-Topscorer aller 30 Franchises, von absoluten Legenden der Liga bis zu aktiven Superstars."
 },
 {
+"url": "https://www.basketball-world.news/artikel/sky-oder-prime-wer-zeigt-die-nba-heute-live-im-tv-und-stream-1263335",
+"title": "Sky oder Prime: Wer zeigt die NBA heute live im TV und Stream?",
+"datum": "2026-12-13",
+"typ": "Article",
+"text": "Die NBA-Saison 2026/27 ist am 20. Oktober gestartet. Bis zu den Finals im Juni erwartet die Basketballwelt nahezu täglich Spiele. Hier erfahrt Ihr, welche Partien diese Woche bei Sky und Prime Video live im TV und Stream laufen, was die Abos kosten und wann sich der League Pass lohnt."
+},
+{
 "url": "https://www.basketball-world.news/artikel/nur-einen-fehler-gemacht-obradovic-staunt-ueber-bongas-glanzleistung-1280341",
 "title": "\"Nur einen Fehler gemacht\": Obradovic staunt über Bongas Glanzleistung",
 "datum": "2026-12-13",
@@ -4495,6 +4495,13 @@
 "text": "Erst vor wenigen Tagen kam Jordan Poole per Trade bei den Brooklyn Nets unter. Allerdings plant sein neues Team offenbar bereits, den Guard vor der Trade-Deadline im Februar erneut in einem Geschäft einzubauen."
 },
 {
+"url": "bbw:1280782",
+"title": "Gibson-Gala bleibt unbelohnt: Alba gewinnt Spektakel in Hagen",
+"datum": "2026-12-13",
+"typ": "FixtureReport",
+"text": "Alba Berlin steht im Netto Final Four des BBL-Pokals. Die Hauptstädter gewannen das Viertelfinale bei Phoenix Hagen mit 117:103, obwohl der Außenseiter einen 16-Punkte-Rückstand bis zur Pause fast aufgeholt hatte."
+},
+{
 "url": "https://www.basketball-world.news/artikel/nicht-nur-das-scoring-darum-veraendert-currys-rueckkehr-alles-fuer-die-warriors-1280785",
 "title": "Nicht nur das Scoring: Darum verändert Currys Rückkehr \"alles\" für die Warriors",
 "datum": "2026-12-13",
@@ -4513,35 +4520,35 @@
 "title": "Schaltet sich weiteres Team in Poker um AD ein?",
 "datum": "2026-12-13",
 "typ": "Article",
-"text": ""
+"text": "Die Washington Wizards sind offenbar bereit, ihren Starspieler Anthony Davis bis zur Tradeline im Februar abzugeben. Dabei schalten sich neben den bereits gehandelten auch namentlich nicht bekannte Teams in den möglichen Trade-Poker ein."
 },
 {
 "url": "https://www.basketball-world.news/artikel/final-four-alba-und-bayern-gehen-sich-vorerst-aus-dem-weg-1280851",
 "title": "Final-Four: Alba und Bayern gehen sich vorerst aus dem Weg",
 "datum": "2026-12-13",
 "typ": "Article",
-"text": ""
+"text": "Die Halbfinal-Paarungen im Netto-BBL-Pokal wurden ausgelost. Dabei treffen die Skyliners Frankfurt auf Alba Berlin und der FC Bayern auf die Niners Chemnitz."
 },
 {
 "url": "https://www.basketball-world.news/artikel/zion-abgang-pelicans-aeussern-sich-eindeutig-1280866",
 "title": "Zion-Abgang? Pelicans äußern sich eindeutig",
 "datum": "2026-12-13",
 "typ": "Article",
-"text": ""
+"text": "Zuletzt haben die New Orleans Pelicans bereits zwei Trades durchgeführt. Auch weitere Deals sind nicht ausgeschlossen. Zu einem möglichen Trade von Zion Williamson hat die Franchise jedoch eine klare Meinung."
 },
 {
 "url": "https://www.basketball-world.news/artikel/mckissic-vor-rueckkehr-zu-olympiakos-1280900",
 "title": "McKissic vor Rückkehr zu Olympiakos?",
 "datum": "2026-12-13",
 "typ": "Article",
-"text": ""
+"text": "Im Sommer verließ Shaquielle McKissic Olympiakos Piräus nach sechs Jahren. Bereits weniger als ein halbes Jahr später könnte nun jedoch die Rückkehr folgen. Allerdings befindet Piräus sich nicht das erste Mal in Gesprächen mit dem neuen McKissic-Klub."
 },
 {
 "url": "https://www.basketball-world.news/artikel/kein-struktureller-schaden-wagner-entgeht-groesserer-verletzung-1280909",
 "title": "Kein struktureller Schaden - Wagner entgeht größerer Verletzung",
 "datum": "2026-12-13",
 "typ": "Article",
-"text": ""
+"text": "Franz Wagner ist bei seiner Knöchelverletzung offenbar glimpflich davongekommen. Der deutsche Star der Orlando Magic soll in sieben bis zehn Tagen erneut untersucht werden. Für die Magic kommt der Ausfall trotzdem zur Unzeit."
 }
 ],
 "spiele": {
@@ -5126,11 +5133,11 @@
 },
 "espn-mens-college-basketball-401917972": {
 "datum": "2026-12-13",
-"gs": 8.8,
+"gs": 9.1,
 "pts": 11,
 "comp": "NCAA",
 "team": "Utah Utes",
-"text": "11 Pkt, 2 Reb, 1 Ast, 4/5 FG, 1/1 Dreier in 30 Min."
+"text": "11 Pkt, 2 Reb, 2 Ast, 4/5 FG, 1/1 Dreier in 31 Min."
 }
 },
 "Elias Rapieque": {
@@ -5627,7 +5634,7 @@
 "2026-12-07": 3,
 "2026-12-11": 2,
 "2026-12-12": 1,
-"2026-12-13": 1
+"2026-12-13": 2
 },
 "Skyliners": {
 "2026-12-07": 3,

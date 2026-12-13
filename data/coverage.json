@@ -9898,5 +9898,71 @@
 "C": 0
 },
 "score": 30
+},
+{
+"id": "2dbe6668ba",
+"t": "2026-12-13T22:43:53.793395+00:00",
+"title": "Orlando Magic’s Franz Wagner to be reevaluated in 7-10 days with left ankle sprain",
+"bbw": "\"Beten für ihn\": Magic bangen um Wagner nach Knöchelverletzung",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Sportando",
+"ger:Franz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 16,
+"S": 0,
+"Q": 7,
+"C": 15
+},
+"score": 77
+},
+{
+"id": "b82579e015",
+"t": "2026-12-13T22:43:53.793395+00:00",
+"title": "\"Keine schwerwiegende Verletzung\": Entwarnung bei NBA-Star Franz Wagner",
+"bbw": "Kein struktureller Schaden - Wagner entgeht größerer Verletzung",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:SPOX",
+"ger:Franz Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 16,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 44
+},
+{
+"id": "7f44939d60",
+"t": "2026-12-13T22:43:53.793395+00:00",
+"title": "BBL-Pokal: Alba Berlin kämpft sich in Hagen ins Final Four",
+"bbw": "Gibson-Gala bleibt unbelohnt: Alba gewinnt Spektakel in Hagen",
+"feat": [
+"comp:BBL",
+"type:Meldung",
+"src:sportschau.de",
+"ger:ALBA BERLIN",
+"ger:Alba Berlin",
+"ger:BBL"
+],
+"parts": {
+"G": 28,
+"K": 14,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 0
+},
+"score": 30
 }
 ]
