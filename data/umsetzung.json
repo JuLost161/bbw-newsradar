@@ -1423,6 +1423,85 @@
 "news:heiss"
 ],
 "titel": "Tony Parker: Einordnung der Lage"
+},
+"th-ni-kicelticsholendenn": {
+"tage": [
+"2026-12-13"
+],
+"feat": [
+"typ:slide",
+"fmt:Slide",
+"idee:neu",
+"idee:kicelticsholendenn",
+"comp:NBA",
+"tag:wochenende",
+"phase:hauptrunde",
+"phase:hauptrunde|typ:slide",
+"phase:hauptrunde|fmt:Slide",
+"phase:hauptrunde|comp:NBA",
+"tag:wochenende|fmt:Slide",
+"news:heiss"
+],
+"titel": "Celtics holen den NBA Cup: Alle Sieger, Finals und MVPs des In-Season-Turniers"
+},
+"th-ni-kiknicksnur16sosch": {
+"tage": [
+"2026-12-13"
+],
+"feat": [
+"typ:slide",
+"fmt:Slide",
+"idee:neu",
+"idee:kiknicksnur16sosch",
+"comp:NBA",
+"tag:wochenende",
+"phase:hauptrunde",
+"phase:hauptrunde|typ:slide",
+"phase:hauptrunde|fmt:Slide",
+"phase:hauptrunde|comp:NBA",
+"tag:wochenende|fmt:Slide",
+"news:heiss"
+],
+"titel": "Knicks nur 1:6: So schlagen sich die NBA-Teams gegen die Top-Teams"
+},
+"th-ni-kiwembytatumflagga": {
+"tage": [
+"2026-12-13"
+],
+"feat": [
+"typ:slide",
+"fmt:Slide",
+"idee:neu",
+"idee:kiwembytatumflagga",
+"comp:NBA",
+"tag:wochenende",
+"phase:hauptrunde",
+"phase:hauptrunde|typ:slide",
+"phase:hauptrunde|fmt:Slide",
+"phase:hauptrunde|comp:NBA",
+"tag:wochenende|fmt:Slide",
+"news:heiss"
+],
+"titel": "Wemby, Tatum, Flagg: Alle All-Tournament-Teams des NBA Cups"
+},
+"th-ni-kidoncicoderwembyd": {
+"tage": [
+"2026-12-13"
+],
+"feat": [
+"typ:slide",
+"fmt:Slide",
+"idee:neu",
+"idee:kidoncicoderwembyd",
+"comp:NBA",
+"tag:wochenende",
+"phase:hauptrunde",
+"phase:hauptrunde|typ:slide",
+"phase:hauptrunde|fmt:Slide",
+"phase:hauptrunde|comp:NBA",
+"tag:wochenende|fmt:Slide"
+],
+"titel": "Dončić oder Wemby? Der MVP-Monitor mit den Kandidaten im Statistik-Check"
 }
 },
 "quote": {
@@ -1485,7 +1564,7 @@
 "typ:team",
 "fmt:Analyse"
 ],
-"t": 1797188947
+"t": 1797190195
 },
 "wk50-01": {
 "k": "erschienen",
@@ -1494,7 +1573,7 @@
 "typ:team",
 "fmt:Feature"
 ],
-"t": 1797188947
+"t": 1797190195
 },
 "wk50-02": {
 "k": "erschienen",
@@ -1503,7 +1582,7 @@
 "typ:team",
 "fmt:Feature"
 ],
-"t": 1797188947
+"t": 1797190195
 },
 "wk50-03": {
 "k": "erschienen",
@@ -1513,7 +1592,7 @@
 "fmt:Slide",
 "fmt:Slide-Update"
 ],
-"t": 1797188947
+"t": 1797190195
 },
 "wk50-04": {
 "k": "erschienen",
@@ -1522,7 +1601,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1797188947
+"t": 1797190195
 },
 "wk50-06": {
 "k": "erschienen",
@@ -1532,7 +1611,7 @@
 "fmt:Slide",
 "fmt:Slide-Update"
 ],
-"t": 1797188947
+"t": 1797190195
 },
 "wk50-07": {
 "k": "erschienen",
@@ -1541,7 +1620,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1797188947
+"t": 1797190195
 },
 "wk50-09": {
 "k": "erschienen",
@@ -1550,7 +1629,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1797188947
+"t": 1797190195
 },
 "wk50-05": {
 "k": "erschienen",
@@ -1559,7 +1638,7 @@
 "typ:geschichte",
 "fmt:Analyse"
 ],
-"t": 1797188947
+"t": 1797190195
 },
 "wk50-08": {
 "k": "liegen geblieben",
@@ -1568,7 +1647,7 @@
 "typ:person",
 "fmt:Kommentar"
 ],
-"t": 1797188947
+"t": 1797190195
 },
 "wk50-14": {
 "k": "erschienen",
@@ -1577,7 +1656,7 @@
 "typ:team",
 "fmt:Analyse"
 ],
-"t": 1797188947
+"t": 1797190195
 },
 "wk50-10": {
 "k": "liegen geblieben",
@@ -1586,7 +1665,7 @@
 "typ:team",
 "fmt:Analyse"
 ],
-"t": 1797188947
+"t": 1797190195
 },
 "wk50-11": {
 "k": "liegen geblieben",
@@ -1595,7 +1674,7 @@
 "typ:person",
 "fmt:Feature"
 ],
-"t": 1797188947
+"t": 1797190195
 },
 "wk50-12": {
 "k": "liegen geblieben",
@@ -1604,7 +1683,7 @@
 "typ:slide",
 "fmt:Slide"
 ],
-"t": 1797188947
+"t": 1797190195
 },
 "wk50-13": {
 "k": "liegen geblieben",
@@ -1613,7 +1692,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1797188947
+"t": 1797190195
 },
 "wk50-15": {
 "k": "liegen geblieben",
@@ -1622,7 +1701,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1797188947
+"t": 1797190195
 },
 "wk50-16": {
 "k": "liegen geblieben",
@@ -1631,7 +1710,7 @@
 "typ:person",
 "fmt:Feature"
 ],
-"t": 1797188947
+"t": 1797190195
 },
 "wk50-17": {
 "k": "liegen geblieben",
@@ -1640,7 +1719,7 @@
 "typ:slide",
 "fmt:Slide"
 ],
-"t": 1797188947
+"t": 1797190195
 },
 "auto-seo-el-E2026-153": {
 "k": "liegen geblieben",
@@ -1650,7 +1729,7 @@
 "comp:EuroLeague",
 "typ:team"
 ],
-"t": 1797188947
+"t": 1797190195
 },
 "wk50-18": {
 "k": "liegen geblieben",
@@ -1659,7 +1738,7 @@
 "typ:person",
 "fmt:Feature"
 ],
-"t": 1797188947
+"t": 1797190195
 },
 "wk50-20": {
 "k": "liegen geblieben",
@@ -1668,7 +1747,7 @@
 "typ:team",
 "fmt:Feature"
 ],
-"t": 1797188947
+"t": 1797190195
 },
 "wk50-21": {
 "k": "liegen geblieben",
@@ -1677,7 +1756,7 @@
 "typ:person",
 "fmt:Feature"
 ],
-"t": 1797188947
+"t": 1797190195
 },
 "wk50-22": {
 "k": "liegen geblieben",
@@ -1686,7 +1765,7 @@
 "typ:slide",
 "fmt:Slide"
 ],
-"t": 1797188947
+"t": 1797190195
 },
 "auto-nd-el-E2026-153": {
 "k": "liegen geblieben",
@@ -1696,7 +1775,7 @@
 "comp:EuroLeague",
 "typ:team"
 ],
-"t": 1797188947
+"t": 1797190195
 }
 },
 "kontext": {

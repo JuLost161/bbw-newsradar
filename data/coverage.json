@@ -9511,5 +9511,26 @@
 "C": 0
 },
 "score": 24
+},
+{
+"id": "9d22fe2ee1",
+"t": "2026-12-13T19:26:39.078991+00:00",
+"title": "Bayern Basketball zittert sich ins Pokal-Final-Four",
+"bbw": "BBL Pokal: Halbfinalduelle stehen fest - FC Bayern München gegen Niners Chemnitz",
+"feat": [
+"comp:BBL",
+"type:Meldung",
+"src:Dosya Haber",
+"ger:Bayern Basketball"
+],
+"parts": {
+"G": 30,
+"K": 14,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 21
 }
 ]
