@@ -4471,6 +4471,27 @@
 "title": "Tavares schreibt in Spanien Geschichte",
 "datum": "2026-12-13",
 "typ": "Article",
+"text": "Edy Tavares hat in der spanischen Liga ACB einen neuen Vereinsrekord für seinen Klub Real Madrid aufgestellt. Der 34-Jährige hat für die Königlichen nun die meisten Blocks in der Vereinsgeschichte gesammelt."
+},
+{
+"url": "https://www.basketball-world.news/artikel/paukenschlag-theis-und-maccabi-offenbar-vor-vertragsaufloesung-1280762",
+"title": "Paukenschlag: Theis und Maccabi offenbar vor Vertragsauflösung",
+"datum": "2026-12-13",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/poole-schon-wieder-vor-abgang-aus-brooklyn-1280780",
+"title": "Poole schon wieder vor Abgang aus Brooklyn?",
+"datum": "2026-12-13",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/nicht-nur-das-scoring-darum-veraendert-currys-rueckkehr-alles-fuer-die-warriors-1280785",
+"title": "Nicht nur das Scoring: Darum verändert Currys Rückkehr \"alles\" für die Warriors",
+"datum": "2026-12-13",
+"typ": "Article",
 "text": ""
 }
 ],
@@ -5006,11 +5027,11 @@
 },
 "espn-mens-college-basketball-401920432": {
 "datum": "2026-12-13",
-"gs": 5.0,
+"gs": 6.0,
 "pts": 3,
 "comp": "NCAA",
 "team": "Virginia Cavaliers",
-"text": "3 Pkt, 3 Reb, 1 Ast, 1/1 FG, 1/1 Dreier in 9 Min."
+"text": "3 Pkt, 5 Reb, 1 Ast, 1/1 FG, 1/1 Dreier in 10 Min."
 }
 },
 "Alec Anigbata": {
@@ -5110,11 +5131,11 @@
 },
 "espn-mens-college-basketball-401920432": {
 "datum": "2026-12-13",
-"gs": 2.2,
-"pts": 5,
+"gs": 5.6,
+"pts": 8,
 "comp": "NCAA",
 "team": "Virginia Cavaliers",
-"text": "5 Pkt, 2 Reb, 0 Ast, 2/4 FG, 1/3 Dreier in 10 Min."
+"text": "8 Pkt, 2 Reb, 1 Ast, 3/5 FG, 2/4 Dreier in 11 Min."
 }
 },
 "Dominykas Pleta": {
@@ -5591,7 +5612,7 @@
 "2026-12-09": 3,
 "2026-12-10": 2,
 "2026-12-11": 3,
-"2026-12-13": 3
+"2026-12-13": 4
 },
 "Jayson Tatum": {
 "2026-12-07": 1,
