@@ -4405,11 +4405,11 @@
 },
 "espn-nba-401910092": {
 "datum": "2026-12-13",
-"gs": 12.4,
+"gs": 10.9,
 "pts": 15,
 "comp": "NBA",
 "team": "Orlando Magic",
-"text": "15 Pkt, 1 Reb, 2 Ast, 5/9 FG, 5/8 Dreier in 24 Min."
+"text": "15 Pkt, 3 Reb, 2 Ast, 5/12 FG, 5/10 Dreier in 32 Min."
 }
 },
 "Franz Wagner": {
@@ -4921,11 +4921,11 @@
 },
 "espn-mens-college-basketball-401921178": {
 "datum": "2026-12-13",
-"gs": 3.9,
-"pts": 5,
+"gs": 4.8,
+"pts": 6,
 "comp": "NCAA",
 "team": "Loyola Chicago Ramblers",
-"text": "5 Pkt, 3 Reb, 1 Ast, 1/3 FG, 0/1 Dreier in 17 Min."
+"text": "6 Pkt, 4 Reb, 1 Ast, 1/3 FG, 0/1 Dreier in 20 Min."
 }
 },
 "Amon Dörries": {
@@ -5266,7 +5266,7 @@
 "2026-12-10": 6,
 "2026-12-11": 14,
 "2026-12-12": 14,
-"2026-12-13": 13
+"2026-12-13": 16
 },
 "Curry": {
 "2026-12-07": 27,
