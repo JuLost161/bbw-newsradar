@@ -4366,7 +4366,7 @@
 "title": "Hoffnung für Warriors: Zeitplan für Butler-Rückkehr konkretisiert sich",
 "datum": "2026-12-12",
 "typ": "Article",
-"text": ""
+"text": "Basketball: Bereits seit Januar müssen die Golden State Warriors auf Jimmy Butler verzichten. Seitdem fehlt der Forward mit einer Knieverletzung. Nun macht er in der Reha weiter Fortschritte und die Warriors konkretisieren den Zeitplan einer Rückkehr."
 }
 ],
 "spiele": {
@@ -4405,11 +4405,11 @@
 },
 "espn-nba-401910092": {
 "datum": "2026-12-13",
-"gs": 0.9,
-"pts": 3,
+"gs": 4.6,
+"pts": 6,
 "comp": "NBA",
 "team": "Orlando Magic",
-"text": "3 Pkt, 1 Reb, 0 Ast, 1/4 FG, 1/3 Dreier in 7 Min."
+"text": "6 Pkt, 1 Reb, 1 Ast, 2/6 FG, 2/5 Dreier in 14 Min."
 }
 },
 "Franz Wagner": {
@@ -4447,11 +4447,11 @@
 },
 "espn-nba-401910092": {
 "datum": "2026-12-13",
-"gs": 7.5,
-"pts": 6,
+"gs": 15.2,
+"pts": 16,
 "comp": "NBA",
 "team": "Orlando Magic",
-"text": "6 Pkt, 1 Reb, 5 Ast, 2/3 FG in 9 Min."
+"text": "16 Pkt, 2 Reb, 5 Ast, 7/9 FG in 15 Min."
 }
 },
 "Hannes Steinbach": {
@@ -4481,11 +4481,11 @@
 },
 "gleague-401914687": {
 "datum": "2026-12-13",
-"gs": 11.7,
-"pts": 14,
+"gs": 14.4,
+"pts": 16,
 "comp": "G League",
 "team": "Greensboro Swarm",
-"text": "14 Pkt, 7 Reb, 1 Ast, 7/9 FG in 22 Min."
+"text": "16 Pkt, 9 Reb, 1 Ast, 8/10 FG in 26 Min."
 }
 },
 "Isaac Bonga": {
@@ -4629,11 +4629,11 @@
 },
 "espn-mens-college-basketball-401906797": {
 "datum": "2026-12-12",
-"gs": 12.4,
+"gs": 13.1,
 "pts": 14,
 "comp": "NCAA",
 "team": "Marquette Golden Eagles",
-"text": "14 Pkt, 4 Reb, 2 Ast, 5/8 FG, 1/2 Dreier in 15 Min."
+"text": "14 Pkt, 4 Reb, 2 Ast, 5/8 FG, 1/2 Dreier in 19 Min."
 }
 },
 "Ivan Kharchenkov": {
@@ -4921,11 +4921,11 @@
 },
 "espn-mens-college-basketball-401921178": {
 "datum": "2026-12-13",
-"gs": 1.3,
-"pts": 2,
+"gs": 3.0,
+"pts": 4,
 "comp": "NCAA",
 "team": "Loyola Chicago Ramblers",
-"text": "2 Pkt, 0 Reb, 0 Ast, 0/1 FG, 0/1 Dreier in 3 Min."
+"text": "4 Pkt, 1 Reb, 0 Ast, 1/3 FG, 0/1 Dreier in 9 Min."
 }
 },
 "Amon Dörries": {
@@ -5097,11 +5097,11 @@
 },
 "espn-nba-401910091": {
 "datum": "2026-12-13",
-"gs": 2.0,
-"pts": 2,
+"gs": 4.7,
+"pts": 5,
 "comp": "NBA",
 "team": "Charlotte Hornets",
-"text": "2 Pkt, 1 Reb, 1 Ast, 0/2 FG in 6 Min."
+"text": "5 Pkt, 1 Reb, 1 Ast, 1/3 FG, 1/1 Dreier in 6 Min."
 }
 },
 "Christian Anderson": {
@@ -5473,7 +5473,8 @@
 "2026-12-09": 3,
 "2026-12-10": 3,
 "2026-12-11": 4,
-"2026-12-12": 4
+"2026-12-12": 4,
+"2026-12-13": 3
 },
 "Gilgeous-Alexander": {
 "2026-12-07": 1,
@@ -5546,7 +5547,7 @@
 "2026-12-10": 4,
 "2026-12-11": 5,
 "2026-12-12": 1,
-"2026-12-13": 2
+"2026-12-13": 3
 },
 "Bundestrainer": {
 "2026-12-08": 1,
@@ -5687,7 +5688,7 @@
 "Michael Jordan": {
 "2026-12-11": 14,
 "2026-12-12": 24,
-"2026-12-13": 16
+"2026-12-13": 17
 },
 "Dwyane Wade": {
 "2026-12-11": 10,
@@ -5697,7 +5698,7 @@
 "Magic Johnson": {
 "2026-12-11": 5,
 "2026-12-12": 8,
-"2026-12-13": 1
+"2026-12-13": 2
 },
 "Dwight Howard": {
 "2026-12-11": 2,
@@ -5736,7 +5737,8 @@
 "2026-12-13": 2
 },
 "Scottie Pippen": {
-"2026-12-12": 4
+"2026-12-12": 4,
+"2026-12-13": 1
 },
 "Satou Sabally": {
 "2026-12-12": 1,
