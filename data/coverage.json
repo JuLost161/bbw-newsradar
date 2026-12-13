@@ -9214,5 +9214,68 @@
 "C": 0
 },
 "score": 40
+},
+{
+"id": "eafe37b523",
+"t": "2026-12-13T13:51:53.409251+00:00",
+"title": "Former Lakers co-owners near buying a majority stake in a EuroLeague team",
+"bbw": "Buss-Brüder vor EuroLeague-Einstieg - 50-Millionen-Deal rückt näher",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 15
+},
+"score": 45
+},
+{
+"id": "e2907bdab2",
+"t": "2026-12-13T13:51:53.409251+00:00",
+"title": "Die Mitspieler rasten aus! Tristan Da Silva setzt LeBron James per Anklebreaker auf den Hosenboden",
+"bbw": "Ankle Breaker gegen LeBron: Da Silva schickt James zu Boden",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:SPOX",
+"ger:Tristan da Silva",
+"star:LeBron"
+],
+"parts": {
+"G": 34,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 31
+},
+{
+"id": "c26210bd3c",
+"t": "2026-12-13T13:51:53.409251+00:00",
+"title": "Christian Anderson No Look Pass",
+"bbw": "NBA: Christian Anderson überzeugt bei Hornets-Comeback - Steph Curry führt Warriors zum Sieg",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BVM Sports",
+"ger:Christian Anderson"
+],
+"parts": {
+"G": 26,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 25
 }
 ]
