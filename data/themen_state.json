@@ -4903,11 +4903,11 @@
 },
 "acb-105474": {
 "datum": "2026-12-13",
-"gs": 5.0,
+"gs": 6.0,
 "pts": 2,
 "comp": "Ausland",
 "team": "Valencia Basket",
-"text": "2 Pkt, 1 Reb, 2 Ast, 1/1 FG in 7 Min."
+"text": "2 Pkt, 1 Reb, 2 Ast, 3 Stl, 1/1 FG in 9 Min."
 }
 },
 "Karim Jallow": {
@@ -4980,6 +4980,14 @@
 "comp": "NCAA",
 "team": "Radford Highlanders",
 "text": "15 Pkt, 5 Reb, 5 Ast, 6/7 FG, 2/3 Dreier in 16 Min."
+},
+"espn-mens-college-basketball-401920386": {
+"datum": "2026-12-13",
+"gs": 0.0,
+"pts": 0,
+"comp": "NCAA",
+"team": "Radford Highlanders",
+"text": "0 Pkt, 0 Reb, 0 Ast, 0/0 FG in - Min."
 }
 },
 "Davi Remagen": {
@@ -5027,11 +5035,11 @@
 },
 "espn-mens-college-basketball-401920432": {
 "datum": "2026-12-13",
-"gs": 6.0,
+"gs": 7.7,
 "pts": 3,
 "comp": "NCAA",
 "team": "Virginia Cavaliers",
-"text": "3 Pkt, 5 Reb, 1 Ast, 1/1 FG, 1/1 Dreier in 10 Min."
+"text": "3 Pkt, 5 Reb, 2 Ast, 1/1 FG, 1/1 Dreier in 13 Min."
 }
 },
 "Alec Anigbata": {
@@ -5131,11 +5139,11 @@
 },
 "espn-mens-college-basketball-401920432": {
 "datum": "2026-12-13",
-"gs": 5.6,
+"gs": 6.6,
 "pts": 8,
 "comp": "NCAA",
 "team": "Virginia Cavaliers",
-"text": "8 Pkt, 2 Reb, 1 Ast, 3/5 FG, 2/4 Dreier in 11 Min."
+"text": "8 Pkt, 2 Reb, 1 Ast, 3/5 FG, 2/4 Dreier in 16 Min."
 }
 },
 "Dominykas Pleta": {
