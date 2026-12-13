@@ -4740,6 +4740,14 @@
 "comp": "Ausland",
 "team": "Unicaja",
 "text": "4 Pkt, 4 Reb, 1 Ast, 2/5 FG, 0/3 Dreier in 17 Min."
+},
+"acb-105478": {
+"datum": "2026-12-13",
+"gs": 0.3,
+"pts": 0,
+"comp": "Ausland",
+"team": "Unicaja",
+"text": "0 Pkt, 1 Reb, 0 Ast, 0/0 FG in 3 Min."
 }
 },
 "Ben Defty": {
@@ -5274,6 +5282,16 @@
 "comp": "EuroLeague",
 "team": "MACCABI RAPYD TEL AVIV",
 "text": "3 Pkt, 4 Reb, 1 Ast, 1/2 FG in 09 Min."
+}
+},
+"Nelson Weidemann": {
+"acb-105478": {
+"datum": "2026-12-13",
+"gs": 1.7,
+"pts": 3,
+"comp": "Ausland",
+"team": "iLERNA Lleida",
+"text": "3 Pkt, 0 Reb, 0 Ast, 1/1 FG, 1/1 Dreier in 3 Min."
 }
 }
 },
