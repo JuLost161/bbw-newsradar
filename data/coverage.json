@@ -11833,5 +11833,25 @@
 "C": 0
 },
 "score": 37
+},
+{
+"id": "15288f24fb",
+"t": "2026-12-14T21:50:36.385802+00:00",
+"title": "Kaum zu glauben! NBA-Star gelingt Hole-in-one",
+"bbw": "\"Wir haben es auf Kamera\": LeBron James feiert erstes Hole-in-One | Erfolg auf dem Golfplatz | Video",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:SPORT1"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 6,
+"C": 15
+},
+"score": 46
 }
 ]
