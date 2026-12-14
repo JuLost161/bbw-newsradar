@@ -11393,5 +11393,26 @@
 "C": 15
 },
 "score": 30
+},
+{
+"id": "92c06720ab",
+"t": "2026-12-14T14:45:22.133742+00:00",
+"title": "Donovan Mitchell Addresses Viral Video of James Harden on Cavs Bench During Loss to Warriors",
+"bbw": "Cleveland Cavaliers: Zoff auf der Bank? Mitchell spielt Streit mit Harden runter",
+"feat": [
+"comp:NBA",
+"type:Aufreger/Kurioses",
+"src:Bleacher Report",
+"star:James Harden"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 14,
+"S": 7,
+"Q": 7,
+"C": 10
+},
+"score": 26
 }
 ]
