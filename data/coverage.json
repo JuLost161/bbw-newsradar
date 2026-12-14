@@ -11455,5 +11455,26 @@
 "C": 0
 },
 "score": 27
+},
+{
+"id": "d8ea300b83",
+"t": "2026-12-14T15:36:55.628362+00:00",
+"title": "What would an Anthony Davis trade look like? Here are 7 possibilities",
+"bbw": "NBA, Washington Wizards - Schaltet sich weiteres Team in Poker um Anthony Davis ein?",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:The Athletic",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 8,
+"Q": 10,
+"C": 6
+},
+"score": 73
 }
 ]
