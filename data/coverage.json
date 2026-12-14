@@ -11582,5 +11582,27 @@
 "C": 15
 },
 "score": 64
+},
+{
+"id": "bb68104057",
+"t": "2026-12-14T19:09:17.532299+00:00",
+"title": "Franz Wagner mit Verstauchung",
+"bbw": "NBA - Franz Wagner entgeht größerer Verletzung: Orlando Magic geben nach MRT-Untersuchung Entwarnung",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:SPORT1",
+"ger:Franz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 6,
+"C": 10
+},
+"score": 27
 }
 ]
