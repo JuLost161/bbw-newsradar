@@ -11291,5 +11291,25 @@
 "C": 0
 },
 "score": 19
+},
+{
+"id": "9d7881cab5",
+"t": "2026-12-14T12:19:14.785455+00:00",
+"title": "El Barça encuentra al jugador que tanto necesitaba: él mismo confirma su fichaje",
+"bbw": "Verstärkung aus der G League? FC Barcelona vor nächster Verpflichtung",
+"feat": [
+"comp:EuroLeague",
+"type:Transfer offiziell",
+"src:Mundo Deportivo (Baloncesto)"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 20,
+"S": 0,
+"Q": 5,
+"C": 15
+},
+"score": 37
 }
 ]
