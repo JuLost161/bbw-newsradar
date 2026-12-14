@@ -10196,5 +10196,69 @@
 "C": 6
 },
 "score": 25
+},
+{
+"id": "e193d59b71",
+"t": "2026-12-14T01:20:46.397645+00:00",
+"title": "IMPACT: Orlando Magic lose Franz Wagner – Who will STEP UP and SAVE their season?",
+"bbw": "NBA - Franz Wagner entgeht größerer Verletzung: Orlando Magic geben nach MRT-Untersuchung Entwarnung",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:WWLTV.com",
+"ger:Franz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 36
+},
+{
+"id": "2ee13a866c",
+"t": "2026-12-14T01:20:46.397645+00:00",
+"title": "Jayson Tatum is Celtics ‘Name to Know’ Player of the Game in win over Nets",
+"bbw": "NBA - Jayson Tatum dreht nach der Pause auf: Boston Celtics stoppen Brooklyn Nets bei Debüt von Trey Murphy III",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:Yahoo Sports",
+"star:Jayson Tatum"
+],
+"parts": {
+"G": 8,
+"K": 15,
+"T": 8,
+"S": 8,
+"Q": 6,
+"C": 15
+},
+"score": 34
+},
+{
+"id": "5b917347a8",
+"t": "2026-12-14T01:20:46.397645+00:00",
+"title": "Franz Wagner Out 7-10 After Suffering Sprained Ankle In Win Over Sixers",
+"bbw": "NBA - Franz Wagner entgeht größerer Verletzung: Orlando Magic geben nach MRT-Untersuchung Entwarnung",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:RealGM",
+"ger:Franz Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 16,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 26
 }
 ]
