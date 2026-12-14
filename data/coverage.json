@@ -10814,5 +10814,108 @@
 "C": 0
 },
 "score": 40
+},
+{
+"id": "1c94878985",
+"t": "2026-12-14T07:06:35.375841+00:00",
+"title": "Spurs' De'Aaron Fox (hamstring strain) expected to miss at least a few weeks",
+"bbw": "NBA - Nächster Ausfall: Spurs mehrere Wochen ohne De'Aaron Fox",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Athletic"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 10,
+"C": 15
+},
+"score": 33
+},
+{
+"id": "96298524c9",
+"t": "2026-12-14T07:06:35.375841+00:00",
+"title": "Wembanyama è di un altro pianeta! Schianta i Clippers con 46 punti. Tatum trascina ancora Boston",
+"bbw": "NBA - Jayson Tatum dreht nach der Pause auf: Boston Celtics stoppen Brooklyn Nets bei Debüt von Trey Murphy III",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:La Gazzetta dello Sport",
+"star:Wembanyama"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 32
+},
+{
+"id": "b87566f8f8",
+"t": "2026-12-14T07:06:35.375841+00:00",
+"title": "Wembanyama mostruoso: 46 punti e rimonta dal -24, gli Spurs battono i Clippers all'overtime",
+"bbw": "Nächste Machtdemonstration: Wembanyama führt Spurs zum Overtime-Sieg",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:Pianeta Basket",
+"star:Wembanyama"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 8,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 27
+},
+{
+"id": "2c58deac20",
+"t": "2026-12-14T07:06:35.375841+00:00",
+"title": "Why Celtics Star Jayson Tatum Doesn’t Want to Hang NBA Cup Banner in TD Garden",
+"bbw": "NBA - Jayson Tatum dreht nach der Pause auf: Boston Celtics stoppen Brooklyn Nets bei Debüt von Trey Murphy III",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:Yahoo Sports",
+"star:Jayson Tatum"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 8,
+"Q": 6,
+"C": 6
+},
+"score": 25
+},
+{
+"id": "117da4580f",
+"t": "2026-12-14T07:06:35.375841+00:00",
+"title": "Vidéo : les meilleures actions de Maxime Raynaud (16 points) face aux New Orleans Pelicans",
+"bbw": "NBA: Zion Williamson-Abgang? New Orleans Pelicans äußern sich eindeutig",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:L'Équipe (Basket)"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 25
 }
 ]
