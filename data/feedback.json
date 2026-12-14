@@ -8658,6 +8658,35 @@
 "removed": null,
 "reasons": null,
 "ki": null
+},
+{
+"mid": "umg-wk50-24",
+"t": 1797290267,
+"id": "wk50-24",
+"kind": "thema",
+"grade": 4,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"typ:slide",
+"fmt:Slide",
+"tag:wochenende",
+"phase:hauptrunde",
+"tag:bbl",
+"phase:hauptrunde|comp:NBA",
+"phase:hauptrunde|typ:slide",
+"phase:hauptrunde|fmt:Slide",
+"tag:wochenende|fmt:Slide",
+"tag:bbl|fmt:Slide"
+],
+"parts": {},
+"title": "Meiste Punkte in einem Spiel für jede Franchise",
+"score": null,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
 }
 ]
 }

@@ -1165,6 +1165,36 @@
 "notiz": "",
 "links": "https://sportando.basketball/en/obradovic-on-bonga-after-the-derby-he-made-just-one-mistake-but-i-wont-tell-you-what-it-was/",
 "kontakt": ""
+},
+"auto-seo-el-E2026-184": {
+"id": "auto-seo-el-E2026-184",
+"t": 1797290267671,
+"c": 1797290267671,
+"datum": "2026-12-22",
+"titel": "Übertragung Bayern – Olympiacos",
+"format": "SEO",
+"artikel": "",
+"ki": "seo-el-E2026-184",
+"feat": [
+"typ:seo",
+"fmt:SEO",
+"comp:EuroLeague",
+"team:FC Bayern Munich",
+"tag:werktag",
+"phase:hauptrunde",
+"tag:euroleague",
+"phase:hauptrunde|typ:seo",
+"phase:hauptrunde|fmt:SEO",
+"phase:hauptrunde|comp:EuroLeague",
+"tag:euroleague|fmt:SEO"
+],
+"verschoben": 0,
+"status": "",
+"autor": "",
+"auto": true,
+"notiz": "",
+"links": "",
+"kontakt": ""
 }
 },
 "since": 1796742626,
