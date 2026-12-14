@@ -10752,5 +10752,46 @@
 "C": 10
 },
 "score": 29
+},
+{
+"id": "e3182cfbfd",
+"t": "2026-12-14T06:29:20.783085+00:00",
+"title": "NBA Casualty Ward: Kyrie Irving, De’Aaron Fox, Franz Wagner & More",
+"bbw": "NBA - Franz Wagner entgeht größerer Verletzung: Orlando Magic geben nach MRT-Untersuchung Entwarnung",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Basketball Forever",
+"ger:Franz Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 30
+},
+{
+"id": "865cec3c0f",
+"t": "2026-12-14T06:29:20.783085+00:00",
+"title": "The Buss brothers are reportedly finalizing the purchase of ASVEL",
+"bbw": "Buss-Brüder vor EuroLeague-Einstieg - 50-Millionen-Deal rückt näher",
+"feat": [
+"comp:EuroLeague",
+"type:Gerücht",
+"src:Eurohoops"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 12,
+"S": 0,
+"Q": 8,
+"C": 6
+},
+"score": 20
 }
 ]
