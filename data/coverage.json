@@ -10938,5 +10938,46 @@
 "C": 10
 },
 "score": 36
+},
+{
+"id": "d4087f8606",
+"t": "2026-12-14T07:46:55.628738+00:00",
+"title": "Victor Wembanyama sort le grand jeu afin d'éviter une défaite à San Antonio contre les Los Angeles Clippers, avant-derniers de la conférence Ouest",
+"bbw": "Nächste Machtdemonstration: Wembanyama führt Spurs zum Overtime-Sieg",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:L'Équipe (Basket)",
+"star:Wembanyama"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 15
+},
+"score": 64
+},
+{
+"id": "5cd9a26b19",
+"t": "2026-12-14T07:46:55.628738+00:00",
+"title": "Michael Porter Jr. breaks franchise record in Pelicans debut",
+"bbw": "Rockets-Serie reißt, Porter Jr. glänzt bei Debüt - zehn technische Fouls in Indiana",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 8,
+"C": 6
+},
+"score": 35
 }
 ]
