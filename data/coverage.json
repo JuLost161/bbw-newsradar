@@ -11518,5 +11518,26 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "b057518b1b",
+"t": "2026-12-14T16:36:59.378399+00:00",
+"title": "Maccabi Tel Aviv expected to part ways with Daniel Theis",
+"bbw": "EuroLeague - Daniel Theis vor Abschied von Maccabi Tel Aviv: Gespräche über Vertragsauflösung",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:BasketNews.com",
+"ger:Daniel Theis"
+],
+"parts": {
+"G": 28,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 15
+},
+"score": 34
 }
 ]
