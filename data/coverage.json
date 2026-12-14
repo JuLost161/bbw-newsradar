@@ -10304,5 +10304,93 @@
 "C": 0
 },
 "score": 41
+},
+{
+"id": "b902f3f2f9",
+"t": "2026-12-14T02:36:52.813929+00:00",
+"title": "What the Orlando Magic Need in Order to be Successful Without Franz Wagner",
+"bbw": "\"Beten für ihn\": Magic bangen um Wagner nach Knöchelverletzung",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:Yahoo Sports",
+"ger:Franz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 6,
+"S": 0,
+"Q": 6,
+"C": 0
+},
+"score": 44
+},
+{
+"id": "68988602a3",
+"t": "2026-12-14T02:36:52.813929+00:00",
+"title": "Lakers star Luka Doncic (calf) to miss game vs. Pelicans",
+"bbw": "\"Luka Claus\" beschert die Lakers: Doncic verteilt mehr als 140 Weihnachtsgeschenke",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ESPN",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 9,
+"C": 6
+},
+"score": 33
+},
+{
+"id": "f7f3e3049b",
+"t": "2026-12-14T02:36:52.813929+00:00",
+"title": "Why is Luka Dončić out? Lakers star set to miss second straight game",
+"bbw": "\"Luka Claus\" beschert die Lakers: Doncic verteilt mehr als 140 Weihnachtsgeschenke",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:USA Today",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 28
+},
+{
+"id": "8b3370a69c",
+"t": "2026-12-14T02:36:52.813929+00:00",
+"title": "Amid three-point shooting slump, Lakers not sure when Luka Doncic will return",
+"bbw": "\"Luka Claus\" beschert die Lakers: Doncic verteilt mehr als 140 Weihnachtsgeschenke",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Los Angeles Times",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 26
 }
 ]
