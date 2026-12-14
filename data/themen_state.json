@@ -4481,13 +4481,6 @@
 "text": "Die Niners Chemnitz sind mit einem dominanten Sieg ins Final Four im Netto BBL-Pokal eingezogen. Gegner Rasta Vechta traf über das gesamte Spiel hinweg kaum und schied erneut im Viertelfinale aus."
 },
 {
-"url": "https://www.basketball-world.news/artikel/paukenschlag-theis-und-maccabi-offenbar-vor-vertragsaufloesung-1280762",
-"title": "Paukenschlag: Theis und Maccabi offenbar vor Vertragsauflösung",
-"datum": "2026-12-13",
-"typ": "Article",
-"text": "Die Zeit von Daniel Theis bei Maccabi Tel Aviv könnte schon nach einem halben Jahr enden. Israelische Medien berichten von Gesprächen über eine Vertragsauflösung, der Klub dementiert. Für den deutschen Weltmeister wäre es der Tiefpunkt einer turbulenten Saison."
-},
-{
 "url": "https://www.basketball-world.news/artikel/poole-schon-wieder-vor-abgang-aus-brooklyn-1280780",
 "title": "Poole schon wieder vor Abgang aus Brooklyn?",
 "datum": "2026-12-13",
@@ -4558,6 +4551,13 @@
 "text": "Franz Wagner ist bei seiner Knöchelverletzung offenbar glimpflich davongekommen. Der deutsche Star der Orlando Magic soll in sieben bis zehn Tagen erneut untersucht werden. Für die Magic kommt der Ausfall trotzdem zur Unzeit."
 },
 {
+"url": "https://www.basketball-world.news/artikel/paukenschlag-theis-und-maccabi-offenbar-vor-vertragsaufloesung-1280762",
+"title": "Paukenschlag: Theis und Maccabi offenbar vor Vertragsauflösung",
+"datum": "2026-12-14",
+"typ": "Article",
+"text": "Die Zeit von Daniel Theis bei Maccabi Tel Aviv könnte schon nach einem halben Jahr enden. Israelische Medien berichten von Gesprächen über eine Vertragsauflösung, der Klub dementiert. Mehrere Teams sind offenbar an dem deutschen Big Man interessiert."
+},
+{
 "url": "bbw:1280960",
 "title": "Nächste Machtdemonstration: Wembanyama führt Spurs zum Overtime-Sieg",
 "datum": "2026-12-14",
@@ -4602,6 +4602,48 @@
 {
 "url": "https://www.basketball-world.news/artikel/kannst-du-meine-schwester-schwaengern-lakers-profi-erlebt-bizarre-fan-begegnung-1280984",
 "title": "\"Kannst du meine Schwester schwängern?\": Lakers-Profi erlebt bizarre Fan-Begegnung",
+"datum": "2026-12-14",
+"typ": "Article",
+"text": "Eigentlich wollte Sandro Mamukelashvili nur ein paar Weihnachtsgeschenke besorgen. Doch eine völlig bizarre Anfrage eines Fans brachte den Profi der Los Angeles Lakers aus dem Konzept und sorgte für einen viralen Hit."
+},
+{
+"url": "https://www.basketball-world.news/slideshow/zwei-deutsche-dabei-diese-spieler-koennen-ab-morgen-getradet-werden-1280471",
+"title": "Zwei Deutsche dabei: Diese Spieler können ab morgen getradet werden",
+"datum": "2026-12-14",
+"typ": "Slideshow",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/ewiger-testlauf-wie-verletzungen-wagner-und-die-magic-ausbremsen-1280956",
+"title": "Ewiger Testlauf: Wie Verletzungen Wagner und die Magic ausbremsen",
+"datum": "2026-12-14",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/maccabi-coach-reagiert-auf-potenzielles-theis-aus-mehrere-teams-interessiert-1280989",
+"title": "Maccabi-Coach reagiert auf potenzielles Theis-Aus - mehrere Teams interessiert?",
+"datum": "2026-12-14",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/giessmann-gewinnt-mit-bonn-auch-world-tour-finale-wahnsinn-1281033",
+"title": "Giessmann gewinnt mit Bonn auch World-Tour-Finale: \"Wahnsinn\"",
+"datum": "2026-12-14",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/pro-contra-was-fuer-und-gegen-gavel-bei-den-bayern-spricht-1281034",
+"title": "Pro & Contra: Was für und gegen Gavel bei den Bayern spricht",
+"datum": "2026-12-14",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/ad-geruechte-nehmen-fahrt-auf-planen-die-celtics-den-naechsten-blockbuster-trade-1281173",
+"title": "AD-Gerüchte nehmen Fahrt auf: Planen die Celtics den nächsten Blockbuster-Trade?",
 "datum": "2026-12-14",
 "typ": "Article",
 "text": ""
@@ -5638,7 +5680,7 @@
 "2026-12-11": 11,
 "2026-12-12": 12,
 "2026-12-13": 5,
-"2026-12-14": 4
+"2026-12-14": 6
 },
 "Wemby": {
 "2026-12-07": 1,
@@ -5749,7 +5791,7 @@
 "2026-12-11": 6,
 "2026-12-12": 9,
 "2026-12-13": 3,
-"2026-12-14": 10
+"2026-12-14": 11
 },
 "Trade-Deadline": {
 "2026-12-07": 3,
@@ -5759,7 +5801,7 @@
 "2026-12-11": 6,
 "2026-12-12": 9,
 "2026-12-13": 3,
-"2026-12-14": 10
+"2026-12-14": 11
 },
 "All-Star": {
 "2026-12-07": 3,

@@ -11604,5 +11604,130 @@
 "C": 10
 },
 "score": 27
+},
+{
+"id": "4a6004cda7",
+"t": "2026-12-14T19:49:39.709111+00:00",
+"title": "NBA rumors: Celtics, Warriors among five Anthony Davis suitors; could Knicks trade Karl-Anthony Towns?",
+"bbw": "NBA, Washington Wizards - Schaltet sich weiteres Team in Poker um Anthony Davis ein?",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:CBS Sports NBA",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 7,
+"C": 0
+},
+"score": 49
+},
+{
+"id": "f7a2903543",
+"t": "2026-12-14T19:49:39.709111+00:00",
+"title": "ESPN deletes clip of Tristan da Silva making LeBron touch earth",
+"bbw": "Ankle Breaker gegen LeBron: Da Silva schickt James zu Boden",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Lyndy's Sports Annuals",
+"ger:Tristan da Silva",
+"star:LeBron"
+],
+"parts": {
+"G": 34,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 38
+},
+{
+"id": "8d69f7f482",
+"t": "2026-12-14T19:49:39.709111+00:00",
+"title": "Potential Celtics trade package for Anthony Davis revealed",
+"bbw": "AD-Gerüchte nehmen Fahrt auf: Planen die Celtics den nächsten Blockbuster-Trade?",
+"feat": [
+"comp:NBA",
+"type:Meinung",
+"src:BasketNews.com",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 3,
+"S": 8,
+"Q": 8,
+"C": 10
+},
+"score": 31
+},
+{
+"id": "5e2ebeda41",
+"t": "2026-12-14T19:49:39.709111+00:00",
+"title": "Wembanyama inspires Spurs, Celtics build on NBA Cup success",
+"bbw": "46 Punkte! Wembanyama führt Spurs nach 24-Punkte-Rückstand zum Sieg",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Daily Sabah",
+"star:Wembanyama"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 27
+},
+{
+"id": "a7914de653",
+"t": "2026-12-14T19:49:39.709111+00:00",
+"title": "Dain Dainja confirma su fichaje por el Barça: el pívot llega desde la G League para tapar las bajas de Nebo y Makoundou",
+"bbw": "Verstärkung aus der G League? FC Barcelona vor nächster Verpflichtung",
+"feat": [
+"comp:EuroLeague",
+"type:Transfer offiziell",
+"src:Solobasket"
+],
+"parts": {
+"G": 8,
+"K": 11,
+"T": 20,
+"S": 0,
+"Q": 5,
+"C": 6
+},
+"score": 24
+},
+{
+"id": "41eeeb0a08",
+"t": "2026-12-14T19:49:39.709111+00:00",
+"title": "NBA trade candidates: Who's eligible to be dealt on Dec. 15? Who needs to wait? And who can't be moved at all?",
+"bbw": "Zwei Deutsche dabei: Diese Spieler können ab morgen getradet werden",
+"feat": [
+"comp:NBA",
+"type:Meinung",
+"src:CBS Sports NBA"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 3,
+"S": 0,
+"Q": 7,
+"C": 0
+},
+"score": 19
 }
 ]
