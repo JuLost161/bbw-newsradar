@@ -10392,5 +10392,27 @@
 "C": 0
 },
 "score": 26
+},
+{
+"id": "7753462e5d",
+"t": "2026-12-14T03:16:58.978430+00:00",
+"title": "NBA Roundup: Wemby powers shorthanded Spurs with 46 points",
+"bbw": "PG-13 mit dem Dagger über Wemby! Celtics bezwingen Spurs",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Eurohoops",
+"star:Wembanyama",
+"star:Wemby"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 8,
+"C": 0
+},
+"score": 38
 }
 ]
