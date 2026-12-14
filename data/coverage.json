@@ -11228,5 +11228,68 @@
 "C": 0
 },
 "score": 31
+},
+{
+"id": "7fd776cb01",
+"t": "2026-12-14T11:59:13.429066+00:00",
+"title": "Magic rout 76ers as Franz Wagner leaves with ankle injury",
+"bbw": "NBA: Orlando Magic schlagen die Philadelphia Sixers deutlich - Sorge um Franz Wagner",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:TalkBasket",
+"ger:Franz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 5,
+"C": 15
+},
+"score": 49
+},
+{
+"id": "7d97b912d1",
+"t": "2026-12-14T11:59:13.429066+00:00",
+"title": "Warriors' Steph Curry ‘absolutely' doesn't want his NBA 3-point record broken",
+"bbw": "\"Sicher, dass es passieren wird\": Curry spricht über Verlust seines NBA-Rekords",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:Yahoo Sports",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 6,
+"C": 6
+},
+"score": 45
+},
+{
+"id": "213fc6b1bc",
+"t": "2026-12-14T11:59:13.429066+00:00",
+"title": "Chicago interrompe la striscia di Houston: ai Rockets non bastano 31 Thompson e 26 di Durant",
+"bbw": "Rockets-Serie reißt, Porter Jr. glänzt bei Debüt - zehn technische Fouls in Indiana",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Pianeta Basket"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 19
 }
 ]
