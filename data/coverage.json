@@ -10260,5 +10260,27 @@
 "C": 0
 },
 "score": 26
+},
+{
+"id": "b3d7e9c988",
+"t": "2026-12-14T01:41:06.273896+00:00",
+"title": "Franz Wagner Injury: Exact timeline of absence for Magic revealed",
+"bbw": "\"Beten für ihn\": Magic bangen um Wagner nach Knöchelverletzung",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:BasketNews.com",
+"ger:Franz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 16,
+"S": 0,
+"Q": 8,
+"C": 15
+},
+"score": 82
 }
 ]
