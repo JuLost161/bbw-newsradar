@@ -1722,7 +1722,7 @@
 "typ:team",
 "fmt:Analyse"
 ],
-"t": 1797252141
+"t": 1797253360
 },
 "wk50-01": {
 "k": "erschienen",
@@ -1731,7 +1731,7 @@
 "typ:team",
 "fmt:Feature"
 ],
-"t": 1797252141
+"t": 1797253360
 },
 "wk50-02": {
 "k": "erschienen",
@@ -1740,7 +1740,7 @@
 "typ:team",
 "fmt:Feature"
 ],
-"t": 1797252141
+"t": 1797253360
 },
 "wk50-03": {
 "k": "erschienen",
@@ -1750,7 +1750,7 @@
 "fmt:Slide",
 "fmt:Slide-Update"
 ],
-"t": 1797252141
+"t": 1797253360
 },
 "wk50-04": {
 "k": "erschienen",
@@ -1759,7 +1759,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1797252141
+"t": 1797253360
 },
 "wk50-06": {
 "k": "erschienen",
@@ -1769,7 +1769,7 @@
 "fmt:Slide",
 "fmt:Slide-Update"
 ],
-"t": 1797252141
+"t": 1797253360
 },
 "wk50-07": {
 "k": "erschienen",
@@ -1778,7 +1778,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1797252141
+"t": 1797253360
 },
 "wk50-09": {
 "k": "erschienen",
@@ -1787,7 +1787,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1797252141
+"t": 1797253360
 },
 "wk50-05": {
 "k": "erschienen",
@@ -1796,7 +1796,7 @@
 "typ:geschichte",
 "fmt:Analyse"
 ],
-"t": 1797252141
+"t": 1797253360
 },
 "wk50-08": {
 "k": "liegen geblieben",
@@ -1805,7 +1805,7 @@
 "typ:person",
 "fmt:Kommentar"
 ],
-"t": 1797252141
+"t": 1797253360
 },
 "wk50-14": {
 "k": "erschienen",
@@ -1814,7 +1814,7 @@
 "typ:team",
 "fmt:Analyse"
 ],
-"t": 1797252141
+"t": 1797253360
 },
 "wk50-10": {
 "k": "liegen geblieben",
@@ -1823,7 +1823,7 @@
 "typ:team",
 "fmt:Analyse"
 ],
-"t": 1797252141
+"t": 1797253360
 },
 "wk50-11": {
 "k": "liegen geblieben",
@@ -1832,7 +1832,7 @@
 "typ:person",
 "fmt:Feature"
 ],
-"t": 1797252141
+"t": 1797253360
 },
 "wk50-12": {
 "k": "liegen geblieben",
@@ -1841,7 +1841,7 @@
 "typ:slide",
 "fmt:Slide"
 ],
-"t": 1797252141
+"t": 1797253360
 },
 "wk50-13": {
 "k": "liegen geblieben",
@@ -1850,7 +1850,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1797252141
+"t": 1797253360
 },
 "wk50-15": {
 "k": "liegen geblieben",
@@ -1859,7 +1859,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1797252141
+"t": 1797253360
 },
 "wk50-16": {
 "k": "liegen geblieben",
@@ -1868,7 +1868,7 @@
 "typ:person",
 "fmt:Feature"
 ],
-"t": 1797252141
+"t": 1797253360
 },
 "wk50-17": {
 "k": "liegen geblieben",
@@ -1877,7 +1877,7 @@
 "typ:slide",
 "fmt:Slide"
 ],
-"t": 1797252141
+"t": 1797253360
 },
 "auto-seo-el-E2026-153": {
 "k": "liegen geblieben",
@@ -1887,7 +1887,7 @@
 "comp:EuroLeague",
 "typ:team"
 ],
-"t": 1797252141
+"t": 1797253360
 },
 "wk50-18": {
 "k": "liegen geblieben",
@@ -1896,7 +1896,7 @@
 "typ:person",
 "fmt:Feature"
 ],
-"t": 1797252141
+"t": 1797253360
 },
 "wk50-20": {
 "k": "liegen geblieben",
@@ -1905,7 +1905,7 @@
 "typ:team",
 "fmt:Feature"
 ],
-"t": 1797252141
+"t": 1797253360
 },
 "wk50-21": {
 "k": "liegen geblieben",
@@ -1914,7 +1914,7 @@
 "typ:person",
 "fmt:Feature"
 ],
-"t": 1797252141
+"t": 1797253360
 },
 "wk50-22": {
 "k": "liegen geblieben",
@@ -1923,7 +1923,7 @@
 "typ:slide",
 "fmt:Slide"
 ],
-"t": 1797252141
+"t": 1797253360
 },
 "auto-nd-el-E2026-153": {
 "k": "liegen geblieben",
@@ -1933,7 +1933,7 @@
 "comp:EuroLeague",
 "typ:team"
 ],
-"t": 1797252141
+"t": 1797253360
 },
 "wk50-23": {
 "k": "liegen geblieben",
@@ -1942,7 +1942,7 @@
 "typ:slide",
 "fmt:Slide"
 ],
-"t": 1797252141
+"t": 1797253360
 }
 },
 "kontext": {
