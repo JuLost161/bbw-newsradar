@@ -10414,5 +10414,26 @@
 "C": 0
 },
 "score": 38
+},
+{
+"id": "1a5a1c0525",
+"t": "2026-12-14T03:37:18.651955+00:00",
+"title": "Wemby Joins Exclusive NBA Company with Rare Stats in Spurs' OT Win vs. Clippers",
+"bbw": "PG-13 mit dem Dagger über Wemby! Celtics bezwingen Spurs",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:Bleacher Report",
+"star:Wemby"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 8,
+"S": 10,
+"Q": 7,
+"C": 0
+},
+"score": 28
 }
 ]
