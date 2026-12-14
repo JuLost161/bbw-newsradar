@@ -11373,5 +11373,25 @@
 "C": 0
 },
 "score": 40
+},
+{
+"id": "f475d62586",
+"t": "2026-12-14T14:25:12.640722+00:00",
+"title": "Dain Dainja leaves G League, signals EuroLeague arrival at Barcelona",
+"bbw": "Verstärkung aus der G League? FC Barcelona vor nächster Verpflichtung",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:Eurohoops"
+],
+"parts": {
+"G": 8,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 15
+},
+"score": 30
 }
 ]
