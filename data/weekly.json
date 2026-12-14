@@ -21,5 +21,35 @@
    "unten": null,
    "verpasst": null
   }
+ },
+ {
+  "week": "2026-W51",
+  "at": "2026-12-14T06:13+01:00",
+  "noten": {
+   "benotet": 89,
+   "im_zielbereich": 30,
+   "abweichung": 11.3,
+   "zu_hoch": 25,
+   "zu_niedrig": 37,
+   "ki_n": 35,
+   "ki_treffer": 83
+  },
+  "vorwoche": {
+   "benotet": 49,
+   "im_zielbereich": 12,
+   "abweichung": 15.8,
+   "zu_hoch": 22,
+   "zu_niedrig": 21,
+   "ki_n": 0,
+   "ki_treffer": null
+  },
+  "abdeckung": {
+   "tage": 7,
+   "relevant": 216,
+   "oben": 35,
+   "unten": 18,
+   "verpasst": 47
+  },
+  "vorschlaege": []
  }
 ]

@@ -1,102 +1,158 @@
 {
- "day": "2026-12-13",
- "at": "2026-12-13T06:12+01:00",
+ "day": "2026-12-14",
+ "at": "2026-12-14T06:12+01:00",
  "stats": {
-  "eigene": 175,
-  "getroffen": 8,
-  "weit_unten": 6,
-  "verpasst": 10,
-  "eigenformat": 151
+  "eigene": 162,
+  "getroffen": 4,
+  "weit_unten": 8,
+  "verpasst": 24,
+  "eigenformat": 126
  },
  "missed": [
   {
-   "title": "Mumbru jubelt, Theis bleibt blass: Bologna überrollt Maccabi",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWkI2X3ZKS0VIeExVZ0FBRmcwY3RtaFg1SlVUVFVaNHdVQ0RkTml4ZVp3YnpDSTVwUnFtMGk5NXBZalJ5c2RESXhsRnRHN2Q3bF9wOWZXb0laVzZZRzZtZnBSZ2todVhSVW5CWlhaQml1NEJZLWg1Um9JTFQzWWFlcnRkQmZzaGhyY3hCVlpiRExMb1U4RVhKaFhvNWdCR081?oc=5"
+   "title": "NBA: Christian Anderson überzeugt bei Hornets-Comeback - Steph Curry führt Warriors zum Sieg",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdFB5a3IwQlUzamZyM3V6TG5VN1lVbDJiUFV3WHFmcEVpazNFQmp5WEZBS1FoNjZNZ19HRHU4YWJ3bzZTQVhjbjVqYXd3dmRkbW10ZzJEa3BGNEd5Wm9xR2NjOEtjd3pZVnYySFExUVVtWHREZksyREtBbGNYaVFHRjNMZHllOHllalYybWtaeGMtbllrcXlTYlp0ZnlLT1pSeVRtMmEtTTRRc2NCSlQ4RmpWdC1ER25RMUJxWS1R?oc=5"
   },
   {
-   "title": "Die Fans drehen durch: Bonga überragt im Athen-Derby",
-   "url": "https://www.basketball-world.news/videos/die-fans-drehen-durch-bonga-ueberragt-im-athen-derby-1280318"
+   "title": "Anderson überzeugt bei Hornets-Comeback - Curry führt Warriors zum Sieg",
+   "url": "https://www.basketball-world.news/artikel/anderson-ueberzeugt-bei-hornets-comeback-curry-fuehrt-warriors-zum-sieg-1280587"
   },
   {
-   "title": "\"War eine 10/10\": Bonga schwärmt von Athen-Derby",
-   "url": "https://www.basketball-world.news/videos/war-eine-10-10-bonga-schwaermt-von-athen-derby-1280319"
+   "title": "\"Luka Claus\" beschert die Lakers: Doncic überrascht Lakers mit mehr als 140 Geschenken",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWU5oVS1TQkpMNU5CaEZMZE5TMXl1WXJReVM2amRhZGRJdkxmOERXSm5vd2x4WF9HYlFDQk1UeF9rbjlZVnRTeTI3TXpkeHlaU2t6THRueG9tbDBsNVdwZDNWZnYza2ZHWUJmcUp6TnI3U0NnUFVaZ2dseUY0dGJNaVlIQ2dRcEJhUWVuSTNTZUIyRTBWZGIyUzJwWUlTdVByTk5wVTRlZ2dNa0x0QlU1dW42a2pZT2ZfVmpFMExnTUotc3VGbVNkaUQ1VDNibDg?oc=5"
   },
   {
-   "title": "\"Nur einen Fehler gemacht\": Obradovich staunt über Bongas Glanzleistung",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZGpGbGdEb29YX3BkekJfYTdpYkVDUVVTTUFpZHpqZ0J0YVF5TXVodHZtWlIyYTVHeGRUbXltVFhxeUowYXFTVDZGLWpxbTJMbXZQRjRRRWNIbUgybVQxT1FPSnRJS29XV2Y3WWpHU2tfWWhxUkZIMmtlVy10SnFyNnhmYTZfeE1lYURDQ2tPXzFfcTJpTnJUZmFneTcxeG1nd05TdmRoUVRjRnRnaGRQSmljdkVVNm1fcldZ?oc=5"
+   "title": "\"Luka Claus\" beschert die Lakers: Doncic überrascht Team mit mehr als 140 Geschenken",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPM29FZDRjZDZlWndUcGVVY2lsZHgwSWtGam1feU0xMndZb1IydzV4Y0Q0X3o4R196QXAzcVpIcFhkcDZhOE14Z3pCMjlpWXFaTHZNQi13dTVYeEJzYW84YWt5R0o1WE9LSW1qMG1DM3k2MGV0LTJRUVBsdkJmY3FkY0ctcFAtOEhyV01nMHdJRUlsaDJvV3M3NXpyNFRCNkxXNHc3QVFrZ1h5bWxGMVJxakF5bnF1VmJQSkdMZW9sRFZRc0l4WFlPdlFHQ00?oc=5"
   },
   {
-   "title": "NBA ruft großen Preis für Dunk-Contest-Sieger aus - Lockt das die Stars an?",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRlBoUnUwQk1fOGdGZGFzNTJ1SC1hbDV2azVJMU1yak8tbXVGUTBma1NUNGN6eUdGX24tQzNxWkdYajlpZjVVcGNPNFNWVGpRcFdTdnRvQlVWa3Qza2QwUFUybmxmVC1BTmMtOWR3anQybGdBczl0dGZ1bFVIN09qdDlxYjJvVFZNcVFfRjQxMHhUMjV6U0E0UVoxOGNycGFOTmE0RVBFbE9DZzFsMHBtaVpLUlJzWVZ1eThmbWhPVEpSQQ?oc=5"
+   "title": "NBA - Ankle Breaker gegen LeBron James: Tristan Da Silva schickt 76ers-Star zu Boden",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMDFLVmh1NjhxYVZEdnhOeXphZlQ0M0RWd25zdHlsQk40ZEpRZTBsNkoteHo3aW1Nc3ZwOGd3R0VDZHBQRGNfOWN6TmVkNkg4amtweDN3bjRhNlIya1h5aC11ZnBVdlg2ZXpJa2VjOWtmQm50dTVsdkFvdUc3aUhwVGlrcHNyUTc5cHFFTmRyTmVpaHdqemRSMThLM2RjbDVXbmhfd1pFelNDSjlW?oc=5"
   },
   {
-   "title": "NBA - Los Angeles Lakers im Pech: Refs geben schweren Fehler gegen Jazz zu",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSFdobC0zNEp2UGlEaVRBX25PZ1FlTkhxNWxYNVBFOVEwMVpNNDhCLTFFdE92cVNUMG9zVmR4R1U0VUVlajR4X3NmRHFHZVktM2laNVE3N2VuNk93UVhvVHRPN3VuWnRYTkFNcjROYnVQZGRJT0dtcTNZVFM1OHV5MjM0YnBrRXh1R0dDdm1tY05xSnJKNnpMcEg2Nlc5NV9oYlFNUlo2U3lqX3REQms5ekhB?oc=5"
+   "title": "40-Punkte-Rekord und Triple-Double: Kharchenkov feiert Offensivfeuerwerk mit Arizona",
+   "url": "https://www.basketball-world.news/artikel/40-punkte-rekord-und-triple-double-kharchenkov-feiert-offensivfeuerwerk-mit-arizona-1280614"
   },
   {
-   "title": "Lakers im Pech: Refs geben schwerwiegenden Fehler gegen Jazz zu",
-   "url": "https://www.basketball-world.news/artikel/lakers-im-pech-refs-geben-schwerwiegenden-fehler-gegen-jazz-zu-1280392"
+   "title": "\"Nine-to-five-Fans\" gegen \"religiöse Fans\": NBA Champion Elijah Bryant vergleicht NBA und EuroLeague",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNalAwTmF1enRUaHhiYWM5Wld2MGs2OHl1TVE2RHB0MTdiNkxCSTh5RHA1YkwxRm01aXNRdVN2UUd6RXNGWUtUSEMzQTNva0RoWVVBWTIxUFB3RjloNlBhUU1tQmpVNWRfNVR4U2ZHcjRXUy00NlVuSzRjVWM4RW5lakNOSnIxZjFLWlZWMjNjUGxUamtHVGlvNVpLdURZUVBGWDF6RU00b1R5MXZyV1hmY29hbXo3anJmZEZTcG1CSUQ0NzBB?oc=5"
   },
   {
-   "title": "Lockt das die Stars an? NBA ruft großen Preis für Dunk-Contest-Sieger aus",
-   "url": "https://www.basketball-world.news/artikel/lockt-das-die-stars-an-nba-ruft-grossen-preis-fuer-dunk-contest-sieger-aus-1280377"
+   "title": "Ankle Breaker gegen LeBron: Da Silva schickt James zu Boden",
+   "url": "https://www.basketball-world.news/artikel/ankle-breaker-gegen-lebron-da-silva-schickt-james-zu-boden-1280617"
   },
   {
-   "title": "NBA - \"Musste meinen Frieden schließen\": Victor Wembanyama lässt im Gespräch mit Dirk Nowitzki tief blicken",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaTJLMkhoUWwtdEd4amREZ0xlZEwxNTI0ZmV0R2g2YUlDWUFoZ0RfSjgxa2pZdVFSX2w3NzV4NHdnV3pUSkQtSDZPS1hlRGd0b05FcTZlYmZIMWFzOWtyX1VxVE9PazREVVNacTc4TkVyTnVZdnVHaHRtanFQamw5cVlORWpwUnltX1pLVmFlTS04Q2xmY2gyUGdFX3NJeWxlcFhnSmRRQThSUFJ2SEV0cG9qdk0wMTRxTHNYd3lSTHhkcVNq?oc=5"
+   "title": "\"Luka Claus\" beschert die Lakers: Doncic verteilt mehr als 140 Weihnachtsgeschenke",
+   "url": "https://www.basketball-world.news/artikel/luka-claus-beschert-die-lakers-doncic-verteilt-mehr-als-140-weihnachtsgeschenke-1280604"
   },
   {
-   "title": "\"Musste meinen Frieden schließen\": Wemby spricht offen über Finals-Niederlage",
-   "url": "https://www.basketball-world.news/artikel/musste-meinen-frieden-schliessen-wemby-spricht-offen-ueber-finals-niederlage-1280413"
+   "title": "\"Nine-to-five-Fans\" gegen \"religiöse Fans\": Bryant vergleicht NBA und EuroLeague",
+   "url": "https://www.basketball-world.news/artikel/nine-to-five-fans-gegen-religioese-fans-bryant-vergleicht-nba-und-euroleague-1280633"
   },
   {
-   "title": "NBA Cup - Wemby fehlt die Hilfe: Abgezockte Celtics besiegen Spurs",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNalFxX3NiSXhpZ1VNaUtzYUFibFQ5ZlgyaS1zWnZJeks5RW9ldEdQRzlfZXlEWnh0dHFJLUZkNDJZcEdsUlFPNkVlZ0NlYXNDaVg0NHBxSkY5Qks2bngteHViRmFURTdBOWMtVTFxekM4Z1RkbmRyNWk1M2dmVDZWelA0Y3p0TjdtdXVvclFFX0VLVUg2WjN3RXpR?oc=5",
-   "radar": "NBA Cup: Celtics' stress test of Victor Wembanyama raises questions about Spurs",
-   "score": 37
+   "title": "Basketball, Liga Endesa, ACB: Edy Tavares schreibt bei Real Madrid Geschichte",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcWFjUzM5V1F3MVdQMTNIQmx3bzFQbXhsWFEyaHR5VnpjN2ZEenlNS0xldmRWR25DczBJUlpuUXg3YnduR1ZCemo5OGdpcDB2VEZRT3h0MndESjBjWEFCUThGSTBOMURRNjNEQkpsemdWanI3MDZWZmFGLU9vN1RycjI3T1I4Q01xSGFmNHVqT1poZTNWbGdsTg?oc=5"
   },
   {
-   "title": "\"Full Circle Moment\": Emotionaler Tatum zum MVP des NBA Cups gewählt",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNX2tYR1dSYV9iT2NlWnZpUHdVUy1RaF9hMFlxdVFEbFRGQ29vNjhTMzJNQ3VFUy03ZEptWVhaNXEwTVZROUtVNDA4VlhLaC1OSncyaTJyTV9jTFl4aTRSWEhpWXJGNjUwUlJvcm9FS3l4ZHQxa1N2SkRrdnBYRTJxd0VkQU8yRkJla1h6VFFIRUh6SG94dFdCNDBueUZFaUJBWHo0VllDZHhOUGNPOGRHWVc5WjRRRmM?oc=5",
-   "radar": "Celtics' Jayson Tatum named Emirates NBA Cup MVP",
-   "score": 29
+   "title": "Tavares schreibt in Spanien Geschichte",
+   "url": "https://www.basketball-world.news/artikel/tavares-schreibt-in-spanien-geschichte-1280701"
   },
   {
-   "title": "PG-13 mit dem Dagger über Wemby! Celtics bezwingen Spurs",
-   "url": "https://www.basketball-world.news/videos/pg-13-mit-dem-dagger-ueber-wemby-celtics-bezwingen-spurs-1280336",
-   "radar": "NBA Cup: Celtics' stress test of Victor Wembanyama raises questions about Spurs",
-   "score": 37
+   "title": "Tavares sichert sich alleinigen Real-Rekord",
+   "url": "https://www.basketball-world.news/artikel/tavares-sichert-sich-alleinigen-real-rekord-1280701"
   },
   {
-   "title": "NBA - Seattle-Comeback rückt näher: Silver bestätigt SuperSonics als Teamname",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRmlOZ0I3NllfcTRVSlhwLVd0ZTliVlVUWlYtSkNRamJrVGpYVGNBd1hXZV90VHhwV19ET3ktdlo5WE8wN0ltNGhpaUJTd3ZtZ3p2Yy02dkVlTDdaUjAtMXdoU29XekM0dnBJaERLVTh0VTh1dXptYWJYaGo2cHlmdDdaRXp1ZGh5R1JObmdVMVBEY2R5ckw4OVhMQUhZWDNkeVJZb3F5Ml9TODdCM2tNelVkN3dkWkFQZlNUZjBSdW54dw?oc=5",
-   "radar": "Adam Silver says Seattle would get SuperSonics name, history back in NBA expansion",
-   "score": 33
+   "title": "EuroLeague - Daniel Theis vor Abschied von Maccabi Tel Aviv: Gespräche über Vertragsauflösung",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUjBoRnFQWGh4RnpPSzFjUnViUTlwRmVDYzRfdUc0dzhpeGhlMEtNY2YyT1lRODhYb2toMTRqSFJuVVBwbVN6bzhHRUZnTThCZnBERWxWdlVLOHlnZnFTOE9HNExWVlZOTHZnMlBQNWQ0ME01OF8yTGZRVkhUQTIyQUd4Y3RIeXRBUUFwMWcwY2NGd0JNaDg5YW4zU2Z1cndmQ0g4QlU5NlBmZzFQcVRRMHdB?oc=5"
   },
   {
-   "title": "Seattle-Comeback rückt näher: Silver bestätigt SuperSonics als Teamnamen",
-   "url": "https://www.basketball-world.news/artikel/seattle-comeback-rueckt-naeher-silver-bestaetigt-supersonics-als-teamnamen-1279820",
-   "radar": "Adam Silver says Seattle would get SuperSonics name, history back in NBA expansion",
-   "score": 33
+   "title": "NBA - Steve Kerr: Stephen Currys Rückkehr verändert alles für die Golden State Warriors",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdUhHbHU4V00zWlRuLXAzVnc2dUR6SlprNDNUX2lrcUVZWGlMMHJLZFZybUJlZy1fYmQ4UkpNZmJYZ1lDX283SDhGZnVJVlZBM19YaE1QSV9sTldKaC1hbUJjb1lBLWtPR0Jqb0g3ZkNQSEZLVnpNSEVLY1YyRWFwYUZSTU5SQkhhWmIwZ1ZKZXBuLVc1LTVUNjNGTVNWY3E5RGxaQXltSGRuNkJ0WEoxekcyVzBuR2NmbFU1aTJNeDRQRUFVa0x3Vw?oc=5"
   },
   {
-   "title": "\"Planen weiter, nächste Saison zu starten\": Silver hält an NBA Europe fest",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcFBBNlhpaXdGLV9HSXQydzdtNk1iak5wdzJVZ1o4V1NrSXN0NlVkdkw4XzNMdVZ3c2RFVE5qMV8ySk1TaXh4VUd0ZVM3M0dydDlNVlFVZkEwcy1EMmRRN0lMUklKYkdKU2V5b1NncHBRVEdMT0ZweVExLUdBWkdPdGY1ejBhc3JuRW1DaWl5R1VkejJrZUVkcWZUY3pyVC0ya2xpZzFPdTllS0kwQUI0LV85Y1UyZ21XU240RDBFbw?oc=5",
-   "radar": "Silver: Ne postoji scenario u kojem bismo odustali od NBA Evrope",
-   "score": 30
+   "title": "Paukenschlag: Theis und Maccabi offenbar vor Vertragsauflösung",
+   "url": "https://www.basketball-world.news/artikel/paukenschlag-theis-und-maccabi-offenbar-vor-vertragsaufloesung-1280762"
+  },
+  {
+   "title": "NBA: Jordan Poole schon wieder vor Abgang bei Brooklyn Nets?",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSURHcFpXYmlubmpTSjB1WTVBbnhobzgtU3pFRlFGOWtNNmwwbXZ4UVE3R1YzQUZpbEp6Y0ZzSl9qZzlPYjh2MElTWlAwMnhDcVl3N0Q3OUpJenROeVhVZE1kemV1d1dhQkVMdC01MXFMbjRNcVlEMG1HVmRDR0pFdkl1SEJBREhFN3JMcVFSbDdjWHdkMFJR?oc=5"
+  },
+  {
+   "title": "Nicht nur das Scoring: Darum verändert Currys Rückkehr \"alles\" für die Warriors",
+   "url": "https://www.basketball-world.news/artikel/nicht-nur-das-scoring-darum-veraendert-currys-rueckkehr-alles-fuer-die-warriors-1280785"
+  },
+  {
+   "title": "Poole schon wieder vor Abgang aus Brooklyn?",
+   "url": "https://www.basketball-world.news/artikel/poole-schon-wieder-vor-abgang-aus-brooklyn-1280780"
+  },
+  {
+   "title": "NBA, Washington Wizards - Schaltet sich weiteres Team in Poker um Anthony Davis ein?",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQa3d1WUVsNkJWNEpxZ2swSC0ybV80N0w1N3JYRXRHdzJXTkpBakpLdjBtbDJzREpTWk0wWjI0Nl9RZ2ZuQU11SUtXekVid2ItLU1lVjhkVWJRSTZDWUJuQzk4TVg0a19QY0R3aWxNRjJwdWxQZ29LSUxiUll0a2dydXBUZHJiNGY4SENYTHI1UXQtc0hCMmhlRGp4cWg?oc=5"
+  },
+  {
+   "title": "Werden erste NBA Europe Franchises im Januar bekanntgegeben?",
+   "url": "https://www.basketball-world.news/artikel/werden-erste-nba-europe-franchises-im-januar-bekanntgegeben-1280812"
+  },
+  {
+   "title": "Schaltet sich weiteres Team in Poker um AD ein?",
+   "url": "https://www.basketball-world.news/artikel/schaltet-sich-weiteres-team-in-poker-um-ad-ein-1280835"
+  },
+  {
+   "title": "NBA: Zion Williamson-Abgang? New Orleans Pelicans äußern sich eindeutig",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYzYwWWRoM2dPR1JoVm5yUjUwZG93N0xlazN6Vm83dU4xU3BLV1lrSXR5STFVYVlIRFY0THREQmhfb1MyUS01N1d6WFhpN2w4LUZKNXB6WXI4UFRpcUxLelp2X0VOVmxuYk1jNTJTNXlKUU5rZ2hJWHdxVXNYOWl0Z3NkM080WnItdHRBRmxlOWtwWFVYZy1WaUR3?oc=5"
+  },
+  {
+   "title": "Zion-Abgang? Pelicans äußern sich eindeutig",
+   "url": "https://www.basketball-world.news/artikel/zion-abgang-pelicans-aeussern-sich-eindeutig-1280866"
+  },
+  {
+   "title": "NBA: Orlando Magic schlagen die Philadelphia Sixers deutlich - Sorge um Franz Wagner",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdUl2SmJmTmw3V2JtNjZkZXhJZEJyR24zT2IyN3IyYXJlVVh0Vjd3azAwNUs4eTNpOWk3VU8wQzk0aTBQSGRwT0V6X2Iwd0ZORUlLejNuSDluZVNBcFB4SEVfNWZJcUk1QVBhcEJ3UTBTZmF1SWVkTFJLVzdMdEhBOEphcXFhcnNhYlFfdmloT3FjWDN2Mmc?oc=5",
+   "radar": "Los Sixers se estrellan, Antetokounmpo domina y los Wolves pisan el acelerador",
+   "score": 36
+  },
+  {
+   "title": "NBA: Daumenbruch bei Kyrie Irving - spielt der Mavs-Star trotzdem weiter?",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ0lBOHA2RF9mX3IybV9NWjJOY3BwQlMxMU5DZHZVQms3UGFzN3BGTWJXckZ4ZGhRTkVZaFNHdm54YllWbXEwcG5teUl4VHVhb2pnNWstaENvZ29vb0NqUV96ZTVBaExQbEN1SlFiQ1Q3NzF1bGlBSVlaTEd2MnFWRHEwS294bmxZRDhuME5WRHBTQTdkM1dPZWtqQWFZWUF3c2drSDRNRmY5MTU1Y3c?oc=5",
+   "radar": "Injury Notes: Wilson, Powell, Jackson, Ball, Irving, Leonard, Duren",
+   "score": 36
+  },
+  {
+   "title": "Daumenbruch bei Irving - spielt der Mavs-Star trotzdem weiter?",
+   "url": "https://www.basketball-world.news/artikel/daumenbruch-bei-irving-spielt-der-mavs-star-trotzdem-weiter-1280642",
+   "radar": "Injury Notes: Wilson, Powell, Jackson, Ball, Irving, Leonard, Duren",
+   "score": 36
+  },
+  {
+   "title": "Asvel Villeurbanne Lyon: Buss-Brüder vor EuroLeague-Einstieg - 50-Millionen-Deal rückt näher",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeWs3cmt4VS0wVnZaM1FzaHo2REpPZ2x3WWdqSXlnb0xVWXlUWk01TW95cjN3clJXay1jdEx5YVlmXzFoUUNPZDlUQVpGVlZIWkNuUFptMlFlWEFoRXJMNUtIRUNKYUhzM1YwdVk1Wl9zZ3N5Sm5CRVhRSXVFYm5kSG5kTFBzNFIzMVlUY2xXQ0dFVzRsRHdoa2lXaEs0RWFfbzdkR3RVYVFqR3MwbFNfYVNISTlEVWl6c0E?oc=5",
+   "radar": "The Buss brothers are reportedly finalizing the purchase of ASVEL",
+   "score": 35
+  },
+  {
+   "title": "Buss-Brüder vor EuroLeague-Einstieg - 50-Millionen-Deal rückt näher",
+   "url": "https://www.basketball-world.news/artikel/buss-brueder-vor-euroleague-einstieg-50-millionen-deal-rueckt-naeher-1280677",
+   "radar": "The Buss brothers are reportedly finalizing the purchase of ASVEL",
+   "score": 35
+  },
+  {
+   "title": "EuroLeague: Shaquielle McKissic vor Rückkehr zu Olympiakos Piräus?",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUFpkRkJSRWVCZWhQNWYzb0dyV1d4WW1CX3UwTzdXNHNEMFA4MkRmcEZMSGtDUjBMblYxdmF1U2sxQ2ppRV9ZZ3llR3FxX1RrT3RpUDdQdEsxSldENk9lNUtuczN5Ny1BVHRsbmpOX19PVzhuVXdtZmlfd1lDTFc0dXZXZjZfdkR6b2VNakhiNA?oc=5",
+   "radar": "Former Olympiacos guard reportedly nearing return to the Greek powerhouse",
+   "score": 34
   }
  ],
  "hints": [
-  "EuroLeague-Spielberichte mit deutscher Beteiligung fehlen komplett: weder Bongas Glanzleistung im Athen-Derby (inkl. Stimmen von Bonga und Obradovic) noch Theis' Auftritt bei Bolognas Sieg über Maccabi tauchten im Radar auf, obwohl beide Na",
-  "NBA-Ligaentscheidungen und Liga-Ankündigungen werden verpasst: der von den Refs eingeräumte Fehler bei Lakers-Jazz (Last Two Minute Report) und der neue Preis für den Dunk-Contest-Sieger fehlen.",
-  "Wembanyamas Aussagen im Gespräch mit Dirk Nowitzki über die Finals-Niederlage hat das Radar nicht erfasst, obwohl es Nowitzkis Sicht auf Wembanyama kannte – Interview-Inhalte aus der TV-Übertragung werden nur einseitig gefunden.",
-  "Ansonsten deckt das Radar die NBA-Themen (NBA-Cup-Finale, Tatum-MVP, Cup-Banner, SuperSonics, NBA Europe, Butler-Comeback, Steinbach) gut ab."
+  "Die EuroLeague-Personalie um Daniel Theis und Maccabi Tel Aviv (Vertragsauflösung) fehlte trotz vorhandener Namenssuche – israelische bzw. Maccabi-spezifische Quellen scheinen nicht abgedeckt.",
+  "NBA-Gerüchte und Trade-Themen (Jordan Poole/Nets, Zion Williamson/Pelicans, Wizards im Anthony-Davis-Poker) sowie Lakers-Boulevard (Doncic verteilt 140 Geschenke) wurden nicht erfasst; ein Gerüchte-Aggregator wie HoopsHype fehlt offenbar.",
+  "Deutsche College-Spieler (Kharchenkov mit 40 Punkten und Triple-Double für Arizona) und Liga-Endesa-Rekorde (Tavares bei Real Madrid) liefen am Radar vorbei.",
+  "Strukturthemen zu NBA Europe (Franchise-Vergabe im Januar) und Spieler-Interviews wie Elijah Bryants NBA-EuroLeague-Vergleich wurden ebenfalls verpasst."
  ],
  "added": {
   "queries": [
-   "EuroLeague (Olympiacos OR Panathinaikos OR \"Virtus Bologna\" OR Maccabi) when:2d",
-   "NBA (\"Last Two Minute Report\" OR \"L2M\") when:2d",
-   "NBA (\"Dunk Contest\" OR \"All-Star Weekend\") prize when:3d"
+   "site:hoopshype.com when:2d",
+   "Kharchenkov Arizona when:3d",
+   "\"NBA Europe\" (franchise OR teams OR January) when:3d"
   ],
   "people": {}
  },
@@ -205,6 +261,21 @@
    "q": "NBA (\"Dunk Contest\" OR \"All-Star Weekend\") prize when:3d",
    "lang": "en",
    "day": "2026-12-13"
+  },
+  {
+   "q": "site:hoopshype.com when:2d",
+   "lang": "en",
+   "day": "2026-12-14"
+  },
+  {
+   "q": "Kharchenkov Arizona when:3d",
+   "lang": "en",
+   "day": "2026-12-14"
+  },
+  {
+   "q": "\"NBA Europe\" (franchise OR teams OR January) when:3d",
+   "lang": "en",
+   "day": "2026-12-14"
   }
  ],
  "people": {
@@ -260,6 +331,14 @@
    "weit_unten": 6,
    "verpasst": 10,
    "eigenformat": 151
+  },
+  {
+   "day": "2026-12-14",
+   "eigene": 162,
+   "getroffen": 4,
+   "weit_unten": 8,
+   "verpasst": 24,
+   "eigenformat": 126
   }
  ]
 }

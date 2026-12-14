@@ -10500,5 +10500,25 @@
 "C": 6
 },
 "score": 32
+},
+{
+"id": "889ee9e64d",
+"t": "2026-12-14T05:09:43.938495+00:00",
+"title": "Trey Murphy III shares initial reaction to Nets trade, compares to Draft",
+"bbw": "NBA - Jayson Tatum dreht nach der Pause auf: Boston Celtics stoppen Brooklyn Nets bei Debüt von Trey Murphy III",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 8,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 15
+},
+"score": 28
 }
 ]
