@@ -10520,5 +10520,49 @@
 "C": 15
 },
 "score": 28
+},
+{
+"id": "53185cdc8b",
+"t": "2026-12-14T05:28:34.237452+00:00",
+"title": "Franz Wagner Suffers Ankle Sprain as Magic Beat 76ers, 118-100",
+"bbw": "NBA - Franz Wagner entgeht größerer Verletzung: Orlando Magic geben nach MRT-Untersuchung Entwarnung",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Yahoo Sports",
+"ger:Franz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 6,
+"C": 15
+},
+"score": 44
+},
+{
+"id": "046914bc8a",
+"t": "2026-12-14T05:28:34.237452+00:00",
+"title": "Franz Wagner injury update following MRI results",
+"bbw": "NBA - Franz Wagner entgeht größerer Verletzung: Orlando Magic geben nach MRT-Untersuchung Entwarnung",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:TalkBasket",
+"ger:Franz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 16,
+"S": 0,
+"Q": 5,
+"C": 0
+},
+"score": 41
 }
 ]
