@@ -11539,5 +11539,27 @@
 "C": 15
 },
 "score": 34
+},
+{
+"id": "e59949662d",
+"t": "2026-12-14T17:21:25.475670+00:00",
+"title": "3 Burning Questions For The Magic This Week After Franz Wagner's Injury",
+"bbw": "NBA - Franz Wagner entgeht größerer Verletzung: Orlando Magic geben nach MRT-Untersuchung Entwarnung",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Sports Illustrated",
+"ger:Franz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 16,
+"S": 0,
+"Q": 4,
+"C": 15
+},
+"score": 80
 }
 ]
