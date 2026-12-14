@@ -11476,5 +11476,47 @@
 "C": 6
 },
 "score": 73
+},
+{
+"id": "20162cb99f",
+"t": "2026-12-14T16:17:03.786901+00:00",
+"title": "Entwarnung von den Ärzten: Basketball-Gigant Franz Wagner darf weiter groß träumen",
+"bbw": "NBA - Franz Wagner entgeht größerer Verletzung: Orlando Magic geben nach MRT-Untersuchung Entwarnung",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:n-tv.de",
+"ger:Franz Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 30
+},
+{
+"id": "718725e0a3",
+"t": "2026-12-14T16:17:03.786901+00:00",
+"title": "Anthony Davis sur le départ de Washington : cinq franchises intéressées !",
+"bbw": "NBA, Washington Wizards - Schaltet sich weiteres Team in Poker um Anthony Davis ein?",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BeBasket",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 25
 }
 ]
