@@ -10564,5 +10564,109 @@
 "C": 0
 },
 "score": 41
+},
+{
+"id": "5a2bb3a6eb",
+"t": "2026-12-14T05:48:53.214875+00:00",
+"title": "Victor Wembanyama, Spurs storm back from 24-point deficit to beat Clippers in OT",
+"bbw": "Nächste Machtdemonstration: Wembanyama führt Spurs zum Overtime-Sieg",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:Yahoo Sports",
+"star:Wembanyama"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 8,
+"S": 10,
+"Q": 6,
+"C": 6
+},
+"score": 33
+},
+{
+"id": "bb10a75d3c",
+"t": "2026-12-14T05:48:53.214875+00:00",
+"title": "NBA: Überragender Wembanyama verhilft Spurs zu Comeback-Sieg",
+"bbw": "Nächste Machtdemonstration: Wembanyama führt Spurs zum Overtime-Sieg",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:SPORT1",
+"star:Wembanyama"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 8,
+"S": 10,
+"Q": 6,
+"C": 0
+},
+"score": 31
+},
+{
+"id": "7ed4841fce",
+"t": "2026-12-14T05:48:53.214875+00:00",
+"title": "Vidéo : les 46 points de Victor Wembanyama face aux Los Angeles Clippers (victoire 111-106, a.p.)",
+"bbw": "Nächste Machtdemonstration: Wembanyama führt Spurs zum Overtime-Sieg",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:L'Équipe (Basket)",
+"star:Wembanyama"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 8,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 30
+},
+{
+"id": "fca543f3ce",
+"t": "2026-12-14T05:48:53.214875+00:00",
+"title": "Magic 118-100 76ers (13 Dec, 2026) Game Stats",
+"bbw": "NBA: Orlando Magic schlagen die Philadelphia Sixers deutlich - Sorge um Franz Wagner",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:ESPN"
+],
+"parts": {
+"G": 16,
+"K": 15,
+"T": 8,
+"S": 0,
+"Q": 9,
+"C": 15
+},
+"score": 28
+},
+{
+"id": "62d9fbd0fa",
+"t": "2026-12-14T05:48:53.214875+00:00",
+"title": "Irre Wemby-Show reicht nicht aus! Celtics gewinnen gegen die Spurs den NBA Cup",
+"bbw": "NBA Cup - Wemby fehlt die Hilfe: Abgezockte Celtics besiegen Spurs",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:SPOX",
+"star:Wemby"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 17
 }
 ]
