@@ -11751,5 +11751,45 @@
 "C": 6
 },
 "score": 38
+},
+{
+"id": "2c3ef58199",
+"t": "2026-12-14T20:19:04.561834+00:00",
+"title": "EuroLeague goes against the trend with decision on Israeli teams",
+"bbw": "EuroLeague beschließt Mega-Reform - Rückkehr nach Israel geplant",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 0
+},
+"score": 25
+},
+{
+"id": "ba9471a646",
+"t": "2026-12-14T20:19:04.561834+00:00",
+"title": "EuroLeague confirms new format for 2027-28, makes major decision on Israel",
+"bbw": "EuroLeague beschließt Mega-Reform - Rückkehr nach Israel geplant",
+"feat": [
+"comp:EuroLeague",
+"type:Spiel",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 8,
+"S": 0,
+"Q": 8,
+"C": 6
+},
+"score": 25
 }
 ]
