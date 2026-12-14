@@ -11561,5 +11561,26 @@
 "C": 15
 },
 "score": 80
+},
+{
+"id": "acc97081cb",
+"t": "2026-12-14T17:37:45.571328+00:00",
+"title": "Wemby lauds Ja'kobi Gillespie 'taking the opportunity' in Spurs' 24-point comeback",
+"bbw": "46 Punkte! Wembanyama führt Spurs nach 24-Punkte-Rückstand zum Sieg",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Athletic",
+"star:Wemby"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 10,
+"C": 15
+},
+"score": 64
 }
 ]
