@@ -11165,5 +11165,26 @@
 "C": 10
 },
 "score": 34
+},
+{
+"id": "99f649fb54",
+"t": "2026-12-14T10:18:23.024984+00:00",
+"title": "Victor Wembanyama joins Hakeem in exclusive NBA club after monster game",
+"bbw": "Nächste Machtdemonstration: Wembanyama führt Spurs zum Overtime-Sieg",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BasketNews.com",
+"star:Wembanyama"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 8,
+"C": 15
+},
+"score": 76
 }
 ]
