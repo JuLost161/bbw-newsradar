@@ -11915,5 +11915,68 @@
 "C": 0
 },
 "score": 30
+},
+{
+"id": "35170967dd",
+"t": "2026-12-14T23:36:33.981931+00:00",
+"title": "Stephen Curry reacts to breaking the NBA’s all-time 3-point record",
+"bbw": "\"Sicher, dass es passieren wird\": Curry spricht über Verlust seines NBA-Rekords",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:NBA.com",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 8,
+"C": 6
+},
+"score": 55
+},
+{
+"id": "fd828a9c3a",
+"t": "2026-12-14T23:36:33.981931+00:00",
+"title": "Lakers show 'significant trade interest' in $15M wing, shop two players",
+"bbw": "NBA - Zwei Bigs und ein Flügel: Lakers haben wohl drei Spieler im Visier",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 0,
+"Q": 8,
+"C": 10
+},
+"score": 49
+},
+{
+"id": "a8bded4bf6",
+"t": "2026-12-14T23:36:33.981931+00:00",
+"title": "Franz Wagner reagiert auf Verletzung - und äußert sich zu Chancen auf NBA All Star Game",
+"bbw": "\"Gute Nachrichten\": Wagner spricht über Verletzung und All-Star-Traum",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:SPOX",
+"ger:Franz Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 16,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 39
 }
 ]

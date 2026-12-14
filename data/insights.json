@@ -402,5 +402,102 @@
   "added": [],
   "removed": [],
   "changed": []
+ },
+ {
+  "day": "2026-12-15",
+  "at": "2026-12-15T00:35+01:00",
+  "comments": 61,
+  "grades": 119,
+  "covered": 213,
+  "findings": [
+   "NBA Europe und das Ringen mit der EuroLeague sind derzeit Pflichtthema: Alle drei benoteten Artikel lagen 12 bis 33 Punkte zu niedrig, das Exklusivstück von The Athletic bekam Note 1.",
+   "Liga-Themen abseits des Spielfelds – Erweiterung nach Las Vegas und Seattle, TV-Rechte, die Zukunft von 'Inside the NBA', Lakers-Besitzerwechsel – bekamen Note 2 und lagen über 20 Punkte zu niedrig.",
+   "Daniel Theis' drohender Abschied von Maccabi wurde mit Note 1 bewertet und aus fast zehn Quellen umgesetzt, das Radar lag 22 Punkte zu niedrig.",
+   "Veraltete Meldungen fallen konsequent durch, selbst bei Franz Wagner (Spieler der Woche) oder Theis: Was schon gemacht oder überholt ist, wird gestrichen.",
+   "Die Franz-Wagner-Knöchelverletzung war das dominierende Thema der Woche und wurde aus über 30 Radar-Meldungen in mehreren eigenen Artikeln verarbeitet."
+  ],
+  "added": [
+   {
+    "points": -15.0,
+    "reason": "Reine Statistik-Seiten wie 'Magic 118-100 76ers Game Stats' sind wie die gestrichenen 'Game Charts' keine Artikel."
+   },
+   {
+    "points": -15.0,
+    "reason": "Spieldaten-Seiten wie 'Magic vs 76ers Game Details' sind wie die gestrichenen 'Game Charts' keine Artikel."
+   },
+   {
+    "points": 12.0,
+    "reason": "Daniel Theis' drohender Abschied von Maccabi bekam Note 1 (22 Punkte zu niedrig) und wurde samt Geldstrafe und Trainer-Reaktion aus vielen Quellen umgesetzt."
+   },
+   {
+    "points": 12.0,
+    "reason": "Laut Redaktion sind NBA-Europe-Artikel derzeit mindestens Note 3: Silvers Qualifikationspläne Note 1, Yanniers Aussagen Note 3, beide lagen 12 bis 25 Punkte zu "
+   },
+   {
+    "points": 10.0,
+    "reason": "Das Kräftemessen zwischen NBA und EuroLeague ist ein Top-Thema: Das Exklusivstück von The Athletic bekam Note 1 und lag 33 Punkte zu niedrig, der Verhandlungsst"
+   },
+   {
+    "points": 8.0,
+    "reason": "Aussagen des NBA-Commissioners zur Zukunft der Liga (Seattle-Rückkehr 'sure thing') bekamen Note 2 und lagen 22 Punkte zu niedrig."
+   },
+   {
+    "points": 8.0,
+    "reason": "Die NBA-Erweiterung um Las Vegas und Seattle wurde aus mehreren Quellen umgesetzt."
+   },
+   {
+    "points": 10.0,
+    "reason": "Die Zukunft der Kultsendung 'Inside the NBA' mit Charles Barkley bekam Note 2 und lag 27 Punkte zu niedrig."
+   },
+   {
+    "points": 8.0,
+    "reason": "Medien-Themen rund um die NBA-Rechte (Quoteneinbruch bei TNT) bekamen Note 2 und lagen 29 Punkte zu niedrig."
+   }
+  ],
+  "removed": [
+   {
+    "points": 8.0,
+    "reason": "Laut Redaktion ist ein Trade immer mindestens Note 2: Pelicans-Nets-Trade Note 1 (17 Punkte zu niedrig), Bulls-Trade-Pläne Note 3 (17 zu niedrig); Gerüchte um D"
+   },
+   {
+    "points": 6.0,
+    "reason": "Der Trade-Wunsch von Schröders Teamkollege Naz Reid wurde aus vielen Quellen umgesetzt und lief bei den Lesern."
+   },
+   {
+    "points": 5.0,
+    "reason": "Aussagen über Wembanyama sind ein Leserhit (Tony Allens Kritik Note 2, Rang 1); Lob von Iisalo, Nowitzki und Garnett wurde vielfach umgesetzt."
+   },
+   {
+    "points": 8.0,
+    "reason": "Geldstrafen mit Tragweite wurden umgesetzt: Isaiah Stewarts 60.000 Dollar (Note 2, 13 Punkte zu niedrig) und die Strafe gegen Daniel Theis."
+   },
+   {
+    "points": 8.0,
+    "reason": "Starke Erinnerungen von Legenden (Iverson über seine schlimmste Verletzung) bekamen Note 2 und lagen 27 Punkte zu niedrig."
+   },
+   {
+    "points": 6.0,
+    "reason": "Persönliche Rückblicke mit O-Tönen (Green über Poole, Franz Wagner, Curry) wurden mehrfach umgesetzt."
+   },
+   {
+    "points": 8.0,
+    "reason": "Michael Jordan ist für uns eine sehr relevante Persönlichkeit: Ein Jordan-Zitat bekam Note 2, seine 20-Millionen-Spende wurde aus mehreren Quellen umgesetzt."
+   },
+   {
+    "points": 5.0,
+    "reason": "Außergewöhnliche und kuriose Geschichten (Green über den Poole-Faustschlag, Porters Wettsucht, Patty Mills' Visaprobleme) wurden mehrfach umgesetzt."
+   },
+   {
+    "points": 8.0,
+    "reason": "Der Verkauf der Lakers-Anteile der Familie Buss bekam Note 2 (22 Punkte zu niedrig) und wurde aus mehreren Quellen umgesetzt."
+   }
+  ],
+  "changed": [
+   {
+    "reason": "Hannes Steinbach ist laut Redaktion ein sehr relevanter deutscher Youngster und lief mehrfach unter den meistgelesenen Artikeln (Rang 2 und 5).",
+    "from": 6.0,
+    "points": 8.0
+   }
+  ]
  }
 ]

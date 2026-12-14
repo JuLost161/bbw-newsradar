@@ -202,6 +202,24 @@
  },
  {
   "if": [
+   "title:Game Stats"
+  ],
+  "unless": [],
+  "points": -15.0,
+  "reason": "Reine Statistik-Seiten wie 'Magic 118-100 76ers Game Stats' sind wie die gestrichenen 'Game Charts' keine Artikel.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "title:Game Details"
+  ],
+  "unless": [],
+  "points": -15.0,
+  "reason": "Spieldaten-Seiten wie 'Magic vs 76ers Game Details' sind wie die gestrichenen 'Game Charts' keine Artikel.",
+  "kind": "news"
+ },
+ {
+  "if": [
    "title:Matchup"
   ],
   "unless": [],
@@ -468,6 +486,20 @@
  },
  {
   "if": [
+   "ger:Daniel Theis"
+  ],
+  "unless": [
+   "title:Highlight",
+   "title:Highlights",
+   "title:dunk",
+   "title:jam"
+  ],
+  "points": 12.0,
+  "reason": "Daniel Theis' drohender Abschied von Maccabi bekam Note 1 (22 Punkte zu niedrig) und wurde samt Geldstrafe und Trainer-Reaktion aus vielen Quellen umgesetzt.",
+  "kind": "news"
+ },
+ {
+  "if": [
    "ger:Steinbach"
   ],
   "unless": [
@@ -475,8 +507,8 @@
    "title:Highlights",
    "title:dunk"
   ],
-  "points": 6.0,
-  "reason": "Hannes Steinbach ist laut Redaktion ein sehr relevanter deutscher Youngster und lief mehrfach unter den meistgelesenen Artikeln.",
+  "points": 8.0,
+  "reason": "Hannes Steinbach ist laut Redaktion ein sehr relevanter deutscher Youngster und lief mehrfach unter den meistgelesenen Artikeln (Rang 2 und 5).",
   "kind": "news"
  },
  {
@@ -490,7 +522,7 @@
    "title:dunk"
   ],
   "points": 6.0,
-  "reason": "Tristan-da-Silva-Geschichten liefen bei den Lesern stark (Rang 3 mit Banes Lob, Rang 7 und 9 mit seinem Lob für Franz Wagner).",
+  "reason": "Tristan-da-Silva-Geschichten liefen bei den Lesern stark (Rang 3 mit Banes Lob, Rang 7 und 9 mit seinem Lob für Franz Wagner); sein Ankle Breaker gegen LeBron w",
   "kind": "news"
  },
  {
@@ -517,6 +549,70 @@
   ],
   "points": 8.0,
   "reason": "Auszeichnungen deutscher Spieler im Europapokal (Kayil und Herkenhoff im BCL-Team der Woche) bekamen Note 2, lagen 18 Punkte zu niedrig und wurden umgesetzt.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "title:NBA Europe"
+  ],
+  "unless": [
+   "title:Highlight",
+   "title:Highlights",
+   "title:LIVE"
+  ],
+  "points": 12.0,
+  "reason": "Laut Redaktion sind NBA-Europe-Artikel derzeit mindestens Note 3: Silvers Qualifikationspläne Note 1, Yanniers Aussagen Note 3, beide lagen 12 bis 25 Punkte zu ",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "title:NBA",
+   "title:EuroLeague"
+  ],
+  "unless": [
+   "title:LIVE",
+   "title:calendario",
+   "title:Highlights"
+  ],
+  "points": 10.0,
+  "reason": "Das Kräftemessen zwischen NBA und EuroLeague ist ein Top-Thema: Das Exklusivstück von The Athletic bekam Note 1 und lag 33 Punkte zu niedrig, der Verhandlungsst",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "title:Adam Silver"
+  ],
+  "unless": [],
+  "points": 8.0,
+  "reason": "Aussagen des NBA-Commissioners zur Zukunft der Liga (Seattle-Rückkehr 'sure thing') bekamen Note 2 und lagen 22 Punkte zu niedrig.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "comp:NBA",
+   "title:expansion"
+  ],
+  "unless": [],
+  "points": 8.0,
+  "reason": "Die NBA-Erweiterung um Las Vegas und Seattle wurde aus mehreren Quellen umgesetzt.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "title:Inside the NBA"
+  ],
+  "unless": [],
+  "points": 10.0,
+  "reason": "Die Zukunft der Kultsendung 'Inside the NBA' mit Charles Barkley bekam Note 2 und lag 27 Punkte zu niedrig.",
+  "kind": "news"
+ },
+ {
+  "if": [
+   "title:NBA rights"
+  ],
+  "unless": [],
+  "points": 8.0,
+  "reason": "Medien-Themen rund um die NBA-Rechte (Quoteneinbruch bei TNT) bekamen Note 2 und lagen 29 Punkte zu niedrig.",
   "kind": "news"
  },
  {
@@ -556,115 +652,6 @@
   ],
   "points": 6.0,
   "reason": "Meldungen über Interessenten im Trade-Poker (z. B. 'leading suitors for Anthony Davis') wurden aus Dutzenden Quellen umgesetzt.",
-  "kind": "news"
- },
- {
-  "if": [
-   "comp:NBA",
-   "title:trade"
-  ],
-  "unless": [
-   "type:Spiel",
-   "title:Highlight",
-   "title:Highlights",
-   "title:block"
-  ],
-  "points": 8.0,
-  "reason": "Laut Redaktion ist ein Trade immer mindestens Note 2: Pelicans-Nets-Trade Note 1 (17 Punkte zu niedrig), Bulls-Trade-Pläne Note 3 (17 zu niedrig); Gerüchte um D",
-  "kind": "news"
- },
- {
-  "if": [
-   "title:Naz Reid"
-  ],
-  "unless": [
-   "title:Highlight",
-   "title:Highlights",
-   "title:dunk"
-  ],
-  "points": 6.0,
-  "reason": "Der Trade-Wunsch von Schröders Teamkollege Naz Reid wurde aus vielen Quellen umgesetzt und lief bei den Lesern.",
-  "kind": "news"
- },
- {
-  "if": [
-   "title:Wembanyama"
-  ],
-  "unless": [
-   "title:Highlight",
-   "title:Highlights",
-   "title:Live",
-   "title:LIVE",
-   "title:dunk"
-  ],
-  "points": 5.0,
-  "reason": "Aussagen über Wembanyama sind ein Leserhit (Tony Allens Kritik Note 2, Rang 1); Lob von Iisalo, Nowitzki und Garnett wurde vielfach umgesetzt.",
-  "kind": "news"
- },
- {
-  "if": [
-   "title:fine"
-  ],
-  "unless": [
-   "title:Highlight",
-   "title:Highlights"
-  ],
-  "points": 8.0,
-  "reason": "Geldstrafen mit Tragweite wurden umgesetzt: Isaiah Stewarts 60.000 Dollar (Note 2, 13 Punkte zu niedrig) und die Strafe gegen Daniel Theis.",
-  "kind": "news"
- },
- {
-  "if": [
-   "title:recalls"
-  ],
-  "unless": [],
-  "points": 8.0,
-  "reason": "Starke Erinnerungen von Legenden (Iverson über seine schlimmste Verletzung) bekamen Note 2 und lagen 27 Punkte zu niedrig.",
-  "kind": "news"
- },
- {
-  "if": [
-   "title:reflects"
-  ],
-  "unless": [],
-  "points": 6.0,
-  "reason": "Persönliche Rückblicke mit O-Tönen (Green über Poole, Franz Wagner, Curry) wurden mehrfach umgesetzt.",
-  "kind": "news"
- },
- {
-  "if": [
-   "title:Michael Jordan"
-  ],
-  "unless": [
-   "title:Highlight",
-   "title:Highlights"
-  ],
-  "points": 8.0,
-  "reason": "Michael Jordan ist für uns eine sehr relevante Persönlichkeit: Ein Jordan-Zitat bekam Note 2, seine 20-Millionen-Spende wurde aus mehreren Quellen umgesetzt.",
-  "kind": "news"
- },
- {
-  "if": [
-   "type:Aufreger/Kurioses"
-  ],
-  "unless": [
-   "title:Highlight",
-   "title:Highlights",
-   "title:dunk",
-   "title:jam"
-  ],
-  "points": 5.0,
-  "reason": "Außergewöhnliche und kuriose Geschichten (Green über den Poole-Faustschlag, Porters Wettsucht, Patty Mills' Visaprobleme) wurden mehrfach umgesetzt.",
-  "kind": "news"
- },
- {
-  "if": [
-   "comp:NBA",
-   "title:Buss"
-  ],
-  "unless": [],
-  "points": 8.0,
-  "reason": "Der Verkauf der Lakers-Anteile der Familie Buss bekam Note 2 (22 Punkte zu niedrig) und wurde aus mehreren Quellen umgesetzt.",
   "kind": "news"
  }
 ]
