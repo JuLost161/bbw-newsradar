@@ -1,5 +1,5 @@
 {
-"since": 1797192823,
+"since": 1797208656,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -8561,6 +8561,100 @@
 "title": "Meiste Punkte in der EuroLeague (1259023) auffrischen",
 "score": null,
 "done": null,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "QhT9jKiObf5c",
+"t": 1797208616,
+"id": "b902f3f2f9",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:roundtable.io",
+"ger:Franz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 40.0,
+"K": 15.0,
+"T": 6.0,
+"S": 0.0,
+"Q": 4.0,
+"C": 0.0
+},
+"title": "What the Orlando Magic Need in Order to be Successful Without Franz Wagner",
+"score": 65,
+"done": true,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "13k6kjf5Nx7L",
+"t": 1797208618,
+"id": "10553cbaf6",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:RealGM",
+"ger:Franz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 40.0,
+"K": 15.0,
+"T": 16.0,
+"S": 0.0,
+"Q": 4.0,
+"C": 15.0
+},
+"title": "Franz Wagner Suffered Sprained Ankle In Win Over Sixers",
+"score": 67,
+"done": true,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "RYVXlfHZ6biK",
+"t": 1797208654,
+"id": "6d4c9949c1",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "",
+"feat": [],
+"parts": {},
+"title": "Kevin Garnett wählt Victor Wembanyama statt Luka Doncic als MVP",
+"score": 72,
+"done": true,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "51htoS63ZbNS",
+"t": 1797208656,
+"id": "45e052ccfc",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "",
+"feat": [],
+"parts": {},
+"title": "Magic: Paolo Banchero nimmt teilweise wieder am Teamtraining teil",
+"score": 60,
+"done": true,
 "removed": null,
 "reasons": null,
 "ki": null
