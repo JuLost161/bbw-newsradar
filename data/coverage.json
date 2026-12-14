@@ -10917,5 +10917,26 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "4037048341",
+"t": "2026-12-14T07:26:54.021157+00:00",
+"title": "LeBron James records his first hole-in-one with Grant Hill and Usher watching at Isleworth",
+"bbw": "\"Wir haben es auf Kamera\": LeBron James feiert erstes Hole-in-One",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:The Athletic",
+"star:LeBron"
+],
+"parts": {
+"G": 14,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 10,
+"C": 10
+},
+"score": 36
 }
 ]
