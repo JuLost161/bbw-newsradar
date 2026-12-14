@@ -10175,5 +10175,26 @@
 "C": 15
 },
 "score": 31
+},
+{
+"id": "2545c11e38",
+"t": "2026-12-14T00:20:22.248683+00:00",
+"title": "Jayson Tatum erupts for 36 points against Nets",
+"bbw": "NBA - Jayson Tatum dreht nach der Pause auf: Boston Celtics stoppen Brooklyn Nets bei Debüt von Trey Murphy III",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NBC Sports",
+"star:Jayson Tatum"
+],
+"parts": {
+"G": 8,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 4,
+"C": 6
+},
+"score": 25
 }
 ]
