@@ -11434,5 +11434,26 @@
 "C": 0
 },
 "score": 29
+},
+{
+"id": "67c3544b68",
+"t": "2026-12-14T15:25:50.463974+00:00",
+"title": "Maccabi explores Adama Sanogo move as Daniel Theis departure nears",
+"bbw": "EuroLeague - Daniel Theis vor Abschied von Maccabi Tel Aviv: Gespräche über Vertragsauflösung",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:Sportando",
+"ger:Daniel Theis"
+],
+"parts": {
+"G": 28,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 0
+},
+"score": 27
 }
 ]
