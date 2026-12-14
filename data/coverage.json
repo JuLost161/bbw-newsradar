@@ -10793,5 +10793,26 @@
 "C": 6
 },
 "score": 20
+},
+{
+"id": "5b426530d6",
+"t": "2026-12-14T06:46:25.381336+00:00",
+"title": "Wembanyama has a message for injury-hit Spurs",
+"bbw": "Nächste Machtdemonstration: Wembanyama führt Spurs zum Overtime-Sieg",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:TalkBasket",
+"star:Wembanyama"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 5,
+"C": 0
+},
+"score": 40
 }
 ]
