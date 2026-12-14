@@ -4576,18 +4576,32 @@
 "title": "Nächster Ausfall: Spurs mehrere Wochen ohne Fox",
 "datum": "2026-12-14",
 "typ": "Article",
-"text": ""
+"text": "Die San Antonio Spurs haben den nächsten Ausfall zu beklagen und müssen mehrere Wochen auf De'Aaron Fox verzichten."
 },
 {
-"url": "https://www.basketball-world.news/videos/wir-haben-es-auf-kamera-lebron-james-feiert-erstes-hole-in-one-1280975",
+"url": "bbw:1280975",
 "title": "\"Wir haben es auf Kamera\": LeBron James feiert erstes Hole-in-One",
 "datum": "2026-12-14",
-"typ": "Article",
-"text": ""
+"typ": "VideoTeaser",
+"text": "Während LeBron James im Basketball bereits so gut wie alles gewonnen hat, was es zu gewinnen gibt, fehlte ihm auf dem Golfplatz ein entscheidendes Erfolgserlebnis. Das hat er nun in Florida nachgeholt."
 },
 {
 "url": "https://www.basketball-world.news/artikel/zoff-auf-der-bank-mitchell-spielt-streit-mit-harden-runter-1280977",
 "title": "Zoff auf der Bank? Mitchell spielt Streit mit Harden runter",
+"datum": "2026-12-14",
+"typ": "Article",
+"text": "Am Wochenende ging ein Video viral, das ein intensives Streitgespräch zwischen Donovan Mitchell und James Harden während des Spiels gegen die Golden State Warriors zeigte. Im Anschluss spielte Mitchell die Situation runter."
+},
+{
+"url": "https://www.basketball-world.news/artikel/sicher-dass-es-passieren-wird-curry-spricht-ueber-verlust-seines-nba-rekords-1280982",
+"title": "\"Sicher, dass es passieren wird\": Curry spricht über Verlust seines NBA-Rekords",
+"datum": "2026-12-14",
+"typ": "Article",
+"text": "Vor genau fünf Jahren löste Stephen Curry Ray Allen als erfolgreichsten Dreierschützen der NBA-Geschichte ab. Jetzt verriet der Superstar der Golden State Warriors, wie er zu einem möglichen Verlust seines Rekords steht."
+},
+{
+"url": "https://www.basketball-world.news/artikel/kannst-du-meine-schwester-schwaengern-lakers-profi-erlebt-bizarre-fan-begegnung-1280984",
+"title": "\"Kannst du meine Schwester schwängern?\": Lakers-Profi erlebt bizarre Fan-Begegnung",
 "datum": "2026-12-14",
 "typ": "Article",
 "text": ""
@@ -5521,7 +5535,8 @@
 "2026-12-10": 4,
 "2026-12-11": 4,
 "2026-12-12": 6,
-"2026-12-13": 6
+"2026-12-13": 6,
+"2026-12-14": 1
 },
 "LeBron": {
 "2026-12-07": 12,

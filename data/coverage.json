@@ -11042,5 +11042,46 @@
 "C": 0
 },
 "score": 29
+},
+{
+"id": "a9e96672dc",
+"t": "2026-12-14T08:27:21.485071+00:00",
+"title": "LeBron breaks the internet with historic act",
+"bbw": "\"Wir haben es auf Kamera\": LeBron James feiert erstes Hole-in-One",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:The Weekly Times",
+"star:LeBron"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 4,
+"C": 15
+},
+"score": 53
+},
+{
+"id": "3453491975",
+"t": "2026-12-14T08:27:21.485071+00:00",
+"title": "Lakers star brings up girlfriend after fan’s bizarre pregnancy request",
+"bbw": "\"Kannst du meine Schwester schwängern?\": Lakers-Profi erlebt bizarre Fan-Begegnung",
+"feat": [
+"comp:NBA",
+"type:Aufreger/Kurioses",
+"src:New York Post"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 14,
+"S": 0,
+"Q": 6,
+"C": 6
+},
+"score": 43
 }
 ]
