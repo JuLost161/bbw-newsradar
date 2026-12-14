@@ -10132,5 +10132,48 @@
 "C": 0
 },
 "score": 27
+},
+{
+"id": "17d3d219b6",
+"t": "2026-12-14T00:03:04.765581+00:00",
+"title": "Franz Wagner Injures Same Ankle That Kept Him Out Last Season",
+"bbw": "NBA - Franz Wagner entgeht größerer Verletzung: Orlando Magic geben nach MRT-Untersuchung Entwarnung",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:شبكة تواصل الإخبارية",
+"ger:Franz Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 16,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 39
+},
+{
+"id": "10553cbaf6",
+"t": "2026-12-14T00:03:04.765581+00:00",
+"title": "Franz Wagner Suffered Sprained Ankle In Win Over Sixers",
+"bbw": "\"Beten für ihn\": Magic bangen um Wagner nach Knöchelverletzung",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:RealGM",
+"ger:Franz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 16,
+"S": 0,
+"Q": 4,
+"C": 15
+},
+"score": 31
 }
 ]
