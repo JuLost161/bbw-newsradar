@@ -11853,5 +11853,67 @@
 "C": 15
 },
 "score": 46
+},
+{
+"id": "d0db80d240",
+"t": "2026-12-14T22:10:43.327039+00:00",
+"title": "Ekstase nach Hole-in-one von NBA-Superstar",
+"bbw": "\"Wir haben es auf Kamera\": LeBron James feiert erstes Hole-in-One | Erfolg auf dem Golfplatz | Video",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:SPORT1"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 6,
+"C": 15
+},
+"score": 46
+},
+{
+"id": "4c3effcc0a",
+"t": "2026-12-14T22:10:43.327039+00:00",
+"title": "Another title contender emerges in the Anthony Davis trade race",
+"bbw": "NBA, Washington Wizards - Schaltet sich weiteres Team in Poker um Anthony Davis ein?",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:TalkBasket",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 5,
+"C": 0
+},
+"score": 34
+},
+{
+"id": "d9b5aca6be",
+"t": "2026-12-14T22:10:43.327039+00:00",
+"title": "Anthony Davis could leave Wizards as five contenders show interest",
+"bbw": "NBA, Washington Wizards - Schaltet sich weiteres Team in Poker um Anthony Davis ein?",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:Sportando",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 8,
+"Q": 7,
+"C": 0
+},
+"score": 30
 }
 ]
