@@ -11124,5 +11124,46 @@
 "C": 15
 },
 "score": 56
+},
+{
+"id": "2103f7eb34",
+"t": "2026-12-14T09:58:08.101169+00:00",
+"title": "Vidéo : les 46 points de Wembanyama face aux Los Angeles Clippers",
+"bbw": "Nächste Machtdemonstration: Wembanyama führt Spurs zum Overtime-Sieg",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:L'Équipe (Basket)",
+"star:Wembanyama"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 15
+},
+"score": 62
+},
+{
+"id": "71f0a420d1",
+"t": "2026-12-14T09:58:08.101169+00:00",
+"title": "Former Olympiacos guard reportedly nearing return to the Greek powerhouse",
+"bbw": "EuroLeague: Shaquielle McKissic vor Rückkehr zu Olympiakos Piräus?",
+"feat": [
+"comp:EuroLeague",
+"type:Gerücht",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 12,
+"S": 0,
+"Q": 8,
+"C": 10
+},
+"score": 34
 }
 ]
