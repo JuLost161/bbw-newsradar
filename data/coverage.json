@@ -10668,5 +10668,89 @@
 "C": 0
 },
 "score": 17
+},
+{
+"id": "1cd01d57c8",
+"t": "2026-12-14T06:08:58.531897+00:00",
+"title": "Victor Wembanyama gets emotional for Spurs amid Harper and Fox injuries",
+"bbw": "Nächste Machtdemonstration: Wembanyama führt Spurs zum Overtime-Sieg",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:BasketNews.com",
+"star:Wembanyama"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 8,
+"C": 0
+},
+"score": 45
+},
+{
+"id": "0c67471376",
+"t": "2026-12-14T06:08:58.531897+00:00",
+"title": "Magic star Demond Bane shouts out teammates for overcoming Franz Wagner injury to beat 76ers",
+"bbw": "\"Beten für ihn\": Magic bangen um Wagner nach Knöchelverletzung",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Yahoo Sports",
+"ger:Franz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 6,
+"C": 15
+},
+"score": 43
+},
+{
+"id": "53cab0ee93",
+"t": "2026-12-14T06:08:58.531897+00:00",
+"title": "Überragender Wembanyama rettet Spurs",
+"bbw": "Nächste Machtdemonstration: Wembanyama führt Spurs zum Overtime-Sieg",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:SPORT1",
+"star:Wembanyama"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 6,
+"C": 0
+},
+"score": 36
+},
+{
+"id": "7f85b6ef35",
+"t": "2026-12-14T06:08:58.531897+00:00",
+"title": "Orlando Magic vs Philadelphia 76ers Dec 12, 2026 Game Details",
+"bbw": "NBA: Orlando Magic schlagen die Philadelphia Sixers deutlich - Sorge um Franz Wagner",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NBA.com"
+],
+"parts": {
+"G": 16,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 10
+},
+"score": 29
 }
 ]
