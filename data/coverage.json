@@ -10435,5 +10435,50 @@
 "C": 0
 },
 "score": 28
+},
+{
+"id": "6af11042f7",
+"t": "2026-12-14T03:57:26.669739+00:00",
+"title": "Luka Doncic out again, Franz Wagner misses time, Pelle Larsson questionable",
+"bbw": "Luka Doncic in einer eigenen Liga: Die besten Scorer des Jahrzehnts",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Eurohoops",
+"ger:Franz Wagner",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 8,
+"C": 0
+},
+"score": 55
+},
+{
+"id": "adc08da41c",
+"t": "2026-12-14T03:57:26.669739+00:00",
+"title": "Ankle injury will keep Magic's Franz Wagner out at least 4-6 games; Orlando hosts 76ers next",
+"bbw": "NBA - Franz Wagner entgeht größerer Verletzung: Orlando Magic geben nach MRT-Untersuchung Entwarnung",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Orlando Sentinel",
+"ger:Franz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 16,
+"S": 0,
+"Q": 8,
+"C": 0
+},
+"score": 36
 }
 ]
