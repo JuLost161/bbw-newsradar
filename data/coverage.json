@@ -11311,5 +11311,25 @@
 "C": 15
 },
 "score": 37
+},
+{
+"id": "4c1e81fb23",
+"t": "2026-12-14T12:39:23.914183+00:00",
+"title": "Kevin Porter Jr. already giving the Orlando Magic the scoring punch they need",
+"bbw": "Rockets-Serie reißt, Porter Jr. glänzt bei Debüt - zehn technische Fouls in Indiana",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Orlando Magic Daily"
+],
+"parts": {
+"G": 16,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 25
 }
 ]
