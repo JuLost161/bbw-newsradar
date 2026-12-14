@@ -10979,5 +10979,68 @@
 "C": 6
 },
 "score": 35
+},
+{
+"id": "c1b36e8894",
+"t": "2026-12-14T08:06:50.583620+00:00",
+"title": "Stephen Curry gets real on possibility of losing his NBA 3-Point record",
+"bbw": "\"Sicher, dass es passieren wird\": Curry spricht über Verlust seines NBA-Rekords",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:BasketNews.com",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 8,
+"C": 0
+},
+"score": 38
+},
+{
+"id": "fae73fd57b",
+"t": "2026-12-14T08:06:50.583620+00:00",
+"title": "Maccabi Tel Aviv expected to part ways with marquee offseason signing",
+"bbw": "EuroLeague - Daniel Theis vor Abschied von Maccabi Tel Aviv: Gespräche über Vertragsauflösung",
+"feat": [
+"comp:EuroLeague",
+"type:Transfer offiziell",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 20,
+"S": 0,
+"Q": 8,
+"C": 0
+},
+"score": 31
+},
+{
+"id": "865d0b20c7",
+"t": "2026-12-14T08:06:50.583620+00:00",
+"title": "NBA du 13 décembre : Porter Jr., Tatum, Mara et Wembanyama",
+"bbw": "Rockets-Serie reißt, Porter Jr. glänzt bei Debüt - zehn technische Fouls in Indiana",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BeBasket",
+"star:Wembanyama"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 29
 }
 ]
