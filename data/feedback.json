@@ -1,5 +1,5 @@
 {
-"since": 1797327553,
+"since": 1797353947,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -8772,6 +8772,36 @@
 },
 "title": "Lakers' reasoning behind cautious approach to Luka Doncic's injury revealed",
 "score": 71,
+"done": true,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "HhoOrRRzqY9Y",
+"t": 1797353947,
+"id": "dd40ad314b",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Sports Illustrated | DE",
+"ger:Franz Wagner",
+"ger:Nowitzki"
+],
+"parts": {
+"G": 40.0,
+"K": 15.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 4.0,
+"C": 0.0
+},
+"title": "Dirk Nowitzki im Interview: Was er Franz Wagner zutraut",
+"score": 88,
 "done": true,
 "removed": null,
 "reasons": null,
