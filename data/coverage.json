@@ -12675,5 +12675,69 @@
 "C": 6
 },
 "score": 26
+},
+{
+"id": "189ad979f2",
+"t": "2026-12-15T13:03:55.053834+00:00",
+"title": "Luka Doncic ist defensiv \"in einer Liga mit Victor Wembanyama\": Lakers-Coach Redick sorgt für Aufsehen",
+"bbw": "\"Für mich All-Defense-Level\": Redick vergleicht Doncic mit Wembanyama",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:SPOX",
+"star:Doncic",
+"star:Dončić",
+"star:Wembanyama"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 6
+},
+"score": 34
+},
+{
+"id": "74e504d92e",
+"t": "2026-12-15T13:03:55.053834+00:00",
+"title": "Hapoel owner addresses the possibility of signing Jared Butler",
+"bbw": "Ausverkauf bei Roter Stern? Jones und Butler im Fokus",
+"feat": [
+"comp:EuroLeague",
+"type:Transfer offiziell",
+"src:Eurohoops"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 20,
+"S": 0,
+"Q": 8,
+"C": 10
+},
+"score": 30
+},
+{
+"id": "6ca2e24d66",
+"t": "2026-12-15T13:03:55.053834+00:00",
+"title": "« Ils n'ont pas l'air capables de gagner une série de play-offs » : LeBron James tacle le Magic après la défaite des Sixers",
+"bbw": "LeBron staunt über Wagner und Magic: \"Championship Team\"",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:L'Équipe (Basket)",
+"star:LeBron"
+],
+"parts": {
+"G": 14,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 29
 }
 ]
