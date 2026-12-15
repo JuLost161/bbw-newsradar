@@ -12061,5 +12061,27 @@
 "C": 15
 },
 "score": 28
+},
+{
+"id": "8c98f50955",
+"t": "2026-12-15T03:58:14.270341+00:00",
+"title": "Orlando Magic flatten Philadelphia 76ers in first game without Franz Wagner",
+"bbw": "NBA - Magic-Gala ohne Franz Wagner: Orlando zerlegt LeBron James und die Philadelphia 76ers",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Orlando Magic Daily",
+"ger:Franz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 15
+},
+"score": 67
 }
 ]
