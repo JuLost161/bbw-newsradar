@@ -12396,5 +12396,69 @@
 "C": 10
 },
 "score": 27
+},
+{
+"id": "b6c02ccf86",
+"t": "2026-12-15T07:52:19.270701+00:00",
+"title": "Cedric Coward, la nueva estrella de la NBA: “No importa lo que se me ponga delante de mí”",
+"bbw": "NBA Roundup: 40 Curry-Punkte reichen nicht, Randle mit Gamewinner, Lakers zittern erneut",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Mundo Deportivo (Baloncesto)",
+"star:Stephen Curry",
+"star:Curry",
+"star:Ja Morant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 5,
+"C": 15
+},
+"score": 56
+},
+{
+"id": "15af36caf5",
+"t": "2026-12-15T07:52:19.270701+00:00",
+"title": "Sixers mauled by Magic in fourth straight loss",
+"bbw": "NBA - Magic-Gala ohne Franz Wagner: Orlando zerlegt LeBron James und die Philadelphia 76ers",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:Yahoo Sports"
+],
+"parts": {
+"G": 14,
+"K": 15,
+"T": 8,
+"S": 0,
+"Q": 6,
+"C": 10
+},
+"score": 30
+},
+{
+"id": "05dc18d3d9",
+"t": "2026-12-15T07:52:19.270701+00:00",
+"title": "Orlando travolge Philadelphia: quarta sconfitta consecutiva per LeBron e compagni",
+"bbw": "Magic-Gala ohne Wagner: Orlando zerlegt LeBron und die Sixers",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Pianeta Basket",
+"star:LeBron"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 28
 }
 ]

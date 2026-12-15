@@ -4731,6 +4731,41 @@
 "datum": "2026-12-14",
 "typ": "Article",
 "text": "Die Los Angeles Lakers könnten auf dem Transfermarkt zuschlagen. Einem Bericht zufolge beschäftigt sich der aktuelle Dritte der Western Conference mit drei möglichen Verstärkungen."
+},
+{
+"url": "bbw:1281231",
+"title": "Anderson brandheiß: Hornets feiern zweiten Sieg in Serie",
+"datum": "2026-12-15",
+"typ": "FixtureReport",
+"text": "Die Charlotte Hornets haben den zweiten Sieg in Serie gefeiert. Christian Anderson Jr. macht dabei von der Bank kommend erneut ein gutes Spiel, während Dennis Schröder gegen die Toronto Raptors eher unauffällig bleibt."
+},
+{
+"url": "bbw:1281232",
+"title": "Magic-Gala ohne Wagner: Orlando zerlegt LeBron und die Sixers",
+"datum": "2026-12-15",
+"typ": "FixtureReport",
+"text": "Die Orlando Magic haben auch ohne Franz Wagner die Philadelphia 76ers deutlich geschlagen. Gegen das Topteam um LeBron James überzeugt unter anderem Tristan da Silva, doch der Mann des Spiels ist Jalen Suggs."
+},
+{
+"url": "https://www.basketball-world.news/artikel/40-curry-punkte-reichen-nicht-randle-mit-gamewinner-lakers-zittern-erneut-1281236",
+"title": "40 Curry-Punkte reichen nicht, Randle mit Gamewinner, Lakers zittern erneut",
+"datum": "2026-12-15",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/lebron-staunt-ueber-wagner-und-magic-championship-team-1281241",
+"title": "LeBron staunt über Wagner und Magic: \"Championship Team\"",
+"datum": "2026-12-15",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/schroeder-schwaermt-von-formstarkem-anderson-etwas-besonderes-1281248",
+"title": "Schröder schwärmt von formstarkem Anderson: \"Etwas Besonderes\"",
+"datum": "2026-12-15",
+"typ": "Article",
+"text": ""
 }
 ],
 "spiele": {
@@ -6035,7 +6070,8 @@
 },
 "Ja Morant": {
 "2026-12-07": 1,
-"2026-12-08": 1
+"2026-12-08": 1,
+"2026-12-15": 8
 },
 "ALBA BERLIN": {
 "2026-12-07": 1,
