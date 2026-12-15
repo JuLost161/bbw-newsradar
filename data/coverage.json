@@ -12739,5 +12739,26 @@
 "C": 0
 },
 "score": 29
+},
+{
+"id": "0e1a1d876a",
+"t": "2026-12-15T13:23:40.501160+00:00",
+"title": "Sixers Among Teams To Watch For Anthony Davis",
+"bbw": "NBA - Anthony Davis als finaler Baustein? Sixers denken wohl über Monster-Trade nach",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Hoops Rumors",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 7,
+"C": 10
+},
+"score": 38
 }
 ]
