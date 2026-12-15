@@ -13054,5 +13054,25 @@
 "C": 0
 },
 "score": 26
+},
+{
+"id": "5e6a928771",
+"t": "2026-12-15T17:58:56.399361+00:00",
+"title": "Orlando Magic's sweep of Philadelphia 76ers revealed their true identity",
+"bbw": "NBA - Magic-Gala ohne Franz Wagner: Orlando zerlegt LeBron James und die Philadelphia 76ers",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Orlando Magic Daily"
+],
+"parts": {
+"G": 16,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 25
 }
 ]
