@@ -12504,5 +12504,25 @@
 "C": 6
 },
 "score": 37
+},
+{
+"id": "5e61f29d51",
+"t": "2026-12-15T09:32:55.216688+00:00",
+"title": "Philadelphia 76ers vs. Orlando Magic: Game Highlights",
+"bbw": "NBA - Magic-Gala ohne Franz Wagner: Orlando zerlegt LeBron James und die Philadelphia 76ers",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ESPN India"
+],
+"parts": {
+"G": 16,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 9,
+"C": 15
+},
+"score": 27
 }
 ]
