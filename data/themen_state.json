@@ -4751,18 +4751,60 @@
 "title": "40 Curry-Punkte reichen nicht, Randle mit Gamewinner, Lakers zittern erneut",
 "datum": "2026-12-15",
 "typ": "Article",
-"text": ""
+"text": "Die nächste Gala von Stephen Curry hat nicht zum Warriors-Sieg gereicht, da ein Grizzlies-Rookie das Spiel seines Lebens machte. Die Brooklyn Nets haben derweil wegen Julius Randle gejubelt, während die Los Angeles Lakers erneut zittern mussten."
 },
 {
 "url": "https://www.basketball-world.news/artikel/lebron-staunt-ueber-wagner-und-magic-championship-team-1281241",
 "title": "LeBron staunt über Wagner und Magic: \"Championship Team\"",
 "datum": "2026-12-15",
 "typ": "Article",
-"text": ""
+"text": "Die Orlando Magic haben den Philadelphia 76ers die zweite Abreibung in Folge verpasst. LeBron James war anschließend voll des Lobes für das Team von Franz Wagner."
 },
 {
 "url": "https://www.basketball-world.news/artikel/schroeder-schwaermt-von-formstarkem-anderson-etwas-besonderes-1281248",
 "title": "Schröder schwärmt von formstarkem Anderson: \"Etwas Besonderes\"",
+"datum": "2026-12-15",
+"typ": "Article",
+"text": "Christian Anderson findet sich bei den Charlotte Hornets immer besser ein und ist aktuell brandheiß von draußen unterwegs. Das ist auch seinem Teamkollegen und Mentor Dennis Schröder nicht entgangen."
+},
+{
+"url": "https://www.basketball-world.news/artikel/jena-trennt-sich-von-spielmacher-und-will-auf-dem-transfermarkt-nachlegen-1281260",
+"title": "Jena trennt sich von Spielmacher - und will auf dem Transfermarkt nachlegen",
+"datum": "2026-12-15",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/5-blockbuster-trades-die-wir-uns-wuenschen-ein-neuer-co-star-fuer-franz-1281261",
+"title": "5 Blockbuster-Trades, die wir uns wünschen: Ein neuer Co-Star für Franz!",
+"datum": "2026-12-15",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/fuer-mich-all-defense-level-redick-vergleicht-doncic-mit-wembanyama-1281266",
+"title": "\"Für mich All-Defense-Level\": Redick vergleicht Doncic mit Wembanyama",
+"datum": "2026-12-15",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/davis-als-finaler-baustein-sixers-denken-wohl-ueber-monster-trade-nach-1281279",
+"title": "Davis als finaler Baustein? Sixers denken wohl über Monster-Trade nach",
+"datum": "2026-12-15",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/verlieren-verboten-skyliners-und-rostock-kaempfen-um-die-letzte-chance-1281288",
+"title": "Verlieren verboten: Skyliners und Rostock kämpfen um die letzte Chance",
+"datum": "2026-12-15",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/was-macht-zalgiris-nach-dem-trainerwechsel-und-das-letzte-spiel-fuer-itoudis-bei-hapoel-1281290",
+"title": "Was macht Zalgiris nach dem Trainerwechsel - und das letzte Spiel für Itoudis bei Hapoel?",
 "datum": "2026-12-15",
 "typ": "Article",
 "text": ""
@@ -6115,7 +6157,8 @@
 "2026-12-11": 1,
 "2026-12-12": 3,
 "2026-12-13": 11,
-"2026-12-14": 1
+"2026-12-14": 1,
+"2026-12-15": 1
 },
 "Hukporti": {
 "2026-12-07": 1,

@@ -1,5 +1,5 @@
 {
-"since": 1797208656,
+"since": 1797327553,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -8684,6 +8684,95 @@
 "title": "Meiste Punkte in einem Spiel für jede Franchise",
 "score": null,
 "done": null,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "M6vZ4EnbjWic",
+"t": 1797327534,
+"id": "0c2d0afd58",
+"kind": "news",
+"grade": 2,
+"label": null,
+"comment": "",
+"feat": [
+"comp:Sonstiges",
+"type:Meldung",
+"src:BeBasket",
+"ger:Nowitzki"
+],
+"parts": {
+"G": 30.0,
+"K": 3.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 4.0,
+"C": 0.0,
+"R": 20.0
+},
+"title": "Un film sur la jeunesse de Dirk Nowitzki en préparation",
+"score": 59,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": 1
+},
+{
+"mid": "MaS17MsAUxng",
+"t": 1797327536,
+"id": "0c2d0afd58",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "",
+"feat": [
+"comp:Sonstiges",
+"type:Meldung",
+"src:BeBasket",
+"ger:Nowitzki"
+],
+"parts": {
+"G": 30.0,
+"K": 3.0,
+"T": 4.0,
+"S": 0.0,
+"Q": 4.0,
+"C": 0.0
+},
+"title": "Un film sur la jeunesse de Dirk Nowitzki en préparation",
+"score": 59,
+"done": true,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "Nhi3xlFAbAzH",
+"t": 1797327553,
+"id": "a0d770caa0",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:BasketNews.com",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 16.0,
+"S": 10.0,
+"Q": 8.0,
+"C": 15.0
+},
+"title": "Lakers' reasoning behind cautious approach to Luka Doncic's injury revealed",
+"score": 71,
+"done": true,
 "removed": null,
 "reasons": null,
 "ki": null

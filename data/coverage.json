@@ -12524,5 +12524,48 @@
 "C": 15
 },
 "score": 27
+},
+{
+"id": "7e24d2bc81",
+"t": "2026-12-15T09:53:22.856396+00:00",
+"title": "Anthony Davis Trade Is 'Most Likely Scenario,' New Wizards Rumors Reveal & Updated NBA Landing Spots",
+"bbw": "Davis als finaler Baustein? Sixers denken wohl über Monster-Trade nach",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Bleacher Report",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 7,
+"C": 15
+},
+"score": 64
+},
+{
+"id": "31d8ea7faf",
+"t": "2026-12-15T09:53:22.856396+00:00",
+"title": "Cedric Coward reveals what makes his 44-point night special",
+"bbw": "NBA Roundup: 40 Curry-Punkte reichen nicht, Randle mit Gamewinner, Lakers zittern erneut",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:TalkBasket",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 10,
+"Q": 5,
+"C": 15
+},
+"score": 60
 }
 ]
