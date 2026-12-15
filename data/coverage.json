@@ -12271,5 +12271,46 @@
 "C": 10
 },
 "score": 42
+},
+{
+"id": "0274599504",
+"t": "2026-12-15T06:44:50.156874+00:00",
+"title": "Cedric Coward's 44-point breakout game fuels Grizzlies, impresses Warriors",
+"bbw": "NBA Roundup: 40 Curry-Punkte reichen nicht, Randle mit Gamewinner, Lakers zittern erneut",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ESPN"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 9,
+"C": 15
+},
+"score": 48
+},
+{
+"id": "3ed1c7b64a",
+"t": "2026-12-15T06:44:50.156874+00:00",
+"title": "LeBron James tries to diagnose 76ers’ issues after brutal loss to Magic",
+"bbw": "LeBron James schwärmt von Franz Wagner und den Orlando Magic: \"Wie ein Championship Team\"",
+"feat": [
+"comp:NBA",
+"type:Kontroverse",
+"src:Yahoo Sports",
+"star:LeBron"
+],
+"parts": {
+"G": 14,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 6,
+"C": 0
+},
+"score": 32
 }
 ]
