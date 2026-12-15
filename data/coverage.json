@@ -12186,5 +12186,46 @@
 "C": 0
 },
 "score": 35
+},
+{
+"id": "11e542780b",
+"t": "2026-12-15T05:44:29.441123+00:00",
+"title": "Magic 133-101 76ers (Dec 14, 2026) Game Recap",
+"bbw": "NBA - Magic-Gala ohne Franz Wagner: Orlando zerlegt LeBron James und die Philadelphia 76ers",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:ESPN"
+],
+"parts": {
+"G": 16,
+"K": 15,
+"T": 8,
+"S": 0,
+"Q": 9,
+"C": 15
+},
+"score": 26
+},
+{
+"id": "41e35e5e9f",
+"t": "2026-12-15T05:44:29.441123+00:00",
+"title": "LeBron James hits the 3-point shot Orlando Magic",
+"bbw": "Magic-Gala ohne Wagner: Orlando zerlegt LeBron und die Sixers",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ESPN Philippines",
+"star:LeBron"
+],
+"parts": {
+"G": 16,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 9,
+"C": 6
+},
+"score": 25
 }
 ]
