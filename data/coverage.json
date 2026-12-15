@@ -13198,5 +13198,25 @@
 "C": 0
 },
 "score": 37
+},
+{
+"id": "ff253ed253",
+"t": "2026-12-15T20:40:54.723986+00:00",
+"title": "Última hora: El Barça anuncia oficialmente el fichaje del pívot estadounidense Dain Dainja",
+"bbw": "EuroLeague - Kein Daniel Theis? FC Barcelona verpflichtet neuen Center",
+"feat": [
+"comp:EuroLeague",
+"type:Transfer offiziell",
+"src:Mundo Deportivo (Baloncesto)"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 20,
+"S": 0,
+"Q": 5,
+"C": 15
+},
+"score": 47
 }
 ]
