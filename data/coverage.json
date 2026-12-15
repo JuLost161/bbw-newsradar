@@ -13011,5 +13011,27 @@
 "C": 0
 },
 "score": 27
+},
+{
+"id": "8522e5ea91",
+"t": "2026-12-15T16:58:25.272066+00:00",
+"title": "76ers’ Joel Embiid is down real bad after another embarrassing loss to Magic, and Anthony Davis trade rumors won’t help",
+"bbw": "NBA - Anthony Davis als finaler Baustein? Sixers denken wohl über Monster-Trade nach",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Yahoo Sports",
+"star:Joel Embiid",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 14,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 6,
+"C": 0
+},
+"score": 45
 }
 ]
