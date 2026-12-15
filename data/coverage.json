@@ -13549,5 +13549,46 @@
 "C": 6
 },
 "score": 32
+},
+{
+"id": "5e6751ec7e",
+"t": "2026-12-15T23:13:40.567417+00:00",
+"title": "Así queda la clasificación de la Euroliga tras la derrota en casa del Madrid ante el Bayern",
+"bbw": "Zehn Dreier von Obst und Thiemann: Bayern gelingt Sensation in Madrid",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:Mundo Deportivo (Baloncesto)",
+"ger:Bayern Munich"
+],
+"parts": {
+"G": 30,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 5,
+"C": 0
+},
+"score": 30
+},
+{
+"id": "b29d161cd8",
+"t": "2026-12-15T23:13:40.567417+00:00",
+"title": "Damian Lillard reacts to concerning health report with blunt message",
+"bbw": "NBA - Verdacht auf Blutgerinnsel: NBA schaltet Expertengremium bei Damian Lillard ein",
+"feat": [
+"comp:Sonstiges",
+"type:Meldung",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 6
+},
+"score": 28
 }
 ]

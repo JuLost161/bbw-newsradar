@@ -8823,6 +8823,37 @@
 "removed": null,
 "reasons": null,
 "ki": null
+},
+{
+"mid": "umg-pmxdlss0tpqu",
+"t": 1797376638,
+"id": "nd-espn-nba-401910092",
+"kind": "thema",
+"grade": 4,
+"label": null,
+"comment": "",
+"feat": [
+"typ:nachdreh",
+"fmt:Nachdreh",
+"comp:NBA",
+"ger:Franz Wagner",
+"ger:Tristan da Silva",
+"typ:team",
+"team:Orlando Magic",
+"tag:werktag",
+"phase:hauptrunde",
+"phase:hauptrunde|typ:nachdreh",
+"phase:hauptrunde|fmt:Nachdreh",
+"phase:hauptrunde|comp:NBA",
+"phase:hauptrunde|typ:team"
+],
+"parts": {},
+"title": "Nachdreh: Philadelphia 76ers – Orlando Magic",
+"score": null,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
 }
 ]
 }

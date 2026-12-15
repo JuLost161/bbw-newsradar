@@ -1199,6 +1199,33 @@
 "notiz": "",
 "links": "",
 "kontakt": ""
+},
+"auto-nd-el-E2026-184": {
+"id": "auto-nd-el-E2026-184",
+"t": 1797376638502,
+"c": 1797376638502,
+"datum": "2026-12-23",
+"titel": "Nachdreh: FC Bayern München – Olympiacos Piraeus",
+"format": "Nachdreh",
+"artikel": "",
+"ki": "nd-el-E2026-184",
+"feat": [
+"typ:nachdreh",
+"fmt:Nachdreh",
+"comp:EuroLeague",
+"tag:werktag",
+"phase:hauptrunde",
+"phase:hauptrunde|typ:nachdreh",
+"phase:hauptrunde|fmt:Nachdreh",
+"phase:hauptrunde|comp:EuroLeague"
+],
+"verschoben": 0,
+"status": "",
+"autor": "",
+"auto": true,
+"notiz": "",
+"links": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMlBkMmt5NEFRVTE0V1lndE1GMFpzYWVYOHNOMFFrU2Q0V1VqUUJfRFRWR0VPcG9tVWtUTGUxZFlLREFGU1ZEZnpOdm16MWlaSE5yaUN6LWNlS2d5dW02Z1RBWkMyT0FYa3dQOFlrdGNVdjdBT1hVcjRuNVpFVFh5YmtSc2daaHpVdHFjYm43LTBhSkVFZmg3dXZTTU80M3N3NFFCeENEQjRDeDA0OF9RaUV0X0lEYzZvMkVNQ29INjd6ZkFGdVJqQ1NtdU5ZdjA?oc=5",
+"kontakt": ""
 }
 },
 "since": 1796742626,

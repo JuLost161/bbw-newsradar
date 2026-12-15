@@ -64,7 +64,8 @@
 "2026-12-12",
 "2026-12-13",
 "2026-12-14",
-"2026-12-15"
+"2026-12-15",
+"2026-12-16"
 ],
 "feat": [
 "typ:team",
@@ -84,7 +85,8 @@
 "2026-12-12",
 "2026-12-13",
 "2026-12-14",
-"2026-12-15"
+"2026-12-15",
+"2026-12-16"
 ],
 "feat": [
 "typ:person",
@@ -131,7 +133,8 @@
 "2026-12-12",
 "2026-12-13",
 "2026-12-14",
-"2026-12-15"
+"2026-12-15",
+"2026-12-16"
 ],
 "feat": [
 "typ:slide",
@@ -166,7 +169,8 @@
 "2026-12-12",
 "2026-12-13",
 "2026-12-14",
-"2026-12-15"
+"2026-12-15",
+"2026-12-16"
 ],
 "feat": [
 "typ:person",
@@ -188,7 +192,8 @@
 "2026-12-12",
 "2026-12-13",
 "2026-12-14",
-"2026-12-15"
+"2026-12-15",
+"2026-12-16"
 ],
 "feat": [
 "typ:team",
@@ -323,7 +328,8 @@
 "2026-12-11",
 "2026-12-12",
 "2026-12-14",
-"2026-12-15"
+"2026-12-15",
+"2026-12-16"
 ],
 "feat": [
 "typ:geschichte",
@@ -340,7 +346,8 @@
 "2026-12-10",
 "2026-12-12",
 "2026-12-13",
-"2026-12-15"
+"2026-12-15",
+"2026-12-16"
 ],
 "feat": [
 "typ:geschichte",
@@ -359,7 +366,8 @@
 "2026-12-12",
 "2026-12-13",
 "2026-12-14",
-"2026-12-15"
+"2026-12-15",
+"2026-12-16"
 ],
 "feat": [
 "typ:slide",
@@ -407,7 +415,8 @@
 "2026-12-12",
 "2026-12-13",
 "2026-12-14",
-"2026-12-15"
+"2026-12-15",
+"2026-12-16"
 ],
 "feat": [
 "typ:person",
@@ -470,7 +479,8 @@
 "2026-12-12",
 "2026-12-13",
 "2026-12-14",
-"2026-12-15"
+"2026-12-15",
+"2026-12-16"
 ],
 "feat": [
 "typ:geschichte",
@@ -617,7 +627,8 @@
 "2026-12-10",
 "2026-12-11",
 "2026-12-12",
-"2026-12-15"
+"2026-12-15",
+"2026-12-16"
 ],
 "feat": [
 "typ:geschichte",
@@ -643,7 +654,8 @@
 "2026-12-12",
 "2026-12-13",
 "2026-12-14",
-"2026-12-15"
+"2026-12-15",
+"2026-12-16"
 ],
 "feat": [
 "typ:team",
@@ -672,7 +684,8 @@
 "2026-12-12",
 "2026-12-13",
 "2026-12-14",
-"2026-12-15"
+"2026-12-15",
+"2026-12-16"
 ],
 "feat": [
 "typ:team",
@@ -720,7 +733,8 @@
 "2026-12-11",
 "2026-12-12",
 "2026-12-14",
-"2026-12-15"
+"2026-12-15",
+"2026-12-16"
 ],
 "feat": [
 "typ:geschichte",
@@ -831,7 +845,8 @@
 "2026-12-11",
 "2026-12-13",
 "2026-12-14",
-"2026-12-15"
+"2026-12-15",
+"2026-12-16"
 ],
 "feat": [
 "typ:slide",
@@ -856,7 +871,8 @@
 "2026-12-12",
 "2026-12-13",
 "2026-12-14",
-"2026-12-15"
+"2026-12-15",
+"2026-12-16"
 ],
 "feat": [
 "typ:person",
@@ -1229,7 +1245,8 @@
 "2026-12-12",
 "2026-12-13",
 "2026-12-14",
-"2026-12-15"
+"2026-12-15",
+"2026-12-16"
 ],
 "feat": [
 "typ:person",
@@ -1310,7 +1327,8 @@
 "2026-12-12",
 "2026-12-13",
 "2026-12-14",
-"2026-12-15"
+"2026-12-15",
+"2026-12-16"
 ],
 "feat": [
 "typ:slide",
@@ -1813,7 +1831,8 @@
 },
 "th-tm-philadelphia76ers-kr": {
 "tage": [
-"2026-12-15"
+"2026-12-15",
+"2026-12-16"
 ],
 "feat": [
 "typ:team",
@@ -1873,7 +1892,8 @@
 },
 "th-ni-kicurryziehtmitdel": {
 "tage": [
-"2026-12-15"
+"2026-12-15",
+"2026-12-16"
 ],
 "feat": [
 "typ:slide",
@@ -1894,7 +1914,8 @@
 },
 "th-ni-kiusagegendieweltd": {
 "tage": [
-"2026-12-15"
+"2026-12-15",
+"2026-12-16"
 ],
 "feat": [
 "typ:slide",
@@ -1914,7 +1935,8 @@
 },
 "th-ni-kispottausbostondi": {
 "tage": [
-"2026-12-15"
+"2026-12-15",
+"2026-12-16"
 ],
 "feat": [
 "typ:slide",
@@ -1934,7 +1956,8 @@
 },
 "th-ni-kifoxoderwembydieb": {
 "tage": [
-"2026-12-15"
+"2026-12-15",
+"2026-12-16"
 ],
 "feat": [
 "typ:slide",
@@ -1951,6 +1974,46 @@
 "tag:euroleague|fmt:Slide"
 ],
 "titel": "Fox oder Wemby? Die besten Clutch-Scorer der NBA-Saison 2026/27"
+},
+"th-st-cooperflagg": {
+"tage": [
+"2026-12-16"
+],
+"feat": [
+"typ:geschichte",
+"fmt:Kommentar",
+"star:Cooper Flagg",
+"comp:NBA",
+"tag:werktag",
+"phase:hauptrunde",
+"tag:bbl",
+"phase:hauptrunde|typ:geschichte",
+"phase:hauptrunde|fmt:Kommentar",
+"phase:hauptrunde|comp:NBA",
+"tag:bbl|fmt:Kommentar",
+"news:heiss"
+],
+"titel": "Cooper Flagg bricht LeBron-Rekord: Der Sprung in Saison zwei ist real"
+},
+"th-st-allstar": {
+"tage": [
+"2026-12-16"
+],
+"feat": [
+"typ:geschichte",
+"fmt:Analyse",
+"star:All-Star",
+"comp:NBA",
+"tag:werktag",
+"phase:hauptrunde",
+"tag:bbl",
+"phase:hauptrunde|typ:geschichte",
+"phase:hauptrunde|fmt:Analyse",
+"phase:hauptrunde|comp:NBA",
+"tag:bbl|fmt:Analyse",
+"news:heiss"
+],
+"titel": "Franz Wagner und das All-Star-Game: Gefährdet der Knöchel die Premiere?"
 }
 },
 "quote": {
@@ -1966,8 +2029,8 @@
 },
 "comp:NBA": {
 "erschienen": 5,
-"nicht": 9,
-"quote": 0.36
+"nicht": 10,
+"quote": 0.33
 },
 "fmt:Analyse": {
 "erschienen": 3,
@@ -2001,8 +2064,8 @@
 },
 "typ:team": {
 "erschienen": 4,
-"nicht": 4,
-"quote": 0.5
+"nicht": 5,
+"quote": 0.44
 }
 },
 "entschieden": {
@@ -2013,7 +2076,7 @@
 "typ:team",
 "fmt:Analyse"
 ],
-"t": 1797375380
+"t": 1797376638
 },
 "wk50-01": {
 "k": "erschienen",
@@ -2022,7 +2085,7 @@
 "typ:team",
 "fmt:Feature"
 ],
-"t": 1797375380
+"t": 1797376638
 },
 "wk50-02": {
 "k": "erschienen",
@@ -2031,7 +2094,7 @@
 "typ:team",
 "fmt:Feature"
 ],
-"t": 1797375380
+"t": 1797376638
 },
 "wk50-03": {
 "k": "erschienen",
@@ -2041,7 +2104,7 @@
 "fmt:Slide",
 "fmt:Slide-Update"
 ],
-"t": 1797375380
+"t": 1797376638
 },
 "wk50-04": {
 "k": "erschienen",
@@ -2050,7 +2113,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1797375380
+"t": 1797376638
 },
 "wk50-06": {
 "k": "erschienen",
@@ -2060,7 +2123,7 @@
 "fmt:Slide",
 "fmt:Slide-Update"
 ],
-"t": 1797375380
+"t": 1797376638
 },
 "wk50-07": {
 "k": "erschienen",
@@ -2069,7 +2132,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1797375380
+"t": 1797376638
 },
 "wk50-09": {
 "k": "erschienen",
@@ -2078,7 +2141,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1797375380
+"t": 1797376638
 },
 "wk50-05": {
 "k": "erschienen",
@@ -2087,7 +2150,7 @@
 "typ:geschichte",
 "fmt:Analyse"
 ],
-"t": 1797375380
+"t": 1797376638
 },
 "wk50-08": {
 "k": "liegen geblieben",
@@ -2096,7 +2159,7 @@
 "typ:person",
 "fmt:Kommentar"
 ],
-"t": 1797375380
+"t": 1797376638
 },
 "wk50-14": {
 "k": "erschienen",
@@ -2105,7 +2168,7 @@
 "typ:team",
 "fmt:Analyse"
 ],
-"t": 1797375380
+"t": 1797376638
 },
 "wk50-10": {
 "k": "liegen geblieben",
@@ -2114,7 +2177,7 @@
 "typ:team",
 "fmt:Analyse"
 ],
-"t": 1797375380
+"t": 1797376638
 },
 "wk50-11": {
 "k": "liegen geblieben",
@@ -2123,7 +2186,7 @@
 "typ:person",
 "fmt:Feature"
 ],
-"t": 1797375380
+"t": 1797376638
 },
 "wk50-12": {
 "k": "liegen geblieben",
@@ -2132,7 +2195,7 @@
 "typ:slide",
 "fmt:Slide"
 ],
-"t": 1797375380
+"t": 1797376638
 },
 "wk50-13": {
 "k": "liegen geblieben",
@@ -2141,7 +2204,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1797375380
+"t": 1797376638
 },
 "wk50-15": {
 "k": "liegen geblieben",
@@ -2150,7 +2213,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1797375380
+"t": 1797376638
 },
 "wk50-16": {
 "k": "liegen geblieben",
@@ -2159,7 +2222,7 @@
 "typ:person",
 "fmt:Feature"
 ],
-"t": 1797375380
+"t": 1797376638
 },
 "wk50-17": {
 "k": "liegen geblieben",
@@ -2168,7 +2231,7 @@
 "typ:slide",
 "fmt:Slide"
 ],
-"t": 1797375380
+"t": 1797376638
 },
 "auto-seo-el-E2026-153": {
 "k": "liegen geblieben",
@@ -2178,7 +2241,7 @@
 "comp:EuroLeague",
 "typ:team"
 ],
-"t": 1797375380
+"t": 1797376638
 },
 "wk50-18": {
 "k": "liegen geblieben",
@@ -2187,7 +2250,7 @@
 "typ:person",
 "fmt:Feature"
 ],
-"t": 1797375380
+"t": 1797376638
 },
 "wk50-20": {
 "k": "liegen geblieben",
@@ -2196,7 +2259,7 @@
 "typ:team",
 "fmt:Feature"
 ],
-"t": 1797375380
+"t": 1797376638
 },
 "wk50-21": {
 "k": "liegen geblieben",
@@ -2205,7 +2268,7 @@
 "typ:person",
 "fmt:Feature"
 ],
-"t": 1797375380
+"t": 1797376638
 },
 "wk50-22": {
 "k": "liegen geblieben",
@@ -2214,7 +2277,7 @@
 "typ:slide",
 "fmt:Slide"
 ],
-"t": 1797375380
+"t": 1797376638
 },
 "auto-nd-el-E2026-153": {
 "k": "liegen geblieben",
@@ -2224,7 +2287,7 @@
 "comp:EuroLeague",
 "typ:team"
 ],
-"t": 1797375380
+"t": 1797376638
 },
 "wk50-23": {
 "k": "liegen geblieben",
@@ -2233,7 +2296,7 @@
 "typ:slide",
 "fmt:Slide"
 ],
-"t": 1797375380
+"t": 1797376638
 },
 "wk50-24": {
 "k": "liegen geblieben",
@@ -2242,7 +2305,17 @@
 "typ:slide",
 "fmt:Slide"
 ],
-"t": 1797375380
+"t": 1797376638
+},
+"pmxdlss0tpqu": {
+"k": "liegen geblieben",
+"feat": [
+"typ:nachdreh",
+"fmt:Nachdreh",
+"comp:NBA",
+"typ:team"
+],
+"t": 1797376638
 }
 },
 "kontext": {
@@ -2349,24 +2422,20 @@
 ],
 "2026-12-28": [
 "tag:werktag",
-"phase:hauptrunde",
-"tag:bbl"
+"phase:hauptrunde"
 ],
 "2026-12-29": [
 "tag:werktag",
-"phase:hauptrunde",
-"tag:bbl"
+"phase:hauptrunde"
 ],
 "2026-12-30": [
 "tag:werktag",
 "phase:hauptrunde",
-"tag:euroleague",
-"tag:bbl"
+"tag:euroleague"
 ],
 "2026-12-31": [
 "tag:werktag",
-"phase:hauptrunde",
-"tag:bbl"
+"phase:hauptrunde"
 ],
 "2027-01-01": [
 "tag:werktag",
@@ -2374,18 +2443,15 @@
 ],
 "2027-01-02": [
 "tag:wochenende",
-"phase:hauptrunde",
-"tag:bbl"
+"phase:hauptrunde"
 ],
 "2027-01-03": [
 "tag:wochenende",
-"phase:hauptrunde",
-"tag:bbl"
+"phase:hauptrunde"
 ],
 "2027-01-04": [
 "tag:werktag",
-"phase:hauptrunde",
-"tag:bbl"
+"phase:hauptrunde"
 ],
 "2027-01-05": [
 "tag:werktag",
@@ -2402,18 +2468,15 @@
 "2027-01-08": [
 "tag:werktag",
 "phase:hauptrunde",
-"tag:euroleague",
-"tag:bbl"
+"tag:euroleague"
 ],
 "2027-01-09": [
 "tag:wochenende",
-"phase:hauptrunde",
-"tag:bbl"
+"phase:hauptrunde"
 ],
 "2027-01-10": [
 "tag:wochenende",
-"phase:hauptrunde",
-"tag:bbl"
+"phase:hauptrunde"
 ],
 "2027-01-11": [
 "tag:werktag",
@@ -2437,23 +2500,19 @@
 ],
 "2027-01-15": [
 "tag:werktag",
-"phase:hauptrunde",
-"tag:bbl"
+"phase:hauptrunde"
 ],
 "2027-01-16": [
 "tag:wochenende",
-"phase:hauptrunde",
-"tag:bbl"
+"phase:hauptrunde"
 ],
 "2027-01-17": [
 "tag:wochenende",
-"phase:hauptrunde",
-"tag:bbl"
+"phase:hauptrunde"
 ],
 "2027-01-18": [
 "tag:werktag",
-"phase:hauptrunde",
-"tag:bbl"
+"phase:hauptrunde"
 ],
 "2027-01-19": [
 "tag:werktag",
@@ -2461,8 +2520,7 @@
 ],
 "2027-01-20": [
 "tag:werktag",
-"phase:hauptrunde",
-"tag:bbl"
+"phase:hauptrunde"
 ],
 "2027-01-21": [
 "tag:werktag",
@@ -2471,18 +2529,15 @@
 ],
 "2027-01-22": [
 "tag:werktag",
-"phase:hauptrunde",
-"tag:bbl"
+"phase:hauptrunde"
 ],
 "2027-01-23": [
 "tag:wochenende",
-"phase:hauptrunde",
-"tag:bbl"
+"phase:hauptrunde"
 ],
 "2027-01-24": [
 "tag:wochenende",
-"phase:hauptrunde",
-"tag:bbl"
+"phase:hauptrunde"
 ],
 "2027-01-25": [
 "tag:werktag",
@@ -2494,8 +2549,7 @@
 ],
 "2027-01-27": [
 "tag:werktag",
-"phase:hauptrunde",
-"tag:bbl"
+"phase:hauptrunde"
 ],
 "2027-01-28": [
 "tag:werktag",
@@ -2505,18 +2559,15 @@
 ],
 "2027-01-29": [
 "tag:werktag",
-"phase:hauptrunde",
-"tag:bbl"
+"phase:hauptrunde"
 ],
 "2027-01-30": [
 "tag:wochenende",
-"phase:hauptrunde",
-"tag:bbl"
+"phase:hauptrunde"
 ],
 "2027-01-31": [
 "tag:wochenende",
-"phase:hauptrunde",
-"tag:bbl"
+"phase:hauptrunde"
 ],
 "2027-02-01": [
 "tag:werktag",
