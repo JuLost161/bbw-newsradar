@@ -12781,5 +12781,48 @@
 "C": 0
 },
 "score": 26
+},
+{
+"id": "7e4cbb6fe3",
+"t": "2026-12-15T13:55:38.313325+00:00",
+"title": "Top 5 potential EuroLeague destinations for Daniel Theis",
+"bbw": "Daniel Theis vor Aus bei Maccabi Tel Aviv: Sollte da der FC Bayern München zuschlagen?",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:BasketNews.com",
+"ger:Daniel Theis"
+],
+"parts": {
+"G": 28,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 0
+},
+"score": 39
+},
+{
+"id": "867b2d4b8d",
+"t": "2026-12-15T13:55:38.313325+00:00",
+"title": "New Anthony Davis Trade Rumors Link 76ers and Joel Embiid's Role amid Contract Buzz",
+"bbw": "NBA - Anthony Davis als finaler Baustein? Sixers denken wohl über Monster-Trade nach",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Bleacher Report",
+"star:Joel Embiid",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 7,
+"C": 6
+},
+"score": 39
 }
 ]
