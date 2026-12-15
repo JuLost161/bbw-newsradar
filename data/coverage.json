@@ -12020,5 +12020,46 @@
 "C": 15
 },
 "score": 50
+},
+{
+"id": "444166e6e5",
+"t": "2026-12-15T03:47:28.576894+00:00",
+"title": "Hornets Postgame | Christian Anderson Jr. ‑ 12/14/26",
+"bbw": "NBA - DBB-Youngster Christian Anderson Jr. brandheiß: Charlotte Hornets feiern zweiten Sieg in Serie",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NBA.com",
+"ger:Christian Anderson"
+],
+"parts": {
+"G": 26,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 0
+},
+"score": 34
+},
+{
+"id": "7ee498d757",
+"t": "2026-12-15T03:47:28.576894+00:00",
+"title": "Magic 133-101 76ers (15 Dec, 2026) Game Recap",
+"bbw": "NBA: Orlando Magic schlagen die Philadelphia Sixers deutlich - Sorge um Franz Wagner",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:ESPN"
+],
+"parts": {
+"G": 16,
+"K": 15,
+"T": 8,
+"S": 0,
+"Q": 9,
+"C": 15
+},
+"score": 28
 }
 ]
