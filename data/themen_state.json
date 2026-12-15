@@ -4777,11 +4777,11 @@
 },
 "espn-nba-401910106": {
 "datum": "2026-12-15",
-"gs": 6.7,
+"gs": 5.3,
 "pts": 10,
 "comp": "NBA",
 "team": "Orlando Magic",
-"text": "10 Pkt, 1 Reb, 1 Ast, 4/5 FG, 2/3 Dreier in 17 Min."
+"text": "10 Pkt, 1 Reb, 1 Ast, 4/5 FG, 2/3 Dreier in 18 Min."
 }
 },
 "Franz Wagner": {
@@ -5271,11 +5271,11 @@
 },
 "espn-mens-college-basketball-401926737": {
 "datum": "2026-12-15",
-"gs": 11.3,
-"pts": 14,
+"gs": 13.2,
+"pts": 16,
 "comp": "NCAA",
 "team": "UT Martin Skyhawks",
-"text": "14 Pkt, 6 Reb, 3 Ast, 5/8 FG, 4/6 Dreier in 20 Min."
+"text": "16 Pkt, 6 Reb, 3 Ast, 5/9 FG, 4/7 Dreier in 23 Min."
 }
 },
 "Johann Grünloh": {
@@ -5842,7 +5842,7 @@
 "2026-12-12": 4,
 "2026-12-13": 6,
 "2026-12-14": 13,
-"2026-12-15": 5
+"2026-12-15": 6
 },
 "Franz Wagner": {
 "2026-12-07": 3,
@@ -5851,7 +5851,7 @@
 "2026-12-12": 12,
 "2026-12-13": 29,
 "2026-12-14": 32,
-"2026-12-15": 12
+"2026-12-15": 15
 },
 "Wembanyama": {
 "2026-12-07": 6,
