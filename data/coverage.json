@@ -12760,5 +12760,26 @@
 "C": 10
 },
 "score": 38
+},
+{
+"id": "340c7f15e2",
+"t": "2026-12-15T13:35:27.837991+00:00",
+"title": "Christian Anderson Jr. Speaks on Hot Shooting Night vs. Toronto | 12/14/2026",
+"bbw": "Dennis Schröder schwärmt von formstarkem Christian Anderson: \"Etwas Besonderes\"",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BVM Sports",
+"ger:Christian Anderson"
+],
+"parts": {
+"G": 26,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 26
 }
 ]
