@@ -12104,5 +12104,25 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "6c9b866413",
+"t": "2026-12-15T04:58:38.562142+00:00",
+"title": "Magic 133-101 76ers (15 Dec, 2026) Final Score",
+"bbw": "NBA - Magic-Gala ohne Franz Wagner: Orlando zerlegt LeBron James und die Philadelphia 76ers",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:ESPN India"
+],
+"parts": {
+"G": 16,
+"K": 15,
+"T": 8,
+"S": 0,
+"Q": 9,
+"C": 15
+},
+"score": 28
 }
 ]
