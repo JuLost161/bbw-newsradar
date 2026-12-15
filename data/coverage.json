@@ -13096,5 +13096,45 @@
 "C": 0
 },
 "score": 32
+},
+{
+"id": "9ebda9bf88",
+"t": "2026-12-15T19:21:08.093632+00:00",
+"title": "Lakers tell Spectrum attempt to end lucrative TV deal ‘amounts to theft’",
+"bbw": "Lukrativster lokaler TV-Vertrag der NBA in Gefahr: Lakers wehren sich",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Athletic"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 10,
+"C": 15
+},
+"score": 57
+},
+{
+"id": "81d83da3c8",
+"t": "2026-12-15T19:21:08.093632+00:00",
+"title": "Bizarre scenes unfold as blackout halts EuroLeague clash",
+"bbw": "Plötzlich geht das Licht aus: EuroLeague-Partie droht Spielabbruch",
+"feat": [
+"comp:EuroLeague",
+"type:Aufreger/Kurioses",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 14,
+"S": 0,
+"Q": 8,
+"C": 0
+},
+"score": 30
 }
 ]
