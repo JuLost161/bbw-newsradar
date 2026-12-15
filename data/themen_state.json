@@ -5599,11 +5599,11 @@
 },
 "espn-nba-401910104": {
 "datum": "2026-12-15",
-"gs": 11.3,
+"gs": 13.0,
 "pts": 12,
 "comp": "NBA",
 "team": "Charlotte Hornets",
-"text": "12 Pkt, 3 Reb, 1 Ast, 4/6 FG, 4/5 Dreier in 15 Min."
+"text": "12 Pkt, 3 Reb, 2 Ast, 4/6 FG, 4/5 Dreier in 16 Min."
 }
 },
 "Ismet Akpinar": {
@@ -5706,7 +5706,7 @@
 "2026-12-12": 2,
 "2026-12-13": 9,
 "2026-12-14": 17,
-"2026-12-15": 3
+"2026-12-15": 5
 },
 "Banchero": {
 "2026-12-07": 5
@@ -6363,6 +6363,9 @@
 "Allen Iverson": {
 "2026-12-14": 2,
 "2026-12-15": 2
+},
+"Dominykas Pleta": {
+"2026-12-15": 1
 }
 },
 "team_lage": {
