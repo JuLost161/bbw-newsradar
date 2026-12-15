@@ -4850,6 +4850,62 @@
 "datum": "2026-12-15",
 "typ": "Article",
 "text": "Der FC Barcelona hat sich auf den großen Positionen verstärkt und einen weiteren Center unter Vertrag genommen. Damit reagieren die Katalanen unmittelbar auf Verletzungssorgen. Der neue Klub des deutschen Nationalspieler Daniel Theis bleibt dagegen unklar."
+},
+{
+"url": "https://www.basketball-world.news/artikel/nba-gibt-format-fuer-all-star-game-2027-bekannt-1281422",
+"title": "NBA gibt Format für All-Star-Game 2027 bekannt",
+"datum": "2026-12-15",
+"typ": "Article",
+"text": "Die NBA hat das Format und den Ablauf für das All-Star-Game im kommenden Jahr bekanntgegeben. Welches bekannte Event außerdem stattfindet."
+},
+{
+"url": "bbw:1281444",
+"title": "Mintz hat Sieg auf der Hand: Skyliners verlieren dramatisch",
+"datum": "2026-12-15",
+"typ": "FixtureReport",
+"text": "Die Skyliners Frankfurt haben am 10. Spieltag im EuroCup in einer dramatischen Schlussphase gegen die London Lions verloren. Dabei lagen die Gäste zeitweise mehrmals zweistellig vorne, das Comeback der Hessen blieb unbelohnt."
+},
+{
+"url": "https://www.basketball-world.news/artikel/alter-trainer-noch-da-scariolo-schon-im-anflug-hapoel-chaos-geht-weiter-1281460",
+"title": "Alter Trainer noch da, Scariolo schon im Anflug: Hapoel-Chaos geht weiter",
+"datum": "2026-12-15",
+"typ": "Article",
+"text": "Hapoel Tel Aviv hat sich offenbar entschieden, Sergio Scariolo als neuen Headcoach zu verpflichten. Zuvor muss der aktuelle Trainer, Dimitris Itoudis, in dieser Woche allerdings noch zwei EuroLeague-Spiele coachen."
+},
+{
+"url": "https://www.basketball-world.news/artikel/koennte-kat-in-der-free-agency-mehr-verdienen-1281467",
+"title": "Könnte KAT in der Free Agency mehr verdienen?",
+"datum": "2026-12-15",
+"typ": "Article",
+"text": "Die Vertragsgespräche zwischen den New York Knicks und ihrem Center, Karl-Anthony Towns, sind weiter ausgesetzt. Offenbar könnte Towns als Free Agent mehr verdienen, als die Knicks ihm derzeit anbieten."
+},
+{
+"url": "https://www.basketball-world.news/artikel/danke-sagen-und-von-vorne-anfangen-shaq-mit-brisantem-ratschlag-an-die-warriors-1281476",
+"title": "\"Danke sagen und von vorne anfangen\": Shaq mit brisantem Ratschlag an die Warriors",
+"datum": "2026-12-15",
+"typ": "Article",
+"text": "Trotz seines fortgeschrittenen Basketballalters präsentiert sich Stephen Curry weiterhin in bestechender Form. Geht es nach Shaquille O'Neal, sollten die Golden State Warriors ihre langfristige Zukunft aber nicht für einen weiteren Titelgewinn mit ihrem Superstar opfern."
+},
+{
+"url": "https://www.basketball-world.news/artikel/lukrativster-lokaler-tv-vertrag-der-nba-in-gefahr-lakers-wehren-sich-1281485",
+"title": "Lukrativster lokaler TV-Vertrag der NBA in Gefahr: Lakers wehren sich",
+"datum": "2026-12-15",
+"typ": "Article",
+"text": "Den Los Angeles Lakers droht der Verlust des lukrativsten lokalen TV-Vertrags der NBA, der jährlich rund 200 Millionen Dollar einbringt. Jetzt wehren sich die Kalifornier gegen den angekündigten Zahlungsstopp ihres Partners und drohen mit rechtlichen Schritten."
+},
+{
+"url": "https://www.basketball-world.news/artikel/spielabbrucht-stand-im-raum-stromausfall-legt-euroleague-partie-lahm-1281491",
+"title": "Spielabbrucht stand im Raum: Stromausfall legt EuroLeague-Partie lahm",
+"datum": "2026-12-15",
+"typ": "Article",
+"text": "Ein Stromausfall hat beim EuroLeague-Duell zwischen Anadolu Efes und Partizan Belgrad für eine ungewöhnlich lange Spielunterbrechung gesorgt. Zwischenzeitlich stand sogar ein Spielabbruch im Raum."
+},
+{
+"url": "https://www.basketball-world.news/artikel/verdacht-auf-blutgerinnsel-nba-schaltet-expertengremium-bei-lillard-ein-1281504",
+"title": "Verdacht auf Blutgerinnsel: NBA schaltet Expertengremium bei Lillard ein",
+"datum": "2026-12-15",
+"typ": "Article",
+"text": "Die Portland Trail Blazers müssen möglicherweise noch länger auf Damian Lillard verzichten. Beim 36-Jährigen besteht erneut der Verdacht auf eine Thrombose, weshalb sich mittlerweile auch ein medizinisches Expertengremium der NBA mit dem Fall beschäftigt."
 }
 ],
 "spiele": {
@@ -5185,6 +5241,14 @@
 "comp": "Ausland",
 "team": "Unicaja",
 "text": "5 Pkt, 3 Reb, 0 Ast, 2/4 FG, 1/3 Dreier in 20 Min."
+},
+"fiba-136279": {
+"datum": "2026-12-15",
+"gs": 8.6,
+"pts": 9,
+"comp": "Champions League",
+"team": "Unicaja",
+"text": "9 Pkt, 1 Reb, 3 Ast, 3/8 FG, 3/6 Dreier in 27 Min."
 }
 },
 "Ben Defty": {
@@ -5300,11 +5364,11 @@
 },
 "el-E2026-162": {
 "datum": "2026-12-15",
-"gs": 5.3,
+"gs": 4.5,
 "pts": 3,
 "comp": "EuroLeague",
 "team": "VALENCIA BASKET",
-"text": "3 Pkt, 3 Reb, 1 Ast, 1/1 FG in 14 Min."
+"text": "3 Pkt, 3 Reb, 1 Ast, 1/1 FG in 17 Min."
 }
 },
 "Karim Jallow": {
@@ -6056,7 +6120,7 @@
 "2026-12-12": 12,
 "2026-12-13": 4,
 "2026-12-14": 2,
-"2026-12-15": 1
+"2026-12-15": 2
 },
 "Jokić": {
 "2026-12-07": 1
@@ -6099,7 +6163,7 @@
 "2026-12-12": 10,
 "2026-12-13": 2,
 "2026-12-14": 8,
-"2026-12-15": 13
+"2026-12-15": 14
 },
 "Dennis Schroder": {
 "2026-12-07": 5,
@@ -6300,7 +6364,7 @@
 "2026-12-12": 1,
 "2026-12-13": 1,
 "2026-12-14": 1,
-"2026-12-15": 5
+"2026-12-15": 6
 },
 "Seawolves": {
 "2026-12-08": 1,

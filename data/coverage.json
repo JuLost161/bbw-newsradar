@@ -13218,5 +13218,106 @@
 "C": 15
 },
 "score": 47
+},
+{
+"id": "1405ae7705",
+"t": "2026-12-15T21:01:19.680416+00:00",
+"title": "Steph Curry says 'losing just sucks' after Grizzlies push past Warriors",
+"bbw": "40 Curry-Punkte reichen nicht, Randle mit Gamewinner, Lakers zittern erneut",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:The Athletic",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 8,
+"Q": 10,
+"C": 15
+},
+"score": 60
+},
+{
+"id": "22a0662e56",
+"t": "2026-12-15T21:01:19.680416+00:00",
+"title": "Lakers' lucrative TV deal in jeopardy as Spectrum SportsNet halts payments",
+"bbw": "Lukrativster lokaler TV-Vertrag der NBA in Gefahr: Lakers wehren sich",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Athletic"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 10,
+"C": 15
+},
+"score": 55
+},
+{
+"id": "3dddbfdacb",
+"t": "2026-12-15T21:01:19.680416+00:00",
+"title": "NBA All-Star Game brings back USA vs World setup; Rookie vs. Sophomore format revived",
+"bbw": "NBA gibt Format für All-Star-Game 2027 bekannt",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Athletic"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 10,
+"C": 15
+},
+"score": 39
+},
+{
+"id": "1ddc86c5b6",
+"t": "2026-12-15T21:01:19.680416+00:00",
+"title": "Sources: NBA fitness panel reviewing Damian Lillard over possible new blood clot",
+"bbw": "Verdacht auf Blutgerinnsel: NBA schaltet Expertengremium bei Lillard ein",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ESPN"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 9,
+"C": 10
+},
+"score": 33
+},
+{
+"id": "769bc7848a",
+"t": "2026-12-15T21:01:19.680416+00:00",
+"title": "Crvena Zvezda confirms Jared Butler talks, dismisses Chris Jones exit",
+"bbw": "Ausverkauf bei Roter Stern? Jones und Butler im Fokus",
+"feat": [
+"comp:EuroLeague",
+"type:Trainerwechsel",
+"src:Eurohoops"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 18,
+"S": 0,
+"Q": 8,
+"C": 6
+},
+"score": 27
 }
 ]
