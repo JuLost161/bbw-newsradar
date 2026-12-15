@@ -12865,5 +12865,89 @@
 "C": 6
 },
 "score": 25
+},
+{
+"id": "a74c7cc634",
+"t": "2026-12-15T15:39:25.927033+00:00",
+"title": "Anthony Davis trade rumors: 76ers a 'team to watch' for star big, so how could they reunite him with LeBron?",
+"bbw": "NBA - Anthony Davis als finaler Baustein? Sixers denken wohl über Monster-Trade nach",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:CBS Sports NBA",
+"star:LeBron",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 7,
+"C": 15
+},
+"score": 46
+},
+{
+"id": "00f8503c0c",
+"t": "2026-12-15T15:39:25.927033+00:00",
+"title": "Run it back: U.S. vs. World format returning for 2027 NBA All-Star Game",
+"bbw": "NBA gibt Format für All-Star-Game 2027 bekannt",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ESPN"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 9,
+"C": 10
+},
+"score": 32
+},
+{
+"id": "e332886161",
+"t": "2026-12-15T15:39:25.927033+00:00",
+"title": "Celtics Get Competition From Eastern Conference Rival in Anthony Davis Trade Rumors",
+"bbw": "NBA - Anthony Davis als finaler Baustein? Sixers denken wohl über Monster-Trade nach",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Yahoo",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 32
+},
+{
+"id": "59e9ca66fe",
+"t": "2026-12-15T15:39:25.927033+00:00",
+"title": "LeBron: Magic 'look like they could win' NBA title when they play 76ers",
+"bbw": "LeBron James staunt über Franz Wagner und Orlando Magic: \"Championship Team\"",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:theScore",
+"star:LeBron"
+],
+"parts": {
+"G": 14,
+"K": 15,
+"T": 8,
+"S": 10,
+"Q": 6,
+"C": 6
+},
+"score": 29
 }
 ]
