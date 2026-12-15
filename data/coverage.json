@@ -13483,5 +13483,71 @@
 "C": 0
 },
 "score": 20
+},
+{
+"id": "658572e8fe",
+"t": "2026-12-15T22:53:35.128268+00:00",
+"title": "Until Wagner, Banchero return, Magic show what’s possible in win vs. 76ers",
+"bbw": "NBA - Magic-Gala ohne Franz Wagner: Orlando zerlegt LeBron James und die Philadelphia 76ers",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:Orlando Sentinel",
+"ger:Wagner",
+"star:Banchero"
+],
+"parts": {
+"G": 36,
+"K": 15,
+"T": 8,
+"S": 8,
+"Q": 8,
+"C": 15
+},
+"score": 70
+},
+{
+"id": "67ce621e69",
+"t": "2026-12-15T22:53:35.128268+00:00",
+"title": "El Real Madrid tuvo una gran reacción, se hundió y estuvo a punto de remontar a última hora (99-100)",
+"bbw": "Zehn Dreier von Obst und Thiemann: Bayern gelingt Sensation in Madrid",
+"feat": [
+"comp:EuroLeague",
+"type:Spiel",
+"src:Encestando",
+"ger:Bayern Munich"
+],
+"parts": {
+"G": 30,
+"K": 11,
+"T": 8,
+"S": 0,
+"Q": 4,
+"C": 15
+},
+"score": 48
+},
+{
+"id": "88c18592ff",
+"t": "2026-12-15T22:53:35.128268+00:00",
+"title": "FC Bayern gelingt Coup in der EuroLeague! Andreas Obst schießt Real Madrid ab",
+"bbw": "Zehn Dreier von Obst und Thiemann: Bayern gelingt Sensation in Madrid",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:SPOX",
+"ger:Andreas Obst",
+"ger:FC Bayern",
+"ger:Obst"
+],
+"parts": {
+"G": 30,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 6
+},
+"score": 32
 }
 ]
