@@ -12824,5 +12824,25 @@
 "C": 6
 },
 "score": 39
+},
+{
+"id": "000ac4c63b",
+"t": "2026-12-15T14:56:24.457324+00:00",
+"title": "El Barça anuncia oficialmente el fichaje de Dain Dainja",
+"bbw": "EuroLeague - Kein Daniel Theis? FC Barcelona verpflichtet neuen Center",
+"feat": [
+"comp:EuroLeague",
+"type:Transfer offiziell",
+"src:Mundo Deportivo (Baloncesto)"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 20,
+"S": 0,
+"Q": 5,
+"C": 15
+},
+"score": 58
 }
 ]
