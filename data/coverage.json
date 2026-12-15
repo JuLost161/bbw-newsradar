@@ -12145,5 +12145,46 @@
 "C": 0
 },
 "score": 37
+},
+{
+"id": "aed247d9a0",
+"t": "2026-12-15T05:38:51.298572+00:00",
+"title": "Magic’s Jalen Suggs seriously has the 76ers number with big scoring leap",
+"bbw": "NBA - Magic-Gala ohne Franz Wagner: Orlando zerlegt LeBron James und die Philadelphia 76ers",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yahoo Sports"
+],
+"parts": {
+"G": 14,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 6,
+"C": 15
+},
+"score": 69
+},
+{
+"id": "efc646e8ce",
+"t": "2026-12-15T05:38:51.298572+00:00",
+"title": "NBA: Schröder und Anderson siegen mit Charlotte",
+"bbw": "NBA - DBB-Youngster Christian Anderson Jr. brandheiß: Charlotte Hornets feiern zweiten Sieg in Serie",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:SPORT1",
+"ger:Schröder"
+],
+"parts": {
+"G": 32,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 6,
+"C": 0
+},
+"score": 35
 }
 ]
