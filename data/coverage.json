@@ -13319,5 +13319,26 @@
 "C": 6
 },
 "score": 27
+},
+{
+"id": "62fe7c6314",
+"t": "2026-12-15T21:55:27.024706+00:00",
+"title": "LeBron throws shade at the Magic after huge Orlando W",
+"bbw": "LeBron James staunt über Franz Wagner und Orlando Magic: \"Championship Team\"",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:FOX 35 Orlando",
+"star:LeBron"
+],
+"parts": {
+"G": 14,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 31
 }
 ]
