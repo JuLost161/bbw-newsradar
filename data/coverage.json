@@ -13590,5 +13590,26 @@
 "C": 6
 },
 "score": 28
+},
+{
+"id": "9e02ba70fa",
+"t": "2026-12-15T23:53:56.511600+00:00",
+"title": "Spurs Face Cavaliers as Wembanyama Leads San Antonio Surge",
+"bbw": "46 Punkte! Wembanyama führt Spurs nach 24-Punkte-Rückstand zum Sieg",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Demokratis.co.id",
+"star:Wembanyama"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 28
 }
 ]
