@@ -4777,11 +4777,11 @@
 },
 "espn-nba-401910106": {
 "datum": "2026-12-15",
-"gs": 2.7,
-"pts": 5,
+"gs": 6.7,
+"pts": 10,
 "comp": "NBA",
 "team": "Orlando Magic",
-"text": "5 Pkt, 0 Reb, 1 Ast, 2/2 FG, 1/1 Dreier in 13 Min."
+"text": "10 Pkt, 1 Reb, 1 Ast, 4/5 FG, 2/3 Dreier in 17 Min."
 }
 },
 "Franz Wagner": {
@@ -5271,11 +5271,11 @@
 },
 "espn-mens-college-basketball-401926737": {
 "datum": "2026-12-15",
-"gs": 7.7,
-"pts": 11,
+"gs": 11.3,
+"pts": 14,
 "comp": "NCAA",
 "team": "UT Martin Skyhawks",
-"text": "11 Pkt, 4 Reb, 2 Ast, 4/7 FG, 3/5 Dreier in 17 Min."
+"text": "14 Pkt, 6 Reb, 3 Ast, 5/8 FG, 4/6 Dreier in 20 Min."
 }
 },
 "Johann Grünloh": {
@@ -5599,11 +5599,11 @@
 },
 "espn-nba-401910104": {
 "datum": "2026-12-15",
-"gs": 8.1,
+"gs": 8.7,
 "pts": 9,
 "comp": "NBA",
 "team": "Charlotte Hornets",
-"text": "9 Pkt, 0 Reb, 0 Ast, 3/3 FG, 3/3 Dreier in 5 Min."
+"text": "9 Pkt, 2 Reb, 1 Ast, 3/5 FG, 3/4 Dreier in 9 Min."
 }
 },
 "Ismet Akpinar": {
@@ -5945,7 +5945,7 @@
 "2026-12-12": 10,
 "2026-12-13": 2,
 "2026-12-14": 8,
-"2026-12-15": 4
+"2026-12-15": 5
 },
 "Dennis Schroder": {
 "2026-12-07": 5,
