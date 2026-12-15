@@ -12376,5 +12376,25 @@
 "C": 0
 },
 "score": 28
+},
+{
+"id": "e20737eab0",
+"t": "2026-12-15T07:45:16.865083+00:00",
+"title": "Beede’s Breakdown: Magic dominate 76ers, earn 2nd home win of season",
+"bbw": "NBA - Magic-Gala ohne Franz Wagner: Orlando zerlegt LeBron James und die Philadelphia 76ers",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:Orlando Sentinel"
+],
+"parts": {
+"G": 14,
+"K": 15,
+"T": 8,
+"S": 0,
+"Q": 8,
+"C": 10
+},
+"score": 27
 }
 ]
