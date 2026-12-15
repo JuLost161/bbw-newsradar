@@ -12567,5 +12567,26 @@
 "C": 15
 },
 "score": 60
+},
+{
+"id": "12cc5ca1ba",
+"t": "2026-12-15T09:58:37.414599+00:00",
+"title": "Coward drops career-high 44 as Grizzlies overcome Curry's 40",
+"bbw": "40 Curry-Punkte reichen nicht, Randle mit Gamewinner, Lakers zittern erneut",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:theScore",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 6,
+"C": 15
+},
+"score": 57
 }
 ]
