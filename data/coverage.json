@@ -11978,5 +11978,27 @@
 "C": 0
 },
 "score": 39
+},
+{
+"id": "21064e5e61",
+"t": "2026-12-15T00:08:06.449198+00:00",
+"title": "Magic Face 76ers Without Injured Franz Wagner in Orlando",
+"bbw": "NBA - Franz Wagner entgeht größerer Verletzung: Orlando Magic geben nach MRT-Untersuchung Entwarnung",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Limapagi",
+"ger:Franz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 16,
+"S": 0,
+"Q": 4,
+"C": 15
+},
+"score": 77
 }
 ]
