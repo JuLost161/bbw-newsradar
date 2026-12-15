@@ -5095,11 +5095,11 @@
 },
 "espn-mens-college-basketball-401921737": {
 "datum": "2026-12-15",
-"gs": 0.0,
+"gs": 0.3,
 "pts": 0,
 "comp": "NCAA",
 "team": "Arizona State Sun Devils",
-"text": "0 Pkt, 0 Reb, 0 Ast, 0/0 FG in 1 Min."
+"text": "0 Pkt, 1 Reb, 0 Ast, 0/0 FG in 6 Min."
 }
 },
 "Vincent Neugebauer": {
@@ -5859,7 +5859,7 @@
 "2026-12-12": 12,
 "2026-12-13": 29,
 "2026-12-14": 32,
-"2026-12-15": 15
+"2026-12-15": 18
 },
 "Wembanyama": {
 "2026-12-07": 6,
