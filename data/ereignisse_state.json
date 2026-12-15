@@ -65,8 +65,8 @@
 "headline": "Diese BBL-Stars sind für ihre Nationalteams unterwegs"
 },
 "1062729": {
-"datum": "2026-11-26",
-"headline": "Durant erreicht nächsten Meilenstein: Die besten Scorer der NBA-Geschichte"
+"datum": "2026-12-15",
+"headline": "Curry überholt einen Aktiven: Die besten Scorer der NBA-Geschichte"
 },
 "1273497": {
 "datum": "2026-11-25",
@@ -107,6 +107,10 @@
 "1280471": {
 "datum": "2026-12-15",
 "headline": "Zwei Deutsche dabei: Diese Spieler können ab heute getradet werden"
+},
+"1281133": {
+"datum": "2026-12-15",
+"headline": "\"Fourth-Quarter-Franz\" auch dabei: Die besten Scorer im vierten Viertel"
 }
 },
 "werte": {
@@ -4449,7 +4453,7 @@
 "art": "update",
 "id": "1062729",
 "titel": "Meiste Punkte",
-"zuletzt": "2026-11-26",
+"zuletzt": "2026-12-15",
 "web_titel": "Steph Curry klettert weiter: Die besten Scorer der NBA-Geschichte"
 },
 "score": 90,
