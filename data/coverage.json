@@ -13136,5 +13136,67 @@
 "C": 0
 },
 "score": 30
+},
+{
+"id": "ed86eb59cf",
+"t": "2026-12-15T19:41:13.012246+00:00",
+"title": "Anadolu Efes vs. Partizan game suspended for half an hour due to technical issues",
+"bbw": "Plötzlich geht das Licht aus: EuroLeague-Partie droht Spielabbruch",
+"feat": [
+"comp:EuroLeague",
+"type:Sperre/Strafe",
+"src:Eurohoops"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 14,
+"S": 0,
+"Q": 8,
+"C": 10
+},
+"score": 51
+},
+{
+"id": "1219872b09",
+"t": "2026-12-15T19:41:13.012246+00:00",
+"title": "El Barça anuncia oficialmente el fichaje del pívot estadounidense Dain Dainja",
+"bbw": "EuroLeague - Kein Daniel Theis? FC Barcelona verpflichtet neuen Center",
+"feat": [
+"comp:EuroLeague",
+"type:Transfer offiziell",
+"src:Mundo Deportivo (Baloncesto)"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 20,
+"S": 0,
+"Q": 5,
+"C": 15
+},
+"score": 49
+},
+{
+"id": "2beab83b7f",
+"t": "2026-12-15T19:41:13.012246+00:00",
+"title": "Joel Embiid for Anthony Davis is the NBA’s wildest trade rumor, but there’s a catch",
+"bbw": "NBA - Anthony Davis als finaler Baustein? Sixers denken wohl über Monster-Trade nach",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Yahoo Sports",
+"star:Joel Embiid",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 6,
+"C": 0
+},
+"score": 37
 }
 ]
