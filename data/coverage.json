@@ -13402,5 +13402,86 @@
 "C": 0
 },
 "score": 26
+},
+{
+"id": "6d3e63fd3e",
+"t": "2026-12-15T22:35:34.042794+00:00",
+"title": "Bayern stun Real Madrid as Campazzo misses at the buzzer",
+"bbw": "Zehn Dreier von Obst und Thiemann: Bayern gelingt Sensation in Madrid",
+"feat": [
+"comp:EuroLeague",
+"type:Spiel",
+"src:Sportando",
+"ger:Bayern Munich"
+],
+"parts": {
+"G": 30,
+"K": 11,
+"T": 8,
+"S": 0,
+"Q": 7,
+"C": 15
+},
+"score": 42
+},
+{
+"id": "bbdc6d1b21",
+"t": "2026-12-15T22:35:34.042794+00:00",
+"title": "Sources: NBA fitness panel reviewing Lillard over possible new blood clot",
+"bbw": "NBA - Verdacht auf Blutgerinnsel: NBA schaltet Expertengremium bei Damian Lillard ein",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ESPN La Crosse 105.5"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 9,
+"C": 15
+},
+"score": 36
+},
+{
+"id": "bf9dcc3252",
+"t": "2026-12-15T22:35:34.042794+00:00",
+"title": "Damian Lillard Reportedly Assessed for Potential Blood Clot in Calf, Blazers Star Responds",
+"bbw": "NBA - Verdacht auf Blutgerinnsel: NBA schaltet Expertengremium bei Damian Lillard ein",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Bleacher Report"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 7,
+"C": 0
+},
+"score": 31
+},
+{
+"id": "5b1e34280f",
+"t": "2026-12-15T22:35:34.042794+00:00",
+"title": "Étouffé par l'Olympiakos, Paris est stoppé après neuf victoires de rang en Euroligue",
+"bbw": "EuroLeague - Olympiakos beendet Pariser Serie - Valencia gewinnt Topspiel, Hapoel kriselt weiter",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:L'Équipe (Basket)"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 20
 }
 ]
