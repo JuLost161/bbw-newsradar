@@ -12588,5 +12588,92 @@
 "C": 15
 },
 "score": 57
+},
+{
+"id": "2b4a8c1531",
+"t": "2026-12-15T10:38:44.213356+00:00",
+"title": "Sixers a team to watch for Anthony Davis?",
+"bbw": "NBA - Anthony Davis als finaler Baustein? Sixers denken wohl über Monster-Trade nach",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yahoo Sports",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 6,
+"C": 15
+},
+"score": 67
+},
+{
+"id": "0c2d0afd58",
+"t": "2026-12-15T10:38:44.213356+00:00",
+"title": "Un film sur la jeunesse de Dirk Nowitzki en préparation",
+"bbw": "Dirk Nowitzki bekommt eigenen Kinofilm",
+"feat": [
+"comp:Sonstiges",
+"type:Meldung",
+"src:BeBasket",
+"ger:Nowitzki"
+],
+"parts": {
+"G": 30,
+"K": 3,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 24
+},
+{
+"id": "d2f08e261a",
+"t": "2026-12-15T10:38:44.213356+00:00",
+"title": "Star-Trade bei den Denver Nuggets? Dennis Schröder schwärmt von Christian Anderson - NBA, News und Gerüchte",
+"bbw": "Dennis Schröder schwärmt von formstarkem Christian Anderson: \"Etwas Besonderes\"",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:SPOX",
+"ger:Christian Anderson",
+"ger:Dennis Schroder",
+"ger:Dennis Schröder",
+"ger:Schröder"
+],
+"parts": {
+"G": 34,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 51
+},
+{
+"id": "ec647096c7",
+"t": "2026-12-15T10:38:44.213356+00:00",
+"title": "LeBron James makes surprising observation about the Magic after blowout loss",
+"bbw": "LeBron James staunt über Franz Wagner und Orlando Magic: \"Championship Team\"",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:BasketNews.com",
+"star:LeBron"
+],
+"parts": {
+"G": 14,
+"K": 15,
+"T": 8,
+"S": 10,
+"Q": 8,
+"C": 6
+},
+"score": 26
 }
 ]
