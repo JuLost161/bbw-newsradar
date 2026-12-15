@@ -12312,5 +12312,69 @@
 "C": 0
 },
 "score": 32
+},
+{
+"id": "4f6cb4ee51",
+"t": "2026-12-15T07:24:49.901407+00:00",
+"title": "LeBron völlig frustriert: 76ers kassieren Abreibung gegen Orlando Magic - Curry-Gala reicht nicht",
+"bbw": "LeBron James schwärmt von Franz Wagner und den Orlando Magic: \"Wie ein Championship Team\"",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:SPOX",
+"star:LeBron",
+"star:Curry"
+],
+"parts": {
+"G": 16,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 39
+},
+{
+"id": "50dbde2f65",
+"t": "2026-12-15T07:24:49.901407+00:00",
+"title": "‘Don’t Defend, Don’t Rebound’ — Shannon Sharpe Weighs In As NBA World Rips LeBron James’ 76ers’ 4th Straight Loss in ‘Embarrassing’ Blowout vs. Magic",
+"bbw": "LeBron James schwärmt von Franz Wagner und den Orlando Magic: \"Wie ein Championship Team\"",
+"feat": [
+"comp:NBA",
+"type:Kontroverse",
+"src:Yahoo Sports",
+"star:LeBron"
+],
+"parts": {
+"G": 14,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 6,
+"C": 0
+},
+"score": 32
+},
+{
+"id": "e07f8178a7",
+"t": "2026-12-15T07:24:49.901407+00:00",
+"title": "NBA rumors: The Athletic concocts Anthony Davis trades for Warriors, Raptors, Hawks, Celtics, Blazers",
+"bbw": "NBA, Washington Wizards - Schaltet sich weiteres Team in Poker um Anthony Davis ein?",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Yahoo Sports",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 6,
+"C": 0
+},
+"score": 28
 }
 ]
