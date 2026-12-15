@@ -13074,5 +13074,27 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "e4c958f8fd",
+"t": "2026-12-15T19:00:53.653556+00:00",
+"title": "NBA rumors: 76ers insider notes Anthony Davis trade alternative that involves Jaylen Brown, not Joel Embiid",
+"bbw": "NBA - Anthony Davis als finaler Baustein? Sixers denken wohl über Monster-Trade nach",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:ClutchPoints",
+"star:Joel Embiid",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 32
 }
 ]
