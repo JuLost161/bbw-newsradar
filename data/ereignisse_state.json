@@ -114,25 +114,25 @@
 "pts:Kevin Durant": 33161,
 "pts:James Harden": 29769,
 "pts:DeMar DeRozan": 26923,
-"pts:Stephen Curry": 26900,
+"pts:Stephen Curry": 26940,
 "pts:Damian Lillard": 22974,
 "pts:Giannis Antetokounmpo": 22172,
 "reb:LeBron James": 12230,
 "reb:Andre Drummond": 11658,
 "reb:DeAndre Jordan": 10898,
 "reb:Rudy Gobert": 10828,
-"reb:Nikola Vučević": 10777,
+"reb:Nikola Vučević": 10782,
 "ast:LeBron James": 12151,
 "ast:James Harden": 9019,
 "ast:Jrue Holiday": 6862,
-"ast:Mike Conley": 6801,
-"ast:Stephen Curry": 6793,
+"ast:Mike Conley": 6806,
+"ast:Stephen Curry": 6796,
 "ast:Nikola Jokić": 6285,
 "ast:Damian Lillard": 6145,
 "stl:LeBron James": 2439,
 "stl:James Harden": 1814,
-"stl:Mike Conley": 1646,
-"stl:Paul George": 1640,
+"stl:Mike Conley": 1647,
+"stl:Paul George": 1641,
 "stl:Stephen Curry": 1613,
 "stl:Jrue Holiday": 1554,
 "blk:Brook Lopez": 2167,
@@ -142,14 +142,14 @@
 "blk:Myles Turner": 1571,
 "blk:Al Horford": 1372,
 "blk:Kevin Durant": 1364,
-"3pm:Stephen Curry": 4309,
+"3pm:Stephen Curry": 4317,
 "3pm:James Harden": 3455,
-"3pm:Klay Thompson": 2982,
+"3pm:Klay Thompson": 2986,
 "3pm:Damian Lillard": 2860,
 "3pm:LeBron James": 2670,
-"3pm:Paul George": 2508,
+"3pm:Paul George": 2510,
 "3pm:Kevin Durant": 2422,
-"3pm:Buddy Hield": 2258,
+"3pm:Buddy Hield": 2260,
 "3pm:CJ McCollum": 2205,
 "3pm:Tim Hardaway Jr.": 2078,
 "3pm:Mike Conley": 2002,
@@ -162,11 +162,11 @@
 "3pm:Jayson Tatum": 1660,
 "3pm:Kentavious Caldwell-Pope": 1626,
 "3pm:Harrison Barnes": 1598,
-"3pm:Devin Booker": 1593,
+"3pm:Devin Booker": 1597,
 "gp:LeBron James": 1643,
 "gp:DeMar DeRozan": 1285,
 "gp:James Harden": 1244,
-"gp:Mike Conley": 1236,
+"gp:Mike Conley": 1237,
 "gp:Kevin Durant": 1227,
 "tripdbl:Nikola Jokić": 204,
 "tripdbl:LeBron James": 126,
@@ -175,7 +175,7 @@
 "tripdbl:Josh Giddey": 33,
 "tripdbl:Draymond Green": 33,
 "tripdbl:Ben Simmons": 33,
-"pts-de:Dennis Schröder": 12607,
+"pts-de:Dennis Schröder": 12609,
 "pts-de:Franz Wagner": 6819,
 "pts-de:Moritz Wagner": 3736,
 "pts-de:Isaiah Hartenstein": 3203,
@@ -1572,7 +1572,7 @@
 "el-gp:Mckinley Wright IV": 54,
 "el-pts-de:Nick Weiler-Babb": 1451,
 "el-pts-de:Oscar da Silva": 942,
-"pts-de:Christian Anderson": 143
+"pts-de:Christian Anderson": 155
 },
 "snapshots": {
 "pts": {
@@ -1768,8 +1768,8 @@
 "Elvin Hayes",
 "Russell Westbrook",
 "Hakeem Olajuwon",
-"DeMar DeRozan",
 "Stephen Curry",
+"DeMar DeRozan",
 "Oscar Robertson",
 "Dominique Wilkins",
 "Tim Duncan"
@@ -4424,7 +4424,40 @@
 ]
 }
 },
-"jetzt": {},
+"jetzt": {
+"ms-pts-stephen_curry-demar_derozan": {
+"t": 1797336341.7788284,
+"e": {
+"id": "ms-pts-stephen_curry-demar_derozan",
+"typ": "Meilenstein",
+"datum": "2026-12-15",
+"kurz": "Curry → Pl. 16 Pkt",
+"titel": "Stephen Curry hat DeMar DeRozan überholt, jetzt Platz 16 der ewigen Punkte-Liste",
+"detail": "Aktuell 26.940 Punkte",
+"jetzt": true,
+"spiele": null,
+"liga": "NBA",
+"anlass": "Curry überholt DeRozan",
+"feat": [
+"typ:Meilenstein",
+"liste:pts",
+"art:platz",
+"spieler:Stephen Curry",
+"liga:NBA"
+],
+"slide": {
+"art": "update",
+"id": "1062729",
+"titel": "Meiste Punkte",
+"zuletzt": "2026-11-26",
+"web_titel": "Steph Curry klettert weiter: Die besten Scorer der NBA-Geschichte"
+},
+"score": 90,
+"mark": null,
+"headline": "Curry zieht an DeRozan vorbei: Die besten Scorer der NBA-Geschichte"
+}
+}
+},
 "seit": {
 "ms-pts-demar_derozan-hakeem_olajuwon": "2026-12-07",
 "ms-pts-stephen_curry-demar_derozan": "2026-12-07",
@@ -4523,6 +4556,8 @@
 "ms-3pm-buddy_hield-jason_terry": "2026-12-14",
 "gb-maxi_kleber-2027": "2026-12-15",
 "gb-maik_zirbes-2027": "2026-12-15",
-"lg-marc_gasol-2027": "2026-12-15"
+"lg-marc_gasol-2027": "2026-12-15",
+"ms-pts-stephen_curry-hakeem_olajuwon": "2026-12-15",
+"ms-pts-demar_derozan-stephen_curry": "2026-12-15"
 }
 }
