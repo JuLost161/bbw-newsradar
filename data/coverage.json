@@ -12990,5 +12990,26 @@
 "C": 10
 },
 "score": 30
+},
+{
+"id": "5ceb9d95c1",
+"t": "2026-12-15T16:40:03.759946+00:00",
+"title": "LeBron James says 76ers must 'stay with it' during rough patch, but 'it will be fine'",
+"bbw": "LeBron James staunt über Franz Wagner und Orlando Magic: \"Championship Team\"",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:The Athletic",
+"star:LeBron"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 10,
+"Q": 10,
+"C": 0
+},
+"score": 27
 }
 ]
