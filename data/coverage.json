@@ -12481,5 +12481,28 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "6c6ccc8790",
+"t": "2026-12-15T08:32:38.796616+00:00",
+"title": "JJ Redick says Luka Doncic’s defense is up there with Victor Wembanyama’s this season",
+"bbw": "\"Für mich All-Defense-Level\": Lakers-Coach JJ Redick vergleicht Luka Doncic mit Victor Wembanyama",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:Yahoo Sports",
+"star:Doncic",
+"star:Dončić",
+"star:Wembanyama"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 10,
+"Q": 6,
+"C": 6
+},
+"score": 37
 }
 ]
