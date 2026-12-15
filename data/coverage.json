@@ -12227,5 +12227,49 @@
 "C": 6
 },
 "score": 25
+},
+{
+"id": "2f4350bf8f",
+"t": "2026-12-15T06:24:42.235570+00:00",
+"title": "Anthony Davis trade: 76ers emerge with Joel Embiid as potential major piece",
+"bbw": "NBA, Washington Wizards - Schaltet sich weiteres Team in Poker um Anthony Davis ein?",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BasketNews.com",
+"star:Joel Embiid",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 8,
+"C": 15
+},
+"score": 67
+},
+{
+"id": "8b1ee9aa18",
+"t": "2026-12-15T06:24:42.235570+00:00",
+"title": "Cedric Coward basks in 'super cool' moment after scoring 44 as Stephen Curry nets 40",
+"bbw": "NBA Roundup: 40 Curry-Punkte reichen nicht, Randle mit Gamewinner, Lakers zittern erneut",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NBA.com",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 8,
+"C": 10
+},
+"score": 42
 }
 ]
