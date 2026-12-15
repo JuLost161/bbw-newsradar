@@ -13340,5 +13340,67 @@
 "C": 0
 },
 "score": 31
+},
+{
+"id": "a52f262997",
+"t": "2026-12-15T22:15:35.895593+00:00",
+"title": "FC Bayern: Basketballer landen Überraschungs-Coup",
+"bbw": "Zehn Dreier von Obst und Thiemann: Bayern gelingt Sensation in Madrid",
+"feat": [
+"comp:BBL",
+"type:Meldung",
+"src:SPORT1",
+"ger:FC Bayern"
+],
+"parts": {
+"G": 30,
+"K": 14,
+"T": 4,
+"S": 0,
+"Q": 6,
+"C": 0
+},
+"score": 29
+},
+{
+"id": "0c0c25bf55",
+"t": "2026-12-15T22:15:35.895593+00:00",
+"title": "EuroLeague roundup: Olympiacos end Paris’ winning streak, Bayern edge Real Madrid",
+"bbw": "Zehn Dreier von Obst und Thiemann: Bayern gelingt Sensation in Madrid",
+"feat": [
+"comp:EuroLeague",
+"type:Spiel",
+"src:Eurohoops"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 8,
+"S": 0,
+"Q": 8,
+"C": 6
+},
+"score": 29
+},
+{
+"id": "a1dfce0497",
+"t": "2026-12-15T22:15:35.895593+00:00",
+"title": "Verletzungssorgen um Basketball-Star Franz Wagner– platzt sein großer Traum?",
+"bbw": "NBA - Franz Wagner entgeht größerer Verletzung: Orlando Magic geben nach MRT-Untersuchung Entwarnung",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Frankfurter Rundschau",
+"ger:Franz Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 16,
+"S": 0,
+"Q": 6,
+"C": 0
+},
+"score": 26
 }
 ]
