@@ -12949,5 +12949,46 @@
 "C": 6
 },
 "score": 29
+},
+{
+"id": "987217e0e7",
+"t": "2026-12-15T15:59:40.718266+00:00",
+"title": "LeBron James rips Magic & 76ers with honest backhanded compliment",
+"bbw": "LeBron James staunt über Franz Wagner und Orlando Magic: \"Championship Team\"",
+"feat": [
+"comp:NBA",
+"type:Kontroverse",
+"src:Yahoo Sports",
+"star:LeBron"
+],
+"parts": {
+"G": 14,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 6,
+"C": 6
+},
+"score": 34
+},
+{
+"id": "8bdb705d38",
+"t": "2026-12-15T15:59:40.718266+00:00",
+"title": "EuroLeague plans January return to Israel after 'recent geopolitical changes'",
+"bbw": "EuroLeague beschließt Mega-Reform - Rückkehr nach Israel geplant",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:The Athletic"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 10,
+"C": 10
+},
+"score": 30
 }
 ]
