@@ -1,5 +1,5 @@
 {
-"since": 1797353947,
+"since": 1797358671,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -8802,6 +8802,23 @@
 },
 "title": "Dirk Nowitzki im Interview: Was er Franz Wagner zutraut",
 "score": 88,
+"done": true,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "g6TV7Lnj2ytT",
+"t": 1797358671,
+"id": "afa233ef62",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "",
+"feat": [],
+"parts": {},
+"title": "Mitchell Robinson reagiert auf Knicks-Ring für Donald Trump",
+"score": 60,
 "done": true,
 "removed": null,
 "reasons": null,

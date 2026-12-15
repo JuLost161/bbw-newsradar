@@ -5250,11 +5250,11 @@
 },
 "el-E2026-161": {
 "datum": "2026-12-15",
-"gs": -0.7,
+"gs": 0.0,
 "pts": 0,
 "comp": "EuroLeague",
 "team": "ZALGIRIS KAUNAS",
-"text": "0 Pkt, 0 Reb, 0 Ast, 0/1 FG, 0/1 Dreier in 02 Min."
+"text": "0 Pkt, 0 Reb, 1 Ast, 0/1 FG, 0/1 Dreier in 03 Min."
 }
 },
 "Dylan Osetkowski": {
@@ -6081,7 +6081,7 @@
 "2026-12-12": 10,
 "2026-12-13": 2,
 "2026-12-14": 8,
-"2026-12-15": 9
+"2026-12-15": 11
 },
 "Dennis Schroder": {
 "2026-12-07": 5,
