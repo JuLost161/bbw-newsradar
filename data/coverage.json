@@ -12124,5 +12124,26 @@
 "C": 15
 },
 "score": 28
+},
+{
+"id": "e53802be3b",
+"t": "2026-12-15T05:18:48.702768+00:00",
+"title": "How Jalen Suggs and the Magic Boat-Raced Maxey, LeBron and Philadelphia",
+"bbw": "NBA - Magic-Gala ohne Franz Wagner: Orlando zerlegt LeBron James und die Philadelphia 76ers",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:Sports Illustrated",
+"star:LeBron"
+],
+"parts": {
+"G": 14,
+"K": 15,
+"T": 6,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 37
 }
 ]
