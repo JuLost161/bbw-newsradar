@@ -13672,5 +13672,67 @@
 "C": 6
 },
 "score": 27
+},
+{
+"id": "5ef84b68ad",
+"t": "2026-12-16T05:03:58.069919+00:00",
+"title": "How Wendell Carter Jr.’s Versatility Drained Embiid, LeBron, 76ers",
+"bbw": "NBA - Magic-Gala ohne Franz Wagner: Orlando zerlegt LeBron James und die Philadelphia 76ers",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:شبكة تواصل الإخبارية",
+"star:LeBron"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 10,
+"Q": 4,
+"C": 6
+},
+"score": 31
+},
+{
+"id": "4a0250139c",
+"t": "2026-12-16T05:03:58.069919+00:00",
+"title": "Wemby erupts for 19 in 4th as Spurs rally past struggling Cavs",
+"bbw": "NBA - Wemby-Show im Schlussviertel: San Antonio Spurs verschärfen Krise der Cleveland Cavaliers",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:theScore",
+"star:Wemby"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 8,
+"S": 10,
+"Q": 6,
+"C": 0
+},
+"score": 19
+},
+{
+"id": "3c55ac0614",
+"t": "2026-12-16T05:03:58.069919+00:00",
+"title": "FC Barcelona officially announce the signing of former NBA forward",
+"bbw": "EuroLeague - Kein Daniel Theis? FC Barcelona verpflichtet neuen Center",
+"feat": [
+"comp:EuroLeague",
+"type:Transfer offiziell",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 20,
+"S": 0,
+"Q": 8,
+"C": 0
+},
+"score": 18
 }
 ]
