@@ -14336,5 +14336,27 @@
 "C": 15
 },
 "score": 53
+},
+{
+"id": "0e63f377ac",
+"t": "2026-12-16T12:03:31.280292+00:00",
+"title": "EuroLeague-Coup in Madrid: FC Bayern Basketball setzt Ausrufezeichen",
+"bbw": "Zehn Dreier von Obst und Thiemann: Bayern gelingt Sensation in Madrid",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:Dosya Haber",
+"ger:Bayern Basketball",
+"ger:FC Bayern"
+],
+"parts": {
+"G": 30,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 25
 }
 ]

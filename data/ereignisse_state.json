@@ -116,8 +116,8 @@
 "werte": {
 "pts:LeBron James": 43808,
 "pts:Kevin Durant": 33161,
-"pts:James Harden": 29769,
-"pts:DeMar DeRozan": 26923,
+"pts:James Harden": 29793,
+"pts:DeMar DeRozan": 26940,
 "pts:Stephen Curry": 26940,
 "pts:Damian Lillard": 22974,
 "pts:Giannis Antetokounmpo": 22172,
@@ -127,11 +127,11 @@
 "reb:Rudy Gobert": 10828,
 "reb:Nikola Vučević": 10782,
 "ast:LeBron James": 12151,
-"ast:James Harden": 9019,
+"ast:James Harden": 9028,
 "ast:Jrue Holiday": 6862,
 "ast:Mike Conley": 6806,
 "ast:Stephen Curry": 6796,
-"ast:Nikola Jokić": 6285,
+"ast:Nikola Jokić": 6291,
 "ast:Damian Lillard": 6145,
 "stl:LeBron James": 2439,
 "stl:James Harden": 1814,
@@ -147,7 +147,7 @@
 "blk:Al Horford": 1372,
 "blk:Kevin Durant": 1364,
 "3pm:Stephen Curry": 4317,
-"3pm:James Harden": 3455,
+"3pm:James Harden": 3458,
 "3pm:Klay Thompson": 2986,
 "3pm:Damian Lillard": 2860,
 "3pm:LeBron James": 2670,
@@ -165,11 +165,11 @@
 "3pm:Zach LaVine": 1677,
 "3pm:Jayson Tatum": 1660,
 "3pm:Kentavious Caldwell-Pope": 1626,
-"3pm:Harrison Barnes": 1598,
+"3pm:Harrison Barnes": 1599,
 "3pm:Devin Booker": 1597,
 "gp:LeBron James": 1643,
-"gp:DeMar DeRozan": 1285,
-"gp:James Harden": 1244,
+"gp:DeMar DeRozan": 1286,
+"gp:James Harden": 1245,
 "gp:Mike Conley": 1237,
 "gp:Kevin Durant": 1227,
 "tripdbl:Nikola Jokić": 204,
@@ -4906,6 +4906,42 @@
 "mark": null,
 "headline": "Osetkowski knackt die 500er-Marke: Die deutschen Top-Scorer der EuroLeague"
 }
+},
+"ms-pts-demar_derozan-stephen_curry": {
+"t": 1797422727.8101597,
+"e": {
+"id": "ms-pts-demar_derozan-stephen_curry",
+"typ": "Meilenstein",
+"datum": "2026-12-16",
+"kurz": "DeRozan → Pl. 17 Pkt",
+"titel": "DeMar DeRozan hat Stephen Curry überholt, jetzt Platz 17 der ewigen Punkte-Liste",
+"detail": "Aktuell 26.940 Punkte",
+"jetzt": true,
+"spiele": null,
+"liga": "NBA",
+"anlass": "DeRozan überholt Curry",
+"feat": [
+"typ:Meilenstein",
+"liste:pts",
+"art:platz",
+"spieler:DeMar DeRozan",
+"liga:NBA"
+],
+"slide": {
+"art": "update",
+"id": "1062729",
+"titel": "Meiste Punkte",
+"zuletzt": "2026-12-15",
+"web_titel": "Steph Curry klettert weiter: Die besten Scorer der NBA-Geschichte"
+},
+"score": 90,
+"auto_done": {
+"datum": "2026-12-15",
+"headline": "Curry überholt einen Aktiven: Die besten Scorer der NBA-Geschichte"
+},
+"mark": null,
+"headline": "Das Duell geht weiter: DeRozan kontert Curry - Die besten Scorer der NBA-Geschichte"
+}
 }
 },
 "seit": {
@@ -5010,6 +5046,7 @@
 "ms-pts-stephen_curry-hakeem_olajuwon": "2026-12-15",
 "ms-pts-demar_derozan-stephen_curry": "2026-12-15",
 "ms-el-reb-bryant_dunston-nikola_mirotic": "2026-12-16",
-"ms-el-pts-de-johannes_thiemann-": "2026-12-16"
+"ms-el-pts-de-johannes_thiemann-": "2026-12-16",
+"ms-pts-james_harden-": "2026-12-16"
 }
 }
