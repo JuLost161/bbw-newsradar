@@ -5267,11 +5267,11 @@
 },
 "el-E2026-170": {
 "datum": "2026-12-16",
-"gs": -1.9,
-"pts": 0,
+"gs": -0.9,
+"pts": 1,
 "comp": "EuroLeague",
 "team": "PANATHINAIKOS AKTOR ATHENS",
-"text": "0 Pkt, 1 Reb, 0 Ast, 0/2 FG, 0/1 Dreier in 06 Min."
+"text": "1 Pkt, 1 Reb, 0 Ast, 0/2 FG, 0/1 Dreier in 10 Min."
 }
 },
 "Christian Sengfelder": {
@@ -5309,11 +5309,11 @@
 },
 "el-U2026-145": {
 "datum": "2026-12-16",
-"gs": 1.2,
+"gs": -1.0,
 "pts": 4,
 "comp": "EuroCup",
 "team": "RECOLETAS SALUD SAN PABLO BURGOS",
-"text": "4 Pkt, 1 Reb, 0 Ast, 2/5 FG, 0/3 Dreier in 12 Min."
+"text": "4 Pkt, 2 Reb, 0 Ast, 2/6 FG, 0/4 Dreier in 20 Min."
 }
 },
 "Johann Grunloh": {
