@@ -4859,11 +4859,32 @@
 "text": "Die NBA hat das Format und den Ablauf für das All-Star-Game im kommenden Jahr bekanntgegeben. Welches bekannte Event außerdem stattfindet."
 },
 {
+"url": "https://www.basketball-world.news/artikel/olympiakos-beendet-pariser-serie-valencia-gewinnt-topspiel-hapoel-kriselt-weiter-1281443",
+"title": "Olympiakos beendet Pariser Serie - Valencia gewinnt Topspiel, Hapoel kriselt weiter",
+"datum": "2026-12-15",
+"typ": "Article",
+"text": "Zum Auftakt der nächsten Double-Week in der EuroLeague gastierte Dubai Basketball zum Topspiel in Valencia. Währenddessen sorgte ein Stromausfall für eine lange Unterbrechung für eine lange Pause im Duell zwischen Efes und Partizan und die Siegesserie von Paris endete gegen den amtierenden Champions"
+},
+{
 "url": "bbw:1281444",
 "title": "Mintz hat Sieg auf der Hand: Skyliners verlieren dramatisch",
 "datum": "2026-12-15",
 "typ": "FixtureReport",
 "text": "Die Skyliners Frankfurt haben am 10. Spieltag im EuroCup in einer dramatischen Schlussphase gegen die London Lions verloren. Dabei lagen die Gäste zeitweise mehrmals zweistellig vorne, das Comeback der Hessen blieb unbelohnt."
+},
+{
+"url": "bbw:1281445",
+"title": "Zehn Dreier von Obst und Thiemann: Bayern gelingt Sensation in Madrid",
+"datum": "2026-12-15",
+"typ": "FixtureReport",
+"text": "Ausgerechnet bei Real Madrid hat der FC Bayern München ein offensives Feuerwerk abgebrannt und die Negativserie in der EuroLeague beendet. Angeführt von den beiden überragenden Weltmeistern Andreas Obst und Johannes Thiemann feierten die Münchner einen überraschenden 100:99-Auswärtssieg."
+},
+{
+"url": "bbw:1281453",
+"title": "Crockett entscheidet packenden Krimi für Rostock",
+"datum": "2026-12-15",
+"typ": "FixtureReport",
+"text": "Die Rostock Seawolves haben am zehnten Spieltag im EuroCup dramatisch gegen Le Mans Basket gewonnen. Dabei war es im Schlussabschnitt eine enge Partie, die TJ Crockett mit einem Buzzerbeater entschied."
 },
 {
 "url": "https://www.basketball-world.news/artikel/alter-trainer-noch-da-scariolo-schon-im-anflug-hapoel-chaos-geht-weiter-1281460",
@@ -4908,32 +4929,25 @@
 "text": "Die Portland Trail Blazers müssen möglicherweise noch länger auf Damian Lillard verzichten. Beim 36-Jährigen besteht erneut der Verdacht auf eine Thrombose, weshalb sich mittlerweile auch ein medizinisches Expertengremium der NBA mit dem Fall beschäftigt."
 },
 {
-"url": "https://www.basketball-world.news/artikel/olympiakos-beendet-pariser-serie-valencia-gewinnt-topspiel-hapoel-kriselt-weiter-1281443",
-"title": "Olympiakos beendet Pariser Serie - Valencia gewinnt Topspiel, Hapoel kriselt weiter",
-"datum": "2026-12-15",
-"typ": "Article",
-"text": ""
-},
-{
-"url": "https://www.basketball-world.news/videos/highlights-von-skyliners-frankfurt-london-lions-1281515",
+"url": "bbw:1281515",
 "title": "Highlights von Skyliners Frankfurt - London Lions",
 "datum": "2026-12-15",
-"typ": "Article",
-"text": ""
+"typ": "VideoTeaser",
+"text": "Die Highlights des Spiels Skyliners Frankfurt gegen London Lions (Eurocup 2026/27, 10. Spieltag)."
 },
 {
-"url": "https://www.basketball-world.news/videos/highlights-von-rostock-seawolves-le-mans-sarthe-basket-1281519",
+"url": "bbw:1281519",
 "title": "Highlights von Rostock Seawolves - Le Mans Sarthe Basket",
 "datum": "2026-12-15",
-"typ": "Article",
-"text": ""
+"typ": "VideoTeaser",
+"text": "Die Highlights des Spiels Rostock Seawolves gegen Le Mans Sarthe Basket (Eurocup 2026/27, 10. Spieltag)."
 },
 {
-"url": "https://www.basketball-world.news/videos/highlights-von-real-madrid-bayern-muenchen-1281522",
+"url": "bbw:1281522",
 "title": "Highlights von Real Madrid - Bayern München",
 "datum": "2026-12-16",
-"typ": "Article",
-"text": ""
+"typ": "VideoTeaser",
+"text": "Die Highlights des Spiels Real Madrid gegen Bayern München (Eurol. 2026/27, 17. Spieltag)."
 }
 ],
 "spiele": {
@@ -5064,11 +5078,11 @@
 },
 "gleague-401914701": {
 "datum": "2026-12-16",
-"gs": 22.3,
-"pts": 20,
+"gs": 24.3,
+"pts": 22,
 "comp": "G League",
 "team": "Greensboro Swarm",
-"text": "20 Pkt, 9 Reb, 4 Ast, 10/14 FG, 0/2 Dreier in 16 Min."
+"text": "22 Pkt, 11 Reb, 3 Ast, 11/15 FG, 0/2 Dreier in 21 Min."
 }
 },
 "Isaac Bonga": {
@@ -5488,11 +5502,11 @@
 },
 "espn-mens-college-basketball-401922057": {
 "datum": "2026-12-16",
-"gs": 13.4,
-"pts": 13,
+"gs": 18.8,
+"pts": 16,
 "comp": "NCAA",
 "team": "Radford Highlanders",
-"text": "13 Pkt, 6 Reb, 0 Ast, 5/6 FG, 2/3 Dreier in 13 Min."
+"text": "16 Pkt, 8 Reb, 2 Ast, 3 Stl, 6/8 FG, 3/5 Dreier in 19 Min."
 }
 },
 "Davi Remagen": {
@@ -6040,7 +6054,8 @@
 "2026-12-12": 10,
 "2026-12-13": 17,
 "2026-12-14": 13,
-"2026-12-15": 16
+"2026-12-15": 16,
+"2026-12-16": 14
 },
 "Jalen Brunson": {
 "2026-12-07": 5,
@@ -6680,7 +6695,8 @@
 },
 "Shaquille O'Neal": {
 "2026-12-13": 2,
-"2026-12-14": 2
+"2026-12-14": 2,
+"2026-12-16": 1
 },
 "David Krämer": {
 "2026-12-14": 1
