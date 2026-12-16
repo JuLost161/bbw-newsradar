@@ -15160,5 +15160,26 @@
 "C": 6
 },
 "score": 26
+},
+{
+"id": "faf64e50f1",
+"t": "2026-12-16T22:01:20.931901+00:00",
+"title": "‘He Flat Out Insulted the Magic’ – ESPN Analyst Calls Out 76ers Star LeBron James’ Controversial Comment Against Orlando",
+"bbw": "LeBron staunt über Wagner und Magic: \"Championship Team\"",
+"feat": [
+"comp:NBA",
+"type:Kontroverse",
+"src:Yahoo Sports",
+"star:LeBron"
+],
+"parts": {
+"G": 14,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 6,
+"C": 0
+},
+"score": 31
 }
 ]
