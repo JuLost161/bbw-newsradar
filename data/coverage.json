@@ -14836,5 +14836,48 @@
 "C": 0
 },
 "score": 41
+},
+{
+"id": "042b24c1e8",
+"t": "2026-12-16T17:26:46.182734+00:00",
+"title": "Anthony Davis trade destinations: Which teams are likeliest to pull off a deal for the Wizards star?",
+"bbw": "NBA - Anthony Davis als finaler Baustein? Sixers denken wohl über Monster-Trade nach",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yahoo Sports",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 6,
+"C": 6
+},
+"score": 35
+},
+{
+"id": "a5255a700d",
+"t": "2026-12-16T17:26:46.182734+00:00",
+"title": "Jokic scores 30 before being ejected in Nuggets' win over Trail Blazers",
+"bbw": "Jokic und Morant ejected - Nuggets siegen in Portland",
+"feat": [
+"comp:NBA",
+"type:Sperre/Strafe",
+"src:theScore",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 14,
+"S": 10,
+"Q": 6,
+"C": 0
+},
+"score": 32
 }
 ]
