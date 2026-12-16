@@ -13881,5 +13881,48 @@
 "C": 0
 },
 "score": 29
+},
+{
+"id": "1a06e79fbe",
+"t": "2026-12-16T07:21:51.826131+00:00",
+"title": "Neuer Rekord für deutsche NBA-Hoffnung: Hannes Steinbach mit Mega-Zahlen in der G League",
+"bbw": "Hannes Steinbach nicht zu stoppen - Nächste Gala in der G-League für deutschen Rookie",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:SPOX",
+"ger:Deutschland-Bezug",
+"ger:Hannes Steinbach",
+"ger:Steinbach"
+],
+"parts": {
+"G": 26,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 42
+},
+{
+"id": "3dfdf008da",
+"t": "2026-12-16T07:21:51.826131+00:00",
+"title": "Damian Lillard examiné par la commission médicale de la NBA pour un possible nouveau caillot sanguin",
+"bbw": "NBA - Thrombose-Verdacht: Damian Lillard wehrt sich - muss aber weiter pausieren",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:L'Équipe (Basket)"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 25
 }
 ]
