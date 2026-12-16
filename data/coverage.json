@@ -14705,5 +14705,72 @@
 "C": 15
 },
 "score": 30
+},
+{
+"id": "46cacabfbd",
+"t": "2026-12-16T15:59:32.413811+00:00",
+"title": "Nikola Jokic questions NBA officials after controversial ejection for Ja Morant clash",
+"bbw": "NBA - Morant reagiert auf Keilerei mit Jokic: \"Hat mich gepackt, als wenn ich seiner kleiner Sohn wäre\"",
+"feat": [
+"comp:NBA",
+"type:Kontroverse",
+"src:Yahoo Sports",
+"star:Jokic",
+"star:Jokić",
+"star:Ja Morant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 6,
+"C": 15
+},
+"score": 69
+},
+{
+"id": "bcc50e9a4d",
+"t": "2026-12-16T15:59:32.413811+00:00",
+"title": "76ers Have Emerged as Fascinating Trade Destination for Anthony Davis—But Would It Make Any Sense?",
+"bbw": "NBA - Anthony Davis als finaler Baustein? Sixers denken wohl über Monster-Trade nach",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Sports Illustrated",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 28
+},
+{
+"id": "05a02124f1",
+"t": "2026-12-16T15:59:32.413811+00:00",
+"title": "Patada en los testículos y bofetón: ¡Jokic y Ja Morant se atizan en una pelea salvaje!",
+"bbw": "NBA - Morant reagiert auf Keilerei mit Jokic: \"Hat mich gepackt, als wenn ich seiner kleiner Sohn wäre\"",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Mundo Deportivo (Baloncesto)",
+"star:Jokic",
+"star:Jokić",
+"star:Ja Morant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 5,
+"C": 0
+},
+"score": 27
 }
 ]
