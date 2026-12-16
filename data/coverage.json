@@ -14596,5 +14596,26 @@
 "C": 10
 },
 "score": 32
+},
+{
+"id": "4f441e364a",
+"t": "2026-12-16T14:34:22.724657+00:00",
+"title": "NBA: Dirk Nowitzki erhält eigenen Kinofilm: Casting startet jetzt!",
+"bbw": "Dirk Nowitzki bekommt eigenen Kinofilm",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Sport Bild",
+"ger:Nowitzki"
+],
+"parts": {
+"G": 30,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 6,
+"C": 0
+},
+"score": 52
 }
 ]
