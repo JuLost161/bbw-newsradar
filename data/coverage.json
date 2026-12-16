@@ -14232,5 +14232,26 @@
 "C": 6
 },
 "score": 25
+},
+{
+"id": "978026ab6c",
+"t": "2026-12-16T10:48:43.180448+00:00",
+"title": "Franz Wagner profitiert von einem Novum in seiner Karriere - und einem neuen \"maßgeschneiderten\" System",
+"bbw": "\"Es ist maßgeschneidert\": Franz Wagner erklärt Leistungsexplosion bei den Orlando Magic in dieser Saison",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:SPOX",
+"ger:Franz Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 39
 }
 ]
