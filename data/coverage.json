@@ -15139,5 +15139,26 @@
 "C": 10
 },
 "score": 39
+},
+{
+"id": "b68542f584",
+"t": "2026-12-16T21:40:14.134386+00:00",
+"title": "Nervenstark im Schlussviertel: Eurocup: Ratiopharm Ulm schlägt Bosna Sarajevo",
+"bbw": "Highlights von KK Bosna BH Telecom - ratiopharm Ulm",
+"feat": [
+"comp:EuroCup/BCL/FEC",
+"type:Meldung",
+"src:sportschau.de",
+"ger:ratiopharm ulm"
+],
+"parts": {
+"G": 25,
+"K": 8,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 6
+},
+"score": 26
 }
 ]
