@@ -13797,5 +13797,68 @@
 "C": 6
 },
 "score": 26
+},
+{
+"id": "2257d02b0b",
+"t": "2026-12-16T06:41:36.674203+00:00",
+"title": "Damian Lillard denies rumors of blood clot in calf: 'It's been frustrating'",
+"bbw": "NBA - Thrombose-Verdacht: Damian Lillard wehrt sich - muss aber weiter pausieren",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:The Athletic"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 10,
+"C": 15
+},
+"score": 40
+},
+{
+"id": "c6623fb89e",
+"t": "2026-12-16T06:41:36.674203+00:00",
+"title": "Bayern stuns Real Madrid in last-second EuroLeague thriller",
+"bbw": "Zehn Dreier von Obst und Thiemann: Bayern gelingt Sensation in Madrid",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:TalkBasket",
+"ger:Andreas Obst",
+"ger:FC Bayern",
+"ger:Obst"
+],
+"parts": {
+"G": 30,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 5,
+"C": 15
+},
+"score": 32
+},
+{
+"id": "f1ac4710ad",
+"t": "2026-12-16T06:41:36.674203+00:00",
+"title": "Damian Lillard Being Assessed By Fitness-To-Play Panel",
+"bbw": "NBA - Thrombose-Verdacht: Damian Lillard wehrt sich - muss aber weiter pausieren",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Hoops Rumors"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 6
+},
+"score": 28
 }
 ]
