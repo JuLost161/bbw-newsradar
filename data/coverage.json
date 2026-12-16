@@ -14358,5 +14358,50 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "4c8ae7b736",
+"t": "2026-12-16T12:23:44.986894+00:00",
+"title": "Jokic demands answers after ejection: “Want to know what I did”",
+"bbw": "NBA - Morant reagiert auf Keilerei mit Jokic: \"Hat mich gepackt, als wenn ich seiner kleiner Sohn wäre\"",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:Eurohoops",
+"star:Jokic",
+"star:Jokić",
+"star:Ja Morant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 10,
+"Q": 8,
+"C": 15
+},
+"score": 67
+},
+{
+"id": "7be5974786",
+"t": "2026-12-16T12:23:44.986894+00:00",
+"title": "Devin Booker addresses a potential trade from the Phoenix Suns",
+"bbw": "\"Möchte eine Meisterschaft gewinnen\": Booker heizt eigene Trade-Gerüchte an",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BasketNews.com",
+"ger:Moritz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 36,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 10
+},
+"score": 36
 }
 ]
