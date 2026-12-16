@@ -5078,11 +5078,11 @@
 },
 "gleague-401914701": {
 "datum": "2026-12-16",
-"gs": 24.3,
+"gs": 26.7,
 "pts": 22,
 "comp": "G League",
 "team": "Greensboro Swarm",
-"text": "22 Pkt, 11 Reb, 3 Ast, 11/15 FG, 0/2 Dreier in 21 Min."
+"text": "22 Pkt, 12 Reb, 4 Ast, 11/15 FG, 0/2 Dreier in 26 Min."
 }
 },
 "Isaac Bonga": {
@@ -5502,11 +5502,11 @@
 },
 "espn-mens-college-basketball-401922057": {
 "datum": "2026-12-16",
-"gs": 18.8,
-"pts": 16,
+"gs": 19.8,
+"pts": 18,
 "comp": "NCAA",
 "team": "Radford Highlanders",
-"text": "16 Pkt, 8 Reb, 2 Ast, 3 Stl, 6/8 FG, 3/5 Dreier in 19 Min."
+"text": "18 Pkt, 8 Reb, 2 Ast, 3 Stl, 6/8 FG, 3/5 Dreier in 20 Min."
 }
 },
 "Davi Remagen": {
@@ -6055,7 +6055,7 @@
 "2026-12-13": 17,
 "2026-12-14": 13,
 "2026-12-15": 16,
-"2026-12-16": 14
+"2026-12-16": 15
 },
 "Jalen Brunson": {
 "2026-12-07": 5,
