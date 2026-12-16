@@ -5298,6 +5298,14 @@
 "comp": "Ausland",
 "team": "Recoletas Salud San Pablo Burgos",
 "text": "7 Pkt, 5 Reb, 1 Ast, 3/4 FG, 1/1 Dreier in 20 Min."
+},
+"el-U2026-145": {
+"datum": "2026-12-16",
+"gs": -0.7,
+"pts": 0,
+"comp": "EuroCup",
+"team": "RECOLETAS SALUD SAN PABLO BURGOS",
+"text": "0 Pkt, 0 Reb, 0 Ast, 0/1 FG, 0/1 Dreier in 01 Min."
 }
 },
 "Johann Grunloh": {
@@ -6065,11 +6073,11 @@
 },
 "el-U2026-150": {
 "datum": "2026-12-16",
-"gs": -0.4,
-"pts": 2,
+"gs": 0.5,
+"pts": 3,
 "comp": "EuroCup",
 "team": "UMANA REYER VENICE",
-"text": "2 Pkt, 4 Reb, 0 Ast, 1/2 FG, 0/1 Dreier in 14 Min."
+"text": "3 Pkt, 5 Reb, 0 Ast, 1/2 FG, 0/1 Dreier in 14 Min."
 }
 },
 "Tim Schneider": {
@@ -6087,7 +6095,7 @@
 "pts": 10,
 "comp": "EuroCup",
 "team": "TURK TELEKOM ANKARA",
-"text": "10 Pkt, 1 Reb, 0 Ast, 4/8 FG, 2/4 Dreier in 18 Min."
+"text": "10 Pkt, 1 Reb, 0 Ast, 4/8 FG, 2/4 Dreier in 19 Min."
 }
 },
 "Len Schoormann": {

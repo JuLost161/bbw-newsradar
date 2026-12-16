@@ -15031,5 +15031,27 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "6487c7b619",
+"t": "2026-12-16T19:01:18.677725+00:00",
+"title": "Jokic and Morant ejected after altercation",
+"bbw": "NBA - Morant reagiert auf Keilerei mit Jokic: \"Hat mich gepackt, als wenn ich seiner kleiner Sohn wäre\"",
+"feat": [
+"comp:NBA",
+"type:Sperre/Strafe",
+"src:NBC Sports",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 14,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 25
 }
 ]
