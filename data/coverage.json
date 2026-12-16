@@ -14813,5 +14813,28 @@
 "C": 10
 },
 "score": 36
+},
+{
+"id": "f2b71227bb",
+"t": "2026-12-16T16:38:40.977154+00:00",
+"title": "Blazers Ja Morant explains his side of scuffle with Nikola Jokic",
+"bbw": "Morant reagiert auf Keilerei mit Jokic: \"Hat mich gepackt, als wenn ich seiner kleiner Sohn wäre\"",
+"feat": [
+"comp:NBA",
+"type:Aufreger/Kurioses",
+"src:Yahoo Sports",
+"star:Jokic",
+"star:Jokić",
+"star:Ja Morant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 14,
+"S": 10,
+"Q": 6,
+"C": 0
+},
+"score": 41
 }
 ]
