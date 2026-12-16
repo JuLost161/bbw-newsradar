@@ -65,7 +65,8 @@
 "2026-12-13",
 "2026-12-14",
 "2026-12-15",
-"2026-12-16"
+"2026-12-16",
+"2026-12-17"
 ],
 "feat": [
 "typ:team",
@@ -86,7 +87,8 @@
 "2026-12-13",
 "2026-12-14",
 "2026-12-15",
-"2026-12-16"
+"2026-12-16",
+"2026-12-17"
 ],
 "feat": [
 "typ:person",
@@ -134,7 +136,8 @@
 "2026-12-13",
 "2026-12-14",
 "2026-12-15",
-"2026-12-16"
+"2026-12-16",
+"2026-12-17"
 ],
 "feat": [
 "typ:slide",
@@ -170,7 +173,8 @@
 "2026-12-13",
 "2026-12-14",
 "2026-12-15",
-"2026-12-16"
+"2026-12-16",
+"2026-12-17"
 ],
 "feat": [
 "typ:person",
@@ -193,7 +197,8 @@
 "2026-12-13",
 "2026-12-14",
 "2026-12-15",
-"2026-12-16"
+"2026-12-16",
+"2026-12-17"
 ],
 "feat": [
 "typ:team",
@@ -367,7 +372,8 @@
 "2026-12-13",
 "2026-12-14",
 "2026-12-15",
-"2026-12-16"
+"2026-12-16",
+"2026-12-17"
 ],
 "feat": [
 "typ:slide",
@@ -385,7 +391,8 @@
 "2026-12-11",
 "2026-12-12",
 "2026-12-13",
-"2026-12-16"
+"2026-12-16",
+"2026-12-17"
 ],
 "feat": [
 "typ:person",
@@ -417,7 +424,8 @@
 "2026-12-13",
 "2026-12-14",
 "2026-12-15",
-"2026-12-16"
+"2026-12-16",
+"2026-12-17"
 ],
 "feat": [
 "typ:person",
@@ -481,7 +489,8 @@
 "2026-12-13",
 "2026-12-14",
 "2026-12-15",
-"2026-12-16"
+"2026-12-16",
+"2026-12-17"
 ],
 "feat": [
 "typ:geschichte",
@@ -505,7 +514,8 @@
 "2026-12-11",
 "2026-12-12",
 "2026-12-15",
-"2026-12-16"
+"2026-12-16",
+"2026-12-17"
 ],
 "feat": [
 "typ:geschichte",
@@ -529,7 +539,8 @@
 "2026-12-11",
 "2026-12-12",
 "2026-12-13",
-"2026-12-16"
+"2026-12-16",
+"2026-12-17"
 ],
 "feat": [
 "typ:geschichte",
@@ -631,7 +642,8 @@
 "2026-12-11",
 "2026-12-12",
 "2026-12-15",
-"2026-12-16"
+"2026-12-16",
+"2026-12-17"
 ],
 "feat": [
 "typ:geschichte",
@@ -658,7 +670,8 @@
 "2026-12-13",
 "2026-12-14",
 "2026-12-15",
-"2026-12-16"
+"2026-12-16",
+"2026-12-17"
 ],
 "feat": [
 "typ:team",
@@ -688,7 +701,8 @@
 "2026-12-13",
 "2026-12-14",
 "2026-12-15",
-"2026-12-16"
+"2026-12-16",
+"2026-12-17"
 ],
 "feat": [
 "typ:team",
@@ -875,7 +889,8 @@
 "2026-12-13",
 "2026-12-14",
 "2026-12-15",
-"2026-12-16"
+"2026-12-16",
+"2026-12-17"
 ],
 "feat": [
 "typ:person",
@@ -1025,7 +1040,8 @@
 "2026-12-13",
 "2026-12-14",
 "2026-12-15",
-"2026-12-16"
+"2026-12-16",
+"2026-12-17"
 ],
 "feat": [
 "typ:person",
@@ -1048,7 +1064,8 @@
 "2026-12-13",
 "2026-12-14",
 "2026-12-15",
-"2026-12-16"
+"2026-12-16",
+"2026-12-17"
 ],
 "feat": [
 "typ:geschichte",
@@ -1251,7 +1268,8 @@
 "2026-12-13",
 "2026-12-14",
 "2026-12-15",
-"2026-12-16"
+"2026-12-16",
+"2026-12-17"
 ],
 "feat": [
 "typ:person",
@@ -1333,7 +1351,8 @@
 "2026-12-13",
 "2026-12-14",
 "2026-12-15",
-"2026-12-16"
+"2026-12-16",
+"2026-12-17"
 ],
 "feat": [
 "typ:slide",
@@ -1665,7 +1684,8 @@
 "tage": [
 "2026-12-14",
 "2026-12-15",
-"2026-12-16"
+"2026-12-16",
+"2026-12-17"
 ],
 "feat": [
 "typ:geschichte",
@@ -1860,7 +1880,8 @@
 "th-st-jamorant": {
 "tage": [
 "2026-12-15",
-"2026-12-16"
+"2026-12-16",
+"2026-12-17"
 ],
 "feat": [
 "typ:geschichte",
@@ -1880,7 +1901,8 @@
 "th-tm-milwaukeebucks-kr": {
 "tage": [
 "2026-12-15",
-"2026-12-16"
+"2026-12-16",
+"2026-12-17"
 ],
 "feat": [
 "typ:team",
@@ -2006,7 +2028,8 @@
 },
 "th-st-allstar": {
 "tage": [
-"2026-12-16"
+"2026-12-16",
+"2026-12-17"
 ],
 "feat": [
 "typ:geschichte",
@@ -2046,7 +2069,8 @@
 },
 "iv-ms-el-pts-de-johannes_thiemann-": {
 "tage": [
-"2026-12-16"
+"2026-12-16",
+"2026-12-17"
 ],
 "feat": [
 "typ:person",
@@ -2064,7 +2088,8 @@
 },
 "th-sl-1182513": {
 "tage": [
-"2026-12-16"
+"2026-12-16",
+"2026-12-17"
 ],
 "feat": [
 "typ:slide",
@@ -2122,7 +2147,8 @@
 },
 "th-st-bayernbasketball": {
 "tage": [
-"2026-12-16"
+"2026-12-16",
+"2026-12-17"
 ],
 "feat": [
 "typ:geschichte",
@@ -2142,7 +2168,8 @@
 },
 "th-ni-kicowardmit44gegen": {
 "tage": [
-"2026-12-16"
+"2026-12-16",
+"2026-12-17"
 ],
 "feat": [
 "typ:slide",
@@ -2163,7 +2190,8 @@
 },
 "th-ni-kiallstarvoting202": {
 "tage": [
-"2026-12-16"
+"2026-12-16",
+"2026-12-17"
 ],
 "feat": [
 "typ:slide",
@@ -2180,6 +2208,43 @@
 "tag:bbl|fmt:Slide"
 ],
 "titel": "All-Star-Voting 2027: Die Zwischenstände der Fanabstimmung"
+},
+"th-st-joelembiid": {
+"tage": [
+"2026-12-17"
+],
+"feat": [
+"typ:geschichte",
+"fmt:Kommentar",
+"star:Joel Embiid",
+"comp:NBA",
+"tag:werktag",
+"phase:hauptrunde",
+"phase:hauptrunde|typ:geschichte",
+"phase:hauptrunde|fmt:Kommentar",
+"phase:hauptrunde|comp:NBA",
+"news:heiss"
+],
+"titel": "Joel Embiid: Meinung zur Debatte"
+},
+"th-christiananderso-ana": {
+"tage": [
+"2026-12-17"
+],
+"feat": [
+"typ:person",
+"fmt:Analyse",
+"ger:Christian Anderson",
+"comp:NBA",
+"anlass",
+"form:stark",
+"tag:werktag",
+"phase:hauptrunde",
+"phase:hauptrunde|typ:person",
+"phase:hauptrunde|fmt:Analyse",
+"phase:hauptrunde|comp:NBA"
+],
+"titel": "Christian Anderson: Was hinter der Entwicklung steckt"
 }
 },
 "quote": {
@@ -2190,8 +2255,8 @@
 },
 "comp:EuroLeague": {
 "erschienen": 2,
-"nicht": 4,
-"quote": 0.33
+"nicht": 5,
+"quote": 0.29
 },
 "comp:NBA": {
 "erschienen": 5,
@@ -2230,8 +2295,8 @@
 },
 "typ:team": {
 "erschienen": 4,
-"nicht": 5,
-"quote": 0.44
+"nicht": 6,
+"quote": 0.4
 }
 },
 "entschieden": {
@@ -2242,7 +2307,7 @@
 "typ:team",
 "fmt:Analyse"
 ],
-"t": 1797461786
+"t": 1797462887
 },
 "wk50-01": {
 "k": "erschienen",
@@ -2251,7 +2316,7 @@
 "typ:team",
 "fmt:Feature"
 ],
-"t": 1797461786
+"t": 1797462887
 },
 "wk50-02": {
 "k": "erschienen",
@@ -2260,7 +2325,7 @@
 "typ:team",
 "fmt:Feature"
 ],
-"t": 1797461786
+"t": 1797462887
 },
 "wk50-03": {
 "k": "erschienen",
@@ -2270,7 +2335,7 @@
 "fmt:Slide",
 "fmt:Slide-Update"
 ],
-"t": 1797461786
+"t": 1797462887
 },
 "wk50-04": {
 "k": "erschienen",
@@ -2279,7 +2344,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1797461786
+"t": 1797462887
 },
 "wk50-06": {
 "k": "erschienen",
@@ -2289,7 +2354,7 @@
 "fmt:Slide",
 "fmt:Slide-Update"
 ],
-"t": 1797461786
+"t": 1797462887
 },
 "wk50-07": {
 "k": "erschienen",
@@ -2298,7 +2363,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1797461786
+"t": 1797462887
 },
 "wk50-09": {
 "k": "erschienen",
@@ -2307,7 +2372,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1797461786
+"t": 1797462887
 },
 "wk50-05": {
 "k": "erschienen",
@@ -2316,7 +2381,7 @@
 "typ:geschichte",
 "fmt:Analyse"
 ],
-"t": 1797461786
+"t": 1797462887
 },
 "wk50-08": {
 "k": "liegen geblieben",
@@ -2325,7 +2390,7 @@
 "typ:person",
 "fmt:Kommentar"
 ],
-"t": 1797461786
+"t": 1797462887
 },
 "wk50-14": {
 "k": "erschienen",
@@ -2334,7 +2399,7 @@
 "typ:team",
 "fmt:Analyse"
 ],
-"t": 1797461786
+"t": 1797462887
 },
 "wk50-10": {
 "k": "liegen geblieben",
@@ -2343,7 +2408,7 @@
 "typ:team",
 "fmt:Analyse"
 ],
-"t": 1797461786
+"t": 1797462887
 },
 "wk50-11": {
 "k": "liegen geblieben",
@@ -2352,7 +2417,7 @@
 "typ:person",
 "fmt:Feature"
 ],
-"t": 1797461786
+"t": 1797462887
 },
 "wk50-12": {
 "k": "liegen geblieben",
@@ -2361,7 +2426,7 @@
 "typ:slide",
 "fmt:Slide"
 ],
-"t": 1797461786
+"t": 1797462887
 },
 "wk50-13": {
 "k": "liegen geblieben",
@@ -2370,7 +2435,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1797461786
+"t": 1797462887
 },
 "wk50-15": {
 "k": "liegen geblieben",
@@ -2379,7 +2444,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1797461786
+"t": 1797462887
 },
 "wk50-16": {
 "k": "liegen geblieben",
@@ -2388,7 +2453,7 @@
 "typ:person",
 "fmt:Feature"
 ],
-"t": 1797461786
+"t": 1797462887
 },
 "wk50-17": {
 "k": "liegen geblieben",
@@ -2397,7 +2462,7 @@
 "typ:slide",
 "fmt:Slide"
 ],
-"t": 1797461786
+"t": 1797462887
 },
 "auto-seo-el-E2026-153": {
 "k": "liegen geblieben",
@@ -2407,7 +2472,7 @@
 "comp:EuroLeague",
 "typ:team"
 ],
-"t": 1797461786
+"t": 1797462887
 },
 "wk50-18": {
 "k": "liegen geblieben",
@@ -2416,7 +2481,7 @@
 "typ:person",
 "fmt:Feature"
 ],
-"t": 1797461786
+"t": 1797462887
 },
 "wk50-20": {
 "k": "liegen geblieben",
@@ -2425,7 +2490,7 @@
 "typ:team",
 "fmt:Feature"
 ],
-"t": 1797461786
+"t": 1797462887
 },
 "wk50-21": {
 "k": "liegen geblieben",
@@ -2434,7 +2499,7 @@
 "typ:person",
 "fmt:Feature"
 ],
-"t": 1797461786
+"t": 1797462887
 },
 "wk50-22": {
 "k": "liegen geblieben",
@@ -2443,7 +2508,7 @@
 "typ:slide",
 "fmt:Slide"
 ],
-"t": 1797461786
+"t": 1797462887
 },
 "auto-nd-el-E2026-153": {
 "k": "liegen geblieben",
@@ -2453,7 +2518,7 @@
 "comp:EuroLeague",
 "typ:team"
 ],
-"t": 1797461786
+"t": 1797462887
 },
 "wk50-23": {
 "k": "liegen geblieben",
@@ -2462,7 +2527,7 @@
 "typ:slide",
 "fmt:Slide"
 ],
-"t": 1797461786
+"t": 1797462887
 },
 "wk50-24": {
 "k": "liegen geblieben",
@@ -2471,7 +2536,7 @@
 "typ:slide",
 "fmt:Slide"
 ],
-"t": 1797461786
+"t": 1797462887
 },
 "pmxdlss0tpqu": {
 "k": "liegen geblieben",
@@ -2481,7 +2546,17 @@
 "comp:NBA",
 "typ:team"
 ],
-"t": 1797461786
+"t": 1797462887
+},
+"auto-seo-el-E2026-166": {
+"k": "liegen geblieben",
+"feat": [
+"typ:seo",
+"fmt:SEO",
+"comp:EuroLeague",
+"typ:team"
+],
+"t": 1797462887
 }
 },
 "kontext": {
