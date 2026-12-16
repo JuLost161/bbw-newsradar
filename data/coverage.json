@@ -14684,5 +14684,26 @@
 "C": 6
 },
 "score": 26
+},
+{
+"id": "03b695b31d",
+"t": "2026-12-16T15:30:11.434372+00:00",
+"title": "Victor Wembanyama Takes Over Late as Spurs Rally Past Cavaliers",
+"bbw": "\"Sick from Vic\": Wemby-Gala in der Schlussphase sichert Spurs-Sieg bei den Cavs",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:Yahoo Sports",
+"star:Wembanyama"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 8,
+"S": 10,
+"Q": 6,
+"C": 15
+},
+"score": 30
 }
 ]
