@@ -14772,5 +14772,46 @@
 "C": 0
 },
 "score": 27
+},
+{
+"id": "3060493425",
+"t": "2026-12-16T16:18:30.388799+00:00",
+"title": "NBA rumors: Warriors would trade Draymond Green before Jimmy Butler; Knicks 'aggressive' in big-man pursuit",
+"bbw": "Davis als finaler Baustein? Sixers denken wohl über Monster-Trade nach",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:CBS Sports NBA",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 7,
+"C": 15
+},
+"score": 70
+},
+{
+"id": "f48758aa89",
+"t": "2026-12-16T16:18:30.388799+00:00",
+"title": "Knicks aggressivi sul mercato NBA: quattro giocatori nel mirino di New York",
+"bbw": "Knicks offenbar auf der Suche nach Verstärkung fündig geworden",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Pianeta Basket"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 10
+},
+"score": 36
 }
 ]
