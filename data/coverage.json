@@ -14617,5 +14617,72 @@
 "C": 0
 },
 "score": 52
+},
+{
+"id": "0176aad3d2",
+"t": "2026-12-16T15:09:55.115476+00:00",
+"title": "NBA stars Ja Morant & Nikola Jokic facing punishment after on-court brawl",
+"bbw": "NBA - Morant reagiert auf Keilerei mit Jokic: \"Hat mich gepackt, als wenn ich seiner kleiner Sohn wäre\"",
+"feat": [
+"comp:NBA",
+"type:Aufreger/Kurioses",
+"src:Yahoo Sports",
+"star:Jokic",
+"star:Jokić",
+"star:Ja Morant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 14,
+"S": 10,
+"Q": 6,
+"C": 15
+},
+"score": 46
+},
+{
+"id": "4434a28aff",
+"t": "2026-12-16T15:09:55.115476+00:00",
+"title": "Les Denver Nuggets s'imposent à Portland dans un final tendu, marqué par l'expulsion de Nikola Jokic et Ja Morant",
+"bbw": "NBA - Morant reagiert auf Keilerei mit Jokic: \"Hat mich gepackt, als wenn ich seiner kleiner Sohn wäre\"",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:L'Équipe (Basket)",
+"star:Jokic",
+"star:Jokić",
+"star:Ja Morant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 6
+},
+"score": 30
+},
+{
+"id": "86a4f0a980",
+"t": "2026-12-16T15:09:55.115476+00:00",
+"title": "The Bounce: Is James Harden to blame for Cavaliers' flop?",
+"bbw": "Basketball-NBA: James Harden und das Ende einer Ära - für ihn und die Cleveland Cavaliers",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Athletic",
+"star:James Harden"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 7,
+"Q": 10,
+"C": 6
+},
+"score": 26
 }
 ]
