@@ -516,5 +516,32 @@
   "added": [],
   "removed": [],
   "changed": []
+ },
+ {
+  "day": "2026-12-17",
+  "at": "2026-12-17T00:32+01:00",
+  "comments": 61,
+  "grades": 126,
+  "covered": 218,
+  "findings": [
+   "Alles mit Nowitzki, Schröder, Theis und Hartenstein lag erneut deutlich zu niedrig, während reine Videos, Live-Ticker, Vorberichte und Statistik-Seiten auch mit deutschem Spieler gestrichen werden.",
+   "Starke O-Töne von Legenden und Persönlichkeiten (Iverson, Tony Allen, Michael Jordan) lagen 13 bis 27 Punkte zu niedrig; Tony Allens Wembanyama-Kritik war der meistgelesene Artikel des Tages.",
+   "Ligapolitik und Hintergründe wie Eigentümerwechsel bei den Lakers, Rechte-Quoten und NBA Europe bekamen Note 1 bis 2, obwohl das Radar sie nur im Mittelfeld sah.",
+   "Kuriose und außergewöhnliche Geschichten (Patty Mills sitzt in den USA fest, Fan-Sturz in Cleveland, Stromausfall in der EuroLeague) werden gut benotet und umgesetzt.",
+   "Mehrere Themen wurden nur gestrichen, weil sie veraltet waren (Player of the Week, Seawolves-Transfer, Theis-Strafe) – Aktualität entscheidet oft mehr als das Thema selbst."
+  ],
+  "added": [
+   {
+    "points": -10.0,
+    "reason": "Die Regionalzeitung liefert auch Lokalthemen ohne Basketball-Bezug (Theater Trier wurde gestrichen); NBA-Meldungen mit deutschem Bezug wie die Wagner-Brüder wur"
+   }
+  ],
+  "removed": [
+   {
+    "points": -10.0,
+    "reason": "Die Regionalzeitung liefert auch Lokalthemen ohne Basketball-Bezug (Theater Trier wurde gestrichen)."
+   }
+  ],
+  "changed": []
  }
 ]

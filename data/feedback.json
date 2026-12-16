@@ -9035,6 +9035,36 @@
 "removed": null,
 "reasons": null,
 "ki": null
+},
+{
+"mid": "umg-sug-th-tm-philadelphia76ers-kr",
+"t": 1797464216,
+"id": "th-tm-philadelphia76ers-kr",
+"kind": "thema",
+"grade": 4,
+"label": null,
+"comment": "",
+"feat": [
+"typ:team",
+"fmt:Analyse",
+"team:Philadelphia 76ers",
+"comp:NBA",
+"lage:krise",
+"tag:werktag",
+"phase:hauptrunde",
+"tag:euroleague",
+"phase:hauptrunde|typ:team",
+"phase:hauptrunde|fmt:Analyse",
+"phase:hauptrunde|comp:NBA",
+"tag:euroleague|fmt:Analyse"
+],
+"parts": {},
+"title": "Vier Niederlagen in Folge: Wie ernst ist der Knick bei den Sixers?",
+"score": null,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
 }
 ]
 }

@@ -131,7 +131,7 @@
   ],
   "unless": [],
   "points": 15.0,
-  "reason": "Postgame-Videos enthalten O-Töne. Bei für uns relevanten Teams wie den Magic (Sean Sweeney) bekamen sie Note 2 und lagen rund 30 Punkte zu niedrig.",
+  "reason": "Postgame-Videos enthalten O-Töne. Bei für uns relevanten Teams wie den Magic (Sean Sweeney) oder den Hornets (Christian Anderson, umgesetzt) sind sie relevant.",
   "kind": "news"
  },
  {
@@ -303,7 +303,7 @@
    "ger:Hartenstein"
   ],
   "points": -9.0,
-  "reason": "Spielzusammenfassungen ohne deutschen Bezug bekommen durchweg Note 5, auch mit Stars (Wizards/Davis gegen Knicks lag 16 Punkte zu hoch). Ausnahme Wembanyama: Se",
+  "reason": "Spielzusammenfassungen ohne deutschen Bezug bekommen durchweg Note 5, auch mit Stars (Wizards/Davis gegen Knicks lag 16 Punkte zu hoch).",
   "kind": "news"
  },
  {
@@ -373,10 +373,12 @@
   "unless": [
    "title:Gladiators",
    "title:Basketball",
-   "title:BBL"
+   "title:BBL",
+   "title:NBA",
+   "ger:*"
   ],
   "points": -10.0,
-  "reason": "Die Regionalzeitung liefert auch Lokalthemen ohne Basketball-Bezug (Theater Trier wurde gestrichen).",
+  "reason": "Die Regionalzeitung liefert auch Lokalthemen ohne Basketball-Bezug (Theater Trier wurde gestrichen); NBA-Meldungen mit deutschem Bezug wie die Wagner-Brüder wur",
   "kind": "news"
  },
  {
@@ -436,7 +438,7 @@
    "title:Highlights"
   ],
   "points": 15.0,
-  "reason": "Nowitzki-Artikel sind die mit Abstand meistgelesenen (Rang 1 und 2), ein Nowitzki-Zitat bekam Note 1 und lag trotzdem 38 Punkte zu niedrig.",
+  "reason": "Nowitzki-Artikel sind die mit Abstand meistgelesenen (Rang 1 und 2), ein Nowitzki-Zitat bekam Note 1 und lag trotzdem 38 Punkte zu niedrig; der Kinofilm wurde a",
   "kind": "news"
  },
  {
@@ -522,7 +524,7 @@
    "title:dunk"
   ],
   "points": 6.0,
-  "reason": "Tristan-da-Silva-Geschichten liefen bei den Lesern stark (Rang 3 mit Banes Lob, Rang 7 und 9 mit seinem Lob für Franz Wagner); sein Ankle Breaker gegen LeBron w",
+  "reason": "Tristan-da-Silva-Geschichten liefen bei den Lesern stark (Rang 3 mit Banes Lob, Rang 7 und 9 mit seinem Lob für Franz Wagner).",
   "kind": "news"
  },
  {
@@ -535,7 +537,7 @@
    "title:dunk"
   ],
   "points": 6.0,
-  "reason": "Christian Anderson wurde als 'deutsches Dilemma der Hornets' neben Schröder umgesetzt; Naz Reids Forderung an ihn lief unter den meistgelesenen Artikeln.",
+  "reason": "Christian Anderson wurde mehrfach umgesetzt (Hornets-Siegesserie, Schröders Lob); Naz Reids Forderung an ihn lief unter den meistgelesenen Artikeln.",
   "kind": "news"
  },
  {

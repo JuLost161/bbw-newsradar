@@ -5720,6 +5720,14 @@
 "comp": "NCAA",
 "team": "UT Martin Skyhawks",
 "text": "18 Pkt, 6 Reb, 3 Ast, 3 Stl, 6/13 FG, 4/8 Dreier in 32 Min."
+},
+"espn-mens-college-basketball-401917180": {
+"datum": "2026-12-16",
+"gs": 0.0,
+"pts": 0,
+"comp": "NCAA",
+"team": "UT Martin Skyhawks",
+"text": "0 Pkt, 0 Reb, 0 Ast, 0/0 FG in 2 Min."
 }
 },
 "Johann Grünloh": {
@@ -6306,7 +6314,7 @@
 "2026-12-14": 9,
 "2026-12-15": 24,
 "2026-12-16": 34,
-"2026-12-17": 17
+"2026-12-17": 19
 },
 "Wemby": {
 "2026-12-07": 1,
@@ -6513,7 +6521,7 @@
 "2026-12-14": 1,
 "2026-12-15": 4,
 "2026-12-16": 7,
-"2026-12-17": 3
+"2026-12-17": 4
 },
 "Tristan da Silva": {
 "2026-12-07": 2,
@@ -6998,6 +7006,9 @@
 },
 "Kevin Garnett": {
 "2026-12-16": 1,
+"2026-12-17": 1
+},
+"Nelson Weidemann": {
 "2026-12-17": 1
 }
 },
