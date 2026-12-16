@@ -1,5 +1,5 @@
 {
-"since": 1797358671,
+"since": 1797407988,
 "events": [
 {
 "mid": "DINpQE36fc2r",
@@ -8910,6 +8910,37 @@
 "title": "Giannis: Einordnung der Lage",
 "score": null,
 "done": null,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "haHPJAbpxdaa",
+"t": 1797407988,
+"id": "1a7992feb2",
+"kind": "news",
+"grade": null,
+"label": null,
+"comment": "",
+"feat": [
+"comp:NBA",
+"type:Sperre/Strafe",
+"src:The Athletic",
+"star:Jokic",
+"star:Jokić",
+"star:Ja Morant"
+],
+"parts": {
+"G": 0.0,
+"K": 15.0,
+"T": 14.0,
+"S": 10.0,
+"Q": 10.0,
+"C": 15.0
+},
+"title": "Nikola Jokić, Ja Morant ejected for fourth-quarter fight in Nuggets-Trail Blazers game",
+"score": 85,
+"done": true,
 "removed": null,
 "reasons": null,
 "ki": null

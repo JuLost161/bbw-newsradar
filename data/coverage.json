@@ -13991,5 +13991,50 @@
 "C": 10
 },
 "score": 26
+},
+{
+"id": "0ec2adea0e",
+"t": "2026-12-16T08:02:25.861755+00:00",
+"title": "Basketball-Euroleague: Sechs Dreier von Obst – FC Bayern überrascht bei Real Madrid - Sport",
+"bbw": "Zehn Dreier von Obst und Thiemann: Bayern gelingt Sensation in Madrid",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:SZ.de",
+"ger:Andreas Obst",
+"ger:Bayern Munich",
+"ger:FC Bayern",
+"ger:Obst"
+],
+"parts": {
+"G": 30,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 15
+},
+"score": 34
+},
+{
+"id": "1e54bf189f",
+"t": "2026-12-16T08:02:25.861755+00:00",
+"title": "Basketballer feiern Europa-Coup: Real Madrid verglüht im Dreierhagel von Bayern-Star Obst",
+"bbw": "Zehn Dreier von Obst und Thiemann: Bayern gelingt Sensation in Madrid",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:n-tv.de",
+"ger:Obst"
+],
+"parts": {
+"G": 28,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 26
 }
 ]
