@@ -14253,5 +14253,47 @@
 "C": 0
 },
 "score": 39
+},
+{
+"id": "6e3cd44edd",
+"t": "2026-12-16T11:09:01.790298+00:00",
+"title": "New Anthony Davis Rumors Reveal Which Warriors Star Is 'Most Likely' to Be Traded in Potential Deal",
+"bbw": "NBA - Anthony Davis als finaler Baustein? Sixers denken wohl über Monster-Trade nach",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Bleacher Report",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 7,
+"C": 15
+},
+"score": 60
+},
+{
+"id": "17d3289645",
+"t": "2026-12-16T11:09:01.790298+00:00",
+"title": "Vorm BBL-Duell in Jena: Bayern gelingt Sensation in der Euroleague",
+"bbw": "Zehn Dreier von Obst und Thiemann: Bayern gelingt Sensation in Madrid",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:Sport Bild",
+"ger:BBL"
+],
+"parts": {
+"G": 22,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 6,
+"C": 0
+},
+"score": 27
 }
 ]
