@@ -6057,11 +6057,11 @@
 },
 "el-U2026-150": {
 "datum": "2026-12-16",
-"gs": 1.6,
+"gs": 0.9,
 "pts": 0,
 "comp": "EuroCup",
 "team": "UMANA REYER VENICE",
-"text": "0 Pkt, 3 Reb, 0 Ast, 0/0 FG in 01 Min."
+"text": "0 Pkt, 3 Reb, 0 Ast, 0/1 FG, 0/1 Dreier in 03 Min."
 }
 },
 "Tim Schneider": {
@@ -6075,11 +6075,11 @@
 },
 "el-U2026-150": {
 "datum": "2026-12-16",
-"gs": -0.7,
+"gs": -1.4,
 "pts": 0,
 "comp": "EuroCup",
 "team": "TURK TELEKOM ANKARA",
-"text": "0 Pkt, 0 Reb, 0 Ast, 0/1 FG, 0/1 Dreier in 01 Min."
+"text": "0 Pkt, 0 Reb, 0 Ast, 0/2 FG, 0/1 Dreier in 04 Min."
 }
 },
 "Len Schoormann": {
