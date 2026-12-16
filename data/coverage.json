@@ -14190,5 +14190,47 @@
 "C": 0
 },
 "score": 27
+},
+{
+"id": "29499fc126",
+"t": "2026-12-16T10:10:49.581159+00:00",
+"title": "Suns’ Devin Booker Discusses Trade Speculation",
+"bbw": "\"Möchte eine Meisterschaft gewinnen\": Booker heizt eigene Trade-Gerüchte an",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Hoops Rumors",
+"ger:Moritz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 36,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 6
+},
+"score": 36
+},
+{
+"id": "0536ced954",
+"t": "2026-12-16T10:10:49.581159+00:00",
+"title": "Devin Booker Reacts to Mock NBA Trades with Honest Quote in New Video After Making Suns History",
+"bbw": "\"Möchte eine Meisterschaft gewinnen\": Booker heizt eigene Trade-Gerüchte an",
+"feat": [
+"comp:NBA",
+"type:Aufreger/Kurioses",
+"src:Bleacher Report"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 14,
+"S": 0,
+"Q": 7,
+"C": 6
+},
+"score": 25
 }
 ]
