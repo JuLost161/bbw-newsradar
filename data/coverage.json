@@ -15095,5 +15095,27 @@
 "C": 0
 },
 "score": 29
+},
+{
+"id": "d3792379d7",
+"t": "2026-12-16T20:14:48.437496+00:00",
+"title": "Nick Nurse says 76ers aren't looking to trade Joel Embiid amid Anthony Davis rumor",
+"bbw": "NBA - Anthony Davis als finaler Baustein? Sixers denken wohl über Monster-Trade nach",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:ESPN",
+"star:Joel Embiid",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 9,
+"C": 6
+},
+"score": 38
 }
 ]
