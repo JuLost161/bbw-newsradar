@@ -14492,5 +14492,47 @@
 "C": 0
 },
 "score": 26
+},
+{
+"id": "a783784ef2",
+"t": "2026-12-16T13:31:01.431415+00:00",
+"title": "‘His Limbs Still Work,’ ‘(Joel) Embiid Can’t Do Nothing’ – NBA Champion Makes Ruthless Case for 76ers to Trade for Anthony Davis",
+"bbw": "Davis als finaler Baustein? Sixers denken wohl über Monster-Trade nach",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yahoo Sports",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 6,
+"C": 15
+},
+"score": 30
+},
+{
+"id": "4d62094798",
+"t": "2026-12-16T13:31:01.431415+00:00",
+"title": "Wembanyama's late show lifts Spurs to victory | Daily Sabah",
+"bbw": "\"Sick from Vic\": Wemby-Gala in der Schlussphase sichert Spurs-Sieg bei den Cavs",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:Daily Sabah",
+"star:Wembanyama"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 28
 }
 ]
