@@ -14036,5 +14036,27 @@
 "C": 0
 },
 "score": 26
+},
+{
+"id": "705ab295f1",
+"t": "2026-12-16T08:22:30.414506+00:00",
+"title": "Jokić the only untouchable Nugget as Murray’s name comes up in trade talks",
+"bbw": "NBA-Tradegerücht - Nach bisher enttäuschender Saison: Sind die Nuggets bereit Murray zu traden?",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Eurohoops",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 8,
+"C": 0
+},
+"score": 31
 }
 ]
