@@ -14576,5 +14576,25 @@
 "C": 6
 },
 "score": 25
+},
+{
+"id": "6ada699ab8",
+"t": "2026-12-16T14:14:11.154790+00:00",
+"title": "Damon Jones attempted to bribe Malik Beasley",
+"bbw": "Glücksspiel und versuchte Bestechung von Beasley: Ex-LeBron-Mitspieler muss sich vor Gericht verantworten",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:TalkBasket"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 5,
+"C": 10
+},
+"score": 32
 }
 ]
