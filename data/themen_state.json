@@ -5267,11 +5267,11 @@
 },
 "el-E2026-170": {
 "datum": "2026-12-16",
-"gs": -0.9,
+"gs": -0.6,
 "pts": 1,
 "comp": "EuroLeague",
 "team": "PANATHINAIKOS AKTOR ATHENS",
-"text": "1 Pkt, 1 Reb, 0 Ast, 0/2 FG, 0/1 Dreier in 10 Min."
+"text": "1 Pkt, 2 Reb, 0 Ast, 0/2 FG, 0/1 Dreier in 14 Min."
 }
 },
 "Christian Sengfelder": {
@@ -5309,11 +5309,11 @@
 },
 "el-U2026-145": {
 "datum": "2026-12-16",
-"gs": -1.0,
+"gs": -1.7,
 "pts": 4,
 "comp": "EuroCup",
 "team": "RECOLETAS SALUD SAN PABLO BURGOS",
-"text": "4 Pkt, 2 Reb, 0 Ast, 2/6 FG, 0/4 Dreier in 20 Min."
+"text": "4 Pkt, 2 Reb, 0 Ast, 2/7 FG, 0/5 Dreier in 23 Min."
 }
 },
 "Johann Grunloh": {
@@ -5621,11 +5621,11 @@
 },
 "el-E2026-170": {
 "datum": "2026-12-16",
-"gs": 3.9,
-"pts": 8,
+"gs": 8.2,
+"pts": 10,
 "comp": "EuroLeague",
 "team": "CRVENA ZVEZDA MERIDIANBET BELGRADE",
-"text": "8 Pkt, 2 Reb, 1 Ast, 3/6 FG, 2/4 Dreier in 08 Min."
+"text": "10 Pkt, 4 Reb, 3 Ast, 4/7 FG, 2/4 Dreier in 15 Min."
 }
 },
 "David Krämer": {
@@ -5647,11 +5647,11 @@
 },
 "el-E2026-170": {
 "datum": "2026-12-16",
-"gs": 3.6,
-"pts": 5,
+"gs": 6.6,
+"pts": 8,
 "comp": "EuroLeague",
 "team": "CRVENA ZVEZDA MERIDIANBET BELGRADE",
-"text": "5 Pkt, 0 Reb, 0 Ast, 1/2 FG, 1/1 Dreier in 05 Min."
+"text": "8 Pkt, 1 Reb, 1 Ast, 2/4 FG, 2/3 Dreier in 12 Min."
 }
 },
 "Mathieu Grujicic": {
