@@ -14919,5 +14919,117 @@
 "C": 15
 },
 "score": 52
+},
+{
+"id": "f9172d690d",
+"t": "2026-12-16T18:41:22.127373+00:00",
+"title": "Victor Wembanyama makes history vs. Cavaliers with feat not seen in 42 years",
+"bbw": "\"Sick from Vic\": Wemby-Gala in der Schlussphase sichert Spurs-Sieg bei den Cavs",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:BasketNews.com",
+"star:Wembanyama"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 8,
+"C": 15
+},
+"score": 67
+},
+{
+"id": "1a7992feb2",
+"t": "2026-12-16T18:41:22.127373+00:00",
+"title": "Nikola Jokić, Ja Morant ejected for fourth-quarter fight in Nuggets-Trail Blazers game",
+"bbw": "Morant reagiert auf Keilerei mit Jokic: \"Hat mich gepackt, als wenn ich seiner kleiner Sohn wäre\"",
+"feat": [
+"comp:NBA",
+"type:Sperre/Strafe",
+"src:The Athletic",
+"star:Jokic",
+"star:Jokić",
+"star:Ja Morant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 14,
+"S": 10,
+"Q": 10,
+"C": 15
+},
+"score": 48
+},
+{
+"id": "df17aa47fd",
+"t": "2026-12-16T18:41:22.127373+00:00",
+"title": "Jokic and Morant Altercation Leads to Ejections",
+"bbw": "Morant reagiert auf Keilerei mit Jokic: \"Hat mich gepackt, als wenn ich seiner kleiner Sohn wäre\"",
+"feat": [
+"comp:NBA",
+"type:Aufreger/Kurioses",
+"src:Yahoo Sports",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 14,
+"S": 10,
+"Q": 6,
+"C": 6
+},
+"score": 39
+},
+{
+"id": "e3c332d731",
+"t": "2026-12-16T18:41:22.127373+00:00",
+"title": "Nikola Jokic has 1 burning question after Ja Morant altercation",
+"bbw": "Morant reagiert auf Keilerei mit Jokic: \"Hat mich gepackt, als wenn ich seiner kleiner Sohn wäre\"",
+"feat": [
+"comp:NBA",
+"type:Aufreger/Kurioses",
+"src:USA Today",
+"star:Jokic",
+"star:Jokić",
+"star:Ja Morant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 14,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 32
+},
+{
+"id": "34e1c3ea12",
+"t": "2026-12-16T18:41:22.127373+00:00",
+"title": "Scintille tra Nikola Jokic e Ja Morant: entrambi espulsi nel finale di Portland-Denver (video)",
+"bbw": "Morant reagiert auf Keilerei mit Jokic: \"Hat mich gepackt, als wenn ich seiner kleiner Sohn wäre\"",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Pianeta Basket",
+"star:Jokic",
+"star:Jokić",
+"star:Ja Morant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 25
 }
 ]
