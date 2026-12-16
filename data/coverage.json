@@ -13734,5 +13734,47 @@
 "C": 0
 },
 "score": 18
+},
+{
+"id": "566b1fc7cb",
+"t": "2026-12-16T05:22:33.326917+00:00",
+"title": "How Wendell Carter Jr.'s Versatility Drained Embiid, LeBron, 76ers",
+"bbw": "NBA - Magic-Gala ohne Franz Wagner: Orlando zerlegt LeBron James und die Philadelphia 76ers",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:Sports Illustrated",
+"star:LeBron"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 33
+},
+{
+"id": "e656025046",
+"t": "2026-12-16T05:22:33.326917+00:00",
+"title": "Unterfranken: Casting-Aufruf für Kinofilm über Dirk Nowitzki",
+"bbw": "Dirk Nowitzki bekommt eigenen Kinofilm",
+"feat": [
+"comp:Sonstiges",
+"type:Meldung",
+"src:Charivari Würzburg",
+"ger:Nowitzki"
+],
+"parts": {
+"G": 30,
+"K": 3,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 25
 }
 ]
