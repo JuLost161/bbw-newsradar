@@ -4906,6 +4906,34 @@
 "datum": "2026-12-15",
 "typ": "Article",
 "text": "Die Portland Trail Blazers müssen möglicherweise noch länger auf Damian Lillard verzichten. Beim 36-Jährigen besteht erneut der Verdacht auf eine Thrombose, weshalb sich mittlerweile auch ein medizinisches Expertengremium der NBA mit dem Fall beschäftigt."
+},
+{
+"url": "https://www.basketball-world.news/artikel/olympiakos-beendet-pariser-serie-valencia-gewinnt-topspiel-hapoel-kriselt-weiter-1281443",
+"title": "Olympiakos beendet Pariser Serie - Valencia gewinnt Topspiel, Hapoel kriselt weiter",
+"datum": "2026-12-15",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/videos/highlights-von-skyliners-frankfurt-london-lions-1281515",
+"title": "Highlights von Skyliners Frankfurt - London Lions",
+"datum": "2026-12-15",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/videos/highlights-von-rostock-seawolves-le-mans-sarthe-basket-1281519",
+"title": "Highlights von Rostock Seawolves - Le Mans Sarthe Basket",
+"datum": "2026-12-15",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/videos/highlights-von-real-madrid-bayern-muenchen-1281522",
+"title": "Highlights von Real Madrid - Bayern München",
+"datum": "2026-12-16",
+"typ": "Article",
+"text": ""
 }
 ],
 "spiele": {
@@ -5033,6 +5061,14 @@
 "comp": "G League",
 "team": "Greensboro Swarm",
 "text": "20 Pkt, 14 Reb, 1 Ast, 9/11 FG in 36 Min."
+},
+"gleague-401914701": {
+"datum": "2026-12-16",
+"gs": 13.8,
+"pts": 14,
+"comp": "G League",
+"team": "Greensboro Swarm",
+"text": "14 Pkt, 5 Reb, 1 Ast, 7/10 FG, 0/1 Dreier in 8 Min."
 }
 },
 "Isaac Bonga": {
@@ -5449,6 +5485,14 @@
 "comp": "NCAA",
 "team": "Radford Highlanders",
 "text": "10 Pkt, 4 Reb, 1 Ast, 3/13 FG, 1/4 Dreier in 30 Min."
+},
+"espn-mens-college-basketball-401922057": {
+"datum": "2026-12-16",
+"gs": 5.3,
+"pts": 5,
+"comp": "NCAA",
+"team": "Radford Highlanders",
+"text": "5 Pkt, 4 Reb, 0 Ast, 2/3 FG, 1/2 Dreier in 6 Min."
 }
 },
 "Davi Remagen": {
@@ -6044,7 +6088,8 @@
 "2026-12-12": 11,
 "2026-12-13": 11,
 "2026-12-14": 10,
-"2026-12-15": 8
+"2026-12-15": 8,
+"2026-12-16": 1
 },
 "Steinbach": {
 "2026-12-07": 1,
@@ -6107,7 +6152,7 @@
 "2026-12-13": 7,
 "2026-12-14": 8,
 "2026-12-15": 10,
-"2026-12-16": 7
+"2026-12-16": 10
 },
 "Hartenstein": {
 "2026-12-07": 1
@@ -6250,7 +6295,7 @@
 "2026-12-13": 9,
 "2026-12-14": 1,
 "2026-12-15": 16,
-"2026-12-16": 13
+"2026-12-16": 14
 },
 "Gilgeous-Alexander": {
 "2026-12-07": 1,
@@ -6395,7 +6440,7 @@
 "2026-12-13": 1,
 "2026-12-14": 1,
 "2026-12-15": 6,
-"2026-12-16": 6
+"2026-12-16": 7
 },
 "Seawolves": {
 "2026-12-08": 1,

@@ -13611,5 +13611,46 @@
 "C": 0
 },
 "score": 28
+},
+{
+"id": "7e829e9338",
+"t": "2026-12-16T00:14:27.044107+00:00",
+"title": "Hornets Postgame | Christian Anderson Jr. - 12/14/26 | Charlotte Hornets",
+"bbw": "Anderson brandheiß: Hornets feiern zweiten Sieg in Serie",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NBA.com",
+"ger:Christian Anderson"
+],
+"parts": {
+"G": 26,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 15
+},
+"score": 33
+},
+{
+"id": "ff5b368444",
+"t": "2026-12-16T00:14:27.044107+00:00",
+"title": "Evan Fournier, après la victoire de l'Olympiakos en Euroligue : « Rentrer à Paris me fait du bien »",
+"bbw": "Olympiakos beendet Pariser Serie - Valencia gewinnt Topspiel, Hapoel kriselt weiter",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:L'Équipe (Basket)"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 20
 }
 ]
