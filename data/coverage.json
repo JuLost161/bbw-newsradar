@@ -13924,5 +13924,72 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "2e6e0de80b",
+"t": "2026-12-16T07:46:23.893645+00:00",
+"title": "NBA Roundup: Wemby’s 15 straight lifts Spurs, Jokic ejected in Nuggets win",
+"bbw": "NBA - Wemby-Show im Schlussviertel: San Antonio Spurs verschärfen Krise der Cleveland Cavaliers",
+"feat": [
+"comp:NBA",
+"type:Sperre/Strafe",
+"src:Eurohoops",
+"star:Wembanyama",
+"star:Wemby",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 14,
+"S": 10,
+"Q": 8,
+"C": 15
+},
+"score": 71
+},
+{
+"id": "f3da48da81",
+"t": "2026-12-16T07:46:23.893645+00:00",
+"title": "Spurs: Mitch Johnson esalta Wembanyama e Castle dopo la vittoria contro Cleveland",
+"bbw": "NBA - Wemby-Show im Schlussviertel: San Antonio Spurs verschärfen Krise der Cleveland Cavaliers",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Pianeta Basket",
+"star:Wembanyama"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 30
+},
+{
+"id": "c7e9bab616",
+"t": "2026-12-16T07:46:23.893645+00:00",
+"title": "Top 50 NBA trade candidates of the 2027 deadline: Anthony Davis, Joel Embiid, Paul George and more",
+"bbw": "NBA - Anthony Davis als finaler Baustein? Sixers denken wohl über Monster-Trade nach",
+"feat": [
+"comp:NBA",
+"type:Meinung",
+"src:CBS Sports NBA",
+"star:Joel Embiid",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 3,
+"S": 8,
+"Q": 7,
+"C": 10
+},
+"score": 26
 }
 ]
