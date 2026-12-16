@@ -4873,13 +4873,6 @@
 "text": "Die Skyliners Frankfurt haben am 10. Spieltag im EuroCup in einer dramatischen Schlussphase gegen die London Lions verloren. Dabei lagen die Gäste zeitweise mehrmals zweistellig vorne, das Comeback der Hessen blieb unbelohnt."
 },
 {
-"url": "bbw:1281445",
-"title": "Zehn Dreier von Obst und Thiemann: Bayern gelingt Sensation in Madrid",
-"datum": "2026-12-15",
-"typ": "FixtureReport",
-"text": "Ausgerechnet bei Real Madrid hat der FC Bayern München ein offensives Feuerwerk abgebrannt und die Negativserie in der EuroLeague beendet. Angeführt von den beiden überragenden Weltmeistern Andreas Obst und Johannes Thiemann feierten die Münchner einen überraschenden 100:99-Auswärtssieg."
-},
-{
 "url": "bbw:1281453",
 "title": "Crockett entscheidet packenden Krimi für Rostock",
 "datum": "2026-12-15",
@@ -4929,13 +4922,6 @@
 "text": "Die Portland Trail Blazers müssen möglicherweise noch länger auf Damian Lillard verzichten. Beim 36-Jährigen besteht erneut der Verdacht auf eine Thrombose, weshalb sich mittlerweile auch ein medizinisches Expertengremium der NBA mit dem Fall beschäftigt."
 },
 {
-"url": "bbw:1281515",
-"title": "Highlights von Skyliners Frankfurt - London Lions",
-"datum": "2026-12-15",
-"typ": "VideoTeaser",
-"text": "Die Highlights des Spiels Skyliners Frankfurt gegen London Lions (Eurocup 2026/27, 10. Spieltag)."
-},
-{
 "url": "bbw:1281519",
 "title": "Highlights von Rostock Seawolves - Le Mans Sarthe Basket",
 "datum": "2026-12-15",
@@ -4943,11 +4929,95 @@
 "text": "Die Highlights des Spiels Rostock Seawolves gegen Le Mans Sarthe Basket (Eurocup 2026/27, 10. Spieltag)."
 },
 {
-"url": "bbw:1281522",
-"title": "Highlights von Real Madrid - Bayern München",
+"url": "bbw:1281445",
+"title": "Zehn Dreier von Obst und Thiemann: Bayern gelingt Sensation in Madrid",
+"datum": "2026-12-16",
+"typ": "FixtureReport",
+"text": "Ausgerechnet bei Real Madrid hat der FC Bayern München ein offensives Feuerwerk abgebrannt und die Negativserie in der EuroLeague beendet. Angeführt von den beiden überragenden Weltmeistern Andreas Obst und Johannes Thiemann feierten die Münchner einen überraschenden 100:99-Auswärtssieg."
+},
+{
+"url": "bbw:1281515",
+"title": "War das wirklich ein Foul? Skyliners verlieren bitter in den Schlusssekunden",
 "datum": "2026-12-16",
 "typ": "VideoTeaser",
-"text": "Die Highlights des Spiels Real Madrid gegen Bayern München (Eurol. 2026/27, 17. Spieltag)."
+"text": "Die Skyliners Frankfurt kassieren gegen die London Lions eine denkbar knappe Niederlage, weil drei Sekunden vor Schluss ein höchst umstrittenes Foul gepfiffen wird und Judah Mintz den möglichen Buzzerbeater verpasst."
+},
+{
+"url": "bbw:1281522",
+"title": "18 Dreier und ganz viel Zittern am Ende: Thiemann lässt Bayern in Madrid jubeln",
+"datum": "2026-12-16",
+"typ": "VideoTeaser",
+"text": "Der FC Bayern München gewinnt überraschend bei Real Madrid und das gelingt dank einer überragenden Dreierquote. Am Ende ist dann auch noch ein wenig Glück im Spiel."
+},
+{
+"url": "bbw:1281528",
+"title": "Wemby-Show im Schlussviertel: Spurs verschärfen Krise der Cavs",
+"datum": "2026-12-16",
+"typ": "FixtureReport",
+"text": "Victor Wembanyama hat die San Antonio Spurs mit einer weiteren Gala zu einem Sieg bei den Cleveland Cavaliers geführt. Der Franzose trägt sein Team im vierten Viertel fast im Alleingang und fügt so den Cavs eine weitere Niederlage zu."
+},
+{
+"url": "https://www.basketball-world.news/artikel/die-harden-falle-wie-die-cavs-sich-selbst-in-eine-sackgasse-manoevrierten-1281452",
+"title": "Die Harden-Falle: Wie die Cavs sich selbst in eine Sackgasse manövrierten",
+"datum": "2026-12-16",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/keine-gemeinsamen-weihnachten-fuer-wagner-brueder-1281535",
+"title": "Keine gemeinsamen Weihnachten für Wagner-Brüder",
+"datum": "2026-12-16",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/thrombose-verdacht-lillard-wehrt-sich-muss-aber-weiter-pausieren-1281538",
+"title": "Thrombose-Verdacht: Lillard wehrt sich - muss aber weiter pausieren",
+"datum": "2026-12-16",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/videos/hoffentlich-gibt-das-einen-boost-bayern-nach-der-real-ueberraschung-1281546",
+"title": "\"Hoffentlich gibt das einen Boost\": Bayern nach der Real-Überraschung",
+"datum": "2026-12-16",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/nach-bisher-enttaeuschender-saison-sind-die-nuggets-bereit-murray-zu-traden-1281550",
+"title": "Nach bisher enttäuschender Saison: Sind die Nuggets bereit Murray zu traden?",
+"datum": "2026-12-16",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/es-ist-massgeschneidert-wagner-erklaert-leistungsexplosion-in-dieser-saison-1281577",
+"title": "\"Es ist maßgeschneidert\": Wagner erklärt Leistungsexplosion in dieser Saison",
+"datum": "2026-12-16",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/morant-reagiert-auf-keilerei-mit-jokic-hat-mich-gepackt-als-wenn-ich-seiner-kleiner-sohn-waere-1281617",
+"title": "Morant reagiert auf Keilerei mit Jokic: \"Hat mich gepackt, als wenn ich seiner kleiner Sohn wäre\"",
+"datum": "2026-12-16",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/gluecksspiel-und-versuchte-bestechung-von-beasley-ex-lebron-mitspieler-muss-sich-vor-gericht-verantworten-1281647",
+"title": "Glücksspiel und versuchte Bestechung von Beasley: Ex-LeBron-Mitspieler muss sich vor Gericht verantworten",
+"datum": "2026-12-16",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/europaeische-teams-im-nba-cup-welche-aenderungen-das-mit-sich-bringen-wuerde-1281665",
+"title": "Europäische Teams im NBA Cup? Welche Änderungen das mit sich bringen würde",
+"datum": "2026-12-16",
+"typ": "Article",
+"text": ""
 }
 ],
 "spiele": {

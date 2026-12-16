@@ -14403,5 +14403,94 @@
 "C": 10
 },
 "score": 36
+},
+{
+"id": "1ecebd3336",
+"t": "2026-12-16T12:44:12.985659+00:00",
+"title": "Team World awaits Giannis, Wemby, Doncic, Jokic in All-Star Game",
+"bbw": "NBA gibt Format für All-Star-Game 2027 bekannt",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Eurohoops",
+"star:Doncic",
+"star:Dončić",
+"star:Wembanyama",
+"star:Wemby",
+"star:Jokic",
+"star:Jokić",
+"star:Giannis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 8,
+"C": 15
+},
+"score": 61
+},
+{
+"id": "b034fa5a4b",
+"t": "2026-12-16T12:44:12.985659+00:00",
+"title": "Feds: Damon Jones tried to bribe Malik Beasley, used info from Ty Lue without coach’s knowledge",
+"bbw": "Glücksspiel und versuchte Bestechung von Beasley: Ex-LeBron-Mitspieler muss sich vor Gericht verantworten",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Athletic"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 10,
+"C": 15
+},
+"score": 32
+},
+{
+"id": "eb46298cb8",
+"t": "2026-12-16T12:44:12.985659+00:00",
+"title": "Jokic non ci sta dopo l'espulsione con Morant: «Voglio sapere cosa ho fatto»",
+"bbw": "Morant reagiert auf Keilerei mit Jokic: \"Hat mich gepackt, als wenn ich seiner kleiner Sohn wäre\"",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Pianeta Basket",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 29
+},
+{
+"id": "53bb86b93a",
+"t": "2026-12-16T12:44:12.985659+00:00",
+"title": "How European franchises could reshape an expanded NBA Cup",
+"bbw": "Europäische Teams im NBA Cup? Welche Änderungen das mit sich bringen würde",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:Eurohoops"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 0,
+"Q": 8,
+"C": 0
+},
+"score": 26
 }
 ]
