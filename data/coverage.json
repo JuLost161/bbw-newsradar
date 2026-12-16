@@ -15202,5 +15202,26 @@
 "C": 10
 },
 "score": 25
+},
+{
+"id": "34396145a3",
+"t": "2026-12-16T23:52:29.539217+00:00",
+"title": "Ja Morant ejected during fourth quarter Tuesday",
+"bbw": "Jokic und Morant ejected - Nuggets siegen in Portland",
+"feat": [
+"comp:NBA",
+"type:Sperre/Strafe",
+"src:NBC Sports",
+"star:Ja Morant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 14,
+"S": 7,
+"Q": 4,
+"C": 0
+},
+"score": 28
 }
 ]
