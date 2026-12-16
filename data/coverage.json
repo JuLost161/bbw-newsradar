@@ -14058,5 +14058,137 @@
 "C": 0
 },
 "score": 31
+},
+{
+"id": "8e124c801c",
+"t": "2026-12-16T08:54:35.204655+00:00",
+"title": "Außerirdische Schlussphase und Novum für Wembanyama - Jokic fliegt nach Rangelei raus",
+"bbw": "NBA Nikola Jokic und Ja Morant ejected - Denver Nuggets siegen in Portland",
+"feat": [
+"comp:NBA",
+"type:Aufreger/Kurioses",
+"src:SPOX",
+"star:Wembanyama",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 14,
+"S": 10,
+"Q": 4,
+"C": 15
+},
+"score": 72
+},
+{
+"id": "46bfeb8c5b",
+"t": "2026-12-16T08:54:35.204655+00:00",
+"title": "Coward drops career-high 44 points vs. Warriors",
+"bbw": "NBA Roundup: 40 Curry-Punkte reichen nicht, Randle mit Gamewinner, Lakers zittern erneut",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:NBC Sports"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 4,
+"C": 15
+},
+"score": 52
+},
+{
+"id": "534f4fccfa",
+"t": "2026-12-16T08:54:35.204655+00:00",
+"title": "\"It's designed for guys like me\" – Franz Wagner reveals what the Magic changed to unlock the best basketball of his career",
+"bbw": "\"Es ist maßgeschneidert\": Franz Wagner erklärt Leistungsexplosion bei den Orlando Magic in dieser Saison",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:Basketball Network",
+"ger:Franz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 6,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 36
+},
+{
+"id": "7b8c687a80",
+"t": "2026-12-16T08:54:35.204655+00:00",
+"title": "\"Das hat dann zur Eskalation geführt\": Nikola Jokic und Ja Morant liefern sich wilden NBA-Fight",
+"bbw": "NBA Nikola Jokic und Ja Morant ejected - Denver Nuggets siegen in Portland",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:SPOX",
+"star:Jokic",
+"star:Jokić",
+"star:Ja Morant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 34
+},
+{
+"id": "c84478c50a",
+"t": "2026-12-16T08:54:35.204655+00:00",
+"title": "Denver passa a Portland con 30 punti di Jokic: quarta sconfitta consecutiva per i Blazers",
+"bbw": "NBA Nikola Jokic und Ja Morant ejected - Denver Nuggets siegen in Portland",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Pianeta Basket",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 29
+},
+{
+"id": "b1e4fc8754",
+"t": "2026-12-16T08:54:35.204655+00:00",
+"title": "76ers news: Joel Embiid struggles as Anthony Davis trade rumors swirl",
+"bbw": "NBA - Anthony Davis als finaler Baustein? Sixers denken wohl über Monster-Trade nach",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:ClutchPoints",
+"star:Joel Embiid",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 27
 }
 ]
