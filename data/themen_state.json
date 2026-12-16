@@ -4873,6 +4873,13 @@
 "text": "Die Skyliners Frankfurt haben am 10. Spieltag im EuroCup in einer dramatischen Schlussphase gegen die London Lions verloren. Dabei lagen die Gäste zeitweise mehrmals zweistellig vorne, das Comeback der Hessen blieb unbelohnt."
 },
 {
+"url": "bbw:1281445",
+"title": "Zehn Dreier von Obst und Thiemann: Bayern gelingt Sensation in Madrid",
+"datum": "2026-12-15",
+"typ": "FixtureReport",
+"text": "Ausgerechnet bei Real Madrid hat der FC Bayern München ein offensives Feuerwerk abgebrannt und die Negativserie in der EuroLeague beendet. Angeführt von den beiden überragenden Weltmeistern Andreas Obst und Johannes Thiemann feierten die Münchner einen überraschenden 100:99-Auswärtssieg."
+},
+{
 "url": "bbw:1281453",
 "title": "Crockett entscheidet packenden Krimi für Rostock",
 "datum": "2026-12-15",
@@ -4922,18 +4929,25 @@
 "text": "Die Portland Trail Blazers müssen möglicherweise noch länger auf Damian Lillard verzichten. Beim 36-Jährigen besteht erneut der Verdacht auf eine Thrombose, weshalb sich mittlerweile auch ein medizinisches Expertengremium der NBA mit dem Fall beschäftigt."
 },
 {
+"url": "bbw:1281515",
+"title": "Highlights von Skyliners Frankfurt - London Lions",
+"datum": "2026-12-15",
+"typ": "VideoTeaser",
+"text": "Die Highlights des Spiels Skyliners Frankfurt gegen London Lions (Eurocup 2026/27, 10. Spieltag)."
+},
+{
+"url": "bbw:1281519",
+"title": "Highlights von Rostock Seawolves - Le Mans Sarthe Basket",
+"datum": "2026-12-15",
+"typ": "VideoTeaser",
+"text": "Die Highlights des Spiels Rostock Seawolves gegen Le Mans Sarthe Basket (Eurocup 2026/27, 10. Spieltag)."
+},
+{
 "url": "https://www.basketball-world.news/slideshow/das-zuschauerranking-der-nba-diese-teams-locken-die-meisten-fans-an-1281156",
 "title": "Das Zuschauerranking der NBA: Diese Teams locken die meisten Fans an",
 "datum": "2026-12-16",
 "typ": "Slideshow",
 "text": "Welche NBA-Teams begrüßen bei ihren Heimspielen die meisten Zuschauer? Das Ranking basiert auf dem durchschnittlichen Besuch in der Saison 2026/27. Die offizielle Kapazität der jeweiligen Arena steht zum Vergleich in Klammern."
-},
-{
-"url": "bbw:1281445",
-"title": "Zehn Dreier von Obst und Thiemann: Bayern gelingt Sensation in Madrid",
-"datum": "2026-12-16",
-"typ": "FixtureReport",
-"text": "Ausgerechnet bei Real Madrid hat der FC Bayern München ein offensives Feuerwerk abgebrannt und die Negativserie in der EuroLeague beendet. Angeführt von den beiden überragenden Weltmeistern Andreas Obst und Johannes Thiemann feierten die Münchner einen überraschenden 100:99-Auswärtssieg."
 },
 {
 "url": "https://www.basketball-world.news/artikel/die-harden-falle-wie-die-cavs-sich-selbst-in-eine-sackgasse-manoevrierten-1281452",
@@ -4950,25 +4964,11 @@
 "text": "Erst zum zweiten Mal in der EuroLeague-Geschichte hat der FC Bayern München bei Real Madrid gewonnen. Neben der herausragenden Trefferquote von Downtown lieferte der Sensationssieg einige interessante Erkenntnisse für das Team von Anton Gavel. Vor allem Johannes Thiemann kam dabei eine Schlüsselroll"
 },
 {
-"url": "bbw:1281515",
-"title": "War das wirklich ein Foul? Skyliners verlieren bitter in den Schlusssekunden",
-"datum": "2026-12-16",
-"typ": "VideoTeaser",
-"text": "Die Skyliners Frankfurt kassieren gegen die London Lions eine denkbar knappe Niederlage, weil drei Sekunden vor Schluss ein höchst umstrittenes Foul gepfiffen wird und Judah Mintz den möglichen Buzzerbeater verpasst."
-},
-{
-"url": "bbw:1281519",
-"title": "Crockett wild zum Sieg: Seawolves jubeln dank Buzzerbeater",
-"datum": "2026-12-16",
-"typ": "VideoTeaser",
-"text": "Was für ein wildes Spiel - und ein entsprechendes Ende. Die Rostock Seawolves siegen dank T.J. Crockett, der einen schweren Buzzerbeater verwandelt."
-},
-{
 "url": "bbw:1281522",
-"title": "18 Dreier und ganz viel Zittern am Ende: Thiemann lässt Bayern in Madrid jubeln",
+"title": "Highlights von Real Madrid - Bayern München",
 "datum": "2026-12-16",
 "typ": "VideoTeaser",
-"text": "Dank einer überragenden Dreierquote gewinnt der FC Bayern München überraschend bei Real Madrid. Am Ende ist dann auch noch ein wenig Glück im Spiel."
+"text": "Die Highlights des Spiels Real Madrid gegen Bayern München (Eurol. 2026/27, 17. Spieltag)."
 },
 {
 "url": "bbw:1281528",
@@ -5064,6 +5064,13 @@
 {
 "url": "https://www.basketball-world.news/videos/15-punkte-am-stueck-im-schlussviertel-wemby-von-lebron-inspiriert-1281635",
 "title": "15 Punkte am Stück im Schlussviertel: Wemby von LeBron inspiriert",
+"datum": "2026-12-16",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/warum-trades-heute-wahrscheinlicher-sind-als-im-kommenden-monat-1281702",
+"title": "Warum Trades heute wahrscheinlicher sind als im kommenden Monat",
 "datum": "2026-12-16",
 "typ": "Article",
 "text": ""
@@ -6614,7 +6621,8 @@
 "Anthony Edwards": {
 "2026-12-09": 1,
 "2026-12-10": 3,
-"2026-12-11": 2
+"2026-12-11": 2,
+"2026-12-16": 1
 },
 "Referee": {
 "2026-12-09": 8,
