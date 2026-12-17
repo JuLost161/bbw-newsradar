@@ -17193,5 +17193,66 @@
 "C": 6
 },
 "score": 27
+},
+{
+"id": "ae549b44fd",
+"t": "2026-12-17T15:43:54.998107+00:00",
+"title": "Celtics sign Brad Stevens to contract extension",
+"bbw": "NBA - Langfristige Verlängerung: Boston Celtics binden Brad Stevens",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:NBA.com"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 20,
+"S": 0,
+"Q": 8,
+"C": 15
+},
+"score": 39
+},
+{
+"id": "89a1f9dc36",
+"t": "2026-12-17T15:43:54.998107+00:00",
+"title": "Hornets' Christian Anderson: Drains four triples again in win",
+"bbw": "NBA - Charlotte Hornets siegen erneut mit starken Christian Anderson - Cooper Flagg dominiert, Wemby mit Blockparty",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:CBS Sports",
+"ger:Christian Anderson"
+],
+"parts": {
+"G": 26,
+"K": 15,
+"T": 8,
+"S": 0,
+"Q": 7,
+"C": 10
+},
+"score": 29
+},
+{
+"id": "dd3c91d984",
+"t": "2026-12-17T15:43:54.998107+00:00",
+"title": "Brad Stevens, président des opérations basket des Boston Celtics, prolongé sur plusieurs saisons",
+"bbw": "NBA - Langfristige Verlängerung: Boston Celtics binden Brad Stevens",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:L'Équipe (Basket)"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 25
 }
 ]
