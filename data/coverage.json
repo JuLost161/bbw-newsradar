@@ -16266,5 +16266,47 @@
 "C": 6
 },
 "score": 25
+},
+{
+"id": "cc5ab74ea2",
+"t": "2026-12-17T10:26:28.458185+00:00",
+"title": "EuroLeague fines Olympiacos, Panathinaikos and Partizan",
+"bbw": "EuroLeague - Nick Weiler-Babb und David Krämer entzaubern Panathinaikos um Isaac Bonga",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:Eurohoops"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 15
+},
+"score": 36
+},
+{
+"id": "6db5058752",
+"t": "2026-12-17T10:26:28.458185+00:00",
+"title": "LaMelo Ball’s eyes light up as he exposes Luka Doncic’s defense in Timberwolves’ loss",
+"bbw": "NBA - 31 Punkte in einem Viertel: Luka Doncic bricht Lakers-Rekord bei Comeback",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:Yahoo Sports",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 8,
+"S": 10,
+"Q": 6,
+"C": 6
+},
+"score": 31
 }
 ]
