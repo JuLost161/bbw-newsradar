@@ -17594,5 +17594,111 @@
 "C": 0
 },
 "score": 34
+},
+{
+"id": "fd9f07e966",
+"t": "2026-12-17T17:28:04.463118+00:00",
+"title": "Luka Doncic Breaks Kobe Bryant’s Record as Lakers Survive Timberwolves Comeback",
+"bbw": "Doncic mit Lakers-Rekord, Nowitzki mit dabei: Die besten Scorer in einem Viertel",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:roundtable.io",
+"star:Doncic",
+"star:Dončić",
+"star:Kobe Bryant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 30
+},
+{
+"id": "483357a09b",
+"t": "2026-12-17T17:28:04.463118+00:00",
+"title": "Luka Doncic signe un quart-temps historique et porte les Los Angeles Lakers face aux Minnesota Timberwolves",
+"bbw": "Doncic mit Lakers-Rekord, Nowitzki mit dabei: Die besten Scorer in einem Viertel",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:L'Équipe (Basket)",
+"star:Doncic",
+"star:Dončić",
+"star:Kobe Bryant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 20,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 27
+},
+{
+"id": "d090a6c007",
+"t": "2026-12-17T17:28:04.463118+00:00",
+"title": "Nuggets Trade Aaron Gordon To Clippers In Five-Player Deal",
+"bbw": "NBA Trade - Ende einer Ära: Denver Nuggets schicken Aaron Gordon zu den L.A. Clippers",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Hoops Rumors"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 0
+},
+"score": 25
+},
+{
+"id": "9d69cbc52c",
+"t": "2026-12-17T17:28:04.463118+00:00",
+"title": "The Bounce: The Nuggets make a win-win trade",
+"bbw": "Schmerzhafter Abschied: Warum die Nuggets vom Gordon-Trade dennoch profitieren",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:The Athletic"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 8,
+"S": 0,
+"Q": 10,
+"C": 0
+},
+"score": 23
+},
+{
+"id": "3e078714be",
+"t": "2026-12-17T17:28:04.463118+00:00",
+"title": "La NBA disputera un match de pré-saison chaque année au Qatar à partir de 2027 en partenariat avec QSI",
+"bbw": "NBA - Neue Partnerschaft mit Qatar Sports Investments: Preseason-Spiele künftig in Katar",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:L'Équipe (Basket)"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 20
 }
 ]
