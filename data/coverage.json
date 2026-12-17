@@ -15244,5 +15244,27 @@
 "C": 15
 },
 "score": 74
+},
+{
+"id": "3b225c6f79",
+"t": "2026-12-17T00:53:03.557866+00:00",
+"title": "REBOUND #8 – zum Heimspiel gegen ALBA BERLIN",
+"bbw": "Spieldaten | VET-CONCEPT Gladiators Trier vs. Alba Berlin | 7. Spieltag | BBL 2012/13",
+"feat": [
+"comp:BBL",
+"type:Meldung",
+"src:Basketball Löwen Braunschweig",
+"ger:ALBA BERLIN",
+"ger:Alba Berlin"
+],
+"parts": {
+"G": 28,
+"K": 14,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 40
 }
 ]

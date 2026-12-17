@@ -5149,11 +5149,11 @@
 },
 "espn-nba-401910121": {
 "datum": "2026-12-17",
-"gs": -3.9,
+"gs": -4.6,
 "pts": 0,
 "comp": "NBA",
 "team": "Orlando Magic",
-"text": "0 Pkt, 0 Reb, 0 Ast, 0/3 FG, 0/3 Dreier in 10 Min."
+"text": "0 Pkt, 0 Reb, 0 Ast, 0/4 FG, 0/4 Dreier in 13 Min."
 }
 },
 "Franz Wagner": {
@@ -5731,11 +5731,11 @@
 },
 "espn-mens-college-basketball-401917180": {
 "datum": "2026-12-16",
-"gs": 3.1,
-"pts": 8,
+"gs": 7.5,
+"pts": 10,
 "comp": "NCAA",
 "team": "UT Martin Skyhawks",
-"text": "8 Pkt, 2 Reb, 1 Ast, 3/8 FG, 1/2 Dreier in 18 Min."
+"text": "10 Pkt, 4 Reb, 3 Ast, 3/8 FG, 1/2 Dreier in 20 Min."
 }
 },
 "Johann Grünloh": {
@@ -6075,11 +6075,11 @@
 },
 "espn-nba-401910118": {
 "datum": "2026-12-17",
-"gs": 5.0,
+"gs": 3.2,
 "pts": 6,
 "comp": "NBA",
 "team": "Charlotte Hornets",
-"text": "6 Pkt, 1 Reb, 0 Ast, 2/3 FG, 2/3 Dreier in 2 Min."
+"text": "6 Pkt, 2 Reb, 0 Ast, 2/4 FG, 2/4 Dreier in 9 Min."
 }
 },
 "Ismet Akpinar": {
@@ -6382,7 +6382,7 @@
 "2026-12-14": 13,
 "2026-12-15": 18,
 "2026-12-16": 19,
-"2026-12-17": 12
+"2026-12-17": 14
 },
 "Franz Wagner": {
 "2026-12-07": 3,
@@ -6405,7 +6405,7 @@
 "2026-12-14": 32,
 "2026-12-15": 19,
 "2026-12-16": 35,
-"2026-12-17": 25
+"2026-12-17": 26
 },
 "Isaiah Hartenstein": {
 "2026-12-07": 2,
@@ -6418,7 +6418,7 @@
 "2026-12-14": 8,
 "2026-12-15": 10,
 "2026-12-16": 12,
-"2026-12-17": 12
+"2026-12-17": 13
 },
 "Hartenstein": {
 "2026-12-07": 1
