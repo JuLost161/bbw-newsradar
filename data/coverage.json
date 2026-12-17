@@ -16830,5 +16830,48 @@
 "C": 0
 },
 "score": 29
+},
+{
+"id": "1908ce6d37",
+"t": "2026-12-17T13:44:00.481464+00:00",
+"title": "Jokić ogolio probleme, Denver odmah reagovao! I to nije sve... Ovo je tek početak",
+"bbw": "NBA Nikola Jokic und Ja Morant ejected - Denver Nuggets siegen in Portland",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Mozzart Sport",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 26
+},
+{
+"id": "e3cbe5c68e",
+"t": "2026-12-17T13:44:00.481464+00:00",
+"title": "NBA trade rumors 2026-27: Dallas not talking Kyrie Irving trade, Warriors eyeing Anthony Davis",
+"bbw": "NBA - Trade-Gerüchte? Anthony Davis reagiert schmallippig",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Yahoo Sports",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 6,
+"C": 6
+},
+"score": 26
 }
 ]
