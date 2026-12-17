@@ -15987,5 +15987,69 @@
 "C": 0
 },
 "score": 28
+},
+{
+"id": "1be53d32dc",
+"t": "2026-12-17T07:43:36.047220+00:00",
+"title": "Spurs’ Stephon Castle notices clever new wrinkle in Victor Wembanyama’s game",
+"bbw": "Trotz 39-Punkte-Gala: Eine irre Serie von Victor Wembanyama reißt",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yahoo Sports",
+"star:Wembanyama"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 6,
+"C": 6
+},
+"score": 37
+},
+{
+"id": "51e12228c2",
+"t": "2026-12-17T07:43:36.047220+00:00",
+"title": "Vidéo : Doncic historique, victoire épique pour les Lakers",
+"bbw": "Doncic mit Lakers-Rekord, Nowitzki mit dabei: Die besten Scorer in einem Viertel",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:L'Équipe (Basket)",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 31
+},
+{
+"id": "636cbb6468",
+"t": "2026-12-17T07:43:36.047220+00:00",
+"title": "Darko Rajakovic on Victor Wembanyama’s impact on NBA",
+"bbw": "Trotz 39-Punkte-Gala: Eine irre Serie von Victor Wembanyama reißt",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:TalkBasket",
+"star:Wembanyama"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 5,
+"C": 0
+},
+"score": 30
 }
 ]
