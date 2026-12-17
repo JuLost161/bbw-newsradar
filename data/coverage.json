@@ -17890,5 +17890,28 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "92b8535871",
+"t": "2026-12-17T18:35:50.779009+00:00",
+"title": "Multa da 25mila dollari per Nikola Jokic e Ja Morant dopo lo scontro in Denver-Portland",
+"bbw": "Nur eine Geldstrafe? Strafe gegen Jokic und Morant bekanntgegeben",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Pianeta Basket",
+"star:Jokic",
+"star:Jokić",
+"star:Ja Morant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 32
 }
 ]
