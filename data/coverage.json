@@ -18189,5 +18189,135 @@
 "C": 0
 },
 "score": 26
+},
+{
+"id": "19f93a49dc",
+"t": "2026-12-17T21:21:06.618710+00:00",
+"title": "Warriors receive concerning Stephen Curry injury update, plan revealed",
+"bbw": "NBA, Golden State Warriors - Keine Chance mehr auf Award? Was Stephen Curry über erneuten Ausfall denkt",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:BasketNews.com",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 8,
+"C": 6
+},
+"score": 42
+},
+{
+"id": "31df3c96a4",
+"t": "2026-12-17T21:21:06.618710+00:00",
+"title": "Philadelphia 76ers Linked To Fresh Targets After Anthony Davis Trade News",
+"bbw": "Trade-Gerüchte? Davis reagiert schmallippig",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Yahoo Sports",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 6,
+"C": 6
+},
+"score": 40
+},
+{
+"id": "9f25a3221c",
+"t": "2026-12-17T21:21:06.618710+00:00",
+"title": "Moritz Wagner (knee) probable vs. Orlando",
+"bbw": "Moritz Wagner steigt nach Knieverletzung wieder ins Training ein",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NBC Sports",
+"ger:Moritz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 36,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 39
+},
+{
+"id": "00c1ffe713",
+"t": "2026-12-17T21:21:06.618710+00:00",
+"title": "Magic Announce Franz Wagner Injury Update Before Nets Game",
+"bbw": "Franz Wagner - Olympia-Gold oder NBA-Titel? Dieses Ziel steht für den DBB-Star ganz oben",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Athlon Sports",
+"ger:Franz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 16,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 32
+},
+{
+"id": "7295825df4",
+"t": "2026-12-17T21:21:06.618710+00:00",
+"title": "Shams: Stephen Curry (elbow) to play through pain",
+"bbw": "NBA, Golden State Warriors - Keine Chance mehr auf Award? Was Stephen Curry über erneuten Ausfall denkt",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NBC Sports",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 31
+},
+{
+"id": "cc302c7bbf",
+"t": "2026-12-17T21:21:06.618710+00:00",
+"title": "Insider Provides Update on Sixers-Wizards Trade Talks as Anthony Davis Breaks Silence on Rumors",
+"bbw": "Trade-Gerüchte? Davis reagiert schmallippig",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:BasketballNews.com",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 30
 }
 ]
