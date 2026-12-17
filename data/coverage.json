@@ -16619,5 +16619,91 @@
 "C": 0
 },
 "score": 27
+},
+{
+"id": "1b6e8b9377",
+"t": "2026-12-17T12:35:20.977188+00:00",
+"title": "Nicht nur Schröder schwärmt: Warum die Hornets dank Christian Anderson im Aufwind sind",
+"bbw": "NBA - Charlotte Hornets siegen erneut mit starken Christian Anderson - Cooper Flagg dominiert, Wemby mit Blockparty",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:SPOX",
+"ger:Christian Anderson",
+"ger:Schröder"
+],
+"parts": {
+"G": 32,
+"K": 15,
+"T": 6,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 32
+},
+{
+"id": "fbfe61f600",
+"t": "2026-12-17T12:35:20.977188+00:00",
+"title": "Şengün makes winning return as Doncic eclipses Kobe's Lakers record | Daily Sabah",
+"bbw": "Doncic mit Lakers-Rekord, Nowitzki mit dabei: Die besten Scorer in einem Viertel",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:Daily Sabah",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 31
+},
+{
+"id": "760c38d4c8",
+"t": "2026-12-17T12:35:20.977188+00:00",
+"title": "Dallas Mavericks: Kyrie Irving torna in campo nonostante la frattura al pollice",
+"bbw": "NBA - Charlotte Hornets siegen erneut mit starken Christian Anderson - Cooper Flagg dominiert, Wemby mit Blockparty",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Pianeta Basket"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 27
+},
+{
+"id": "b2381cd365",
+"t": "2026-12-17T12:35:20.977188+00:00",
+"title": "Après Nedovic, Malaga s'offre l'ancien lieutenant de Luka Doncic",
+"bbw": "NBA - 31 Punkte in einem Viertel: Luka Doncic bricht Lakers-Rekord bei Comeback",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BeBasket",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 25
 }
 ]
