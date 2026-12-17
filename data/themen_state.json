@@ -5214,6 +5214,20 @@
 "datum": "2026-12-17",
 "typ": "Slideshow",
 "text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/nach-ueblem-schreckmoment-barnes-offenbar-glimpflich-davongekommen-1281882",
+"title": "Nach üblem Schreckmoment: Barnes offenbar glimpflich davongekommen",
+"datum": "2026-12-17",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/meine-mutter-wuerde-mich-umbringen-warriors-rookie-trifft-nationalteam-entscheidung-1281886",
+"title": "\"Meine Mutter würde mich umbringen\": Warriors-Rookie trifft Nationalteam-Entscheidung",
+"datum": "2026-12-17",
+"typ": "Article",
+"text": ""
 }
 ],
 "spiele": {
@@ -6651,7 +6665,7 @@
 "2026-12-14": 6,
 "2026-12-15": 5,
 "2026-12-16": 1,
-"2026-12-17": 2
+"2026-12-17": 3
 },
 "Hannes Steinbach": {
 "2026-12-07": 1,
@@ -6699,7 +6713,7 @@
 "2026-12-14": 1,
 "2026-12-15": 16,
 "2026-12-16": 16,
-"2026-12-17": 6
+"2026-12-17": 8
 },
 "Gilgeous-Alexander": {
 "2026-12-07": 1,
@@ -6905,7 +6919,8 @@
 "2026-12-09": 1,
 "2026-12-11": 1,
 "2026-12-12": 1,
-"2026-12-16": 2
+"2026-12-16": 2,
+"2026-12-17": 1
 },
 "Salary Cap": {
 "2026-12-09": 2,

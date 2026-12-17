@@ -16093,5 +16093,92 @@
 "C": 10
 },
 "score": 28
+},
+{
+"id": "40a1693cbe",
+"t": "2026-12-17T08:43:56.393026+00:00",
+"title": "Wembanyama left stunned by gruesome Scottie Barnes injury",
+"bbw": "Trotz 39-Punkte-Gala: Eine irre Serie von Victor Wembanyama reißt",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:BasketNews.com",
+"star:Wembanyama"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 8,
+"C": 15
+},
+"score": 46
+},
+{
+"id": "91bf7d2922",
+"t": "2026-12-17T08:43:56.393026+00:00",
+"title": "Luka Dončić breaks Kobe Bryant's Lakers record with 31-point first quarter, finishes with 42 in win",
+"bbw": "Doncic mit Lakers-Rekord, Nowitzki mit dabei: Die besten Scorer in einem Viertel",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:Yahoo Sports",
+"star:Doncic",
+"star:Dončić",
+"star:Kobe Bryant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 6,
+"C": 10
+},
+"score": 42
+},
+{
+"id": "2b83971062",
+"t": "2026-12-17T08:43:56.393026+00:00",
+"title": "Lakers-Rekord: Doncic mit 31 Punkten im ersten Viertel",
+"bbw": "Doncic mit Lakers-Rekord, Nowitzki mit dabei: Die besten Scorer in einem Viertel",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:SPORT1",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 6,
+"C": 6
+},
+"score": 37
+},
+{
+"id": "a9b0b4bdea",
+"t": "2026-12-17T08:43:56.393026+00:00",
+"title": "Why did Pacers star Tyrese Haliburton leave the floor again?",
+"bbw": "NBA - Nächster bitterer Rückschlag: Tyrese Haliburton verletzt sich erneut",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:USA Today",
+"star:Haliburton"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 6,
+"Q": 4,
+"C": 0
+},
+"score": 25
 }
 ]
