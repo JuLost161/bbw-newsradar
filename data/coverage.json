@@ -15665,5 +15665,135 @@
 "C": 15
 },
 "score": 45
+},
+{
+"id": "fef78608b6",
+"t": "2026-12-17T07:03:59.594617+00:00",
+"title": "Lakers survive blowing another 20-point lead as Luka Doncic makes NBA history",
+"bbw": "NBA - 31 Punkte in einem Viertel: Luka Doncic bricht Lakers-Rekord bei Comeback",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:Yahoo Sports",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 6,
+"C": 0
+},
+"score": 37
+},
+{
+"id": "13d3c932d8",
+"t": "2026-12-17T07:03:59.594617+00:00",
+"title": "3 Biggest Keys For Cavaliers to Snap Losing Streak vs Magic",
+"bbw": "NBA - Heimfluch der Magic geht weiter: Orlando unterliegt kriselnden Cleveland Cavaliers",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yahoo Sports"
+],
+"parts": {
+"G": 14,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 6,
+"C": 10
+},
+"score": 36
+},
+{
+"id": "b0f14e026c",
+"t": "2026-12-17T07:03:59.594617+00:00",
+"title": "Luka Doncic da record: 31 punti in un quarto, vittoria Lakers in casa dei Timberwolves",
+"bbw": "NBA - 31 Punkte in einem Viertel: Luka Doncic bricht Lakers-Rekord bei Comeback",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:Pianeta Basket",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 33
+},
+{
+"id": "9da4136ab9",
+"t": "2026-12-17T07:03:59.594617+00:00",
+"title": "Les Denver Nuggets transfèrent Aaron Gordon aux Los Angeles Clippers et récupèrent Rui Hachimura pour épauler Nikola Jokic",
+"bbw": "NBA Trade - Ende einer Ära: Denver Nuggets schicken Aaron Gordon zu den L.A. Clippers",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:L'Équipe (Basket)",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 33
+},
+{
+"id": "e943da84bf",
+"t": "2026-12-17T07:03:59.594617+00:00",
+"title": "Luka Doncic scores historic 31 in first quarter as Lakers beat Wolves",
+"bbw": "NBA - 31 Punkte in einem Viertel: Luka Doncic bricht Lakers-Rekord bei Comeback",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:TalkBasket",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 5,
+"C": 0
+},
+"score": 32
+},
+{
+"id": "2ebf33dce5",
+"t": "2026-12-17T07:03:59.594617+00:00",
+"title": "Los Lakers asaltan Minnesota con un Doncic de récord: 31 puntos en el primer cuarto",
+"bbw": "NBA - 31 Punkte in einem Viertel: Luka Doncic bricht Lakers-Rekord bei Comeback",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Mundo Deportivo (Baloncesto)",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 5,
+"C": 0
+},
+"score": 30
 }
 ]
