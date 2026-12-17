@@ -16494,5 +16494,46 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "65c8c101d6",
+"t": "2026-12-17T11:21:56.059697+00:00",
+"title": "EuroLeague fines Olympiacos, Panathinaikos, Partizan and Pedro Martinez",
+"bbw": "EuroLeague - Nick Weiler-Babb und David Krämer entzaubern Panathinaikos um Isaac Bonga",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 15
+},
+"score": 35
+},
+{
+"id": "73c348fea4",
+"t": "2026-12-17T11:21:56.059697+00:00",
+"title": "La malchance ne quitte plus « Prince Hali » : le nouveau calvaire de Tyrese Haliburton",
+"bbw": "NBA - Nächster bitterer Rückschlag: Tyrese Haliburton verletzt sich erneut",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:L'Équipe (Basket)",
+"star:Haliburton"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 6,
+"Q": 4,
+"C": 0
+},
+"score": 29
 }
 ]
