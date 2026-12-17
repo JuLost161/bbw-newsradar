@@ -16180,5 +16180,48 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "73dc8df04c",
+"t": "2026-12-17T09:09:47.136477+00:00",
+"title": "Großes Sorgen um Tyrese Haliburton: Nächster Verletzungsschock beim NBA-Star",
+"bbw": "NBA - Nächster bitterer Rückschlag: Tyrese Haliburton verletzt sich erneut",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:SPOX",
+"star:Haliburton"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 6,
+"Q": 4,
+"C": 0
+},
+"score": 34
+},
+{
+"id": "22968f151f",
+"t": "2026-12-17T09:09:47.136477+00:00",
+"title": "Lakers upgrade Luka Doncic to available vs. Timberwolves",
+"bbw": "Doncic mit Lakers-Rekord, Nowitzki mit dabei: Die besten Scorer in einem Viertel",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ESPN",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 9,
+"C": 6
+},
+"score": 32
 }
 ]
