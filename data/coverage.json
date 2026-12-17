@@ -16725,5 +16725,89 @@
 "C": 15
 },
 "score": 38
+},
+{
+"id": "c0adab749e",
+"t": "2026-12-17T13:15:40.103328+00:00",
+"title": "Sixers' coach Nick Nurse addresses Joel Embiid trade rumors: 'We can't react to it'",
+"bbw": "NBA - Trade-Gerüchte? Anthony Davis reagiert schmallippig",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:The Athletic",
+"star:Joel Embiid"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 10,
+"C": 15
+},
+"score": 46
+},
+{
+"id": "f86c9e43d3",
+"t": "2026-12-17T13:15:40.103328+00:00",
+"title": "Austin Reaves gets All-Star backing from Lakers teammates Luka Doncic, Quentin Grimes after big game vs. Timberwolves",
+"bbw": "Doncic mit Lakers-Rekord, Nowitzki mit dabei: Die besten Scorer in einem Viertel",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yahoo Sports",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 6,
+"C": 6
+},
+"score": 34
+},
+{
+"id": "6b02d54583",
+"t": "2026-12-17T13:15:40.103328+00:00",
+"title": "‘Even the Wizards Said No Thanks,’ ‘Soft Launching His Early Retirement’ – Hoops Fans Troll Anthony Davis Over Reported $50M-a-Year Asking Price",
+"bbw": "NBA - Trade-Gerüchte? Anthony Davis reagiert schmallippig",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Yahoo Sports",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 6,
+"C": 0
+},
+"score": 33
+},
+{
+"id": "c04e26fbef",
+"t": "2026-12-17T13:15:40.103328+00:00",
+"title": "Yaxel Lendeborg declined offers from the USA, set to play for the Dominican Republic",
+"bbw": "\"Meine Mutter würde mich umbringen\": Warriors-Rookie Yaxel Lendeborg trifft Nationalteam-Entscheidung",
+"feat": [
+"comp:Nationalteams",
+"type:Meldung",
+"src:Eurohoops"
+],
+"parts": {
+"G": 0,
+"K": 12,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 0
+},
+"score": 25
 }
 ]
