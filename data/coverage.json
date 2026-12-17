@@ -16982,5 +16982,89 @@
 "C": 0
 },
 "score": 28
+},
+{
+"id": "7719fd4294",
+"t": "2026-12-17T14:48:05.277279+00:00",
+"title": "Nuggets trade Aaron Gordon to Clippers for Rui Hachimura, Derrick Jones: Source",
+"bbw": "NBA Trade - Ende einer Ära: Denver Nuggets schicken Aaron Gordon zu den L.A. Clippers",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Athletic"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 10,
+"C": 15
+},
+"score": 41
+},
+{
+"id": "8092516d69",
+"t": "2026-12-17T14:48:05.277279+00:00",
+"title": "Nuggets Reportedly 'Very Active' in Trade Talks Surrounding Aaron Gordon, More amid Jokic 'Angst'",
+"bbw": "NBA Trade - Ende einer Ära: Denver Nuggets schicken Aaron Gordon zu den L.A. Clippers",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Bleacher Report",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 7,
+"C": 6
+},
+"score": 33
+},
+{
+"id": "d9b493c4d8",
+"t": "2026-12-17T14:48:05.277279+00:00",
+"title": "Aaron Gordon Traded to Clippers from Nuggets, Full Details of Blockbuster Deal Following NBA Rumors",
+"bbw": "NBA Trade - Ende einer Ära: Denver Nuggets schicken Aaron Gordon zu den L.A. Clippers",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Bleacher Report"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 7,
+"C": 15
+},
+"score": 33
+},
+{
+"id": "410e285224",
+"t": "2026-12-17T14:48:05.277279+00:00",
+"title": "Did the 76ers trade Joel Embiid? No; the talk is about Anthony Davis, and Dallas visits tonight",
+"bbw": "NBA - Trade-Gerüchte? Anthony Davis reagiert schmallippig",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:شبكة تواصل الإخبارية",
+"star:Joel Embiid",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 27
 }
 ]
