@@ -15266,5 +15266,47 @@
 "C": 0
 },
 "score": 40
+},
+{
+"id": "ab10a4d980",
+"t": "2026-12-17T02:44:00.007257+00:00",
+"title": "Wizards expected to move Anthony Davis, three leading trade suitors named",
+"bbw": "Davis als finaler Baustein? Sixers denken wohl über Monster-Trade nach",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BasketNews.com",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 8,
+"C": 15
+},
+"score": 70
+},
+{
+"id": "5c32ef0097",
+"t": "2026-12-17T02:44:00.007257+00:00",
+"title": "Warriors Handed Positive Anthony Davis Trade News As 76ers Enter Mix",
+"bbw": "Davis als finaler Baustein? Sixers denken wohl über Monster-Trade nach",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yahoo Sports",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 6,
+"C": 6
+},
+"score": 36
 }
 ]
