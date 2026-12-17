@@ -16705,5 +16705,25 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "06f83e5dfe",
+"t": "2026-12-17T12:55:45.177429+00:00",
+"title": "Just in on NBA Today -- the NBA is set to award new Las Vegas and Seattle expansion teams for valuation totals of $18.5 billion:",
+"bbw": "Neue NBA-Teams: Las Vegas und Seattle mit guten Chancen",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Shams Charania (via Bluesky)"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 10,
+"C": 15
+},
+"score": 38
 }
 ]
