@@ -16809,5 +16809,26 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "5a31bb9522",
+"t": "2026-12-17T13:23:52.231660+00:00",
+"title": "Christian Anderson sinks four triples, scores 14",
+"bbw": "NBA - Charlotte Hornets siegen erneut mit starken Christian Anderson - Cooper Flagg dominiert, Wemby mit Blockparty",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NBC Sports",
+"ger:Christian Anderson"
+],
+"parts": {
+"G": 26,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 29
 }
 ]
