@@ -5340,6 +5340,13 @@
 "datum": "2026-12-17",
 "typ": "VideoTeaser",
 "text": "Der SC Freiburg gastiert in der Conference League bei FK Kauno Zalgiris. Vor der Partie in Litauen bekam kicker-Reporter Carsten Schröter-Lorenz exklusiven Einblick in eine andere Arena der Stadt Kaunas."
+},
+{
+"url": "https://www.basketball-world.news/artikel/neue-partnerschaft-der-nba-preseason-spiele-kuenftig-in-katar-1282072",
+"title": "Neue Partnerschaft der NBA: Preseason-Spiele künftig in Katar",
+"datum": "2026-12-17",
+"typ": "Article",
+"text": ""
 }
 ],
 "spiele": {
@@ -7183,7 +7190,7 @@
 "2026-12-14": 2,
 "2026-12-15": 2,
 "2026-12-16": 1,
-"2026-12-17": 6
+"2026-12-17": 7
 },
 "Hall of Fame": {
 "2026-12-11": 3,
