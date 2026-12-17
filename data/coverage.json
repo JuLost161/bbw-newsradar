@@ -16246,5 +16246,25 @@
 "C": 0
 },
 "score": 27
+},
+{
+"id": "4bd3c80caf",
+"t": "2026-12-17T10:06:24.708081+00:00",
+"title": "Shams breaks down details of Aaron Gordon's trade from Nuggets to Clippers",
+"bbw": "Ende einer Ära: Nuggets traden Gordon zu den Clippers",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ESPN"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 9,
+"C": 6
+},
+"score": 25
 }
 ]
