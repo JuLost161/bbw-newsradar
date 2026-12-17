@@ -15308,5 +15308,27 @@
 "C": 6
 },
 "score": 36
+},
+{
+"id": "5a71d5ca3c",
+"t": "2026-12-17T03:04:00.738747+00:00",
+"title": "What I’m hearing on Nikola Jokić’s frustration, Aaron Gordon and potential Nuggets trades",
+"bbw": "NBA-Tradegerücht - Nach bisher enttäuschender Saison: Sind die Nuggets bereit Murray zu traden?",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:The Athletic",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 10,
+"Q": 10,
+"C": 15
+},
+"score": 75
 }
 ]
