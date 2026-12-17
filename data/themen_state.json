@@ -5034,13 +5034,6 @@
 "text": "Nach dem durchwachsenen Start der Phoenix Suns kommen Trade-Gerüchte rund um die Franchise auf. Teil davon ist auch Devin Booker, der Star des Teams. Nun heizt Booker selbst die Gerüchte um seine Person weiter an."
 },
 {
-"url": "https://www.basketball-world.news/artikel/morant-reagiert-auf-keilerei-mit-jokic-hat-mich-gepackt-als-wenn-ich-seiner-kleiner-sohn-waere-1281617",
-"title": "Morant reagiert auf Keilerei mit Jokic: \"Hat mich gepackt, als wenn ich seiner kleiner Sohn wäre\"",
-"datum": "2026-12-16",
-"typ": "Article",
-"text": "Basketball: Beim Sieg der Denver Nuggets bei den Portland Trail Blazers kommt es zu einer Schubserei zwischen Nikola Jokic und Ja Morant. Der Portland-Star reagiert nach dem Spiel mit deutlichen Worten zur Auseinandersetzung."
-},
-{
 "url": "bbw:1281635",
 "title": "15 Punkte am Stück im Schlussviertel: Wemby von LeBron inspiriert",
 "datum": "2026-12-16",
@@ -5160,6 +5153,13 @@
 "text": "Welche NBA-Teams begrüßen bei ihren Heimspielen die meisten Zuschauer? Das Ranking basiert auf dem durchschnittlichen Besuch in der Saison 2026/27. Die offizielle Kapazität der jeweiligen Arena steht zum Vergleich in Klammern."
 },
 {
+"url": "https://www.basketball-world.news/artikel/morant-reagiert-auf-keilerei-mit-jokic-hat-mich-gepackt-als-wenn-ich-sein-kleiner-sohn-waere-1281617",
+"title": "Morant reagiert auf Keilerei mit Jokic: \"Hat mich gepackt, als wenn ich sein kleiner Sohn wäre\"",
+"datum": "2026-12-17",
+"typ": "Article",
+"text": "Basketball: Beim Sieg der Denver Nuggets bei den Portland Trail Blazers kommt es zu einer Schubserei zwischen Nikola Jokic und Ja Morant. Der Portland-Star reagiert nach dem Spiel mit deutlichen Worten zur Auseinandersetzung."
+},
+{
 "url": "bbw:1281843",
 "title": "Highlights von Chemnitz 99ers - Dolomiti Energia Trento",
 "datum": "2026-12-17",
@@ -5220,11 +5220,32 @@
 "title": "Nach üblem Schreckmoment: Barnes offenbar glimpflich davongekommen",
 "datum": "2026-12-17",
 "typ": "Article",
-"text": ""
+"text": "Die Toronto Raptors haben nicht nur ihr Heimspiel gegen die San Antonio Spurs verloren, sondern mussten zunächst auch um Scottie Barnes bangen. Der 25-Jährige knickte bei einer Landung mit dem rechten Knie weg und konnte das Parkett nur mit Unterstützung verlassen."
 },
 {
 "url": "https://www.basketball-world.news/artikel/meine-mutter-wuerde-mich-umbringen-warriors-rookie-trifft-nationalteam-entscheidung-1281886",
 "title": "\"Meine Mutter würde mich umbringen\": Warriors-Rookie trifft Nationalteam-Entscheidung",
+"datum": "2026-12-17",
+"typ": "Article",
+"text": "Yaxel Lendeborg gehört zu den auffälligsten Neulingen der laufenden NBA-Saison. Nun hat sich der Forward der Golden State Warriors festgelegt, für welches Land er künftig international auflaufen möchte."
+},
+{
+"url": "https://www.basketball-world.news/videos/auch-ein-18-jaehriger-neuling-scort-alba-siegt-ohne-muehe-bei-den-loewen-1281832",
+"title": "Auch ein 18-jähriger Neuling scort: Alba siegt ohne Mühe bei den Löwen",
+"datum": "2026-12-17",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/videos/doncics-31-punkte-explosion-im-ersten-viertel-im-video-1281901",
+"title": "Doncics 31-Punkte-Explosion im ersten Viertel im Video",
+"datum": "2026-12-17",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/erneuter-rueckschlag-fuer-kayil-alba-muss-vorerst-auf-guard-verzichten-1281908",
+"title": "Erneuter Rückschlag für Kayil: Alba muss vorerst auf Guard verzichten",
 "datum": "2026-12-17",
 "typ": "Article",
 "text": ""
@@ -6713,7 +6734,7 @@
 "2026-12-14": 1,
 "2026-12-15": 16,
 "2026-12-16": 16,
-"2026-12-17": 8
+"2026-12-17": 11
 },
 "Gilgeous-Alexander": {
 "2026-12-07": 1,
