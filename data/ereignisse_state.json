@@ -5059,38 +5059,6 @@
 }
 },
 "jetzt": {
-"ms-pts-stephen_curry-demar_derozan": {
-"t": 1797336341.7788284,
-"e": {
-"id": "ms-pts-stephen_curry-demar_derozan",
-"typ": "Meilenstein",
-"datum": "2026-12-15",
-"kurz": "Curry → Pl. 16 Pkt",
-"titel": "Stephen Curry hat DeMar DeRozan überholt, jetzt Platz 16 der ewigen Punkte-Liste",
-"detail": "Aktuell 26.940 Punkte",
-"jetzt": true,
-"spiele": null,
-"liga": "NBA",
-"anlass": "Curry überholt DeRozan",
-"feat": [
-"typ:Meilenstein",
-"liste:pts",
-"art:platz",
-"spieler:Stephen Curry",
-"liga:NBA"
-],
-"slide": {
-"art": "update",
-"id": "1062729",
-"titel": "Meiste Punkte",
-"zuletzt": "2026-12-15",
-"web_titel": "Steph Curry klettert weiter: Die besten Scorer der NBA-Geschichte"
-},
-"score": 90,
-"mark": null,
-"headline": "Curry zieht an DeRozan vorbei: Die besten Scorer der NBA-Geschichte"
-}
-},
 "ms-el-pts-wade_baldwin_iv-kyle_hines": {
 "t": 1797407322.666155,
 "e": {

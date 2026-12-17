@@ -5146,6 +5146,14 @@
 "comp": "NBA",
 "team": "Orlando Magic",
 "text": "17 Pkt, 5 Reb, 5 Ast, 6/12 FG, 3/8 Dreier in 33 Min."
+},
+"espn-nba-401910121": {
+"datum": "2026-12-17",
+"gs": 0.0,
+"pts": 0,
+"comp": "NBA",
+"team": "Orlando Magic",
+"text": "0 Pkt, 0 Reb, 0 Ast, 0/0 FG in - Min."
 }
 },
 "Franz Wagner": {
@@ -5723,11 +5731,11 @@
 },
 "espn-mens-college-basketball-401917180": {
 "datum": "2026-12-16",
-"gs": -1.4,
-"pts": 0,
+"gs": -0.9,
+"pts": 2,
 "comp": "NCAA",
 "team": "UT Martin Skyhawks",
-"text": "0 Pkt, 1 Reb, 0 Ast, 0/3 FG, 0/1 Dreier in 8 Min."
+"text": "2 Pkt, 2 Reb, 0 Ast, 1/5 FG, 0/1 Dreier in 15 Min."
 }
 },
 "Johann Grünloh": {
@@ -6273,7 +6281,7 @@
 "2026-12-14": 13,
 "2026-12-15": 16,
 "2026-12-16": 23,
-"2026-12-17": 23
+"2026-12-17": 27
 },
 "Jalen Brunson": {
 "2026-12-07": 5,
@@ -6314,7 +6322,7 @@
 "2026-12-14": 9,
 "2026-12-15": 24,
 "2026-12-16": 34,
-"2026-12-17": 22
+"2026-12-17": 24
 },
 "Wemby": {
 "2026-12-07": 1,
@@ -6476,7 +6484,7 @@
 "2026-12-14": 8,
 "2026-12-15": 14,
 "2026-12-16": 15,
-"2026-12-17": 8
+"2026-12-17": 9
 },
 "Dennis Schroder": {
 "2026-12-07": 5,
