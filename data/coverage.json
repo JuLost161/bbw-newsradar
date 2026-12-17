@@ -15223,5 +15223,26 @@
 "C": 0
 },
 "score": 28
+},
+{
+"id": "0cb739d5eb",
+"t": "2026-12-17T00:32:49.021808+00:00",
+"title": "Joining ESPN NBA Countdown for the latest on Anthony Davis and the Wizards:",
+"bbw": "NBA - Anthony Davis als finaler Baustein? Sixers denken wohl über Monster-Trade nach",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Shams Charania (via Bluesky)",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 10,
+"C": 15
+},
+"score": 74
 }
 ]
