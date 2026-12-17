@@ -18000,5 +18000,110 @@
 "C": 10
 },
 "score": 29
+},
+{
+"id": "14c25693db",
+"t": "2026-12-17T20:37:59.120730+00:00",
+"title": "Warriors’ Stephen Curry Facing Major NBA Issue Amid Injury Woes",
+"bbw": "NBA, Golden State Warriors - Keine Chance mehr auf Award? Was Stephen Curry über erneuten Ausfall denkt",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Yahoo Sports",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 6,
+"C": 0
+},
+"score": 34
+},
+{
+"id": "a339064772",
+"t": "2026-12-17T20:37:59.120730+00:00",
+"title": "Steve Kerr gives critical Steph Curry update after new alarming injury for Warriors",
+"bbw": "NBA, Golden State Warriors - Keine Chance mehr auf Award? Was Stephen Curry über erneuten Ausfall denkt",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:BasketNews.com",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 8,
+"C": 15
+},
+"score": 33
+},
+{
+"id": "0be08c2d66",
+"t": "2026-12-17T20:37:59.120730+00:00",
+"title": "Yaxel Lendeborg Says He 'Hated Everything About' Kevin Durant-Era Warriors in New Video",
+"bbw": "\"Meine Mutter würde mich umbringen\": Warriors-Rookie Yaxel Lendeborg trifft Nationalteam-Entscheidung",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:Bleacher Report",
+"star:Kevin Durant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 8,
+"Q": 7,
+"C": 0
+},
+"score": 31
+},
+{
+"id": "38d45e8ef6",
+"t": "2026-12-17T20:37:59.120730+00:00",
+"title": "More Notes On Nuggets/Clippers Trade",
+"bbw": "NBA Trade - Ende einer Ära: Denver Nuggets schicken Aaron Gordon zu den L.A. Clippers",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Hoops Rumors"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 10
+},
+"score": 30
+},
+{
+"id": "c4d8d2399e",
+"t": "2026-12-17T20:37:59.120730+00:00",
+"title": "Indiana Pacers in ansia per Tyrese Haliburton: venerdì la risonanza magnetica, il rischio di una ricaduta",
+"bbw": "NBA - Nächster bitterer Rückschlag: Tyrese Haliburton verletzt sich erneut",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Pianeta Basket",
+"star:Haliburton"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 6,
+"Q": 4,
+"C": 0
+},
+"score": 26
 }
 ]
