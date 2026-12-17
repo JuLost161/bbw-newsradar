@@ -18405,5 +18405,86 @@
 "C": 10
 },
 "score": 25
+},
+{
+"id": "6b76317ad5",
+"t": "2026-12-17T22:02:39.736640+00:00",
+"title": "Raptors get brutal Kawhi Leonard injury update, new timeline revealed",
+"bbw": "NBA - Rückkehr erst im März? Toronto Raptors müssen länger auf Kawhi Leonard verzichten",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 0,
+"Q": 8,
+"C": 10
+},
+"score": 32
+},
+{
+"id": "eca36add07",
+"t": "2026-12-17T22:02:39.736640+00:00",
+"title": "Kawhi Leonard undergoes arthroscopic surgery on left knee",
+"bbw": "NBA - Rückkehr erst im März? Toronto Raptors müssen länger auf Kawhi Leonard verzichten",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Eurohoops"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 0,
+"Q": 8,
+"C": 15
+},
+"score": 30
+},
+{
+"id": "1cb0548c54",
+"t": "2026-12-17T22:02:39.736640+00:00",
+"title": "Raptors' Leonard out two months after undergoing knee procedure",
+"bbw": "NBA - Rückkehr erst im März? Toronto Raptors müssen länger auf Kawhi Leonard verzichten",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ESPN"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 9,
+"C": 6
+},
+"score": 26
+},
+{
+"id": "1a16726462",
+"t": "2026-12-17T22:02:39.736640+00:00",
+"title": "The trade Hawks must make instead of going all in for Anthony Davis",
+"bbw": "NBA - Trade-Gerüchte? Anthony Davis reagiert schmallippig",
+"feat": [
+"comp:NBA",
+"type:Meinung",
+"src:Yahoo Sports",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 3,
+"S": 8,
+"Q": 6,
+"C": 6
+},
+"score": 25
 }
 ]
