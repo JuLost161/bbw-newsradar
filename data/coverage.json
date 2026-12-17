@@ -17323,5 +17323,25 @@
 "C": 0
 },
 "score": 27
+},
+{
+"id": "9fd3b3fa98",
+"t": "2026-12-17T16:20:08.813263+00:00",
+"title": "'Foundational part of the team's success': Celtics re-sign Brad Stevens",
+"bbw": "NBA - Langfristige Verlängerung: Boston Celtics binden Brad Stevens",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ESPN"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 9,
+"C": 15
+},
+"score": 36
 }
 ]
