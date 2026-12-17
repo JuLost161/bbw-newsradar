@@ -16223,5 +16223,28 @@
 "C": 6
 },
 "score": 32
+},
+{
+"id": "253f9e7f1d",
+"t": "2026-12-17T09:30:06.312546+00:00",
+"title": "Doncic show! 31 punti in un quarto con i Lakers. Super Wemby e Tatum trascinano Spurs e Celtics",
+"bbw": "Doncic mit Lakers-Rekord, Nowitzki mit dabei: Die besten Scorer in einem Viertel",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:La Gazzetta dello Sport",
+"star:Doncic",
+"star:Dončić",
+"star:Wemby"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 27
 }
 ]
