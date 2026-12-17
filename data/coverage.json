@@ -18105,5 +18105,89 @@
 "C": 0
 },
 "score": 26
+},
+{
+"id": "380646d570",
+"t": "2026-12-17T21:00:45.884651+00:00",
+"title": "Reporting for NBA Today on Toronto Raptors star Kawhi Leonard sidelined for at least 8 to 10 weeks after surgery Thursday:",
+"bbw": "NBA, Toronto Raptors - Nach üblem Schreckmoment: Scottie Barnes offenbar glimpflich davongekommen",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Shams Charania (via Bluesky)"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 0,
+"Q": 10,
+"C": 15
+},
+"score": 40
+},
+{
+"id": "a5ff109ce2",
+"t": "2026-12-17T21:00:45.884651+00:00",
+"title": "Raptors provide major Scottie Barnes injury update after Spurs game",
+"bbw": "NBA, Toronto Raptors - Nach üblem Schreckmoment: Scottie Barnes offenbar glimpflich davongekommen",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 8,
+"C": 15
+},
+"score": 35
+},
+{
+"id": "e4600538de",
+"t": "2026-12-17T21:00:45.884651+00:00",
+"title": "JJ Redick Reacts to Luka Doncic’s 31-Point Quarter in Win vs. Timberwolves",
+"bbw": "NBA - 31 Punkte in einem Viertel: Luka Doncic bricht Lakers-Rekord bei Comeback",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:Yahoo Sports",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 8,
+"S": 10,
+"Q": 6,
+"C": 0
+},
+"score": 27
+},
+{
+"id": "2e56df9977",
+"t": "2026-12-17T21:00:45.884651+00:00",
+"title": "Jason Kidd Believes Luka Doncic Not Playing Is Better for His Teammates",
+"bbw": "NBA - 31 Punkte in einem Viertel: Luka Doncic bricht Lakers-Rekord bei Comeback",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BasketballNews.com",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 26
 }
 ]
