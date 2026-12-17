@@ -16535,5 +16535,25 @@
 "C": 0
 },
 "score": 29
+},
+{
+"id": "3102d79de5",
+"t": "2026-12-17T11:36:46.555688+00:00",
+"title": "Approval of Las Vegas NBA bid expected next week, report says",
+"bbw": "Neue NBA-Teams: Las Vegas und Seattle mit guten Chancen",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:Yahoo Sports"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 0,
+"Q": 6,
+"C": 15
+},
+"score": 28
 }
 ]
