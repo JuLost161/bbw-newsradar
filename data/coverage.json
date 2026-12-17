@@ -16555,5 +16555,69 @@
 "C": 15
 },
 "score": 28
+},
+{
+"id": "f3171d1898",
+"t": "2026-12-17T12:15:11.252389+00:00",
+"title": "Scottie Barnes suffers devastating injury: Latest updates for Raptors vs. Spurs",
+"bbw": "NBA, Toronto Raptors - Nach üblem Schreckmoment: Scottie Barnes offenbar glimpflich davongekommen",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 8,
+"C": 15
+},
+"score": 38
+},
+{
+"id": "ddc839fd7a",
+"t": "2026-12-17T12:15:11.252389+00:00",
+"title": "Nikola Jokic gets honest about Morant scuffle, questions ejection",
+"bbw": "NBA - Morant reagiert auf Keilerei mit Jokic: \"Hat mich gepackt, als wenn ich sein kleiner Sohn wäre\"",
+"feat": [
+"comp:NBA",
+"type:Aufreger/Kurioses",
+"src:BasketNews.com",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 14,
+"S": 10,
+"Q": 8,
+"C": 15
+},
+"score": 29
+},
+{
+"id": "37beb62b57",
+"t": "2026-12-17T12:15:11.252389+00:00",
+"title": "Komentari na vest Jokić ogolio probleme, Denver odmah reagovao! I to nije sve... Ovo je tek početak",
+"bbw": "NBA Nikola Jokic und Ja Morant ejected - Denver Nuggets siegen in Portland",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Mozzart Sport",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 27
 }
 ]
