@@ -15498,5 +15498,67 @@
 "C": 0
 },
 "score": 29
+},
+{
+"id": "56dbef9369",
+"t": "2026-12-17T06:23:49.311440+00:00",
+"title": "Vegas Franchise Could Be Approved Next Week; Expansion Valuations Total $18.5 Billion",
+"bbw": "Neue NBA-Teams: Las Vegas und Seattle mit guten Chancen",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Hoops Rumors"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 15
+},
+"score": 51
+},
+{
+"id": "b1aaae8276",
+"t": "2026-12-17T06:23:49.311440+00:00",
+"title": "FAQ: Everything we know about Vegas and Seattle expansion, plus NBA's next steps",
+"bbw": "Neue NBA-Teams: Las Vegas und Seattle mit guten Chancen",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ESPN"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 9,
+"C": 0
+},
+"score": 28
+},
+{
+"id": "200bf1c8b2",
+"t": "2026-12-17T06:23:49.311440+00:00",
+"title": "Aaron Gordon trade grades: Nuggets go all-in on this season with no exit strategy; Clippers add valuable asset",
+"bbw": "NBA Trade - Ende einer Ära: Denver Nuggets schicken Aaron Gordon zu den L.A. Clippers",
+"feat": [
+"comp:NBA",
+"type:Meinung",
+"src:CBS Sports NBA",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 3,
+"S": 10,
+"Q": 7,
+"C": 0
+},
+"score": 25
 }
 ]
