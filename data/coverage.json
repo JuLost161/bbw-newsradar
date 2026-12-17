@@ -15350,5 +15350,28 @@
 "C": 6
 },
 "score": 27
+},
+{
+"id": "9cd569d982",
+"t": "2026-12-17T04:46:40.886200+00:00",
+"title": "Ja Morant invites the smoke after Nikola Jokic scuffle: ‘Pull up on me’",
+"bbw": "NBA - Morant reagiert auf Keilerei mit Jokic: \"Hat mich gepackt, als wenn ich seiner kleiner Sohn wäre\"",
+"feat": [
+"comp:NBA",
+"type:Aufreger/Kurioses",
+"src:USA Today",
+"star:Jokic",
+"star:Jokić",
+"star:Ja Morant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 14,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 27
 }
 ]
