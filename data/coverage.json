@@ -17935,5 +17935,28 @@
 "C": 0
 },
 "score": 34
+},
+{
+"id": "960cb5ef9f",
+"t": "2026-12-17T19:21:27.043589+00:00",
+"title": "NBA fines Nikola Jokić and Ja Morant $25,000 each",
+"bbw": "Nur eine Geldstrafe? Strafe gegen Jokic und Morant bekanntgegeben",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Eurohoops",
+"star:Jokic",
+"star:Jokić",
+"star:Ja Morant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 8,
+"C": 15
+},
+"score": 48
 }
 ]
