@@ -15414,5 +15414,47 @@
 "C": 15
 },
 "score": 63
+},
+{
+"id": "24dd39ae02",
+"t": "2026-12-17T05:45:17.459639+00:00",
+"title": "Nikola Jokic erhält Verstärkung: Denver Nuggets traden Meisterhelden Aaron Gordon",
+"bbw": "NBA Trade - Ende einer Ära: Denver Nuggets schicken Aaron Gordon zu den L.A. Clippers",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:SPOX",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 34
+},
+{
+"id": "d88a8d741b",
+"t": "2026-12-17T05:45:17.459639+00:00",
+"title": "Nuggets To Trade Aaron Gordon To Clippers In Five-Player Deal",
+"bbw": "NBA Trade - Ende einer Ära: Denver Nuggets schicken Aaron Gordon zu den L.A. Clippers",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Hoops Rumors"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 0
+},
+"score": 27
 }
 ]
