@@ -17700,5 +17700,47 @@
 "C": 0
 },
 "score": 20
+},
+{
+"id": "65db37ad94",
+"t": "2026-12-17T17:48:18.945724+00:00",
+"title": "NBA, Qatar investment fund announce plans for preseason game amid NBA Europe negotiations",
+"bbw": "NBA - Neue Partnerschaft mit Qatar Sports Investments: Preseason-Spiele künftig in Katar",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Athletic"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 10,
+"C": 0
+},
+"score": 39
+},
+{
+"id": "00e1110252",
+"t": "2026-12-17T17:48:18.945724+00:00",
+"title": "Former All-Star sends stern warning to NBA as Luka Doncic, Lakers put league on notice",
+"bbw": "Doncic mit Lakers-Rekord, Nowitzki mit dabei: Die besten Scorer in einem Viertel",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:New York Post",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 6,
+"C": 0
+},
+"score": 28
 }
 ]
