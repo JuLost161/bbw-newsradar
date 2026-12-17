@@ -15456,5 +15456,47 @@
 "C": 0
 },
 "score": 27
+},
+{
+"id": "e245e0f57e",
+"t": "2026-12-17T06:05:12.734758+00:00",
+"title": "Kraj ere Jokić – Gordon! Stigla pojačanja u Denver",
+"bbw": "NBA Trade - Ende einer Ära: Denver Nuggets schicken Aaron Gordon zu den L.A. Clippers",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Meridian Sport",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 29
+},
+{
+"id": "5df7e4e5dd",
+"t": "2026-12-17T06:05:12.734758+00:00",
+"title": "Beede’s Breakdown: Slow start hurts Magic, who get taken down by Cavaliers",
+"bbw": "NBA - Heimfluch der Magic geht weiter: Orlando unterliegt kriselnden Cleveland Cavaliers",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Orlando Sentinel"
+],
+"parts": {
+"G": 14,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 0
+},
+"score": 29
 }
 ]
