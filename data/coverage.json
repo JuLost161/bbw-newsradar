@@ -17254,5 +17254,74 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "a5e672817e",
+"t": "2026-12-17T16:05:50.260958+00:00",
+"title": "Nikola Jokic, Ja Morant Fined $25K By NBA",
+"bbw": "Morant reagiert auf Keilerei mit Jokic: \"Hat mich gepackt, als wenn ich sein kleiner Sohn wäre\"",
+"feat": [
+"comp:NBA",
+"type:Sperre/Strafe",
+"src:Hoops Rumors",
+"star:Jokic",
+"star:Jokić",
+"star:Ja Morant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 14,
+"S": 10,
+"Q": 7,
+"C": 0
+},
+"score": 42
+},
+{
+"id": "34d578e065",
+"t": "2026-12-17T16:05:50.260958+00:00",
+"title": "\"Fraud… boarding school, good kid, both parents\" - Charlie Villanueva doesn't buy Ja Morant's threats after Nikola Jokic altercation",
+"bbw": "Morant reagiert auf Keilerei mit Jokic: \"Hat mich gepackt, als wenn ich sein kleiner Sohn wäre\"",
+"feat": [
+"comp:NBA",
+"type:Aufreger/Kurioses",
+"src:Yahoo Sports",
+"star:Jokic",
+"star:Jokić",
+"star:Ja Morant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 14,
+"S": 10,
+"Q": 6,
+"C": 0
+},
+"score": 38
+},
+{
+"id": "c871bacfd8",
+"t": "2026-12-17T16:05:50.260958+00:00",
+"title": "Bei Verletzungs-Comeback! Doncic bricht Rekord von Kobe Bryant",
+"bbw": "Doncic mit Lakers-Rekord, Nowitzki mit dabei: Die besten Scorer in einem Viertel",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Sport Bild",
+"star:Doncic",
+"star:Dončić",
+"star:Kobe Bryant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 6,
+"C": 0
+},
+"score": 27
 }
 ]
