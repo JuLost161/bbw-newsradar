@@ -15330,5 +15330,25 @@
 "C": 15
 },
 "score": 75
+},
+{
+"id": "845fe9e945",
+"t": "2026-12-17T04:18:40.834251+00:00",
+"title": "Sources: Nuggets trading Gordon to Clippers for Hachimura, Jones, Dunn",
+"bbw": "NBA Trade - Ende einer Ära: Denver Nuggets schicken Aaron Gordon zu den L.A. Clippers",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ESPN"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 9,
+"C": 6
+},
+"score": 27
 }
 ]
