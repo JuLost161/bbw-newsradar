@@ -16873,5 +16873,48 @@
 "C": 6
 },
 "score": 26
+},
+{
+"id": "3269626615",
+"t": "2026-12-17T14:04:33.703358+00:00",
+"title": "Chris Mannix’s NBA Notebook: Celtics Among Teams Interested in Anthony Davis Trade",
+"bbw": "Trade-Gerüchte? Davis reagiert schmallippig",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Sports Illustrated",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 4,
+"C": 6
+},
+"score": 37
+},
+{
+"id": "013f463d8b",
+"t": "2026-12-17T14:04:33.703358+00:00",
+"title": "Nets' Moritz Wagner: Progressing in recovery",
+"bbw": "Moritz Wagner steigt nach Knieverletzung wieder ins Training ein",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:CBS Sports",
+"ger:Moritz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 36,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 6
+},
+"score": 31
 }
 ]
