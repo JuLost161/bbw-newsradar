@@ -17108,5 +17108,90 @@
 "C": 6
 },
 "score": 29
+},
+{
+"id": "62af7d70f9",
+"t": "2026-12-17T15:23:54.818770+00:00",
+"title": "Luka Doncic makes Lakers history with latest scoring explosion",
+"bbw": "Doncic mit Lakers-Rekord, Nowitzki mit dabei: Die besten Scorer in einem Viertel",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:BasketNews.com",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 8,
+"C": 6
+},
+"score": 36
+},
+{
+"id": "4813f138df",
+"t": "2026-12-17T15:23:54.818770+00:00",
+"title": "Anthony Davis issues 'Not going to comment on that' response to question about trade rumours",
+"bbw": "Trade-Gerüchte? Davis reagiert schmallippig",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Yahoo",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 29
+},
+{
+"id": "baff23b40d",
+"t": "2026-12-17T15:23:54.818770+00:00",
+"title": "Starting 5: Luka Dončić and Austin Reaves headline Wednesday's action",
+"bbw": "\"Definitiv ein All-Star\": Doncic macht sich für Reaves stark",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NBA.com",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 8,
+"C": 0
+},
+"score": 28
+},
+{
+"id": "06159951ae",
+"t": "2026-12-17T15:23:54.818770+00:00",
+"title": "Winners, losers from Nuggets trading Aaron Gordon, Zeke Nnaji to Clippers for three players",
+"bbw": "Ende einer Ära: Nuggets traden Gordon zu den Clippers",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yahoo Sports"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 6,
+"C": 6
+},
+"score": 27
 }
 ]
