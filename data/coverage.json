@@ -17742,5 +17742,49 @@
 "C": 0
 },
 "score": 28
+},
+{
+"id": "cad1edf103",
+"t": "2026-12-17T17:55:07.038925+00:00",
+"title": "Doncic breaks Kobe's Lakers record with 31-point quarter",
+"bbw": "Doncic mit Lakers-Rekord, Nowitzki mit dabei: Die besten Scorer in einem Viertel",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:theScore",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 6,
+"C": 6
+},
+"score": 29
+},
+{
+"id": "52119e822a",
+"t": "2026-12-17T17:55:07.038925+00:00",
+"title": "Dallas Mavericks: Kyrie Irving non è incedibile, ma il futuro passa dalla convivenza con Cooper Flagg",
+"bbw": "NBA - Charlotte Hornets siegen erneut mit starken Christian Anderson - Cooper Flagg dominiert, Wemby mit Blockparty",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Pianeta Basket",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 25
 }
 ]
