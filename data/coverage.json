@@ -17786,5 +17786,109 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "743b941038",
+"t": "2026-12-17T18:15:36.489574+00:00",
+"title": "NBA rumors: Chris Mannix reports Celtics doing ‘due diligence’ on Anthony Davis trade after admitting he’s trying to ‘will it into existence’",
+"bbw": "Trade-Gerüchte? Davis reagiert schmallippig",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Yahoo Sports",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 6,
+"C": 6
+},
+"score": 40
+},
+{
+"id": "a598f13fb8",
+"t": "2026-12-17T18:15:36.489574+00:00",
+"title": "Two more Clippers players expected to be traded after Aaron Gordon move",
+"bbw": "Ende einer Ära: Nuggets traden Gordon zu den Clippers",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 20,
+"S": 0,
+"Q": 8,
+"C": 15
+},
+"score": 39
+},
+{
+"id": "529bcae035",
+"t": "2026-12-17T18:15:36.489574+00:00",
+"title": "Trade Rumors: Davis, Embiid, Kings, Nets, Pacers, Pistons, Celtics",
+"bbw": "Trade-Gerüchte? Davis reagiert schmallippig",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Hoops Rumors",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 8,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 7,
+"C": 0
+},
+"score": 34
+},
+{
+"id": "a427993c84",
+"t": "2026-12-17T18:15:36.489574+00:00",
+"title": "Aaron Gordon Trade Is Only Nuggets' First Step In Retooling Around Nikola Jokić",
+"bbw": "Ende einer Ära: Nuggets traden Gordon zu den Clippers",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Forbes",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 25
+},
+{
+"id": "6469c632eb",
+"t": "2026-12-17T18:15:36.489574+00:00",
+"title": "NBA expansion could cement Las Vegas’ rise as major sports city",
+"bbw": "Neue NBA-Teams: Las Vegas und Seattle mit guten Chancen",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Sports Business Journal"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 25
 }
 ]
