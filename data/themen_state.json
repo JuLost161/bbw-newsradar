@@ -5356,11 +5356,32 @@
 "text": "Die NBA hat das Strafmaß gegen Nikola Jokic und Ja Morant bekanntgegeben. Hintergrund ist eine Auseinandersetzung der beiden während des Duells ihrer Teams, der Denver Nuggets und Portland Trail Blazers."
 },
 {
+"url": "https://www.basketball-world.news/artikel/hapoel-und-valencia-verpassen-comeback-fenerbahce-tut-sich-lange-schwer-1282096",
+"title": "Hapoel und Valencia verpassen Comeback - Fenerbahce tut sich lange schwer",
+"datum": "2026-12-17",
+"typ": "Article",
+"text": "In der EuroLeague standen am Donnerstagabend vier Partien an. Hapoel Tel Aviv und Valencia Basket verpassten Comeback-Siege gegen Kaunas und Madrid. Fenerbahce Istanbul tat sich gegen Maccabi Tel Aviv im Münchner BMW Park lange schwer, konnte aber letztlich verdient gewinnen."
+},
+{
 "url": "https://www.basketball-world.news/artikel/keine-chance-mehr-auf-award-was-curry-ueber-erneuten-ausfall-denkt-1282103",
 "title": "Keine Chance mehr auf Award? Was Curry über erneuten Ausfall denkt",
 "datum": "2026-12-17",
 "typ": "Article",
 "text": "Die Golden State Warriors müssen derzeit einmal mehr auf Stephen Curry verzichten. Der Superstar fällt in dieser Saison immer wieder mit kurzfristigen Blessuren aus. Das bringt jedoch eine Gefahr mit Blick auf die NBA-Awards mit sich."
+},
+{
+"url": "https://www.basketball-world.news/artikel/nicht-so-wie-wir-uns-das-vorgestellt-haben-maccabi-trainer-gibt-update-zu-theis-1282123",
+"title": "\"Nicht so, wie wir uns das vorgestellt haben\": Maccabi-Trainer gibt Update zu Theis",
+"datum": "2026-12-17",
+"typ": "Article",
+"text": "Basketball: Daniel Theis ist bei Maccabi Tel Aviv weiter außen vor. Beim EuroLeague-Spiel bei Fenerbahce Istanbul steht der Nationalspieler, um den es zuletzt Wechselgerüchte gab, erneut nicht im Kader. Sein Trainer Oded Kattash äußert sich nach dem Spiel zur Situation des Centers."
+},
+{
+"url": "https://www.basketball-world.news/artikel/rueckkehr-erst-im-maerz-raptors-muessen-laenger-auf-kawhi-verzichten-1282125",
+"title": "Rückkehr erst im März? Raptors müssen länger auf Kawhi verzichten",
+"datum": "2026-12-17",
+"typ": "Article",
+"text": "Kawhi Leonard fehlt den Toronto Raptors bereits seit Ende Oktober. Nun wird er voraussichtlich noch länger als erwartet ausfallen. Auch Scottie Barnes könnte zu allem Überfluss ausfallen."
 }
 ],
 "spiele": {
@@ -6504,7 +6525,7 @@
 "2026-12-15": 29,
 "2026-12-16": 20,
 "2026-12-17": 13,
-"2026-12-18": 2
+"2026-12-18": 4
 },
 "Banchero": {
 "2026-12-07": 5,
@@ -6598,7 +6619,8 @@
 "2026-12-14": 8,
 "2026-12-15": 7,
 "2026-12-16": 12,
-"2026-12-17": 3
+"2026-12-17": 3,
+"2026-12-18": 1
 },
 "DBBL": {
 "2026-12-07": 2
@@ -6676,7 +6698,7 @@
 "2026-12-15": 18,
 "2026-12-16": 19,
 "2026-12-17": 24,
-"2026-12-18": 4
+"2026-12-18": 7
 },
 "Franz Wagner": {
 "2026-12-07": 3,
@@ -6701,7 +6723,7 @@
 "2026-12-15": 19,
 "2026-12-16": 35,
 "2026-12-17": 30,
-"2026-12-18": 15
+"2026-12-18": 16
 },
 "Isaiah Hartenstein": {
 "2026-12-07": 2,
@@ -6880,7 +6902,7 @@
 "2026-12-15": 16,
 "2026-12-16": 16,
 "2026-12-17": 11,
-"2026-12-18": 1
+"2026-12-18": 3
 },
 "Gilgeous-Alexander": {
 "2026-12-07": 1,
@@ -7288,7 +7310,8 @@
 "2026-12-14": 5,
 "2026-12-15": 1,
 "2026-12-16": 2,
-"2026-12-17": 2
+"2026-12-17": 2,
+"2026-12-18": 2
 },
 "Andreas Obst": {
 "2026-12-13": 1,

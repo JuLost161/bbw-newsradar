@@ -18594,5 +18594,27 @@
 "C": 6
 },
 "score": 25
+},
+{
+"id": "9c46f8c853",
+"t": "2026-12-17T23:31:04.573661+00:00",
+"title": "Lakers provide injury update on Luka Doncic",
+"bbw": "Doncic mit Lakers-Rekord, Nowitzki mit dabei: Die besten Scorer in einem Viertel",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:TalkBasket",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 5,
+"C": 0
+},
+"score": 34
 }
 ]
