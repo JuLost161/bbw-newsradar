@@ -15795,5 +15795,197 @@
 "C": 0
 },
 "score": 30
+},
+{
+"id": "aa10a21c72",
+"t": "2026-12-17T07:24:22.906320+00:00",
+"title": "Luka Doncic ties Bam Adebayo's insane record from historic 83 points",
+"bbw": "Luka Doncic mit Lakers-Rekord, Dirk Nowitzki mit dabei: Die besten Scorer in einem Viertel - NBA",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:BasketNews.com",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 8,
+"C": 15
+},
+"score": 50
+},
+{
+"id": "02b7fcae83",
+"t": "2026-12-17T07:24:22.906320+00:00",
+"title": "Luka Doncic returns to Lakers with 31-point first quarter vs. Timberwolves",
+"bbw": "Luka Doncic mit Lakers-Rekord, Dirk Nowitzki mit dabei: Die besten Scorer in einem Viertel - NBA",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ESPN",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 9,
+"C": 15
+},
+"score": 39
+},
+{
+"id": "322f7530e0",
+"t": "2026-12-17T07:24:22.906320+00:00",
+"title": "Luka Dončić (calf) questionable Wednesday vs. MIN",
+"bbw": "Luka Doncic mit Lakers-Rekord, Dirk Nowitzki mit dabei: Die besten Scorer in einem Viertel - NBA",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:NBC Sports",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 33
+},
+{
+"id": "ce5b151393",
+"t": "2026-12-17T07:24:22.906320+00:00",
+"title": "Victor Wembanyama: “Nobody knows what it feels like to have a body like mine”",
+"bbw": "Trotz 39-Punkte-Gala: Eine irre Serie von Victor Wembanyama reißt",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:TalkBasket",
+"star:Wembanyama"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 10,
+"Q": 5,
+"C": 0
+},
+"score": 31
+},
+{
+"id": "d0a1727ab7",
+"t": "2026-12-17T07:24:22.906320+00:00",
+"title": "Mitch Johnson explains Victor Wembanyama’s biggest improvement",
+"bbw": "Trotz 39-Punkte-Gala: Eine irre Serie von Victor Wembanyama reißt",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:TalkBasket",
+"star:Wembanyama"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 10,
+"Q": 5,
+"C": 0
+},
+"score": 31
+},
+{
+"id": "e702e1a00e",
+"t": "2026-12-17T07:24:22.906320+00:00",
+"title": "Luka Doncic, Giannis Antetokounmpo, LaMelo Ball... les stats marquantes en NBA de la nuit du 16 au 17 décembre 2026",
+"bbw": "Luka Doncic mit Lakers-Rekord, Dirk Nowitzki mit dabei: Die besten Scorer in einem Viertel - NBA",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:L'Équipe (Basket)",
+"star:Doncic",
+"star:Dončić",
+"star:Giannis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 31
+},
+{
+"id": "0172144cff",
+"t": "2026-12-17T07:24:22.906320+00:00",
+"title": "76ers Consider Anthony Davis as NBA Trade Deadline Target",
+"bbw": "NBA Trade - Ende einer Ära: Denver Nuggets schicken Aaron Gordon zu den L.A. Clippers",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:BeritaJejaring.co.id",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 4,
+"C": 10
+},
+"score": 29
+},
+{
+"id": "eb2970a9e1",
+"t": "2026-12-17T07:24:22.906320+00:00",
+"title": "Orlando Magic vs Cleveland Cavaliers: Points, rebounds and assists per player | NBA 2026/2027",
+"bbw": "Basketball-NBA: James Harden und das Ende einer Ära - für ihn und die Cleveland Cavaliers",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Diario AS"
+],
+"parts": {
+"G": 16,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 15
+},
+"score": 28
+},
+{
+"id": "a1598fa6c0",
+"t": "2026-12-17T07:24:22.906320+00:00",
+"title": "Aaron Gordon leaves the Nuggets in a five-player trade, Rui Hachimura heading to Denver",
+"bbw": "NBA Trade - Ende einer Ära: Denver Nuggets schicken Aaron Gordon zu den L.A. Clippers",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Eurohoops"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 0
+},
+"score": 28
 }
 ]
