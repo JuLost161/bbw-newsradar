@@ -1,175 +1,156 @@
 {
- "day": "2026-12-16",
- "at": "2026-12-16T06:06+01:00",
+ "day": "2026-12-17",
+ "at": "2026-12-17T06:09+01:00",
  "stats": {
-  "eigene": 110,
-  "getroffen": 12,
-  "weit_unten": 9,
-  "verpasst": 19,
-  "eigenformat": 69
+  "eigene": 158,
+  "getroffen": 10,
+  "weit_unten": 5,
+  "verpasst": 24,
+  "eigenformat": 119
  },
  "missed": [
   {
-   "title": "LeBron James schwärmt von Franz Wagner und den Orlando Magic: \"Wie ein Championship Team\"",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNa1B0Z1ByaE9EeTBBZmRMQ0VBRHZvMy1GeTFzMzZhNEswSXdObVFwcDNsZVBSNmFvSGRhZVFaLWtyZm5nWEkwbnpOcTl2TndKdzFJaTUyc2l1NDVjSzRlM3BPWHFzbzhiNURBanVsLVdpcWJ6aC1ULXdvVFpTRkpsTFhCTjF2Z25pT2EySjhLSV9hN2c0Skw0bWRMQWNBakUwZVY4QzJYeEZtWG5acG42R0c0Zw?oc=5"
+   "title": "EuroCup - T.J. Crockett wild zum Sieg: Rostock Seawolves jubeln dank Buzzerbeater",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOHZ6TDFXNUVKbTdmdXlqTnRtWURNVTBDVE56R2lwQ1h1LTBLeDZqN3ktTW03NElLd24wUnlyLXNicDdJVi1YSUhsR2Q3WFVHSHktVEVnS3diUmtaU1ZyRkZJZ1FPd1JmWDV0b2lOc3h1Tm4wNHE5Nl9haDdiazhqTUhjZnNHU3d5ZUtWSG1vUnhlZw?oc=5"
   },
   {
-   "title": "LeBron James staunt über Franz Wagner und Orlando Magic: \"Championship Team\"",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUVFQazE4TlpSVDNVSTFNWE9WVUVoZkc0eEpSa1FFeC1KVEhLNVE2S2ZsR0k1R2J5Z2Y4bVcyaGk0LVBuTzZoLWpDVkozQ0w2SnZzaUlwY3QtNVhSVGhtbDF1TGN1eVFtT1hXMnRvUElEb284OFpvUEpCOWc0aVJmbDJlMFozVll2RXY5a2RiUnFpcFBhWUZUQ2Z2QnZVQ1Rkcmx3MHJ2MA?oc=5"
+   "title": "Hannes Steinbach nicht zu stoppen - Nächste Gala in der G-League für deutschen Rookie",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMWZocnd3bVB3ZXd0U0p0RlM5RV90dVc1TkpTWGxaSVMzOVd3Z05Wd1Z1RFMtSFBxazJpbTlIeFQ1WnUxOVNMR1g4VVJrS0ZNcVdlV2cxalA1S2lLSTlzY0ljcFNKTl8zWXkyRlVZb2c1NTVoQXk0OEYyM2tiSjhyU1M3NEU3Z2hobEpJRGU0RkRULTNwWGIzMW5meTFvbVJMeVkzNmtKNG5oTk1ZaklGcjE2Y3hmYlE?oc=5"
   },
   {
-   "title": "Dennis Schröder schwärmt von formstarkem Christian Anderson: \"Etwas Besonderes\"",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdGNrbXZ0UEhVTHVjRzNrLVZMUDRkSm1WNE9JOEJrU2ZQSFNpc2JFZnl0d2pCZU9jZXJEMWxqVXNLVnFVdzBfejQ4YnRXXzB0b1lrdW9QZTJXUmhYUDBfaEoxVjdfcldoaDhGb1pSYTZzZm4xc0Q3RXVtWGYwSUVWWlNQd3dsRTBmcnlFaFBiZ3FhMTlHaVU5RGlBMm5GajIzTmxEdHI2N2M3dmQ2WmtmZg?oc=5"
+   "title": "18 Dreier und ganz viel Zittern am Ende: Thiemann lässt Bayern in Madrid jubeln",
+   "url": "https://www.basketball-world.news/videos/18-dreier-und-ganz-viel-zittern-am-ende-thiemann-laesst-bayern-in-madrid-jubeln-1281522"
   },
   {
-   "title": "LeBron staunt über Wagner und Magic: \"Championship Team\"",
-   "url": "https://www.basketball-world.news/artikel/lebron-staunt-ueber-wagner-und-magic-championship-team-1281241"
+   "title": "War das wirklich ein Foul? Skyliners verlieren bitter in den Schlusssekunden",
+   "url": "https://www.basketball-world.news/videos/war-das-wirklich-ein-foul-skyliners-verlieren-bitter-in-den-schlusssekunden-1281515"
   },
   {
-   "title": "\"Für mich All-Defense-Level\": Lakers-Coach JJ Redick vergleicht Luka Doncic mit Victor Wembanyama",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOEhrQ3BVRlNoZTZhYnlEMTJ1SHJYYWRPYzNFMm9aUWdiY2NQZzB2QWxEdUZFYjRWazdoblpPX29jZjVpcVBhN1RSV21TLXN0VU9vaXl1TzcxSEZSMVpSYW01TXpNeS0tUGhfWWRLM2tTRGVfZ2pJaXExVzZ3b19xbU5ZNjJjLWF1UDJJUmNhZnBzU2hsOWJWcW1kTGpzbDRCOHhJSVJuOGdFWXRHNHRVMjIzcmd4YTBK?oc=5"
+   "title": "Crockett wild zum Sieg: Seawolves jubeln dank Buzzerbeater",
+   "url": "https://www.basketball-world.news/videos/crockett-wild-zum-sieg-seawolves-jubeln-dank-buzzerbeater-1281519"
   },
   {
-   "title": "Schröder schwärmt von formstarkem Anderson: \"Etwas Besonderes\"",
-   "url": "https://www.basketball-world.news/artikel/schroeder-schwaermt-von-formstarkem-anderson-etwas-besonderes-1281248"
+   "title": "NBA - Wagner-Brüder getrennt: Keine gemeinsamen Weihnachten",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNelNwY1QyWC1FZVNNTW9RYzliOUs0cEREbGp0VVYwSVNIZWxWU0kzb01KRHRpNURPQUtBNWptdTFqUnNxd2FhdDJJckx2RzRER0t1MkF3WGplYzNLaTRxMmU1YTl5RktiVlFsaEZBUzFPSTJqVXJBZWtTN2ozLW1sWG1mQlhURHFQbWI4N3ExVmc1ZXJpV2V0R2xPaHQ1c1Vf?oc=5"
   },
   {
-   "title": "EuroLeague - Was macht Zalgiris nach dem Trainerwechsel - und das letzte Spiel für Itoudis bei Hapoel?",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaUEwRlZuVEdkN0dwVGRPekE0Y1h6SHVVN09aR3EwenN3WTg5cGtOZ184blFaNmhUUWlwNWpZajRuWmY5LTloZGFJZnZienBYRFJtRE5SMUpZdEpKdjZxTF9XSXEwVHkwYlJoQjdiM09pREZ4VTdZQUxDbVdBb2JuaEc3UHdhbTVld0dhbDZ0QlhMU3l1TjBWUkNRZmkyMzdlMUJtM19aVC16cG41X3U4WlVWSnNHU0NRYXA4ZnR6cWMzUGNiNEhRNDlwcGVIUXdnVmVB?oc=5"
+   "title": "Basketball-Eurocup - Michael Rataj reicht nicht: ratiopharm Ulm stolpert beim Schlusslicht Botevgrad",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBFcjhfbGdCWWEtVDEzSV9Pb2dTTVczd2FXUzVEbDFPWlFsMzdISGxnQnp5RWxEQ2R5OHg2eU1VNGg5bXFDU2FXY3hqMW5VVnJ1c0JqMVVvMV94NFNhemd4MzFkLWltbjQxUUxfejh5UmtqS2RNWUU0RlRJSzVkdw?oc=5"
   },
   {
-   "title": "\"Für mich All-Defense-Level\": Redick vergleicht Doncic mit Wembanyama",
-   "url": "https://www.basketball-world.news/artikel/fuer-mich-all-defense-level-redick-vergleicht-doncic-mit-wembanyama-1281266"
+   "title": "Keine gemeinsamen Weihnachten für Wagner-Brüder",
+   "url": "https://www.basketball-world.news/artikel/keine-gemeinsamen-weihnachten-fuer-wagner-brueder-1281535"
   },
   {
-   "title": "BBL - Science City Jena trennt sich von Spielmacher - und will auf dem Transfermarkt nachlegen",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVlJMYzJGWDhVSng4Z1doQjZtSjRLLTJvZl9jVjA1VVRJU1d0MnRYRlh0NFo0UUVEYXQxUlpJdlZ5X2pxYnA3dVJYQVVhd3VzOExVRW5MQnRhVENCWE14eGI4a1p3eFhDSk1SSFBUUW1lVHQtOGptMWRCZWkzQzF4WDdMQTYtYjNaaHFLTmlCZ2hhZGdGRVBsTzhvN1pFdTVXa2t2S3lkVm1iWklwSHhFaU1WekE0WENCeGMweXE3MnI?oc=5"
+   "title": "\"Hoffentlich gibt das einen Boost\": Bayern nach der Real-Überraschung",
+   "url": "https://www.basketball-world.news/videos/hoffentlich-gibt-das-einen-boost-bayern-nach-der-real-ueberraschung-1281546"
   },
   {
-   "title": "Was macht Zalgiris nach dem Trainerwechsel - und das letzte Spiel für Itoudis bei Hapoel?",
-   "url": "https://www.basketball-world.news/artikel/was-macht-zalgiris-nach-dem-trainerwechsel-und-das-letzte-spiel-fuer-itoudis-bei-hapoel-1281290"
+   "title": "\"Möchte eine Meisterschaft gewinnen\": Booker heizt eigene Trade-Gerüchte an",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTDVlVkg2Z0pVZVZiQ3ZvTEYxT1ZFancyXzBLTTE3emp1UkV1dWxGZ28yd09QSlZWS0Z5TF9MWVAtXy1UWU53OHAyazRRQmpHX19xU0xScmUyZkotSUw4NWRBWDdRcElkRDJ4MEJoaGRZdmxzc3pmVWZCcjhvLUZzRkZNV2owRmxJcDQzMWFtT05YMWJzTGRDb0I3YXF5R2tZcU1rX1lqaEJjTFpGTjlfalVmOERXRW53enowbkM1QUlsZw?oc=5"
   },
   {
-   "title": "Jena trennt sich von Spielmacher - und will auf dem Transfermarkt nachlegen",
-   "url": "https://www.basketball-world.news/artikel/jena-trennt-sich-von-spielmacher-und-will-auf-dem-transfermarkt-nachlegen-1281260"
+   "title": "NBA - Morant reagiert auf Keilerei mit Jokic: \"Hat mich gepackt, als wenn ich seiner kleiner Sohn wäre\"",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZk9VT05Bc1RZcFJNeXNpXzEtVGtESFhCOVdTWlJtWjdKUEIzeHFNcks3SWNnSFVKVVFkczRqdmRDRkdSTnNrbkhnbGhLTS1CWWFkSDFZcks1MU9HSmtkRHpIYy04VDJwX3ZISjVIMzFuMVFuTmRiNU52WEJfby1zbWFHTmh2c1dZUDhSVTBTRUJqdnVpN0hwcTFaem5NdWVoWE11bVI2VG9OYkpmbjdrakhXTU1Ec3JqQm51RXE5Tk1TdS05dlV5amIwVmJpZE5RaFZoaGhSQ2tSeGFq?oc=5"
   },
   {
-   "title": "Dirk Nowitzki bekommt eigenen Kinofilm",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNzFsQnFDaEpuMlk1Y21pRkluWjdjblRCclEyQXFYXzZ6RXFuejBuOUlJLXFkTVJPc015QUlwckt6S1Y5cUJzcTZmQzdaN3dGaW1Nc0o1NVJBOUZLR1hnN29QQzl4ZlFXbzdGZ1hoN214Mk9qc3pHa1JVRDhkTFFxcTVJdmVXdC1CWFlGcDdmTU9FZw?oc=5"
+   "title": "Morant reagiert auf Keilerei mit Jokic: \"Hat mich gepackt, als wenn ich seiner kleiner Sohn wäre\"",
+   "url": "https://www.basketball-world.news/artikel/morant-reagiert-auf-keilerei-mit-jokic-hat-mich-gepackt-als-wenn-ich-seiner-kleiner-sohn-waere-1281617"
   },
   {
-   "title": "EuroLeague: Ausverkauf bei Roter Stern Belgrad? Chris Jones und Jared Butler im Fokus",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM0IzNDdKVWgteVZtb1RybUs5bTk3dEhxenJnQVk2Umx1WWlhQXZJb1pmbmprQmU3REhHMmh2SzNYNzZuaGNhSjNRMnlQVGdZaE41bWlFajhiV0ZUOGtaSFNLQmh3OV9jY3J2d29YczZlQlFibmxMRXpsZk9BeEdnaXVOb3JJVjBxSWdmQWNCOUVybDFPbzRvMXNWZU9GOHJEUEFaNQ?oc=5"
+   "title": "Basketball-NBA: James Harden und das Ende einer Ära - für ihn und die Cleveland Cavaliers",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNktNS3RYbE92UENTTzhjVVBBUDVMYjBGX3ZKTGU3cjRpMzFOQmtpdEQ2bWZQRnNIOS02ZnRZLTQ1bmdpaDQwWUFCb3FCeFMwUEI1TkZkQXZTLURxRlp3czh0eS1ITjhELWI2R2dGMC04R3NQdFVmcnhsT3RKcHZod2NBYWdXOVhxWGk1T0d0UFNRS0dLQkh6OWRqTDNoYzhGWXJmZzJrZ2wyRV92cUhtb09UaE9lejdOR25CMFVuTm0?oc=5"
   },
   {
-   "title": "Ausverkauf bei Roter Stern? Jones und Butler im Fokus",
-   "url": "https://www.basketball-world.news/artikel/ausverkauf-bei-roter-stern-jones-und-butler-im-fokus-1281353"
+   "title": "NBA Europe - Europäische Teams im NBA Cup? Welche Änderungen das mit sich bringen würde",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPX05UODllXzdidC1YVGFBdWpUNVUwZTc3ZmRQZXNEOVFxejdHbHhvVTllNGs1LXU2elJfX2hPZDFSUGoybHpnTzRCanA1cG9ZUDl3OWZfMGVEMmJ1NlhBVUF6MXdiMzZhNVEtdXJ1V1ZIem5Wa2xnLWxZQkxaT3JPX3lSZVM0SnRVVUQ0bWpJMDRyR3Ntb0FkMWRYcVpKbEtOeG54akdLdkxxNk10YTJBRG9HMUJfTWwtMGJhRzBzUk9sbDNE?oc=5"
   },
   {
-   "title": "Rekordzahlen und grosse Ziele für die Nationalmannschaften",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVDRjekI3akJiUmd4Q2ZYbHNNVGxPWEYwaDFvTFVFUDJTdHdaQm8tRFk2NkVuN0hsOU9qX3lDOUh1UDdZZmplbWhlN2Z6S19oaE91MzVqUENDSXJ6TmlSZHdfOTFNWU5icW9FbkNCYjVMN0dQWTNZQVFMSG5EZGxxWXlJZXBXYmpSSHRodEVndXpOdERxSE4wWEFicGxLZw?oc=5"
+   "title": "Glücksspiel und versuchte Bestechung von Beasley: Ex-LeBron-Mitspieler muss sich vor Gericht verantworten",
+   "url": "https://www.basketball-world.news/artikel/gluecksspiel-und-versuchte-bestechung-von-beasley-ex-lebron-mitspieler-muss-sich-vor-gericht-verantworten-1281647"
   },
   {
-   "title": "EuroLeague: Alter Trainer noch da, Sergio Scariolo schon im Anflug: Hapoel Tel Aviv-Chaos geht weiter",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTmhrNU4xMkZ0YkNTemRjQzZuVllQV1J6a25NZkE4OV8tMUNBWFgyaU9Fclc4T2pMQUNnZ3N3U2h0bkJ0NzR3UHByZWxNSFY5dm9SZ3AzNjE1WWppMkxVc0JWQjV0UWVOY2ctVXJVUGdRdXY2Q3Q4R2ZoVE9RaEk1NWVOOERjQTgzQlBfS3lHQk95QS1GWHpvYzZpemVxMV93c0FBVTZkNzVyREFGOXhyd2JtNkpVdWtqeFlUZVZB?oc=5"
+   "title": "Die Harden-Falle: Wie die Cavs sich selbst in eine Sackgasse manövrierten",
+   "url": "https://www.basketball-world.news/artikel/die-harden-falle-wie-die-cavs-sich-selbst-in-eine-sackgasse-manoevrierten-1281452"
   },
   {
-   "title": "NBA, New York Knicks: Könnte Karl-Anthony Towns in der Free Agency mehr verdienen?",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQS3R3M3dzd3pWak9pVVBad3lUTkdZdmNsOVVKUnRYVWN6OG1UbTNJWGlleGdfR0hRTjFpamFvd1pnLVBabUwwbW91ZG9uSE1TeEJ6bWt5U0Z1UU13RXZuQjB1SHlCUDVnWV9xckduSHNuNUprLUdvRzA3X1NSUHo1YVRtRzl0V2czVGc0RExYc3pMQllmX016aURTZw?oc=5"
+   "title": "Europäische Teams im NBA Cup? Welche Änderungen das mit sich bringen würde",
+   "url": "https://www.basketball-world.news/artikel/europaeische-teams-im-nba-cup-welche-aenderungen-das-mit-sich-bringen-wuerde-1281665"
   },
   {
-   "title": "Alter Trainer noch da, Scariolo schon im Anflug: Hapoel-Chaos geht weiter",
-   "url": "https://www.basketball-world.news/artikel/alter-trainer-noch-da-scariolo-schon-im-anflug-hapoel-chaos-geht-weiter-1281460"
+   "title": "NBA - Warum heute ein Trade sehr wahrscheinlich ist",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV044VzFlZTROamdoamV2ODlDZjgxT1hoMnBockNrcjU1NHRCcjhkYnlVcmRNQzRtMWttVTJ5YmU1T0NlTkZ4THNlMmlpdTJqNmZ0eHk5c1E2LTFlZ2JLbGJ1ZE16QXpTVlJuaUxwY2puMTFPLTFucV9GUVQ5LUZzYm9sTXFnNERPYlVXV2RJeUJSb3lkWGVha2Z0Tk9PalhOOW5lRl9oRVMxN3hHTFJCbGhFbw?oc=5"
   },
   {
-   "title": "Könnte KAT in der Free Agency mehr verdienen?",
-   "url": "https://www.basketball-world.news/artikel/koennte-kat-in-der-free-agency-mehr-verdienen-1281467"
+   "title": "BBL - Schröder-Klub Braunschweig schon wieder in Nöten: Mehr als nur der \"Wildcard-Fluch\"",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVlZwY0hwTERxN3laSU1xUG0tdXdIMGVRYzFFSVBYeGN4OThYam02a0NOLWYyamFmODlyNk1kb0ktdkpvc20xelU5RTZIR0tqMmNuTUN4b3lCUHpTQ1hnZFloOW9lb0EtcE9iVHA0S2ZDTUItLWdmOVVkWFZUYldlbnVhYkhKZGliV1RsQ1pYN1BoTmlGNjdUNGZaQ2ZKOURFWVlYTkh4UlRVaFNpd0xMZVhfVzVsNUpPbXJ4N1c1bVpRUGVjM2NGM1diM3M?oc=5"
   },
   {
-   "title": "Zwei Bigs und ein Flügel: Lakers haben wohl drei Spieler im Visier",
-   "url": "https://www.basketball-world.news/artikel/zwei-bigs-und-ein-fluegel-lakers-haben-wohl-drei-spieler-im-visier-1281207",
-   "radar": "Lakers need a cheaper alternative to Jalen Smith after latest trade market update",
-   "score": 35
+   "title": "Trotz 39-Punkte-Gala: Eine irre Serie von Victor Wembanyama reißt",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcXhid0V5OWZyelRfbkl4Y3ZKQy1pc2J3SURBRFBXZ3FYTmpTZG8yUUhoWUlDb0VPTU1PLW11WXRvSXNlSnJYMkhpeG1fYjNNOWhWSnZ6SGZFLVZiRjZkc2c5TG8yRldlWGpxTmpvckU2eGduTEpKeFlFR0psb1JLeHVCaUJNc05SaFhEZkY2SENzZU1DaFI0ZXRlQVYtZWJYN3BUalR3?oc=5"
   },
   {
-   "title": "Zwei Deutsche dabei: Diese Spieler können ab heute getradet werden",
-   "url": "https://www.basketball-world.news/slideshow/zwei-deutsche-dabei-diese-spieler-koennen-ab-heute-getradet-werden-1280471",
-   "radar": "NBA trade deadline: Every player who can and cannot be dealt",
+   "title": "Warum Trades heute wahrscheinlicher sind als im kommenden Monat",
+   "url": "https://www.basketball-world.news/artikel/warum-trades-heute-wahrscheinlicher-sind-als-im-kommenden-monat-1281702"
+  },
+  {
+   "title": "Schröder-Klub Braunschweig schon wieder in Nöten: Mehr als nur der \"Wildcard-Fluch\"",
+   "url": "https://www.basketball-world.news/artikel/schroeder-klub-braunschweig-schon-wieder-in-noeten-mehr-als-nur-der-wildcard-fluch-1281639"
+  },
+  {
+   "title": "Trotz 39-Punkte-Gala: Eine Serie von Wembanyama reißt",
+   "url": "https://www.basketball-world.news/artikel/trotz-39-punkte-gala-eine-serie-von-wembanyama-reisst-1281710"
+  },
+  {
+   "title": "Keine Chance gegen Rubio und Co.: Bonn muss in die Play-Ins",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR0hncjIybHNVR1g0S0h0dFpJbTdBOTVlaEdkSm5jbXJtWjB0aV8xOVBvWjVjaExLTVFZRGU3OVJhVlV6N1MwWmF1UnpoX2NhVk04YkFwTEw0NDJMUXZHcjl5SXVDaU4xS0NrcU1pb1hrRERTMGxaTzFEc3B5bEYxVTJJNTNMVjJaY1RoSDJ4VlN3Q1QxcV9lMlpiUjdRQlhRczY4eHZJV293S0k?oc=5"
+  },
+  {
+   "title": "NBA - Wemby-Show im Schlussviertel: San Antonio Spurs verschärfen Krise der Cleveland Cavaliers",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbkhoQ21WdnpaeGZpQjhGOXR5MThKQjBiQkc5N29VRm1xVzMwTEVaU0dudTdUb28wV3I2eENFOHFUUExCMWFMd3Fta3hVWGJnNXdlbWpXa3NFejFWVENrN2d5Tnlpc2xDdVBvdEZaM1M0TGxIYlNZX3hMREFtSzVfWmdxd05KUVpPcVE1T1lMczVKU3l1Q2h0TUJIYy1SNklH?oc=5",
+   "radar": "Wembanyama's late show lifts Spurs to victory | Daily Sabah",
+   "score": 37
+  },
+  {
+   "title": "NBA Nikola Jokic und Ja Morant ejected - Denver Nuggets siegen in Portland",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcDFabk5BQ3RrTkR0REgwMXk4UVBVZEFlVVRpQTU4WjZwU09WODVKZUhEVWNLbW1UbnotQ1JYYXp6TzNlWldZRjBPZnFMTkV0V2EwUXQycmRFbW9sZDY5TmpCU2JJVncyR1VFckpmeTIySWt6QnZRWkpNSUYwd2kwSVg2RTdCTHVmNi00LVE3TQ?oc=5",
+   "radar": "Nikola Jokić, Ja Morant ejected for fourth-quarter fight in Nuggets-Trail Blazers game",
    "score": 36
   },
   {
-   "title": "NBA - 5 Blockbuster-Trades, die wir uns wünschen: Ein neuer Co-Star für Franz Wagner!",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUFdKRHRSb3p2M0NXelItdGROSnlxUGptazN5TkJiTEFMOWFSb2pXS3VEWXJSYlJ2ZHNnb1hPbGprSThlZGNCR09rcmV6QmhkeGozZnV0UGlzTHE4TXFCOFpuMXRPVWdmelpxNW9LZnJwaWhmNnNKSUlRUHdqbmNXdENsVjNsX3pWMTRHQXFmOHpjWHQtd09UQ0NVXzRxbHhGUE5LaFlUM0tjTVp3bEctNVlkbllfNDZ4bkJXekNB?oc=5",
-   "radar": "Five NBA Trades We’d Love to See—and How to Make Each Happen",
-   "score": 34
+   "title": "15 Punkte am Stück im Schlussviertel: Wemby von LeBron inspiriert",
+   "url": "https://www.basketball-world.news/videos/15-punkte-am-stueck-im-schlussviertel-wemby-von-lebron-inspiriert-1281635",
+   "radar": "Wembanyama's late show lifts Spurs to victory | Daily Sabah",
+   "score": 37
   },
   {
-   "title": "5 Blockbuster-Trades, die wir uns wünschen: Ein neuer Co-Star für Franz!",
-   "url": "https://www.basketball-world.news/artikel/5-blockbuster-trades-die-wir-uns-wuenschen-ein-neuer-co-star-fuer-franz-1281261",
-   "radar": "Five NBA Trades We’d Love to See—and How to Make Each Happen",
-   "score": 34
+   "title": "\"Sick from Vic\": Wemby-Gala in der Schlussphase sichert Spurs-Sieg bei den Cavs",
+   "url": "https://www.basketball-world.news/videos/sick-from-vic-wemby-gala-in-der-schlussphase-sichert-spurs-sieg-bei-den-cavs-1281554",
+   "radar": "Wembanyama's late show lifts Spurs to victory | Daily Sabah",
+   "score": 37
   },
   {
-   "title": "Daniel Theis vor Aus bei Maccabi Tel Aviv: Sollte da der FC Bayern München zuschlagen?",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPamQxc3lMQ2dLLTIwbnBsTVRCaHcwNjlWWUQ1ZEFYVDQzTk12VVd6dTlOV1Nybmx4SXhRUlFZejMzUDdqVGtXNTBReTM2WURFNUJqUzJBdUlBcm5naU1iMmNqb1pRVV9YMHB0eTZpTGRnREcxUDcwRWZyUHJlSTdaSkVudjdhOTJQbnZ1LU1NOTlvcXdtQnFrQnBadmg0YnRwYmd1WnBTeVZxSFVx?oc=5",
-   "radar": "Top 5 potential EuroLeague destinations for Daniel Theis",
-   "score": 31
-  },
-  {
-   "title": "Theis vor Aus bei Maccabi: Sollten da die Bayern zuschlagen?",
-   "url": "https://www.basketball-world.news/artikel/theis-vor-aus-bei-maccabi-sollten-da-die-bayern-zuschlagen-1281301",
-   "radar": "Top 5 potential EuroLeague destinations for Daniel Theis",
-   "score": 31
-  },
-  {
-   "title": "Spielabbrucht stand im Raum: Stromausfall legt EuroLeague-Partie lahm",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQckViM0tESWI4SHZweXh0WjJkN1Jjd3kyMTNUMklZaHJaUDY5VnZvU01VY3M5QXZQaU1XTHNHOHN4VzJ3dm91bWhCZnVJc1QtTVdmM1NTZGZ6cTgyNEtzaVUzRlpycmZPRXRkb2l3eVZEZ1V4d1dRVEt5Q245QW4ya1hUbXZSazdmb1hZM2p2MmI3ZjEzVWpXcEM2cGRuU3AwN3pFNFg2U2lvcmRsMC1HQW8tYkhMNTJnQWc?oc=5",
-   "radar": "Anadolu Efes vs. Partizan game suspended for half an hour due to technical issues",
-   "score": 36
-  },
-  {
-   "title": "Plötzlich geht das Licht aus: EuroLeague-Partie droht Spielabbruch",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSzQ3UzJBd0tRUmJSM0dsc3VWN0FlVTlYdHFBWWZKNVVwZEFIdVFrbjhtRFhfQ1NZNjV4c2E4UUJsU2JxR3lDSEpwazZ6Y3Joekt1alFCU05IeXZRdHNQdGtSTnhGb0FSUlh0ZEw5bkRBcnhYVmVMUzJrRHhOa0NfMzV3dHByRldXejBrVUJvcldXME55OXpJYS1fNTd0TXh6cHU5eVk2bnhJYmlIT0tlY1dSNklXeWM?oc=5",
-   "radar": "Anadolu Efes vs. Partizan game suspended for half an hour due to technical issues",
-   "score": 36
-  },
-  {
-   "title": "Spielabbrucht stand im Raum: Stromausfall legte EuroLeague-Partie lahm",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc1hHS2lFOFJOczBmd19jbnlUUzU4NTh5djVRSlBmQTBlYTJoYTZMV2FmN2lycmpMRkxKeGs3c3BVSzhVVi1QV1lfRG91SWk5S2pwc1hOLUJFQjlnb0s3UmZDUS1lbk03OEVTOWl0ZTA4dUQ4NUxvblZfelExU3hXdFhzal93bFlIXzJhdEpWYWdOOUJmcGlEbHNMTkU3dklxZ0JrUi1lUEtpcFRZaUFCYl94QnN3OWJJUDhJ?oc=5",
-   "radar": "Anadolu Efes vs. Partizan game suspended for half an hour due to technical issues",
-   "score": 36
+   "title": "NBA Trade - Ende einer Ära: Denver Nuggets schicken Aaron Gordon zu den L.A. Clippers",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcFk1Rlh6ZEF6MmhnQXc2cGptSGduU3E5YmZneHB4aEFMbFZmWm1FeUxfbFdFbWN3RkJGZGlpdWxKczZDSHVQd2laTmZEQ2pOZTVES0dKTVg0MVZXTU90anlFenN0UjYyXzRjd3NsaTZyUFFSOUxTNHpBNUZlT2o2c21TV0FqbTd1V0g2LThJdEtrUllGTWpZYXN0aUhEdkJMVmlfQ25n?oc=5",
+   "radar": "Sources: Nuggets trading Gordon to Clippers for Hachimura, Jones, Dunn",
+   "score": 33
   }
  ],
  "hints": [
-  "Dem Radar fehlen EuroLeague-Trainer- und Kadergeschichten jenseits der großen Klubs: Hapoel-Chaos mit Scariolo/Itoudis, Trainerwechsel bei Zalgiris und der mögliche Ausverkauf bei Roter Stern (Jones, Butler) wurden nicht erfasst.",
-  "Zitate rund um deutsche NBA-Spieler aus Postgame-Interviews fehlen: LeBron über Franz Wagner und Schröder über Christian Anderson tauchten nicht auf, obwohl Spielberichte dazu vorhanden waren.",
-  "BBL-Personalien wie die Trennung von Science City Jena von ihrem Spielmacher sowie Randthemen um Dirk Nowitzki (Kinofilm) wurden verpasst.",
-  "Viele Lakers-Zitate (Redick vergleicht Doncic mit Wembanyama) und Knicks-Vertragsthemen (Towns Free Agency) fehlen, ansonsten deckt das Radar NBA-Trade- und Verletzungsnews gut ab."
+  "Europapokal-Spiele deutscher Klubs fehlen fast komplett: Bayerns Euroleague-Sieg in Madrid (Thiemann), Rostocks Buzzerbeater-Sieg, Ulms Niederlage in Botevgrad, die Skyliners-Pleite gegen London und Bonns Champions-League-Aus tauchen im Rad",
+  "Deutsche NBA-/G-League-Geschichten abseits der Topmeldungen werden verpasst, etwa Hannes Steinbachs G-League-Auftritte und die Wagner-Brüder an Weihnachten.",
+  "Bei den NBA-Hauptthemen gibt es nur Lücken bei Folgegeschichten wie Morants Reaktion auf die Jokic-Rangelei, Bookers Trade-Aussagen, Hardens Cavs-Situation, der Wembanyama-Serie und dem Beasley-Prozess.",
+  "Die eigene Schlagzeilenliste enthält viele Nicht-Basketball-Einträge (Fußball, NHL, Darts, Handball) sowie Statistik- und Profilseiten, die als Eigenformat bzw. Rauschen gewertet wurden."
  ],
  "added": {
   "queries": [
-   "site:eurohoops.net when:2d",
-   "(Hapoel OR Zalgiris) (Scariolo OR Itoudis OR coach) when:2d",
-   "\"Dirk Nowitzki\" when:3d"
+   "EuroCup (\"Rostock Seawolves\" OR \"ratiopharm Ulm\" OR Seawolves) when:2d",
+   "\"Hannes Steinbach\" (\"G League\" OR Swarm) when:3d",
+   "EuroLeague \"Bayern\" (Real Madrid OR Thiemann OR Herbert) when:1d"
   ],
   "people": {}
  },
  "queries": [
-  {
-   "q": "\"D'Angelo Russell\" OR \"Michael Jordan\" NBA when:2d",
-   "lang": "en",
-   "day": "2026-12-08"
-  },
-  {
-   "q": "\"Champions League\" Basketball (Alba OR Vechta OR Bonn OR Würzburg) when:2d",
-   "lang": "de",
-   "day": "2026-12-09"
-  },
-  {
-   "q": "(EuroCup OR \"FIBA Europe Cup\") (Chemnitz OR Skyliners OR Hamburg OR Ludwigsburg) when:2d",
-   "lang": "de",
-   "day": "2026-12-09"
-  },
   {
    "q": "\"Christoph Tilly\" OR \"German\" \"G League\" prospect when:3d",
    "lang": "en",
@@ -279,6 +260,21 @@
    "q": "\"Dirk Nowitzki\" when:3d",
    "lang": "de",
    "day": "2026-12-16"
+  },
+  {
+   "q": "EuroCup (\"Rostock Seawolves\" OR \"ratiopharm Ulm\" OR Seawolves) when:2d",
+   "lang": "de",
+   "day": "2026-12-17"
+  },
+  {
+   "q": "\"Hannes Steinbach\" (\"G League\" OR Swarm) when:3d",
+   "lang": "en",
+   "day": "2026-12-17"
+  },
+  {
+   "q": "EuroLeague \"Bayern\" (Real Madrid OR Thiemann OR Herbert) when:1d",
+   "lang": "de",
+   "day": "2026-12-17"
   }
  ],
  "people": {
@@ -359,6 +355,14 @@
    "weit_unten": 9,
    "verpasst": 19,
    "eigenformat": 69
+  },
+  {
+   "day": "2026-12-17",
+   "eigene": 158,
+   "getroffen": 10,
+   "weit_unten": 5,
+   "verpasst": 24,
+   "eigenformat": 119
   }
  ]
 }

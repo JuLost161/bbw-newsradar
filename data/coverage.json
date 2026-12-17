@@ -15373,5 +15373,46 @@
 "C": 0
 },
 "score": 27
+},
+{
+"id": "841da3a940",
+"t": "2026-12-17T05:06:52.096071+00:00",
+"title": "Anthony Davis ends silence on trade rumors after another brutal Wizards loss",
+"bbw": "NBA - Anthony Davis als finaler Baustein? Sixers denken wohl über Monster-Trade nach",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:BasketNews.com",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 8,
+"C": 15
+},
+"score": 73
+},
+{
+"id": "8544a7f1cc",
+"t": "2026-12-17T05:06:52.096071+00:00",
+"title": "Craig Porter Jr. buries 3-pointer against Orlando Magic",
+"bbw": "NBA - Heimfluch der Magic geht weiter: Orlando unterliegt kriselnden Cleveland Cavaliers",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ESPN"
+],
+"parts": {
+"G": 16,
+"K": 15,
+"T": 4,
+"S": 7,
+"Q": 9,
+"C": 15
+},
+"score": 63
 }
 ]
