@@ -17571,5 +17571,28 @@
 "C": 15
 },
 "score": 25
+},
+{
+"id": "4ae048fc4f",
+"t": "2026-12-17T17:08:04.243674+00:00",
+"title": "Jokic y Morant, multados con 25.000 dólares tras su expulsión en Portland",
+"bbw": "Morant reagiert auf Keilerei mit Jokic: \"Hat mich gepackt, als wenn ich sein kleiner Sohn wäre\"",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Mundo Deportivo (Baloncesto)",
+"star:Jokic",
+"star:Jokić",
+"star:Ja Morant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 5,
+"C": 0
+},
+"score": 34
 }
 ]
