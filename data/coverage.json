@@ -16916,5 +16916,71 @@
 "C": 6
 },
 "score": 31
+},
+{
+"id": "671476cf1b",
+"t": "2026-12-17T14:24:31.907199+00:00",
+"title": "Why Magic Can Still Thrive Without Paolo Banchero, Franz Wagner",
+"bbw": "Franz Wagner - Olympia-Gold oder NBA-Titel? Dieses Ziel steht für den DBB-Star ganz oben",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:Sports Illustrated",
+"ger:Franz Wagner",
+"ger:Wagner",
+"star:Paolo Banchero",
+"star:Banchero"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 6,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 33
+},
+{
+"id": "c737360121",
+"t": "2026-12-17T14:24:31.907199+00:00",
+"title": "Luwawu-Cabarrot sidelined with ankle sprain",
+"bbw": "Coup bei Real: Haben die Bayern das Rezept für die Wende gefunden?",
+"feat": [
+"comp:EuroLeague",
+"type:Verletzung",
+"src:Eurohoops"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 16,
+"S": 0,
+"Q": 8,
+"C": 10
+},
+"score": 30
+},
+{
+"id": "25535a2b01",
+"t": "2026-12-17T14:24:31.907199+00:00",
+"title": "The Nuggets Made the Trade Nikola Jokic Needed",
+"bbw": "NBA Trade - Ende einer Ära: Denver Nuggets schicken Aaron Gordon zu den L.A. Clippers",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Ringer",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 28
 }
 ]
