@@ -17343,5 +17343,133 @@
 "C": 15
 },
 "score": 36
+},
+{
+"id": "022cd0fd2e",
+"t": "2026-12-17T16:39:56.435689+00:00",
+"title": "Nuggets' Nikola Jokic, Blazers' Ja Morant fined $25K each for late-game scuffle",
+"bbw": "NBA - Morant reagiert auf Keilerei mit Jokic: \"Hat mich gepackt, als wenn ich seiner kleiner Sohn wäre\"",
+"feat": [
+"comp:NBA",
+"type:Sperre/Strafe",
+"src:ESPN",
+"star:Jokic",
+"star:Jokić",
+"star:Ja Morant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 14,
+"S": 10,
+"Q": 9,
+"C": 15
+},
+"score": 52
+},
+{
+"id": "b200d39b32",
+"t": "2026-12-17T16:39:56.435689+00:00",
+"title": "Joel Embiid-Anthony Davis trade rumors gaining steam as 76ers coach weighs in",
+"bbw": "NBA - Trade-Gerüchte? Anthony Davis reagiert schmallippig",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Yahoo Sports",
+"star:Joel Embiid"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 6,
+"C": 6
+},
+"score": 40
+},
+{
+"id": "4a1159215d",
+"t": "2026-12-17T16:39:56.435689+00:00",
+"title": "NBA rumors: Latest on Anthony Davis trade speculation, plus what could be next for Aaron Gordon",
+"bbw": "NBA Trade - Ende einer Ära: Denver Nuggets schicken Aaron Gordon zu den L.A. Clippers",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:CBS Sports NBA",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 7,
+"C": 0
+},
+"score": 37
+},
+{
+"id": "7394000f5f",
+"t": "2026-12-17T16:39:56.435689+00:00",
+"title": "Nikola Jokić i Ja Morant kažnjeni zbog fizičkog obračuna",
+"bbw": "NBA - Morant reagiert auf Keilerei mit Jokic: \"Hat mich gepackt, als wenn ich seiner kleiner Sohn wäre\"",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Basketball Sphere",
+"star:Jokic",
+"star:Jokić",
+"star:Ja Morant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 30
+},
+{
+"id": "5b7e5c62db",
+"t": "2026-12-17T16:39:56.435689+00:00",
+"title": "Toronto Raptors Deliver Scottie Barnes Update After Injury vs Spurs",
+"bbw": "NBA, Toronto Raptors - Nach üblem Schreckmoment: Scottie Barnes offenbar glimpflich davongekommen",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Yahoo Sports"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 6,
+"C": 15
+},
+"score": 26
+},
+{
+"id": "77818e7a6e",
+"t": "2026-12-17T16:39:56.435689+00:00",
+"title": "2026-27 NBA trade grades: Aaron Gordon, Michael Porter Jr. and more deals",
+"bbw": "NBA Trade - Ende einer Ära: Denver Nuggets schicken Aaron Gordon zu den L.A. Clippers",
+"feat": [
+"comp:NBA",
+"type:Meinung",
+"src:ESPN"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 3,
+"S": 10,
+"Q": 9,
+"C": 15
+},
+"score": 25
 }
 ]
