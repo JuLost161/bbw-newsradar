@@ -5848,11 +5848,11 @@
 },
 "espn-mens-college-basketball-401917576": {
 "datum": "2026-12-17",
-"gs": 4.9,
+"gs": 4.5,
 "pts": 5,
 "comp": "NCAA",
 "team": "Utah Utes",
-"text": "5 Pkt, 1 Reb, 0 Ast, 2/4 FG, 0/1 Dreier in 12 Min."
+"text": "5 Pkt, 3 Reb, 0 Ast, 2/4 FG, 0/1 Dreier in 16 Min."
 }
 },
 "Elias Rapieque": {
@@ -6729,7 +6729,7 @@
 "2026-12-14": 6,
 "2026-12-15": 2,
 "2026-12-16": 1,
-"2026-12-17": 6
+"2026-12-17": 8
 },
 "Bundestrainer": {
 "2026-12-08": 1,
