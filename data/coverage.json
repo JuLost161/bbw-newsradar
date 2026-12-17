@@ -16328,5 +16328,171 @@
 "C": 6
 },
 "score": 28
+},
+{
+"id": "17e622efb7",
+"t": "2026-12-17T11:01:45.883110+00:00",
+"title": "Tyrese Haliburton emotional after new injury in brutal exit vs. Warriors",
+"bbw": "NBA - Nächster bitterer Rückschlag: Tyrese Haliburton verletzt sich erneut",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:BasketNews.com",
+"star:Haliburton"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 6,
+"Q": 8,
+"C": 10
+},
+"score": 31
+},
+{
+"id": "20ff8a904f",
+"t": "2026-12-17T11:01:45.883110+00:00",
+"title": "Las Vegas und Seattle bald dabei? NBA vor Vergrößerung",
+"bbw": "Neue NBA-Teams: Las Vegas und Seattle mit guten Chancen",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Sportschau"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 10
+},
+"score": 29
+},
+{
+"id": "1c8628fc48",
+"t": "2026-12-17T11:01:45.883110+00:00",
+"title": "Another Nuggets star could be on his way out of Denver",
+"bbw": "NBA Trade - Ende einer Ära: Denver Nuggets schicken Aaron Gordon zu den L.A. Clippers",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 0
+},
+"score": 28
+},
+{
+"id": "794b96ce39",
+"t": "2026-12-17T11:01:45.883110+00:00",
+"title": "Toronto Raptors vs. San Antonio Spurs - December 16, 2026",
+"bbw": "NBA, Toronto Raptors - Nach üblem Schreckmoment: Scottie Barnes offenbar glimpflich davongekommen",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Bleacher Report"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 10
+},
+"score": 28
+},
+{
+"id": "b16eea5434",
+"t": "2026-12-17T11:01:45.883110+00:00",
+"title": "Luka Dončić (calf) will play against Timberwolves",
+"bbw": "NBA - 31 Punkte in einem Viertel: Luka Doncic bricht Lakers-Rekord bei Comeback",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NBC Sports",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 27
+},
+{
+"id": "5fdcf2eaf9",
+"t": "2026-12-17T11:01:45.883110+00:00",
+"title": "Raptors’ Scottie Barnes draws major concern after suffering injury vs. Spurs",
+"bbw": "NBA, Toronto Raptors - Nach üblem Schreckmoment: Scottie Barnes offenbar glimpflich davongekommen",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Yahoo Sports"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 6,
+"C": 6
+},
+"score": 27
+},
+{
+"id": "20830a5b58",
+"t": "2026-12-17T11:01:45.883110+00:00",
+"title": "Spurs outlast Raptors 106-93 as Barnes leaves with injury",
+"bbw": "NBA, Toronto Raptors - Nach üblem Schreckmoment: Scottie Barnes offenbar glimpflich davongekommen",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:TalkBasket"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 5,
+"C": 15
+},
+"score": 26
+},
+{
+"id": "30e19dc0a1",
+"t": "2026-12-17T11:01:45.883110+00:00",
+"title": "Luka Doncic now has as many 40-point games as Kareem Abdul-Jabbar",
+"bbw": "NBA - 31 Punkte in einem Viertel: Luka Doncic bricht Lakers-Rekord bei Comeback",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yahoo",
+"star:Doncic",
+"star:Dončić",
+"star:Kareem Abdul-Jabbar"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 25
 }
 ]
