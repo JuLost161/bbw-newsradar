@@ -16051,5 +16051,27 @@
 "C": 0
 },
 "score": 30
+},
+{
+"id": "34bb61a04c",
+"t": "2026-12-17T08:03:36.265161+00:00",
+"title": "Luka Doncic reveals his role in Lakers’ decision not to foul",
+"bbw": "NBA - 31 Punkte in einem Viertel: Luka Doncic bricht Lakers-Rekord bei Comeback",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:TalkBasket",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 5,
+"C": 0
+},
+"score": 29
 }
 ]
