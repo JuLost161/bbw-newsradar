@@ -18999,5 +18999,49 @@
 "C": 0
 },
 "score": 27
+},
+{
+"id": "c2d53ac132",
+"t": "2026-12-18T03:43:37.785271+00:00",
+"title": "Kevin Porter Jr. gets real about Magic missing Franz Wagner and Paolo Banchero",
+"bbw": "Franz Wagner - Olympia-Gold oder NBA-Titel? Dieses Ziel steht für den DBB-Star ganz oben",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:DAZN",
+"ger:Franz Wagner",
+"ger:Wagner",
+"star:Paolo Banchero",
+"star:Banchero"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 38
+},
+{
+"id": "5c8d224af5",
+"t": "2026-12-18T03:43:37.785271+00:00",
+"title": "Clippers Ready To Rebuild Following Aaron Gordon Trade",
+"bbw": "NBA Trade - Ende einer Ära: Denver Nuggets schicken Aaron Gordon zu den L.A. Clippers",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yahoo Sports"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 6,
+"C": 6
+},
+"score": 28
 }
 ]
