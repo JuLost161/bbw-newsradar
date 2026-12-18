@@ -20388,5 +20388,26 @@
 "C": 0
 },
 "score": 29
+},
+{
+"id": "2aa513f285",
+"t": "2026-12-18T18:53:40.307356+00:00",
+"title": "Steph Curry Addresses Injury Absence After Warriors’ Loss to Pacers",
+"bbw": "NBA, Golden State Warriors - Keine Chance mehr auf Award? Was Stephen Curry über erneuten Ausfall denkt",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Yahoo Sports",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 8,
+"Q": 6,
+"C": 0
+},
+"score": 31
 }
 ]
