@@ -20155,5 +20155,71 @@
 "C": 6
 },
 "score": 28
+},
+{
+"id": "268d4ffe5c",
+"t": "2026-12-18T16:57:51.999798+00:00",
+"title": "NBA rumors: Joel Embiid dismisses trade rumblings; Cavs insist they won't move Donovan Mitchell, Evan Mobley",
+"bbw": "\"Werde nicht getradet\": Embiid reagiert auf Gerüchte",
+"feat": [
+"comp:NBA",
+"type:Trainerwechsel",
+"src:CBS Sports NBA",
+"star:Joel Embiid"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 18,
+"S": 7,
+"Q": 7,
+"C": 15
+},
+"score": 67
+},
+{
+"id": "934a148479",
+"t": "2026-12-18T16:57:51.999798+00:00",
+"title": "Steph Curry Open to 2028 Olympics Return for Team USA, 'Truly a Never Say Never Conversation'",
+"bbw": "Olympia 2028 mit 40 Jahren? Das sagt Curry zu einer Team-USA-Rückkehr",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Bleacher Report",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 7,
+"C": 10
+},
+"score": 34
+},
+{
+"id": "13fb4e8d39",
+"t": "2026-12-18T16:57:51.999798+00:00",
+"title": "Nach Fehlstart in Basketball-Bundesliga: Nach BBL-Fehlstart: Alba Berlin findet zurück zu sich selbst",
+"bbw": "20 Punkte in knapp 16 Minuten: Angel überragt bei Albas nächster Offensivshow",
+"feat": [
+"comp:BBL",
+"type:Meldung",
+"src:sportschau.de",
+"ger:ALBA BERLIN",
+"ger:Alba Berlin",
+"ger:BBL",
+"ger:Basketball-Bundesliga"
+],
+"parts": {
+"G": 28,
+"K": 14,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 0
+},
+"score": 30
 }
 ]
