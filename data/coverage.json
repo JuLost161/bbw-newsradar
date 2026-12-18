@@ -19064,5 +19064,26 @@
 "C": 6
 },
 "score": 33
+},
+{
+"id": "9af56d773a",
+"t": "2026-12-18T04:24:24.145250+00:00",
+"title": "Nets Notes: Brown Jr., Demin, Poole, Wagner",
+"bbw": "NBA - Moritz Wagner steigt nach Knieverletzung wieder ins Training bei den Brooklyn Nets ein",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Hoops Rumors",
+"ger:Wagner"
+],
+"parts": {
+"G": 36,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 0
+},
+"score": 31
 }
 ]
