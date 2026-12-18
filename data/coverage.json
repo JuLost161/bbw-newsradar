@@ -19423,5 +19423,47 @@
 "C": 0
 },
 "score": 28
+},
+{
+"id": "b6562e9e64",
+"t": "2026-12-18T08:52:50.491994+00:00",
+"title": "Jokic admits being ‘sad’ over Gordon’s exit: “In our family”",
+"bbw": "\"War geschockt\": So emotional erlebte Jokic den Gordon-Abgang",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Eurohoops",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 8,
+"C": 0
+},
+"score": 35
+},
+{
+"id": "57472f30ff",
+"t": "2026-12-18T08:52:50.491994+00:00",
+"title": "Hapoel Tel Aviv officially confirms departures of Dimitris Itoudis, Stefanos Dedas",
+"bbw": "Spielstatistik | Dubai Basketball - Maccabi Tel Aviv | 23. Spieltag | Euroleague 2026/27",
+"feat": [
+"comp:EuroLeague",
+"type:Transfer offiziell",
+"src:Eurohoops"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 20,
+"S": 0,
+"Q": 8,
+"C": 15
+},
+"score": 34
 }
 ]
