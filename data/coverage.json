@@ -20157,69 +20157,128 @@
 "score": 28
 },
 {
-"id": "268d4ffe5c",
-"t": "2026-12-18T16:57:51.999798+00:00",
-"title": "NBA rumors: Joel Embiid dismisses trade rumblings; Cavs insist they won't move Donovan Mitchell, Evan Mobley",
-"bbw": "\"Werde nicht getradet\": Embiid reagiert auf Gerüchte",
+"id": "ca170d24f3",
+"t": "2026-12-18T17:03:37.966625+00:00",
+"title": "Celtics unlikely to pursue Anthony Davis",
+"bbw": "Trade-Gerüchte? Davis reagiert schmallippig",
 "feat": [
 "comp:NBA",
-"type:Trainerwechsel",
-"src:CBS Sports NBA",
-"star:Joel Embiid"
+"type:Kontroverse",
+"src:TalkBasket",
+"star:Anthony Davis"
 ],
 "parts": {
 "G": 0,
 "K": 15,
-"T": 18,
-"S": 7,
-"Q": 7,
-"C": 15
-},
-"score": 67
-},
-{
-"id": "934a148479",
-"t": "2026-12-18T16:57:51.999798+00:00",
-"title": "Steph Curry Open to 2028 Olympics Return for Team USA, 'Truly a Never Say Never Conversation'",
-"bbw": "Olympia 2028 mit 40 Jahren? Das sagt Curry zu einer Team-USA-Rückkehr",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Bleacher Report",
-"star:Curry"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
+"T": 12,
 "S": 8,
-"Q": 7,
+"Q": 5,
 "C": 10
 },
-"score": 34
+"score": 57
 },
 {
-"id": "13fb4e8d39",
-"t": "2026-12-18T16:57:51.999798+00:00",
-"title": "Nach Fehlstart in Basketball-Bundesliga: Nach BBL-Fehlstart: Alba Berlin findet zurück zu sich selbst",
-"bbw": "20 Punkte in knapp 16 Minuten: Angel überragt bei Albas nächster Offensivshow",
+"id": "976cf5766c",
+"t": "2026-12-18T17:03:37.966625+00:00",
+"title": "NBA reveals $21bn expansion draft plan as league prepares for two new teams",
+"bbw": "Neue Details zur NBA-Expansion: So können Teams ihren gesamten Kader schützen",
 "feat": [
-"comp:BBL",
+"comp:NBA",
 "type:Meldung",
-"src:sportschau.de",
-"ger:ALBA BERLIN",
-"ger:Alba Berlin",
-"ger:BBL",
-"ger:Basketball-Bundesliga"
+"src:talkSPORT"
 ],
 "parts": {
-"G": 28,
-"K": 14,
+"G": 0,
+"K": 15,
 "T": 4,
 "S": 0,
-"Q": 8,
+"Q": 4,
+"C": 15
+},
+"score": 47
+},
+{
+"id": "5b23085b8e",
+"t": "2026-12-18T17:03:37.966625+00:00",
+"title": "Luka Doncic Magic on full display in historic night: ‘I saw the rim [get] pretty wide’",
+"bbw": "Doncic mit Lakers-Rekord, Nowitzki mit dabei: Die besten Scorer in einem Viertel",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:New York Post",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 14,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 6,
+"C": 10
+},
+"score": 45
+},
+{
+"id": "46eb3e9754",
+"t": "2026-12-18T17:03:37.966625+00:00",
+"title": "Komentari na vest Jokić i Mari nedovoljni Denveru: Greška Brauna skupo koštala Nagetse",
+"bbw": "Hawks schocken Jokic und Nuggets - Blazers beenden ihre Niederlagenserie",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Mozzart Sport",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 10
+},
+"score": 45
+},
+{
+"id": "13aab068e5",
+"t": "2026-12-18T17:03:37.966625+00:00",
+"title": "Los Raptors reciben las peores noticias con Kawhi Leonard",
+"bbw": "Rückkehr erst im März? Raptors müssen länger auf Kawhi verzichten",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Mundo Deportivo (Baloncesto)"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 5,
+"C": 6
+},
+"score": 25
+},
+{
+"id": "8cb513c94c",
+"t": "2026-12-18T17:03:37.966625+00:00",
+"title": "Los Hawks asaltan Denver y Portland vuelve a la senda de la victoria",
+"bbw": "Hawks schocken Jokic und Nuggets - Blazers beenden ihre Niederlagenserie",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Mundo Deportivo (Baloncesto)"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 5,
 "C": 0
 },
-"score": 30
+"score": 19
 }
 ]
