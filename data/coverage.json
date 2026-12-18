@@ -20431,5 +20431,47 @@
 "C": 0
 },
 "score": 31
+},
+{
+"id": "cfc89865c6",
+"t": "2026-12-18T20:19:41.208042+00:00",
+"title": "Sources -- Pacers' Haliburton (hamstring) to miss extended time",
+"bbw": "NBA - Nächster bitterer Rückschlag: Tyrese Haliburton verletzt sich erneut",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ESPN",
+"star:Haliburton"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 6,
+"Q": 9,
+"C": 15
+},
+"score": 56
+},
+{
+"id": "11995a18cc",
+"t": "2026-12-18T20:19:41.208042+00:00",
+"title": "Tyrese Haliburton (Hamstring) Facing Another Extended Absence",
+"bbw": "NBA - Nächster bitterer Rückschlag: Tyrese Haliburton verletzt sich erneut",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Hoops Rumors",
+"star:Haliburton"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 6,
+"Q": 7,
+"C": 0
+},
+"score": 31
 }
 ]
