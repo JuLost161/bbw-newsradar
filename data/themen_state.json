@@ -5693,6 +5693,14 @@
 "comp": "EuroLeague",
 "team": "PANATHINAIKOS AKTOR ATHENS",
 "text": "1 Pkt, 2 Reb, 0 Ast, 0/2 FG, 0/1 Dreier in 14 Min."
+},
+"el-E2026-179": {
+"datum": "2026-12-18",
+"gs": 3.7,
+"pts": 3,
+"comp": "EuroLeague",
+"team": "PANATHINAIKOS AKTOR ATHENS",
+"text": "3 Pkt, 2 Reb, 0 Ast, 1/1 FG, 1/1 Dreier in 06 Min."
 }
 },
 "Christian Sengfelder": {
@@ -6251,6 +6259,14 @@
 "comp": "NCAA",
 "team": "Loyola Chicago Ramblers",
 "text": "6 Pkt, 4 Reb, 1 Ast, 1/3 FG, 0/1 Dreier in 20 Min."
+},
+"espn-mens-college-basketball-401911235": {
+"datum": "2026-12-18",
+"gs": -0.7,
+"pts": 0,
+"comp": "NCAA",
+"team": "Loyola Chicago Ramblers",
+"text": "0 Pkt, 0 Reb, 0 Ast, 0/1 FG, 0/1 Dreier in 2 Min."
 }
 },
 "Amon Dörries": {
@@ -6927,7 +6943,7 @@
 "2026-12-15": 15,
 "2026-12-16": 5,
 "2026-12-17": 6,
-"2026-12-18": 8
+"2026-12-18": 9
 },
 "Trade-Deadline": {
 "2026-12-07": 3,
@@ -6941,7 +6957,7 @@
 "2026-12-15": 15,
 "2026-12-16": 5,
 "2026-12-17": 6,
-"2026-12-18": 8
+"2026-12-18": 9
 },
 "All-Star": {
 "2026-12-07": 3,
@@ -7362,7 +7378,8 @@
 "2026-12-14": 2,
 "2026-12-15": 1,
 "2026-12-16": 1,
-"2026-12-17": 1
+"2026-12-17": 1,
+"2026-12-18": 1
 },
 "Magic Johnson": {
 "2026-12-11": 5,
@@ -7415,7 +7432,8 @@
 "2026-12-11": 3,
 "2026-12-12": 1,
 "2026-12-14": 2,
-"2026-12-15": 2
+"2026-12-15": 2,
+"2026-12-18": 1
 },
 "Bonga": {
 "2026-12-12": 5,
