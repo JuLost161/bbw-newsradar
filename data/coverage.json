@@ -20665,5 +20665,25 @@
 "C": 0
 },
 "score": 26
+},
+{
+"id": "84485e7141",
+"t": "2026-12-18T21:55:14.783735+00:00",
+"title": "Crvena Zvezda overwhelm Besiktas in dominant EuroLeague win",
+"bbw": "Dreier-Gala von David Krämer: Roter Stern Belgrad feiert Kantersieg gegen Besiktas",
+"feat": [
+"comp:EuroLeague",
+"type:Spiel",
+"src:Sportando"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 8,
+"S": 0,
+"Q": 7,
+"C": 6
+},
+"score": 19
 }
 ]
