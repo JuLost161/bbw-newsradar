@@ -1,196 +1,130 @@
 {
- "date": "2026-12-17",
- "built": "2026-12-17T06:11+01:00",
- "from": "2026-12-16T22:00+01:00",
- "to": "2026-12-17T06:00+01:00",
- "summary": "Luka Dončić erzielte 42 Punkte, davon 31 im ersten Viertel – Lakers-Rekord; Christian Anderson steuerte 14 Punkte zum Hornets-Sieg bei, Moritz Wagner trainiert wieder mit Kontakt.",
+ "date": "2026-12-18",
+ "built": "2026-12-18T06:07+01:00",
+ "from": "2026-12-17T22:00+01:00",
+ "to": "2026-12-18T06:00+01:00",
+ "summary": "",
  "themes": [
   {
-   "id": "013f463d8b",
-   "title": "Nets: Moritz Wagner trainiert nach Knieverletzung erstmals wieder mit Kontakt",
-   "score": 74,
+   "id": "6be3b1d4bf",
+   "title": "Thunder's Isaiah Hartenstein: Cleared to play Friday",
+   "score": 71,
    "tier": "top",
    "source": "CBS Sports",
-   "link": "https://www.cbssports.com/fantasy/basketball/news/nets-moritz-wagner-progressing-in-recovery/",
+   "link": "https://www.cbssports.com/fantasy/basketball/news/thunders-isaiah-hartenstein-cleared-to-play-friday/",
    "breaking": null,
    "covered": false
   },
   {
-   "id": "c9f1e6a14e",
-   "title": "Pacers: Haliburton verschlimmert Oberschenkelverletzung bei Sieg gegen Warriors",
-   "score": 73,
+   "id": "4346a6ff7a",
+   "title": "76ers’ Jaylen Brown officially set to return from hamstring injury vs. Mavericks",
+   "score": 71,
    "tier": "top",
-   "source": "ESPN",
-   "link": "https://www.espn.com/nba/story/_/id/50804751/pacers-tyrese-haliburton-exits-vs-warriors-sore-left-leg",
-   "breaking": null,
-   "covered": false
-  },
-  {
-   "id": "5a71d5ca3c",
-   "title": "Nuggets sind trotz mittelmäßigem Start in Trade-Gesprächen aktiv",
-   "score": 72,
-   "tier": "top",
-   "source": "The Athletic",
-   "link": "https://www.nytimes.com/athletic/7869046/2026/12/16/denver-nuggets-aaron-gordon-nikola-jokic-trade-intel/",
-   "breaking": null,
-   "covered": true
-  },
-  {
-   "id": "841da3a940",
-   "title": "Wizards: Anthony Davis schweigt zu Trade-Gerüchten nach Niederlage gegen Celtics",
-   "score": 72,
-   "tier": "top",
-   "source": "BasketNews.com",
-   "link": "https://basketnews.com/news-261408-anthony-davis-ends-silence-on-trade-rumors-after-another-brutal-wizards-loss.html",
-   "breaking": null,
-   "covered": true
-  },
-  {
-   "id": "c38567472e",
-   "title": "Dončić mit 31 Punkten im ersten Viertel – neuer Lakers-Rekord",
-   "score": 69,
-   "tier": "wichtig",
    "source": "Yahoo Sports",
-   "link": "https://sports.yahoo.com/nba/article/luka-doncic-returns-from-injury-with-31-first-quarter-points-breaking-kobe-bryants-lakers-record-032149858.html",
+   "link": "https://sports.yahoo.com/nba/articles/76ers-jaylen-brown-officially-set-005504193.html",
+   "breaking": null,
+   "covered": false
+  },
+  {
+   "id": "41e9f306a8",
+   "title": "Luka Doncic status uncertain as injuries hit European talent pool",
+   "score": 65,
+   "tier": "wichtig",
+   "source": "Eurohoops",
+   "link": "https://www.eurohoops.net/en/nba-news/2051611/luka-doncic-update-nba-european-injury-report/",
+   "breaking": null,
+   "covered": false
+  },
+  {
+   "id": "a8b9413a18",
+   "title": "NBA Roundup: Nuggets collapse wastes Jokic’s effort, Aldama scores 23",
+   "score": 60,
+   "tier": "wichtig",
+   "source": "Eurohoops",
+   "link": "https://www.eurohoops.net/en/nba-news/2051605/nikola-jokic-santi-aldama-full-nba-european-recap/",
+   "breaking": null,
+   "covered": false
+  },
+  {
+   "id": "423a31a8ff",
+   "title": "Isaiah Hartenstein injury update: Will OKC Thunder center return vs Charlotte Hornets?",
+   "score": 57,
+   "tier": "wichtig",
+   "source": "The Oklahoman",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPQzc1aHlxaXUzbk1ORi1ySWhIcGhNUHp3RzNxQm1MSjBkY1Q4YmUxRmdmZk1XNVdYRlZYOFBQVGxYY1lkYnh6TU8teldYWDcwQTN0YWN4cHg3UFFMdVVwdlVoOTQxZVIzaG5vSTdDcFAzVFM1QTgwNkNjUVNaM0lVaEE3bl9wZDNGZDNZVXlBam1UanFoRFJ6Tm4xNTQwdklsV0YwYmxfLUlmSkc1bWl5bUdtcG00dW9Xdy1tNl95di11Q3Vwc2M5SXpsNzUweTdUVHoxSV9wbVFrRGx5SmMtZVdn?oc=5",
    "breaking": null,
    "covered": false
   }
  ],
  "stars": [
   {
-   "name": "Cooper Flagg",
-   "team": "Dallas Mavericks",
+   "name": "Jamal Murray",
+   "team": "Denver Nuggets",
    "comp": "NBA",
-   "text": "35 Pkt, 7 Reb, 13 Ast, 4 Stl, 8/16 FG, 1/4 Dreier in 41 Min.",
-   "tag": "35 PTS · Double-Double",
-   "opp": "Nets",
-   "won": true,
-   "result": "118:124",
-   "link": "https://www.nba.com/games?date=2026-12-16",
-   "perf": 48.4,
-   "de": false
-  },
-  {
-   "name": "Anthony Davis",
-   "team": "Washington Wizards",
-   "comp": "NBA",
-   "text": "31 Pkt, 19 Reb, 3 Ast, 12/26 FG, 1/3 Dreier in 38 Min.",
-   "tag": "19 REB · 31 PTS",
-   "opp": "Celtics",
+   "text": "33 Pkt, 5 Reb, 10 Ast, 11/27 FG, 4/12 Dreier in 39 Min.",
+   "tag": "33 PTS · Double-Double",
+   "opp": "Hawks",
    "won": false,
-   "result": "119:114",
-   "link": "https://www.nba.com/games?date=2026-12-16",
-   "perf": 39.2,
+   "result": "115:122",
+   "link": "https://www.nba.com/games?date=2026-12-17",
+   "perf": 28.9,
    "de": false
   },
   {
-   "name": "Luka Doncic",
-   "team": "Los Angeles Lakers",
+   "name": "Tyrese Maxey",
+   "team": "Philadelphia 76ers",
    "comp": "NBA",
-   "text": "42 Pkt, 4 Reb, 4 Ast, 13/28 FG, 8/16 Dreier in 34 Min.",
-   "tag": "42 PTS",
-   "opp": "Timberwolves",
-   "won": null,
-   "result": "118:121",
-   "link": "https://www.nba.com/games?date=2026-12-16",
-   "perf": 37.7,
+   "text": "31 Pkt, 2 Reb, 4 Ast, 9/16 FG, 5/8 Dreier in 33 Min.",
+   "tag": "31 PTS",
+   "opp": "Mavericks",
+   "won": true,
+   "result": "111:108",
+   "link": "https://www.nba.com/games?date=2026-12-17",
+   "perf": 28.6,
+   "de": false
+  },
+  {
+   "name": "Joel Embiid",
+   "team": "Philadelphia 76ers",
+   "comp": "NBA",
+   "text": "30 Pkt, 3 Reb, 1 Ast, 3 Stl, 11/19 FG, 1/5 Dreier in 31 Min.",
+   "tag": "30 PTS",
+   "opp": "Mavericks",
+   "won": true,
+   "result": "111:108",
+   "link": "https://www.nba.com/games?date=2026-12-17",
+   "perf": 27.3,
    "de": false
   }
  ],
- "germans": [
-  {
-   "name": "Christian Anderson",
-   "team": "Charlotte Hornets",
-   "comp": "NBA",
-   "text": "14 Pkt, 2 Reb, 1 Ast, 5/8 FG, 4/7 Dreier in 19 Min.",
-   "tag": "14 PTS",
-   "opp": "Clippers",
-   "won": true,
-   "result": "109:86",
-   "link": "https://www.nba.com/games?date=2026-12-16",
-   "perf": 9.9,
-   "de": true
-  },
-  {
-   "name": "Davi Remagen",
-   "team": "UT Martin Skyhawks",
-   "comp": "NCAA",
-   "text": "16 Pkt, 4 Reb, 4 Ast, 3 Stl, 5/13 FG, 1/3 Dreier in 31 Min.",
-   "tag": "16 PTS",
-   "opp": "Penn State",
-   "won": false,
-   "result": "85:67",
-   "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917180/ut-martin-penn-state",
-   "perf": 7.5,
-   "de": true
-  },
-  {
-   "name": "Alec Anigbata",
-   "team": "Utah Utes",
-   "comp": "NCAA",
-   "text": "12 Pkt, 4 Reb, 0 Ast, 4/6 FG, 0/1 Dreier in 26 Min.",
-   "tag": "12 PTS",
-   "opp": "Portland",
-   "won": true,
-   "result": "75:68",
-   "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917576/portland-utah",
-   "perf": 5.6,
-   "de": true
-  },
-  {
-   "name": "Dennis Schroder",
-   "team": "Charlotte Hornets",
-   "comp": "NBA",
-   "text": "5 Pkt, 2 Reb, 2 Ast, 1/3 FG, 0/1 Dreier in 18 Min.",
-   "tag": "5 PTS",
-   "opp": "Clippers",
-   "won": true,
-   "result": "109:86",
-   "link": "https://www.nba.com/games?date=2026-12-16",
-   "perf": 4.5,
-   "de": true
-  },
-  {
-   "name": "Tristan da Silva",
-   "team": "Orlando Magic",
-   "comp": "NBA",
-   "text": "7 Pkt, 1 Reb, 0 Ast, 3/11 FG, 1/9 Dreier in 25 Min.",
-   "tag": "7 PTS",
-   "opp": "Cavaliers",
-   "won": false,
-   "result": "112:130",
-   "link": "https://www.nba.com/games?date=2026-12-16",
-   "perf": -2.2,
-   "de": true
-  }
- ],
+ "germans": [],
  "ereignisse": {
   "top": [
    {
-    "id": "ms-el-pts-de-johannes_thiemann-",
+    "id": "ms-pts-de-christian_anderson-ariel_hukporti",
     "typ": "Meilenstein",
-    "titel": "Johannes Thiemann hat die 1.250-Punkte-Marke geknackt",
+    "titel": "Christian Anderson hat Ariel Hukporti überholt, jetzt Platz 10 der Liste der besten deutschen NBA-Scorer",
     "score": 99,
-    "slide": "1077406",
-    "headline": "Thiemann knackt die 1.250: Die deutschen Top-Scorer der EuroLeague"
+    "slide": "1207395",
+    "headline": "Anderson verdrängt Hukporti: Die besten deutschen Scorer der NBA-Geschichte"
    },
    {
-    "id": "ms-el-pts-de-dylan_osetkowski-",
+    "id": "ms-el-pts-will_clyburn-sasha_vezenkov",
     "typ": "Meilenstein",
-    "titel": "Dylan Osetkowski hat die 500-Punkte-Marke geknackt",
-    "score": 95,
-    "slide": "1077406",
-    "headline": "Osetkowski macht die 500 voll: Die deutschen Top-Scorer der EuroLeague"
-   },
-   {
-    "id": "ms-el-reb-nikola_mirotic-bryant_dunston",
-    "typ": "Meilenstein",
-    "titel": "Nikola Mirotic hat Bryant Dunston überholt, jetzt Platz 8 der ewigen EuroLeague-Rebounds-Liste",
+    "titel": "Will Clyburn hat Sasha Vezenkov überholt, jetzt Platz 10 der ewigen EuroLeague-Punkte-Liste",
     "score": 78,
-    "slide": "1182513",
-    "headline": "Mirotic zieht an Dunston vorbei: Die Spieler mit den meisten Rebounds in der EuroLeague"
+    "slide": "1259023",
+    "headline": "Clyburn stößt in die Top 10 vor: Die besten Scorer der EuroLeague-Geschichte"
+   },
+   {
+    "id": "ms-el-ast-tomas_satoransky-lorenzo_brown",
+    "typ": "Meilenstein",
+    "titel": "Tomas Satoransky hat Lorenzo Brown überholt, jetzt Platz 18 der ewigen EuroLeague-Assists-Liste",
+    "score": 70,
+    "slide": "1174348",
+    "headline": "Satoransky überholt Brown: Meiste Assists in der EuroLeague"
    }
   ],
-  "auffrischen": 3
+  "auffrischen": 4
  }
 }
