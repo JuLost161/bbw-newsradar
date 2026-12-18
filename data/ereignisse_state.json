@@ -5383,42 +5383,6 @@
 }
 },
 "jetzt": {
-"ms-pts-demar_derozan-stephen_curry": {
-"t": 1797422727.8101597,
-"e": {
-"id": "ms-pts-demar_derozan-stephen_curry",
-"typ": "Meilenstein",
-"datum": "2026-12-16",
-"kurz": "DeRozan → Pl. 17 Pkt",
-"titel": "DeMar DeRozan hat Stephen Curry überholt, jetzt Platz 17 der ewigen Punkte-Liste",
-"detail": "Aktuell 26.940 Punkte",
-"jetzt": true,
-"spiele": null,
-"liga": "NBA",
-"anlass": "DeRozan überholt Curry",
-"feat": [
-"typ:Meilenstein",
-"liste:pts",
-"art:platz",
-"spieler:DeMar DeRozan",
-"liga:NBA"
-],
-"slide": {
-"art": "update",
-"id": "1062729",
-"titel": "Meiste Punkte",
-"zuletzt": "2026-12-15",
-"web_titel": "Steph Curry klettert weiter: Die besten Scorer der NBA-Geschichte"
-},
-"score": 90,
-"auto_done": {
-"datum": "2026-12-15",
-"headline": "Curry überholt einen Aktiven: Die besten Scorer der NBA-Geschichte"
-},
-"mark": null,
-"headline": "Das Duell geht weiter: DeRozan kontert Curry - Die besten Scorer der NBA-Geschichte"
-}
-},
 "ms-pts-de-christian_anderson-ariel_hukporti": {
 "t": 1797508753.5836093,
 "e": {
