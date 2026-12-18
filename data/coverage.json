@@ -18718,5 +18718,92 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "07f345ee07",
+"t": "2026-12-18T00:31:21.422940+00:00",
+"title": "Magic Announce Franz Wagner News After Two Straight Missed Games",
+"bbw": "Franz Wagner - Olympia-Gold oder NBA-Titel? Dieses Ziel steht für den DBB-Star ganz oben",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yahoo Sports",
+"ger:Franz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 6,
+"C": 6
+},
+"score": 42
+},
+{
+"id": "879b1b0e84",
+"t": "2026-12-18T00:31:21.422940+00:00",
+"title": "‘I Was a Big-Time Hater,’ ‘We Had Beef’ – Yaxel Lendeborg Reveals How His Relationship With Stephen Curry Has Changed Since Joining the Warriors",
+"bbw": "NBA, Golden State Warriors - Keine Chance mehr auf Award? Was Stephen Curry über erneuten Ausfall denkt",
+"feat": [
+"comp:NBA",
+"type:Aufreger/Kurioses",
+"src:Yahoo Sports",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 14,
+"S": 10,
+"Q": 6,
+"C": 0
+},
+"score": 35
+},
+{
+"id": "3272482d21",
+"t": "2026-12-18T00:31:21.422940+00:00",
+"title": "Even without Franz Wagner, Magic look to continue success vs. Nets",
+"bbw": "Franz Wagner - Olympia-Gold oder NBA-Titel? Dieses Ziel steht für den DBB-Star ganz oben",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Lufkin Daily News",
+"ger:Franz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 27
+},
+{
+"id": "141b634471",
+"t": "2026-12-18T00:31:21.422940+00:00",
+"title": "Anthony Davis-Joel Embiid trade: Latest report sheds light on 76ers' plans",
+"bbw": "NBA - Trade-Gerüchte? Anthony Davis reagiert schmallippig",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BasketNews.com",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 8,
+"C": 0
+},
+"score": 26
 }
 ]
