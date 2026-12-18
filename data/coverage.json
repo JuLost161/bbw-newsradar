@@ -19530,5 +19530,26 @@
 "C": 0
 },
 "score": 29
+},
+{
+"id": "762ca6f7f1",
+"t": "2026-12-18T10:41:44.699436+00:00",
+"title": "Celtics trade deadline primer: Don't expect an Anthony Davis deal, despite rumors",
+"bbw": "NBA - Trade-Gerüchte? Anthony Davis reagiert schmallippig",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:The Athletic",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 10,
+"C": 6
+},
+"score": 43
 }
 ]
