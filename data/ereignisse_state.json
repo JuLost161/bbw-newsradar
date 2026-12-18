@@ -122,10 +122,10 @@
 }
 },
 "werte": {
-"pts:LeBron James": 43808,
+"pts:LeBron James": 43829,
 "pts:Kevin Durant": 33182,
 "pts:James Harden": 29819,
-"pts:DeMar DeRozan": 26940,
+"pts:DeMar DeRozan": 26952,
 "pts:Stephen Curry": 26940,
 "pts:Damian Lillard": 22974,
 "pts:Giannis Antetokounmpo": 22184,
@@ -1852,9 +1852,9 @@
 "Moses Malone",
 "Elvin Hayes",
 "Russell Westbrook",
+"DeMar DeRozan",
 "Hakeem Olajuwon",
 "Stephen Curry",
-"DeMar DeRozan",
 "Oscar Robertson",
 "Dominique Wilkins",
 "Tim Duncan"
@@ -5518,6 +5518,42 @@
 "score": 70,
 "mark": null,
 "headline": "Ulanovas knackt die 400: Die Dauerbrenner der EuroLeague"
+}
+},
+"ms-pts-demar_derozan-hakeem_olajuwon": {
+"t": 1797575231.2965567,
+"e": {
+"id": "ms-pts-demar_derozan-hakeem_olajuwon",
+"typ": "Meilenstein",
+"datum": "2026-12-18",
+"kurz": "DeRozan → Pl. 15 Pkt",
+"titel": "DeMar DeRozan hat Hakeem Olajuwon überholt, jetzt Platz 15 der ewigen Punkte-Liste",
+"detail": "Aktuell 26.952 Punkte",
+"jetzt": true,
+"spiele": null,
+"liga": "NBA",
+"anlass": "DeRozan überholt Olajuwon",
+"feat": [
+"typ:Meilenstein",
+"liste:pts",
+"art:platz",
+"spieler:DeMar DeRozan",
+"liga:NBA"
+],
+"slide": {
+"art": "update",
+"id": "1062729",
+"titel": "Meiste Punkte",
+"zuletzt": "2026-12-15",
+"web_titel": "Steph Curry klettert weiter: Die besten Scorer der NBA-Geschichte"
+},
+"score": 90,
+"auto_done": {
+"datum": "2026-12-15",
+"headline": "Curry überholt einen Aktiven: Die besten Scorer der NBA-Geschichte"
+},
+"mark": null,
+"headline": "DeRozan verdrängt Olajuwon: Die besten Scorer der NBA-Geschichte"
 }
 }
 },

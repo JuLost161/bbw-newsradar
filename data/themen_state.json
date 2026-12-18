@@ -5389,6 +5389,20 @@
 "datum": "2026-12-18",
 "typ": "FixtureReport",
 "text": "Cooper Flagg hat mit seinem ersten Triple-Double NBA-Geschichte geschrieben. Zum Sieg reichte die herausragende Vorstellung des Teenagers jedoch nicht: Die Philadelphia 76ers setzten sich knapp gegen die Dallas Mavericks durch."
+},
+{
+"url": "https://www.basketball-world.news/artikel/hawks-schocken-jokic-und-nuggets-blazers-beenden-ihre-niederlagenserie-1282156",
+"title": "Hawks schocken Jokic und Nuggets - Blazers beenden ihre Niederlagenserie",
+"datum": "2026-12-18",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/neue-details-zur-nba-expansion-so-koennen-teams-ihren-gesamten-kader-schuetzen-1282157",
+"title": "Neue Details zur NBA-Expansion: So können Teams ihren gesamten Kader schützen",
+"datum": "2026-12-18",
+"typ": "Article",
+"text": ""
 }
 ],
 "spiele": {
@@ -6578,7 +6592,8 @@
 "2026-12-16": 8
 },
 "Wagner": {
-"2026-12-07": 5
+"2026-12-07": 5,
+"2026-12-18": 1
 },
 "Moritz Wagner": {
 "2026-12-07": 28,

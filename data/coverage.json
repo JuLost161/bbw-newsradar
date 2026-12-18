@@ -19126,5 +19126,47 @@
 "C": 10
 },
 "score": 26
+},
+{
+"id": "a8b9413a18",
+"t": "2026-12-18T06:21:17.345818+00:00",
+"title": "NBA Roundup: Nuggets collapse wastes Jokic’s effort, Aldama scores 23",
+"bbw": "Hawks schocken Jokic und Nuggets - Blazers beenden ihre Niederlagenserie",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Eurohoops",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 8,
+"C": 0
+},
+"score": 35
+},
+{
+"id": "543e00c9db",
+"t": "2026-12-18T06:21:17.345818+00:00",
+"title": "NBA expansion draft rules for Seattle, Las Vegas arrival",
+"bbw": "Neue NBA-Teams: Las Vegas und Seattle mit guten Chancen",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Eurohoops"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 6
+},
+"score": 33
 }
 ]
