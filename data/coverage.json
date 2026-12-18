@@ -20537,5 +20537,133 @@
 "C": 6
 },
 "score": 32
+},
+{
+"id": "35173e35b4",
+"t": "2026-12-18T21:16:15.877580+00:00",
+"title": "Lakers’ Luka Doncic Admits How Much He Wants First NBA MVP Award",
+"bbw": "\"Will wirklich gewinnen\": Doncic spricht über MVP-Ambitionen",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:Sports Illustrated",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 10,
+"Q": 4,
+"C": 10
+},
+"score": 58
+},
+{
+"id": "f52f4de43d",
+"t": "2026-12-18T21:16:15.877580+00:00",
+"title": "What's next for Nuggets, Clippers after Aaron Gordon trade? Why several more deals could be on the horizon",
+"bbw": "Ende einer Ära: Nuggets traden Gordon zu den Clippers",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:CBS Sports NBA",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 10,
+"Q": 7,
+"C": 0
+},
+"score": 33
+},
+{
+"id": "ab86e45820",
+"t": "2026-12-18T21:16:15.877580+00:00",
+"title": "Panathinaikos bounce back with win over Bayern Munich",
+"bbw": "Dämpfer für die Bayern: Bonga erneut heiß von draußen für Panathinaikos",
+"feat": [
+"comp:EuroLeague",
+"type:Spiel",
+"src:Sportando",
+"ger:Bayern Munich"
+],
+"parts": {
+"G": 30,
+"K": 11,
+"T": 8,
+"S": 0,
+"Q": 7,
+"C": 0
+},
+"score": 31
+},
+{
+"id": "0b7593b0b3",
+"t": "2026-12-18T21:16:15.877580+00:00",
+"title": "EuroLeague: FC Bayern chancenlos gegen Isaac Bongas Panathinaikos",
+"bbw": "Dämpfer für die Bayern: Bonga erneut heiß von draußen für Panathinaikos",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:SPOX",
+"ger:FC Bayern"
+],
+"parts": {
+"G": 30,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 30
+},
+{
+"id": "aa161d4aba",
+"t": "2026-12-18T21:16:15.877580+00:00",
+"title": "Nuovo stop per Tyrese Haliburton: il playmaker dei Pacers rischia diverse settimane di assenza",
+"bbw": "NBA - Nächster bitterer Rückschlag: Tyrese Haliburton verletzt sich erneut",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Pianeta Basket",
+"star:Haliburton"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 6,
+"Q": 4,
+"C": 0
+},
+"score": 27
+},
+{
+"id": "91fb805b60",
+"t": "2026-12-18T21:16:15.877580+00:00",
+"title": "Anthony Davis Trade Talk Is Back at the Wrong Time for the Blazers",
+"bbw": "Trade-Gerüchte? Davis reagiert schmallippig",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:roundtable.io",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 26
 }
 ]

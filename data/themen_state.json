@@ -6066,11 +6066,11 @@
 },
 "el-E2026-175": {
 "datum": "2026-12-18",
-"gs": 10.4,
+"gs": 11.1,
 "pts": 6,
 "comp": "EuroLeague",
 "team": "CRVENA ZVEZDA MERIDIANBET BELGRADE",
-"text": "6 Pkt, 3 Reb, 8 Ast, 2/3 FG, 2/3 Dreier in 18 Min."
+"text": "6 Pkt, 3 Reb, 9 Ast, 2/3 FG, 2/3 Dreier in 20 Min."
 }
 },
 "David Krämer": {
@@ -6100,11 +6100,11 @@
 },
 "el-E2026-175": {
 "datum": "2026-12-18",
-"gs": 15.5,
+"gs": 15.4,
 "pts": 17,
 "comp": "EuroLeague",
 "team": "CRVENA ZVEZDA MERIDIANBET BELGRADE",
-"text": "17 Pkt, 4 Reb, 1 Ast, 6/8 FG, 5/7 Dreier in 17 Min."
+"text": "17 Pkt, 5 Reb, 1 Ast, 6/9 FG, 5/8 Dreier in 23 Min."
 }
 },
 "Mathieu Grujicic": {
@@ -6795,7 +6795,8 @@
 "2026-12-14": 1,
 "2026-12-15": 9,
 "2026-12-16": 13,
-"2026-12-17": 8
+"2026-12-17": 8,
+"2026-12-18": 1
 },
 "Anthony Davis": {
 "2026-12-07": 12,
@@ -7264,7 +7265,8 @@
 "2026-12-12": 6,
 "2026-12-13": 6,
 "2026-12-15": 6,
-"2026-12-16": 10
+"2026-12-16": 10,
+"2026-12-18": 1
 },
 "Anthony Edwards": {
 "2026-12-09": 1,
