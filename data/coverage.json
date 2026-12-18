@@ -19312,5 +19312,48 @@
 "C": 6
 },
 "score": 26
+},
+{
+"id": "1a6ead50f4",
+"t": "2026-12-18T08:19:26.422176+00:00",
+"title": "Maxey, Embiid combine for 61 to spoil Flagg’s historic night",
+"bbw": "Historisches Triple-Double reicht nicht: Maxey und Embiid verderben Flaggs Abend",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:TalkBasket",
+"star:Cooper Flagg",
+"star:Flagg",
+"star:Joel Embiid"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 5,
+"C": 0
+},
+"score": 33
+},
+{
+"id": "d8dedb0174",
+"t": "2026-12-18T08:19:26.422176+00:00",
+"title": "Pacers, Trail Blazers To Play Two Preseason Games In China",
+"bbw": "Spieldaten | Indiana Pacers vs. San Antonio Spurs | 23. Spieltag | Basketball American Basketball Association 1972/73",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Hoops Rumors"
+],
+"parts": {
+"G": 8,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 10
+},
+"score": 32
 }
 ]
