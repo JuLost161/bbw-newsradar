@@ -19251,5 +19251,26 @@
 "C": 10
 },
 "score": 33
+},
+{
+"id": "5351d39764",
+"t": "2026-12-18T07:54:05.245330+00:00",
+"title": "Bill Simmons makes feelings clear about Celtics trade for Anthony Davis",
+"bbw": "NBA - Trade-Gerüchte? Anthony Davis reagiert schmallippig",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BasketNews.com",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 8,
+"C": 0
+},
+"score": 28
 }
 ]
