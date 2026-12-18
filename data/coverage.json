@@ -19168,5 +19168,25 @@
 "C": 6
 },
 "score": 33
+},
+{
+"id": "aaad50060e",
+"t": "2026-12-18T06:41:19.405060+00:00",
+"title": "Nuggets forward prepared for exit until Aaron Gordon trade happened",
+"bbw": "NBA Trade - Ende einer Ära: Denver Nuggets schicken Aaron Gordon zu den L.A. Clippers",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 6
+},
+"score": 30
 }
 ]
