@@ -19787,5 +19787,72 @@
 "C": 0
 },
 "score": 28
+},
+{
+"id": "ea1d85cc80",
+"t": "2026-12-18T15:23:08.631961+00:00",
+"title": "Nikola Jokic reaction to Aaron Gordon trade revealed",
+"bbw": "\"War geschockt\": So emotional erlebte Jokic den Gordon-Abgang",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BasketNews.com",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 8,
+"C": 15
+},
+"score": 41
+},
+{
+"id": "39ba067014",
+"t": "2026-12-18T15:23:08.631961+00:00",
+"title": "Joel Embiid Shuts Down Trade Rumors Amid 76ers’ Reported Interest In Anthony Davis",
+"bbw": "NBA - Trade-Gerüchte? Anthony Davis reagiert schmallippig",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Yahoo Sports",
+"star:Joel Embiid",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 6,
+"C": 0
+},
+"score": 39
+},
+{
+"id": "26efe55c96",
+"t": "2026-12-18T15:23:08.631961+00:00",
+"title": "Pau Gasol did the Nikola Jokic-Ja Morant rub to Chris Paul in 2012",
+"bbw": "NBA - Morant reagiert auf Keilerei mit Jokic: \"Hat mich gepackt, als wenn ich sein kleiner Sohn wäre\"",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Basketball Network",
+"star:Jokic",
+"star:Jokić",
+"star:Pau Gasol"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 28
 }
 ]
