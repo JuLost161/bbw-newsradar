@@ -19188,5 +19188,48 @@
 "C": 6
 },
 "score": 30
+},
+{
+"id": "a0c45ebee6",
+"t": "2026-12-18T06:53:41.684751+00:00",
+"title": "Yaxel Lendeborg says Steph Curry restarts imperfect drills",
+"bbw": "\"Meine Mutter würde mich umbringen\": Warriors-Rookie Yaxel Lendeborg trifft Nationalteam-Entscheidung",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:TalkBasket",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 8,
+"Q": 5,
+"C": 0
+},
+"score": 29
+},
+{
+"id": "aeb74c9c92",
+"t": "2026-12-18T06:53:41.684751+00:00",
+"title": "Flagg secures 1st career triple-double playing against 'big fan' in LeBron",
+"bbw": "\"Großartig für den Basketball\": LeBron schwärmt nach historischem Duell von Flagg",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:theScore",
+"star:LeBron",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 6,
+"C": 0
+},
+"score": 27
 }
 ]
