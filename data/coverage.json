@@ -19231,5 +19231,25 @@
 "C": 0
 },
 "score": 27
+},
+{
+"id": "1975069ccc",
+"t": "2026-12-18T07:34:01.726167+00:00",
+"title": "Hapoel Tel Aviv officially confirms departure of head coach Dimitris Itoudis",
+"bbw": "Spielstatistik | Dubai Basketball - Maccabi Tel Aviv | 23. Spieltag | Euroleague 2026/27",
+"feat": [
+"comp:EuroLeague",
+"type:Transfer offiziell",
+"src:Eurohoops"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 20,
+"S": 0,
+"Q": 8,
+"C": 10
+},
+"score": 33
 }
 ]
