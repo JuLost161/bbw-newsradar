@@ -19723,5 +19723,69 @@
 "C": 15
 },
 "score": 32
+},
+{
+"id": "3d15cdfbec",
+"t": "2026-12-18T15:08:48.841397+00:00",
+"title": "Nikola Jokic shows touching tribute to Aaron Gordon after Nuggets trade",
+"bbw": "\"War geschockt\": So emotional erlebte Jokic den Gordon-Abgang",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BasketNews.com",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 8,
+"C": 15
+},
+"score": 41
+},
+{
+"id": "15bbbcb209",
+"t": "2026-12-18T15:08:48.841397+00:00",
+"title": "Hapoel nears Jared Butler deal with Zvezda, releases Eugene German",
+"bbw": "EuroLeague - Hapoel Tel Aviv und Valencia Basket verpassen Comeback - Fenerbahce Istanbul tut sich lange schwer",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:Eurohoops",
+"ger:Deutschland-Bezug"
+],
+"parts": {
+"G": 18,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 6
+},
+"score": 32
+},
+{
+"id": "fca4ea479b",
+"t": "2026-12-18T15:08:48.841397+00:00",
+"title": "Hawks rumored Anthony Davis trade is already built",
+"bbw": "NBA - Trade-Gerüchte? Anthony Davis reagiert schmallippig",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Soaring Down South",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 28
 }
 ]
