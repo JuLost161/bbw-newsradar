@@ -18805,5 +18805,29 @@
 "C": 0
 },
 "score": 26
+},
+{
+"id": "ecd50b6c32",
+"t": "2026-12-18T00:51:19.685370+00:00",
+"title": "Jevon Carter gets real about Magic missing Franz Wagner and Paolo Banchero",
+"bbw": "Franz Wagner - Olympia-Gold oder NBA-Titel? Dieses Ziel steht für den DBB-Star ganz oben",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:DAZN",
+"ger:Franz Wagner",
+"ger:Wagner",
+"star:Paolo Banchero",
+"star:Banchero"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 40
 }
 ]
