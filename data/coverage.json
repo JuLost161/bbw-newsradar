@@ -19355,5 +19355,73 @@
 "C": 10
 },
 "score": 32
+},
+{
+"id": "a05438fbd2",
+"t": "2026-12-18T08:39:31.080486+00:00",
+"title": "Cooper Flagg follows Luka Doncic in major NBA historic feats after LeBron showdown",
+"bbw": "\"Großartig für den Basketball\": LeBron schwärmt nach historischem Duell von Flagg",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:BasketNews.com",
+"star:Doncic",
+"star:Dončić",
+"star:LeBron",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 8,
+"C": 10
+},
+"score": 46
+},
+{
+"id": "999e5d950e",
+"t": "2026-12-18T08:39:31.080486+00:00",
+"title": "Nikola Jokic on Aaron Gordon: “He’s going to be remembered for sure”",
+"bbw": "NBA Trade - Ende einer Ära: Denver Nuggets schicken Aaron Gordon zu den L.A. Clippers",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:TalkBasket",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 5,
+"C": 0
+},
+"score": 31
+},
+{
+"id": "362cc92702",
+"t": "2026-12-18T08:39:31.080486+00:00",
+"title": "Franz Wagner: And I don't think it was ever because we didn't like each other, but I think some of these things that I was saying earlier we",
+"bbw": "Franz Wagner - Olympia-Gold oder NBA-Titel? Dieses Ziel steht für den DBB-Star ganz oben",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NewsBreak: Local News & Alerts",
+"ger:Franz Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 28
 }
 ]
