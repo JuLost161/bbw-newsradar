@@ -9212,6 +9212,36 @@
 "removed": null,
 "reasons": null,
 "ki": null
+},
+{
+"mid": "umg-sug-th-st-cooperflagg",
+"t": 1797564459,
+"id": "th-st-cooperflagg",
+"kind": "thema",
+"grade": 4,
+"label": null,
+"comment": "",
+"feat": [
+"typ:geschichte",
+"fmt:Kommentar",
+"star:Cooper Flagg",
+"comp:NBA",
+"tag:werktag",
+"phase:hauptrunde",
+"tag:bbl",
+"phase:hauptrunde|typ:geschichte",
+"phase:hauptrunde|fmt:Kommentar",
+"phase:hauptrunde|comp:NBA",
+"tag:bbl|fmt:Kommentar",
+"news:heiss"
+],
+"parts": {},
+"title": "Cooper Flagg bricht LeBron-Rekord: Der Sprung in Saison zwei ist real",
+"score": null,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
 }
 ]
 }
