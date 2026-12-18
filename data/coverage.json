@@ -18616,5 +18616,87 @@
 "C": 0
 },
 "score": 34
+},
+{
+"id": "b79c9b309b",
+"t": "2026-12-17T23:58:38.761196+00:00",
+"title": "Blazers Kick Off Road Trip vs. Tyrese Haliburton, Red-Hot Pacers",
+"bbw": "NBA - Nächster bitterer Rückschlag: Tyrese Haliburton verletzt sich erneut",
+"feat": [
+"comp:NBA",
+"type:Kontroverse",
+"src:Yahoo Sports",
+"star:Haliburton"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 6,
+"Q": 6,
+"C": 0
+},
+"score": 28
+},
+{
+"id": "71b83055b8",
+"t": "2026-12-17T23:58:38.761196+00:00",
+"title": "Spurs Outline Victor Wembanyama's Impact in Limited Action",
+"bbw": "Trotz 39-Punkte-Gala: Eine irre Serie von Victor Wembanyama reißt",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:roundtable.io",
+"star:Wembanyama"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 28
+},
+{
+"id": "ac45a34ff7",
+"t": "2026-12-17T23:58:38.761196+00:00",
+"title": "Two Nuggets Who Will Lose Minutes After Five-Player Trade With Clippers",
+"bbw": "NBA Trade - Ende einer Ära: Denver Nuggets schicken Aaron Gordon zu den L.A. Clippers",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yahoo Sports"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 6,
+"C": 6
+},
+"score": 25
+},
+{
+"id": "3d378f8a44",
+"t": "2026-12-17T23:58:38.761196+00:00",
+"title": "Dimitris Itoudis ends his tenure in Hapoel Tel Aviv, Sergio Scariolo takes over",
+"bbw": "EuroLeague - Hapoel Tel Aviv und Valencia Basket verpassen Comeback - Fenerbahce Istanbul tut sich lange schwer",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:Eurohoops"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 6
+},
+"score": 25
 }
 ]
