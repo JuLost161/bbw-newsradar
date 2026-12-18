@@ -5496,8 +5496,8 @@
 "text": "Hapoel Tel Aviv hat den bisherigen Headcoach Dimitris Itoudis entlassen. Dessen Nachfolger ist kein Unbekannter und wird das kriselnde Team bereits in Kürze übernehmen."
 },
 {
-"url": "https://www.basketball-world.news/artikel/wer-zeigt-bayern-vs-panathinaikos-heute-live-im-tv-und-stream-1282323",
-"title": "Wer zeigt Bayern vs. Panathinaikos heute live im TV und Stream?",
+"url": "https://www.basketball-world.news/artikel/wer-zeigt-bayern-vs-panathinaikos-jetzt-live-im-tv-und-stream-1282323",
+"title": "Wer zeigt Bayern vs. Panathinaikos jetzt live im TV und Stream?",
 "datum": "2026-12-18",
 "typ": "Article",
 "text": "Der FC Bayern München empfängt am 18. Spieltag der EuroLeague Panathinaikos Athen. Tip-off ist am heutigen Freitag um 20 Uhr. Wer Bayern gegen Athen live im TV und Stream sehen möchte, findet hier alle Infos zu Übertragung, Abo und Preisen sowie zur Ausgangslage."
@@ -5508,6 +5508,20 @@
 "datum": "2026-12-18",
 "typ": "Article",
 "text": "Stephen Curry fehlte den Golden State Warriors in dieser Saison bereits in zwölf Partien. Eine neuerliche Verletzung am Ellenbogen soll jedoch nicht dafür sorgen, dass der Warriors-Guard weitere Spiele verpasst."
+},
+{
+"url": "https://www.basketball-world.news/artikel/will-wirklich-gewinnen-doncic-spricht-ueber-mvp-ambitionen-1282370",
+"title": "\"Will wirklich gewinnen\": Doncic spricht über MVP-Ambitionen",
+"datum": "2026-12-18",
+"typ": "Article",
+"text": "Luka Doncic gab in Minnesota unlängst sein Comeback für die Los Angeles Lakers. Der Slowene präsentierte sich dabei in bestechender Form und gab an, dass er in seiner neunten NBA-Saison endlich den MVP-Award gewinnen möchte."
+},
+{
+"url": "bbw:1282384",
+"title": "Dämpfer für die Bayern: Bonga erneut heiß von draußen für Panathinaikos",
+"datum": "2026-12-18",
+"typ": "FixtureReport",
+"text": "Der FC Bayern München hat nach dem Überraschungscoup bei Real Madrid einen Dämpfer einstecken müssen. Gegen das griechische Spitzenteam Panathinaikos Athen setzte es eine am Ende deutliche 70:85-Niederlage."
 }
 ],
 "spiele": {
@@ -7456,7 +7470,8 @@
 "Bonga": {
 "2026-12-12": 5,
 "2026-12-16": 1,
-"2026-12-17": 1
+"2026-12-17": 1,
+"2026-12-18": 1
 },
 "Paul Pierce": {
 "2026-12-12": 2,

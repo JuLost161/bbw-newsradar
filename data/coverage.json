@@ -20685,5 +20685,67 @@
 "C": 6
 },
 "score": 19
+},
+{
+"id": "989c8912b3",
+"t": "2026-12-18T22:15:42.316936+00:00",
+"title": "Joel Embiid’s Response to 76ers Trade Rumors Was Loud Both On and Off the Court",
+"bbw": "\"Werde nicht getradet\": Embiid reagiert auf Gerüchte",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Sports Illustrated",
+"star:Joel Embiid"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 7,
+"Q": 4,
+"C": 15
+},
+"score": 56
+},
+{
+"id": "3c9cf9c0c8",
+"t": "2026-12-18T22:15:42.316936+00:00",
+"title": "The NBA’s Latest Expansion Draft Proposal Includes an Interesting Twist. Is It a Good Idea?",
+"bbw": "Neue Details zur NBA-Expansion: So können Teams ihren gesamten Kader schützen",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Sports Illustrated"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 15
+},
+"score": 48
+},
+{
+"id": "d7ff217f84",
+"t": "2026-12-18T22:15:42.316936+00:00",
+"title": "EuroLeague, il Panathinaikos reagisce: Bayern Monaco battuto con 17 triple, brillano Francisco e Bonga",
+"bbw": "Dämpfer für die Bayern: Bonga erneut heiß von draußen für Panathinaikos",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:Pianeta Basket",
+"ger:Bonga"
+],
+"parts": {
+"G": 24,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 29
 }
 ]
