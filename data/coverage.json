@@ -20280,5 +20280,25 @@
 "C": 0
 },
 "score": 19
+},
+{
+"id": "8e95460f92",
+"t": "2026-12-18T17:18:38.348382+00:00",
+"title": "Draft d'expansion 2029 : les franchises pourraient protéger leur effectif en échange de deuxièmes tours de draft",
+"bbw": "Neue Details zur NBA-Expansion: So können Teams ihren gesamten Kader schützen",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:L'Équipe (Basket)"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 15
+},
+"score": 45
 }
 ]
