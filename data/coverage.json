@@ -20473,5 +20473,48 @@
 "C": 0
 },
 "score": 31
+},
+{
+"id": "4481c46ebf",
+"t": "2026-12-18T20:38:15.901730+00:00",
+"title": "Steph Curry participated in shootaround today in Toronto",
+"bbw": "NBA, Golden State Warriors - Keine Chance mehr auf Award? Was Stephen Curry über erneuten Ausfall denkt",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:TalkBasket",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 5,
+"C": 10
+},
+"score": 51
+},
+{
+"id": "a02971cad8",
+"t": "2026-12-18T20:38:15.901730+00:00",
+"title": "Just in on NBA Today – Indiana Pacers star Tyrese Haliburton will be sidelined for an extended period of time with a second left hamstring strain:",
+"bbw": "NBA - Nächster bitterer Rückschlag: Tyrese Haliburton verletzt sich erneut",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Shams Charania (via Bluesky)",
+"star:Haliburton"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 6,
+"Q": 10,
+"C": 15
+},
+"score": 49
 }
 ]

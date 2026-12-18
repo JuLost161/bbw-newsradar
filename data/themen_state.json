@@ -5696,11 +5696,11 @@
 },
 "el-E2026-179": {
 "datum": "2026-12-18",
-"gs": 3.3,
-"pts": 3,
+"gs": 8.3,
+"pts": 9,
 "comp": "EuroLeague",
 "team": "PANATHINAIKOS AKTOR ATHENS",
-"text": "3 Pkt, 3 Reb, 0 Ast, 1/2 FG, 1/1 Dreier in 11 Min."
+"text": "9 Pkt, 3 Reb, 0 Ast, 3/4 FG, 3/3 Dreier in 18 Min."
 }
 },
 "Christian Sengfelder": {
@@ -6100,11 +6100,11 @@
 },
 "el-E2026-175": {
 "datum": "2026-12-18",
-"gs": 8.2,
-"pts": 8,
+"gs": 12.5,
+"pts": 14,
 "comp": "EuroLeague",
 "team": "CRVENA ZVEZDA MERIDIANBET BELGRADE",
-"text": "8 Pkt, 3 Reb, 1 Ast, 3/4 FG, 2/3 Dreier in 11 Min."
+"text": "14 Pkt, 3 Reb, 1 Ast, 5/7 FG, 4/6 Dreier in 14 Min."
 }
 },
 "Mathieu Grujicic": {
@@ -6278,11 +6278,11 @@
 },
 "espn-mens-college-basketball-401911235": {
 "datum": "2026-12-18",
-"gs": 0.2,
-"pts": 2,
+"gs": 3.2,
+"pts": 5,
 "comp": "NCAA",
 "team": "Loyola Chicago Ramblers",
-"text": "2 Pkt, 1 Reb, 0 Ast, 1/3 FG, 0/2 Dreier in 8 Min."
+"text": "5 Pkt, 2 Reb, 1 Ast, 2/5 FG, 1/3 Dreier in 12 Min."
 }
 },
 "Amon Dörries": {
@@ -6683,7 +6683,7 @@
 "2026-12-15": 29,
 "2026-12-16": 20,
 "2026-12-17": 13,
-"2026-12-18": 9
+"2026-12-18": 10
 },
 "Banchero": {
 "2026-12-07": 5,
@@ -7173,7 +7173,7 @@
 "2026-12-15": 2,
 "2026-12-16": 1,
 "2026-12-17": 11,
-"2026-12-18": 8
+"2026-12-18": 9
 },
 "Bundestrainer": {
 "2026-12-08": 1,
