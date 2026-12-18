@@ -19272,5 +19272,45 @@
 "C": 0
 },
 "score": 28
+},
+{
+"id": "dabe3b96a5",
+"t": "2026-12-18T07:59:22.665771+00:00",
+"title": "Orlando Magic 2026-27 NBA Regular Season Stats",
+"bbw": "Basketball-NBA: James Harden und das Ende einer Ära - für ihn und die Cleveland Cavaliers",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:ESPN"
+],
+"parts": {
+"G": 16,
+"K": 15,
+"T": 8,
+"S": 0,
+"Q": 9,
+"C": 10
+},
+"score": 27
+},
+{
+"id": "d79c8eeae4",
+"t": "2026-12-18T07:59:22.665771+00:00",
+"title": "Pedro Martínez on his Valencia Basket departure: “I am convinced I made the right decision”",
+"bbw": "EuroLeague - Hapoel Tel Aviv und Valencia Basket verpassen Comeback - Fenerbahce Istanbul tut sich lange schwer",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:Eurohoops"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 6
+},
+"score": 26
 }
 ]
