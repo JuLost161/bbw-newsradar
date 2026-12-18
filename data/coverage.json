@@ -18829,5 +18829,90 @@
 "C": 0
 },
 "score": 40
+},
+{
+"id": "d3ab42bc6f",
+"t": "2026-12-18T01:13:48.438777+00:00",
+"title": "Magic Johnson Sends Message to Luka Doncic After Lakers Historic Feat",
+"bbw": "Doncic mit Lakers-Rekord, Nowitzki mit dabei: Die besten Scorer in einem Viertel",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:Yahoo Sports",
+"star:Doncic",
+"star:Dončić",
+"star:Magic Johnson"
+],
+"parts": {
+"G": 14,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 6,
+"C": 10
+},
+"score": 45
+},
+{
+"id": "bfd2feb69b",
+"t": "2026-12-18T01:13:48.438777+00:00",
+"title": "Lakers Notes: Reaves, Doncic, Redick, LaRavia",
+"bbw": "Doncic mit Lakers-Rekord, Nowitzki mit dabei: Die besten Scorer in einem Viertel",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Hoops Rumors",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 7,
+"C": 0
+},
+"score": 34
+},
+{
+"id": "c21026574b",
+"t": "2026-12-18T01:13:48.438777+00:00",
+"title": "Nuggets coach shares emotional reaction on Aaron Gordon trade departure",
+"bbw": "NBA Trade - Ende einer Ära: Denver Nuggets schicken Aaron Gordon zu den L.A. Clippers",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 0
+},
+"score": 28
+},
+{
+"id": "5555541b25",
+"t": "2026-12-18T01:13:48.438777+00:00",
+"title": "EuroLeague roundup: Zalgiris holds off Hapoel in Sofia thriller",
+"bbw": "EuroLeague - Hapoel Tel Aviv und Valencia Basket verpassen Comeback - Fenerbahce Istanbul tut sich lange schwer",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:Eurohoops"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 6
+},
+"score": 25
 }
 ]
