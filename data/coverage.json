@@ -19573,5 +19573,28 @@
 "C": 6
 },
 "score": 37
+},
+{
+"id": "8536d6862f",
+"t": "2026-12-18T13:19:00.420837+00:00",
+"title": "Franz Wagner: Orlando, tradet Banchero! Dieser NBA-Star passt viel besser zum Deutschen",
+"bbw": "Franz Wagner - Olympia-Gold oder NBA-Titel? Dieses Ziel steht für den DBB-Star ganz oben",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Sport Bild",
+"ger:Franz Wagner",
+"ger:Wagner",
+"star:Banchero"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 6,
+"C": 0
+},
+"score": 42
 }
 ]
