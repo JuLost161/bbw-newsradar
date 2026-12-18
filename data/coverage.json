@@ -19875,5 +19875,221 @@
 "C": 6
 },
 "score": 31
+},
+{
+"id": "ef8017e07a",
+"t": "2026-12-18T16:05:37.928444+00:00",
+"title": "Komentari na vest Jokić tužan posle trejda Gordona: Biće uvek deo porodice",
+"bbw": "\"War geschockt\": So emotional erlebte Jokic den Gordon-Abgang",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Mozzart Sport",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 10
+},
+"score": 49
+},
+{
+"id": "2a725292a2",
+"t": "2026-12-18T16:05:37.928444+00:00",
+"title": "Joel Embiid dismisses 76ers trade rumors: 'I'm not getting traded'",
+"bbw": "\"Werde nicht getradet\": Embiid verneint Gerüchte",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:The Athletic",
+"star:Joel Embiid",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 10,
+"C": 15
+},
+"score": 44
+},
+{
+"id": "d303d4da0c",
+"t": "2026-12-18T16:05:37.928444+00:00",
+"title": "Philadelphia batte Dallas: non basta la prima tripla doppia in carriera di Cooper Flagg",
+"bbw": "\"Ich liebe alles an ihm\": LeBron schwärmt nach historischem Duell von Flagg",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Pianeta Basket",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 10
+},
+"score": 43
+},
+{
+"id": "3bb1ac2a4b",
+"t": "2026-12-18T16:05:37.928444+00:00",
+"title": "The Celtics have re-signed Brad Stevens to a multi-year extension",
+"bbw": "NBA - Langfristige Verlängerung: Boston Celtics binden Brad Stevens",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:Eurohoops"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 20,
+"S": 0,
+"Q": 8,
+"C": 10
+},
+"score": 37
+},
+{
+"id": "d8943e57b8",
+"t": "2026-12-18T16:05:37.928444+00:00",
+"title": "“It’s business in the end” – Nikola Jokic keeps it brutally honest about Aaron Gordon’s exit",
+"bbw": "\"War geschockt\": So emotional erlebte Jokic den Gordon-Abgang",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Basketball Network",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 27
+},
+{
+"id": "d49cb77ae8",
+"t": "2026-12-18T16:05:37.928444+00:00",
+"title": "Nick Nurse identifies what sparked Maxey’s big second half",
+"bbw": "\"Noch nie in meinem Leben\": Maxey befreit sich aus Dreier-Slump",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:TalkBasket",
+"star:Joel Embiid"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 7,
+"Q": 5,
+"C": 0
+},
+"score": 26
+},
+{
+"id": "72de5ef0ce",
+"t": "2026-12-18T16:05:37.928444+00:00",
+"title": "Stephen Curry teases Team USA return for 2028 Olympics",
+"bbw": "Olympia 2028 mit 40 Jahren? Das sagt Curry zu einer Team-USA-Rückkehr",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BasketNews.com",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 8,
+"C": 0
+},
+"score": 26
+},
+{
+"id": "d7ddf56ea1",
+"t": "2026-12-18T16:05:37.928444+00:00",
+"title": "Mavs' Cooper Flagg Joins Luka in Exclusive NBA Club With 1st Career Triple-Double vs. LeBron, 76ers",
+"bbw": "\"Ich liebe alles an ihm\": LeBron schwärmt nach historischem Duell von Flagg",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Bleacher Report",
+"star:LeBron",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 7,
+"C": 0
+},
+"score": 25
+},
+{
+"id": "55b0903673",
+"t": "2026-12-18T16:05:37.928444+00:00",
+"title": "How NBA expansion teams Las Vegas and Seattle will build their rosters",
+"bbw": "Neue NBA-Teams: Las Vegas und Seattle mit guten Chancen",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:ESPN"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 0,
+"Q": 9,
+"C": 0
+},
+"score": 25
+},
+{
+"id": "b8e48c7ccf",
+"t": "2026-12-18T16:05:37.928444+00:00",
+"title": "Ivan Kharchenkov glänzt im College-Basketball und kommt NBA näher",
+"bbw": "Deutsches Top-Talent Kharchenkov explodiert: Vom Rollenspieler zum Lottery-Kandidaten mit WM-Perspektive",
+"feat": [
+"comp:NCAA",
+"type:Meldung",
+"src:FAZ",
+"ger:Ivan Kharchenkov",
+"ger:Kharchenkov"
+],
+"parts": {
+"G": 18,
+"K": 6,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 0
+},
+"score": 18
 }
 ]

@@ -100,7 +100,7 @@
   ],
   "unless": [],
   "points": -20,
-  "reason": "Dunk-Clips wie 'throws down powerful jam' sind Videos ohne Artikel und wurden gestrichen, auch bei deutschen Spielern.",
+  "reason": "Dunk-Clips wie 'throws down powerful jam' sind Videos ohne Artikel und wurden gestrichen, auch bei deutschen Spielern wie Hartenstein.",
   "kind": "news"
  },
  {
@@ -378,7 +378,7 @@
    "ger:*"
   ],
   "points": -10.0,
-  "reason": "Die Regionalzeitung liefert auch Lokalthemen ohne Basketball-Bezug (Theater Trier wurde gestrichen); NBA-Meldungen mit deutschem Bezug wie die Wagner-Brüder wur",
+  "reason": "Die Regionalzeitung liefert auch Lokalthemen ohne Basketball-Bezug (Theater Trier wurde gestrichen); NBA-Meldungen mit deutschem Bezug wie die Wagner-Brüder ble",
   "kind": "news"
  },
  {
@@ -438,7 +438,7 @@
    "title:Highlights"
   ],
   "points": 15.0,
-  "reason": "Nowitzki-Artikel sind die mit Abstand meistgelesenen (Rang 1 und 2), ein Nowitzki-Zitat bekam Note 1 und lag trotzdem 38 Punkte zu niedrig; der Kinofilm wurde a",
+  "reason": "Nowitzki-Artikel sind die mit Abstand meistgelesenen (Rang 1 und 2), ein Nowitzki-Zitat bekam Note 1 und lag trotzdem 38 Punkte zu niedrig; der Kinofilm wurde e",
   "kind": "news"
  },
  {
@@ -468,7 +468,7 @@
    "title:Highlight"
   ],
   "points": 15.0,
-  "reason": "Einordnungen zu Isaiah Hartensteins Rolle bei OKC bekamen Note 2 und lagen 25 Punkte zu niedrig; sie wurden als eigene Geschichte umgesetzt.",
+  "reason": "Einordnungen zu Isaiah Hartensteins Rolle bei OKC bekamen Note 2 und lagen 25 Punkte zu niedrig; eine bloße Absage für ein Spiel ('Not playing Sunday') lag dage",
   "kind": "news"
  },
  {
