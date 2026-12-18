@@ -19465,5 +19465,70 @@
 "C": 15
 },
 "score": 34
+},
+{
+"id": "b8b9b9ba92",
+"t": "2026-12-18T10:05:16.251010+00:00",
+"title": "Yaxel Lendeborg gets honest while reflecting on Kevin Durant joining Warriors",
+"bbw": "\"Meine Mutter würde mich umbringen\": Warriors-Rookie Yaxel Lendeborg trifft Nationalteam-Entscheidung",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yahoo Sports",
+"star:Kevin Durant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 6,
+"C": 6
+},
+"score": 34
+},
+{
+"id": "ba38a0ec5f",
+"t": "2026-12-18T10:05:16.251010+00:00",
+"title": "Flagg rend hommage à LeBron : « C’est pourquoi il est l’un des plus grands »",
+"bbw": "\"Großartig für den Basketball\": LeBron schwärmt nach historischem Duell von Flagg",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:L'Équipe (Basket)",
+"star:LeBron",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 32
+},
+{
+"id": "3ee5e9388a",
+"t": "2026-12-18T10:05:16.251010+00:00",
+"title": "Philadelphie, Portland et Atlanta à la relance, premier triple-double en NBA pour Cooper Flagg (Dallas Mavericks)",
+"bbw": "LeBron: Flagg ist \"großartig für den Basketball\" | Historisches Triple-Double für Flagg | Video",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:L'Équipe (Basket)",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 29
 }
 ]
