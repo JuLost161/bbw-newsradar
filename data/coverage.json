@@ -19596,5 +19596,68 @@
 "C": 0
 },
 "score": 42
+},
+{
+"id": "2b143aa80c",
+"t": "2026-12-18T13:42:29.228594+00:00",
+"title": "Have Franz Wagner and Wendell Carter Jr. Played Well Enough to Get Gifts This Christmas?",
+"bbw": "Franz Wagner - Olympia-Gold oder NBA-Titel? Dieses Ziel steht für den DBB-Star ganz oben",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yahoo Sports",
+"ger:Franz Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 6,
+"C": 0
+},
+"score": 29
+},
+{
+"id": "e16a5a8f38",
+"t": "2026-12-18T13:42:29.228594+00:00",
+"title": "Franz Wagner Out Dec. 18 Against Nets Due To Ankle Injury",
+"bbw": "Franz Wagner - Olympia-Gold oder NBA-Titel? Dieses Ziel steht für den DBB-Star ganz oben",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:FanDuel",
+"ger:Franz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 16,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 28
+},
+{
+"id": "0d53c0a76a",
+"t": "2026-12-18T13:42:29.228594+00:00",
+"title": "Hapoel reportedly nearing €1M transfer of EuroLeague star",
+"bbw": "EuroLeague - Hapoel Tel Aviv und Valencia Basket verpassen Comeback - Fenerbahce Istanbul tut sich lange schwer",
+"feat": [
+"comp:EuroLeague",
+"type:Gerücht",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 12,
+"S": 0,
+"Q": 8,
+"C": 0
+},
+"score": 28
 }
 ]
