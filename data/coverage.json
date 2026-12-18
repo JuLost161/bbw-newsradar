@@ -20516,5 +20516,26 @@
 "C": 15
 },
 "score": 49
+},
+{
+"id": "74820f75ba",
+"t": "2026-12-18T20:58:30.032265+00:00",
+"title": "Tyrese Haliburton faces extended absence after re-aggravating hamstring injury",
+"bbw": "NBA - Nächster bitterer Rückschlag: Tyrese Haliburton verletzt sich erneut",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Sportando",
+"star:Haliburton"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 6,
+"Q": 7,
+"C": 6
+},
+"score": 32
 }
 ]

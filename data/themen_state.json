@@ -5696,11 +5696,11 @@
 },
 "el-E2026-179": {
 "datum": "2026-12-18",
-"gs": 8.3,
-"pts": 9,
+"gs": 11.2,
+"pts": 15,
 "comp": "EuroLeague",
 "team": "PANATHINAIKOS AKTOR ATHENS",
-"text": "9 Pkt, 3 Reb, 0 Ast, 3/4 FG, 3/3 Dreier in 18 Min."
+"text": "15 Pkt, 3 Reb, 0 Ast, 5/7 FG, 5/5 Dreier in 23 Min."
 }
 },
 "Christian Sengfelder": {
@@ -6066,11 +6066,11 @@
 },
 "el-E2026-175": {
 "datum": "2026-12-18",
-"gs": 9.2,
+"gs": 10.4,
 "pts": 6,
 "comp": "EuroLeague",
 "team": "CRVENA ZVEZDA MERIDIANBET BELGRADE",
-"text": "6 Pkt, 1 Reb, 6 Ast, 2/3 FG, 2/3 Dreier in 11 Min."
+"text": "6 Pkt, 3 Reb, 8 Ast, 2/3 FG, 2/3 Dreier in 18 Min."
 }
 },
 "David Krämer": {
@@ -6100,11 +6100,11 @@
 },
 "el-E2026-175": {
 "datum": "2026-12-18",
-"gs": 12.5,
-"pts": 14,
+"gs": 15.5,
+"pts": 17,
 "comp": "EuroLeague",
 "team": "CRVENA ZVEZDA MERIDIANBET BELGRADE",
-"text": "14 Pkt, 3 Reb, 1 Ast, 5/7 FG, 4/6 Dreier in 14 Min."
+"text": "17 Pkt, 4 Reb, 1 Ast, 6/8 FG, 5/7 Dreier in 17 Min."
 }
 },
 "Mathieu Grujicic": {
@@ -7173,7 +7173,7 @@
 "2026-12-15": 2,
 "2026-12-16": 1,
 "2026-12-17": 11,
-"2026-12-18": 9
+"2026-12-18": 10
 },
 "Bundestrainer": {
 "2026-12-08": 1,
