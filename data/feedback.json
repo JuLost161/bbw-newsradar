@@ -9242,6 +9242,37 @@
 "removed": null,
 "reasons": null,
 "ki": null
+},
+{
+"mid": "umg-sug-th-ni-kitrademonitor2026",
+"t": 1797611340,
+"id": "th-ni-kitrademonitor2026",
+"kind": "thema",
+"grade": 4,
+"label": null,
+"comment": "",
+"feat": [
+"typ:slide",
+"fmt:Slide",
+"idee:neu",
+"idee:kitrademonitor2026",
+"comp:NBA",
+"tag:wochenende",
+"phase:hauptrunde",
+"tag:bbl",
+"phase:hauptrunde|typ:slide",
+"phase:hauptrunde|fmt:Slide",
+"phase:hauptrunde|comp:NBA",
+"tag:wochenende|fmt:Slide",
+"tag:bbl|fmt:Slide"
+],
+"parts": {},
+"title": "Trade-Monitor 2026/27: Alle Deals bis zur Deadline im Überblick",
+"score": null,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
 }
 ]
 }

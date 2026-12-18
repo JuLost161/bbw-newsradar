@@ -20091,5 +20091,69 @@
 "C": 0
 },
 "score": 18
+},
+{
+"id": "0868542b3d",
+"t": "2026-12-18T16:18:12.444173+00:00",
+"title": "Jokić tužan posle trejda Gordona: Biće uvek deo porodice",
+"bbw": "\"War geschockt\": So emotional erlebte Jokic den Gordon-Abgang",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Mozzart Sport",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 10
+},
+"score": 49
+},
+{
+"id": "10f717004e",
+"t": "2026-12-18T16:18:12.444173+00:00",
+"title": "Steph Curry targets 5,000 NBA three-pointers and won’t rule out LA28",
+"bbw": "Olympia 2028 mit 40 Jahren? Das sagt Curry zu einer Team-USA-Rückkehr",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Olympics",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 8,
+"Q": 4,
+"C": 10
+},
+"score": 47
+},
+{
+"id": "a903bcf962",
+"t": "2026-12-18T16:18:12.444173+00:00",
+"title": "Dubs Talk: Steph Curry weighs whether he'll compete in the 2028 Olympics",
+"bbw": "Olympia 2028 mit 40 Jahren? Das sagt Curry zu einer Team-USA-Rückkehr",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yahoo Sports",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 6,
+"C": 6
+},
+"score": 28
 }
 ]
