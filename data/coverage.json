@@ -20790,5 +20790,27 @@
 "C": 0
 },
 "score": 31
+},
+{
+"id": "aa243b8262",
+"t": "2026-12-19T01:51:09.501142+00:00",
+"title": "76ers Get Major Joel Embiid Trade Update Amid Anthony Davis Rumors",
+"bbw": "\"Werde nicht getradet\": Embiid reagiert auf Gerüchte",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Yahoo Sports",
+"star:Joel Embiid",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 6,
+"C": 15
+},
+"score": 70
 }
 ]
