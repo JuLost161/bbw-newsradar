@@ -20854,5 +20854,26 @@
 "C": 15
 },
 "score": 42
+},
+{
+"id": "a25d224926",
+"t": "2026-12-19T02:41:41.532758+00:00",
+"title": "Haliburton (hamstring) to be evaluated in 3 weeks",
+"bbw": "NBA - Nächster bitterer Rückschlag: Tyrese Haliburton verletzt sich erneut",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NBC Sports",
+"star:Haliburton"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 6,
+"Q": 4,
+"C": 15
+},
+"score": 51
 }
 ]
