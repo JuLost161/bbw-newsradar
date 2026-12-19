@@ -21496,5 +21496,27 @@
 "C": 15
 },
 "score": 50
+},
+{
+"id": "ffa11f0a42",
+"t": "2026-12-19T17:16:49.369536+00:00",
+"title": "Cooper Flagg posts first career triple-double at age 19, but Mavericks fall to Sixers in Jaylen Brown's return",
+"bbw": "\"Ich liebe alles an ihm\": LeBron schwärmt nach historischem Duell von Flagg",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yahoo Sports",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 6,
+"C": 15
+},
+"score": 47
 }
 ]
