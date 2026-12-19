@@ -6693,6 +6693,14 @@
 "comp": "NCAA",
 "team": "SMU Mustangs",
 "text": "4 Pkt, 1 Reb, 1 Ast, 2/3 FG in 14 Min."
+},
+"espn-mens-college-basketball-401918975": {
+"datum": "2026-12-19",
+"gs": 0.0,
+"pts": 0,
+"comp": "NCAA",
+"team": "SMU Mustangs",
+"text": "0 Pkt, 0 Reb, 0 Ast, 0/0 FG in 3 Min."
 }
 },
 "Clemens Sokolov": {
@@ -7326,7 +7334,7 @@
 "2026-12-16": 1,
 "2026-12-17": 7,
 "2026-12-18": 3,
-"2026-12-19": 3
+"2026-12-19": 4
 },
 "Hannes Steinbach": {
 "2026-12-07": 1,
