@@ -20918,5 +20918,47 @@
 "C": 15
 },
 "score": 58
+},
+{
+"id": "a78965de88",
+"t": "2026-12-19T05:34:54.378371+00:00",
+"title": "“A Quintuple-Double if You Count the -12?” – NBA World Reacts as Cooper Flagg Records Unwanted Quadruple-Double Amid Career Milestone",
+"bbw": "LeBron: Flagg ist \"großartig für den Basketball\"",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:Yahoo Sports",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 6,
+"C": 15
+},
+"score": 60
+},
+{
+"id": "e8bcd09301",
+"t": "2026-12-19T05:34:54.378371+00:00",
+"title": "Jalen Suggs Goes Off For Career-High 45 Points in Win Over Brooklyn Nets",
+"bbw": "Suggs nicht zu stoppen: Magic vermiesen Wagner-Comeback bei den Nets",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:NBA.com"
+],
+"parts": {
+"G": 16,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 8,
+"C": 15
+},
+"score": 34
 }
 ]
