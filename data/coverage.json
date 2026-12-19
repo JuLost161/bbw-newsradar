@@ -21176,5 +21176,49 @@
 "C": 10
 },
 "score": 25
+},
+{
+"id": "7deecd6ecc",
+"t": "2026-12-19T09:36:04.883521+00:00",
+"title": "Cooper Flagg records first triple-double as 76ers beat Mavericks 111-108 behind Maxey and Embiid",
+"bbw": "\"Ich liebe alles an ihm\": LeBron schwärmt nach historischem Duell von Flagg",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:www.mltzm.com",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 6,
+"C": 15
+},
+"score": 55
+},
+{
+"id": "c6f1c20dd7",
+"t": "2026-12-19T09:36:04.883521+00:00",
+"title": "NBA trade rumors 2026-27: Joel Embiid says he's not getting traded, latest Anthony Davis rumors",
+"bbw": "\"Werde nicht getradet\": Embiid reagiert auf Gerüchte",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:NBC Sports",
+"star:Joel Embiid",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 4,
+"C": 15
+},
+"score": 51
 }
 ]
