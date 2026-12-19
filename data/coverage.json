@@ -21090,5 +21090,91 @@
 "C": 0
 },
 "score": 35
+},
+{
+"id": "37232a008b",
+"t": "2026-12-19T09:16:13.108688+00:00",
+"title": "Le grand huit pour les Boston Celtics, le duo Doncic-Reaves régale encore face aux Minnesota Timberwolves",
+"bbw": "Doncic wieder überragend gegen die Wolves - Spurs und Knicks straucheln überraschend",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:L'Équipe (Basket)",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 15
+},
+"score": 58
+},
+{
+"id": "d49fd40af2",
+"t": "2026-12-19T09:16:13.108688+00:00",
+"title": "The Pool of Anthony Davis Destinations is Shrinking",
+"bbw": "Trade-Gerüchte? Davis reagiert schmallippig",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Sports Illustrated",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 4,
+"C": 6
+},
+"score": 41
+},
+{
+"id": "66eaa6aefe",
+"t": "2026-12-19T09:16:13.108688+00:00",
+"title": "Hornets' Dennis Schroder: Starting Friday",
+"bbw": "\"Beeindruckend\": Hornets-Coach über die Verbindung zwischen Schröder und Anderson",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:CBS Sports",
+"ger:Dennis Schroder",
+"ger:Dennis Schröder",
+"ger:Schröder"
+],
+"parts": {
+"G": 34,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 6
+},
+"score": 29
+},
+{
+"id": "16ae4d0e1c",
+"t": "2026-12-19T09:16:13.108688+00:00",
+"title": "Vezenkov reaches 4,000-point milestone as Olympiacos beat Partizan",
+"bbw": "Dämpfer für die Bayern: Bonga erneut heiß von draußen für Panathinaikos",
+"feat": [
+"comp:EuroLeague",
+"type:Rekord",
+"src:TalkBasket"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 12,
+"S": 0,
+"Q": 5,
+"C": 10
+},
+"score": 25
 }
 ]

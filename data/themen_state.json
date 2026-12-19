@@ -5524,13 +5524,6 @@
 "text": "Es sieht lange Zeit nicht gut aus für die Towers gegen Ludwigsburg. Dann scheint die Wende möglich. Doch die Hanseaten lassen zu viele Chancen ungenutzt und müssen die Gäste wieder ziehen lassen."
 },
 {
-"url": "bbw:1282384",
-"title": "Dämpfer für die Bayern: Bonga erneut heiß von draußen für Panathinaikos",
-"datum": "2026-12-18",
-"typ": "FixtureReport",
-"text": "Der FC Bayern München hat nach dem Überraschungscoup bei Real Madrid einen Dämpfer einstecken müssen. Gegen das griechische Spitzenteam Panathinaikos Athen setzte es eine am Ende deutliche 70:85-Niederlage."
-},
-{
 "url": "bbw:1282437",
 "title": "Dreier-Gala von Krämer: Roter Stern feiert Kantersieg gegen Besiktas",
 "datum": "2026-12-18",
@@ -5538,11 +5531,18 @@
 "text": "David Krämer hat mit einer Gala von der Dreierlinie einen neuen persönlichen Bestwert in der EuroLeague aufgestellt. Der deutsche Nationalspieler zeigte beim deutlichen Sieg von Roter Stern Belgrad gegen Besiktas eine starke Leistung."
 },
 {
+"url": "bbw:1282384",
+"title": "Dämpfer für die Bayern: Bonga erneut heiß von draußen für Panathinaikos",
+"datum": "2026-12-19",
+"typ": "FixtureReport",
+"text": "Der FC Bayern München hat nach dem Überraschungscoup bei Real Madrid einen Dämpfer einstecken müssen. Gegen das griechische Spitzenteam Panathinaikos Athen setzte es eine am Ende deutliche 70:85-Niederlage."
+},
+{
 "url": "bbw:1282465",
-"title": "Highlights von Bayern München - Panathinaikos Athen",
+"title": "Bonga on fire - Bayern treffen nichts: Die Highlights zur nächsten Heimniederlage",
 "datum": "2026-12-19",
 "typ": "VideoTeaser",
-"text": "Die Highlights des Spiels Bayern München gegen Panathinaikos Athen (Eurol. 2026/27, 18. Spieltag)."
+"text": "Der FC Bayern München kassiert gegen Panathinaikos Athen die siebete Niederlage im achten Heimspiel. Ex-Münchner Isaac Bonga wird dabei zum Matchwinner."
 },
 {
 "url": "bbw:1282475",
@@ -5563,18 +5563,46 @@
 "title": "Doncic wieder überragend gegen die Wolves - Spurs und Knicks straucheln überraschend",
 "datum": "2026-12-19",
 "typ": "Article",
-"text": ""
+"text": "Luka Doncic hat die Los Angeles Lakers mit einer weiteren Gala zum zweiten Sieg bei den Minnesota Timberwolves geführt. Die San Antonio Spurs verlieren daheim überraschend gegen die Chicago Bulls, auch die New York Knicks kassieren eine unerwartete Niederlage."
 },
 {
-"url": "https://www.basketball-world.news/videos/er-trifft-wie-er-will-die-bonga-show-gegen-die-bayern-im-video-1282479",
+"url": "bbw:1282479",
 "title": "Er trifft, wie er will: Die Bonga-Show gegen die Bayern im Video",
+"datum": "2026-12-19",
+"typ": "VideoTeaser",
+"text": "Isaac Bonga hat im Moment die heiße Hand. Gegen den FC Bayern München verwandelt der deutsche Nationalspieler alle seine fünf Dreier."
+},
+{
+"url": "https://www.basketball-world.news/artikel/der-traum-eines-trainers-lobeshymnen-fuer-bonga-nach-gala-bei-den-bayern-1282483",
+"title": "\"Der Traum eines Trainers\": Lobeshymnen für Bonga nach Gala bei den Bayern",
+"datum": "2026-12-19",
+"typ": "Article",
+"text": "Isaac Bonga legte eine Woche nach seiner Gala im griechischen Derby diesmal gegen die Bayern nach. Der deutsche Nationalspieler befindet sich in bestechender Form und erhält dafür Lob von allen Seiten."
+},
+{
+"url": "https://www.basketball-world.news/videos/leggett-mit-autoritaet-riesen-setzen-erfolgsserie-in-hamburg-fort-1282464",
+"title": "Leggett mit Autorität: Riesen setzen Erfolgsserie in Hamburg fort",
 "datum": "2026-12-19",
 "typ": "Article",
 "text": ""
 },
 {
-"url": "https://www.basketball-world.news/artikel/der-traum-eines-trainers-lobeshymnen-fuer-bonga-nach-gala-bei-den-bayern-1282483",
-"title": "\"Der Traum eines Trainers\": Lobeshymnen für Bonga nach Gala bei den Bayern",
+"url": "https://www.basketball-world.news/videos/trotz-sieg-in-muenchen-aerger-auf-der-bank-bei-panathinaikos-1282481",
+"title": "Trotz Sieg in München: Ärger auf der Bank bei Panathinaikos",
+"datum": "2026-12-19",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/will-hier-sein-reid-ueber-hartnaeckige-trade-geruechte-bei-den-hornets-1282487",
+"title": "\"Will hier sein\": Reid über hartnäckige Trade-Gerüchte bei den Hornets",
+"datum": "2026-12-19",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/beeindruckend-hornets-coach-ueber-die-verbindung-zwischen-schroeder-und-anderson-1282491",
+"title": "\"Beeindruckend\": Hornets-Coach über die Verbindung zwischen Schröder und Anderson",
 "datum": "2026-12-19",
 "typ": "Article",
 "text": ""
@@ -7041,7 +7069,7 @@
 "2026-12-16": 35,
 "2026-12-17": 30,
 "2026-12-18": 19,
-"2026-12-19": 6
+"2026-12-19": 8
 },
 "Isaiah Hartenstein": {
 "2026-12-07": 2,
