@@ -1,6 +1,5 @@
 {
 "sent": {
-"ev:ms-pts-stephen_curry-demar_derozan": 1797336362.4448493,
 "dd40ad314b": 1797341189.374761,
 "1a7992feb2": 1797405943.0392077,
 "ev:ms-el-pts-de-johannes_thiemann-": 1797407354.508926,
@@ -18,7 +17,8 @@
 "ev:ms-pts-demar_derozan-hakeem_olajuwon": 1797575236.2371633,
 "aa744d6272": 1797632270.1363533,
 "ev:ms-el-3pm-scottie_wilbekin-mike_james": 1797660530.623065,
-"ev:ms-el-pts-sasha_vezenkov-will_clyburn": 1797660530.64748
+"ev:ms-el-pts-sasha_vezenkov-will_clyburn": 1797660530.64748,
+"ev:ms-pts-stephen_curry-demar_derozan": 1797682511.4672496
 },
 "brief": "2026-12-19",
 "ev_seeded": 1

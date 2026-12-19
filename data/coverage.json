@@ -21280,5 +21280,27 @@
 "C": 15
 },
 "score": 32
+},
+{
+"id": "7d26a3b160",
+"t": "2026-12-19T12:12:10.817878+00:00",
+"title": "Isaiah Hartenstein nails it from behind the arc, 12/18/2026",
+"bbw": "NBA - Isaiah Hartenstein beendet historische Dreier-Durststrecke - Kommentator rastet aus",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yahoo Sports",
+"ger:Hartenstein",
+"ger:Isaiah Hartenstein"
+],
+"parts": {
+"G": 34,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 6,
+"C": 6
+},
+"score": 34
 }
 ]
