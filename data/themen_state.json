@@ -5543,6 +5543,27 @@
 "datum": "2026-12-19",
 "typ": "VideoTeaser",
 "text": "Die Highlights des Spiels Bayern München gegen Panathinaikos Athen (Eurol. 2026/27, 18. Spieltag)."
+},
+{
+"url": "bbw:1282475",
+"title": "Schröder und Anderson stark: Hornets setzen Siegesserie gegen OKC fort",
+"datum": "2026-12-19",
+"typ": "FixtureReport",
+"text": "Die Charlotte Hornets gewinnen auch ihr viertes Spiel in Serie und erneut zeigt Christian Anderson Jr. eine starke Performance. Auch Dennis Schröder weiß gegen die Oklahoma City Thunder zu gefallen, während diese die nächste Verletzung hinnehmen müssen."
+},
+{
+"url": "bbw:1282476",
+"title": "Suggs nicht zu stoppen: Magic vermiesen Wagner-Comeback bei den Nets",
+"datum": "2026-12-19",
+"typ": "FixtureReport",
+"text": "Moritz Wagner hat nach einer Knieverletzung ein kurzes Comeback für die Brooklyn Nets gegeben. Das Bruder-Duell mit Franz fiel aus, die Orlando Magic gewinnen denkbar knapp beim Kellerkind der Eastern Conference -  dank eines überragenden Jalen Suggs."
+},
+{
+"url": "https://www.basketball-world.news/artikel/doncic-wieder-ueberragend-gegen-die-wolves-spurs-und-knicks-straucheln-ueberraschend-1282477",
+"title": "Doncic wieder überragend gegen die Wolves - Spurs und Knicks straucheln überraschend",
+"datum": "2026-12-19",
+"typ": "Article",
+"text": ""
 }
 ],
 "spiele": {
@@ -7598,7 +7619,7 @@
 "2026-12-16": 1,
 "2026-12-17": 7,
 "2026-12-18": 11,
-"2026-12-19": 1
+"2026-12-19": 2
 },
 "Hall of Fame": {
 "2026-12-11": 3,

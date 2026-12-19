@@ -20960,5 +20960,72 @@
 "C": 15
 },
 "score": 34
+},
+{
+"id": "25a454e59f",
+"t": "2026-12-19T05:58:36.791558+00:00",
+"title": "Sixers’ Embiid: ‘I’m Not Getting Traded’",
+"bbw": "\"Werde nicht getradet\": Embiid reagiert auf Gerüchte",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:Hoops Rumors",
+"star:Joel Embiid"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 20,
+"S": 7,
+"Q": 7,
+"C": 15
+},
+"score": 41
+},
+{
+"id": "b8d684d889",
+"t": "2026-12-19T05:58:36.791558+00:00",
+"title": "NBA Roundup: Doncic, Giannis headline wins despite several European injuries",
+"bbw": "Doncic wieder überragend gegen die Wolves - Spurs und Knicks straucheln überraschend",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Eurohoops",
+"star:Doncic",
+"star:Dončić",
+"star:Giannis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 8,
+"C": 0
+},
+"score": 36
+},
+{
+"id": "a7e156b8d2",
+"t": "2026-12-19T05:58:36.791558+00:00",
+"title": "Luka Dončić's 'absurd' first quarter breaks Kobe Bryant's Lakers record, makes point guard history",
+"bbw": "Doncic mit Lakers-Rekord, Nowitzki mit dabei: Die besten Scorer in einem Viertel",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:CBS Sports NBA",
+"star:Doncic",
+"star:Dončić",
+"star:Kobe Bryant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 7,
+"C": 0
+},
+"score": 19
 }
 ]
