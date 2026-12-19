@@ -21682,5 +21682,27 @@
 "C": 0
 },
 "score": 21
+},
+{
+"id": "f571111758",
+"t": "2026-12-19T20:11:11.350863+00:00",
+"title": "Stephen Curry won’t close door on playing in 2028 Los Angeles Olympics",
+"bbw": "Olympia 2028 mit 40 Jahren? Das sagt Curry zu einer Team-USA-Rückkehr",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NBC Sports",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 6
+},
+"score": 33
 }
 ]
