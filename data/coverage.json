@@ -21069,5 +21069,26 @@
 "C": 15
 },
 "score": 20
+},
+{
+"id": "5a531b843c",
+"t": "2026-12-19T08:57:39.042711+00:00",
+"title": "Panathinaikos buries Bayern with record-tying three-point barrage",
+"bbw": "Den darf man nicht freistehen lassen: Krämer bestraft schläfige PAO-Defense | Highlights by MagentaSport | Video",
+"feat": [
+"comp:EuroLeague",
+"type:Rekord",
+"src:TalkBasket",
+"ger:Bayern Munich"
+],
+"parts": {
+"G": 30,
+"K": 11,
+"T": 12,
+"S": 0,
+"Q": 5,
+"C": 0
+},
+"score": 35
 }
 ]
