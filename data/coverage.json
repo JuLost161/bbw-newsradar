@@ -21027,5 +21027,47 @@
 "C": 0
 },
 "score": 19
+},
+{
+"id": "2c4c20c180",
+"t": "2026-12-19T08:25:47.187004+00:00",
+"title": "Nets' Moritz Wagner: Cleared to return Friday",
+"bbw": "NBA - Moritz Wagner gibt Comeback für Brooklyn Nets - Orlando Magic zittern sich dank Jalen Suggs zum Sieg",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:CBS Sports",
+"ger:Moritz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 36,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 15
+},
+"score": 31
+},
+{
+"id": "53608550ff",
+"t": "2026-12-19T08:25:47.187004+00:00",
+"title": "Magic 101-97 Nets (19 Dec, 2026) Game Recap",
+"bbw": "NBA - Moritz Wagner gibt Comeback für Brooklyn Nets - Orlando Magic zittern sich dank Jalen Suggs zum Sieg",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:ESPN Philippines"
+],
+"parts": {
+"G": 16,
+"K": 15,
+"T": 8,
+"S": 0,
+"Q": 9,
+"C": 15
+},
+"score": 20
 }
 ]
