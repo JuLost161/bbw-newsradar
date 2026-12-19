@@ -5609,7 +5609,7 @@
 "pts": 12,
 "comp": "NBA",
 "team": "Orlando Magic",
-"text": "12 Pkt, 4 Reb, 1 Ast, 4/12 FG, 3/9 Dreier in 32 Min."
+"text": "12 Pkt, 4 Reb, 1 Ast, 4/12 FG, 3/9 Dreier in 33 Min."
 }
 },
 "Franz Wagner": {
@@ -6449,7 +6449,7 @@
 },
 "espn-mens-college-basketball-401925952": {
 "datum": "2026-12-19",
-"gs": 3.4,
+"gs": 3.0,
 "pts": 2,
 "comp": "NCAA",
 "team": "UC Santa Barbara Gauchos",
@@ -6881,7 +6881,7 @@
 "2026-12-16": 23,
 "2026-12-17": 27,
 "2026-12-18": 20,
-"2026-12-19": 22
+"2026-12-19": 23
 },
 "Jalen Brunson": {
 "2026-12-07": 5,
