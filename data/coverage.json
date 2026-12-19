@@ -21260,5 +21260,25 @@
 "C": 15
 },
 "score": 30
+},
+{
+"id": "6bc098f1f3",
+"t": "2026-12-19T11:09:35.321083+00:00",
+"title": "Magic 101-97 Nets (Dec 18, 2026) Game Recap",
+"bbw": "NBA - Moritz Wagner gibt Comeback für Brooklyn Nets - Orlando Magic zittern sich dank Jalen Suggs zum Sieg",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:ESPN"
+],
+"parts": {
+"G": 16,
+"K": 15,
+"T": 8,
+"S": 0,
+"Q": 9,
+"C": 15
+},
+"score": 32
 }
 ]
