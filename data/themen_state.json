@@ -5584,11 +5584,11 @@
 },
 "espn-nba-401910137": {
 "datum": "2026-12-19",
-"gs": 0.8,
-"pts": 3,
+"gs": 2.7,
+"pts": 6,
 "comp": "NBA",
 "team": "Orlando Magic",
-"text": "3 Pkt, 1 Reb, 0 Ast, 1/3 FG, 0/1 Dreier in 9 Min."
+"text": "6 Pkt, 3 Reb, 0 Ast, 2/6 FG, 1/4 Dreier in 16 Min."
 }
 },
 "Franz Wagner": {
@@ -5830,11 +5830,11 @@
 },
 "espn-nba-401910133": {
 "datum": "2026-12-19",
-"gs": 7.5,
-"pts": 5,
+"gs": 11.8,
+"pts": 11,
 "comp": "NBA",
 "team": "Oklahoma City Thunder",
-"text": "5 Pkt, 2 Reb, 3 Ast, 2/2 FG, 1/1 Dreier in 15 Min."
+"text": "11 Pkt, 3 Reb, 3 Ast, 5/6 FG, 1/2 Dreier in 21 Min."
 }
 },
 "Sananda Fru": {
@@ -6342,11 +6342,11 @@
 },
 "espn-mens-college-basketball-401911246": {
 "datum": "2026-12-19",
-"gs": 2.7,
-"pts": 4,
+"gs": 6.7,
+"pts": 8,
 "comp": "NCAA",
 "team": "Richmond Spiders",
-"text": "4 Pkt, 1 Reb, 0 Ast, 2/2 FG in 16 Min."
+"text": "8 Pkt, 3 Reb, 0 Ast, 4/4 FG in 21 Min."
 }
 },
 "Nolan Adekunle": {
@@ -6548,11 +6548,11 @@
 },
 "espn-nba-401910133": {
 "datum": "2026-12-19",
-"gs": -0.1,
-"pts": 3,
+"gs": 4.7,
+"pts": 6,
 "comp": "NBA",
 "team": "Charlotte Hornets",
-"text": "3 Pkt, 0 Reb, 2 Ast, 1/5 FG, 1/2 Dreier in 13 Min."
+"text": "6 Pkt, 0 Reb, 5 Ast, 2/6 FG, 2/3 Dreier in 19 Min."
 }
 },
 "Christian Anderson": {
@@ -6888,7 +6888,7 @@
 "2026-12-16": 34,
 "2026-12-17": 26,
 "2026-12-18": 22,
-"2026-12-19": 13
+"2026-12-19": 14
 },
 "Wemby": {
 "2026-12-07": 1,
@@ -7317,7 +7317,7 @@
 "2026-12-16": 10,
 "2026-12-17": 13,
 "2026-12-18": 15,
-"2026-12-19": 8
+"2026-12-19": 9
 },
 "ProA": {
 "2026-12-08": 1,
