@@ -21240,5 +21240,25 @@
 "C": 6
 },
 "score": 25
+},
+{
+"id": "a076861c54",
+"t": "2026-12-19T10:31:42.375497+00:00",
+"title": "Beede’s Breakdown: Magic escape Brooklyn with win behind Jalen Suggs’ 45",
+"bbw": "NBA - Moritz Wagner gibt Comeback für Brooklyn Nets - Orlando Magic zittern sich dank Jalen Suggs zum Sieg",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:Orlando Sentinel"
+],
+"parts": {
+"G": 16,
+"K": 15,
+"T": 8,
+"S": 0,
+"Q": 8,
+"C": 15
+},
+"score": 30
 }
 ]
