@@ -6100,11 +6100,11 @@
 },
 "acb-105484": {
 "datum": "2026-12-19",
-"gs": 4.2,
+"gs": 5.5,
 "pts": 6,
 "comp": "Ausland",
 "team": "Unicaja",
-"text": "6 Pkt, 1 Reb, 1 Ast, 2/4 FG, 2/4 Dreier in 11 Min."
+"text": "6 Pkt, 3 Reb, 2 Ast, 2/4 FG, 2/4 Dreier in 16 Min."
 }
 },
 "Ben Defty": {
@@ -6356,11 +6356,11 @@
 },
 "espn-mens-college-basketball-401922058": {
 "datum": "2026-12-19",
-"gs": 4.3,
-"pts": 6,
+"gs": 6.1,
+"pts": 10,
 "comp": "NCAA",
 "team": "Radford Highlanders",
-"text": "6 Pkt, 0 Reb, 0 Ast, 2/3 FG, 2/3 Dreier in 7 Min."
+"text": "10 Pkt, 1 Reb, 0 Ast, 3/6 FG, 3/5 Dreier in 12 Min."
 }
 },
 "Davi Remagen": {
@@ -7179,7 +7179,7 @@
 "2026-12-16": 35,
 "2026-12-17": 30,
 "2026-12-18": 19,
-"2026-12-19": 15
+"2026-12-19": 16
 },
 "Isaiah Hartenstein": {
 "2026-12-07": 2,
