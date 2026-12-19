@@ -9477,6 +9477,34 @@
 "removed": null,
 "reasons": null,
 "ki": null
+},
+{
+"mid": "umg-sug-th-st-jaysontatum",
+"t": 1797723113,
+"id": "th-st-jaysontatum",
+"kind": "thema",
+"grade": 4,
+"label": null,
+"comment": "",
+"feat": [
+"typ:geschichte",
+"fmt:Analyse",
+"star:Jayson Tatum",
+"comp:NBA",
+"tag:werktag",
+"phase:hauptrunde",
+"phase:hauptrunde|typ:geschichte",
+"phase:hauptrunde|fmt:Analyse",
+"phase:hauptrunde|comp:NBA",
+"news:heiss"
+],
+"parts": {},
+"title": "Jayson Tatum: Einordnung der Lage",
+"score": null,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
 }
 ]
 }
