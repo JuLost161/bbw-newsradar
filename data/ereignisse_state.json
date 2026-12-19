@@ -130,9 +130,9 @@
 "pts:Kevin Durant": 33182,
 "pts:James Harden": 29819,
 "pts:DeMar DeRozan": 26952,
-"pts:Stephen Curry": 26940,
+"pts:Stephen Curry": 26959,
 "pts:Damian Lillard": 22974,
-"pts:Giannis Antetokounmpo": 22184,
+"pts:Giannis Antetokounmpo": 22214,
 "reb:LeBron James": 12237,
 "reb:Andre Drummond": 11658,
 "reb:DeAndre Jordan": 10898,
@@ -142,7 +142,7 @@
 "ast:James Harden": 9035,
 "ast:Jrue Holiday": 6862,
 "ast:Mike Conley": 6814,
-"ast:Stephen Curry": 6796,
+"ast:Stephen Curry": 6803,
 "ast:Nikola Jokić": 6300,
 "ast:Damian Lillard": 6145,
 "stl:LeBron James": 2440,
@@ -151,14 +151,14 @@
 "stl:Paul George": 1641,
 "stl:Stephen Curry": 1613,
 "stl:Jrue Holiday": 1554,
-"blk:Brook Lopez": 2169,
+"blk:Brook Lopez": 2170,
 "blk:Anthony Davis": 1883,
 "blk:Rudy Gobert": 1870,
 "blk:DeAndre Jordan": 1581,
 "blk:Myles Turner": 1571,
 "blk:Al Horford": 1372,
 "blk:Kevin Durant": 1364,
-"3pm:Stephen Curry": 4317,
+"3pm:Stephen Curry": 4319,
 "3pm:James Harden": 3462,
 "3pm:Klay Thompson": 2989,
 "3pm:Damian Lillard": 2860,
@@ -170,12 +170,12 @@
 "3pm:Tim Hardaway Jr.": 2078,
 "3pm:Mike Conley": 2002,
 "3pm:Kyrie Irving": 1928,
-"3pm:Donovan Mitchell": 1909,
+"3pm:Donovan Mitchell": 1911,
 "3pm:Jrue Holiday": 1763,
-"3pm:Luka Dončić": 1736,
+"3pm:Luka Dončić": 1742,
 "3pm:Bradley Beal": 1724,
 "3pm:Zach LaVine": 1681,
-"3pm:Jayson Tatum": 1664,
+"3pm:Jayson Tatum": 1671,
 "3pm:Kentavious Caldwell-Pope": 1626,
 "3pm:Harrison Barnes": 1599,
 "3pm:Devin Booker": 1599,
@@ -1588,7 +1588,7 @@
 "el-gp:Mckinley Wright IV": 54,
 "el-pts-de:Nick Weiler-Babb": 1467,
 "el-pts-de:Oscar da Silva": 946,
-"pts-de:Christian Anderson": 169,
+"pts-de:Christian Anderson": 185,
 "el-pts:Kenan Kamenjas": 170,
 "el-reb:Kenan Kamenjas": 143,
 "el-ast:Kenan Kamenjas": 26,
@@ -1906,9 +1906,9 @@
 "Moses Malone",
 "Elvin Hayes",
 "Russell Westbrook",
+"Stephen Curry",
 "DeMar DeRozan",
 "Hakeem Olajuwon",
-"Stephen Curry",
 "Oscar Robertson",
 "Dominique Wilkins",
 "Tim Duncan"
@@ -5932,6 +5932,42 @@
 "mark": null,
 "headline": "Wilbekin verdrängt Mike James: Die meisten Dreier der EuroLeague-Geschichte"
 }
+},
+"ms-pts-stephen_curry-demar_derozan": {
+"t": 1797681150.402417,
+"e": {
+"id": "ms-pts-stephen_curry-demar_derozan",
+"typ": "Meilenstein",
+"datum": "2026-12-19",
+"kurz": "Curry → Pl. 15 Pkt",
+"titel": "Stephen Curry hat DeMar DeRozan überholt, jetzt Platz 15 der ewigen Punkte-Liste",
+"detail": "Aktuell 26.959 Punkte",
+"jetzt": true,
+"spiele": null,
+"liga": "NBA",
+"anlass": "Curry überholt DeRozan",
+"feat": [
+"typ:Meilenstein",
+"liste:pts",
+"art:platz",
+"spieler:Stephen Curry",
+"liga:NBA"
+],
+"slide": {
+"art": "update",
+"id": "1062729",
+"titel": "Meiste Punkte",
+"zuletzt": "2026-12-15",
+"web_titel": "Steph Curry klettert weiter: Die besten Scorer der NBA-Geschichte"
+},
+"score": 90,
+"auto_done": {
+"datum": "2026-12-15",
+"headline": "Curry überholt einen Aktiven: Die besten Scorer der NBA-Geschichte"
+},
+"mark": null,
+"headline": "Curry schlägt zurück: Die besten Scorer der NBA-Geschichte"
+}
 }
 },
 "seit": {
@@ -6042,6 +6078,7 @@
 "ms-el-pts-will_clyburn-tornike_shengelia": "2026-12-18",
 "ms-el-pts-sasha_vezenkov-will_clyburn": "2026-12-18",
 "ms-el-gp-edgaras_ulanovas-": "2026-12-18",
-"ms-el-3pm-mike_james-scottie_wilbekin": "2026-12-19"
+"ms-el-3pm-mike_james-scottie_wilbekin": "2026-12-19",
+"ms-pts-stephen_curry-russell_westbrook": "2026-12-19"
 }
 }
