@@ -378,7 +378,7 @@
    "ger:*"
   ],
   "points": -10.0,
-  "reason": "Die Regionalzeitung liefert auch Lokalthemen ohne Basketball-Bezug (Theater Trier wurde gestrichen); NBA-Meldungen mit deutschem Bezug wie die Wagner-Brüder ble",
+  "reason": "Die Regionalzeitung liefert auch Lokalthemen ohne Basketball-Bezug (Theater Trier wurde gestrichen); NBA-Meldungen mit deutschem Bezug bleiben ausgenommen.",
   "kind": "news"
  },
  {
@@ -468,7 +468,7 @@
    "title:Highlight"
   ],
   "points": 15.0,
-  "reason": "Einordnungen zu Isaiah Hartensteins Rolle bei OKC bekamen Note 2 und lagen 25 Punkte zu niedrig; eine bloße Absage für ein Spiel ('Not playing Sunday') lag dage",
+  "reason": "Einordnungen zu Isaiah Hartensteins Rolle bei OKC bekamen Note 2 und lagen 25 Punkte zu niedrig; reine Clips bleiben ausgenommen.",
   "kind": "news"
  },
  {
@@ -497,7 +497,7 @@
    "title:jam"
   ],
   "points": 12.0,
-  "reason": "Daniel Theis' drohender Abschied von Maccabi bekam Note 1 (22 Punkte zu niedrig) und wurde samt Geldstrafe und Trainer-Reaktion aus vielen Quellen umgesetzt.",
+  "reason": "Daniel Theis' drohender Abschied von Maccabi bekam Note 1 (22 Punkte zu niedrig) und wurde samt Geldstrafe aus vielen Quellen umgesetzt.",
   "kind": "news"
  },
  {
