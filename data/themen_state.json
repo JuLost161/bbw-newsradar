@@ -5538,6 +5538,13 @@
 "text": "Der FC Bayern München hat nach dem Überraschungscoup bei Real Madrid einen Dämpfer einstecken müssen. Gegen das griechische Spitzenteam Panathinaikos Athen setzte es eine am Ende deutliche 70:85-Niederlage."
 },
 {
+"url": "bbw:1282464",
+"title": "Leggett mit Autorität: Riesen setzen Erfolgsserie in Hamburg fort",
+"datum": "2026-12-19",
+"typ": "VideoTeaser",
+"text": "Die MHP Riesen Ludwigsburg feiern in Hamburg den vierten Sieg in Serie. David Joplin überragt, doch das Highlight der Partie gelingt Ish Leggett."
+},
+{
 "url": "bbw:1282465",
 "title": "Bonga on fire - Bayern treffen nichts: Die Highlights zur nächsten Heimniederlage",
 "datum": "2026-12-19",
@@ -5573,6 +5580,13 @@
 "text": "Isaac Bonga hat im Moment die heiße Hand. Gegen den FC Bayern München verwandelt der deutsche Nationalspieler alle seine fünf Dreier."
 },
 {
+"url": "bbw:1282481",
+"title": "Trotz Sieg in München: Ärger auf der Bank bei Panathinaikos",
+"datum": "2026-12-19",
+"typ": "VideoTeaser",
+"text": "Platz zwei in der EuroLeague, ein deutlicher Sieg in München: Dennoch gibt es bei Panathinaikos auf der Bank Gesprächsbedarf."
+},
+{
 "url": "https://www.basketball-world.news/artikel/der-traum-eines-trainers-lobeshymnen-fuer-bonga-nach-gala-bei-den-bayern-1282483",
 "title": "\"Der Traum eines Trainers\": Lobeshymnen für Bonga nach Gala bei den Bayern",
 "datum": "2026-12-19",
@@ -5580,29 +5594,36 @@
 "text": "Isaac Bonga legte eine Woche nach seiner Gala im griechischen Derby diesmal gegen die Bayern nach. Der deutsche Nationalspieler befindet sich in bestechender Form und erhält dafür Lob von allen Seiten."
 },
 {
-"url": "https://www.basketball-world.news/videos/leggett-mit-autoritaet-riesen-setzen-erfolgsserie-in-hamburg-fort-1282464",
-"title": "Leggett mit Autorität: Riesen setzen Erfolgsserie in Hamburg fort",
-"datum": "2026-12-19",
-"typ": "Article",
-"text": ""
-},
-{
-"url": "https://www.basketball-world.news/videos/trotz-sieg-in-muenchen-aerger-auf-der-bank-bei-panathinaikos-1282481",
-"title": "Trotz Sieg in München: Ärger auf der Bank bei Panathinaikos",
-"datum": "2026-12-19",
-"typ": "Article",
-"text": ""
-},
-{
 "url": "https://www.basketball-world.news/artikel/will-hier-sein-reid-ueber-hartnaeckige-trade-geruechte-bei-den-hornets-1282487",
 "title": "\"Will hier sein\": Reid über hartnäckige Trade-Gerüchte bei den Hornets",
 "datum": "2026-12-19",
 "typ": "Article",
-"text": ""
+"text": "Zuletzt gab es jede Menge Gerüchte um einen möglichen Trade von Naz Reid. Der Big Man der Charlotte Hornets sprach nun über diese Berichte und wischte sie alle vom Tisch."
 },
 {
 "url": "https://www.basketball-world.news/artikel/beeindruckend-hornets-coach-ueber-die-verbindung-zwischen-schroeder-und-anderson-1282491",
 "title": "\"Beeindruckend\": Hornets-Coach über die Verbindung zwischen Schröder und Anderson",
+"datum": "2026-12-19",
+"typ": "Article",
+"text": "Die Charlotte Hornets haben gegen die Oklahoma City Thunder den vierten Sieg in Serie eingefahren. Eine wichtige Rolle spielen dabei Dennis Schröder und Christian Anderson Jr., die schon vor der Partie von Coach Charles Lee hervorgehoben wurden."
+},
+{
+"url": "https://www.basketball-world.news/artikel/ihnen-fehlt-noch-ein-guard-pana-star-francisco-legt-bayerns-schwachstelle-offen-1282473",
+"title": "\"Ihnen fehlt noch ein Guard\": Pana-Star Francisco legt Bayerns Schwachstelle offen",
+"datum": "2026-12-19",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/hartenstein-beendet-historische-dreier-durststrecke-kommentator-rastet-aus-1282499",
+"title": "Hartenstein beendet historische Dreier-Durststrecke - Kommentator rastet aus",
+"datum": "2026-12-19",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/fan-aerger-um-dorsey-olympiakos-suspendiert-guard-erneut-1282505",
+"title": "Fan-Ärger um Dorsey: Olympiakos suspendiert Guard erneut",
 "datum": "2026-12-19",
 "typ": "Article",
 "text": ""
@@ -7475,7 +7496,7 @@
 "2026-12-15": 6,
 "2026-12-16": 10,
 "2026-12-18": 1,
-"2026-12-19": 1
+"2026-12-19": 2
 },
 "Anthony Edwards": {
 "2026-12-09": 1,
@@ -7494,7 +7515,7 @@
 "2026-12-16": 1,
 "2026-12-17": 1,
 "2026-12-18": 1,
-"2026-12-19": 2
+"2026-12-19": 4
 },
 "DBB": {
 "2026-12-09": 1,
@@ -7651,7 +7672,8 @@
 "Isaac Bonga": {
 "2026-12-11": 5,
 "2026-12-12": 5,
-"2026-12-13": 1
+"2026-12-13": 1,
+"2026-12-19": 1
 },
 "Kobe Bryant": {
 "2026-12-11": 4,
