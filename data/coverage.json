@@ -21661,5 +21661,26 @@
 "C": 6
 },
 "score": 34
+},
+{
+"id": "e4d2aa71f4",
+"t": "2026-12-19T19:50:58.515725+00:00",
+"title": "Phoenix Hagen: Bamberger Dreierregen macht Krutwigs glänzendes Comeback zunichte",
+"bbw": "LIVE! Offensivfeuerwerk im Traditionsduell zwischen Bamberg und Hagen - Chemnitz zieht gegen Oldenburg davon",
+"feat": [
+"comp:BBL",
+"type:Meldung",
+"src:Westfalenpost",
+"ger:Phoenix Hagen"
+],
+"parts": {
+"G": 25,
+"K": 14,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 21
 }
 ]
