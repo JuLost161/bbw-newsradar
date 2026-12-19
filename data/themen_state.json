@@ -5605,11 +5605,11 @@
 },
 "espn-nba-401910137": {
 "datum": "2026-12-19",
-"gs": 5.4,
-"pts": 9,
+"gs": 6.7,
+"pts": 12,
 "comp": "NBA",
 "team": "Orlando Magic",
-"text": "9 Pkt, 4 Reb, 1 Ast, 3/9 FG, 2/6 Dreier in 25 Min."
+"text": "12 Pkt, 4 Reb, 1 Ast, 4/12 FG, 3/9 Dreier in 29 Min."
 }
 },
 "Franz Wagner": {
@@ -5851,11 +5851,11 @@
 },
 "espn-nba-401910133": {
 "datum": "2026-12-19",
-"gs": 12.8,
+"gs": 12.7,
 "pts": 11,
 "comp": "NBA",
 "team": "Oklahoma City Thunder",
-"text": "11 Pkt, 4 Reb, 4 Ast, 5/6 FG, 1/2 Dreier in 29 Min."
+"text": "11 Pkt, 5 Reb, 4 Ast, 5/6 FG, 1/2 Dreier in 30 Min."
 }
 },
 "Sananda Fru": {
@@ -6363,11 +6363,11 @@
 },
 "espn-mens-college-basketball-401911246": {
 "datum": "2026-12-19",
-"gs": 9.3,
-"pts": 11,
+"gs": 11.3,
+"pts": 13,
 "comp": "NCAA",
 "team": "Richmond Spiders",
-"text": "11 Pkt, 4 Reb, 0 Ast, 5/6 FG in 32 Min."
+"text": "13 Pkt, 5 Reb, 1 Ast, 6/8 FG in 35 Min."
 }
 },
 "Nolan Adekunle": {
@@ -6446,6 +6446,14 @@
 "comp": "NCAA",
 "team": "UC Santa Barbara Gauchos",
 "text": "0 Pkt, 1 Reb, 0 Ast, 0/0 FG in 2 Min."
+},
+"espn-mens-college-basketball-401925952": {
+"datum": "2026-12-19",
+"gs": 3.4,
+"pts": 2,
+"comp": "NCAA",
+"team": "UC Santa Barbara Gauchos",
+"text": "2 Pkt, 1 Reb, 1 Ast, 1/2 FG in 6 Min."
 }
 },
 "Tom Stoiber": {
@@ -6627,11 +6635,11 @@
 },
 "espn-nba-401910133": {
 "datum": "2026-12-19",
-"gs": 10.6,
+"gs": 10.2,
 "pts": 16,
 "comp": "NBA",
 "team": "Charlotte Hornets",
-"text": "16 Pkt, 2 Reb, 4 Ast, 6/12 FG, 4/8 Dreier in 23 Min."
+"text": "16 Pkt, 3 Reb, 4 Ast, 6/13 FG, 4/8 Dreier in 25 Min."
 }
 },
 "Ismet Akpinar": {
