@@ -5707,40 +5707,6 @@
 }
 },
 "jetzt": {
-"ms-pts-de-christian_anderson-ariel_hukporti": {
-"t": 1797508753.5836093,
-"e": {
-"id": "ms-pts-de-christian_anderson-ariel_hukporti",
-"typ": "Meilenstein",
-"datum": "2026-12-17",
-"kurz": "DE: Anderson → Pl. 10 Pkt",
-"titel": "Christian Anderson hat Ariel Hukporti überholt, jetzt Platz 10 der Liste der besten deutschen NBA-Scorer",
-"detail": "Aktuell 169 Punkte",
-"jetzt": true,
-"spiele": null,
-"liga": "NBA",
-"anlass": "Anderson überholt Hukporti",
-"feat": [
-"typ:Meilenstein",
-"liste:pts-de",
-"art:platz",
-"spieler:Christian Anderson",
-"liga:NBA",
-"deutsch",
-"top10"
-],
-"slide": {
-"art": "update",
-"id": "1207395",
-"titel": "Deutsche All-Time Scoring List",
-"zuletzt": "2026-04-04",
-"web_titel": "Hinter Dirk klafft die Lücke: Die besten Deutschen Scorer der NBA-Geschichte"
-},
-"score": 99,
-"mark": null,
-"headline": "Anderson verdrängt Hukporti: Die besten deutschen Scorer der NBA-Geschichte"
-}
-},
 "ms-el-pts-will_clyburn-sasha_vezenkov": {
 "t": 1797567950.6214452,
 "e": {
