@@ -5922,11 +5922,11 @@
 },
 "acb-105483": {
 "datum": "2026-12-19",
-"gs": 1.0,
+"gs": 0.6,
 "pts": 0,
 "comp": "Ausland",
 "team": "Recoletas Salud San Pablo Burgos",
-"text": "0 Pkt, 2 Reb, 0 Ast, 0/0 FG in 1 Min."
+"text": "0 Pkt, 2 Reb, 0 Ast, 0/0 FG in 6 Min."
 }
 },
 "Johann Grunloh": {
@@ -7038,7 +7038,7 @@
 "2026-12-16": 12,
 "2026-12-17": 3,
 "2026-12-18": 1,
-"2026-12-19": 3
+"2026-12-19": 4
 },
 "DBBL": {
 "2026-12-07": 2
