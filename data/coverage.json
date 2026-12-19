@@ -20812,5 +20812,47 @@
 "C": 15
 },
 "score": 70
+},
+{
+"id": "94ee4826c9",
+"t": "2026-12-19T02:11:46.580684+00:00",
+"title": "Stephen Curry Teases Major Career News Following Latest Injury",
+"bbw": "Olympia 2028 mit 40 Jahren? Das sagt Curry zu einer Team-USA-Rückkehr",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Yahoo Sports",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 6,
+"C": 15
+},
+"score": 61
+},
+{
+"id": "74ad82d276",
+"t": "2026-12-19T02:11:46.580684+00:00",
+"title": "NBA heads to Qatar as PSG moves closer to NBA Europe",
+"bbw": "Neue Partnerschaft der NBA: Preseason-Spiele künftig in Katar",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Dunkest"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 15
+},
+"score": 42
 }
 ]
