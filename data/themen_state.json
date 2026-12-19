@@ -6100,11 +6100,11 @@
 },
 "acb-105484": {
 "datum": "2026-12-19",
-"gs": 5.4,
+"gs": 4.2,
 "pts": 6,
 "comp": "Ausland",
 "team": "Unicaja",
-"text": "6 Pkt, 0 Reb, 1 Ast, 2/3 FG, 2/3 Dreier in 8 Min."
+"text": "6 Pkt, 1 Reb, 1 Ast, 2/4 FG, 2/4 Dreier in 11 Min."
 }
 },
 "Ben Defty": {
@@ -6353,6 +6353,14 @@
 "comp": "NCAA",
 "team": "Radford Highlanders",
 "text": "18 Pkt, 8 Reb, 2 Ast, 3 Stl, 6/8 FG, 3/5 Dreier in 20 Min."
+},
+"espn-mens-college-basketball-401922058": {
+"datum": "2026-12-19",
+"gs": 4.3,
+"pts": 6,
+"comp": "NCAA",
+"team": "Radford Highlanders",
+"text": "6 Pkt, 0 Reb, 0 Ast, 2/3 FG, 2/3 Dreier in 7 Min."
 }
 },
 "Davi Remagen": {

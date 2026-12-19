@@ -21641,5 +21641,25 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "4de069d263",
+"t": "2026-12-19T19:20:39.461673+00:00",
+"title": "Five-time WNBA MVP A'ja Wilson announces pregnancy, engagement to Miami Heat star Bam Adebayo",
+"bbw": "A'ja Wilson und Bam Adebayo verlobt - gemeinsames Kind unterwegs",
+"feat": [
+"comp:WNBA",
+"type:Meldung",
+"src:CBS Sports NBA"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 7,
+"C": 6
+},
+"score": 34
 }
 ]
