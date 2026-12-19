@@ -577,5 +577,22 @@
   "added": [],
   "removed": [],
   "changed": []
+ },
+ {
+  "day": "2026-12-20",
+  "at": "2026-12-20T00:46+01:00",
+  "comments": 61,
+  "grades": 142,
+  "covered": 218,
+  "findings": [
+   "Live-Scores, Statistikseiten, Vorberichte und reine Video-Clips wurden durchweg gestrichen oder mit Note 6 bewertet, auch bei deutschen Spielern wie Hartenstein und Moritz Wagner.",
+   "Veraltete Meldungen fallen durch, selbst bei Top-Themen: Franz Wagners Spieler-der-Woche-Auszeichnung, Theis' Wechsel nach Hamburg und die Vorschau mit Schröders längst beendetem Ausfall wurden gestrichen.",
+   "Starke Zitate und kuriose Geschichten lagen 20 bis 35 Punkte zu niedrig: Murrays 'That hurt me', Iversons schlimmste Verletzung, der gestürzte Cavs-Fan und Patty Mills' Visa-Problem bekamen jeweils Note 2.",
+   "Themen abseits des Spielfelds wie der Lakers-Besitzerwechsel, die TV-Rechte, 'Inside the NBA' und Silvers Seattle-Aussage bekamen durchweg Note 2 und lagen über 20 Punkte zu niedrig.",
+   "Trades gelten laut Redaktion immer als mindestens Note 2; der große Nets-Pelicans-Deal lag trotz Note 1 noch 17 Punkte zu niedrig."
+  ],
+  "added": [],
+  "removed": [],
+  "changed": []
  }
 ]
