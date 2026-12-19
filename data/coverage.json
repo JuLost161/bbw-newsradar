@@ -21538,5 +21538,108 @@
 "C": 6
 },
 "score": 32
+},
+{
+"id": "b0de39163a",
+"t": "2026-12-19T19:00:49.968456+00:00",
+"title": "Former NBA forward leaves Paris Basketball after short stint",
+"bbw": "Abschied aus dem Nichts: Paris verliert Ex-NBA-Star Warren",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 15
+},
+"score": 42
+},
+{
+"id": "70c7613e71",
+"t": "2026-12-19T19:00:49.968456+00:00",
+"title": "NBA, Draymond Green: «Nikola Jokic tiene in ostaggio i Denver Nuggets»",
+"bbw": "\"Hält die Nuggets als Geisel\": Green mit brisanter Jokic-These",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Pianeta Basket",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 29
+},
+{
+"id": "189bd72a45",
+"t": "2026-12-19T19:00:49.968456+00:00",
+"title": "Philadelphia Thrown Into Disarray With One Vague Joel Embiid Trade Rumor",
+"bbw": "\"Werde nicht getradet\": Embiid reagiert auf Gerüchte",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Defector",
+"star:Joel Embiid"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 7,
+"Q": 4,
+"C": 15
+},
+"score": 27
+},
+{
+"id": "b345fe0638",
+"t": "2026-12-19T19:00:49.968456+00:00",
+"title": "Magic’s Jalen Suggs On Balancing 45 Points With Playmaking",
+"bbw": "Suggs nicht zu stoppen: Magic vermiesen Wagner-Comeback bei den Nets",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yardbarker"
+],
+"parts": {
+"G": 14,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 26
+},
+{
+"id": "7e99c60529",
+"t": "2026-12-19T19:00:49.968456+00:00",
+"title": "A'ja Wilson Announces Pregnancy, Engagement to Heat's Bam Adebayo in New Photos",
+"bbw": "Wilson und Adebayo verlobt - gemeinsames Kind unterwegs",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Bleacher Report"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 0
+},
+"score": 25
 }
 ]
