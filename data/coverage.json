@@ -21430,5 +21430,28 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "eefb51ff7d",
+"t": "2026-12-19T16:10:36.002456+00:00",
+"title": "Cooper Flagg hands LeBron a career first",
+"bbw": "\"Ich liebe alles an ihm\": LeBron schwärmt nach historischem Duell von Flagg",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NBA Analysis Network",
+"star:LeBron",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 28
 }
 ]
