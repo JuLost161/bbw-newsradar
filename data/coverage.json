@@ -21322,5 +21322,49 @@
 "C": 0
 },
 "score": 28
+},
+{
+"id": "e05677a09f",
+"t": "2026-12-19T14:13:13.076763+00:00",
+"title": "Dennis Schroder News: Starting Friday",
+"bbw": "\"Beeindruckend\": Hornets-Coach über die Verbindung zwischen Schröder und Anderson",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:RotoWire",
+"ger:Dennis Schroder",
+"ger:Dennis Schröder"
+],
+"parts": {
+"G": 34,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 6
+},
+"score": 46
+},
+{
+"id": "29e054a776",
+"t": "2026-12-19T14:13:13.076763+00:00",
+"title": "4 Takeaways From Mavericks’ 111-108 Loss to 76ers as Cooper Flagg Records First Triple-Double",
+"bbw": "Historisches Triple-Double reicht nicht: Maxey und Embiid verderben Flaggs Abend",
+"feat": [
+"comp:NBA",
+"type:Meinung",
+"src:Yahoo Sports",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 3,
+"S": 10,
+"Q": 6,
+"C": 6
+},
+"score": 25
 }
 ]
