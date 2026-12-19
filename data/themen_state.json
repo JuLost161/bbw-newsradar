@@ -4712,13 +4712,6 @@
 "text": "Die Los Angeles Lakers könnten auf dem Transfermarkt zuschlagen. Einem Bericht zufolge beschäftigt sich der aktuelle Dritte der Western Conference mit drei möglichen Verstärkungen."
 },
 {
-"url": "https://www.basketball-world.news/slideshow/lebron-james-ist-die-nummer-1-die-besten-punktesammler-in-der-nba-geschichte-1062729",
-"title": "Curry überholt einen Aktiven: Die besten Scorer der NBA-Geschichte",
-"datum": "2026-12-15",
-"typ": "Slideshow",
-"text": "40 Punkte schenkte Stephen Curry den Memphis Grizzlies ein, die Golden State Warriors unterlagen dennoch. Kurios dabei: Der Warriors-Star überholte in der ewigen Bestenliste einen Spieler, der selbst noch aktiv ist. Hier gibt es die All-Time Scoring List im Überblick."
-},
-{
 "url": "https://www.basketball-world.news/artikel/dann-schmeissen-sie-dich-wieder-weg-leuchten-ueber-rostock-und-seinen-college-weg-1279129",
 "title": "\"Dann schmeißen sie dich wieder weg\": Leuchten über Rostock und seinen College-Weg",
 "datum": "2026-12-15",
@@ -5531,6 +5524,13 @@
 "text": "David Krämer hat mit einer Gala von der Dreierlinie einen neuen persönlichen Bestwert in der EuroLeague aufgestellt. Der deutsche Nationalspieler zeigte beim deutlichen Sieg von Roter Stern Belgrad gegen Besiktas eine starke Leistung."
 },
 {
+"url": "https://www.basketball-world.news/slideshow/lebron-james-ist-die-nummer-1-die-besten-punktesammler-in-der-nba-geschichte-1062729",
+"title": "Curry nun Top-15: Die besten Scorer der NBA-Geschichte",
+"datum": "2026-12-19",
+"typ": "Slideshow",
+"text": "In Toronto bleibt Stephen Curry eine Halbzeit lang ohne Punkt, dank 19 Zählern in Halbzeit zwei überholt der Superstar der Golden State Warriors gleich zwei Spieler, darunter die Rockets-Legende Hakeem Olajuwon. Hier gibt es die All-Time Scoring List im Überblick."
+},
+{
 "url": "https://www.basketball-world.news/slideshow/sabonis-wird-62-europas-beste-center-in-der-nba-geschichte-1177059",
 "title": "Sabonis wird 62: Europas beste Center in der NBA-Geschichte",
 "datum": "2026-12-19",
@@ -5661,18 +5661,25 @@
 "title": "Zwei NBA-Awards im Visier? Da Silva reagiert auf den wachsenden Hype",
 "datum": "2026-12-19",
 "typ": "Article",
-"text": ""
+"text": "Tristan da Silva spielt seine bislang beste NBA-Saison und bringt sich damit für gleich zwei individuelle Auszeichnungen ins Gespräch. Der deutsche Nationalspieler will sich von der wachsenden Aufmerksamkeit jedoch nicht ablenken lassen."
 },
 {
 "url": "https://www.basketball-world.news/artikel/wir-haben-sie-unterschaetzt-wembanyama-uebt-deutliche-selbstkritik-1282589",
 "title": "\"Wir haben sie unterschätzt\": Wembanyama übt deutliche Selbstkritik",
 "datum": "2026-12-19",
 "typ": "Article",
-"text": ""
+"text": "Die San Antonio Spurs haben überraschend gegen die Chicago Bulls verloren. Anschließend suchte Victor Wembanyama die Gründe nicht bei seinen Mitspielern, sondern vor allem bei sich selbst."
 },
 {
 "url": "https://www.basketball-world.news/artikel/neue-hilfe-fuer-den-backcourt-bayern-offenbar-an-ex-theis-mitspieler-dran-1282602",
 "title": "Neue Hilfe für den Backcourt? Bayern offenbar an Ex-Theis-Mitspieler dran",
+"datum": "2026-12-19",
+"typ": "Article",
+"text": "Der FC Bayern München steht offenbar vor einer Verstärkung für seinen Backcourt. Einem Bericht zufolge soll der Wechsel von Eugene German bereits beschlossen sein - eine offizielle Bestätigung steht jedoch noch aus."
+},
+{
+"url": "https://www.basketball-world.news/artikel/chemnitz-und-bamberg-souveraen-mbc-gewinnt-krimi-in-wuerzburg-1282610",
+"title": "Chemnitz und Bamberg souverän - MBC gewinnt Krimi in Würzburg",
 "datum": "2026-12-19",
 "typ": "Article",
 "text": ""
@@ -5687,6 +5694,20 @@
 {
 "url": "https://www.basketball-world.news/artikel/wilson-und-adebayo-verlobt-gemeinsames-kind-unterwegs-1282626",
 "title": "Wilson und Adebayo verlobt - gemeinsames Kind unterwegs",
+"datum": "2026-12-19",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/naechster-schock-fuer-okc-mitchell-erleidet-schwere-knieverletzung-1282667",
+"title": "Nächster Schock für OKC: Mitchell erleidet schwere Knieverletzung",
+"datum": "2026-12-19",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/eigenen-teamkollegen-vergessen-demonia-sorgt-im-interview-fuer-lacher-1282691",
+"title": "Eigenen Teamkollegen vergessen? Demonia sorgt im Interview für Lacher",
 "datum": "2026-12-19",
 "typ": "Article",
 "text": ""
@@ -7084,7 +7105,7 @@
 "2026-12-16": 12,
 "2026-12-17": 3,
 "2026-12-18": 1,
-"2026-12-19": 4
+"2026-12-19": 5
 },
 "DBBL": {
 "2026-12-07": 2,
@@ -7730,7 +7751,7 @@
 "2026-12-16": 14,
 "2026-12-17": 14,
 "2026-12-18": 2,
-"2026-12-19": 1
+"2026-12-19": 2
 },
 "Dwyane Wade": {
 "2026-12-11": 10,

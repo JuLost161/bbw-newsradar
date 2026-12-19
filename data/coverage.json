@@ -21724,5 +21724,45 @@
 "C": 10
 },
 "score": 25
+},
+{
+"id": "adfb68bec3",
+"t": "2026-12-19T21:50:01.131881+00:00",
+"title": "Ajay Mitchell suffers season-ending knee injury: What's next for Thunder as team loses another key player",
+"bbw": "Nächster Schock für OKC: Mitchell erleidet schwere Knieverletzung",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:CBS Sports NBA"
+],
+"parts": {
+"G": 8,
+"K": 15,
+"T": 16,
+"S": 0,
+"Q": 7,
+"C": 15
+},
+"score": 51
+},
+{
+"id": "73a9f2e459",
+"t": "2026-12-19T21:50:01.131881+00:00",
+"title": "How Jalen Suggs Became Third Magic Player Ever To Drop 45-5-5 Game",
+"bbw": "Suggs nicht zu stoppen: Magic vermiesen Wagner-Comeback bei den Nets",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:Sports Illustrated"
+],
+"parts": {
+"G": 14,
+"K": 15,
+"T": 6,
+"S": 0,
+"Q": 4,
+"C": 15
+},
+"score": 33
 }
 ]
