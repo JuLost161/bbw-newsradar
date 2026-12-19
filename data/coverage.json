@@ -21433,7 +21433,7 @@
 },
 {
 "id": "eefb51ff7d",
-"t": "2026-12-19T16:10:36.002456+00:00",
+"t": "2026-12-19T16:15:13.011279+00:00",
 "title": "Cooper Flagg hands LeBron a career first",
 "bbw": "\"Ich liebe alles an ihm\": LeBron schwärmt nach historischem Duell von Flagg",
 "feat": [
@@ -21453,5 +21453,27 @@
 "C": 0
 },
 "score": 28
+},
+{
+"id": "5a8bac504a",
+"t": "2026-12-19T16:15:13.011279+00:00",
+"title": "2028 Olympics: Stephen Curry keeps door open to one last Games in Los Angeles",
+"bbw": "Olympia 2028 mit 40 Jahren? Das sagt Curry zu einer Team-USA-Rückkehr",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Sport News Africa",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 26
 }
 ]
