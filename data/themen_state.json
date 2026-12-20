@@ -5781,6 +5781,13 @@
 "datum": "2026-12-20",
 "typ": "Article",
 "text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/live-topspiel-in-trier-bonn-will-revanche-gegen-skyliners-bayern-in-jena-1282829",
+"title": "LIVE! Topspiel in Trier - Bonn will Revanche gegen Skyliners, Bayern in Jena",
+"datum": "2026-12-20",
+"typ": "Article",
+"text": ""
 }
 ],
 "spiele": {
@@ -7146,7 +7153,7 @@
 "2026-12-17": 13,
 "2026-12-18": 10,
 "2026-12-19": 10,
-"2026-12-20": 9
+"2026-12-20": 10
 },
 "Banchero": {
 "2026-12-07": 5,
