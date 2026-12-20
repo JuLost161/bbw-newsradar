@@ -23033,5 +23033,89 @@
 "C": 0
 },
 "score": 26
+},
+{
+"id": "cc351fbba0",
+"t": "2026-12-20T16:16:21.815999+00:00",
+"title": "FC Bayern gegen Jena: Spielbericht",
+"bbw": "BBL - Schlusslicht chancenlos: FC Bayern München siegt souverän bei Science City Jena",
+"feat": [
+"comp:BBL",
+"type:Meldung",
+"src:FC Bayern",
+"ger:FC Bayern"
+],
+"parts": {
+"G": 30,
+"K": 14,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 40
+},
+{
+"id": "3cd59e6e5d",
+"t": "2026-12-20T16:16:21.815999+00:00",
+"title": "Knicks Coaches, Staff Reportedly Receive 2026 NBA Championship Rings After Delay",
+"bbw": "Ende einer peinlichen Episode: Auch Knicks-Staff erhält endlich die Meisterringe",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Bleacher Report"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 7,
+"C": 15
+},
+"score": 39
+},
+{
+"id": "36e9e0d647",
+"t": "2026-12-20T16:16:21.815999+00:00",
+"title": "Cooper Flagg Gives Surprising Reason He Subbed Out of Historic Game After Breaking LeBron's Record",
+"bbw": "NBA - 48 Punkte: Cooper Flagg zerlegt die Chicago Bulls",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:Bleacher Report",
+"star:LeBron",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 7,
+"C": 0
+},
+"score": 39
+},
+{
+"id": "fb91f2a55a",
+"t": "2026-12-20T16:16:21.815999+00:00",
+"title": "Trade Rumors: H. Jones, Pelicans, J. Smith, Reid, Knicks",
+"bbw": "\"Will hier sein\": Reid über hartnäckige Trade-Gerüchte bei den Hornets",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Hoops Rumors"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 7,
+"C": 0
+},
+"score": 33
 }
 ]
