@@ -22581,5 +22581,27 @@
 "C": 15
 },
 "score": 27
+},
+{
+"id": "019aa1a0fb",
+"t": "2026-12-20T09:03:22.785524+00:00",
+"title": "Les Lakers gagnent à Denver sans Doncic, Camara offre la prolongation puis la victoire à Portland",
+"bbw": "NBA: 31 Punkte von Ja Morant, Austin Reaves führt Lakers an",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:L'Équipe (Basket)",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 15
+},
+"score": 58
 }
 ]
