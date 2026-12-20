@@ -21868,5 +21868,440 @@
 "C": 15
 },
 "score": 25
+},
+{
+"id": "11e29dd6a9",
+"t": "2026-12-20T05:37:08.619153+00:00",
+"title": "Cooper Flagg puts up 48 points to power Mavs past Bulls",
+"bbw": "NBA - 48 Punkte: Cooper Flagg zerlegt die Chicago Bulls",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ESPN",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 9,
+"C": 15
+},
+"score": 41
+},
+{
+"id": "8b2b37876d",
+"t": "2026-12-20T05:37:08.619153+00:00",
+"title": "Mavericks' Cooper Flagg finalizes NBA teenage years with one more record",
+"bbw": "NBA - 48 Punkte: Cooper Flagg zerlegt die Chicago Bulls",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:Yardbarker",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 4,
+"C": 6
+},
+"score": 35
+},
+{
+"id": "d23ad23078",
+"t": "2026-12-20T05:37:08.619153+00:00",
+"title": "Cooper Flagg Breaks LeBron James' NBA Record With 48-Point Game for Mavs Before 20th Birthday",
+"bbw": "NBA - 48 Punkte: Cooper Flagg zerlegt die Chicago Bulls",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:Bleacher Report",
+"star:LeBron",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 7,
+"C": 15
+},
+"score": 31
+},
+{
+"id": "35fb75a135",
+"t": "2026-12-20T05:37:08.619153+00:00",
+"title": "Flagg drops season-high 48 points vs. Chicago",
+"bbw": "NBA - 48 Punkte: Cooper Flagg zerlegt die Chicago Bulls",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NBC Sports",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 9,
+"Q": 4,
+"C": 0
+},
+"score": 30
+},
+{
+"id": "68aa3754ad",
+"t": "2026-12-20T05:37:08.619153+00:00",
+"title": "Cooper Flagg Records 47 Assists in Four Mavericks Games",
+"bbw": "NBA - 48 Punkte: Cooper Flagg zerlegt die Chicago Bulls",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:www.suaralandak.co.id",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 3,
+"C": 0
+},
+"score": 29
+},
+{
+"id": "39be01af6b",
+"t": "2026-12-20T05:37:08.619153+00:00",
+"title": "Chicago Bulls vs Dallas Mavericks Dec 19, 2026 Play-by-Play",
+"bbw": "NBA - 48 Punkte: Cooper Flagg zerlegt die Chicago Bulls",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NBA.com"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 15
+},
+"score": 29
+},
+{
+"id": "adb5709809",
+"t": "2026-12-20T05:37:08.619153+00:00",
+"title": "Flagg hits 48 in NBA teen farewell as Mavs rip Bulls",
+"bbw": "NBA - 48 Punkte: Cooper Flagg zerlegt die Chicago Bulls",
+"feat": [
+"comp:NBA",
+"type:Kontroverse",
+"src:France 24",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 9,
+"Q": 4,
+"C": 0
+},
+"score": 28
+},
+{
+"id": "f1f940b942",
+"t": "2026-12-20T05:37:08.619153+00:00",
+"title": "Cooper Flagg scores 48 points in sensational final game as teenager",
+"bbw": "NBA - 48 Punkte: Cooper Flagg zerlegt die Chicago Bulls",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NBA.com",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 8,
+"C": 0
+},
+"score": 28
+},
+{
+"id": "7560684918",
+"t": "2026-12-20T05:37:08.619153+00:00",
+"title": "Dusty May Explains Cooper Flagg’s Reads Without Kyrie Irving",
+"bbw": "NBA - 48 Punkte: Cooper Flagg zerlegt die Chicago Bulls",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:Dallas Hoops Journal",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 27
+},
+{
+"id": "14ac327466",
+"t": "2026-12-20T05:37:08.619153+00:00",
+"title": "Mavericks’ Cooper Flagg Recalls Big Risk After 48 Against Bulls",
+"bbw": "NBA - 48 Punkte: Cooper Flagg zerlegt die Chicago Bulls",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Dallas Hoops Journal",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 27
+},
+{
+"id": "54a537a0f1",
+"t": "2026-12-20T05:37:08.619153+00:00",
+"title": "‘Physical And Patient’: Cooper Flagg Hits 16 Of 19 Twos As Dallas Mavericks Overpower Chicago Bulls",
+"bbw": "NBA - 48 Punkte: Cooper Flagg zerlegt die Chicago Bulls",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Dallas Hoops Journal",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 27
+},
+{
+"id": "9faf7297d6",
+"t": "2026-12-20T05:37:08.619153+00:00",
+"title": "Bulls Face Mavericks as Cooper Flagg Leads Dallas Offense",
+"bbw": "NBA - 48 Punkte: Cooper Flagg zerlegt die Chicago Bulls",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:cwibc.co.id",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 26
+},
+{
+"id": "f574642d04",
+"t": "2026-12-20T05:37:08.619153+00:00",
+"title": "Cooper Flagg Joins NBA MVP Conversation",
+"bbw": "NBA - 48 Punkte: Cooper Flagg zerlegt die Chicago Bulls",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BeritaJejaring.co.id",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 26
+},
+{
+"id": "8f6e1a1fae",
+"t": "2026-12-20T05:37:08.619153+00:00",
+"title": "Mavericks Reshape Offense Around Cooper Flagg as Sixers Expose Defensive Gaps",
+"bbw": "NBA - 48 Punkte: Cooper Flagg zerlegt die Chicago Bulls",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Peradaban.id",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 26
+},
+{
+"id": "2c6a25df5b",
+"t": "2026-12-20T05:37:08.619153+00:00",
+"title": "Cooper Flagg’s 2,165 Teen Points Came With A Rare Twist",
+"bbw": "NBA - 48 Punkte: Cooper Flagg zerlegt die Chicago Bulls",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Dallas Hoops Journal",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 26
+},
+{
+"id": "2ac84a5b2d",
+"t": "2026-12-20T05:37:08.619153+00:00",
+"title": "Maybe Jason Kidd was right to play Cooper Flagg at point guard",
+"bbw": "NBA - 48 Punkte: Cooper Flagg zerlegt die Chicago Bulls",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:DLLS Sports",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 26
+},
+{
+"id": "61efcc9fa8",
+"t": "2026-12-20T05:37:08.619153+00:00",
+"title": "Cooper Flagg Answers Bulls’ Traps After 10-Turnover Game",
+"bbw": "NBA - 48 Punkte: Cooper Flagg zerlegt die Chicago Bulls",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Dallas Hoops Journal",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 26
+},
+{
+"id": "beeeafa843",
+"t": "2026-12-20T05:37:08.619153+00:00",
+"title": "Cooper Flagg Enters NBA MVP Discussion With Dallas",
+"bbw": "NBA - 48 Punkte: Cooper Flagg zerlegt die Chicago Bulls",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:cwibc.co.id",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 26
+},
+{
+"id": "2cf621ea83",
+"t": "2026-12-20T05:37:08.619153+00:00",
+"title": "‘I’ve had 50 before’ — Flagg showed ‘character as a human being’ in asking out of blowout over Bulls",
+"bbw": "NBA - 48 Punkte: Cooper Flagg zerlegt die Chicago Bulls",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Mavs Moneyball",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 9,
+"Q": 4,
+"C": 0
+},
+"score": 25
+},
+{
+"id": "43baa1b9db",
+"t": "2026-12-20T05:37:08.619153+00:00",
+"title": "Flagg shines with season-high 48 as Mavs throttle Bulls",
+"bbw": "NBA - 48 Punkte: Cooper Flagg zerlegt die Chicago Bulls",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:theScore",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 9,
+"Q": 6,
+"C": 0
+},
+"score": 25
 }
 ]
