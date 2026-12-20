@@ -22990,5 +22990,48 @@
 "C": 0
 },
 "score": 26
+},
+{
+"id": "ef575c6720",
+"t": "2026-12-20T15:55:50.487602+00:00",
+"title": "FC Bayern gegen Jena: Die Infos zum BBL-Spiel",
+"bbw": "BBL - Schlusslicht chancenlos: FC Bayern München siegt souverän bei Science City Jena",
+"feat": [
+"comp:BBL",
+"type:Meldung",
+"src:FC Bayern",
+"ger:BBL",
+"ger:FC Bayern"
+],
+"parts": {
+"G": 30,
+"K": 14,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 40
+},
+{
+"id": "516ddf0b5d",
+"t": "2026-12-20T15:55:50.487602+00:00",
+"title": "Flagg Has Mercy, Checked Out in Dallas, The Bright Side? & Other Bulls Bullets",
+"bbw": "NBA - 48 Punkte: Cooper Flagg zerlegt die Chicago Bulls",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Bleacher Nation",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 9,
+"Q": 4,
+"C": 0
+},
+"score": 26
 }
 ]
