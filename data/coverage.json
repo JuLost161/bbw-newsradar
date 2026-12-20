@@ -22623,5 +22623,48 @@
 "C": 15
 },
 "score": 30
+},
+{
+"id": "7ce40f3585",
+"t": "2026-12-20T09:35:32.827780+00:00",
+"title": "Flagg fires 48 as Mavericks thrash Bulls",
+"bbw": "NBA - 48 Punkte: Cooper Flagg zerlegt die Chicago Bulls",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Egyptian Gazette",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 9,
+"Q": 4,
+"C": 0
+},
+"score": 26
+},
+{
+"id": "359f78206c",
+"t": "2026-12-20T09:35:32.827780+00:00",
+"title": "Mavericks' Cooper Flagg Misses Just 3 Twos Against Bulls",
+"bbw": "NBA - 48 Punkte: Cooper Flagg zerlegt die Chicago Bulls",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NewsBreak: Local News & Alerts",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 25
 }
 ]
