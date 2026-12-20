@@ -22899,5 +22899,52 @@
 "C": 0
 },
 "score": 23
+},
+{
+"id": "640e5d77c4",
+"t": "2026-12-20T13:45:05.756829+00:00",
+"title": "Anthony Edwards takes wild shot at Luka Doncic through his dog's Instagram",
+"bbw": "\"Heulsuse\": Edwards stichelt per Hunde-Account gegen Doncic",
+"feat": [
+"comp:NBA",
+"type:Aufreger/Kurioses",
+"src:BasketNews.com",
+"star:Doncic",
+"star:Dončić",
+"star:Anthony Edwards"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 14,
+"S": 10,
+"Q": 8,
+"C": 15
+},
+"score": 37
+},
+{
+"id": "8986ac141a",
+"t": "2026-12-20T13:45:05.756829+00:00",
+"title": "Reaves fa il Doncic, colpo Lakers a Denver. Flagg, 48 punti contro i Bulls: alla sua età LeBron non era così",
+"bbw": "NBA - 48 Punkte: Cooper Flagg zerlegt die Chicago Bulls",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:La Gazzetta dello Sport",
+"star:Doncic",
+"star:Dončić",
+"star:LeBron",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 26
 }
 ]
