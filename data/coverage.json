@@ -22455,5 +22455,69 @@
 "C": 0
 },
 "score": 26
+},
+{
+"id": "be211d3dda",
+"t": "2026-12-20T07:41:54.602976+00:00",
+"title": "Bucks Punished by NBA Over Gary Trent Jr. Contract, Salary Cap Circumvention",
+"bbw": "NBA - Harte Strafen inklusive: NBA spricht Milwaukee Bucks im Fall Gary Trent Jr. schuldig",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Bleacher Report"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 7,
+"C": 15
+},
+"score": 41
+},
+{
+"id": "8550a4c230",
+"t": "2026-12-20T07:41:54.602976+00:00",
+"title": "Los Lakers ganan sin Doncic y Cooper Flagg sigue a lo suyo y anota 48 puntos a los Bulls",
+"bbw": "NBA - 48 Punkte: Cooper Flagg zerlegt die Chicago Bulls",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Mundo Deportivo (Baloncesto)",
+"star:Doncic",
+"star:Dončić",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 5,
+"C": 0
+},
+"score": 33
+},
+{
+"id": "4086a2ad9b",
+"t": "2026-12-20T07:41:54.602976+00:00",
+"title": "NBA announces penalties and findings arising from investigation of Milwaukee Bucks and Gary Trent Jr.",
+"bbw": "NBA - Harte Strafen inklusive: NBA spricht Milwaukee Bucks im Fall Gary Trent Jr. schuldig",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NBA.com"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 10
+},
+"score": 25
 }
 ]
