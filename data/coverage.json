@@ -22344,5 +22344,27 @@
 "C": 0
 },
 "score": 20
+},
+{
+"id": "0401b62382",
+"t": "2026-12-20T06:55:05.506659+00:00",
+"title": "Mavericks' Cooper Flagg Erupts In Last Game Before Turning 20",
+"bbw": "NBA - 48 Punkte: Cooper Flagg zerlegt die Chicago Bulls",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NewsBreak: Local News & Alerts",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 26
 }
 ]
