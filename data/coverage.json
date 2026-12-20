@@ -22666,5 +22666,27 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "9533822773",
+"t": "2026-12-20T09:55:06.926683+00:00",
+"title": "Denver ne može da pobedi ni Lejkerse bez Dončića, Jokić odigrao ispod proseka",
+"bbw": "NBA: 31 Punkte von Ja Morant, Austin Reaves führt Lakers an",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Mozzart Sport",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 15
+},
+"score": 58
 }
 ]
