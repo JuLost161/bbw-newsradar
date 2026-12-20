@@ -5781,11 +5781,11 @@
 },
 "espn-nba-401910146": {
 "datum": "2026-12-20",
-"gs": 13.0,
+"gs": 13.3,
 "pts": 17,
 "comp": "NBA",
 "team": "Orlando Magic",
-"text": "17 Pkt, 3 Reb, 2 Ast, 5/11 FG, 3/8 Dreier in 31 Min."
+"text": "17 Pkt, 4 Reb, 2 Ast, 5/11 FG, 3/8 Dreier in 34 Min."
 }
 },
 "Franz Wagner": {
@@ -5873,11 +5873,11 @@
 },
 "gleague-401932984": {
 "datum": "2026-12-20",
-"gs": 4.4,
-"pts": 6,
+"gs": 10.5,
+"pts": 12,
 "comp": "G League",
 "team": "Greensboro Swarm",
-"text": "6 Pkt, 2 Reb, 0 Ast, 3/4 FG in 9 Min."
+"text": "12 Pkt, 3 Reb, 0 Ast, 6/7 FG in 15 Min."
 }
 },
 "Isaac Bonga": {
@@ -7738,7 +7738,8 @@
 "2026-12-10": 2,
 "2026-12-11": 1,
 "2026-12-13": 1,
-"2026-12-14": 1
+"2026-12-14": 1,
+"2026-12-20": 8
 },
 "Daniel Theis": {
 "2026-12-09": 5,

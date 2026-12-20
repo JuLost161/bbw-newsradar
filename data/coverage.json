@@ -21784,5 +21784,27 @@
 "C": 0
 },
 "score": 29
+},
+{
+"id": "8ecf9e0c46",
+"t": "2026-12-20T02:25:19.415160+00:00",
+"title": "Joel Embiid calls out Anthony Davis trade reports for 76ers",
+"bbw": "\"Werde nicht getradet\": Embiid reagiert auf Gerüchte",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BasketNews.com",
+"star:Joel Embiid",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 8,
+"C": 15
+},
+"score": 31
 }
 ]
