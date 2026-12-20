@@ -22772,5 +22772,28 @@
 "C": 15
 },
 "score": 66
+},
+{
+"id": "a843d8601e",
+"t": "2026-12-20T11:49:25.380601+00:00",
+"title": "Will Cooper Flagg Surpass Larry Bird? Mavericks Phenom Drops 48 As Teen Star Chases A Celtics Legend's Legacy",
+"bbw": "NBA - 48 Punkte: Cooper Flagg zerlegt die Chicago Bulls",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:International Business Times Australia",
+"star:Cooper Flagg",
+"star:Flagg",
+"star:Larry Bird"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 27
 }
 ]
