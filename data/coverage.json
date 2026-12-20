@@ -22303,5 +22303,46 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "8df0c78e67",
+"t": "2026-12-20T06:14:45.345424+00:00",
+"title": "Flagg's final game as a teenager is one to remember as Mavs smash Bulls",
+"bbw": "NBA - 48 Punkte: Cooper Flagg zerlegt die Chicago Bulls",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NBA.com",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 9,
+"Q": 8,
+"C": 15
+},
+"score": 52
+},
+{
+"id": "3ba8e93a80",
+"t": "2026-12-20T06:14:45.345424+00:00",
+"title": "Knicks HC Goes On Record to Say Players Aren't Following His Instructions Anymore",
+"bbw": "NBA - New York Knicks in der Krise: Head Coach Mike Brown kritisiert Starting Five um Jalen Brunson",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:BasketballNews.com"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 20
 }
 ]
