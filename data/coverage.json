@@ -23117,5 +23117,53 @@
 "C": 0
 },
 "score": 33
+},
+{
+"id": "6271803244",
+"t": "2026-12-20T17:33:22.768109+00:00",
+"title": "‘Ethical Hooper,’ ‘Unbelievable Aura’ – NBA Fans Hype Mavericks Forward Cooper Flagg’s ‘Mentality’ After 48-Point Explosion vs. Bulls",
+"bbw": "NBA - 48 Punkte: Cooper Flagg zerlegt die Chicago Bulls",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:AOL.com",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 28
+},
+{
+"id": "ea58eeb5e5",
+"t": "2026-12-20T17:33:22.768109+00:00",
+"title": "NBA roundup: Doncic skips the game as Lakers beats Jokic, Nuggets",
+"bbw": "NBA: 31 Punkte von Ja Morant, Austin Reaves führt Lakers an",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:Eurohoops",
+"star:Doncic",
+"star:Dončić",
+"star:Cooper Flagg",
+"star:Flagg",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 8,
+"S": 10,
+"Q": 8,
+"C": 0
+},
+"score": 22
 }
 ]
