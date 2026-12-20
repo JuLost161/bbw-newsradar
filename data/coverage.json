@@ -22519,5 +22519,47 @@
 "C": 10
 },
 "score": 25
+},
+{
+"id": "9899cb2673",
+"t": "2026-12-20T08:01:57.018232+00:00",
+"title": "Gary Trent Jr., Bucks to Discuss Parting Ways After NBA Amends Contract in Probe, New Rumors Reveal",
+"bbw": "NBA - Harte Strafen inklusive: NBA spricht Milwaukee Bucks im Fall Gary Trent Jr. schuldig",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Bleacher Report"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 7,
+"C": 15
+},
+"score": 62
+},
+{
+"id": "5a5e8115e9",
+"t": "2026-12-20T08:01:57.018232+00:00",
+"title": "Cooper Flagg trolled Mavericks fans begging for him to get 50",
+"bbw": "NBA - 48 Punkte: Cooper Flagg zerlegt die Chicago Bulls",
+"feat": [
+"comp:NBA",
+"type:Aufreger/Kurioses",
+"src:Larry Brown Sports",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 14,
+"S": 10,
+"Q": 4,
+"C": 15
+},
+"score": 59
 }
 ]
