@@ -22688,5 +22688,69 @@
 "C": 15
 },
 "score": 58
+},
+{
+"id": "0569ea35f1",
+"t": "2026-12-20T10:30:34.588300+00:00",
+"title": "Cooper Flagg schreibt ein Stück Geschichte in der NBA - warum es dennoch Buhrufe für ihn gab",
+"bbw": "NBA - 48 Punkte: Cooper Flagg zerlegt die Chicago Bulls",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:SPOX",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 10,
+"Q": 4,
+"C": 15
+},
+"score": 63
+},
+{
+"id": "2a0ed677d6",
+"t": "2026-12-20T10:30:34.588300+00:00",
+"title": "Komentari na vest Denver ne može da pobedi ni Lejkerse bez Dončića, Jokić odigrao ispod proseka",
+"bbw": "NBA: 31 Punkte von Ja Morant, Austin Reaves führt Lakers an",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Mozzart Sport",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 15
+},
+"score": 58
+},
+{
+"id": "ae0b233ac2",
+"t": "2026-12-20T10:30:34.588300+00:00",
+"title": "Where does the Gary Trent Jr. punishment leave the Bucks?",
+"bbw": "NBA - Harte Strafen inklusive: NBA spricht Milwaukee Bucks im Fall Gary Trent Jr. schuldig",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Athletic"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 10,
+"C": 15
+},
+"score": 40
 }
 ]
