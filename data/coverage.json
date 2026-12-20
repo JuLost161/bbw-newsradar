@@ -23317,5 +23317,71 @@
 "C": 0
 },
 "score": 34
+},
+{
+"id": "589746ec1f",
+"t": "2026-12-20T20:35:50.756600+00:00",
+"title": "Nikola Jokic on Nuggets’ late-game mistakes against Lakers",
+"bbw": "NBA: 31 Punkte von Ja Morant, Austin Reaves führt Lakers an",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:TalkBasket",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 5,
+"C": 15
+},
+"score": 55
+},
+{
+"id": "e4b31ee305",
+"t": "2026-12-20T20:35:50.756600+00:00",
+"title": "Cooper Flagg gets unexpected reaction from Dallas crowd in historic win",
+"bbw": "NBA - 48 Punkte: Cooper Flagg zerlegt die Chicago Bulls",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:BasketNews.com",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 8,
+"C": 15
+},
+"score": 39
+},
+{
+"id": "53dcf50355",
+"t": "2026-12-20T20:35:50.756600+00:00",
+"title": "Mavericks' Cooper Flagg: Powers Mavs to win with 48 points",
+"bbw": "NBA - 48 Punkte: Cooper Flagg zerlegt die Chicago Bulls",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:CBS Sports",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 8,
+"S": 10,
+"Q": 7,
+"C": 15
+},
+"score": 30
 }
 ]
