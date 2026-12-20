@@ -23465,5 +23465,52 @@
 "C": 15
 },
 "score": 33
+},
+{
+"id": "5b9dce003c",
+"t": "2026-12-20T23:42:21.667552+00:00",
+"title": "Austin Reaves Says 'I Was a Zombie' Before Lakers' Win vs. Jokic, Nuggets amid Luka Doncic's Injury",
+"bbw": "NBA: 31 Punkte von Ja Morant, Austin Reaves führt Lakers an",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Bleacher Report",
+"star:Doncic",
+"star:Dončić",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 7,
+"C": 15
+},
+"score": 61
+},
+{
+"id": "1eeb1244c1",
+"t": "2026-12-20T23:42:21.667552+00:00",
+"title": "Anthony Edwards uses his dog's Instagram to troll Luka Doncic",
+"bbw": "\"Heulsuse\": Edwards stichelt per Hunde-Account gegen Doncic",
+"feat": [
+"comp:NBA",
+"type:Aufreger/Kurioses",
+"src:ESPN",
+"star:Doncic",
+"star:Dončić",
+"star:Anthony Edwards"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 14,
+"S": 10,
+"Q": 9,
+"C": 6
+},
+"score": 39
 }
 ]
