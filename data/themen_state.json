@@ -6636,11 +6636,11 @@
 },
 "espn-mens-college-basketball-401920433": {
 "datum": "2026-12-20",
-"gs": 0.3,
+"gs": 2.3,
 "pts": 0,
 "comp": "NCAA",
 "team": "Virginia Cavaliers",
-"text": "0 Pkt, 1 Reb, 0 Ast, 0/0 FG in 1 Min."
+"text": "0 Pkt, 2 Reb, 1 Ast, 0/0 FG in 6 Min."
 }
 },
 "Alec Anigbata": {
@@ -6788,11 +6788,11 @@
 },
 "espn-mens-college-basketball-401920433": {
 "datum": "2026-12-20",
-"gs": 0.0,
-"pts": 0,
+"gs": 2.4,
+"pts": 3,
 "comp": "NCAA",
 "team": "Virginia Cavaliers",
-"text": "0 Pkt, 0 Reb, 0 Ast, 0/0 FG in 1 Min."
+"text": "3 Pkt, 0 Reb, 1 Ast, 1/1 FG, 1/1 Dreier in 5 Min."
 }
 },
 "Dominykas Pleta": {
