@@ -22561,5 +22561,68 @@
 "C": 15
 },
 "score": 59
+},
+{
+"id": "d890fc1b5e",
+"t": "2026-12-20T08:22:32.933386+00:00",
+"title": "Bucks and Gary Trent Jr. heading toward a split as the guard looks for a new team",
+"bbw": "Harte Strafen: NBA überführt Bucks im Fall Trent Jr. des Betrugs",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Sportando"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 7,
+"C": 15
+},
+"score": 65
+},
+{
+"id": "5f9b283f90",
+"t": "2026-12-20T08:22:32.933386+00:00",
+"title": "Joel Embiid denies wrongdoing as Toronto police records surface",
+"bbw": "Name fällt in Gerichtsverfahren: Embiid wehrt sich und schaltet Anwälte ein",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:Eurohoops",
+"star:Joel Embiid"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 7,
+"Q": 8,
+"C": 0
+},
+"score": 25
+},
+{
+"id": "bcdb5c13e1",
+"t": "2026-12-20T08:22:32.933386+00:00",
+"title": "Tristan da Silva Scores 17 Points in Magic's Loss at Hawks on Saturday",
+"bbw": "Da Silva und Magic verpassen Comeback - Reaves überragt ohne Doncic",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:knup.com",
+"ger:Tristan da Silva",
+"ger:da Silva"
+],
+"parts": {
+"G": 34,
+"K": 15,
+"T": 8,
+"S": 0,
+"Q": 4,
+"C": 6
+},
+"score": 25
 }
 ]
