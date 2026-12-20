@@ -22603,5 +22603,25 @@
 "C": 15
 },
 "score": 58
+},
+{
+"id": "cc82f762d0",
+"t": "2026-12-20T09:15:24.664433+00:00",
+"title": "Dallas Mavericks vs. Chicago Bulls - Game Highlights",
+"bbw": "NBA - 48 Punkte: Cooper Flagg zerlegt die Chicago Bulls",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yahoo Sports"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 6,
+"C": 15
+},
+"score": 30
 }
 ]
