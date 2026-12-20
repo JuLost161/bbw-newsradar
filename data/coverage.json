@@ -23405,10 +23405,50 @@
 "score": 25
 },
 {
+"id": "6d537067a3",
+"t": "2026-12-20T22:10:42.844833+00:00",
+"title": "NBA Ref Gets Trampled As Massive Brawl Breaks Out Between Magic & Hawks [VIDEO]",
+"bbw": "Fünf Technische in 42 Sekunden: Magic-Center Carter Jr. fliegt nach Rangelei mit Dort",
+"feat": [
+"comp:NBA",
+"type:Aufreger/Kurioses",
+"src:NewsBreak: Local News & Alerts"
+],
+"parts": {
+"G": 14,
+"K": 15,
+"T": 14,
+"S": 0,
+"Q": 4,
+"C": 15
+},
+"score": 55
+},
+{
+"id": "61f4462de5",
+"t": "2026-12-20T22:10:42.844833+00:00",
+"title": "Deux mois après les joueurs, les assistants coaches reçoivent enfin leur bague de champion NBA",
+"bbw": "Ende einer peinlichen Episode: Auch Knicks-Staff erhält endlich die Meisterringe",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:L'Équipe (Basket)"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 15
+},
+"score": 48
+},
+{
 "id": "b3f0b122bd",
-"t": "2026-12-20T22:03:04.421648+00:00",
+"t": "2026-12-20T22:10:42.844833+00:00",
 "title": "Player of the Night: Cooper Flagg - December 19",
-"bbw": "NBA - 48 Punkte: Cooper Flagg zerlegt die Chicago Bulls",
+"bbw": "48 Punkte zum Teenager-Abschied: Flagg zerlegt die Bulls",
 "feat": [
 "comp:NBA",
 "type:Meldung",

@@ -5804,6 +5804,13 @@
 "text": "Rund zwei Monate nach der Ringzeremonie haben auch die letzten Assistenztrainer und Mitarbeiter der New York Knicks ihre Meisterringe erhalten. Übergeben wurden sie bei der Weihnachtsfeier des Klubs. Damit endet eine Geschichte, die den Champion wochenlang begleitete."
 },
 {
+"url": "https://www.basketball-world.news/artikel/naechster-rueckschlag-im-comeback-jahr-haliburton-faellt-mindestens-drei-wochen-aus-1282811",
+"title": "Nächster Rückschlag im Comeback-Jahr: Haliburton fällt mindestens drei Wochen aus",
+"datum": "2026-12-20",
+"typ": "Article",
+"text": "Tyrese Haliburton muss den Indiana Pacers erneut länger fehlen. Der Spielmacher hat sich wieder am linken Oberschenkel verletzt und wird erst in drei Wochen neu untersucht. Für die ohnehin schwächelnden Pacers ist das der nächste Tiefschlag."
+},
+{
 "url": "https://www.basketball-world.news/artikel/live-rostock-fuehrt-im-topspiel-bonn-gegen-skyliners-vorne-bayern-in-jena-1282829",
 "title": "LIVE! Rostock führt im Topspiel - Bonn gegen Skyliners vorne, Bayern in Jena",
 "datum": "2026-12-20",
@@ -5818,6 +5825,20 @@
 "text": "In der easycredit BBL haben die Gladiators Trier eine überraschend deutliche Niederlage kassiert. Im Topspiel gegen die Rostock Seawolves fiel besonders der Dreier quasi nicht."
 },
 {
+"url": "bbw:1282838",
+"title": "Revanche geglückt: Bonn schlägt Frankfurt dramatisch",
+"datum": "2026-12-20",
+"typ": "FixtureReport",
+"text": "In der easycredit BBL konnten die Telekom Baskets Bonn gegen die Skyliners Frankfurt gewinnen. Den Rheinländern gelang damit die Revanche für das Pokal-Aus in der Vorwoche."
+},
+{
+"url": "bbw:1282846",
+"title": "Erneut über 100 Punkte: Alba feiert verdienten Heimsieg gegen Rasta",
+"datum": "2026-12-20",
+"typ": "FixtureReport",
+"text": "Am Sonntagnachmittag hat Alba Berlin am zwölften Spieltag der easycredit BBL Rasta Vechta deutlich geschlagen. Für die Berliner ist es der dritte Erfolg in Serie, bei den Gästen fiel der Wurf von außen zu selten."
+},
+{
 "url": "bbw:1282870",
 "title": "Schlusslicht chancenlos: Bayern siegt souverän in Jena",
 "datum": "2026-12-20",
@@ -5825,8 +5846,50 @@
 "text": "Der FC Bayern München bleibt in der easyCredit BBL das Maß der Dinge. Beim Tabellenletzten Science City Jena setzte sich der Spitzenreiter am Sonntag deutlich mit 97:65 durch. Den Grundstein legte ein 13:0-Lauf über den ersten Viertelwechsel."
 },
 {
-"url": "https://www.basketball-world.news/artikel/naechster-rueckschlag-im-comeback-jahr-haliburton-faellt-mindestens-drei-wochen-aus-1282811",
-"title": "Nächster Rückschlag im Comeback-Jahr: Haliburton fällt mindestens drei Wochen aus",
+"url": "https://www.basketball-world.news/videos/demontage-rostocker-erfolgsserie-geht-in-trier-weiter-1282944",
+"title": "Demontage: Rostocker Erfolgsserie geht in Trier weiter",
+"datum": "2026-12-20",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/videos/jena-haelt-nur-anfangs-mit-bayern-feiert-deutlichen-sieg-1282945",
+"title": "Jena hält nur anfangs mit: Bayern feiert deutlichen Sieg",
+"datum": "2026-12-20",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/videos/pokal-revanche-nach-overtime-bonn-schlaegt-frankfurt-1282947",
+"title": "Pokal-Revanche nach Overtime: Bonn schlägt Frankfurt",
+"datum": "2026-12-20",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/videos/erneut-ueber-100-punkte-alba-gewinnt-kontrolliert-gegen-vechta-1282982",
+"title": "Erneut über 100 Punkte: Alba gewinnt kontrolliert gegen Vechta",
+"datum": "2026-12-20",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/der-24-ist-sogar-frei-giffey-aeussert-sich-zu-dichtem-bayern-spielplan-1282989",
+"title": "\"Der 24. ist sogar frei\": Giffey äußert sich zu dichtem Bayern-Spielplan",
+"datum": "2026-12-20",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/videos/dank-starkem-schlussviertel-ulm-gewinnt-in-braunschweig-1283019",
+"title": "Dank starkem Schlussviertel: Ulm gewinnt in Braunschweig",
+"datum": "2026-12-20",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/schlagzeilen",
+"title": "Ulm wacht spät auf und gewinnt in Braunschweig",
 "datum": "2026-12-20",
 "typ": "Article",
 "text": ""
@@ -6636,11 +6699,11 @@
 },
 "espn-mens-college-basketball-401920433": {
 "datum": "2026-12-20",
-"gs": 11.8,
+"gs": 12.5,
 "pts": 12,
 "comp": "NCAA",
 "team": "Virginia Cavaliers",
-"text": "12 Pkt, 8 Reb, 2 Ast, 5/8 FG, 1/2 Dreier in 33 Min."
+"text": "12 Pkt, 8 Reb, 2 Ast, 3 Blk, 5/8 FG, 1/2 Dreier in 33 Min."
 }
 },
 "Alec Anigbata": {
@@ -6792,7 +6855,7 @@
 "pts": 3,
 "comp": "NCAA",
 "team": "Virginia Cavaliers",
-"text": "3 Pkt, 1 Reb, 2 Ast, 1/5 FG, 1/3 Dreier in 27 Min."
+"text": "3 Pkt, 1 Reb, 2 Ast, 1/5 FG, 1/3 Dreier in 28 Min."
 }
 },
 "Dominykas Pleta": {
@@ -8020,7 +8083,7 @@
 "2026-12-17": 14,
 "2026-12-18": 2,
 "2026-12-19": 2,
-"2026-12-20": 3
+"2026-12-20": 4
 },
 "Dwyane Wade": {
 "2026-12-11": 10,
