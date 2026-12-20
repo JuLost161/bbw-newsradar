@@ -6309,11 +6309,11 @@
 },
 "acb-105488": {
 "datum": "2026-12-20",
-"gs": 7.0,
-"pts": 8,
+"gs": 8.0,
+"pts": 9,
 "comp": "Ausland",
 "team": "Valencia Basket",
-"text": "8 Pkt, 2 Reb, 0 Ast, 3/4 FG, 2/3 Dreier in 8 Min."
+"text": "9 Pkt, 2 Reb, 0 Ast, 3/4 FG, 2/3 Dreier in 9 Min."
 }
 },
 "Karim Jallow": {
@@ -6366,6 +6366,14 @@
 "comp": "EuroLeague",
 "team": "CRVENA ZVEZDA MERIDIANBET BELGRADE",
 "text": "6 Pkt, 3 Reb, 9 Ast, 2/3 FG, 2/3 Dreier in 20 Min."
+},
+"aba-26-111": {
+"datum": "2026-12-20",
+"gs": -0.4,
+"pts": 0,
+"comp": "Ausland",
+"team": "Crvena zvezda Meridianbet",
+"text": "0 Pkt, 1 Reb, 1 Ast, 0/2 FG, 0/1 Dreier in 7 Min."
 }
 },
 "David Krämer": {
@@ -6407,7 +6415,7 @@
 "pts": 0,
 "comp": "Ausland",
 "team": "Crvena zvezda Meridianbet",
-"text": "0 Pkt, 0 Reb, 1 Ast, 0/0 FG in 2 Min."
+"text": "0 Pkt, 0 Reb, 1 Ast, 0/0 FG in 3 Min."
 }
 },
 "Mathieu Grujicic": {
@@ -7513,7 +7521,7 @@
 "2026-12-17": 4,
 "2026-12-18": 3,
 "2026-12-19": 4,
-"2026-12-20": 4
+"2026-12-20": 8
 },
 "Cooper Flagg": {
 "2026-12-07": 2,

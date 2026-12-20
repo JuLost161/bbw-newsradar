@@ -22815,5 +22815,25 @@
 "C": 15
 },
 "score": 29
+},
+{
+"id": "ec6284f43a",
+"t": "2026-12-20T12:32:23.149031+00:00",
+"title": "Sergio Scariolo officially joins Hapoel Tel Aviv",
+"bbw": "EuroLeague - Hapoel Tel Aviv verpflichtet Sergio Scariolo als Nachfolger von Dimitris Itoudis",
+"feat": [
+"comp:EuroLeague",
+"type:Transfer offiziell",
+"src:Eurohoops"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 20,
+"S": 0,
+"Q": 8,
+"C": 15
+},
+"score": 38
 }
 ]
