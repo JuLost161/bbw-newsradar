@@ -22858,5 +22858,46 @@
 "C": 0
 },
 "score": 28
+},
+{
+"id": "e6b767104f",
+"t": "2026-12-20T13:25:07.340792+00:00",
+"title": "Full Court Magic: Reacting to Jalen Suggs' Career Night",
+"bbw": "Suggs nicht zu stoppen: Magic vermiesen Wagner-Comeback bei den Nets",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yahoo Sports"
+],
+"parts": {
+"G": 14,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 6,
+"C": 6
+},
+"score": 32
+},
+{
+"id": "5f9b283f90",
+"t": "2026-12-20T13:25:07.340792+00:00",
+"title": "Joel Embiid denies wrongdoing as Toronto police records surface",
+"bbw": "Name fällt in Gerichtsverfahren: Embiid wehrt sich und schaltet Anwälte ein",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:Eurohoops",
+"star:Joel Embiid"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 7,
+"Q": 8,
+"C": 0
+},
+"score": 23
 }
 ]
