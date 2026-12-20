@@ -23295,5 +23295,27 @@
 "C": 10
 },
 "score": 26
+},
+{
+"id": "e30752fc50",
+"t": "2026-12-20T20:05:01.990313+00:00",
+"title": "Cooper Flagg’s Latest Big Game & Milestone",
+"bbw": "NBA - 48 Punkte: Cooper Flagg zerlegt die Chicago Bulls",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:Yahoo Sports",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 6,
+"C": 0
+},
+"score": 34
 }
 ]

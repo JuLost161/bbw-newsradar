@@ -6047,6 +6047,14 @@
 "comp": "EuroLeague",
 "team": "PANATHINAIKOS AKTOR ATHENS",
 "text": "15 Pkt, 3 Reb, 0 Ast, 5/7 FG, 5/5 Dreier in 23 Min."
+},
+"gbl-03F94621": {
+"datum": "2026-12-20",
+"gs": 1.5,
+"pts": 3,
+"comp": "Ausland",
+"team": "Panathinaikos",
+"text": "3 Pkt, 2 Reb, 0 Ast, 0/3 FG, 0/2 Dreier in 14 Min."
 }
 },
 "Christian Sengfelder": {
@@ -6625,6 +6633,14 @@
 "comp": "NCAA",
 "team": "Virginia Cavaliers",
 "text": "6 Pkt, 12 Reb, 3 Ast, 2/4 FG, 1/2 Dreier in 22 Min."
+},
+"espn-mens-college-basketball-401920433": {
+"datum": "2026-12-20",
+"gs": 0.3,
+"pts": 0,
+"comp": "NCAA",
+"team": "Virginia Cavaliers",
+"text": "0 Pkt, 1 Reb, 0 Ast, 0/0 FG in 1 Min."
 }
 },
 "Alec Anigbata": {
@@ -6769,6 +6785,14 @@
 "comp": "NCAA",
 "team": "Virginia Cavaliers",
 "text": "16 Pkt, 6 Reb, 1 Ast, 6/10 FG, 4/7 Dreier in 26 Min."
+},
+"espn-mens-college-basketball-401920433": {
+"datum": "2026-12-20",
+"gs": 0.0,
+"pts": 0,
+"comp": "NCAA",
+"team": "Virginia Cavaliers",
+"text": "0 Pkt, 0 Reb, 0 Ast, 0/0 FG in 1 Min."
 }
 },
 "Dominykas Pleta": {
