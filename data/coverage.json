@@ -22366,5 +22366,94 @@
 "C": 0
 },
 "score": 26
+},
+{
+"id": "9bf8c3da5d",
+"t": "2026-12-20T07:21:42.304654+00:00",
+"title": "Cooper Flagg breaks LeBron James' records, makes NBA history as a teenager",
+"bbw": "NBA - 48 Punkte: Cooper Flagg zerlegt die Chicago Bulls",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:BasketNews.com",
+"star:LeBron",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 8,
+"C": 15
+},
+"score": 38
+},
+{
+"id": "5c8ecc6f4b",
+"t": "2026-12-20T07:21:42.304654+00:00",
+"title": "In final outing as teenager, Cooper Flagg pours in 48 points in Mavericks' win",
+"bbw": "NBA - 48 Punkte: Cooper Flagg zerlegt die Chicago Bulls",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:ESPN",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 8,
+"S": 10,
+"Q": 9,
+"C": 15
+},
+"score": 38
+},
+{
+"id": "830de36c21",
+"t": "2026-12-20T07:21:42.304654+00:00",
+"title": "Cooper Flagg da record: 48 punti contro Chicago nell'ultima partita da teenager",
+"bbw": "NBA - 48 Punkte: Cooper Flagg zerlegt die Chicago Bulls",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:Pianeta Basket",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 34
+},
+{
+"id": "9f7a084c67",
+"t": "2026-12-20T07:21:42.304654+00:00",
+"title": "NBA: Cooper Flagg drops 48 in final game as teen to lead Mavericks",
+"bbw": "NBA - 48 Punkte: Cooper Flagg zerlegt die Chicago Bulls",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Inquirer.net",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 26
 }
 ]
