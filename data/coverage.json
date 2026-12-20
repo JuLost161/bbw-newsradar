@@ -22946,5 +22946,49 @@
 "C": 0
 },
 "score": 26
+},
+{
+"id": "35d3d9037f",
+"t": "2026-12-20T14:11:22.352915+00:00",
+"title": "Mavericks’ Cooper Flagg Made Decision Before Hitting 50 Points",
+"bbw": "NBA - 48 Punkte: Cooper Flagg zerlegt die Chicago Bulls",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:heavy.com",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 28
+},
+{
+"id": "31f19c31e7",
+"t": "2026-12-20T14:11:22.352915+00:00",
+"title": "Mavericks' Cooper Flagg Punishes Bulls Inside The Arc On Saturday",
+"bbw": "NBA - 48 Punkte: Cooper Flagg zerlegt die Chicago Bulls",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yardbarker",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 26
 }
 ]
