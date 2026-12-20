@@ -22752,5 +22752,25 @@
 "C": 15
 },
 "score": 40
+},
+{
+"id": "e4788a5f3c",
+"t": "2026-12-20T10:50:41.610154+00:00",
+"title": "Adam Silver dropped the hammer on the Bucks and Clippers. Is this the new NBA?",
+"bbw": "NBA - Harte Strafen inklusive: NBA spricht Milwaukee Bucks im Fall Gary Trent Jr. schuldig",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Athletic"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 10,
+"C": 15
+},
+"score": 66
 }
 ]
