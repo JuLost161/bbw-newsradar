@@ -21847,5 +21847,26 @@
 "C": 15
 },
 "score": 40
+},
+{
+"id": "f9693056ce",
+"t": "2026-12-20T05:18:40.675032+00:00",
+"title": "Naz Reid Addresses NBA Trade Rumors in New Video After Hornets' Win vs. SGA, Thunder",
+"bbw": "\"Will hier sein\": Naz Reid über hartnäckige Trade-Gerüchte bei den Charlotte Hornets",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Bleacher Report",
+"star:SGA"
+],
+"parts": {
+"G": 8,
+"K": 15,
+"T": 12,
+"S": 9,
+"Q": 7,
+"C": 15
+},
+"score": 25
 }
 ]
