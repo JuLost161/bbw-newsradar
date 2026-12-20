@@ -5781,11 +5781,11 @@
 },
 "espn-nba-401910146": {
 "datum": "2026-12-20",
-"gs": 10.5,
-"pts": 11,
+"gs": 12.4,
+"pts": 13,
 "comp": "NBA",
 "team": "Orlando Magic",
-"text": "11 Pkt, 2 Reb, 1 Ast, 4/6 FG, 3/5 Dreier in 14 Min."
+"text": "13 Pkt, 3 Reb, 1 Ast, 4/6 FG, 3/5 Dreier in 17 Min."
 }
 },
 "Franz Wagner": {
@@ -6077,11 +6077,11 @@
 },
 "espn-mens-college-basketball-401920573": {
 "datum": "2026-12-19",
-"gs": 15.5,
+"gs": 16.5,
 "pts": 14,
 "comp": "NCAA",
 "team": "Marquette Golden Eagles",
-"text": "14 Pkt, 7 Reb, 0 Ast, 5/9 FG, 0/1 Dreier in 20 Min."
+"text": "14 Pkt, 7 Reb, 0 Ast, 5/9 FG, 0/1 Dreier in 24 Min."
 }
 },
 "Ivan Kharchenkov": {
@@ -6519,11 +6519,11 @@
 },
 "espn-mens-college-basketball-401921761": {
 "datum": "2026-12-20",
-"gs": -1.4,
+"gs": -2.1,
 "pts": 2,
 "comp": "NCAA",
 "team": "Utah Utes",
-"text": "2 Pkt, 0 Reb, 1 Ast, 1/5 FG, 0/2 Dreier in 9 Min."
+"text": "2 Pkt, 0 Reb, 1 Ast, 1/6 FG, 0/3 Dreier in 11 Min."
 }
 },
 "Elias Rapieque": {
@@ -6883,11 +6883,11 @@
 },
 "espn-nba-401910145": {
 "datum": "2026-12-19",
-"gs": -0.8,
-"pts": 0,
+"gs": -0.5,
+"pts": 2,
 "comp": "NBA",
 "team": "Charlotte Hornets",
-"text": "0 Pkt, 0 Reb, 0 Ast, 0/0 FG in 8 Min."
+"text": "2 Pkt, 1 Reb, 0 Ast, 1/2 FG, 0/1 Dreier in 11 Min."
 }
 },
 "Ismet Akpinar": {
@@ -7050,7 +7050,8 @@
 "2026-12-07": 5,
 "2026-12-16": 10,
 "2026-12-18": 1,
-"2026-12-19": 1
+"2026-12-19": 1,
+"2026-12-20": 1
 },
 "Paolo Banchero": {
 "2026-12-07": 5,
@@ -7353,7 +7354,7 @@
 "2026-12-17": 6,
 "2026-12-18": 9,
 "2026-12-19": 10,
-"2026-12-20": 2
+"2026-12-20": 3
 },
 "Trade-Deadline": {
 "2026-12-07": 3,
@@ -7369,7 +7370,7 @@
 "2026-12-17": 6,
 "2026-12-18": 9,
 "2026-12-19": 10,
-"2026-12-20": 2
+"2026-12-20": 3
 },
 "All-Star": {
 "2026-12-07": 3,
