@@ -23403,5 +23403,27 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "b3f0b122bd",
+"t": "2026-12-20T22:03:04.421648+00:00",
+"title": "Player of the Night: Cooper Flagg - December 19",
+"bbw": "NBA - 48 Punkte: Cooper Flagg zerlegt die Chicago Bulls",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NBA.com",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 8,
+"C": 15
+},
+"score": 33
 }
 ]
