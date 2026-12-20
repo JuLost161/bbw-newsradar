@@ -21806,5 +21806,46 @@
 "C": 15
 },
 "score": 31
+},
+{
+"id": "c3589a9572",
+"t": "2026-12-20T02:59:04.672327+00:00",
+"title": "Flagg Earns First Triple-Double as Mavericks Split Road Trip",
+"bbw": "Historisches Triple-Double reicht nicht: Maxey und Embiid verderben Flaggs Abend",
+"feat": [
+"comp:NBA",
+"type:Kontroverse",
+"src:Total Apex Sports",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 9,
+"Q": 4,
+"C": 15
+},
+"score": 53
+},
+{
+"id": "9b35d5208f",
+"t": "2026-12-20T02:59:04.672327+00:00",
+"title": "Ajay Mitchell Suffers Serious Knee Injury, Latest Updates on Thunder Guard's Status",
+"bbw": "Nächster Schock für OKC: Mitchell erleidet schwere Knieverletzung",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Bleacher Report"
+],
+"parts": {
+"G": 8,
+"K": 15,
+"T": 16,
+"S": 0,
+"Q": 7,
+"C": 15
+},
+"score": 40
 }
 ]
