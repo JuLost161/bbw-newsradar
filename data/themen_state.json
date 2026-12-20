@@ -6309,11 +6309,11 @@
 },
 "acb-105488": {
 "datum": "2026-12-20",
-"gs": 3.0,
-"pts": 3,
+"gs": 4.7,
+"pts": 5,
 "comp": "Ausland",
 "team": "Valencia Basket",
-"text": "3 Pkt, 1 Reb, 0 Ast, 1/1 FG, 1/1 Dreier in 3 Min."
+"text": "5 Pkt, 1 Reb, 0 Ast, 2/2 FG, 1/1 Dreier in 4 Min."
 }
 },
 "Karim Jallow": {
@@ -7674,7 +7674,7 @@
 "2026-12-14": 4,
 "2026-12-18": 1,
 "2026-12-19": 3,
-"2026-12-20": 1
+"2026-12-20": 6
 },
 "Expansion": {
 "2026-12-08": 10,
