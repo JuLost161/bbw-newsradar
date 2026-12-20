@@ -23165,5 +23165,112 @@
 "C": 0
 },
 "score": 22
+},
+{
+"id": "ac5314ba8a",
+"t": "2026-12-20T18:14:00.161041+00:00",
+"title": "Cooper Flagg trolls Mavericks fans amid chants to check back into game with hilarious move on bench",
+"bbw": "48 Punkte zum Teenager-Abschied: Flagg zerlegt die Bulls",
+"feat": [
+"comp:NBA",
+"type:Aufreger/Kurioses",
+"src:Fox News",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 14,
+"S": 10,
+"Q": 4,
+"C": 15
+},
+"score": 61
+},
+{
+"id": "ff46cc8cf0",
+"t": "2026-12-20T18:14:00.161041+00:00",
+"title": "Thunder and Pelicans discussed Herb Jones trade",
+"bbw": "\"Will hier sein\": Reid über hartnäckige Trade-Gerüchte bei den Hornets",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:TalkBasket"
+],
+"parts": {
+"G": 8,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 5,
+"C": 10
+},
+"score": 39
+},
+{
+"id": "609cd444d5",
+"t": "2026-12-20T18:14:00.161041+00:00",
+"title": "In final outing as teenager, Cooper Flagg pours in 48 points in Mavericks win",
+"bbw": "48 Punkte zum Teenager-Abschied: Flagg zerlegt die Bulls",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:ESPN",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 8,
+"S": 10,
+"Q": 9,
+"C": 15
+},
+"score": 32
+},
+{
+"id": "61c100f128",
+"t": "2026-12-20T18:14:00.161041+00:00",
+"title": "More Notes On Bucks Circumventing Salary Cap To Sign Trent",
+"bbw": "Harte Strafen: NBA überführt Bucks im Fall Trent Jr. des Betrugs",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Hoops Rumors"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 0
+},
+"score": 27
+},
+{
+"id": "16d5bfd923",
+"t": "2026-12-20T18:14:00.161041+00:00",
+"title": "“Cooper Flagg Is Better Than LeBron James”: Fans in Awe as Mavericks Star Drops 48 Points to Shatter Another Teenage Record",
+"bbw": "NBA - 48 Punkte: Cooper Flagg zerlegt die Chicago Bulls",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:Yahoo Sports",
+"star:LeBron",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 6,
+"C": 6
+},
+"score": 27
 }
 ]
