@@ -6636,11 +6636,11 @@
 },
 "espn-mens-college-basketball-401920433": {
 "datum": "2026-12-20",
-"gs": 6.0,
-"pts": 3,
+"gs": 10.4,
+"pts": 7,
 "comp": "NCAA",
 "team": "Virginia Cavaliers",
-"text": "3 Pkt, 3 Reb, 1 Ast, 1/1 FG, 1/1 Dreier in 12 Min."
+"text": "7 Pkt, 7 Reb, 2 Ast, 3/3 FG, 1/1 Dreier in 18 Min."
 }
 },
 "Alec Anigbata": {
@@ -6788,11 +6788,11 @@
 },
 "espn-mens-college-basketball-401920433": {
 "datum": "2026-12-20",
-"gs": 0.7,
+"gs": 1.0,
 "pts": 3,
 "comp": "NCAA",
 "team": "Virginia Cavaliers",
-"text": "3 Pkt, 0 Reb, 1 Ast, 1/2 FG, 1/1 Dreier in 11 Min."
+"text": "3 Pkt, 1 Reb, 1 Ast, 1/2 FG, 1/1 Dreier in 14 Min."
 }
 },
 "Dominykas Pleta": {
@@ -7188,11 +7188,11 @@
 },
 "espn-nba-401910149": {
 "datum": "2026-12-20",
-"gs": 3.4,
+"gs": 3.9,
 "pts": 2,
 "comp": "NBA",
 "team": "Brooklyn Nets",
-"text": "2 Pkt, 0 Reb, 2 Ast, 1/2 FG in 2 Min."
+"text": "2 Pkt, 5 Reb, 3 Ast, 1/6 FG, 0/1 Dreier in 7 Min."
 }
 }
 },
@@ -7250,7 +7250,7 @@
 "2026-12-17": 8,
 "2026-12-18": 4,
 "2026-12-19": 3,
-"2026-12-20": 3
+"2026-12-20": 10
 },
 "Giannis": {
 "2026-12-07": 3,
@@ -7437,7 +7437,7 @@
 "2026-12-16": 17,
 "2026-12-17": 4,
 "2026-12-19": 1,
-"2026-12-20": 5
+"2026-12-20": 12
 },
 "Wembanyama": {
 "2026-12-07": 6,
