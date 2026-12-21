@@ -24132,5 +24132,66 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "38d8e63b69",
+"t": "2026-12-21T15:31:00.729976+00:00",
+"title": "76ers gain new unfortunate Joel Embiid injury update, timeline of absence",
+"bbw": "NBA - Philadelphia 76ers müssen vorerst auf Joel Embiid verzichten",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:BasketNews.com",
+"star:Joel Embiid"
+],
+"parts": {
+"G": 8,
+"K": 15,
+"T": 16,
+"S": 7,
+"Q": 8,
+"C": 15
+},
+"score": 42
+},
+{
+"id": "2881c8c516",
+"t": "2026-12-21T15:31:00.729976+00:00",
+"title": "Bucks coach reacts to harsh Gary Trent Jr. NBA punishment, drops bold promise",
+"bbw": "Harte Strafen: NBA überführt Bucks im Fall Trent Jr. des Betrugs",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 6
+},
+"score": 28
+},
+{
+"id": "dd6865fc2d",
+"t": "2026-12-21T15:31:00.729976+00:00",
+"title": "Fin de saison pour Goga Bitadze, blessé au tendon pectoral gauche",
+"bbw": "Schock für Orlando: Bitadze fällt für die gesamte Saison aus",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:L'Équipe (Basket)"
+],
+"parts": {
+"G": 12,
+"K": 15,
+"T": 16,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 26
 }
 ]
