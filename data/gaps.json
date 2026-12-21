@@ -1,153 +1,95 @@
 {
- "day": "2026-12-20",
- "at": "2026-12-20T06:00+01:00",
+ "day": "2026-12-21",
+ "at": "2026-12-21T06:06+01:00",
  "stats": {
-  "eigene": 80,
-  "getroffen": 5,
-  "weit_unten": 3,
-  "verpasst": 22,
-  "eigenformat": 50
+  "eigene": 147,
+  "getroffen": 11,
+  "weit_unten": 5,
+  "verpasst": 9,
+  "eigenformat": 122
  },
  "missed": [
   {
-   "title": "Ulm behält die Nerven: Schlussviertel entscheidet deutsches Duell",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9kTXEwUlE3X2xjOUp0VWliX3ctTDVreFpCY3BkRXBjVEx6M3Jic043Z2JQQWpUWEdGUW4wQy1adi1Xd0xBOUhKMmlQN1I1OHVLYTIyWjhUaFA0VXRtMTgxbXB4Q0pLTDl1LVk4M21GWTBXcG1QeGdNUlNUc0c?oc=5"
+   "title": "EuroLeague - Rekordnacht für McCormack: FC Bayern Basketball ringt Bologna nieder",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTlpNQm0xREJBZTZGdlJrSHhvdkJGclFHS3o1R3dpM0YxaHV5YVU2RGk5YnAzU19fVTg2U2JJbXdUTVhTb0dhNUdhSFN3d2FhdWtBdHpwUUlpTkJuZUNDQVcxLTV5VDJxcXdWYV9Qa0tUVm9udTFDRXRxRzhDYUxJWFgtWQ?oc=5"
   },
   {
-   "title": "\"Will hier sein\": Naz Reid über hartnäckige Trade-Gerüchte bei den Charlotte Hornets",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRDdzQWxiX2toZm96VHdqQTRpTVR3YU4zcEw2X3FhY3BWNldlVzd1dWJmYnJBRlFGT2hiZHF0NVZUWl9HRUhUQ0NHeXlObFRPYi0wMEhoMkJabVItMGxiaVRhVmpPNTFFUTZkczV3TFFxUXEtVGxqc21Qb3Z1WVptX3dpTHBoanAySXpJMGtoM0pjMjFTV1J2aWpaZmcxV2tCZlcwVE0zMmVpZWMweVo2bDFIMEtpRzRzWi1RQg?oc=5"
+   "title": "Name fällt in Gerichtsverfahren: Embiid wehrt sich und schaltet Anwälte ein",
+   "url": "https://www.basketball-world.news/artikel/name-faellt-in-gerichtsverfahren-embiid-wehrt-sich-und-schaltet-anwaelte-ein-1282733"
   },
   {
-   "title": "\"Der Traum eines Trainers\": Lobeshymnen für Bonga nach Gala bei den Bayern",
-   "url": "https://www.basketball-world.news/artikel/der-traum-eines-trainers-lobeshymnen-fuer-bonga-nach-gala-bei-den-bayern-1282483"
+   "title": "NBA - Christian Anderson Jr.: So hart fällt die Rookiestrafe von Dennis Schröder und den Charlotte Hornets aus",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOYkNJNUVvaVFrMmo1dTFyTFVReVN0Z1UxeTRwdkdNeWFmczNScVhTRXl4Mmx2RmRGQzVHV284Zmc4LTRmdGZxN2xYUE5KVmRpVC1QSFNqVE80ZXRCcTdLN0dxN0REaF9meDNsNUtPX1NjQTZBbENCOU5CVzFJYTZqUzJrRklLT3hjTk1jeEJiWGNUTHhXcHVhaE1tU29RTkVPZWFVc2Q3ZV85WUQ3cE80RDFTZ0xUNFVYM2JVYS1QVG5uZjJtOF9uaDlUOW9BMjVX?oc=5"
   },
   {
-   "title": "\"Will hier sein\": Reid über hartnäckige Trade-Gerüchte bei den Hornets",
-   "url": "https://www.basketball-world.news/artikel/will-hier-sein-reid-ueber-hartnaeckige-trade-geruechte-bei-den-hornets-1282487"
+   "title": "BBL - Roland: In Trier Offensivspieler des Jahres - und bald im DBB-Team?",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQlozV0F5VlpDdW4taWZiazdBWWtETmxwZEt5NVg4bXF3SlhpMHUzbVMxLUthRW5yMUtZekJJQlFISVJPcl9lbWtKcVduRk9kQloxbU8xaV9LSzFaRXZEQmVzQl9NYTFJRUJDZ1YxQkpLS0NBdy02MUluTnBoVmwyWUh2SVVUeFQ1SUZMS2lFNThxUV9OeVJRc0ZXakhzTXFnRTQtdk15bHRSWWlDZ24xc21FbzliTTRoTF9nYVB4cHpzUQ?oc=5"
   },
   {
-   "title": "Trotz Sieg in München: Ärger auf der Bank bei Panathinaikos",
-   "url": "https://www.basketball-world.news/videos/trotz-sieg-in-muenchen-aerger-auf-der-bank-bei-panathinaikos-1282481"
+   "title": "Schröder und Co. lassen grüßen: So hart fällt die Rookiestrafe für Anderson Jr. aus",
+   "url": "https://www.basketball-world.news/artikel/schroeder-und-co-lassen-gruessen-so-hart-faellt-die-rookiestrafe-fuer-anderson-jr-aus-1282753"
   },
   {
-   "title": "NBA - Isaiah Hartenstein beendet historische Dreier-Durststrecke - Kommentator rastet aus",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTFNuZUI0RHN6VHhaVXJCX2J6UXJoQVdFS3BiWG9wUFM0TXhDQ3EycElDOS1CQzhwMHFlNmVjVl91Q0xXME5NNTJxbEFwZjliZktMVGxmUndtOG15b0dGMzdhZS0weTJ3Y2wxcmxVRnRXMGhEbkU3M2U5ZjlhNXNDQW1pdkVwVVJOWi1PVG0xc0dJeFlVejdqX09oZ1c0UXdRdFI4ZnhOQzBsUjdYcE9XWWI3ZElHRHlhaXprdVJ4RFg3QQ?oc=5"
+   "title": "Triers Roland: Aus der ProA zum Offensivspieler des Jahres - und ins DBB-Team?",
+   "url": "https://www.basketball-world.news/artikel/triers-roland-aus-der-proa-zum-offensivspieler-des-jahres-und-ins-dbb-team-1282160"
   },
   {
-   "title": "\"Beeindruckend\": Hornets-Coach über die Verbindung zwischen Schröder und Anderson",
-   "url": "https://www.basketball-world.news/artikel/beeindruckend-hornets-coach-ueber-die-verbindung-zwischen-schroeder-und-anderson-1282491"
+   "title": "EuroLeague - Hapoel Tel Aviv verpflichtet Sergio Scariolo als Nachfolger von Dimitris Itoudis",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbnFrMF8wVVFkN3VackhuNkRZSF93N0ctWlk4SFYzR1M0eFdMUmkwVXFSWDhKQldrbXZfVWdUcHRGV2pBdHBfTmxaTUE5cDVJOHZ4YTFCSl9BMWtuMU1SX3VuMlhCaDhxSE9YemYxRWw5cFgtdl9FY3cxeFVuRjJEdGxEaUlRREtaYkk4LVZaXzBSbjJ4RlY1UUlpMFZIcXU4QmhCSWNrSDRIWWw2U3Nr?oc=5"
   },
   {
-   "title": "EuroLeague - Fan-Ärger um Tyler Dorsey: Olympiakos Piräus suspendiert Guard erneut",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOGgwR3Q5ZU9NRl82ZFpRWFpBMjJuWUFvck8wQjMwbmhmOUMtbkpDMTBHVnVWV091V1BsSEVEbWJrNWk0bjhHd3E3SmNVeU5lbF8xMGcwd3RCdE5uNG9DSTA0SDFlRENQR3ROSTJNcVR0SWgxTFJFUGNNQzNxX2NVUWdZaVptTE13bnNhQnhQdzloRDVDcHJrdDdjSFNXQ2Y1UUd2Um9zZmhrQQ?oc=5"
+   "title": "Neustart beim Krisenklub: Hapoel macht Scariolo zum Headcoach",
+   "url": "https://www.basketball-world.news/artikel/neustart-beim-krisenklub-hapoel-macht-scariolo-zum-headcoach-1282802"
   },
   {
-   "title": "Hartenstein beendet historische Dreier-Durststrecke - Kommentator rastet aus",
-   "url": "https://www.basketball-world.news/artikel/hartenstein-beendet-historische-dreier-durststrecke-kommentator-rastet-aus-1282499"
+   "title": "\"Der 24. ist sogar frei\": Giffey äußert sich zu dichtem Bayern-Spielplan",
+   "url": "https://www.basketball-world.news/artikel/der-24-ist-sogar-frei-giffey-aeussert-sich-zu-dichtem-bayern-spielplan-1282989"
   },
   {
-   "title": "Fan-Ärger um Dorsey: Olympiakos suspendiert Guard erneut",
-   "url": "https://www.basketball-world.news/artikel/fan-aerger-um-dorsey-olympiakos-suspendiert-guard-erneut-1282505"
+   "title": "NBA - New York Knicks in der Krise: Head Coach Mike Brown kritisiert Starting Five um Jalen Brunson",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZGt3TVQ5WUFteDFSczhZZDJDM3hYdU0xTFhRRk54Sm1fQV94bDc2MHdhNkcwdDlnMmlpM1h4MTFIcW5nWE9aZjVJTnd1MUQ3MTJZSXBfMEV6MWt4VFhUbGpERU5oZktKSGxTSjZGclhZbUlxX3JxcEcyYnpUd2RHcEpCOTFEUWxVTnE5SUxfc0U1RFhzWEtXbEtuaWdON1ZxbEo0MDl0Q2hYMDJJOEhPZGducnBFcGNKQWVCNg?oc=5",
+   "radar": "Answering Mike Brown's plea may be all Knicks can do — for now — to turn season around",
+   "score": 36
   },
   {
-   "title": "\"Ihnen fehlt noch ein Guard\": Pana-Star Francisco legt Bayerns Schwachstelle offen",
-   "url": "https://www.basketball-world.news/artikel/ihnen-fehlt-noch-ein-guard-pana-star-francisco-legt-bayerns-schwachstelle-offen-1282473"
+   "title": "Champion in der Krise: Knicks-Coach Brown zählt seine Starting Five an",
+   "url": "https://www.basketball-world.news/artikel/champion-in-der-krise-knicks-coach-brown-zaehlt-seine-starting-five-an-1282732",
+   "radar": "Answering Mike Brown's plea may be all Knicks can do — for now — to turn season around",
+   "score": 36
   },
   {
-   "title": "Basketball, FC Bayern München suchen Verstärkung: Thorsten Leibenath nennt Problemposition",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLWhtREpIWnZiY3ltaXcxQ2diTl9PV2M3ZVJIcmJBekY4N3JHU1hvZUszWDd5em5BRmJQTFFfZFRWR01jZ0wzbHlXQmNadUVJZXpzamFhemhwWlZaV0V5Zy1yWFlzUENBZ1M3MHp6a1lmYVBHN3NZZWpXTjZ4czQxeUpHejR1aV9KdTRwaGMzcjlsdzhWNmxpRS03SGRwenVuYU5OWGdFcW96MG5C?oc=5"
+   "title": "Da Silva und Magic verpassen Comeback - Reaves überragt ohne Doncic",
+   "url": "https://www.basketball-world.news/artikel/da-silva-und-magic-verpassen-comeback-reaves-ueberragt-ohne-doncic-1282728",
+   "radar": "Beede’s Breakdown: Magic fall short in testy battle with Hawks",
+   "score": 28
   },
   {
-   "title": "Bayern suchen Verstärkung: Leibenath nennt Problemposition",
-   "url": "https://www.basketball-world.news/artikel/bayern-suchen-verstaerkung-leibenath-nennt-problemposition-1282523"
+   "title": "\"Heulsuse\": Edwards stichelt per Hunde-Account gegen Doncic",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMGtVczk2SWd5Ti1fMGtxZkdnWnRWZzZYbGhhUHJKbkdoMDliMVVGdkdnYWFrMG5VbGJfSm9uUXhhUHhoM2xhMEZwR3FQX2J6eHFKWWVNUTN0bFBSX1ZmSC1hQXN3R1hOdjF2RWhUWDI0RUdVMEtRMFVvSFJYTTY4ZVowY0d5Q0VNUUZZbHF0emNWdE9pcjNCZGJCNW5LV2J1b2VqRGhQN1hJZw?oc=5",
+   "radar": "Anthony Edwards uses his dog's Instagram to troll Luka Doncic",
+   "score": 34
   },
   {
-   "title": "\"Das müssen wir lernen\": Bayern hadern über verpassten Chancen gegen PAO",
-   "url": "https://www.basketball-world.news/videos/das-muessen-wir-lernen-bayern-hadern-ueber-verpassten-chancen-gegen-pao-1282537"
-  },
-  {
-   "title": "Sixth Man oder Most Improved Player? Tristan da Silva reagiert auf Award-Hype",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVFlISHowdzhxNllCaE93TWJ3aDJYZnFUaXJ5RklOa0NZc2dEVl9zVHFlNlRzVlhXbF82aVNBR3RnZXhDZ0o2dUVMQWs3ZVA4NGUxSWdxZ2hUZGhXbDllaU5UMVFsUF9ucnVkdm02RkxXLXJ5MFNyYVhaLUowTU5VQXVLTnpleUtjLUdVeHpNbzk2cWpwTGFDaGYwQVZ0ektVRWphZVpjUW5ab0ZFc1hVRmZ2V1lzN3JtVkE?oc=5"
-  },
-  {
-   "title": "EuroLeague, BBL: Neue Hilfe für den Backcourt? Bayern offenbar an Ex-Hapoel-Guard dran",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPejhvZTdYbVVUbVY1THFpcVh1TGtwQW1DLVpSMjdwOWdHYnRpTzNtQmtoUFhVOTNUQ2FSdlcwajhVeUJLWnJ5NkVLcDk3Sjhwdl9lUnJWRS1OTFpMVjVYNHozQlZCT084WktmLVp0TExmNU5iSUNlNVV0dFpKcWRvczdudWJIVG9KNEx1a3RiR0p2VUhDc0lnZHRwZkpudE9xNnBkWU1GVUJWcWZTbDRSMmVTYzh4WDJNVFdN?oc=5"
-  },
-  {
-   "title": "Zwei NBA-Awards im Visier? Da Silva reagiert auf den wachsenden Hype",
-   "url": "https://www.basketball-world.news/artikel/zwei-nba-awards-im-visier-da-silva-reagiert-auf-den-wachsenden-hype-1282576"
-  },
-  {
-   "title": "Neue Hilfe für den Backcourt? Bayern offenbar an Ex-Theis-Mitspieler dran",
-   "url": "https://www.basketball-world.news/artikel/neue-hilfe-fuer-den-backcourt-bayern-offenbar-an-ex-theis-mitspieler-dran-1282602"
-  },
-  {
-   "title": "Neue Hilfe für den Backcourt? Bayern offenbar an Ex-Hapoel-Guard dran",
-   "url": "https://www.basketball-world.news/artikel/neue-hilfe-fuer-den-backcourt-bayern-offenbar-an-ex-hapoel-guard-dran-1282602"
-  },
-  {
-   "title": "\"Hält die Nuggets als Geisel\": Green mit brisanter Jokic-These",
-   "url": "https://www.basketball-world.news/artikel/haelt-die-nuggets-als-geisel-green-mit-brisanter-jokic-these-1282618"
-  },
-  {
-   "title": "BBL, Bamberg: Eigenen Teamkollegen vergessen? Demarcus Demonia sorgt im Interview für Lacher",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbXNISGEtMnAzaVZycTRfSmlaQkw2TzFGN085Z3F2UmU2T1BBa3hwQUg1TV9jemx2NldvUXNqS2VaalJuMXQycE0tdzI1QVFZSWdkdGdQR1BZcExtMHBYRlhOVzlhZ0hGcm41ZE1YUFJFSXAwYkNuX2loUHg0b3NWWk5hTE9hbDZtV0phbTVRQUhtcHRBSFdCWlM2ZHNWTW1Ea3p6LXI5Vk44Y0hxS1daaEs0ZVlUNlRqRXZN?oc=5"
-  },
-  {
-   "title": "Eigenen Teamkollegen vergessen? Demonia sorgt im Interview für Lacher",
-   "url": "https://www.basketball-world.news/artikel/eigenen-teamkollegen-vergessen-demonia-sorgt-im-interview-fuer-lacher-1282691"
-  },
-  {
-   "title": "Doncic wieder überragend gegen die Wolves - Spurs und Knicks straucheln überraschend",
-   "url": "https://www.basketball-world.news/artikel/doncic-wieder-ueberragend-gegen-die-wolves-spurs-und-knicks-straucheln-ueberraschend-1282477",
-   "radar": "Luka Doncic, Austin Reaves keep working magic vs Timberwolves",
-   "score": 31
-  },
-  {
-   "title": "A'ja Wilson und Bam Adebayo verlobt - gemeinsames Kind unterwegs",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOU0I5ZDVyd0VwRy1KLUp4NUpyVXhqOEF0Y21EVzJWMUc4RlExQmJkRG1BaVFsWHVSTEZ0MUdIaFl4Y3k4TnI3emd3Vzl3T2RWWTAyTEpqQmNJV1A5YWM5UDBzNFhLLWd2YVZnV0RSTDJMWkJwR0JoSFdwSWFXcEo0Ny0xdWZmellKcC1oMWc2RjB3b1A3M0pmRmN0a0lKNlpMSXVQM293?oc=5",
-   "radar": "A'ja Wilson announces pregnancy, engagement with Bam Adebayo, couple tells Vogue",
-   "score": 33
-  },
-  {
-   "title": "Wilson und Adebayo verlobt - gemeinsames Kind unterwegs",
-   "url": "https://www.basketball-world.news/artikel/wilson-und-adebayo-verlobt-gemeinsames-kind-unterwegs-1282626",
-   "radar": "A'ja Wilson announces pregnancy, engagement with Bam Adebayo, couple tells Vogue",
-   "score": 33
+   "title": "Nächster Rückschlag im Comeback-Jahr: Haliburton fällt mindestens drei Wochen aus",
+   "url": "https://www.basketball-world.news/artikel/naechster-rueckschlag-im-comeback-jahr-haliburton-faellt-mindestens-drei-wochen-aus-1282811",
+   "radar": "Pacers react quickly with new signing after Haliburton injury",
+   "score": 36
   }
  ],
  "hints": [
-  "Das Radar hat das EuroLeague-Spiel Bayern gegen Panathinaikos samt Folgethemen komplett verpasst: Bonga-Gala, Ärger auf der Pana-Bank, Francisco-Aussagen, Leibenaths Problemposition und die Gerüchte um einen Ex-Hapoel-Guard.",
-  "Weitere EuroLeague-Personalien wie die erneute Suspendierung von Tyler Dorsey bei Olympiakos fehlen, obwohl eine Olympiakos-Suchanfrage existiert; offenbar greifen griechische und EuroLeague-Quellen zu spät oder werden zu niedrig bewertet.",
-  "Geschichten über deutsche NBA-Profis jenseits von Boxscores fehlen: Hartensteins Dreier-Durststrecke, der Award-Hype um Tristan da Silva und Hornets-Coach-Lob für Schröder und Anderson.",
-  "Auch NBA-Zitat- und Gerüchtethemen wie Naz Reids Trade-Aussagen bei den Hornets, Draymond Greens Jokic-These und BBL-Kuriositäten wie Demonias Interview werden nicht erfasst."
+  "Die NBA-Abdeckung ist sehr gut; verpasst wurden dort nur die Rookie-Strafe für Christian Anderson Jr. bei den Hornets und Embiids juristische Gegenwehr im Gerichtsverfahren.",
+  "Der EuroLeague-Sieg des FC Bayern gegen Bologna (Rekordnacht McCormack) fehlte, obwohl das Radar sonst fast nur NBA-Themen führt – deutschsprachige BBL-/EuroLeague-Quellen liefern offenbar kaum Treffer.",
+  "Der Scariolo-Wechsel zu Hapoel Tel Aviv kam trotz passender Suchanfrage nicht ins Radar; Bayern-Spielerstimmen (Giffey zum Spielplan) und die Trier-Geschichte um Roland (Offensivspieler des Jahres, DBB-Kandidat) fehlten ebenfalls."
  ],
  "added": {
   "queries": [
-   "Panathinaikos (Bayern OR Bonga OR Francisco) when:2d",
-   "\"Bayern Basketball\" (Leibenath OR Transfer OR Guard) when:2d",
-   "(Hornets OR \"Naz Reid\") trade when:2d"
+   "\"FC Bayern\" Basketball EuroLeague (Sieg OR Niederlage OR Rekord) when:1d",
+   "Embiid (lawsuit OR court OR attorneys) when:2d",
+   "\"Gladiators Trier\" Roland (DBB OR Nationalmannschaft) when:3d"
   ],
-  "people": {
-   "Thorsten Leibenath": 20
-  }
+  "people": {}
  },
  "queries": [
-  {
-   "q": "Basketball BBL (verpflichtet OR Neuzugang OR Halle) when:2d",
-   "lang": "de",
-   "day": "2026-12-12"
-  },
-  {
-   "q": "EuroLeague (Olympiacos OR Panathinaikos OR \"Virtus Bologna\" OR Maccabi) when:2d",
-   "lang": "en",
-   "day": "2026-12-13"
-  },
-  {
-   "q": "NBA (\"Last Two Minute Report\" OR \"L2M\") when:2d",
-   "lang": "en",
-   "day": "2026-12-13"
-  },
   {
    "q": "NBA (\"Dunk Contest\" OR \"All-Star Weekend\") prize when:3d",
    "lang": "en",
@@ -257,6 +199,21 @@
    "q": "(Hornets OR \"Naz Reid\") trade when:2d",
    "lang": "en",
    "day": "2026-12-20"
+  },
+  {
+   "q": "\"FC Bayern\" Basketball EuroLeague (Sieg OR Niederlage OR Rekord) when:1d",
+   "lang": "de",
+   "day": "2026-12-21"
+  },
+  {
+   "q": "Embiid (lawsuit OR court OR attorneys) when:2d",
+   "lang": "en",
+   "day": "2026-12-21"
+  },
+  {
+   "q": "\"Gladiators Trier\" Roland (DBB OR Nationalmannschaft) when:3d",
+   "lang": "de",
+   "day": "2026-12-21"
   }
  ],
  "people": {
@@ -370,6 +327,14 @@
    "weit_unten": 3,
    "verpasst": 22,
    "eigenformat": 50
+  },
+  {
+   "day": "2026-12-21",
+   "eigene": 147,
+   "getroffen": 11,
+   "weit_unten": 5,
+   "verpasst": 9,
+   "eigenformat": 122
   }
  ]
 }

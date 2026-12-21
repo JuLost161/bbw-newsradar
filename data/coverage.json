@@ -23554,5 +23554,48 @@
 "C": 0
 },
 "score": 36
+},
+{
+"id": "a84e0bf2aa",
+"t": "2026-12-21T05:04:24.706217+00:00",
+"title": "Gilgeous-Alexander leads all scorers as Thunder take down Hawks",
+"bbw": "Hartenstein stark bei OKC-Sieg in Atlanta - Celtics das heißeste Team der Liga",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Sportsnet.ca",
+"star:Gilgeous-Alexander"
+],
+"parts": {
+"G": 8,
+"K": 15,
+"T": 4,
+"S": 9,
+"Q": 4,
+"C": 15
+},
+"score": 50
+},
+{
+"id": "1916198799",
+"t": "2026-12-21T05:04:24.706217+00:00",
+"title": "Santi Aldama y los Mavericks arrollan a los Bulls con 48 puntos de Cooper Flagg",
+"bbw": "48 Punkte zum Teenager-Abschied: Flagg zerlegt die Bulls",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Solobasket",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 5,
+"C": 15
+},
+"score": 26
 }
 ]

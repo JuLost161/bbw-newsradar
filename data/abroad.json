@@ -1,6 +1,6 @@
 {
- "week": "2026-W51",
- "at": "2026-12-14T06:08+01:00",
+ "week": "2026-W52",
+ "at": "2026-12-21T06:03+01:00",
  "players": [
   {
    "name": "Daniel Theis",
@@ -21,14 +21,26 @@
    "gewicht": 30
   },
   {
-   "name": "Leonie Fiebich",
-   "club": "New York Liberty",
-   "liga": "WNBA",
+   "name": "Maodo Lô",
+   "club": "",
+   "liga": "EuroLeague",
    "gewicht": 30
   },
   {
-   "name": "Satou Sabally",
+   "name": "David Krämer",
    "club": "",
+   "liga": "Liga ACB",
+   "gewicht": 24
+  },
+  {
+   "name": "Karim Jallow",
+   "club": "",
+   "liga": "Türkische Super Lig",
+   "gewicht": 24
+  },
+  {
+   "name": "Leonie Fiebich",
+   "club": "New York Liberty",
    "liga": "WNBA",
    "gewicht": 30
   },
@@ -39,40 +51,40 @@
    "gewicht": 30
   },
   {
-   "name": "David Krämer",
-   "club": "",
-   "liga": "Liga ACB",
-   "gewicht": 24
-  },
-  {
-   "name": "Dylan Osetkowski",
-   "club": "Unicaja Malaga",
-   "liga": "Liga ACB / BCL",
-   "gewicht": 24
-  },
-  {
-   "name": "Leon Kratzer",
-   "club": "",
-   "liga": "Europa",
-   "gewicht": 24
-  },
-  {
-   "name": "Nelson Weidemann",
-   "club": "",
-   "liga": "Europa",
-   "gewicht": 18
+   "name": "Satou Sabally",
+   "club": "Phoenix Mercury",
+   "liga": "WNBA",
+   "gewicht": 30
   },
   {
    "name": "Marie Gülich",
    "club": "",
-   "liga": "Europa Frauen-Topliga",
+   "liga": "EuroLeague Women",
    "gewicht": 24
   },
   {
    "name": "Luisa Geiselsöder",
    "club": "",
-   "liga": "Europa Frauen-Topliga / WNBA",
+   "liga": "EuroLeague Women",
    "gewicht": 24
+  },
+  {
+   "name": "Frieda Bühner",
+   "club": "",
+   "liga": "LFB Frankreich",
+   "gewicht": 24
+  },
+  {
+   "name": "Alexandra Wilke",
+   "club": "",
+   "liga": "Liga Femenina Spanien",
+   "gewicht": 18
+  },
+  {
+   "name": "Emily Bessoir",
+   "club": "",
+   "liga": "Europas Frauen-Topligen",
+   "gewicht": 18
   },
   {
    "name": "Christian Anderson",
@@ -87,37 +99,23 @@
    "gewicht": 24
   },
   {
-   "name": "Ivan Kharchenkov",
-   "club": "Arizona",
-   "liga": "NCAA Division I",
-   "gewicht": 18
-  },
-  {
    "name": "Johann Grünloh",
    "club": "Virginia",
    "liga": "NCAA Division I",
-   "gewicht": 18
+   "gewicht": 24
   },
   {
-   "name": "Eric Reibe",
-   "club": "UConn",
+   "name": "Ivan Kharchenkov",
+   "club": "Arizona",
    "liga": "NCAA Division I",
-   "gewicht": 18
+   "gewicht": 24
   },
   {
-   "name": "Emily Bessoir",
+   "name": "Jack Kayil",
    "club": "",
-   "liga": "Europa Frauen",
-   "gewicht": 18
-  },
-  {
-   "name": "Frieda Bühner",
-   "club": "",
-   "liga": "NCAA Division I",
+   "liga": "",
    "gewicht": 18
   }
  ],
- "unbestaetigt": [
-  "Maodo Lô"
- ]
+ "unbestaetigt": []
 }

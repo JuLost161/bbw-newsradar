@@ -5893,6 +5893,20 @@
 "datum": "2026-12-20",
 "typ": "VideoTeaser",
 "text": "Im Duell zwischen den Basketball Löwen Braunschweig und Ratiopharm Ulm war es lange eine enge Partie. Im letzten Viertel konnten die Schwaben allerdings davonziehen und den Sieg einfahren."
+},
+{
+"url": "bbw:1283094",
+"title": "NBA: Dritter Heimsieg für Moritz Wagner und Brooklyn",
+"datum": "2026-12-21",
+"typ": "FixtureReport",
+"text": "Moritz Wagner hat mit den Brooklyn Nets in der NBA den dritten Heimsieg der Saison gefeiert. Das Team aus New York setzte sich am Sonntag mit 105:102 gegen die Washington Wizards durch und kehrte nach zuvor zwei Niederlagen in Folge in die Erfolgsspur zurück."
+},
+{
+"url": "https://www.basketball-world.news/artikel/hartenstein-stark-bei-okc-sieg-in-atlanta-celtics-das-heisseste-team-der-liga-1283095",
+"title": "Hartenstein stark bei OKC-Sieg in Atlanta - Celtics das heißeste Team der Liga",
+"datum": "2026-12-21",
+"typ": "Article",
+"text": ""
 }
 ],
 "spiele": {
@@ -7315,7 +7329,7 @@
 "2026-12-18": 10,
 "2026-12-19": 10,
 "2026-12-20": 11,
-"2026-12-21": 11
+"2026-12-21": 12
 },
 "Banchero": {
 "2026-12-07": 5,
@@ -7770,7 +7784,7 @@
 "2026-12-18": 13,
 "2026-12-19": 18,
 "2026-12-20": 39,
-"2026-12-21": 26
+"2026-12-21": 27
 },
 "Gilgeous-Alexander": {
 "2026-12-07": 1,
@@ -7784,7 +7798,7 @@
 "2026-12-18": 2,
 "2026-12-19": 1,
 "2026-12-20": 1,
-"2026-12-21": 6
+"2026-12-21": 8
 },
 "Mumbru": {
 "2026-12-07": 3,
@@ -8262,7 +8276,8 @@
 "2026-12-15": 1,
 "2026-12-16": 2,
 "2026-12-17": 2,
-"2026-12-18": 2
+"2026-12-18": 2,
+"2026-12-21": 2
 },
 "Andreas Obst": {
 "2026-12-13": 1,
