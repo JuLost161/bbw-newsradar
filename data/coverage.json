@@ -23983,5 +23983,27 @@
 "C": 0
 },
 "score": 27
+},
+{
+"id": "00df82f155",
+"t": "2026-12-21T13:43:46.562520+00:00",
+"title": "Mavs Notebook: Cooper Flagg Scores 48, Then Calls It a Night Against Chicago",
+"bbw": "NBA - 48 Punkte: Cooper Flagg zerlegt die Chicago Bulls",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:roundtable.io",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 30
 }
 ]
