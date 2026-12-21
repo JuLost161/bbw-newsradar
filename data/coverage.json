@@ -24488,5 +24488,45 @@
 "C": 15
 },
 "score": 47
+},
+{
+"id": "069914b1da",
+"t": "2026-12-21T21:38:18.154540+00:00",
+"title": "Le Magic perd un titulaire jusqu'à la fin de la saison !",
+"bbw": "NBA, Orlando Magic - Nächste Verletzung: Saison-Aus für Goga Bitadze",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BeBasket"
+],
+"parts": {
+"G": 14,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 15
+},
+"score": 38
+},
+{
+"id": "d3df55268b",
+"t": "2026-12-21T21:38:18.154540+00:00",
+"title": "Surgery possible for Magic’s Goga Bitadze, who’s grateful despite season-ending injury",
+"bbw": "NBA, Orlando Magic - Nächste Verletzung: Saison-Aus für Goga Bitadze",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Orlando Sentinel"
+],
+"parts": {
+"G": 14,
+"K": 15,
+"T": 16,
+"S": 0,
+"Q": 8,
+"C": 6
+},
+"score": 31
 }
 ]
