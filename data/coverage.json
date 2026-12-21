@@ -23853,5 +23853,72 @@
 "C": 0
 },
 "score": 27
+},
+{
+"id": "4ae5a7c0e1",
+"t": "2026-12-21T10:17:51.516028+00:00",
+"title": "\"Heulsuse!\" Luka Doncic von Anthony Edwards attackiert - Hiobsbotschaft bei Haliburton: NBA, News und Gerüchte",
+"bbw": "\"Heulsuse\": Edwards stichelt per Hunde-Account gegen Doncic",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:SPOX",
+"star:Doncic",
+"star:Dončić",
+"star:Anthony Edwards",
+"star:Haliburton"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 36
+},
+{
+"id": "b75ce5cd9c",
+"t": "2026-12-21T10:17:51.516028+00:00",
+"title": "NBA roundup: Cooper Flagg pours in 48 points, Mavs handle Bulls",
+"bbw": "NBA - 48 Punkte: Cooper Flagg zerlegt die Chicago Bulls",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Field Level Media",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 6
+},
+"score": 28
+},
+{
+"id": "568637b834",
+"t": "2026-12-21T10:17:51.516028+00:00",
+"title": "Bayern-Basketballer verpflichten US-Profi German",
+"bbw": "BBL - FC Bayern München verpflichtet US-Guard Eugene German von Hapoel Tel Aviv",
+"feat": [
+"comp:BBL",
+"type:Meldung",
+"src:Onetz",
+"ger:Deutschland-Bezug"
+],
+"parts": {
+"G": 18,
+"K": 14,
+"T": 4,
+"S": 0,
+"Q": 6,
+"C": 6
+},
+"score": 27
 }
 ]
