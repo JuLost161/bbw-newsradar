@@ -6189,11 +6189,11 @@
 },
 "gleague-401932996": {
 "datum": "2026-12-21",
-"gs": 5.3,
-"pts": 6,
+"gs": 11.0,
+"pts": 10,
 "comp": "G League",
 "team": "Greensboro Swarm",
-"text": "6 Pkt, 5 Reb, 1 Ast, 3/6 FG, 0/1 Dreier in 11 Min."
+"text": "10 Pkt, 7 Reb, 1 Ast, 3 Blk, 4/7 FG, 0/1 Dreier in 19 Min."
 }
 },
 "Isaac Bonga": {
@@ -7906,7 +7906,7 @@
 "2026-12-18": 13,
 "2026-12-19": 18,
 "2026-12-20": 39,
-"2026-12-21": 28
+"2026-12-21": 29
 },
 "Gilgeous-Alexander": {
 "2026-12-07": 1,
