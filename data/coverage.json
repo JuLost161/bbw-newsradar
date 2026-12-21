@@ -24528,5 +24528,26 @@
 "C": 6
 },
 "score": 31
+},
+{
+"id": "1e1c6c464a",
+"t": "2026-12-21T23:02:16.138793+00:00",
+"title": "Joel Embiid Injury, Latest Rumors on 76ers' Timeline to Return from Ankle Issue",
+"bbw": "NBA - Philadelphia 76ers müssen vorerst auf Joel Embiid verzichten",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Bleacher Report",
+"star:Joel Embiid"
+],
+"parts": {
+"G": 8,
+"K": 15,
+"T": 16,
+"S": 7,
+"Q": 7,
+"C": 15
+},
+"score": 33
 }
 ]

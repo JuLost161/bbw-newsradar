@@ -9681,6 +9681,37 @@
 "removed": null,
 "reasons": null,
 "ki": null
+},
+{
+"mid": "umg-sug-th-st-salarycap",
+"t": 1797894297,
+"id": "th-st-salarycap",
+"kind": "thema",
+"grade": 4,
+"label": null,
+"comment": "",
+"feat": [
+"typ:geschichte",
+"fmt:Analyse",
+"star:Salary Cap",
+"comp:NBA",
+"tag:wochenende",
+"phase:hauptrunde",
+"tag:bbl",
+"phase:hauptrunde|typ:geschichte",
+"phase:hauptrunde|fmt:Analyse",
+"phase:hauptrunde|comp:NBA",
+"tag:wochenende|fmt:Analyse",
+"tag:bbl|fmt:Analyse",
+"news:heiss"
+],
+"parts": {},
+"title": "Strafe für die Bucks: Was der Fall Gary Trent Jr. über den Salary Cap verrät",
+"score": null,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
 }
 ]
 }
