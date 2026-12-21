@@ -24193,5 +24193,46 @@
 "C": 0
 },
 "score": 26
+},
+{
+"id": "63183da703",
+"t": "2026-12-21T16:45:11.502075+00:00",
+"title": "Trent scandal is reminder of how much Giannis' final years cost Bucks",
+"bbw": "NBA - Harte Strafen inklusive: NBA spricht Milwaukee Bucks im Fall Gary Trent Jr. schuldig",
+"feat": [
+"comp:NBA",
+"type:Aufreger/Kurioses",
+"src:theScore",
+"star:Giannis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 14,
+"S": 10,
+"Q": 6,
+"C": 0
+},
+"score": 31
+},
+{
+"id": "8575a79b6c",
+"t": "2026-12-21T16:45:11.502075+00:00",
+"title": "Gary Trent Jr. Declines to Speak on NBA Probe After Scoring 26 Amid Bucks Contract Buyout Rumors",
+"bbw": "NBA - Harte Strafen inklusive: NBA spricht Milwaukee Bucks im Fall Gary Trent Jr. schuldig",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Bleacher Report"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 7,
+"C": 0
+},
+"score": 27
 }
 ]
