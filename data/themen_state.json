@@ -5839,6 +5839,13 @@
 "text": "Am Sonntagnachmittag hat Alba Berlin am zwölften Spieltag der easycredit BBL Rasta Vechta deutlich geschlagen. Für die Berliner ist es der dritte Erfolg in Serie, bei den Gästen fiel der Wurf von außen zu selten."
 },
 {
+"url": "bbw:1282853",
+"title": "Ulm wacht spät auf und gewinnt in Braunschweig",
+"datum": "2026-12-20",
+"typ": "FixtureReport",
+"text": "Ratiopharm Ulm hat am zwölfte Spieltag der easycredit BBL bei den Basketball Löwen Braunschweig gewonnen. Die Schwaben bleiben somit in Tuchfühlung zu den Play-In-Rängen, während Braunschweig mit der zehnten Niederlage in Folge immer weiter im Tabellenkeller versinkt."
+},
+{
 "url": "bbw:1282870",
 "title": "Schlusslicht chancenlos: Bayern siegt souverän in Jena",
 "datum": "2026-12-20",
@@ -5846,53 +5853,46 @@
 "text": "Der FC Bayern München bleibt in der easyCredit BBL das Maß der Dinge. Beim Tabellenletzten Science City Jena setzte sich der Spitzenreiter am Sonntag deutlich mit 97:65 durch. Den Grundstein legte ein 13:0-Lauf über den ersten Viertelwechsel."
 },
 {
-"url": "https://www.basketball-world.news/videos/demontage-rostocker-erfolgsserie-geht-in-trier-weiter-1282944",
+"url": "bbw:1282944",
 "title": "Demontage: Rostocker Erfolgsserie geht in Trier weiter",
 "datum": "2026-12-20",
-"typ": "Article",
-"text": ""
+"typ": "VideoTeaser",
+"text": "Die Rostock Seawolves konnten bei den Gladiators Trier eine dominante Partie für sich entscheiden. Anteil daran hatte auch eine schwache Dreierquote der Hausherren."
 },
 {
-"url": "https://www.basketball-world.news/videos/jena-haelt-nur-anfangs-mit-bayern-feiert-deutlichen-sieg-1282945",
+"url": "bbw:1282945",
 "title": "Jena hält nur anfangs mit: Bayern feiert deutlichen Sieg",
 "datum": "2026-12-20",
-"typ": "Article",
-"text": ""
+"typ": "VideoTeaser",
+"text": "Im Duell zwischen Science City Jena und dem FC Bayern Basketball konnten die Gäste einen nie gefährdeten Auswärtssieg einfahren. Dabei hielt das Schlusslicht nur in den ersten Minuten mit."
 },
 {
-"url": "https://www.basketball-world.news/videos/pokal-revanche-nach-overtime-bonn-schlaegt-frankfurt-1282947",
+"url": "bbw:1282947",
 "title": "Pokal-Revanche nach Overtime: Bonn schlägt Frankfurt",
 "datum": "2026-12-20",
-"typ": "Article",
-"text": ""
+"typ": "VideoTeaser",
+"text": "Die Telekom Baskets Bonn haben einen dramatischen Sieg gegen die Skyliners Frankfurt feiern können. Dabei brauchte es sogar fünf Minuten Nachschlag, um einen Sieger zu ermitteln."
 },
 {
-"url": "https://www.basketball-world.news/videos/erneut-ueber-100-punkte-alba-gewinnt-kontrolliert-gegen-vechta-1282982",
+"url": "bbw:1282982",
 "title": "Erneut über 100 Punkte: Alba gewinnt kontrolliert gegen Vechta",
 "datum": "2026-12-20",
-"typ": "Article",
-"text": ""
+"typ": "VideoTeaser",
+"text": "Alba Berlin konnte gegen Rasta Vechta einen phasenweise dominanten Heimerfolg feiern. Der Deutsche Meister führte ab der Anfangsphase und kontrollierte das Geschehen."
 },
 {
 "url": "https://www.basketball-world.news/artikel/der-24-ist-sogar-frei-giffey-aeussert-sich-zu-dichtem-bayern-spielplan-1282989",
 "title": "\"Der 24. ist sogar frei\": Giffey äußert sich zu dichtem Bayern-Spielplan",
 "datum": "2026-12-20",
 "typ": "Article",
-"text": ""
+"text": "Nach dem Sieg des FC Bayern Basketball bei Science City Jena fand der ehemalige Nationalspieler Niels Giffey deutliche Worte zum Spielplan der Bayern. Die Partie in Jena war zum wiederholten Mal in dieser Saison die dritte innerhalb einer Woche."
 },
 {
-"url": "https://www.basketball-world.news/videos/dank-starkem-schlussviertel-ulm-gewinnt-in-braunschweig-1283019",
+"url": "bbw:1283019",
 "title": "Dank starkem Schlussviertel: Ulm gewinnt in Braunschweig",
 "datum": "2026-12-20",
-"typ": "Article",
-"text": ""
-},
-{
-"url": "https://www.basketball-world.news/schlagzeilen",
-"title": "Ulm wacht spät auf und gewinnt in Braunschweig",
-"datum": "2026-12-20",
-"typ": "Article",
-"text": ""
+"typ": "VideoTeaser",
+"text": "Im Duell zwischen den Basketball Löwen Braunschweig und Ratiopharm Ulm war es lange eine enge Partie. Im letzten Viertel konnten die Schwaben allerdings davonziehen und den Sieg einfahren."
 }
 ],
 "spiele": {
@@ -6238,6 +6238,14 @@
 "comp": "NBA",
 "team": "Oklahoma City Thunder",
 "text": "11 Pkt, 5 Reb, 4 Ast, 5/6 FG, 1/2 Dreier in 30 Min."
+},
+"espn-nba-401910154": {
+"datum": "2026-12-21",
+"gs": 4.6,
+"pts": 2,
+"comp": "NBA",
+"team": "Oklahoma City Thunder",
+"text": "2 Pkt, 5 Reb, 1 Ast, 1/1 FG in 4 Min."
 }
 },
 "Sananda Fru": {
@@ -6374,6 +6382,14 @@
 "comp": "NCAA",
 "team": "Arizona State Sun Devils",
 "text": "2 Pkt, 3 Reb, 0 Ast, 1/2 FG in 14 Min."
+},
+"espn-mens-college-basketball-401917582": {
+"datum": "2026-12-21",
+"gs": 3.4,
+"pts": 2,
+"comp": "NCAA",
+"team": "Arizona State Sun Devils",
+"text": "2 Pkt, 2 Reb, 2 Ast, 1/2 FG in 5 Min."
 }
 },
 "Vincent Neugebauer": {
@@ -7363,7 +7379,8 @@
 "2026-12-17": 12,
 "2026-12-18": 15,
 "2026-12-19": 11,
-"2026-12-20": 10
+"2026-12-20": 10,
+"2026-12-21": 13
 },
 "Curry": {
 "2026-12-07": 27,
@@ -7916,7 +7933,7 @@
 "2026-12-18": 15,
 "2026-12-19": 10,
 "2026-12-20": 6,
-"2026-12-21": 4
+"2026-12-21": 5
 },
 "ProA": {
 "2026-12-08": 1,
