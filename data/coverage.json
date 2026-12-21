@@ -23747,5 +23747,69 @@
 "C": 6
 },
 "score": 27
+},
+{
+"id": "a67d07290e",
+"t": "2026-12-21T09:16:26.738680+00:00",
+"title": "Vainqueur à Atlanta, Oklahoma City fait le dos rond malgré la cascade de blessures",
+"bbw": "NBA - Isaiah Hartenstein stark bei OKC-Sieg in Atlanta - Celtics das heißeste Team der Liga",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:L'Équipe (Basket)",
+"star:Gilgeous-Alexander"
+],
+"parts": {
+"G": 8,
+"K": 15,
+"T": 16,
+"S": 9,
+"Q": 4,
+"C": 15
+},
+"score": 66
+},
+{
+"id": "6721e9792e",
+"t": "2026-12-21T09:16:26.738680+00:00",
+"title": "Isaiah Hartenstein records double-double Sunday",
+"bbw": "NBA - Isaiah Hartenstein stark bei OKC-Sieg in Atlanta - Celtics das heißeste Team der Liga",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:FantasyPros",
+"ger:Hartenstein",
+"ger:Isaiah Hartenstein"
+],
+"parts": {
+"G": 34,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 38
+},
+{
+"id": "319d5a4cff",
+"t": "2026-12-21T09:16:26.738680+00:00",
+"title": "Source: 76ers' Joel Embiid (ankle) to be reevaluated in 1 week",
+"bbw": "NBA - Philadelphia 76ers müssen vorerst auf Joel Embiid verzichten",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ESPN",
+"star:Joel Embiid"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 7,
+"Q": 9,
+"C": 15
+},
+"score": 35
 }
 ]
