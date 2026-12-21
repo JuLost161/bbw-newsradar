@@ -23532,5 +23532,27 @@
 "C": 15
 },
 "score": 50
+},
+{
+"id": "73bb17a6ea",
+"t": "2026-12-21T03:58:25.274208+00:00",
+"title": "NBA: Dritter Heimsieg für Moritz Wagner und Brooklyn",
+"bbw": "NBA: Moritz Wagner feiert mit Brooklyn Nets dritten Heimsieg gegen die Washington Wizards",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:SPORT1",
+"ger:Moritz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 36,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 6,
+"C": 0
+},
+"score": 36
 }
 ]
