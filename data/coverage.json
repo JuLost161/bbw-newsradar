@@ -24091,5 +24091,46 @@
 "C": 15
 },
 "score": 42
+},
+{
+"id": "4374686fe2",
+"t": "2026-12-21T15:10:33.429524+00:00",
+"title": "In aftermath of the Gary Trent Jr. scandal, Bucks fans stuck wondering what's left -- and if it was worth it",
+"bbw": "NBA - Harte Strafen inklusive: NBA spricht Milwaukee Bucks im Fall Gary Trent Jr. schuldig",
+"feat": [
+"comp:NBA",
+"type:Aufreger/Kurioses",
+"src:CBS Sports NBA"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 14,
+"S": 0,
+"Q": 7,
+"C": 6
+},
+"score": 33
+},
+{
+"id": "d9bcace8c2",
+"t": "2026-12-21T15:10:33.429524+00:00",
+"title": "\"Vielleicht haben wir sie unterschätzt\": Wembanyama nach der Spurs-Pleite gegen Chicago",
+"bbw": "\"Wir haben sie unterschätzt\": Wembanyama übt deutliche Selbstkritik",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:SPOX",
+"star:Wembanyama"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 8,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 25
 }
 ]
