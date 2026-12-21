@@ -23702,5 +23702,29 @@
 "C": 15
 },
 "score": 52
+},
+{
+"id": "aa1e224bd1",
+"t": "2026-12-21T07:40:12.585183+00:00",
+"title": "Hartenstein brilliert bei OKC-Sieg - Wembanyama und Stephen Curry als Sieggaranten in der NBA",
+"bbw": "NBA - Isaiah Hartenstein stark bei OKC-Sieg in Atlanta - Celtics das heißeste Team der Liga",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:SPOX",
+"ger:Hartenstein",
+"star:Wembanyama",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 32,
+"K": 15,
+"T": 8,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 49
 }
 ]
