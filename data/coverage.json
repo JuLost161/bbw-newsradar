@@ -23726,5 +23726,26 @@
 "C": 0
 },
 "score": 49
+},
+{
+"id": "788fb278e1",
+"t": "2026-12-21T08:56:17.370193+00:00",
+"title": "Evan Fournier on Victor Wembanyama: “He has a lot to learn in FIBA context”",
+"bbw": "Basketball Weltmeisterschaft: Evan Fournier über Victor Wembanyama: \"Muss noch viel lernen\"",
+"feat": [
+"comp:Nationalteams",
+"type:Meldung",
+"src:Eurohoops",
+"star:Wembanyama"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 8,
+"C": 6
+},
+"score": 27
 }
 ]
