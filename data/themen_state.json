@@ -6189,11 +6189,11 @@
 },
 "gleague-401932996": {
 "datum": "2026-12-21",
-"gs": 3.7,
+"gs": 3.6,
 "pts": 4,
 "comp": "G League",
 "team": "Greensboro Swarm",
-"text": "4 Pkt, 1 Reb, 1 Ast, 2/3 FG in 5 Min."
+"text": "4 Pkt, 5 Reb, 1 Ast, 2/5 FG, 0/1 Dreier in 10 Min."
 }
 },
 "Isaac Bonga": {
@@ -8406,7 +8406,7 @@
 "2026-12-16": 2,
 "2026-12-17": 2,
 "2026-12-18": 2,
-"2026-12-21": 5
+"2026-12-21": 10
 },
 "Andreas Obst": {
 "2026-12-13": 1,
