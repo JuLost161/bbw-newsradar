@@ -9623,6 +9623,37 @@
 "removed": null,
 "reasons": null,
 "ki": null
+},
+{
+"mid": "umg-sug-th-st-tonyparker",
+"t": 1797853871,
+"id": "th-st-tonyparker",
+"kind": "thema",
+"grade": 4,
+"label": null,
+"comment": "",
+"feat": [
+"typ:geschichte",
+"fmt:Analyse",
+"star:Tony Parker",
+"comp:EuroLeague",
+"tag:wochenende",
+"phase:hauptrunde",
+"tag:bbl",
+"phase:hauptrunde|typ:geschichte",
+"phase:hauptrunde|fmt:Analyse",
+"phase:hauptrunde|comp:EuroLeague",
+"tag:wochenende|fmt:Analyse",
+"tag:bbl|fmt:Analyse",
+"news:heiss"
+],
+"parts": {},
+"title": "Tony Parker: Einordnung der Lage",
+"score": null,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
 }
 ]
 }

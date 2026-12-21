@@ -23941,5 +23941,47 @@
 "C": 0
 },
 "score": 17
+},
+{
+"id": "5c483733a2",
+"t": "2026-12-21T11:48:10.075207+00:00",
+"title": "Neuzugang aus Tel Aviv: Bayern-Basketballer verpflichten US-Profi German",
+"bbw": "EuroLeague - Eugene German beim FC Bayern München: Welche Lücke der neue Guard füllen soll",
+"feat": [
+"comp:BBL",
+"type:Transfer offiziell",
+"src:STERN.de",
+"ger:Deutschland-Bezug"
+],
+"parts": {
+"G": 18,
+"K": 14,
+"T": 20,
+"S": 0,
+"Q": 4,
+"C": 6
+},
+"score": 29
+},
+{
+"id": "35b1079196",
+"t": "2026-12-21T11:48:10.075207+00:00",
+"title": "BBL: Müller folgt auf Wintermantel",
+"bbw": "BBL - Daniel Müller wird neuer Head of Sports, Finance & Operations und folgt auf Robert Wintermantel",
+"feat": [
+"comp:BBL",
+"type:Meldung",
+"src:SPORT1",
+"ger:BBL"
+],
+"parts": {
+"G": 22,
+"K": 14,
+"T": 4,
+"S": 0,
+"Q": 6,
+"C": 0
+},
+"score": 27
 }
 ]
