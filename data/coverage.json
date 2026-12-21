@@ -24047,5 +24047,49 @@
 "C": 15
 },
 "score": 47
+},
+{
+"id": "e173aae9df",
+"t": "2026-12-21T14:50:25.219975+00:00",
+"title": "SGA, McCain lead depleted Thunder past Hawks",
+"bbw": "\"Dann hätte ich sie ausgelacht\": Hartenstein über das Verletzungspech von OKC",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:TalkBasket",
+"star:Gilgeous-Alexander",
+"star:SGA"
+],
+"parts": {
+"G": 8,
+"K": 15,
+"T": 4,
+"S": 9,
+"Q": 5,
+"C": 15
+},
+"score": 44
+},
+{
+"id": "5b8282f49e",
+"t": "2026-12-21T14:50:25.219975+00:00",
+"title": "Teen star Flagg matches LeBron record in Dallas win",
+"bbw": "NBA - 48 Punkte: Cooper Flagg zerlegt die Chicago Bulls",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:Borneo Bulletin",
+"star:LeBron",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 4,
+"C": 15
+},
+"score": 42
 }
 ]
