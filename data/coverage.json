@@ -24467,5 +24467,26 @@
 "C": 0
 },
 "score": 26
+},
+{
+"id": "72cb90537e",
+"t": "2026-12-21T20:40:11.977939+00:00",
+"title": "Durant addresses PSG to NBA Europe rumors: “Haven’t talked to anybody”",
+"bbw": "Karriereende in Europa? Durant erteilt der NBA Europe eine Absage",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Eurohoops",
+"star:Kevin Durant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 8,
+"C": 15
+},
+"score": 47
 }
 ]
