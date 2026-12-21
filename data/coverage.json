@@ -23597,5 +23597,25 @@
 "C": 15
 },
 "score": 26
+},
+{
+"id": "093ac15d4c",
+"t": "2026-12-21T05:23:20.564295+00:00",
+"title": "Thunder 120-110 Hawks (Dec 20, 2026) Game Recap",
+"bbw": "NBA - Isaiah Hartenstein stark bei OKC-Sieg in Atlanta - Celtics das heißeste Team der Liga",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:ESPN"
+],
+"parts": {
+"G": 8,
+"K": 15,
+"T": 8,
+"S": 0,
+"Q": 9,
+"C": 15
+},
+"score": 43
 }
 ]
