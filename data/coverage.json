@@ -24255,5 +24255,27 @@
 "C": 0
 },
 "score": 31
+},
+{
+"id": "ee294ca07b",
+"t": "2026-12-21T17:40:17.842460+00:00",
+"title": "Cooper Flagg Scores 48 Points Then Mocks The Crowd",
+"bbw": "NBA - 48 Punkte: Cooper Flagg zerlegt die Chicago Bulls",
+"feat": [
+"comp:NBA",
+"type:Aufreger/Kurioses",
+"src:Yahoo Sports",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 14,
+"S": 10,
+"Q": 6,
+"C": 15
+},
+"score": 44
 }
 ]
