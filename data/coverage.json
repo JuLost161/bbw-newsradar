@@ -24277,5 +24277,48 @@
 "C": 15
 },
 "score": 44
+},
+{
+"id": "61d0395095",
+"t": "2026-12-21T18:00:25.127871+00:00",
+"title": "Thunder's Isaiah Hartenstein: Hauls in 16 rebounds in win",
+"bbw": "NBA - Isaiah Hartenstein stark bei OKC-Sieg in Atlanta - Celtics das heißeste Team der Liga",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:CBS Sports",
+"ger:Hartenstein",
+"ger:Isaiah Hartenstein"
+],
+"parts": {
+"G": 34,
+"K": 15,
+"T": 8,
+"S": 0,
+"Q": 7,
+"C": 15
+},
+"score": 45
+},
+{
+"id": "d16aead9f0",
+"t": "2026-12-21T18:00:25.127871+00:00",
+"title": "Sixers GO for BACK-TO-BACK WINS, but without Joel Embiid due to injury - Philadelphia 76ers Podcast",
+"bbw": "NBA - Philadelphia 76ers müssen vorerst auf Joel Embiid verzichten",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:12News",
+"star:Joel Embiid"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 7,
+"Q": 4,
+"C": 0
+},
+"score": 28
 }
 ]
