@@ -24234,5 +24234,26 @@
 "C": 0
 },
 "score": 27
+},
+{
+"id": "392fee14eb",
+"t": "2026-12-21T17:25:32.739248+00:00",
+"title": "Philadelphia 76ers Injury Update: New Details Emerge on Joel Embiid's Absence",
+"bbw": "NBA - Philadelphia 76ers müssen vorerst auf Joel Embiid verzichten",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:roundtable.io",
+"star:Joel Embiid"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 7,
+"Q": 4,
+"C": 0
+},
+"score": 31
 }
 ]
