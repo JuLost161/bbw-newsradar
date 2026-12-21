@@ -23661,5 +23661,46 @@
 "C": 6
 },
 "score": 28
+},
+{
+"id": "1a08a92133",
+"t": "2026-12-21T07:17:45.141547+00:00",
+"title": "Next Bucks moves revealed after major NBA salary cap scandal",
+"bbw": "NBA - Harte Strafen inklusive: NBA spricht Milwaukee Bucks im Fall Gary Trent Jr. schuldig",
+"feat": [
+"comp:NBA",
+"type:Aufreger/Kurioses",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 14,
+"S": 0,
+"Q": 8,
+"C": 15
+},
+"score": 61
+},
+{
+"id": "61cb2ba0bc",
+"t": "2026-12-21T07:17:45.141547+00:00",
+"title": "Gilgeous-Alexander e McCain trascinano Oklahoma City contro Atlanta",
+"bbw": "NBA - Isaiah Hartenstein stark bei OKC-Sieg in Atlanta - Celtics das heißeste Team der Liga",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Pianeta Basket",
+"star:Gilgeous-Alexander"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 9,
+"Q": 4,
+"C": 15
+},
+"score": 52
 }
 ]
