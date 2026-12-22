@@ -24833,5 +24833,70 @@
 "C": 0
 },
 "score": 27
+},
+{
+"id": "451673f522",
+"t": "2026-12-22T08:41:58.086321+00:00",
+"title": "Giannis does the math on Klay: “I need 35 years”",
+"bbw": "NBA - Thompson trifft 3000. Dreier: Giannis reagiert mit verrückter Rechnung",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Eurohoops",
+"star:Giannis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 8,
+"C": 0
+},
+"score": 32
+},
+{
+"id": "8dd7c906e4",
+"t": "2026-12-22T08:41:58.086321+00:00",
+"title": "Doncic trascina i Lakers, Giannis e Thompson da record lanciano Miami. Phila e New York ko",
+"bbw": "NBA - Thompson trifft 3000. Dreier: Giannis reagiert mit verrückter Rechnung",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:La Gazzetta dello Sport",
+"star:Doncic",
+"star:Dončić",
+"star:Giannis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 32
+},
+{
+"id": "0cfb8fc201",
+"t": "2026-12-22T08:41:58.086321+00:00",
+"title": "Kevin Durant « choqué et attristé » après la rupture de son contrat à vie avec Nike",
+"bbw": "NBA - Kevin Durant: Nike beendet Vertrag auf Lebenszeit wegen Jugendliga-Investment",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:L'Équipe (Basket)",
+"star:Kevin Durant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 29
 }
 ]
