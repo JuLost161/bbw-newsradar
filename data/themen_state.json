@@ -6101,7 +6101,7 @@
 "pts": 10,
 "comp": "NBA",
 "team": "Orlando Magic",
-"text": "10 Pkt, 4 Reb, 2 Ast, 4/10 FG, 2/6 Dreier in 24 Min."
+"text": "10 Pkt, 4 Reb, 2 Ast, 4/10 FG, 2/6 Dreier in 26 Min."
 }
 },
 "Franz Wagner": {
@@ -7311,7 +7311,7 @@
 },
 "espn-nba-401910159": {
 "datum": "2026-12-22",
-"gs": 5.8,
+"gs": 4.8,
 "pts": 7,
 "comp": "NBA",
 "team": "Charlotte Hornets",
@@ -7609,7 +7609,7 @@
 "2026-12-19": 5,
 "2026-12-20": 1,
 "2026-12-21": 4,
-"2026-12-22": 7
+"2026-12-22": 8
 },
 "DBBL": {
 "2026-12-07": 2,
