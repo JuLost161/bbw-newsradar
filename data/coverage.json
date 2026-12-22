@@ -25597,5 +25597,47 @@
 "C": 6
 },
 "score": 35
+},
+{
+"id": "a3a64d23cf",
+"t": "2026-12-22T22:22:34.736149+00:00",
+"title": "Was Mavericks' Cooper Flagg the Best Teenager in NBA History?",
+"bbw": "NBA - Cooper Flagg stellt LeBron James in den Schatten: Die Teenager mit den meisten 40-Punkte-Spielen",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:Sports Illustrated",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 4,
+"C": 6
+},
+"score": 34
+},
+{
+"id": "3ee1b369f1",
+"t": "2026-12-22T22:22:34.736149+00:00",
+"title": "Virtus ties club's EuroLeague scoring record in thrilling win over Real Madrid",
+"bbw": "LIVE! Bologna vor Überraschung gegen Real? Barcelona dreht Spiel, Scariolo gewinn bei Hapoel-Debüt",
+"feat": [
+"comp:EuroLeague",
+"type:Rekord",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 12,
+"S": 0,
+"Q": 8,
+"C": 15
+},
+"score": 32
 }
 ]
