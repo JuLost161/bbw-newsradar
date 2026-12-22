@@ -7315,7 +7315,7 @@
 "pts": 3,
 "comp": "NBA",
 "team": "Charlotte Hornets",
-"text": "3 Pkt, 2 Reb, 1 Ast, 1/5 FG, 1/2 Dreier in 10 Min."
+"text": "3 Pkt, 2 Reb, 1 Ast, 1/5 FG, 1/2 Dreier in 11 Min."
 }
 },
 "Ismet Akpinar": {
@@ -7446,6 +7446,14 @@
 "comp": "NBA",
 "team": "Brooklyn Nets",
 "text": "5 Pkt, 6 Reb, 4 Ast, 2/7 FG, 0/1 Dreier in 13 Min."
+},
+"espn-nba-401910162": {
+"datum": "2026-12-22",
+"gs": 1.0,
+"pts": 0,
+"comp": "NBA",
+"team": "Brooklyn Nets",
+"text": "0 Pkt, 1 Reb, 1 Ast, 0/0 FG in 2 Min."
 }
 }
 },
