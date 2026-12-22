@@ -24634,5 +24634,69 @@
 "C": 15
 },
 "score": 42
+},
+{
+"id": "347396d517",
+"t": "2026-12-22T07:01:02.626235+00:00",
+"title": "Euroleague : le Bayern Munich recrute Eugene German",
+"bbw": "Welche Lücke German bei den Bayern füllen soll - und welche eher nicht",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:BasketEurope.com",
+"ger:Bayern Munich",
+"ger:Deutschland-Bezug"
+],
+"parts": {
+"G": 30,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 29
+},
+{
+"id": "c39d8a5bb4",
+"t": "2026-12-22T07:01:02.626235+00:00",
+"title": "Kevin Durant's Stunning Nike Split Comes With a Fascinating LeBron James Twist",
+"bbw": "NBA - Kevin Durant: Nike beendet Vertrag auf Lebenszeit wegen Jugendliga-Investment",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yahoo Sports",
+"star:LeBron",
+"star:Kevin Durant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 6,
+"C": 10
+},
+"score": 25
+},
+{
+"id": "ebd3a4a3eb",
+"t": "2026-12-22T07:01:02.626235+00:00",
+"title": "NBA Europe, ecco i club di EuroLeague interessati. Le prime franchigie a gennaio 2027?",
+"bbw": "Drohender Aderlass für die EuroLeague: Diese Teams bekennen sich offenbar zur NBA",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:Pianeta Basket"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 22
 }
 ]
