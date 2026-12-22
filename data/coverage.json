@@ -25639,5 +25639,174 @@
 "C": 15
 },
 "score": 32
+},
+{
+"id": "0f2ef30c69",
+"t": "2026-12-22T22:43:03.436449+00:00",
+"title": "L’Unipol Hall è un fortino: la Virtus batte il Real Madrid 113-105",
+"bbw": "Highlights von Bayern München - Olympiakos Piräus",
+"feat": [
+"comp:EuroLeague",
+"type:Spiel",
+"src:Sportando",
+"ger:Bayern Munich"
+],
+"parts": {
+"G": 30,
+"K": 11,
+"T": 8,
+"S": 0,
+"Q": 7,
+"C": 15
+},
+"score": 52
+},
+{
+"id": "b5017bfa30",
+"t": "2026-12-22T22:43:03.436449+00:00",
+"title": "Kevin Durant's attorney slams Nike's decision, saying shoe giant must explain why it terminated deal",
+"bbw": "\"Herzzerreißend für meine Familie und mich\": So reagiert Durant auf das Nike-Aus",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:WWAYTV3",
+"star:Kevin Durant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 8,
+"Q": 4,
+"C": 15
+},
+"score": 52
+},
+{
+"id": "a07183e7b9",
+"t": "2026-12-22T22:43:03.436449+00:00",
+"title": "Doncic bringt Journalisten mit Wortwitz zum Lachen",
+"bbw": "Doncic sorgt für Lacher: \"Haben gebraucht, um den Witz zu verstehen\"",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:SPORT1",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 6,
+"C": 10
+},
+"score": 51
+},
+{
+"id": "c81374ec97",
+"t": "2026-12-22T22:43:03.436449+00:00",
+"title": "NBA Europe : Pour l'instant, Kevin Durant n'est pas impliqué dans la création d'une franchise pour le PSG",
+"bbw": "Karriereende in Europa? Durant erteilt der NBA Europe eine Absage",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BasketEurope.com",
+"star:Kevin Durant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 29
+},
+{
+"id": "6e39e79611",
+"t": "2026-12-22T22:43:03.436449+00:00",
+"title": "Virtus Bologna, Mumbrú: «I tifosi meritano questa vittoria. Sono orgoglioso di essere qui»",
+"bbw": "Fenerbahce gewinnt Derby - Scariolo gewinnt bei Hapoel-Debüt, Mumbru überrascht Real",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:Pianeta Basket",
+"ger:Mumbru"
+],
+"parts": {
+"G": 30,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 28
+},
+{
+"id": "9bb01be871",
+"t": "2026-12-22T22:43:03.436449+00:00",
+"title": "Kevin Durant ‘shocked and saddened’ as Nike terminates partnership",
+"bbw": "\"Herzzerreißend für meine Familie und mich\": So reagiert Durant auf das Nike-Aus",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Eurohoops",
+"star:Kevin Durant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 8,
+"C": 10
+},
+"score": 26
+},
+{
+"id": "dc702ebb57",
+"t": "2026-12-22T22:43:03.436449+00:00",
+"title": "Cooper Flagg Drops 48 POINTS in His FINAL Game as a Teenager! | Every Bucket vs. Bulls",
+"bbw": "Flagg stellt LeBron in den Schatten: Die Teenager mit den meisten 40-Punkte-Spielen",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BVM Sports",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 25
+},
+{
+"id": "b8a831a517",
+"t": "2026-12-22T22:43:03.436449+00:00",
+"title": "L'Olympiacos travolge il Bayern Monaco e chiude il girone d'andata in vetta",
+"bbw": "Highlights von Bayern München - Olympiakos Piräus",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:Pianeta Basket"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 22
 }
 ]
