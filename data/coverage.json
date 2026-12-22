@@ -24611,5 +24611,28 @@
 "C": 0
 },
 "score": 20
+},
+{
+"id": "f903797cdb",
+"t": "2026-12-22T06:40:54.747688+00:00",
+"title": "Kevin Durant ‘shocked’ by Nike terminating lifetime contract over rival U18 league",
+"bbw": "NBA - Kevin Durant: Nike beendet Vertrag auf Lebenszeit wegen Jugendliga-Investment",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Athletic",
+"star:LeBron",
+"star:Kevin Durant",
+"star:Michael Jordan"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 10,
+"C": 15
+},
+"score": 42
 }
 ]
