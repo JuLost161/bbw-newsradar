@@ -25048,5 +25048,70 @@
 "C": 15
 },
 "score": 59
+},
+{
+"id": "71d03cff1c",
+"t": "2026-12-22T10:05:56.102267+00:00",
+"title": "Heat's Klay Thompson reaches 3,000 career 3-pointers",
+"bbw": "Thompson trifft 3000. Dreier: Giannis reagiert mit verrückter Rechnung",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ESPN"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 9,
+"C": 15
+},
+"score": 44
+},
+{
+"id": "974ab80a89",
+"t": "2026-12-22T10:05:56.102267+00:00",
+"title": "Giannis Antetokounmpo, estrella NBA: “Tengo que jugar 37 años para llegar a los 3.000 triples de Klay Thompson, lo que es una locura”",
+"bbw": "Thompson trifft 3000. Dreier: Giannis reagiert mit verrückter Rechnung",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Mundo Deportivo (Baloncesto)",
+"star:Stephen Curry",
+"star:Curry",
+"star:Giannis",
+"star:James Harden"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 5,
+"C": 0
+},
+"score": 30
+},
+{
+"id": "19802d7d92",
+"t": "2026-12-22T10:05:56.102267+00:00",
+"title": "Giannis Antetokounmpo on Klay Thompson: ‘I love playing with Mr. 3000’",
+"bbw": "Thompson trifft 3000. Dreier: Giannis reagiert mit verrückter Rechnung",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:TalkBasket",
+"star:Giannis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 5,
+"C": 0
+},
+"score": 27
 }
 ]
