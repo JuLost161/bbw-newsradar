@@ -25216,5 +25216,89 @@
 "C": 0
 },
 "score": 31
+},
+{
+"id": "4f93dc5855",
+"t": "2026-12-22T13:07:39.229221+00:00",
+"title": "Doncic : «Oui, je prends souvent des step backs»",
+"bbw": "Doncic sorgt für Lacher: \"Haben gebraucht, um den Witz zu verstehen\"",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:L'Équipe (Basket)",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 6
+},
+"score": 54
+},
+{
+"id": "c1ef3867d5",
+"t": "2026-12-22T13:07:39.229221+00:00",
+"title": "Adebayo, Antetokounmpo each score 24, Thompson makes milestone 3 and Heat hold off Bulls 128-122",
+"bbw": "Thompson trifft 3000. Dreier: Giannis reagiert mit verrückter Rechnung",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:theScore"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 6,
+"C": 15
+},
+"score": 43
+},
+{
+"id": "2abe066136",
+"t": "2026-12-22T13:07:39.229221+00:00",
+"title": "Magic's Tristan da Silva: Goes for 13 points in victory",
+"bbw": "Kantersieg für da Silva und Magic - Doncic überragt bei knappem Lakers-Sieg",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:CBS Sports",
+"ger:Tristan da Silva",
+"ger:da Silva"
+],
+"parts": {
+"G": 34,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 6
+},
+"score": 37
+},
+{
+"id": "60bf369c05",
+"t": "2026-12-22T13:07:39.229221+00:00",
+"title": "Trade Notes: Kyrie, AD, H. Jones, Trail Blazers",
+"bbw": "Trade-Zeichen verdichten sich: Diese Teams gelten als Anwärter auf einen Irving-Deal",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Hoops Rumors"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 0
+},
+"score": 20
 }
 ]
