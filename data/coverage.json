@@ -24898,5 +24898,47 @@
 "C": 0
 },
 "score": 29
+},
+{
+"id": "55095e0405",
+"t": "2026-12-22T09:05:05.489850+00:00",
+"title": "Nike cuts ties with Durant, in talks with LeBron over competing youth circuit - via @ESPN App",
+"bbw": "\"Herzzerreißend für meine Familie und mich\": So reagiert Durant auf das Nike-Aus",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Shams Charania (via Bluesky)",
+"star:LeBron"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 10,
+"C": 15
+},
+"score": 65
+},
+{
+"id": "56fc31ab42",
+"t": "2026-12-22T09:05:05.489850+00:00",
+"title": "Kevin Durant ends silence on Nike terminating their lifetime contract",
+"bbw": "\"Herzzerreißend für meine Familie und mich\": So reagiert Durant auf das Nike-Aus",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BasketNews.com",
+"star:Kevin Durant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 8,
+"C": 0
+},
+"score": 28
 }
 ]
