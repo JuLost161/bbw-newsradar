@@ -6094,6 +6094,14 @@
 "comp": "NBA",
 "team": "Orlando Magic",
 "text": "17 Pkt, 4 Reb, 2 Ast, 5/12 FG, 3/9 Dreier in 36 Min."
+},
+"espn-nba-401910161": {
+"datum": "2026-12-22",
+"gs": 5.0,
+"pts": 6,
+"comp": "NBA",
+"team": "Orlando Magic",
+"text": "6 Pkt, 1 Reb, 0 Ast, 2/3 FG, 2/3 Dreier in 4 Min."
 }
 },
 "Franz Wagner": {
@@ -6980,6 +6988,14 @@
 "comp": "NCAA",
 "team": "Richmond Spiders",
 "text": "13 Pkt, 5 Reb, 1 Ast, 6/8 FG in 35 Min."
+},
+"espn-mens-college-basketball-401911247": {
+"datum": "2026-12-22",
+"gs": 4.1,
+"pts": 0,
+"comp": "NCAA",
+"team": "Richmond Spiders",
+"text": "0 Pkt, 3 Reb, 4 Ast, 0/0 FG in 6 Min."
 }
 },
 "Nolan Adekunle": {
@@ -7551,7 +7567,7 @@
 "2026-12-19": 29,
 "2026-12-20": 22,
 "2026-12-21": 15,
-"2026-12-22": 4
+"2026-12-22": 5
 },
 "Jalen Brunson": {
 "2026-12-07": 5,
@@ -7569,7 +7585,7 @@
 "2026-12-19": 5,
 "2026-12-20": 1,
 "2026-12-21": 4,
-"2026-12-22": 5
+"2026-12-22": 6
 },
 "DBBL": {
 "2026-12-07": 2,
@@ -7684,7 +7700,7 @@
 "2026-12-19": 1,
 "2026-12-20": 12,
 "2026-12-21": 21,
-"2026-12-22": 6
+"2026-12-22": 9
 },
 "Wembanyama": {
 "2026-12-07": 6,
