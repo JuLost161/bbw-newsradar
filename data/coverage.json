@@ -25366,5 +25366,48 @@
 "C": 10
 },
 "score": 28
+},
+{
+"id": "86bcb18e39",
+"t": "2026-12-22T16:08:42.353643+00:00",
+"title": "Nike's Kevin Durant ultimatum revealed, LeBron and Banchero's futures clarified",
+"bbw": "\"Herzzerreißend für meine Familie und mich\": So reagiert Durant auf das Nike-Aus",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BasketNews.com",
+"star:LeBron",
+"star:Kevin Durant",
+"star:Banchero"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 8,
+"C": 15
+},
+"score": 40
+},
+{
+"id": "8605c7d9fd",
+"t": "2026-12-22T16:08:42.353643+00:00",
+"title": "Bucks Notes: Trent, Turner, Jenkins, Horst",
+"bbw": "NBA - Milwaukee Bucks nach der Strafe im Fall Gary Trent Jr.: Das bittere Ende der Ära Giannis Antetokounmpo",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Hoops Rumors"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 0
+},
+"score": 27
 }
 ]
