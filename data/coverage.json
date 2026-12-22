@@ -24698,5 +24698,26 @@
 "C": 0
 },
 "score": 22
+},
+{
+"id": "41be1ab58f",
+"t": "2026-12-22T07:21:24.544532+00:00",
+"title": "Nike ends partnership with Kevin Durant, who points to investment in youth basketball league as inciting issue",
+"bbw": "NBA - Kevin Durant: Nike beendet Vertrag auf Lebenszeit wegen Jugendliga-Investment",
+"feat": [
+"comp:NBA",
+"type:Kontroverse",
+"src:Yahoo Sports",
+"star:Kevin Durant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 6,
+"C": 6
+},
+"score": 35
 }
 ]
