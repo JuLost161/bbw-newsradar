@@ -6097,11 +6097,11 @@
 },
 "espn-nba-401910161": {
 "datum": "2026-12-22",
-"gs": 5.9,
+"gs": 5.5,
 "pts": 8,
 "comp": "NBA",
 "team": "Orlando Magic",
-"text": "8 Pkt, 2 Reb, 0 Ast, 3/7 FG, 2/5 Dreier in 13 Min."
+"text": "8 Pkt, 2 Reb, 0 Ast, 3/7 FG, 2/5 Dreier in 17 Min."
 }
 },
 "Franz Wagner": {
@@ -6991,11 +6991,11 @@
 },
 "espn-mens-college-basketball-401911247": {
 "datum": "2026-12-22",
-"gs": 6.5,
-"pts": 4,
+"gs": 10.5,
+"pts": 7,
 "comp": "NCAA",
 "team": "Richmond Spiders",
-"text": "4 Pkt, 4 Reb, 5 Ast, 2/4 FG, 0/1 Dreier in 14 Min."
+"text": "7 Pkt, 6 Reb, 8 Ast, 3/6 FG, 1/2 Dreier in 20 Min."
 }
 },
 "Nolan Adekunle": {
@@ -7241,7 +7241,7 @@
 "pts": 2,
 "comp": "NBA",
 "team": "Charlotte Hornets",
-"text": "2 Pkt, 0 Reb, 2 Ast, 1/2 FG in 5 Min."
+"text": "2 Pkt, 0 Reb, 2 Ast, 1/2 FG in 6 Min."
 }
 },
 "Christian Anderson": {
@@ -7315,7 +7315,7 @@
 "pts": 3,
 "comp": "NBA",
 "team": "Charlotte Hornets",
-"text": "3 Pkt, 2 Reb, 1 Ast, 1/5 FG, 1/2 Dreier in 11 Min."
+"text": "3 Pkt, 2 Reb, 1 Ast, 1/5 FG, 1/2 Dreier in 12 Min."
 }
 },
 "Ismet Akpinar": {
@@ -7449,11 +7449,11 @@
 },
 "espn-nba-401910162": {
 "datum": "2026-12-22",
-"gs": 1.0,
-"pts": 0,
+"gs": 4.9,
+"pts": 6,
 "comp": "NBA",
 "team": "Brooklyn Nets",
-"text": "0 Pkt, 1 Reb, 1 Ast, 0/0 FG in 2 Min."
+"text": "6 Pkt, 2 Reb, 2 Ast, 2/5 FG, 2/3 Dreier in 7 Min."
 }
 }
 },
@@ -7835,7 +7835,7 @@
 "2026-12-19": 10,
 "2026-12-20": 3,
 "2026-12-21": 5,
-"2026-12-22": 6
+"2026-12-22": 7
 },
 "Trade-Deadline": {
 "2026-12-07": 3,
@@ -7853,7 +7853,7 @@
 "2026-12-19": 10,
 "2026-12-20": 3,
 "2026-12-21": 5,
-"2026-12-22": 6
+"2026-12-22": 7
 },
 "All-Star": {
 "2026-12-07": 3,
