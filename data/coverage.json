@@ -25808,5 +25808,133 @@
 "C": 0
 },
 "score": 22
+},
+{
+"id": "99a5024f48",
+"t": "2026-12-22T23:02:47.866743+00:00",
+"title": "Cooper Flagg Sets NBA Teenage Records as LeBron Praises His Rise",
+"bbw": "NBA - Cooper Flagg stellt LeBron James in den Schatten: Die Teenager mit den meisten 40-Punkte-Spielen",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:Limapagi",
+"star:LeBron",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 4,
+"C": 6
+},
+"score": 34
+},
+{
+"id": "f20be62874",
+"t": "2026-12-22T23:02:47.866743+00:00",
+"title": "Virtus Bologna vs Real Madrid 2026-12-22 19:30 | EuroLeague",
+"bbw": "LIVE! Bologna vor Überraschung gegen Real? Barcelona dreht Spiel, Scariolo gewinn bei Hapoel-Debüt",
+"feat": [
+"comp:EuroLeague",
+"type:Spiel",
+"src:EuroLeague Basketball",
+"ger:Bayern Munich"
+],
+"parts": {
+"G": 30,
+"K": 11,
+"T": 8,
+"S": 0,
+"Q": 9,
+"C": 15
+},
+"score": 33
+},
+{
+"id": "684634206d",
+"t": "2026-12-22T23:02:47.866743+00:00",
+"title": "Le Real Madrid rechute en Euroligue, sur le terrain de la Virtus Bologne, l'Olympiakos déroule chez le Bayern Munich",
+"bbw": "Olympiakos dominiert nach Belieben: Bayern kassieren nächste bittere Heimpleite",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:L'Équipe (Basket)",
+"ger:Bayern Munich"
+],
+"parts": {
+"G": 30,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 33
+},
+{
+"id": "6247cebf4f",
+"t": "2026-12-22T23:02:47.866743+00:00",
+"title": "Cooper Flagg Caps Teen Years With Historic 48-Point Game",
+"bbw": "NBA - Cooper Flagg stellt LeBron James in den Schatten: Die Teenager mit den meisten 40-Punkte-Spielen",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:cwibc.co.id",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 31
+},
+{
+"id": "83aaf4f6d6",
+"t": "2026-12-22T23:02:47.866743+00:00",
+"title": "Joel Embiid ankle injury exposes Sixers’ razor-thin margin",
+"bbw": "NBA - Philadelphia 76ers müssen vorerst auf Joel Embiid verzichten",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Lyndy's Sports Annuals",
+"star:Joel Embiid"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 7,
+"Q": 4,
+"C": 0
+},
+"score": 28
+},
+{
+"id": "d437f05b22",
+"t": "2026-12-22T23:02:47.866743+00:00",
+"title": "Bucks fire general manager after Gary Trent Jr. NBA punishment",
+"bbw": "NBA - Milwaukee Bucks nach der Strafe im Fall Gary Trent Jr.: Das bittere Ende der Ära Giannis Antetokounmpo",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 0
+},
+"score": 28
 }
 ]

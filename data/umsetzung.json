@@ -57,7 +57,6 @@
 },
 "th-tm-ldlcasvelvilleurba-kr": {
 "tage": [
-"2026-12-13",
 "2026-12-14",
 "2026-12-15",
 "2026-12-16",
@@ -66,7 +65,8 @@
 "2026-12-19",
 "2026-12-20",
 "2026-12-21",
-"2026-12-22"
+"2026-12-22",
+"2026-12-23"
 ],
 "feat": [
 "typ:team",
@@ -363,7 +363,6 @@
 },
 "th-st-nbaeurope": {
 "tage": [
-"2026-12-12",
 "2026-12-13",
 "2026-12-15",
 "2026-12-16",
@@ -372,7 +371,8 @@
 "2026-12-19",
 "2026-12-20",
 "2026-12-21",
-"2026-12-22"
+"2026-12-22",
+"2026-12-23"
 ],
 "feat": [
 "typ:geschichte",
@@ -384,7 +384,6 @@
 },
 "th-sl-1207395": {
 "tage": [
-"2026-12-13",
 "2026-12-14",
 "2026-12-15",
 "2026-12-16",
@@ -393,7 +392,8 @@
 "2026-12-19",
 "2026-12-20",
 "2026-12-21",
-"2026-12-22"
+"2026-12-22",
+"2026-12-23"
 ],
 "feat": [
 "typ:slide",
@@ -405,7 +405,6 @@
 },
 "th-mathieugrujicic-int": {
 "tage": [
-"2026-12-11",
 "2026-12-12",
 "2026-12-13",
 "2026-12-16",
@@ -414,7 +413,8 @@
 "2026-12-19",
 "2026-12-20",
 "2026-12-21",
-"2026-12-22"
+"2026-12-22",
+"2026-12-23"
 ],
 "feat": [
 "typ:person",
@@ -441,7 +441,6 @@
 },
 "th-hannessteinbach-ana": {
 "tage": [
-"2026-12-13",
 "2026-12-14",
 "2026-12-15",
 "2026-12-16",
@@ -450,7 +449,8 @@
 "2026-12-19",
 "2026-12-20",
 "2026-12-21",
-"2026-12-22"
+"2026-12-22",
+"2026-12-23"
 ],
 "feat": [
 "typ:person",
@@ -561,7 +561,6 @@
 },
 "th-st-expansion": {
 "tage": [
-"2026-12-11",
 "2026-12-12",
 "2026-12-13",
 "2026-12-16",
@@ -570,7 +569,8 @@
 "2026-12-19",
 "2026-12-20",
 "2026-12-21",
-"2026-12-22"
+"2026-12-22",
+"2026-12-23"
 ],
 "feat": [
 "typ:geschichte",
@@ -728,7 +728,6 @@
 },
 "th-tm-bostonceltics-we": {
 "tage": [
-"2026-12-13",
 "2026-12-14",
 "2026-12-15",
 "2026-12-16",
@@ -737,7 +736,8 @@
 "2026-12-19",
 "2026-12-20",
 "2026-12-21",
-"2026-12-22"
+"2026-12-22",
+"2026-12-23"
 ],
 "feat": [
 "typ:team",
@@ -898,7 +898,6 @@
 },
 "th-ni-rookies": {
 "tage": [
-"2026-12-11",
 "2026-12-13",
 "2026-12-14",
 "2026-12-15",
@@ -907,7 +906,8 @@
 "2026-12-18",
 "2026-12-19",
 "2026-12-20",
-"2026-12-22"
+"2026-12-22",
+"2026-12-23"
 ],
 "feat": [
 "typ:slide",
@@ -1089,7 +1089,8 @@
 "2026-12-16",
 "2026-12-17",
 "2026-12-21",
-"2026-12-22"
+"2026-12-22",
+"2026-12-23"
 ],
 "feat": [
 "typ:person",
@@ -1407,7 +1408,6 @@
 },
 "th-sl-1259023": {
 "tage": [
-"2026-12-13",
 "2026-12-14",
 "2026-12-15",
 "2026-12-16",
@@ -1416,7 +1416,8 @@
 "2026-12-19",
 "2026-12-20",
 "2026-12-21",
-"2026-12-22"
+"2026-12-22",
+"2026-12-23"
 ],
 "feat": [
 "typ:slide",
@@ -1459,7 +1460,8 @@
 "2026-12-12",
 "2026-12-13",
 "2026-12-16",
-"2026-12-21"
+"2026-12-21",
+"2026-12-23"
 ],
 "feat": [
 "typ:geschichte",
@@ -1574,7 +1576,8 @@
 "2026-12-13",
 "2026-12-14",
 "2026-12-21",
-"2026-12-22"
+"2026-12-22",
+"2026-12-23"
 ],
 "feat": [
 "typ:geschichte",
@@ -1759,7 +1762,8 @@
 "2026-12-19",
 "2026-12-20",
 "2026-12-21",
-"2026-12-22"
+"2026-12-22",
+"2026-12-23"
 ],
 "feat": [
 "typ:geschichte",
@@ -1988,7 +1992,8 @@
 "2026-12-19",
 "2026-12-20",
 "2026-12-21",
-"2026-12-22"
+"2026-12-22",
+"2026-12-23"
 ],
 "feat": [
 "typ:team",
@@ -2100,7 +2105,8 @@
 "2026-12-19",
 "2026-12-20",
 "2026-12-21",
-"2026-12-22"
+"2026-12-22",
+"2026-12-23"
 ],
 "feat": [
 "typ:geschichte",
@@ -2188,7 +2194,8 @@
 "2026-12-19",
 "2026-12-20",
 "2026-12-21",
-"2026-12-22"
+"2026-12-22",
+"2026-12-23"
 ],
 "feat": [
 "typ:slide",
@@ -2318,7 +2325,8 @@
 "2026-12-19",
 "2026-12-20",
 "2026-12-21",
-"2026-12-22"
+"2026-12-22",
+"2026-12-23"
 ],
 "feat": [
 "typ:geschichte",
@@ -2341,7 +2349,8 @@
 "2026-12-19",
 "2026-12-20",
 "2026-12-21",
-"2026-12-22"
+"2026-12-22",
+"2026-12-23"
 ],
 "feat": [
 "typ:person",
@@ -2365,7 +2374,8 @@
 "2026-12-19",
 "2026-12-20",
 "2026-12-21",
-"2026-12-22"
+"2026-12-22",
+"2026-12-23"
 ],
 "feat": [
 "typ:team",
@@ -2461,7 +2471,8 @@
 "2026-12-19",
 "2026-12-20",
 "2026-12-21",
-"2026-12-22"
+"2026-12-22",
+"2026-12-23"
 ],
 "feat": [
 "typ:slide",
@@ -2734,7 +2745,8 @@
 "2026-12-19",
 "2026-12-20",
 "2026-12-21",
-"2026-12-22"
+"2026-12-22",
+"2026-12-23"
 ],
 "feat": [
 "typ:slide",
@@ -2999,7 +3011,8 @@
 "th-st-halloffame": {
 "tage": [
 "2026-12-21",
-"2026-12-22"
+"2026-12-22",
+"2026-12-23"
 ],
 "feat": [
 "typ:geschichte",
@@ -3110,7 +3123,8 @@
 },
 "th-ni-kigiannisvorheatce": {
 "tage": [
-"2026-12-22"
+"2026-12-22",
+"2026-12-23"
 ],
 "feat": [
 "typ:slide",
@@ -3131,7 +3145,8 @@
 },
 "th-ni-kireavesundtatumau": {
 "tage": [
-"2026-12-22"
+"2026-12-22",
+"2026-12-23"
 ],
 "feat": [
 "typ:slide",
@@ -3152,7 +3167,8 @@
 },
 "th-ni-kimessinainvirtush": {
 "tage": [
-"2026-12-22"
+"2026-12-22",
+"2026-12-23"
 ],
 "feat": [
 "typ:slide",
@@ -3172,7 +3188,8 @@
 },
 "th-ni-kiparkerginobilime": {
 "tage": [
-"2026-12-22"
+"2026-12-22",
+"2026-12-23"
 ],
 "feat": [
 "typ:slide",
@@ -3187,6 +3204,25 @@
 "tag:euroleague|fmt:Slide"
 ],
 "titel": "Parker, Ginóbili, Melo: Die NBA-Stars in der FIBA Hall of Fame"
+},
+"th-tm-virtusbologna-we": {
+"tage": [
+"2026-12-23"
+],
+"feat": [
+"typ:team",
+"fmt:Analyse",
+"team:Virtus Bologna",
+"comp:EuroLeague",
+"lage:wende",
+"tag:werktag",
+"phase:hauptrunde",
+"phase:hauptrunde|typ:team",
+"phase:hauptrunde|fmt:Analyse",
+"phase:hauptrunde|comp:EuroLeague",
+"news:heiss"
+],
+"titel": "Wie Virtus Bologna aus der Krise fand"
 }
 },
 "quote": {
@@ -3269,7 +3305,7 @@
 "typ:team",
 "fmt:Analyse"
 ],
-"t": 1797979930
+"t": 1797980782
 },
 "wk50-01": {
 "k": "erschienen",
@@ -3278,7 +3314,7 @@
 "typ:team",
 "fmt:Feature"
 ],
-"t": 1797979930
+"t": 1797980782
 },
 "wk50-02": {
 "k": "erschienen",
@@ -3287,7 +3323,7 @@
 "typ:team",
 "fmt:Feature"
 ],
-"t": 1797979930
+"t": 1797980782
 },
 "wk50-03": {
 "k": "erschienen",
@@ -3297,7 +3333,7 @@
 "fmt:Slide",
 "fmt:Slide-Update"
 ],
-"t": 1797979930
+"t": 1797980782
 },
 "wk50-04": {
 "k": "erschienen",
@@ -3306,7 +3342,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1797979930
+"t": 1797980782
 },
 "wk50-06": {
 "k": "erschienen",
@@ -3316,7 +3352,7 @@
 "fmt:Slide",
 "fmt:Slide-Update"
 ],
-"t": 1797979930
+"t": 1797980782
 },
 "wk50-07": {
 "k": "erschienen",
@@ -3325,7 +3361,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1797979930
+"t": 1797980782
 },
 "wk50-09": {
 "k": "erschienen",
@@ -3334,7 +3370,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1797979930
+"t": 1797980782
 },
 "wk50-05": {
 "k": "erschienen",
@@ -3343,7 +3379,7 @@
 "typ:geschichte",
 "fmt:Analyse"
 ],
-"t": 1797979930
+"t": 1797980782
 },
 "wk50-08": {
 "k": "liegen geblieben",
@@ -3352,7 +3388,7 @@
 "typ:person",
 "fmt:Kommentar"
 ],
-"t": 1797979930
+"t": 1797980782
 },
 "wk50-14": {
 "k": "erschienen",
@@ -3361,7 +3397,7 @@
 "typ:team",
 "fmt:Analyse"
 ],
-"t": 1797979930
+"t": 1797980782
 },
 "wk50-10": {
 "k": "liegen geblieben",
@@ -3370,7 +3406,7 @@
 "typ:team",
 "fmt:Analyse"
 ],
-"t": 1797979930
+"t": 1797980782
 },
 "wk50-11": {
 "k": "liegen geblieben",
@@ -3379,7 +3415,7 @@
 "typ:person",
 "fmt:Feature"
 ],
-"t": 1797979930
+"t": 1797980782
 },
 "wk50-12": {
 "k": "liegen geblieben",
@@ -3388,7 +3424,7 @@
 "typ:slide",
 "fmt:Slide"
 ],
-"t": 1797979930
+"t": 1797980782
 },
 "wk50-13": {
 "k": "liegen geblieben",
@@ -3397,7 +3433,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1797979930
+"t": 1797980782
 },
 "wk50-15": {
 "k": "liegen geblieben",
@@ -3406,7 +3442,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1797979930
+"t": 1797980782
 },
 "wk50-16": {
 "k": "liegen geblieben",
@@ -3415,7 +3451,7 @@
 "typ:person",
 "fmt:Feature"
 ],
-"t": 1797979930
+"t": 1797980782
 },
 "wk50-17": {
 "k": "liegen geblieben",
@@ -3424,7 +3460,7 @@
 "typ:slide",
 "fmt:Slide"
 ],
-"t": 1797979930
+"t": 1797980782
 },
 "auto-seo-el-E2026-153": {
 "k": "liegen geblieben",
@@ -3434,7 +3470,7 @@
 "comp:EuroLeague",
 "typ:team"
 ],
-"t": 1797979930
+"t": 1797980782
 },
 "wk50-18": {
 "k": "liegen geblieben",
@@ -3443,7 +3479,7 @@
 "typ:person",
 "fmt:Feature"
 ],
-"t": 1797979930
+"t": 1797980782
 },
 "wk50-20": {
 "k": "liegen geblieben",
@@ -3452,7 +3488,7 @@
 "typ:team",
 "fmt:Feature"
 ],
-"t": 1797979930
+"t": 1797980782
 },
 "wk50-21": {
 "k": "liegen geblieben",
@@ -3461,7 +3497,7 @@
 "typ:person",
 "fmt:Feature"
 ],
-"t": 1797979930
+"t": 1797980782
 },
 "wk50-22": {
 "k": "liegen geblieben",
@@ -3470,7 +3506,7 @@
 "typ:slide",
 "fmt:Slide"
 ],
-"t": 1797979930
+"t": 1797980782
 },
 "auto-nd-el-E2026-153": {
 "k": "liegen geblieben",
@@ -3480,7 +3516,7 @@
 "comp:EuroLeague",
 "typ:team"
 ],
-"t": 1797979930
+"t": 1797980782
 },
 "wk50-23": {
 "k": "liegen geblieben",
@@ -3489,7 +3525,7 @@
 "typ:slide",
 "fmt:Slide"
 ],
-"t": 1797979930
+"t": 1797980782
 },
 "wk50-24": {
 "k": "liegen geblieben",
@@ -3498,7 +3534,7 @@
 "typ:slide",
 "fmt:Slide"
 ],
-"t": 1797979930
+"t": 1797980782
 },
 "pmxdlss0tpqu": {
 "k": "liegen geblieben",
@@ -3508,7 +3544,7 @@
 "comp:NBA",
 "typ:team"
 ],
-"t": 1797979930
+"t": 1797980782
 },
 "auto-seo-el-E2026-166": {
 "k": "liegen geblieben",
@@ -3518,7 +3554,7 @@
 "comp:EuroLeague",
 "typ:team"
 ],
-"t": 1797979930
+"t": 1797980782
 },
 "auto-nd-el-E2026-166": {
 "k": "liegen geblieben",
@@ -3528,7 +3564,7 @@
 "comp:EuroLeague",
 "typ:team"
 ],
-"t": 1797979930
+"t": 1797980782
 },
 "auto-seo-el-E2026-179": {
 "k": "liegen geblieben",
@@ -3538,7 +3574,7 @@
 "comp:EuroLeague",
 "typ:team"
 ],
-"t": 1797979930
+"t": 1797980782
 },
 "auto-nd-el-E2026-179": {
 "k": "liegen geblieben",
@@ -3548,7 +3584,7 @@
 "comp:EuroLeague",
 "typ:team"
 ],
-"t": 1797979930
+"t": 1797980782
 }
 },
 "kontext": {
@@ -3683,13 +3719,11 @@
 ],
 "2027-01-03": [
 "tag:wochenende",
-"phase:hauptrunde",
-"tag:bbl"
+"phase:hauptrunde"
 ],
 "2027-01-04": [
 "tag:werktag",
-"phase:hauptrunde",
-"tag:bbl"
+"phase:hauptrunde"
 ],
 "2027-01-05": [
 "tag:werktag",
@@ -3706,18 +3740,15 @@
 "2027-01-08": [
 "tag:werktag",
 "phase:hauptrunde",
-"tag:euroleague",
-"tag:bbl"
+"tag:euroleague"
 ],
 "2027-01-09": [
 "tag:wochenende",
-"phase:hauptrunde",
-"tag:bbl"
+"phase:hauptrunde"
 ],
 "2027-01-10": [
 "tag:wochenende",
-"phase:hauptrunde",
-"tag:bbl"
+"phase:hauptrunde"
 ],
 "2027-01-11": [
 "tag:werktag",
@@ -3741,23 +3772,19 @@
 ],
 "2027-01-15": [
 "tag:werktag",
-"phase:hauptrunde",
-"tag:bbl"
+"phase:hauptrunde"
 ],
 "2027-01-16": [
 "tag:wochenende",
-"phase:hauptrunde",
-"tag:bbl"
+"phase:hauptrunde"
 ],
 "2027-01-17": [
 "tag:wochenende",
-"phase:hauptrunde",
-"tag:bbl"
+"phase:hauptrunde"
 ],
 "2027-01-18": [
 "tag:werktag",
-"phase:hauptrunde",
-"tag:bbl"
+"phase:hauptrunde"
 ],
 "2027-01-19": [
 "tag:werktag",
@@ -3765,8 +3792,7 @@
 ],
 "2027-01-20": [
 "tag:werktag",
-"phase:hauptrunde",
-"tag:bbl"
+"phase:hauptrunde"
 ],
 "2027-01-21": [
 "tag:werktag",
@@ -3775,18 +3801,15 @@
 ],
 "2027-01-22": [
 "tag:werktag",
-"phase:hauptrunde",
-"tag:bbl"
+"phase:hauptrunde"
 ],
 "2027-01-23": [
 "tag:wochenende",
-"phase:hauptrunde",
-"tag:bbl"
+"phase:hauptrunde"
 ],
 "2027-01-24": [
 "tag:wochenende",
-"phase:hauptrunde",
-"tag:bbl"
+"phase:hauptrunde"
 ],
 "2027-01-25": [
 "tag:werktag",
@@ -3798,8 +3821,7 @@
 ],
 "2027-01-27": [
 "tag:werktag",
-"phase:hauptrunde",
-"tag:bbl"
+"phase:hauptrunde"
 ],
 "2027-01-28": [
 "tag:werktag",
@@ -3809,18 +3831,15 @@
 ],
 "2027-01-29": [
 "tag:werktag",
-"phase:hauptrunde",
-"tag:bbl"
+"phase:hauptrunde"
 ],
 "2027-01-30": [
 "tag:wochenende",
-"phase:hauptrunde",
-"tag:bbl"
+"phase:hauptrunde"
 ],
 "2027-01-31": [
 "tag:wochenende",
-"phase:hauptrunde",
-"tag:bbl"
+"phase:hauptrunde"
 ],
 "2027-02-01": [
 "tag:werktag",
