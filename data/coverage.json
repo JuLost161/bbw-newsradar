@@ -25134,5 +25134,46 @@
 "C": 15
 },
 "score": 57
+},
+{
+"id": "970e8b20f7",
+"t": "2026-12-22T11:06:18.356370+00:00",
+"title": "After abrupt Nike-Kevin Durant split, one question remains: What is Futures Basketball?",
+"bbw": "\"Herzzerreißend für meine Familie und mich\": So reagiert Durant auf das Nike-Aus",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:The Athletic"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 0,
+"Q": 10,
+"C": 0
+},
+"score": 32
+},
+{
+"id": "c10a60cb42",
+"t": "2026-12-22T11:06:18.356370+00:00",
+"title": "⁠Why did Nike drop Kevin Durant? NBA star reacts to abrupt termination of contract with the footwear giant after nearly two decades",
+"bbw": "\"Herzzerreißend für meine Familie und mich\": So reagiert Durant auf das Nike-Aus",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:Soap Central",
+"star:Kevin Durant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 25
 }
 ]
