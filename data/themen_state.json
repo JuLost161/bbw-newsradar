@@ -6422,6 +6422,14 @@
 "comp": "Ausland",
 "team": "Recoletas Salud San Pablo Burgos",
 "text": "3 Pkt, 2 Reb, 0 Ast, 1/3 FG, 1/3 Dreier in 18 Min."
+},
+"el-U2026-161": {
+"datum": "2026-12-22",
+"gs": 5.7,
+"pts": 5,
+"comp": "EuroCup",
+"team": "RECOLETAS SALUD SAN PABLO BURGOS",
+"text": "5 Pkt, 1 Reb, 2 Ast, 2/4 FG, 1/1 Dreier in 17 Min."
 }
 },
 "Johann Grunloh": {
@@ -6450,6 +6458,14 @@
 "comp": "Champions League",
 "team": "Rytas Vilnius",
 "text": "8 Pkt, 7 Reb, 0 Ast, 2/6 FG, 2/4 Dreier in 21 Min."
+},
+"fiba-136234": {
+"datum": "2026-12-22",
+"gs": 17.5,
+"pts": 19,
+"comp": "Champions League",
+"team": "Rytas Vilnius",
+"text": "19 Pkt, 4 Reb, 3 Ast, 7/11 FG, 2/6 Dreier in 26 Min."
 }
 },
 "Isaiah Hartenstein": {
@@ -6940,6 +6956,14 @@
 "comp": "NCAA",
 "team": "UT Martin Skyhawks",
 "text": "9 Pkt, 4 Reb, 7 Ast, 3/3 FG, 2/2 Dreier in 16 Min."
+},
+"espn-mens-college-basketball-401925778": {
+"datum": "2026-12-22",
+"gs": 3.9,
+"pts": 12,
+"comp": "NCAA",
+"team": "UT Martin Skyhawks",
+"text": "12 Pkt, 3 Reb, 1 Ast, 3/8 FG, 2/5 Dreier in 17 Min."
 }
 },
 "Johann Grünloh": {
@@ -7236,6 +7260,14 @@
 "comp": "NCAA",
 "team": "Davidson Wildcats",
 "text": "0 Pkt, 1 Reb, 0 Ast, 0/1 FG in 4 Min."
+},
+"espn-mens-college-basketball-401925778": {
+"datum": "2026-12-22",
+"gs": -0.4,
+"pts": 0,
+"comp": "NCAA",
+"team": "Davidson Wildcats",
+"text": "0 Pkt, 0 Reb, 0 Ast, 0/0 FG in 3 Min."
 }
 },
 "Jacob Patrick": {
@@ -7510,6 +7542,14 @@
 "comp": "Champions League",
 "team": "Nanterre 92",
 "text": "8 Pkt, 1 Reb, 1 Ast, 3/9 FG, 1/6 Dreier in 25 Min."
+},
+"fiba-136233": {
+"datum": "2026-12-22",
+"gs": 8.2,
+"pts": 11,
+"comp": "Champions League",
+"team": "Nanterre 92",
+"text": "11 Pkt, 3 Reb, 4 Ast, 4/9 FG, 2/3 Dreier in 28 Min."
 }
 },
 "Daniel Theis": {
@@ -7662,7 +7702,8 @@
 },
 "Wagner": {
 "2026-12-07": 5,
-"2026-12-18": 1
+"2026-12-18": 1,
+"2026-12-22": 8
 },
 "Moritz Wagner": {
 "2026-12-07": 28,
@@ -7822,7 +7863,7 @@
 "2026-12-19": 24,
 "2026-12-20": 34,
 "2026-12-21": 23,
-"2026-12-22": 25
+"2026-12-22": 27
 },
 "Franz Wagner": {
 "2026-12-07": 3,
@@ -8567,7 +8608,7 @@
 "2026-12-19": 1,
 "2026-12-20": 3,
 "2026-12-21": 8,
-"2026-12-22": 9
+"2026-12-22": 14
 },
 "Bonga": {
 "2026-12-12": 5,
@@ -8811,6 +8852,9 @@
 "krise": "2026-12-22"
 },
 "Denver Nuggets": {
+"krise": "2026-12-22"
+},
+"Neptunas Klaipeda": {
 "krise": "2026-12-22"
 }
 }

@@ -25409,5 +25409,172 @@
 "C": 0
 },
 "score": 27
+},
+{
+"id": "16c02d66bf",
+"t": "2026-12-22T21:42:18.563691+00:00",
+"title": "Is Flagg the greatest teenager in NBA history?",
+"bbw": "NBA - Cooper Flagg stellt LeBron James in den Schatten: Die Teenager mit den meisten 40-Punkte-Spielen",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:Yahoo Sports",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 6,
+"C": 10
+},
+"score": 37
+},
+{
+"id": "fa86672587",
+"t": "2026-12-22T21:42:18.563691+00:00",
+"title": "Kevin Durant loses lifetime Nike deal over investment in youth basketball league, per report",
+"bbw": "\"Herzzerreißend für meine Familie und mich\": So reagiert Durant auf das Nike-Aus",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:CBS Sports NBA",
+"star:Kevin Durant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 7,
+"C": 6
+},
+"score": 31
+},
+{
+"id": "1343106241",
+"t": "2026-12-22T21:42:18.563691+00:00",
+"title": "Basketball-Champions-League: BCL: Alba gewinnt letztes Gruppenspiel, muss aber in die Play-Ins",
+"bbw": "Trotz Sieg gegen Prag: Alba verpasst Gruppensieg",
+"feat": [
+"comp:EuroCup/BCL/FEC",
+"type:Spiel",
+"src:sportschau.de"
+],
+"parts": {
+"G": 0,
+"K": 14,
+"T": 8,
+"S": 0,
+"Q": 8,
+"C": 10
+},
+"score": 28
+},
+{
+"id": "02469f54c4",
+"t": "2026-12-22T21:42:18.563691+00:00",
+"title": "The 10 Greatest Teenagers In NBA History: Where Cooper Flagg Ranks",
+"bbw": "NBA - Cooper Flagg stellt LeBron James in den Schatten: Die Teenager mit den meisten 40-Punkte-Spielen",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:Fadeaway World",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 3,
+"C": 0
+},
+"score": 28
+},
+{
+"id": "fc58d8f166",
+"t": "2026-12-22T21:42:18.563691+00:00",
+"title": "Kevin Durant's lawyer blasts Nike after shoe company terminates lifetime partnership with the NBA star",
+"bbw": "\"Herzzerreißend für meine Familie und mich\": So reagiert Durant auf das Nike-Aus",
+"feat": [
+"comp:NBA",
+"type:Kontroverse",
+"src:Los Angeles Times",
+"star:Kevin Durant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 4,
+"C": 6
+},
+"score": 27
+},
+{
+"id": "ec69d8a3d3",
+"t": "2026-12-22T21:42:18.563691+00:00",
+"title": "Basketball-Eurocup - Niners Chemnitz siegen beim Schlusslicht - Sport",
+"bbw": "Video | Asco Slask Wroclaw - Chemnitz 99ers 81:90 | 11. Spieltag | Eurocup 2026/27",
+"feat": [
+"comp:EuroCup/BCL/FEC",
+"type:Meldung",
+"src:SZ.de",
+"ger:Niners Chemnitz"
+],
+"parts": {
+"G": 25,
+"K": 8,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 6
+},
+"score": 25
+},
+{
+"id": "b64201f927",
+"t": "2026-12-22T21:42:18.563691+00:00",
+"title": "Basketball-Eurocup - Starke Seawolves verpassen Überraschung - Sport",
+"bbw": "Copeland vergibt Rostocker Sieg bei Aris - Chemnitz gewinnt in Breslau",
+"feat": [
+"comp:EuroCup/BCL/FEC",
+"type:Meldung",
+"src:SZ.de",
+"ger:Seawolves"
+],
+"parts": {
+"G": 25,
+"K": 8,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 0
+},
+"score": 20
+},
+{
+"id": "40290eedd1",
+"t": "2026-12-22T21:42:18.563691+00:00",
+"title": "Vezenkov shines with 18 points as Olympiacos cruise past Bayern in EuroLeague",
+"bbw": "Olympiakos dominiert nach Belieben: Bayern kassieren nächste bittere Heimpleite",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:BGNES"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 19
 }
 ]
