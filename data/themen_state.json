@@ -6102,18 +6102,32 @@
 "title": "Trade-Zeichen verdichten sich: Diese Teams gelten als Anwärter auf einen Irving-Deal",
 "datum": "2026-12-22",
 "typ": "Article",
-"text": ""
+"text": "Die Zukunft von Kyrie Irving bei den Dallas Mavericks bleibt ein Thema in der NBA. Einem Bericht zufolge bringen Verantwortliche anderer Teams gleich drei Klubs aus dem Osten mit dem Guard in Verbindung. Konkret ist aber noch nichts - auch weil Dallas offenbar gar nicht verkaufen will."
 },
 {
-"url": "https://www.basketball-world.news/videos/doncic-sorgt-fuer-lacher-haben-gebraucht-um-den-witz-zu-verstehen-1283587",
+"url": "bbw:1283587",
 "title": "Doncic sorgt für Lacher: \"Haben gebraucht, um den Witz zu verstehen\"",
 "datum": "2026-12-22",
-"typ": "Article",
-"text": ""
+"typ": "VideoTeaser",
+"text": "Luka Doncic führte die Lakers mit 39 Punkten zum 109:108 gegen die Pacers. Nach fünf Siegen in Serie nennt der Slowene den neuen Kader ein \"besonderes Team\" und sieht weiter Luft nach oben."
 },
 {
 "url": "https://www.basketball-world.news/artikel/unmut-ueber-dyn-uebertragungen-ceo-heyden-widerspricht-berichten-entschieden-1283597",
 "title": "Unmut über Dyn-Übertragungen? CEO Heyden widerspricht Berichten entschieden",
+"datum": "2026-12-22",
+"typ": "Article",
+"text": "Sind BBL-Klubs unzufrieden mit Dyn? CEO Andreas Heyden weist das zurück und verweist auf die starken Zahlen der Liga. Ob der Streamingdienst die Basketball-Bundesliga auch nach 2029 zeigen will, lässt er dagegen offen."
+},
+{
+"url": "https://www.basketball-world.news/slideshow/ein-deutscher-dabei-die-bbl-spieler-mit-der-meisten-nba-erfahrung-1250206",
+"title": "Ein Deutscher dabei: Die BBL-Spieler mit der meisten NBA-Erfahrung",
+"datum": "2026-12-22",
+"typ": "Slideshow",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/wer-zeigt-bayern-gegen-olympiakos-heute-live-im-tv-und-stream-1283614",
+"title": "Wer zeigt Bayern gegen Olympiakos heute live im TV und Stream?",
 "datum": "2026-12-22",
 "typ": "Article",
 "text": ""
@@ -8112,7 +8126,7 @@
 "2026-12-18": 9,
 "2026-12-19": 10,
 "2026-12-20": 1,
-"2026-12-22": 5
+"2026-12-22": 6
 },
 "ALBA BERLIN": {
 "2026-12-07": 1,
@@ -8213,7 +8227,7 @@
 "2026-12-16": 1,
 "2026-12-17": 1,
 "2026-12-21": 1,
-"2026-12-22": 2
+"2026-12-22": 3
 },
 "Weidemann": {
 "2026-12-08": 1,
@@ -8377,7 +8391,8 @@
 "2026-12-09": 4,
 "2026-12-10": 4,
 "2026-12-13": 1,
-"2026-12-14": 1
+"2026-12-14": 1,
+"2026-12-22": 1
 },
 "ratiopharm ulm": {
 "2026-12-09": 1,
@@ -8557,7 +8572,8 @@
 "2026-12-12": 5,
 "2026-12-16": 1,
 "2026-12-17": 1,
-"2026-12-18": 1
+"2026-12-18": 1,
+"2026-12-22": 1
 },
 "Paul Pierce": {
 "2026-12-12": 2,
@@ -8697,6 +8713,9 @@
 "MBC": {
 "2026-12-20": 1,
 "2026-12-21": 1
+},
+"Lukosius": {
+"2026-12-22": 1
 }
 },
 "team_lage": {
