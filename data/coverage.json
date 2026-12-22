@@ -25175,5 +25175,26 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "c5df7669ab",
+"t": "2026-12-22T12:26:54.265983+00:00",
+"title": "HBL, BBL, DEL: Das sind die Dyn-Pläne - CEO Heyden: \"Wir wachsen überall prozentual zweistellig\"",
+"bbw": "BBL - Dyn-Chef Andreas Heyden über Kritik der Klubs und die Zukunft der TV-Rechte",
+"feat": [
+"comp:BBL",
+"type:Meldung",
+"src:digital fernsehen",
+"ger:BBL"
+],
+"parts": {
+"G": 22,
+"K": 14,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 18
 }
 ]
