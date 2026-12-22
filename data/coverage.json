@@ -25576,5 +25576,26 @@
 "C": 0
 },
 "score": 19
+},
+{
+"id": "1c7abdf326",
+"t": "2026-12-22T22:02:46.760199+00:00",
+"title": "Here’s how much money Kevin Durant will lose after Nike terminated contract with NBA star",
+"bbw": "\"Herzzerreißend für meine Familie und mich\": So reagiert Durant auf das Nike-Aus",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:Yahoo Sports",
+"star:Kevin Durant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 8,
+"Q": 6,
+"C": 6
+},
+"score": 35
 }
 ]
