@@ -24940,5 +24940,93 @@
 "C": 0
 },
 "score": 28
+},
+{
+"id": "19d31d9c0e",
+"t": "2026-12-22T09:25:17.190137+00:00",
+"title": "Is Cooper Flagg one of the best teenagers in NBA history?",
+"bbw": "NBA - Cooper Flagg stellt LeBron James in den Schatten: Die Teenager mit den meisten 40-Punkte-Spielen",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:Yahoo Sports",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 6,
+"C": 15
+},
+"score": 37
+},
+{
+"id": "3f2d3aebcf",
+"t": "2026-12-22T09:25:17.190137+00:00",
+"title": "Mavs' Cooper Flagg 20th Birthday Marks End of Historic NBA Run",
+"bbw": "NBA - Cooper Flagg stellt LeBron James in den Schatten: Die Teenager mit den meisten 40-Punkte-Spielen",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:Yahoo Sports",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 6,
+"C": 6
+},
+"score": 33
+},
+{
+"id": "08b59c4e67",
+"t": "2026-12-22T09:25:17.190137+00:00",
+"title": "Cooper Flagg turns 20: Mavericks' star sits near top of almost every NBA teenage record",
+"bbw": "NBA - Cooper Flagg stellt LeBron James in den Schatten: Die Teenager mit den meisten 40-Punkte-Spielen",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:CBS Sports NBA",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 7,
+"C": 6
+},
+"score": 30
+},
+{
+"id": "16b8ab01f7",
+"t": "2026-12-22T09:25:17.190137+00:00",
+"title": "Cooper Flagg Enters Twenties After Historic Scoring Stretch for Mavericks",
+"bbw": "NBA - Cooper Flagg stellt LeBron James in den Schatten: Die Teenager mit den meisten 40-Punkte-Spielen",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:재경일보",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 27
 }
 ]
