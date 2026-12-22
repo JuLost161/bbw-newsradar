@@ -25936,5 +25936,45 @@
 "C": 0
 },
 "score": 28
+},
+{
+"id": "8bdfbe79ef",
+"t": "2026-12-22T23:22:54.880120+00:00",
+"title": "NBA owners unanimously approve Las Vegas expansion team",
+"bbw": "Für 10,5 Milliarden Dollar: NBA bekommt Team in Las Vegas",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ESPN"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 9,
+"C": 15
+},
+"score": 43
+},
+{
+"id": "b6414f4837",
+"t": "2026-12-22T23:22:54.880120+00:00",
+"title": "The NBA is officially headed to Las Vegas after unanimous expansion vote",
+"bbw": "Für 10,5 Milliarden Dollar: NBA bekommt Team in Las Vegas",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:New York Post"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 20,
+"S": 0,
+"Q": 6,
+"C": 0
+},
+"score": 33
 }
 ]
