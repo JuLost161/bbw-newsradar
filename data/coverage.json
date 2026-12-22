@@ -24719,5 +24719,119 @@
 "C": 6
 },
 "score": 35
+},
+{
+"id": "0656679b13",
+"t": "2026-12-22T08:01:38.539605+00:00",
+"title": "Lakers Make Luka Doncic’s Status Official Ahead of Pacers Game",
+"bbw": "NBA kompakt: Kantersieg für da Silva und Magic - Doncic überragt bei knappem Lakers-Sieg",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:Sports Illustrated",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 20,
+"S": 10,
+"Q": 4,
+"C": 15
+},
+"score": 63
+},
+{
+"id": "0eb7371468",
+"t": "2026-12-22T08:01:38.539605+00:00",
+"title": "NBA Roundup: Doncic hits 39, Giannis survives, Jokic sparks blowout, Wemby rests",
+"bbw": "NBA kompakt: Kantersieg für da Silva und Magic - Doncic überragt bei knappem Lakers-Sieg",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Eurohoops",
+"star:Doncic",
+"star:Dončić",
+"star:Wembanyama",
+"star:Wemby",
+"star:Jokic",
+"star:Jokić",
+"star:Giannis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 8,
+"C": 0
+},
+"score": 37
+},
+{
+"id": "0cc136d9dd",
+"t": "2026-12-22T08:01:38.539605+00:00",
+"title": "Luka Doncic scores 39 as Lakers survive Pacers",
+"bbw": "NBA kompakt: Kantersieg für da Silva und Magic - Doncic überragt bei knappem Lakers-Sieg",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:TalkBasket",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 5,
+"C": 0
+},
+"score": 29
+},
+{
+"id": "69d5a66685",
+"t": "2026-12-22T08:01:38.539605+00:00",
+"title": "Doncic ne segna 39, i Lakers piegano Indiana per la quinta vittoria consecutiva",
+"bbw": "NBA kompakt: Kantersieg für da Silva und Magic - Doncic überragt bei knappem Lakers-Sieg",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Pianeta Basket",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 28
+},
+{
+"id": "19ef39c7e8",
+"t": "2026-12-22T08:01:38.539605+00:00",
+"title": "Le Bayern Munich recrute Eugene German, libéré par l'Hapoël Tel-Aviv",
+"bbw": "Welche Lücke German bei den Bayern füllen soll - und welche eher nicht",
+"feat": [
+"comp:BBL",
+"type:Meldung",
+"src:BasketEurope.com",
+"ger:Bayern Munich"
+],
+"parts": {
+"G": 30,
+"K": 14,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 27
 }
 ]
