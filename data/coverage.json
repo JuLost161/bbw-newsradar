@@ -25113,5 +25113,26 @@
 "C": 0
 },
 "score": 27
+},
+{
+"id": "c5e9d971e6",
+"t": "2026-12-22T10:25:53.401971+00:00",
+"title": "Nike has terminated its partnership with Houston Rockets star Kevin Durant, effective immediately, the company tells ESPN.",
+"bbw": "\"Herzzerreißend für meine Familie und mich\": So reagiert Durant auf das Nike-Aus",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Shams Charania (via Bluesky)",
+"star:Kevin Durant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 10,
+"C": 15
+},
+"score": 57
 }
 ]
