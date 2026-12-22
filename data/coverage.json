@@ -24570,5 +24570,46 @@
 "C": 6
 },
 "score": 25
+},
+{
+"id": "fdf1b2470f",
+"t": "2026-12-22T06:00:44.575887+00:00",
+"title": "Schroder's no-look dime sets up an Anderson 3 for Hornets",
+"bbw": "NBA - Schröder und Anderson Jr. schocken LeBron: Hornets schlagen Philadelphia",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ESPN",
+"ger:Schröder"
+],
+"parts": {
+"G": 32,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 9,
+"C": 0
+},
+"score": 25
+},
+{
+"id": "d7c3c556d5",
+"t": "2026-12-22T06:00:44.575887+00:00",
+"title": "La vidéo de la défaite des 76ers face aux Hornets",
+"bbw": "NBA - Schröder und Anderson Jr. schocken LeBron: Hornets schlagen Philadelphia",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:L'Équipe (Basket)"
+],
+"parts": {
+"G": 8,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 20
 }
 ]
