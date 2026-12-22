@@ -25300,5 +25300,71 @@
 "C": 0
 },
 "score": 20
+},
+{
+"id": "f2f9babd13",
+"t": "2026-12-22T14:28:02.810298+00:00",
+"title": "Kevin Durant: Nike beendet lebenslangen Partnervertrag mit NBA-Superstar",
+"bbw": "\"Herzzerreißend für meine Familie und mich\": So reagiert Durant auf das Nike-Aus",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Spiegel",
+"star:LeBron",
+"star:Kevin Durant",
+"star:Michael Jordan"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 7,
+"C": 15
+},
+"score": 32
+},
+{
+"id": "e1e0c2ec29",
+"t": "2026-12-22T14:28:02.810298+00:00",
+"title": "The Cooper Flagg Debate: Was He the Greatest Teenager in NBA History?",
+"bbw": "NBA - Cooper Flagg stellt LeBron James in den Schatten: Die Teenager mit den meisten 40-Punkte-Spielen",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:LWOSports",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 31
+},
+{
+"id": "d7fd2db79b",
+"t": "2026-12-22T14:28:02.810298+00:00",
+"title": "Nike issues statement on Kevin Durant’s departure",
+"bbw": "\"Herzzerreißend für meine Familie und mich\": So reagiert Durant auf das Nike-Aus",
+"feat": [
+"comp:NBA",
+"type:Kontroverse",
+"src:TalkBasket",
+"star:Kevin Durant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 5,
+"C": 10
+},
+"score": 28
 }
 ]
