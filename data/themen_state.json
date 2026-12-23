@@ -6582,11 +6582,11 @@
 },
 "espn-nba-401910170": {
 "datum": "2026-12-23",
-"gs": 4.4,
-"pts": 4,
+"gs": 5.3,
+"pts": 5,
 "comp": "NBA",
 "team": "Oklahoma City Thunder",
-"text": "4 Pkt, 5 Reb, 0 Ast, 2/3 FG in 7 Min."
+"text": "5 Pkt, 6 Reb, 0 Ast, 2/3 FG in 10 Min."
 }
 },
 "Sananda Fru": {
@@ -6980,11 +6980,11 @@
 },
 "espn-mens-college-basketball-401921147": {
 "datum": "2026-12-23",
-"gs": -5.3,
+"gs": -7.4,
 "pts": 0,
 "comp": "NCAA",
 "team": "Radford Highlanders",
-"text": "0 Pkt, 4 Reb, 0 Ast, 0/7 FG, 0/3 Dreier in 19 Min."
+"text": "0 Pkt, 4 Reb, 0 Ast, 0/10 FG, 0/5 Dreier in 25 Min."
 }
 },
 "Davi Remagen": {
@@ -7751,7 +7751,7 @@
 "2026-12-20": 10,
 "2026-12-21": 10,
 "2026-12-22": 10,
-"2026-12-23": 1
+"2026-12-23": 2
 },
 "Giannis": {
 "2026-12-07": 3,
