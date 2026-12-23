@@ -26668,5 +26668,47 @@
 "C": 10
 },
 "score": 27
+},
+{
+"id": "478f40499e",
+"t": "2026-12-23T12:56:57.081724+00:00",
+"title": "Vegas' NBA owners have 3 years to prep. Here's why they will need every second",
+"bbw": "Für 10,5 Milliarden Dollar: NBA bekommt Team in Las Vegas",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:The Athletic"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 0,
+"Q": 10,
+"C": 15
+},
+"score": 58
+},
+{
+"id": "9e55eb0cd1",
+"t": "2026-12-23T12:56:57.081724+00:00",
+"title": "NBA Roundup: Isaiah Hartenstein posts double-double, Sergio de Larrea clears",
+"bbw": "NBA: Isaiah Hartenstein stark, Thunder erneut geschlagen - Cooper Flagg legt die nächste Gala nach",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Eurohoops",
+"ger:Hartenstein",
+"ger:Isaiah Hartenstein"
+],
+"parts": {
+"G": 34,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 0
+},
+"score": 37
 }
 ]
