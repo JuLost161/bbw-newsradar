@@ -27233,5 +27233,26 @@
 "C": 6
 },
 "score": 26
+},
+{
+"id": "97371fb7c0",
+"t": "2026-12-23T21:30:29.216352+00:00",
+"title": "\"Auswärtsspiel\" in eigener Halle: Eurocup: Ulmer Basketballer verlieren Topspiel gegen PAOK Thessaloniki",
+"bbw": "Highlights von ratiopharm Ulm - PAOK Thessaloniki | Basketball - Highlights by MagentaSport | Video",
+"feat": [
+"comp:EuroCup/BCL/FEC",
+"type:Meldung",
+"src:sportschau.de",
+"ger:ratiopharm ulm"
+],
+"parts": {
+"G": 25,
+"K": 8,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 6
+},
+"score": 30
 }
 ]
