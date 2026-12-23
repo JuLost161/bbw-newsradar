@@ -9740,6 +9740,38 @@
 "removed": null,
 "reasons": null,
 "ki": null
+},
+{
+"mid": "umg-sug-th-tm-besiktasfuzulistan-kr",
+"t": 1798012298,
+"id": "th-tm-besiktasfuzulistan-kr",
+"kind": "thema",
+"grade": 4,
+"label": null,
+"comment": "",
+"feat": [
+"typ:team",
+"fmt:Analyse",
+"team:Besiktas Fuzul Istanbul",
+"comp:EuroLeague",
+"lage:krise",
+"tag:wochenende",
+"phase:hauptrunde",
+"tag:bbl",
+"phase:hauptrunde|typ:team",
+"phase:hauptrunde|fmt:Analyse",
+"phase:hauptrunde|comp:EuroLeague",
+"tag:wochenende|fmt:Analyse",
+"tag:bbl|fmt:Analyse",
+"news:heiss"
+],
+"parts": {},
+"title": "Sechs Niederlagen in Folge: Besiktas rutscht in der EuroLeague ab",
+"score": null,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
 }
 ]
 }
