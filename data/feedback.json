@@ -9772,6 +9772,41 @@
 "removed": null,
 "reasons": null,
 "ki": null
+},
+{
+"mid": "umg-sug-th-tm-maccabirapydtelavi-kr",
+"t": 1798035656,
+"id": "th-tm-maccabirapydtelavi-kr",
+"kind": "thema",
+"grade": 4,
+"label": null,
+"comment": "",
+"feat": [
+"typ:team",
+"fmt:Analyse",
+"team:Maccabi Rapyd Tel Aviv",
+"comp:EuroLeague",
+"lage:krise",
+"ger:Daniel Theis",
+"tag:werktag",
+"phase:hauptrunde",
+"tag:euroleague",
+"tag:bbl",
+"tag:de-topspiel",
+"phase:hauptrunde|typ:team",
+"phase:hauptrunde|fmt:Analyse",
+"phase:hauptrunde|comp:EuroLeague",
+"tag:euroleague|fmt:Analyse",
+"tag:bbl|fmt:Analyse",
+"tag:de-topspiel|fmt:Analyse"
+],
+"parts": {},
+"title": "Die Krise bei Maccabi Rapyd Tel Aviv",
+"score": null,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
 }
 ]
 }

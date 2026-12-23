@@ -26710,5 +26710,47 @@
 "C": 0
 },
 "score": 37
+},
+{
+"id": "307c4c04e1",
+"t": "2026-12-23T14:17:34.672858+00:00",
+"title": "FC Porto – Telekom Baskets Bonn: ficha y horario | Basketball Champions League 2026-27",
+"bbw": "Basketball Champions League 2026/27, 6. Spieltag Gruppenrunde",
+"feat": [
+"comp:EuroCup/BCL/FEC",
+"type:Transfer offiziell",
+"src:Gigantes del Basket",
+"ger:Telekom Baskets"
+],
+"parts": {
+"G": 25,
+"K": 8,
+"T": 20,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 25
+},
+{
+"id": "41d1dd2477",
+"t": "2026-12-23T14:17:34.672858+00:00",
+"title": "RASTA Vechta – Spartak Office Shoes: ficha y horario | Basketball Champions League 2026-27",
+"bbw": "Basketball Champions League 2026/27, 6. Spieltag Gruppenrunde",
+"feat": [
+"comp:EuroCup/BCL/FEC",
+"type:Transfer offiziell",
+"src:Gigantes del Basket",
+"ger:Rasta Vechta"
+],
+"parts": {
+"G": 25,
+"K": 8,
+"T": 20,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 25
 }
 ]
