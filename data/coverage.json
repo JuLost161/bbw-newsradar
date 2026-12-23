@@ -26104,5 +26104,88 @@
 "C": 10
 },
 "score": 45
+},
+{
+"id": "64febf1120",
+"t": "2026-12-23T03:06:13.391748+00:00",
+"title": "NBA officially expands to Vegas, awards franchise to Lauries: “Tremendous honor”",
+"bbw": "Für 10,5 Milliarden Dollar: NBA bekommt Team in Las Vegas",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:Eurohoops"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 20,
+"S": 0,
+"Q": 8,
+"C": 15
+},
+"score": 63
+},
+{
+"id": "5d6df4a8b3",
+"t": "2026-12-23T03:06:13.391748+00:00",
+"title": "Al Madrid le falta arsenal",
+"bbw": "Fenerbahce gewinnt Derby - Scariolo gewinnt bei Hapoel-Debüt, Mumbru überrascht Real",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:AS (Baloncesto)",
+"ger:Mumbru"
+],
+"parts": {
+"G": 30,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 15
+},
+"score": 40
+},
+{
+"id": "44f0ed55ef",
+"t": "2026-12-23T03:06:13.391748+00:00",
+"title": "Nike, Kevin Durant's Futures Basketball League Reportedly Discussed Deal Before Contract Terminated",
+"bbw": "\"Herzzerreißend für meine Familie und mich\": So reagiert Durant auf das Nike-Aus",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Bleacher Report",
+"star:Kevin Durant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 7,
+"C": 10
+},
+"score": 33
+},
+{
+"id": "a9a899de03",
+"t": "2026-12-23T03:06:13.391748+00:00",
+"title": "Kevin Durant got an unwanted appetizer before the main feast with only three days to go before Christmas. After nearly 20 years of partnership, Nike terminated its exclusive lifetime contract with the NBA superstar, as announced on Dec. 22, 2026. Link to the full story in comment section.",
+"bbw": "\"Herzzerreißend für meine Familie und mich\": So reagiert Durant auf das Nike-Aus",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Facebook",
+"star:Kevin Durant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 25
 }
 ]
