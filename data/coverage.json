@@ -26376,5 +26376,47 @@
 "C": 0
 },
 "score": 33
+},
+{
+"id": "97bf01e251",
+"t": "2026-12-23T08:08:18.063190+00:00",
+"title": "Olympiacos bury Bayern with 55% three-point shooting",
+"bbw": "Dreier-Frust und Vezenkov-Show: Bayern gegen Olympiakos chancenlos | Highlights by MagentaSport | Video",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:TalkBasket",
+"ger:Bayern Munich"
+],
+"parts": {
+"G": 30,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 5,
+"C": 0
+},
+"score": 31
+},
+{
+"id": "486f3abe31",
+"t": "2026-12-23T08:08:18.063190+00:00",
+"title": "Philadelphia 76ers Trade Rumors: Joel Embiid Chatter Shut Down by Insider",
+"bbw": "NBA - Philadelphia 76ers müssen vorerst auf Joel Embiid verzichten",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:roundtable.io",
+"star:Joel Embiid"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 7,
+"Q": 4,
+"C": 0
+},
+"score": 27
 }
 ]
