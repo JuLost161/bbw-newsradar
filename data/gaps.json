@@ -1,128 +1,124 @@
 {
- "day": "2026-12-22",
- "at": "2026-12-22T06:02+01:00",
+ "day": "2026-12-23",
+ "at": "2026-12-23T06:09+01:00",
  "stats": {
-  "eigene": 104,
-  "getroffen": 7,
-  "weit_unten": 6,
+  "eigene": 107,
+  "getroffen": 8,
+  "weit_unten": 8,
   "verpasst": 11,
   "eigenformat": 80
  },
  "missed": [
   {
-   "title": "\"Es geht ums Team\": Durant teilt gegen Reporter aus",
-   "url": "https://www.basketball-world.news/artikel/es-geht-ums-team-durant-teilt-gegen-reporter-aus-1283102"
+   "title": "\"Kalt erwischt\": Wie Kawhi einen Deal mit der NBA hinter dem Rücken der Clippers einfädelte",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQOENTU3F3YWRta3ZiV043c3h1X3lWbV9nZmxMeE54Wjd3eVY4Z1ZHNkVrSjE1ZnVFaEdzc3pKbmdIV0s5SVFYUUV0R1JZUlFBVUdtNlBCMW9hbmdPU1UzaFlLc3JRM1loUEp1ZGJYQ3JPeVZ1UUx2d0VjNHRlSU9VUldBYnJXVmtxV1pYZXZIdGlSb1lxYjRpTVRwV01kU252MWRkUWRBMlJKaFRkZVR5Z1hwOXdWUk5ZTVBsWG9VSzNXOHp1QTBSUW5tVUYwNU92WkxwRzRiTQ?oc=5"
   },
   {
-   "title": "Basketball Weltmeisterschaft: Evan Fournier über Victor Wembanyama: \"Muss noch viel lernen\"",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMmNmaDNORHl6UTFoRXpzUkowQUtiRlYxSXlFVTRDSGtfNkJvR003TXpOMjZaaDBhY0RvaFV5WHk4d2hNdWNJdGVWa0s2RExoQnRhUDVFRUFuSXE0XzNNTF91UkdBelV1RXQzckxrdnJ2VDdVMUxNUFF4b1BrTEZDcFljaFRaNzlDSGljaVNucmVNbEczTzhZ?oc=5"
+   "title": "\"Das müssen wir lernen\": Bayern hadern über verpasste Chancen gegen PAO",
+   "url": "https://www.basketball-world.news/videos/das-muessen-wir-lernen-bayern-hadern-ueber-verpasste-chancen-gegen-pao-1282537"
   },
   {
-   "title": "NBA - Brooklyn Nets: Evan Mobley und Paolo Banchero sollen Trade-Wunschziele nach Trey-Murphy-Deal sein",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR0NuZy1YSWFDVWg1VTd1UEVZVlFBTUxYaWRCcGF1R3duVnFYQ003c0lGQ3ZWV0tRN01rWG9ZdjMyMDBIWC1JenpyOFUyZzlJU0RpbV9OOHMzcWRFZXRWbWJSRFRIVDhEUGwzZF9iUGFTenAzTEhZaW5qeVpuSVctWW9rNUlld1k1WGpSUzlSLW1MelMyTVJnSkRpcDRfODNFN0s0elZSaV9naHdRMzNB?oc=5"
+   "title": "NBA - Fred VanVleet kritisiert Vertragskürzung von Gary Trent Jr. nach Strafe gegen Milwaukee Bucks",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb3FDTVpHTFhfRk5HSVM3aDc1Qm1mdVFBck9CSTdzeEVUYWtBWUNEY01IZmttaXp2dnRDRnFKeHBCR2hoYUpCQ1JiTnZjR2o4WXJGYlNFdlFKYU9tNy1MbV9JOTZtMG9GYUdQRmtjMkkwZ3hfZzZKbjlxRk9kallMN2xNd2tlWVBvZUxnUHVmOVBjZG12R2RYOHFHdHpybW1fU2lrU3l4alFNOXFpbWlGbDJ5VDFvVm5DcWFHcUtqYXM?oc=5"
   },
   {
-   "title": "\"Holiday Assist Party\": Wagner beschenkt 20 Kinder in Orlando",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNY2JiZzVWNmlzaDY4YWpCWnQ1NGlEb0dyVURLLWZtVFFYR21sWjBqMFFyb3BLSUlRWkVZSEdtR1dvRm02aUtrdUUzckp6b2drOE1jdEFRU01KeXFnNl9Ncm1fVkZSOEVQUkM1NkRubXRvRURwNFlMNVpsMVRPX1luRGVJV3BhR2paV3Z0Yl9IQWVoTjdHOGJnQTRsd1FOYjJkVEtJMEFOZjllUERv?oc=5"
+   "title": "BBL - Dyn-Chef Andreas Heyden über Kritik der Klubs und die Zukunft der TV-Rechte",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUzZKb2xLcXhPYi00MzZsYU9wRVdQTHM3MTVlM0ozM18tLTRweUhreUFoYllyeFRrVV82UWxkNkwxMk1IVVNPTEdvNlNEdnJmZFBHczhRcndGZ1pXVjZGVzRVaW03bld0cDIxUEE0dzVHRG14M1BVek80ZEVLLW44QnNHUmkyN19ENFl4T3hxLURpM1lZWWRZTC1HakZ5WjNnbl9EV1RKb0cxTUltOE9xNHlsTEl2RmVxc2x3YmZmUk1xSXZ4?oc=5"
   },
   {
-   "title": "NBA - Philadelphia 76ers müssen vorerst auf Joel Embiid verzichten",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdG45b1VFdHRKNk16WHdMdHJmN0xmQ09zdU1JeWdWeHMtdmVmMEM3anE1NzdzMzZ5VElkd2dXOWo3SWQtVWZlRjJxNmtGTVRNaWlneE5FMzBtdVQ4UUdBOTRWWUdRdkFWdEtyVERNQ3BHRkRuTExfRkpkX1ZZbGZqUzRLSmdUSDU1ZzdnMW5NVmlRb0N2MEF5Mnpn?oc=5"
+   "title": "Nach Strafe gegen Bucks und Trent Jr.: Gewerkschaftsboss VanVleet warnt NBA",
+   "url": "https://www.basketball-world.news/artikel/nach-strafe-gegen-bucks-und-trent-jr-gewerkschaftsboss-vanvleet-warnt-nba-1283504"
   },
   {
-   "title": "Aufbruch bei den Magic? Dieses Team ist wohl an Banchero dran",
-   "url": "https://www.basketball-world.news/artikel/aufbruch-bei-den-magic-dieses-team-ist-wohl-an-banchero-dran-1283137"
+   "title": "NBA - Kyrie Irving: Trade-Gerüchte um Miami Heat, Detroit Pistons und Toronto Raptors",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNOVBTMTRrQ29sYXpPLVBKVllraUlIS09WY2llYy1QSWdJZGVON2xxb2FRME5pclNuaTg3OGxUOE9IR3RWTVlOTEpMbnp3WkhDWXR4WU1YT2s2bHF6aGpRZ3VETWVXbXlyT2NESGlTc25OZS01RHE5dEM2WHdxcFJMZExKNG12Q3R0SHVMcnY5cDZFV0hIUDh0dG10Ni00TXZfWGJDSE55U0Z0dlFTMmdEMFNDSzhRT29sUFBBX0tKbzZGWmZzUHFLMjJIdmlGeUk?oc=5"
   },
   {
-   "title": "Sixers müssen vorerst auf Embiid verzichten",
-   "url": "https://www.basketball-world.news/artikel/sixers-muessen-vorerst-auf-embiid-verzichten-1283147"
+   "title": "Unmut über Dyn-Übertragungen? CEO Heyden widerspricht Berichten entschieden",
+   "url": "https://www.basketball-world.news/artikel/unmut-ueber-dyn-uebertragungen-ceo-heyden-widerspricht-berichten-entschieden-1283597"
   },
   {
-   "title": "Ehemaliger BBL-Star weiter auf dem Radar der Spurs",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPODN4OXBjd3YzM2dCYzNqNlRuWGIyaENoV2lTXzZzdjE0cVVacGdfQVI1Wi0xS0Q2SFZ4bkhtLTFlVkZRanlGUml0QU85VTFYV2RsTmJSQzF2NHp2YVpMZTU2NU1XSFV5OFBUY2J3bS1nNkt1cXFkRFMwcDM0QUxzbWNYN053YmsxejZJTWZVRG1qRlRWcFA0dUdHdFJBdXBKU2c?oc=5"
+   "title": "Trade-Zeichen verdichten sich: Diese Teams gelten als Anwärter auf einen Irving-Deal",
+   "url": "https://www.basketball-world.news/artikel/trade-zeichen-verdichten-sich-diese-teams-gelten-als-anwaerter-auf-einen-irving-deal-1283582"
   },
   {
-   "title": "Fournier weist Wemby in die Schranken: \"Muss noch viel lernen\"",
-   "url": "https://www.basketball-world.news/artikel/fournier-weist-wemby-in-die-schranken-muss-noch-viel-lernen-1283115"
+   "title": "Deutlicher Sieg: Würzburg hält Chance aufs Weiterkommen am Leben",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMk5lcFd3R1haUXF2Zk1ZZGlRS1ZVcktRdWdQaEJ0WnBLRXVLbC15MERweXRzcHd3d0NtbzFMSVVDajNRZXp2VThZRVlSZ25sazdYRllZRXg3SG9qMUw1emRIa1E2Q1BXZDR5M1BVVXJuaUtteFpucm1nWjJ1NmZmdGhqbzhOd1R2SDhveVNXMWVNQlpn?oc=5"
   },
   {
-   "title": "BBL - Daniel Müller wird neuer Head of Sports, Finance & Operations und folgt auf Robert Wintermantel",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWEg4dEJNOEpacFllQjBpMnJ1Tk1RX3p4UUFpaW9wV1lwSE9jdWllSHhkMDZhY2RfVFN2aEl5U3dKY0xBLVBPTnhvR2pBT2hwWm4zcEhQOGU0VlhlS1U4MjQ3R01wSkZ1cFhRblFaNnhTV3B2bHVnQmpGS1JTRDJOUkVoZmIzc19adlVVMFU0QVBMWkcyOVZlT2IxZHRNU0t4NGVKM2RseVZoQjJSUDk4aV9iSHZodi1TaEFxZV9yemdESzlL?oc=5"
+   "title": "Copeland vergibt Rostocker Sieg bei Aris - Chemnitz gewinnt in Breslau",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTXlzdEdoZHhkQktybDhGdHNiT0sxOXpTQU94RFRUZklyZTN2SnFkcGd0cE9uSEphTGlSTDNvU3FlTTg4bGdoODMzTEdJdmxqRWdzR2pxVlptdTFYNjRmazcxQm5kWUdfdDBVWGlzWEVCS0pTMTBUTy1tSmVNa0VTQUp2bFo2QXJRRGdBOTh6UUp5bTlNVGV6RXdQMl8tZk1EeXZPcEhnU1JLdkZpSEpSdXlGamYxcTJRdGc?oc=5"
   },
   {
-   "title": "Neuer Sport- und Finanzchef: Daniel Müller folgt bei der BBL auf Wintermantel",
-   "url": "https://www.basketball-world.news/artikel/neuer-sport-und-finanzchef-daniel-mueller-folgt-bei-der-bbl-auf-wintermantel-1283222"
+   "title": "Trotz Sieg gegen Prag: Alba verpasst Gruppensieg",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONHRpREdxMm5Ea1gzQzE0VlUtQzZCWGFWRV90TzdSSTgtNlczai1XdktvSUhncGRSbGttR0ZHX3I4bnNwSWc3dEtHTkl1V2ljQTFVVVZRRl9SNVBzcENEazNRTXJ5TUtoQ3ptb2xZVFRpaW1PSUU1QVZ6d25TRW1WeE9pVFlXWHBodl83YzZ0NFBoODBFOW4tTGFLVVZYQ2d6TDBXYnhRaUNUUQ?oc=5"
   },
   {
-   "title": "NBA - Isaiah Hartenstein stark bei OKC-Sieg in Atlanta - Celtics das heißeste Team der Liga",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaG8zZEhrRldxZGIxd1NXenE5eFJ6bmFLQTJ5ZzRuTWRIQjJXUUQtVW04YnpJVWVzbnBaaWR4QWQwOENqWkhFaVQ2Y1RydzlxVThra0cyY19Gd1hCQ09veEMtN1lGVlJTQmZ4VFFIWS10RzFVNWxwcUlyMl9hMDhkUXhzRW1XX2Z2N0lrMnFScXllekxMVDUxRTlQbDNjY3d6SlhSakpIYnh2Zl93cGlfOEpnckZjbkJpNkphZ1JEdzItMl8zS0E?oc=5",
-   "radar": "Isaiah Hartenstein records double-double Sunday",
-   "score": 35
+   "title": "NBA - Schröder und Anderson Jr. schocken LeBron: Hornets schlagen Philadelphia",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZW54ZlhELS1idF9xNHBnU1hKZ3RvMWFnWEVCbXZ3Y3U1Q29nSkFBMDVJSVpCeFN2ano4YmVRRUZydGpwOWQtWmxFbTdwdEphYmVvcFM3Z0Y0SzJtUTdPU0UxTHVfOENXMlhxLTFBUkRQVi1DWjJnNzJycUhkVVltUF9YUENJZEtWMFRCYmktYVFrWXM4ZTN3SXlGU2tkaDA?oc=5",
+   "radar": "Frust bei LeBron: Hornets schocken 76ers - Doncic glänzt bei kuriosem Lakers-Krimi",
+   "score": 32
   },
   {
-   "title": "Hartenstein stark bei OKC-Sieg in Atlanta - Celtics das heißeste Team der Liga",
-   "url": "https://www.basketball-world.news/artikel/hartenstein-stark-bei-okc-sieg-in-atlanta-celtics-das-heisseste-team-der-liga-1283095",
-   "radar": "Isaiah Hartenstein records double-double Sunday",
-   "score": 35
+   "title": "Drohender Aderlass für die EuroLeague: Diese Teams bekennen sich offenbar zur NBA",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdDhrLWF4NS1janpHWEJkYVVfNmRYbzBOdWFHLU1TckwtMHE2Y2h3UXk0Y1FJVlJPODAxYk0yUWlNMW5Lck02b2h6Smt6c19QZGJsVkxzcVFEN1dVck11aWs3YnpURVNyUXV2VGduNTQ3Q1o0amFmXzdtMEFUdlFNeTJ3cVhvclRidFZNYi1VYU1VR3RsT09ydktld0RlSTEwVkVyWS1leGVfWUg4ME1HLWZkVWVnWVVhUGtkdk16ZUFkWmkwMzc4dmVNbw?oc=5",
+   "radar": "NBA Europe: the teams on Adam Silver’s radar",
+   "score": 33
   },
   {
-   "title": "NBA, Orlando Magic - Nächste Verletzung: Saison-Aus für Goga Bitadze",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORHRsQXdDSmk4LTNOU2FYZnhTZXg1cUEwWHkxSzBjUjZQOWdQLTN2UU4tcHFPemZqTVk1T18wTjV2VUdyNTdTUksydHFHZWhEMk5kamxCeGxibkxhZTBjRzl5OUZuVUdiaUt6aEF5cGlnM1J1REIyRHlnQlh3VWdxZ1I3S19JNjg0MlA5M2c1UTh0YmJudEY4UTRwWDdPWmc?oc=5",
-   "radar": "Magic Face Eight Absences Against Kings in Orlando",
-   "score": 35
+   "title": "G-League-NBA - Hannes Steinbachs Gala reicht nicht: Greensboro Swarm scheitern im Showcase-Halbfinale",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcThFd3RxZHl3NHhpX0ZKT193ZVRUN2ZUYUsyRXF0TlBtMGJnb29OZW0tZkNCcUdNMl9KQ3R5VzR0TVFVakVHOElZMEJkaGl4ZEd4T2xiQjJLZWo2YXByOUhrYWtPbHd3TGJSLXp1U2hMVTU2d3NKQVM2V241RHc5UGNRSlBJUUNzbHBxWUlobDBhMHNWSW9RYUNiQmNiRk1UZElKWC1zTXkwcUVjLTRJdW9Jbm1KaDU2TzMyY19jVlFIWU9MRGxaWg?oc=5",
+   "radar": "Titeltraum für Hannes Steinbach platzt dramatisch - Gordon will Nuggets \"killen\": NBA, News und Gerüchte",
+   "score": 38
   },
   {
-   "title": "Nächste Magic-Verletzung: Saison-Aus für Center",
-   "url": "https://www.basketball-world.news/artikel/naechste-magic-verletzung-saison-aus-fuer-center-1283098",
-   "radar": "Magic Face Eight Absences Against Kings in Orlando",
-   "score": 35
+   "title": "NBA - Cooper Flagg stellt LeBron James in den Schatten: Die Teenager mit den meisten 40-Punkte-Spielen",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWGJ3bmN0aUFYYk9yS2owQkFFcFdWNU50ZFhFNEJ6a2JPSU5BM0JqY3o3b0ZUbUFtSldPdEJROGRPYmlzWmRFWUxydlNsTjRBdFVpRmNBWVZ0Vkt0NGhYcDZ6SEdwczRKTURKUE9HWE5KeW1nWFViUk5nUDBFeHJmTTRfZEE0SEdKNG8tSnpKMjYtY0k2a1JhNjB3RTJ4YndKOGU5c1BlOGJPNUtEc1FiR1JqcWhDRS1uWEI1VzJxQzlLUUx2UW1EYXQ3NHJuZjA?oc=5",
+   "radar": "Cooper Flagg Sets NBA Teen Scoring Records Before Turning 20",
+   "score": 34
   },
   {
-   "title": "Schock für Orlando: Bitadze fällt für die gesamte Saison aus",
-   "url": "https://www.basketball-world.news/artikel/schock-fuer-orlando-bitadze-faellt-fuer-die-gesamte-saison-aus-1283098",
-   "radar": "Magic Face Eight Absences Against Kings in Orlando",
-   "score": 35
+   "title": "Trotz erneuter Fabelzahlen: Steinbach und Swarm scheitern im Showcase-Halbfinale",
+   "url": "https://www.basketball-world.news/artikel/trotz-erneuter-fabelzahlen-steinbach-und-swarm-scheitern-im-showcase-halbfinale-1283520",
+   "radar": "Titeltraum für Hannes Steinbach platzt dramatisch - Gordon will Nuggets \"killen\": NBA, News und Gerüchte",
+   "score": 38
   },
   {
-   "title": "\"Dann hätte ich sie ausgelacht\": Hartenstein über das Verletzungspech von OKC",
-   "url": "https://www.basketball-world.news/artikel/dann-haette-ich-sie-ausgelacht-hartenstein-ueber-das-verletzungspech-von-okc-1283152",
-   "radar": "Thunder Center Makes Emotional Message About Ajay Mitchell",
+   "title": "Flagg stellt LeBron in den Schatten: Die Teenager mit den meisten 40-Punkte-Spielen",
+   "url": "https://www.basketball-world.news/slideshow/flagg-stellt-lebron-in-den-schatten-die-teenager-mit-den-meisten-40-punkte-spielen-1283514",
+   "radar": "Cooper Flagg Sets NBA Teen Scoring Records Before Turning 20",
+   "score": 34
+  },
+  {
+   "title": "Paukenschlag: Nike kündigt Durants Lebenszeit-Vertrag mit sofortiger Wirkung",
+   "url": "https://www.basketball-world.news/artikel/paukenschlag-nike-kuendigt-durants-lebenszeit-vertrag-mit-sofortiger-wirkung-1283499",
+   "radar": "Kevin Durant: Nike beendet lebenslangen Partnervertrag mit NBA-Superstar",
    "score": 31
+  },
+  {
+   "title": "Für 10,5 Milliarden Dollar: NBA bekommt Team in Las Vegas",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN0NqczlndVAxX20za2xPR09FQmgyUGFpeWo2dkJfMkZ2OUhTYll1WGFJYzlyUEt2TTNsRUVvQksza0oyN190NHVobklNMnoyTkJxNThHdU1lWmQ5cWJ6WDhiQWFldEEzeEJxeTk0Z3FmdmRXYTN0a214bWFPNlZQU05qVFVpT1hSV1hsYXBLLVBTY2RrTS1nTHVaSGV0UG1GaG5zWVFGcUNONzQ?oc=5",
+   "radar": "NBA owners unanimously approve Las Vegas expansion team - ESPN Global",
+   "score": 32
   }
  ],
  "hints": [
-  "Personalien aus der BBL-Ligazentrale fehlen: Der Wechsel von Daniel Müller auf Robert Wintermantel als Head of Sports, Finance & Operations wurde nicht erfasst.",
-  "NBA-Trade-Gerüchte rund um Paolo Banchero und Evan Mobley (Nets nach dem Trey-Murphy-Deal, Interesse an Banchero) fehlen, obwohl Magic und Cavaliers sonst gut abgedeckt sind.",
-  "Verletzungsmeldungen zu Joel Embiid sowie Spieleräußerungen wie Fourniers Wembanyama-Kritik, Durants Reporter-Schelte, Franz Wagners Weihnachtsaktion und das Spurs-Interesse an einem Ex-BBL-Star wurden verpasst.",
-  "Viele Eingabezeilen sind Fremdsport-Videos, Statistikseiten oder Teamprofile; sie wurden als Eigenformat gewertet und sind kein Radar-Defizit."
+  "Die Europapokal-Ergebnisse der deutschen Klubs fehlen trotz vorhandener Vereinsanfragen: Würzburg in der Champions League, Rostock und Chemnitz im EuroCup und Alba gegen Prag wurden nicht erfasst.",
+  "Die BBL-Medienpolitik fehlt komplett: Die Aussagen von Dyn-Chef Andreas Heyden zu Klubkritik und TV-Rechten tauchten in zwei Schlagzeilen auf, aber nicht im Radar.",
+  "Bei der NBA fehlen Gewerkschafts- und Ligapolitik (VanVleet zur Strafe gegen die Bucks, Kawhi-Deal hinter dem Rücken der Clippers) sowie die Trade-Gerüchte um Kyrie Irving.",
+  "Bayerns Nachbetrachtung des Spiels gegen Panathinaikos wurde ebenfalls verpasst, die NBA-Kernthemen deckt das Radar dagegen gut ab."
  ],
  "added": {
   "queries": [
-   "\"Daniel Müller\" OR Wintermantel BBL when:3d",
-   "Banchero trade (Nets OR Magic OR Mobley) when:2d",
-   "Embiid (injury OR out OR knee OR sidelined) when:1d"
+   "Dyn (Basketball OR BBL) (Heyden OR TV-Rechte OR Übertragung) when:3d",
+   "(Würzburg OR Chemnitz OR Rostock OR \"Alba Berlin\") (EuroCup OR \"Champions League\") (Sieg OR Niederlage OR Weiterkommen) ",
+   "(\"Kyrie Irving\" trade OR VanVleet NBPA OR Kawhi Clippers NBA) when:2d"
   ],
   "people": {
-   "Daniel Müller": 20,
-   "Robert Wintermantel": 15
+   "Andreas Heyden": 15
   }
  },
  "queries": [
-  {
-   "q": "\"NBA Europe\" (franchise OR teams OR January) when:3d",
-   "lang": "en",
-   "day": "2026-12-14"
-  },
-  {
-   "q": "Grünloh OR \"Fabian Giessmann\" OR \"3x3 Basketball\" when:3d",
-   "lang": "de",
-   "day": "2026-12-15"
-  },
-  {
-   "q": "EuroLeague (reform OR Israel OR Partizan OR \"Crvena zvezda\") when:2d",
-   "lang": "en",
-   "day": "2026-12-15"
-  },
   {
    "q": "Spurs (\"De'Aaron Fox\" OR injury OR \"out for weeks\") when:1d",
    "lang": "en",
@@ -232,6 +228,21 @@
    "q": "Embiid (injury OR out OR knee OR sidelined) when:1d",
    "lang": "en",
    "day": "2026-12-22"
+  },
+  {
+   "q": "Dyn (Basketball OR BBL) (Heyden OR TV-Rechte OR Übertragung) when:3d",
+   "lang": "de",
+   "day": "2026-12-23"
+  },
+  {
+   "q": "(Würzburg OR Chemnitz OR Rostock OR \"Alba Berlin\") (EuroCup OR \"Champions League\") (Sieg OR Niederlage OR Weiterkommen) ",
+   "lang": "de",
+   "day": "2026-12-23"
+  },
+  {
+   "q": "(\"Kyrie Irving\" trade OR VanVleet NBPA OR Kawhi Clippers NBA) when:2d",
+   "lang": "en",
+   "day": "2026-12-23"
   }
  ],
  "people": {
@@ -241,7 +252,8 @@
   "Fabian Giessmann": 18,
   "Thorsten Leibenath": 20,
   "Daniel Müller": 20,
-  "Robert Wintermantel": 15
+  "Robert Wintermantel": 15,
+  "Andreas Heyden": 15
  },
  "history": [
   {
@@ -361,6 +373,14 @@
    "eigene": 104,
    "getroffen": 7,
    "weit_unten": 6,
+   "verpasst": 11,
+   "eigenformat": 80
+  },
+  {
+   "day": "2026-12-23",
+   "eigene": 107,
+   "getroffen": 8,
+   "weit_unten": 8,
    "verpasst": 11,
    "eigenformat": 80
   }
