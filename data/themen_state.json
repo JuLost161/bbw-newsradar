@@ -6557,11 +6557,11 @@
 },
 "el-E2026-187": {
 "datum": "2026-12-23",
-"gs": 0.2,
-"pts": 0,
+"gs": 1.2,
+"pts": 2,
 "comp": "EuroLeague",
 "team": "PANATHINAIKOS AKTOR ATHENS",
-"text": "0 Pkt, 2 Reb, 0 Ast, 0/0 FG in 03 Min."
+"text": "2 Pkt, 2 Reb, 0 Ast, 1/2 FG, 0/1 Dreier in 11 Min."
 }
 },
 "Christian Sengfelder": {
@@ -7762,6 +7762,14 @@
 "comp": "EuroCup",
 "team": "TURK TELEKOM ANKARA",
 "text": "10 Pkt, 1 Reb, 0 Ast, 4/8 FG, 2/4 Dreier in 19 Min."
+},
+"el-U2026-167": {
+"datum": "2026-12-23",
+"gs": -0.7,
+"pts": 0,
+"comp": "EuroCup",
+"team": "TURK TELEKOM ANKARA",
+"text": "0 Pkt, 0 Reb, 0 Ast, 0/1 FG in 04 Min."
 }
 },
 "Len Schoormann": {
@@ -8648,7 +8656,7 @@
 "2026-12-20": 7,
 "2026-12-21": 4,
 "2026-12-22": 2,
-"2026-12-23": 1
+"2026-12-23": 2
 },
 "Referee": {
 "2026-12-09": 8,
