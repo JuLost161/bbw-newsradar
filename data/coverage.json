@@ -26289,5 +26289,27 @@
 "C": 15
 },
 "score": 28
+},
+{
+"id": "e2626a4047",
+"t": "2026-12-23T06:27:19.497799+00:00",
+"title": "Cooper Flagg Ends Teenage Years With NBA Records and 48-Point Game",
+"bbw": "NBA - Cooper Flagg stellt LeBron James in den Schatten: Die Teenager mit den meisten 40-Punkte-Spielen",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:gadget.qoo10.co.id",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 4,
+"C": 15
+},
+"score": 39
 }
 ]
