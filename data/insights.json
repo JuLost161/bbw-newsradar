@@ -628,5 +628,22 @@
   "added": [],
   "removed": [],
   "changed": []
+ },
+ {
+  "day": "2026-12-23",
+  "at": "2026-12-23T05:06+01:00",
+  "comments": 61,
+  "grades": 150,
+  "covered": 218,
+  "findings": [
+   "Starke O-Töne von Legenden wie Iverson, Jordan oder Nowitzki lagen 13 bis 38 Punkte zu niedrig und werden fast immer als relevant eingestuft.",
+   "Kuriose, außergewöhnliche Geschichten (Fan-Sturz in Cleveland, Patty Mills in den USA festgehalten, Currys Sohn als Jamal-Cain-Fan) bekamen Note 2 und lagen 23 bis 29 Punkte zu niedrig.",
+   "Themen abseits des Spielfelds – Nike-Aus von Durant, Bucks-Gehaltsaffäre, Lakers-Besitzerwechsel, Wettskandal, Liga-Strafen – wurden besonders häufig umgesetzt.",
+   "Veraltete Meldungen werden gestrichen, selbst bei deutschen Spielern: Franz Wagners Auszeichnung, Theis' Geldstrafe, der Seawolves-Wechsel und die Schröder-Vorschau kamen zu spät.",
+   "Videos ohne O-Töne, Live-Ticker, Spielpläne und Statistikseiten werden weiterhin konsequent gestrichen."
+  ],
+  "added": [],
+  "removed": [],
+  "changed": []
  }
 ]
