@@ -26877,5 +26877,48 @@
 "C": 6
 },
 "score": 25
+},
+{
+"id": "027f337390",
+"t": "2026-12-23T15:17:56.160199+00:00",
+"title": "The Bounce: What's behind Nike's split with Kevin Durant?",
+"bbw": "\"Herzzerreißend für meine Familie und mich\": So reagiert Durant auf das Nike-Aus",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Athletic",
+"star:Kevin Durant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 10,
+"C": 0
+},
+"score": 36
+},
+{
+"id": "0cd7f7e309",
+"t": "2026-12-23T15:17:56.160199+00:00",
+"title": "Where Cooper Flagg Ranks Among Teenagers in NBA History",
+"bbw": "NBA - Cooper Flagg stellt LeBron James in den Schatten: Die Teenager mit den meisten 40-Punkte-Spielen",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:Sports Illustrated",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 4,
+"C": 6
+},
+"score": 25
 }
 ]
