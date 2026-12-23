@@ -26542,5 +26542,111 @@
 "C": 0
 },
 "score": 28
+},
+{
+"id": "6f83908816",
+"t": "2026-12-23T11:36:37.451375+00:00",
+"title": "Jaylen Brown took a shot at Nike. His feud isn't just about supporting Kevin Durant",
+"bbw": "\"F*** Nike\": NBA-Stars attackieren Konzern nach Durant-Trennung",
+"feat": [
+"comp:NBA",
+"type:Kontroverse",
+"src:The Athletic",
+"star:Kevin Durant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 10,
+"C": 6
+},
+"score": 41
+},
+{
+"id": "b6d51eb81d",
+"t": "2026-12-23T11:36:37.451375+00:00",
+"title": "Klay Thompson explains key to his longevity after 3,000 threes",
+"bbw": "Thompson trifft 3000. Dreier: Giannis reagiert mit verrückter Rechnung",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:TalkBasket"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 0,
+"Q": 5,
+"C": 15
+},
+"score": 32
+},
+{
+"id": "6d6201a6d5",
+"t": "2026-12-23T11:36:37.451375+00:00",
+"title": "Doncic y Jokic, primer cara a cara de la temporada: los Lakers ya ganaron en Denver sin el esloveno",
+"bbw": "Kantersieg für da Silva und Magic - Doncic überragt bei knappem Lakers-Sieg",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Solobasket",
+"star:Doncic",
+"star:Dončić",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 5,
+"C": 0
+},
+"score": 31
+},
+{
+"id": "efd1c52981",
+"t": "2026-12-23T11:36:37.451375+00:00",
+"title": "Herbert Hainer stinksauer! Verheerende Bilanz von Basketballern des FC Bayern sorgt für mächtig Frust",
+"bbw": "Hainer sauer über \"permanentes Verlieren\": Warum Gavel trotzdem fest im Sattel sitzt",
+"feat": [
+"comp:BBL",
+"type:Meldung",
+"src:SPOX",
+"ger:FC Bayern"
+],
+"parts": {
+"G": 30,
+"K": 14,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 30
+},
+{
+"id": "320ae6d3cf",
+"t": "2026-12-23T11:36:37.451375+00:00",
+"title": "New NBA Rumors on Zach LaVine, Domantas Sabonis, Kings' Trade Talks Amid Struggles",
+"bbw": "LaVine vor Kings-Aus? Dieser Titelanwärter ist offenbar sein Wunschziel",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Bleacher Report"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 7,
+"C": 10
+},
+"score": 25
 }
 ]
