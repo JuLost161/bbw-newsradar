@@ -6579,6 +6579,14 @@
 "comp": "NBA",
 "team": "Oklahoma City Thunder",
 "text": "10 Pkt, 16 Reb, 3 Ast, 5/7 FG in 30 Min."
+},
+"espn-nba-401910170": {
+"datum": "2026-12-23",
+"gs": 4.4,
+"pts": 4,
+"comp": "NBA",
+"team": "Oklahoma City Thunder",
+"text": "4 Pkt, 5 Reb, 0 Ast, 2/3 FG in 7 Min."
 }
 },
 "Sananda Fru": {
@@ -6972,11 +6980,11 @@
 },
 "espn-mens-college-basketball-401921147": {
 "datum": "2026-12-23",
-"gs": -5.6,
+"gs": -5.3,
 "pts": 0,
 "comp": "NCAA",
 "team": "Radford Highlanders",
-"text": "0 Pkt, 2 Reb, 0 Ast, 0/6 FG, 0/3 Dreier in 13 Min."
+"text": "0 Pkt, 4 Reb, 0 Ast, 0/7 FG, 0/3 Dreier in 19 Min."
 }
 },
 "Davi Remagen": {
@@ -7742,7 +7750,8 @@
 "2026-12-19": 3,
 "2026-12-20": 10,
 "2026-12-21": 10,
-"2026-12-22": 10
+"2026-12-22": 10,
+"2026-12-23": 1
 },
 "Giannis": {
 "2026-12-07": 3,
@@ -7881,7 +7890,7 @@
 "2026-12-20": 16,
 "2026-12-21": 16,
 "2026-12-22": 18,
-"2026-12-23": 12
+"2026-12-23": 13
 },
 "Wemby": {
 "2026-12-07": 1,
@@ -7998,7 +8007,7 @@
 "2026-12-20": 2,
 "2026-12-21": 7,
 "2026-12-22": 8,
-"2026-12-23": 9
+"2026-12-23": 15
 },
 "Hartenstein": {
 "2026-12-07": 1,

@@ -26061,5 +26061,27 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "3e6e0b3771",
+"t": "2026-12-23T01:23:37.954271+00:00",
+"title": "Comparing Flagg's teenage run in NBA with LeBron",
+"bbw": "NBA - Cooper Flagg stellt LeBron James in den Schatten: Die Teenager mit den meisten 40-Punkte-Spielen",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NBC Sports",
+"star:LeBron",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 32
 }
 ]
