@@ -26439,5 +26439,67 @@
 "C": 15
 },
 "score": 43
+},
+{
+"id": "a23df9d5d9",
+"t": "2026-12-23T09:15:46.564762+00:00",
+"title": "NBA: Mavs triumphieren dank Flagg gegen Warriors ohne Curry - herber Dämpfer für OKC",
+"bbw": "Hartenstein stark, Thunder erneut geschlagen - Flagg legt die nächste Gala nach",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:SPOX",
+"star:Flagg",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 9,
+"Q": 4,
+"C": 0
+},
+"score": 29
+},
+{
+"id": "508d336b2a",
+"t": "2026-12-23T09:15:46.564762+00:00",
+"title": "Jon Horst Fired as Bucks GM After Being Suspended in NBA's Gary Trent Jr. Contract Probe",
+"bbw": "Nach Trent-Skandal: Bucks trennen sich von Meister-GM Horst",
+"feat": [
+"comp:NBA",
+"type:Trainerwechsel",
+"src:Bleacher Report"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 18,
+"S": 0,
+"Q": 7,
+"C": 0
+},
+"score": 26
+},
+{
+"id": "9752016291",
+"t": "2026-12-23T09:15:46.564762+00:00",
+"title": "\"Nicht zufrieden\": Bayern mit kritischer EuroLeague-Bilanz",
+"bbw": "Bayern-Situation in EuroLeague immer bitterer: \"Haben leider sehr viele Schwächen\"",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:SPORT1"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 6,
+"C": 0
+},
+"score": 24
 }
 ]
