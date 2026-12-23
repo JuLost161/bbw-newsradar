@@ -26648,5 +26648,25 @@
 "C": 10
 },
 "score": 25
+},
+{
+"id": "2228161e03",
+"t": "2026-12-23T11:56:28.042847+00:00",
+"title": "NBA, ufficiale l’espansione a Las Vegas: approvazione unanime dei proprietari",
+"bbw": "Für 10,5 Milliarden Dollar: NBA bekommt Team in Las Vegas",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:Sportando"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 20,
+"S": 0,
+"Q": 7,
+"C": 10
+},
+"score": 27
 }
 ]
