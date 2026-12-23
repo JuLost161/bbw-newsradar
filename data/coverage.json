@@ -26920,5 +26920,47 @@
 "C": 6
 },
 "score": 25
+},
+{
+"id": "4e169fffe1",
+"t": "2026-12-23T15:38:08.351378+00:00",
+"title": "Derrick Rose, Diana Taurasi, Shawn Kemp highlight 2027 Hall of Fame candidates",
+"bbw": "Auf dem Einrad in die Hall of Fame? NBA-Halbzeitikone Red Panda für Aufnahme nominiert",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Athletic"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 10,
+"C": 15
+},
+"score": 45
+},
+{
+"id": "e48d5c5fcf",
+"t": "2026-12-23T15:38:08.351378+00:00",
+"title": "Basketball-Bundesliga - EWE Baskets Oldenburg suchen neuen Sportchef - Sport",
+"bbw": "Misere bei den EWE Baskets Oldenburg: Srdjan Klaric nicht mehr Geschäftsführer",
+"feat": [
+"comp:BBL",
+"type:Meldung",
+"src:SZ.de",
+"ger:Basketball-Bundesliga",
+"ger:Baskets Oldenburg"
+],
+"parts": {
+"G": 25,
+"K": 14,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 6
+},
+"score": 26
 }
 ]
