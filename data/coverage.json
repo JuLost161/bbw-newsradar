@@ -26227,5 +26227,25 @@
 "C": 15
 },
 "score": 33
+},
+{
+"id": "77ab1e052e",
+"t": "2026-12-23T04:46:18.262251+00:00",
+"title": "Wizards 109-102 Raptors (Dec 22, 2026) Game Recap",
+"bbw": "NBA - Kyrie Irving: Trade-Gerüchte um Miami Heat, Detroit Pistons und Toronto Raptors",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:ESPN"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 8,
+"S": 0,
+"Q": 9,
+"C": 15
+},
+"score": 33
 }
 ]
