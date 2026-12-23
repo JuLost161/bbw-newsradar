@@ -6582,11 +6582,11 @@
 },
 "espn-nba-401910170": {
 "datum": "2026-12-23",
-"gs": 5.3,
+"gs": 3.2,
 "pts": 5,
 "comp": "NBA",
 "team": "Oklahoma City Thunder",
-"text": "5 Pkt, 6 Reb, 0 Ast, 2/3 FG in 10 Min."
+"text": "5 Pkt, 7 Reb, 1 Ast, 2/4 FG in 15 Min."
 }
 },
 "Sananda Fru": {
@@ -6980,11 +6980,11 @@
 },
 "espn-mens-college-basketball-401921147": {
 "datum": "2026-12-23",
-"gs": -7.4,
-"pts": 0,
+"gs": -5.4,
+"pts": 3,
 "comp": "NCAA",
 "team": "Radford Highlanders",
-"text": "0 Pkt, 4 Reb, 0 Ast, 0/10 FG, 0/5 Dreier in 25 Min."
+"text": "3 Pkt, 4 Reb, 0 Ast, 1/12 FG, 1/6 Dreier in 31 Min."
 }
 },
 "Davi Remagen": {
@@ -7381,6 +7381,14 @@
 "comp": "NCAA",
 "team": "SMU Mustangs",
 "text": "0 Pkt, 0 Reb, 0 Ast, 0/0 FG in 3 Min."
+},
+"espn-mens-college-basketball-401906813": {
+"datum": "2026-12-23",
+"gs": 0.0,
+"pts": 0,
+"comp": "NCAA",
+"team": "SMU Mustangs",
+"text": "0 Pkt, 0 Reb, 0 Ast, 0/0 FG in 4 Min."
 }
 },
 "Clemens Sokolov": {
@@ -7399,6 +7407,14 @@
 "comp": "NCAA",
 "team": "Indiana Hoosiers",
 "text": "0 Pkt, 1 Reb, 0 Ast, 0/1 FG, 0/1 Dreier in 4 Min."
+},
+"espn-mens-college-basketball-401916295": {
+"datum": "2026-12-23",
+"gs": -0.1,
+"pts": 2,
+"comp": "NCAA",
+"team": "Indiana Hoosiers",
+"text": "2 Pkt, 0 Reb, 0 Ast, 1/1 FG in 2 Min."
 }
 },
 "Dennis Schroder": {

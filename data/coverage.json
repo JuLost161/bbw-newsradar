@@ -26083,5 +26083,26 @@
 "C": 0
 },
 "score": 32
+},
+{
+"id": "2e62159c30",
+"t": "2026-12-23T02:03:54.326302+00:00",
+"title": "Olympiacos Beats Bayern Munich 94–71 to Stay Atop EuroLeague",
+"bbw": "Highlights von Bayern München - Olympiakos Piräus | Basketball - Highlights by MagentaSport | Video",
+"feat": [
+"comp:EuroLeague",
+"type:Spiel",
+"src:GreekReporter.com",
+"ger:Bayern Munich"
+],
+"parts": {
+"G": 30,
+"K": 11,
+"T": 8,
+"S": 0,
+"Q": 4,
+"C": 10
+},
+"score": 45
 }
 ]
