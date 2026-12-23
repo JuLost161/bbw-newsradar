@@ -26418,5 +26418,26 @@
 "C": 0
 },
 "score": 27
+},
+{
+"id": "793d3631ea",
+"t": "2026-12-23T08:55:13.503005+00:00",
+"title": "Bucks fire GM Jon Horst after NBA suspension for cap circumvention",
+"bbw": "NBA - Nach Trent-Skandal: Milwaukee Bucks trennen sich von Meister-GM Horst",
+"feat": [
+"comp:NBA",
+"type:Sperre/Strafe",
+"src:The Athletic",
+"star:Giannis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 14,
+"S": 10,
+"Q": 10,
+"C": 15
+},
+"score": 43
 }
 ]
