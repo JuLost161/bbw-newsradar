@@ -26187,5 +26187,45 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "a1ff4fc02b",
+"t": "2026-12-23T03:46:01.733211+00:00",
+"title": "The NBA is headed to Vegas. How expansion draft, salary caps and more will (probably) work",
+"bbw": "Für 10,5 Milliarden Dollar: NBA bekommt Team in Las Vegas",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:The Athletic"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 0,
+"Q": 10,
+"C": 15
+},
+"score": 63
+},
+{
+"id": "dcf30a9210",
+"t": "2026-12-23T03:46:01.733211+00:00",
+"title": "NBA owners unanimously approve Las Vegas expansion team - ESPN Global",
+"bbw": "Für 10,5 Milliarden Dollar: NBA bekommt Team in Las Vegas",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ESPN Global"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 9,
+"C": 15
+},
+"score": 33
 }
 ]
