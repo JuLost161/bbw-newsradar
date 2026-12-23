@@ -26333,5 +26333,48 @@
 "C": 6
 },
 "score": 31
+},
+{
+"id": "e518677539",
+"t": "2026-12-23T07:08:09.361799+00:00",
+"title": "Warriors sit Stephen Curry, Draymond Green, Al Horford against Mavericks",
+"bbw": "Hartenstein stark, Thunder erneut geschlagen - Flagg legt die nächste Gala nach",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ESPN",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 9,
+"C": 15
+},
+"score": 62
+},
+{
+"id": "53823b8f53",
+"t": "2026-12-23T07:08:09.361799+00:00",
+"title": "Flagg e Dybantsa da applausi, Pistons ok coi gregari. Ora è ufficiale: Las Vegas avrà la squadra Nba",
+"bbw": "Für 10,5 Milliarden Dollar: NBA bekommt Team in Las Vegas",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:La Gazzetta dello Sport",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 20,
+"S": 9,
+"Q": 4,
+"C": 0
+},
+"score": 33
 }
 ]
