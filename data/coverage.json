@@ -27254,5 +27254,26 @@
 "C": 6
 },
 "score": 30
+},
+{
+"id": "61977609d7",
+"t": "2026-12-23T22:15:37.413844+00:00",
+"title": "Virtus stun Real Madrid with 113-point EuroLeague display",
+"bbw": "Olympiakos dominiert nach Belieben: Bayern kassieren nächste bittere Heimpleite",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:TalkBasket",
+"ger:Bayern Munich"
+],
+"parts": {
+"G": 30,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 5,
+"C": 15
+},
+"score": 38
 }
 ]
