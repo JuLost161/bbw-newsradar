@@ -7319,39 +7319,6 @@
 }
 },
 "jetzt": {
-"ms-3pm-klay_thompson-": {
-"t": 1797940188.0765426,
-"e": {
-"id": "ms-3pm-klay_thompson-",
-"typ": "Meilenstein",
-"datum": "2026-12-22",
-"kurz": "Thompson 3.000 Dreier",
-"titel": "Klay Thompson hat die 3.000-Dreier-Marke geknackt",
-"detail": "Aktuell 3.000 Dreier",
-"jetzt": true,
-"spiele": null,
-"liga": "NBA",
-"anlass": "Thompson knackt die 3.000",
-"feat": [
-"typ:Meilenstein",
-"liste:3pm",
-"art:marke",
-"spieler:Klay Thompson",
-"liga:NBA",
-"top10"
-],
-"slide": {
-"art": "update",
-"id": "1046285",
-"titel": "Meiste Dreier",
-"zuletzt": "2026-12-04",
-"web_titel": "Klay Thompson überholt Ray Allen: Die besten Dreierschützen aller Zeiten"
-},
-"score": 95,
-"mark": null,
-"headline": "Klay Thompson knackt die 3.000er-Marke: Die besten Dreierschützen aller Zeiten"
-}
-},
 "ms-el-pts-sergio_llull-jan_vesely": {
 "t": 1798006375.1129465,
 "e": {
