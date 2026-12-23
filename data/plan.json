@@ -1257,6 +1257,35 @@
 "notiz": "",
 "links": "https://www.lequipe.fr/Basket/Actualites/Le-real-madrid-rechute-en-euroligue-sur-le-terrain-de-la-virtus-bologne-l-olympiakos-deroule-chez-le-bayern-munich/1752808#at_medium=RSS_feeds",
 "kontakt": ""
+},
+"auto-nd-el-E2026-198": {
+"id": "auto-nd-el-E2026-198",
+"t": 1798067977316,
+"c": 1798067977316,
+"datum": "2026-12-31",
+"titel": "Nachdreh: FC Bayern München – Besiktas Fuzul Istanbul",
+"format": "Nachdreh",
+"artikel": "",
+"ki": "nd-el-E2026-198",
+"feat": [
+"typ:nachdreh",
+"fmt:Nachdreh",
+"comp:EuroLeague",
+"tag:werktag",
+"phase:hauptrunde",
+"tag:bbl",
+"phase:hauptrunde|typ:nachdreh",
+"phase:hauptrunde|fmt:Nachdreh",
+"phase:hauptrunde|comp:EuroLeague",
+"tag:bbl|fmt:Nachdreh"
+],
+"verschoben": 0,
+"status": "",
+"autor": "",
+"auto": true,
+"notiz": "",
+"links": "https://www.talkbasket.net/235765-olympiacos-bury-bayern-with-55-three-point-shooting",
+"kontakt": ""
 }
 },
 "since": 1796742626,

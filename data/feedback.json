@@ -9835,6 +9835,37 @@
 "removed": null,
 "reasons": null,
 "ki": null
+},
+{
+"mid": "umg-auto-seo-el-E2026-184",
+"t": 1798067977,
+"id": "seo-el-E2026-184",
+"kind": "thema",
+"grade": 4,
+"label": null,
+"comment": "",
+"feat": [
+"typ:seo",
+"fmt:SEO",
+"comp:EuroLeague",
+"team:FC Bayern Munich",
+"typ:team",
+"tag:werktag",
+"phase:hauptrunde",
+"tag:euroleague",
+"phase:hauptrunde|typ:seo",
+"phase:hauptrunde|fmt:SEO",
+"phase:hauptrunde|comp:EuroLeague",
+"phase:hauptrunde|typ:team",
+"tag:euroleague|fmt:SEO"
+],
+"parts": {},
+"title": "Übertragung Bayern – Olympiacos",
+"score": null,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
 }
 ]
 }
