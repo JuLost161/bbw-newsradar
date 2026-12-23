@@ -27045,5 +27045,27 @@
 "C": 6
 },
 "score": 26
+},
+{
+"id": "953497fd2d",
+"t": "2026-12-23T18:28:44.974411+00:00",
+"title": "Luka Doncic delivers postgame pun: “I take a lot of stepbacks”",
+"bbw": "Doncic sorgt für Lacher: \"Haben gebraucht, um den Witz zu verstehen\" | Nach Sieg gegen die Pacers | Video",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Eurohoops",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 8,
+"C": 10
+},
+"score": 27
 }
 ]
