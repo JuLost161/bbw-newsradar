@@ -27024,5 +27024,26 @@
 "C": 15
 },
 "score": 39
+},
+{
+"id": "6834f10925",
+"t": "2026-12-23T17:28:35.810543+00:00",
+"title": "Basketball-Bundesliga - Braunschweiger Basketballer holen Spielmacher - Sport",
+"bbw": "BBL - Spielmacher-Suche beendet: Löwen Braunschweig holen Guard aus Litauen",
+"feat": [
+"comp:BBL",
+"type:Meldung",
+"src:SZ.de",
+"ger:Basketball-Bundesliga"
+],
+"parts": {
+"G": 22,
+"K": 14,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 6
+},
+"score": 26
 }
 ]
