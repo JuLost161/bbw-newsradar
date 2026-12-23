@@ -25998,5 +25998,47 @@
 "C": 6
 },
 "score": 26
+},
+{
+"id": "fabba6130f",
+"t": "2026-12-23T00:43:29.455936+00:00",
+"title": "Cooper Flagg Sets NBA Teen Scoring Records Before Turning 20",
+"bbw": "NBA - Cooper Flagg stellt LeBron James in den Schatten: Die Teenager mit den meisten 40-Punkte-Spielen",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:Demokratis.co.id",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 4,
+"C": 15
+},
+"score": 41
+},
+{
+"id": "7e530fb229",
+"t": "2026-12-23T00:43:29.455936+00:00",
+"title": "Ufficiale l'espansione a Las Vegas: la 31a franchigia debutterà nel 2029/30",
+"bbw": "Für 10,5 Milliarden Dollar: NBA bekommt Team in Las Vegas",
+"feat": [
+"comp:Sonstiges",
+"type:Transfer offiziell",
+"src:Pianeta Basket"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 20,
+"S": 0,
+"Q": 4,
+"C": 6
+},
+"score": 28
 }
 ]
