@@ -6984,11 +6984,11 @@
 },
 "el-E2026-188": {
 "datum": "2026-12-23",
-"gs": 2.2,
+"gs": 3.5,
 "pts": 5,
 "comp": "EuroLeague",
 "team": "VALENCIA BASKET",
-"text": "5 Pkt, 1 Reb, 1 Ast, 2/4 FG, 1/3 Dreier in 09 Min."
+"text": "5 Pkt, 3 Reb, 2 Ast, 2/4 FG, 1/3 Dreier in 15 Min."
 }
 },
 "Karim Jallow": {
@@ -7052,11 +7052,11 @@
 },
 "el-E2026-186": {
 "datum": "2026-12-23",
-"gs": 0.9,
+"gs": -0.2,
 "pts": 2,
 "comp": "EuroLeague",
 "team": "CRVENA ZVEZDA MERIDIANBET BELGRADE",
-"text": "2 Pkt, 0 Reb, 0 Ast, 1/1 FG in 06 Min."
+"text": "2 Pkt, 0 Reb, 0 Ast, 1/2 FG in 09 Min."
 }
 },
 "David Krämer": {
@@ -7102,11 +7102,11 @@
 },
 "el-E2026-186": {
 "datum": "2026-12-23",
-"gs": -0.8,
+"gs": -1.2,
 "pts": 0,
 "comp": "EuroLeague",
 "team": "CRVENA ZVEZDA MERIDIANBET BELGRADE",
-"text": "0 Pkt, 0 Reb, 0 Ast, 0/0 FG in 04 Min."
+"text": "0 Pkt, 0 Reb, 0 Ast, 0/0 FG in 05 Min."
 }
 },
 "Mathieu Grujicic": {
@@ -7963,7 +7963,7 @@
 "2026-12-20": 10,
 "2026-12-21": 10,
 "2026-12-22": 10,
-"2026-12-23": 2
+"2026-12-23": 4
 },
 "Giannis": {
 "2026-12-07": 3,
@@ -8369,7 +8369,7 @@
 "2026-12-20": 4,
 "2026-12-21": 13,
 "2026-12-22": 13,
-"2026-12-23": 1
+"2026-12-23": 2
 },
 "Hannes Steinbach": {
 "2026-12-07": 1,
@@ -9215,6 +9215,9 @@
 "krise": "2026-12-23"
 },
 "Kids&Us Manresa": {
+"krise": "2026-12-23"
+},
+"Turk Telekom Ankara": {
 "krise": "2026-12-23"
 }
 }
