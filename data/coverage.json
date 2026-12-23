@@ -26247,5 +26247,47 @@
 "C": 15
 },
 "score": 33
+},
+{
+"id": "9ca10dcf37",
+"t": "2026-12-23T06:07:42.209703+00:00",
+"title": "Kevin Durant's attorney calls out Nike for 'improperly terminating a legend'",
+"bbw": "\"Herzzerreißend für meine Familie und mich\": So reagiert Durant auf das Nike-Aus",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:The Athletic",
+"star:Kevin Durant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 8,
+"Q": 10,
+"C": 15
+},
+"score": 32
+},
+{
+"id": "b4a21f206a",
+"t": "2026-12-23T06:07:42.209703+00:00",
+"title": "Kevin Durant 'shocked and saddened' after Nike cuts ties over youth league",
+"bbw": "\"Herzzerreißend für meine Familie und mich\": So reagiert Durant auf das Nike-Aus",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ESPN",
+"star:Kevin Durant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 9,
+"C": 15
+},
+"score": 28
 }
 ]
