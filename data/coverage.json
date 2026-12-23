@@ -26501,5 +26501,26 @@
 "C": 0
 },
 "score": 24
+},
+{
+"id": "b075710e64",
+"t": "2026-12-23T09:35:35.387033+00:00",
+"title": "Basketballer weiter im Keller: FC Bayern kassiert die nächste griechische Abreibung",
+"bbw": "Bayern-Situation in EuroLeague immer bitterer: \"Haben leider sehr viele Schwächen\"",
+"feat": [
+"comp:BBL",
+"type:Meldung",
+"src:n-tv.de",
+"ger:FC Bayern"
+],
+"parts": {
+"G": 30,
+"K": 14,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 23
 }
 ]
