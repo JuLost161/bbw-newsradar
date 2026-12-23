@@ -9807,6 +9807,34 @@
 "removed": null,
 "reasons": null,
 "ki": null
+},
+{
+"mid": "umg-sug-th-ni-hotseat",
+"t": 1798036859,
+"id": "th-ni-hotseat",
+"kind": "thema",
+"grade": 4,
+"label": null,
+"comment": "",
+"feat": [
+"typ:slide",
+"fmt:Slide",
+"idee:neu",
+"idee:hotseat",
+"comp:NBA",
+"tag:werktag",
+"phase:hauptrunde",
+"phase:hauptrunde|typ:slide",
+"phase:hauptrunde|fmt:Slide",
+"phase:hauptrunde|comp:NBA"
+],
+"parts": {},
+"title": "Coaches auf dem Hot Seat: Welcher Trainer als Nächstes gehen könnte",
+"score": null,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
 }
 ]
 }
