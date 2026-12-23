@@ -26772,5 +26772,110 @@
 "C": 0
 },
 "score": 31
+},
+{
+"id": "3f54902d49",
+"t": "2026-12-23T14:58:14.669614+00:00",
+"title": "Bayern’s Gavel after Olympiacos defeat: “We can’t be satisfied with our standing”",
+"bbw": "Dreier-Frust und Vezenkov-Show: Bayern gegen Olympiakos chancenlos",
+"feat": [
+"comp:EuroLeague",
+"type:Spiel",
+"src:Sportando"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 8,
+"S": 0,
+"Q": 7,
+"C": 10
+},
+"score": 41
+},
+{
+"id": "f5affa7105",
+"t": "2026-12-23T14:58:14.669614+00:00",
+"title": "Who leads the NBA Vegas ownership group? Meet Nancy Walton Laurie and her Walmart ties",
+"bbw": "Für 10,5 Milliarden Dollar: NBA bekommt Team in Las Vegas",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Athletic"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 10,
+"C": 6
+},
+"score": 33
+},
+{
+"id": "d114aa4e63",
+"t": "2026-12-23T14:58:14.669614+00:00",
+"title": "Virtus’ Mumbrú after Real Madrid win: “This victory also belongs to the fans”",
+"bbw": "Fenerbahce gewinnt Derby - Scariolo gewinnt bei Hapoel-Debüt, Mumbru überrascht Real",
+"feat": [
+"comp:EuroLeague",
+"type:Spiel",
+"src:Sportando",
+"ger:Bayern Munich",
+"ger:Mumbru"
+],
+"parts": {
+"G": 30,
+"K": 11,
+"T": 8,
+"S": 0,
+"Q": 7,
+"C": 15
+},
+"score": 33
+},
+{
+"id": "bac4b10fae",
+"t": "2026-12-23T14:58:14.669614+00:00",
+"title": "Basketball-Bundesliga - Hamburger Basketballer lassen Spieler ziehen - Sport",
+"bbw": "Towers trennen sich von US-Guard Thomasson",
+"feat": [
+"comp:BBL",
+"type:Meldung",
+"src:SZ.de",
+"ger:Basketball-Bundesliga"
+],
+"parts": {
+"G": 22,
+"K": 14,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 6
+},
+"score": 25
+},
+{
+"id": "6387ad7cf9",
+"t": "2026-12-23T14:58:14.669614+00:00",
+"title": "Basketball-Bundesliga: EWE Baskets Oldenburg suchen neuen Sportchef",
+"bbw": "Misere in Oldenburg: Baskets suchen neuen Manager",
+"feat": [
+"comp:BBL",
+"type:Meldung",
+"src:DIE ZEIT",
+"ger:Basketball-Bundesliga",
+"ger:Baskets Oldenburg"
+],
+"parts": {
+"G": 25,
+"K": 14,
+"T": 4,
+"S": 0,
+"Q": 6,
+"C": 6
+},
+"score": 25
 }
 ]
