@@ -26040,5 +26040,26 @@
 "C": 6
 },
 "score": 28
+},
+{
+"id": "46822f8350",
+"t": "2026-12-23T01:04:02.864013+00:00",
+"title": "La Virtus de Mumbrú tumba al Real Madrid cuatro días después que al Barça: el 20-5 que decidió una noche de 218 puntos",
+"bbw": "Fenerbahce gewinnt Derby - Scariolo gewinnt bei Hapoel-Debüt, Mumbru überrascht Real",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:Solobasket",
+"ger:Mumbru"
+],
+"parts": {
+"G": 30,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 5,
+"C": 0
+},
+"score": 25
 }
 ]
