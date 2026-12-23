@@ -27067,5 +27067,68 @@
 "C": 10
 },
 "score": 27
+},
+{
+"id": "4d94319181",
+"t": "2026-12-23T18:49:10.819529+00:00",
+"title": "Hartenstein records another double-double",
+"bbw": "Hartenstein stark, Thunder erneut geschlagen - Flagg legt die nächste Gala nach",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:NBC Sports",
+"ger:Hartenstein"
+],
+"parts": {
+"G": 32,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 4,
+"C": 15
+},
+"score": 66
+},
+{
+"id": "25a26576f1",
+"t": "2026-12-23T18:49:10.819529+00:00",
+"title": "Mavericks' Cooper Flagg: Sniffs triple-double in win",
+"bbw": "Uneigennütziger Flagg begeistert Coach May & Christie",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:CBS Sports",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 8,
+"S": 10,
+"Q": 7,
+"C": 15
+},
+"score": 32
+},
+{
+"id": "1cf9bacda1",
+"t": "2026-12-23T18:49:10.819529+00:00",
+"title": "EuroLeague roundup: Dubai holds off Panathinaikos",
+"bbw": "Rückschlag im Spitzenspiel: Bonga und Panathinaikos unterliegen in Dubai",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:Eurohoops"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 10
+},
+"score": 31
 }
 ]
