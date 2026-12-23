@@ -25976,5 +25976,27 @@
 "C": 0
 },
 "score": 33
+},
+{
+"id": "0e2d9a846b",
+"t": "2026-12-23T00:03:21.922081+00:00",
+"title": "Cooper Flagg turns 20. Is he the most accomplished teenager in NBA history?",
+"bbw": "NBA - Cooper Flagg stellt LeBron James in den Schatten: Die Teenager mit den meisten 40-Punkte-Spielen",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:Yahoo Sports",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 6,
+"C": 6
+},
+"score": 26
 }
 ]
