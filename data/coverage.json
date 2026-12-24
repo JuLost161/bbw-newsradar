@@ -27951,5 +27951,49 @@
 "C": 0
 },
 "score": 27
+},
+{
+"id": "8e46f0214a",
+"t": "2026-12-24T09:19:43.233153+00:00",
+"title": "Lakers’ Luka Doncic not expected to need imaging for leg injury",
+"bbw": "NBA - Luka Doncic verletzt: Los Angeles Lakers bangen vor Christmas-Spiel gegen LeBron James",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:New York Post",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 6,
+"C": 6
+},
+"score": 33
+},
+{
+"id": "9729f031e8",
+"t": "2026-12-24T09:19:43.233153+00:00",
+"title": "Magic forward Franz Wagner expected to return to court next week",
+"bbw": "NBA - Franz Wagner: Orlando Magic geben hoffnungsvolles Comeback-Update",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yardbarker",
+"ger:Franz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 27
 }
 ]
