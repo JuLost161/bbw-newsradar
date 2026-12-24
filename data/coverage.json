@@ -28809,5 +28809,26 @@
 "C": 15
 },
 "score": 26
+},
+{
+"id": "a7bc42e944",
+"t": "2026-12-24T23:15:41.419235+00:00",
+"title": "Why an Anthony Davis trade was always a long shot and bad idea for the Magic",
+"bbw": "NBA - Anthony Davis: Orlando Magic sollen sich vor der Saison nach Trade erkundigt haben",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:Orlando Magic Daily",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 14,
+"K": 15,
+"T": 6,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 30
 }
 ]
