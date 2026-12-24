@@ -6779,7 +6779,7 @@
 "pts": 9,
 "comp": "NBA",
 "team": "Oklahoma City Thunder",
-"text": "9 Pkt, 5 Reb, 6 Ast, 4/7 FG, 1/2 Dreier in 19 Min."
+"text": "9 Pkt, 5 Reb, 6 Ast, 4/7 FG, 1/2 Dreier in 23 Min."
 }
 },
 "Sananda Fru": {
@@ -6943,11 +6943,11 @@
 },
 "espn-mens-college-basketball-401921738": {
 "datum": "2026-12-24",
-"gs": 4.3,
+"gs": 3.8,
 "pts": 6,
 "comp": "NCAA",
 "team": "Arizona State Sun Devils",
-"text": "6 Pkt, 3 Reb, 0 Ast, 3/4 FG in 16 Min."
+"text": "6 Pkt, 4 Reb, 0 Ast, 3/4 FG in 18 Min."
 }
 },
 "Vincent Neugebauer": {
@@ -7993,11 +7993,11 @@
 },
 "espn-nba-401910176": {
 "datum": "2026-12-24",
-"gs": 4.3,
+"gs": 3.6,
 "pts": 4,
 "comp": "NBA",
 "team": "Brooklyn Nets",
-"text": "4 Pkt, 3 Reb, 2 Ast, 1/4 FG, 0/3 Dreier in 10 Min."
+"text": "4 Pkt, 2 Reb, 2 Ast, 1/4 FG, 0/3 Dreier in 11 Min."
 }
 }
 },
@@ -8036,7 +8036,7 @@
 "2026-12-21": 12,
 "2026-12-22": 34,
 "2026-12-23": 34,
-"2026-12-24": 7
+"2026-12-24": 9
 },
 "Banchero": {
 "2026-12-07": 5,
@@ -8812,7 +8812,7 @@
 "2026-12-21": 16,
 "2026-12-22": 31,
 "2026-12-23": 21,
-"2026-12-24": 4
+"2026-12-24": 6
 },
 "Johann Grünloh": {
 "2026-12-09": 1,
