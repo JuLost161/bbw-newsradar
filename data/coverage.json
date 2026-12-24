@@ -28447,5 +28447,69 @@
 "C": 6
 },
 "score": 27
+},
+{
+"id": "95b555b80c",
+"t": "2026-12-24T14:01:29.161502+00:00",
+"title": "Lakers sued by several media companies after threatening legal action",
+"bbw": "NBA - Los Angeles Lakers von TV-Partner Spectrum SportsNet verklagt: Streit um 200-Millionen-Dollar-Vertrag",
+"feat": [
+"comp:NBA",
+"type:Kontroverse",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 8,
+"C": 15
+},
+"score": 58
+},
+{
+"id": "95d971b189",
+"t": "2026-12-24T14:01:29.161502+00:00",
+"title": "Luka Doncic Not Expected To Require MRI After Injuring Quad",
+"bbw": "NBA - Luka Doncic verletzt: Los Angeles Lakers bangen vor Christmas-Spiel gegen LeBron James",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Hoops Rumors",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 7,
+"C": 6
+},
+"score": 39
+},
+{
+"id": "839dd25b0a",
+"t": "2026-12-24T14:01:29.161502+00:00",
+"title": "Luka Doncic Injury Update Gives Lakers Reason for Optimism Ahead of Christmas",
+"bbw": "NBA - Luka Doncic verletzt: Los Angeles Lakers bangen vor Christmas-Spiel gegen LeBron James",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Sports Illustrated",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 27
 }
 ]
