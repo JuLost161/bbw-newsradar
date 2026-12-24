@@ -28425,5 +28425,27 @@
 "C": 15
 },
 "score": 38
+},
+{
+"id": "b8a664facf",
+"t": "2026-12-24T13:21:15.373086+00:00",
+"title": "Murray bombarda i Lakers, Doncic esce e Denver dilaga",
+"bbw": "NBA - Luka Doncic verletzt: Los Angeles Lakers bangen vor Christmas-Spiel gegen LeBron James",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Sportando",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 7,
+"C": 6
+},
+"score": 27
 }
 ]
