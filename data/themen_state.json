@@ -6441,11 +6441,11 @@
 },
 "espn-nba-401910173": {
 "datum": "2026-12-24",
-"gs": 11.5,
+"gs": 10.4,
 "pts": 10,
 "comp": "NBA",
 "team": "Orlando Magic",
-"text": "10 Pkt, 6 Reb, 2 Ast, 4 Stl, 4/9 FG, 2/4 Dreier in 34 Min."
+"text": "10 Pkt, 6 Reb, 3 Ast, 4 Stl, 4/9 FG, 2/4 Dreier in 39 Min."
 }
 },
 "Franz Wagner": {
@@ -6549,11 +6549,11 @@
 },
 "espn-nba-401910173": {
 "datum": "2026-12-24",
-"gs": 7.0,
+"gs": 7.3,
 "pts": 6,
 "comp": "NBA",
 "team": "Charlotte Hornets",
-"text": "6 Pkt, 3 Reb, 1 Ast, 2/2 FG in 13 Min."
+"text": "6 Pkt, 4 Reb, 1 Ast, 2/2 FG in 14 Min."
 }
 },
 "Isaac Bonga": {
@@ -6775,11 +6775,11 @@
 },
 "espn-nba-401910182": {
 "datum": "2026-12-24",
-"gs": 9.8,
-"pts": 7,
+"gs": 12.1,
+"pts": 9,
 "comp": "NBA",
 "team": "Oklahoma City Thunder",
-"text": "7 Pkt, 4 Reb, 4 Ast, 3/5 FG, 1/2 Dreier in 13 Min."
+"text": "9 Pkt, 5 Reb, 6 Ast, 4/7 FG, 1/2 Dreier in 19 Min."
 }
 },
 "Sananda Fru": {
@@ -7733,11 +7733,11 @@
 },
 "espn-nba-401910173": {
 "datum": "2026-12-24",
-"gs": 7.9,
-"pts": 10,
+"gs": 16.2,
+"pts": 19,
 "comp": "NBA",
 "team": "Charlotte Hornets",
-"text": "10 Pkt, 3 Reb, 4 Ast, 4/8 FG, 2/3 Dreier in 21 Min."
+"text": "19 Pkt, 3 Reb, 4 Ast, 6/11 FG, 3/5 Dreier in 26 Min."
 }
 },
 "Christian Anderson": {
@@ -7993,11 +7993,11 @@
 },
 "espn-nba-401910176": {
 "datum": "2026-12-24",
-"gs": 2.3,
-"pts": 2,
+"gs": 4.3,
+"pts": 4,
 "comp": "NBA",
 "team": "Brooklyn Nets",
-"text": "2 Pkt, 1 Reb, 2 Ast, 1/2 FG, 0/1 Dreier in 5 Min."
+"text": "4 Pkt, 3 Reb, 2 Ast, 1/4 FG, 0/3 Dreier in 10 Min."
 }
 }
 },
@@ -8453,7 +8453,8 @@
 "2026-12-20": 3,
 "2026-12-21": 6,
 "2026-12-22": 2,
-"2026-12-23": 1
+"2026-12-23": 1,
+"2026-12-24": 1
 },
 "Dennis Schroder": {
 "2026-12-07": 5,
@@ -8466,7 +8467,8 @@
 "2026-12-15": 1,
 "2026-12-16": 1,
 "2026-12-19": 3,
-"2026-12-20": 2
+"2026-12-20": 2,
+"2026-12-24": 1
 },
 "Jayson Tatum": {
 "2026-12-07": 1,
@@ -8541,7 +8543,7 @@
 "2026-12-20": 8,
 "2026-12-22": 3,
 "2026-12-23": 8,
-"2026-12-24": 7
+"2026-12-24": 8
 },
 "Cooper Flagg": {
 "2026-12-07": 2,
@@ -8760,7 +8762,7 @@
 "2026-12-21": 5,
 "2026-12-22": 11,
 "2026-12-23": 16,
-"2026-12-24": 7
+"2026-12-24": 8
 },
 "ProA": {
 "2026-12-08": 1,
