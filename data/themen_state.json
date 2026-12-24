@@ -6383,6 +6383,41 @@
 "datum": "2026-12-24",
 "typ": "VideoTeaser",
 "text": "Die Highlights des Spiels La Laguna Tenerife gegen Skyliners Frankfurt (Eurocup 2026/27, 11. Spieltag)."
+},
+{
+"url": "https://www.basketball-world.news/artikel/curry-knackt-historische-scoring-marke-murray-zerlegt-lakers-double-double-fuer-hartenstein-1284006",
+"title": "Curry knackt historische Scoring-Marke, Murray zerlegt Lakers, Double-Double für Hartenstein",
+"datum": "2026-12-24",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/neuer-co-star-fuer-wagner-magic-haben-sich-offenbar-nach-davis-erkundigt-1284008",
+"title": "Neuer Co-Star für Wagner? Magic haben sich offenbar nach Davis erkundigt",
+"datum": "2026-12-24",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/anders-als-durant-lebron-gibt-liga-anteile-ab-und-bleibt-bei-nike-1284009",
+"title": "Anders als Durant: LeBron gibt Liga-Anteile ab und bleibt bei Nike",
+"datum": "2026-12-24",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/comeback-kommt-naeher-magic-geben-hoffnungsvolles-update-zu-wagner-1284012",
+"title": "Comeback kommt näher: Magic geben hoffnungsvolles Update zu Wagner",
+"datum": "2026-12-24",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/nach-zusammenprall-und-auswechslung-so-steht-es-um-doncic-1284015",
+"title": "Nach Zusammenprall und Auswechslung: So steht es um Doncic",
+"datum": "2026-12-24",
+"typ": "Article",
+"text": ""
 }
 ],
 "spiele": {
@@ -8177,7 +8212,7 @@
 "2026-12-21": 15,
 "2026-12-22": 14,
 "2026-12-23": 21,
-"2026-12-24": 13
+"2026-12-24": 16
 },
 "Jalen Brunson": {
 "2026-12-07": 5,

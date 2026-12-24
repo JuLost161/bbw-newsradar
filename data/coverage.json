@@ -28104,5 +28104,90 @@
 "C": 0
 },
 "score": 47
+},
+{
+"id": "37efaa71ba",
+"t": "2026-12-24T11:00:56.303432+00:00",
+"title": "Mavericks' Cooper Flagg: Dishes out career-high 15 assists",
+"bbw": "39 Punkte, 15 Assists: Nächste Flagg-Gala bei Mavs-Zittersieg in Sacramento",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:CBS Sports",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 7,
+"C": 15
+},
+"score": 47
+},
+{
+"id": "a175a61b7c",
+"t": "2026-12-24T11:00:56.303432+00:00",
+"title": "Mega-Spieltag der NBA: Flagg mit Rekord, Tatum clutch und Schröder stark - peinliche 76ers und Knicks",
+"bbw": "Curry knackt historische Scoring-Marke, Murray zerlegt Lakers, Double-Double für Hartenstein",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:SPOX",
+"ger:Schröder",
+"star:Flagg"
+],
+"parts": {
+"G": 32,
+"K": 15,
+"T": 12,
+"S": 9,
+"Q": 4,
+"C": 0
+},
+"score": 40
+},
+{
+"id": "ac3a4648b2",
+"t": "2026-12-24T11:00:56.303432+00:00",
+"title": "Rising East team expressed trade interest in Anthony Davis, per Insider",
+"bbw": "NBA - Anthony Davis: Orlando Magic sollen sich vor der Saison nach Trade erkundigt haben",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:BasketNews.com",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 8,
+"C": 0
+},
+"score": 29
+},
+{
+"id": "04b8b8c7a7",
+"t": "2026-12-24T11:00:56.303432+00:00",
+"title": "Komentari na vest Preko celog terena, za istoriju! Harden na 10. mestu večne liste asistenata NBA lige",
+"bbw": "Harden knackt die Top-10: Die besten Assistgeber der NBA-Geschichte",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Mozzart Sport"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 22
 }
 ]
