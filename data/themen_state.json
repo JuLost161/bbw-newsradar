@@ -6427,11 +6427,11 @@
 },
 "espn-nba-401910173": {
 "datum": "2026-12-24",
-"gs": 0.3,
-"pts": 0,
+"gs": 6.4,
+"pts": 5,
 "comp": "NBA",
 "team": "Orlando Magic",
-"text": "0 Pkt, 1 Reb, 0 Ast, 0/0 FG in 4 Min."
+"text": "5 Pkt, 2 Reb, 0 Ast, 2/2 FG, 1/1 Dreier in 10 Min."
 }
 },
 "Franz Wagner": {
@@ -6532,6 +6532,14 @@
 "comp": "G League",
 "team": "Greensboro Swarm",
 "text": "24 Pkt, 12 Reb, 2 Ast, 3 Blk, 9/17 FG, 0/1 Dreier in 42 Min."
+},
+"espn-nba-401910173": {
+"datum": "2026-12-24",
+"gs": 4.4,
+"pts": 4,
+"comp": "NBA",
+"team": "Charlotte Hornets",
+"text": "4 Pkt, 2 Reb, 0 Ast, 2/2 FG in 6 Min."
 }
 },
 "Isaac Bonga": {
@@ -6795,11 +6803,11 @@
 },
 "espn-mens-college-basketball-401920576": {
 "datum": "2026-12-23",
-"gs": 6.3,
-"pts": 8,
+"gs": 9.6,
+"pts": 12,
 "comp": "NCAA",
 "team": "Marquette Golden Eagles",
-"text": "8 Pkt, 2 Reb, 1 Ast, 3/5 FG in 16 Min."
+"text": "12 Pkt, 3 Reb, 1 Ast, 5/7 FG in 18 Min."
 }
 },
 "Ivan Kharchenkov": {
@@ -7692,6 +7700,14 @@
 "comp": "NBA",
 "team": "Charlotte Hornets",
 "text": "6 Pkt, 6 Reb, 3 Ast, 3/6 FG, 0/1 Dreier in 18 Min."
+},
+"espn-nba-401910173": {
+"datum": "2026-12-24",
+"gs": 3.0,
+"pts": 3,
+"comp": "NBA",
+"team": "Charlotte Hornets",
+"text": "3 Pkt, 1 Reb, 1 Ast, 1/2 FG, 1/1 Dreier in 6 Min."
 }
 },
 "Christian Anderson": {
@@ -7769,11 +7785,11 @@
 },
 "espn-nba-401910173": {
 "datum": "2026-12-24",
-"gs": 0.7,
-"pts": 0,
+"gs": 3.1,
+"pts": 2,
 "comp": "NBA",
 "team": "Charlotte Hornets",
-"text": "0 Pkt, 0 Reb, 1 Ast, 0/0 FG in 3 Min."
+"text": "2 Pkt, 1 Reb, 3 Ast, 1/3 FG, 0/2 Dreier in 10 Min."
 }
 },
 "Ismet Akpinar": {
@@ -8156,7 +8172,7 @@
 "2026-12-21": 16,
 "2026-12-22": 18,
 "2026-12-23": 20,
-"2026-12-24": 19
+"2026-12-24": 21
 },
 "Wemby": {
 "2026-12-07": 1,
