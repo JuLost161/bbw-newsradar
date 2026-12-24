@@ -27360,5 +27360,49 @@
 "C": 10
 },
 "score": 25
+},
+{
+"id": "1458b5e797",
+"t": "2026-12-24T03:35:57.816016+00:00",
+"title": "Why Cooper Flagg is Already Guarded Like a Star | Dallas Mavericks vs Golden State Warriors Postgame",
+"bbw": "Hartenstein stark, Thunder erneut geschlagen - Flagg legt die nächste Gala nach",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:wtsp.com",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 10,
+"Q": 4,
+"C": 15
+},
+"score": 53
+},
+{
+"id": "e1828c8bba",
+"t": "2026-12-24T03:35:57.816016+00:00",
+"title": "LeBron James drops bold statement amid Nike, Kevin Durant drama",
+"bbw": "\"F*** Nike\": NBA-Stars attackieren Konzern nach Durant-Trennung",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BasketNews.com",
+"star:LeBron",
+"star:Kevin Durant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 8,
+"C": 10
+},
+"score": 31
 }
 ]

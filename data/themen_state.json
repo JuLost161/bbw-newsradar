@@ -6355,6 +6355,34 @@
 "datum": "2026-12-23",
 "typ": "FixtureReport",
 "text": "Panathinaikos Athen muss gegenüber Erzrivale Olympiakos Piräus abreißen lassen. Im Spitzenspiel in Dubai unterlagen die Griechen mit 70:73."
+},
+{
+"url": "bbw:1283959",
+"title": "Vechta dreht spät auf: Rasta übersteht erstmals in der Geschichte die Gruppenphase",
+"datum": "2026-12-23",
+"typ": "FixtureReport",
+"text": "Rasta Vechta hat zum ersten Mal in ihrer Geschichte die Gruppenphase in einem internationalen Wettbewerb überstanden. Dank eines starken vierten Viertels gegen den serbischen Meister Spartak Subotica konnten die Niedersachsen am Ende jubeln."
+},
+{
+"url": "https://www.basketball-world.news/artikel/so-geht-es-fuer-die-deutschen-teams-international-weiter-1283979",
+"title": "So geht es für die deutschen Teams international weiter",
+"datum": "2026-12-23",
+"typ": "Article",
+"text": "Drei deutsche Teams haben in der Basketball Champions League die Play-Ins erreicht. Hier gibt es die kommenden Gegner und welche Kontrahenten in der möglichen Zwischenrunde drohen."
+},
+{
+"url": "bbw:1283982",
+"title": "Highlights von ratiopharm Ulm - PAOK Thessaloniki",
+"datum": "2026-12-23",
+"typ": "VideoTeaser",
+"text": "Die Highlights des Spiels ratiopharm Ulm gegen PAOK Thessaloniki (Eurocup 2026/27, 11. Spieltag)."
+},
+{
+"url": "bbw:1283997",
+"title": "Highlights von La Laguna Tenerife - Skyliners Frankfurt",
+"datum": "2026-12-24",
+"typ": "VideoTeaser",
+"text": "Die Highlights des Spiels La Laguna Tenerife gegen Skyliners Frankfurt (Eurocup 2026/27, 11. Spieltag)."
 }
 ],
 "spiele": {
@@ -6775,11 +6803,11 @@
 },
 "espn-nba-401910182": {
 "datum": "2026-12-24",
-"gs": 14.7,
-"pts": 11,
+"gs": 17.4,
+"pts": 13,
 "comp": "NBA",
 "team": "Oklahoma City Thunder",
-"text": "11 Pkt, 8 Reb, 6 Ast, 5/8 FG, 1/2 Dreier in 28 Min."
+"text": "13 Pkt, 11 Reb, 6 Ast, 6/9 FG, 1/2 Dreier in 32 Min."
 }
 },
 "Sananda Fru": {
