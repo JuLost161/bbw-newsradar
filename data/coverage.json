@@ -27885,5 +27885,71 @@
 "C": 0
 },
 "score": 28
+},
+{
+"id": "31eb67d916",
+"t": "2026-12-24T08:59:45.970873+00:00",
+"title": "Komentari na vest Jokić kreirao, Mari dominirao! Denver se poigravao sa Dončićevim Lejkersima",
+"bbw": "NBA: Stephen Curry knackt historische Scoring-Marke, Murray zerlegt Lakers, Double-Double für Isaiah Hartenstein",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Mozzart Sport",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 15
+},
+"score": 54
+},
+{
+"id": "126f9f57bf",
+"t": "2026-12-24T08:59:45.970873+00:00",
+"title": "Clippers spoil Stephen Curry's milestone night for their 6th victory of the season",
+"bbw": "NBA: Stephen Curry knackt historische Scoring-Marke, Murray zerlegt Lakers, Double-Double für Isaiah Hartenstein",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:theScore",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 6,
+"C": 0
+},
+"score": 31
+},
+{
+"id": "3715eea29d",
+"t": "2026-12-24T08:59:45.970873+00:00",
+"title": "Isaiah Hartenstein Scores 13 Points In Win Over Pelicans",
+"bbw": "NBA: Stephen Curry knackt historische Scoring-Marke, Murray zerlegt Lakers, Double-Double für Isaiah Hartenstein",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:FanDuel",
+"ger:Hartenstein",
+"ger:Isaiah Hartenstein"
+],
+"parts": {
+"G": 34,
+"K": 15,
+"T": 8,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 27
 }
 ]
