@@ -28511,5 +28511,26 @@
 "C": 0
 },
 "score": 27
+},
+{
+"id": "3ab6b04055",
+"t": "2026-12-24T14:21:36.540490+00:00",
+"title": "NBA: Schröder beschenkt Charlotte - Statement von Durant",
+"bbw": "Nach Sieg in Orlando: Sonderlob für Schröder und Steinbach",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Westdeutsche Zeitung",
+"ger:Schröder"
+],
+"parts": {
+"G": 32,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 10
+},
+"score": 43
 }
 ]
