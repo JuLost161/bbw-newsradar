@@ -28682,5 +28682,26 @@
 "C": 0
 },
 "score": 29
+},
+{
+"id": "f66e85a69f",
+"t": "2026-12-24T18:38:25.057183+00:00",
+"title": "Reporting for NBA Today on Minnesota's Donte DiVincenzo returning in 244 days from a torn Achilles on Christmas Day -- and the latest on Anthony Edwards' rehab:",
+"bbw": "NBA - Nach nur 244 Tagen: Donte DiVincenzo vor Blitz-Comeback am Christmas Day gegen OKC Thunder",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Shams Charania (via Bluesky)",
+"star:Anthony Edwards"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 8,
+"Q": 10,
+"C": 15
+},
+"score": 46
 }
 ]
