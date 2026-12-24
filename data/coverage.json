@@ -28339,5 +28339,70 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "8c73cab542",
+"t": "2026-12-24T12:41:02.215830+00:00",
+"title": "Thunder's Isaiah Hartenstein: Double-doubles in victory",
+"bbw": "NBA: Isaiah Hartenstein stark, Thunder erneut geschlagen - Cooper Flagg legt die nächste Gala nach",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:CBS Sports",
+"ger:Hartenstein",
+"ger:Isaiah Hartenstein"
+],
+"parts": {
+"G": 34,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 0
+},
+"score": 44
+},
+{
+"id": "dd50fd1cd0",
+"t": "2026-12-24T12:41:02.215830+00:00",
+"title": "The Sports Report: Luka Doncic injured during Lakers’ loss",
+"bbw": "NBA - Luka Doncic verletzt: Los Angeles Lakers bangen vor Christmas-Spiel gegen LeBron James",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Los Angeles Times",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 30
+},
+{
+"id": "5301cf25b5",
+"t": "2026-12-24T12:41:02.215830+00:00",
+"title": "Kevin Durant sends firm message to Nike, calls out reports",
+"bbw": "\"Mein Herz ist immer bei Nike\": Durant will nach dem Rauswurf zurück",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BasketNews.com",
+"star:Kevin Durant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 8,
+"C": 0
+},
+"score": 27
 }
 ]
