@@ -28637,5 +28637,29 @@
 "C": 15
 },
 "score": 37
+},
+{
+"id": "41246625a5",
+"t": "2026-12-24T17:37:57.153600+00:00",
+"title": "Cooper Flagg just can’t stop making NBA history as he tries to make Mavericks forget about Luka Doncic",
+"bbw": "NBA: Isaiah Hartenstein stark, Thunder erneut geschlagen - Cooper Flagg legt die nächste Gala nach",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:ClutchPoints",
+"star:Doncic",
+"star:Dončić",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 4,
+"C": 15
+},
+"score": 65
 }
 ]
