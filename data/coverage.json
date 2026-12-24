@@ -27558,5 +27558,27 @@
 "C": 0
 },
 "score": 36
+},
+{
+"id": "29938763f9",
+"t": "2026-12-24T07:37:06.525607+00:00",
+"title": "Lakers: infortunio per Luka Doncic contro Denver, esce per una contusione alla coscia destra",
+"bbw": "NBA - Luka Doncic verletzt: Los Angeles Lakers bangen vor Christmas-Spiel gegen LeBron James",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Pianeta Basket",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 32
 }
 ]
