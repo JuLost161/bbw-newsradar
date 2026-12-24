@@ -1,139 +1,151 @@
 {
- "day": "2026-12-23",
- "at": "2026-12-23T06:09+01:00",
+ "day": "2026-12-24",
+ "at": "2026-12-24T06:19+01:00",
  "stats": {
-  "eigene": 107,
-  "getroffen": 8,
-  "weit_unten": 8,
-  "verpasst": 11,
-  "eigenformat": 80
+  "eigene": 147,
+  "getroffen": 6,
+  "weit_unten": 5,
+  "verpasst": 22,
+  "eigenformat": 114
  },
  "missed": [
   {
-   "title": "\"Kalt erwischt\": Wie Kawhi einen Deal mit der NBA hinter dem Rücken der Clippers einfädelte",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQOENTU3F3YWRta3ZiV043c3h1X3lWbV9nZmxMeE54Wjd3eVY4Z1ZHNkVrSjE1ZnVFaEdzc3pKbmdIV0s5SVFYUUV0R1JZUlFBVUdtNlBCMW9hbmdPU1UzaFlLc3JRM1loUEp1ZGJYQ3JPeVZ1UUx2d0VjNHRlSU9VUldBYnJXVmtxV1pYZXZIdGlSb1lxYjRpTVRwV01kU252MWRkUWRBMlJKaFRkZVR5Z1hwOXdWUk5ZTVBsWG9VSzNXOHp1QTBSUW5tVUYwNU92WkxwRzRiTQ?oc=5"
+   "title": "NBA - Nach Trent-Skandal: Milwaukee Bucks trennen sich von Meister-GM Horst",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMWFoMm02OEkyUV9GbUZ1XzdrSFRGYWxOZ0hQSzdrckhTWjU5T1p2NWtGOEtDT0tSakxaa3NVNUN6VGRaSmRhOTdiU2xjMFV1bnZuMzRWM1JCOUlnekxOdWJtd1RtSzBGR0VWbkllUXVlcTNfR1lnV1YxYTdjdFNIQWdKelN5Uzc5TmNJZ0psZlNVY3d1ejQzU2Rsa0dIUHpSLWs1QURPTHJKX0p5?oc=5"
   },
   {
-   "title": "\"Das müssen wir lernen\": Bayern hadern über verpasste Chancen gegen PAO",
-   "url": "https://www.basketball-world.news/videos/das-muessen-wir-lernen-bayern-hadern-ueber-verpasste-chancen-gegen-pao-1282537"
+   "title": "Bayern-Situation in EuroLeague immer bitterer: \"Haben leider sehr viele Schwächen\"",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYzl1ZjFMSmJUZEFCUEctRHpsMzVpT1ViZGZuUjNWRHhlRVhrdVJVM3VhU1gxZloyc092LXY5cmxVQXd6V1J3emdUTHkxWE1VLVJPb285RkVjai1RdXpVSTd5bkdWUWg5TmF1bnQtb0Y0QjUya2VmeDNUQ1gyTTRKRkpDWXBDQXIwM0RhWkFaSEFUem15VFdOaDhLTXk5Q3JQcUZYRDRyV1FOOUxycFRKalpaak5VenF2dHFuSTdFd1A1WEZZc3VLZGp3?oc=5"
   },
   {
-   "title": "NBA - Fred VanVleet kritisiert Vertragskürzung von Gary Trent Jr. nach Strafe gegen Milwaukee Bucks",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb3FDTVpHTFhfRk5HSVM3aDc1Qm1mdVFBck9CSTdzeEVUYWtBWUNEY01IZmttaXp2dnRDRnFKeHBCR2hoYUpCQ1JiTnZjR2o4WXJGYlNFdlFKYU9tNy1MbV9JOTZtMG9GYUdQRmtjMkkwZ3hfZzZKbjlxRk9kallMN2xNd2tlWVBvZUxnUHVmOVBjZG12R2RYOHFHdHpybW1fU2lrU3l4alFNOXFpbWlGbDJ5VDFvVm5DcWFHcUtqYXM?oc=5"
+   "title": "Nach Trent-Skandal: Bucks trennen sich von Meister-GM Horst",
+   "url": "https://www.basketball-world.news/artikel/nach-trent-skandal-bucks-trennen-sich-von-meister-gm-horst-1283767"
   },
   {
-   "title": "BBL - Dyn-Chef Andreas Heyden über Kritik der Klubs und die Zukunft der TV-Rechte",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUzZKb2xLcXhPYi00MzZsYU9wRVdQTHM3MTVlM0ozM18tLTRweUhreUFoYllyeFRrVV82UWxkNkwxMk1IVVNPTEdvNlNEdnJmZFBHczhRcndGZ1pXVjZGVzRVaW03bld0cDIxUEE0dzVHRG14M1BVek80ZEVLLW44QnNHUmkyN19ENFl4T3hxLURpM1lZWWRZTC1HakZ5WjNnbl9EV1RKb0cxTUltOE9xNHlsTEl2RmVxc2x3YmZmUk1xSXZ4?oc=5"
+   "title": "NBA: Wann kommen Jimmy Butler und Moses Moody zurück? Steve Kerr dämpft Warriors-Hoffnungen",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeEpOYURaV2xhdVJPZFZVeV85VHdvY2VJQ0pHbEo1NjZ0NjNGQlBlckJUcjlkWEFlN0lJdVhtaXVuTmtCX0tQUFNxVW00ZHRYNzVWV3VZYzFYNDZFbnhMQnNrSzVqTkhJMUdaalBOdFJpUEVuTV9BcGQtWWVkOVZzRFRvTG5zMktvcndFa1hFQ0M4WjhmQjJQS3dQbldGZ0kwVmJVRkVlRWlzazJHdGN5UTE1X1REQzhwbWNN?oc=5"
   },
   {
-   "title": "Nach Strafe gegen Bucks und Trent Jr.: Gewerkschaftsboss VanVleet warnt NBA",
-   "url": "https://www.basketball-world.news/artikel/nach-strafe-gegen-bucks-und-trent-jr-gewerkschaftsboss-vanvleet-warnt-nba-1283504"
+   "title": "Dreier-Frust und Vezenkov-Show: Bayern gegen Olympiakos chancenlos",
+   "url": "https://www.basketball-world.news/videos/dreier-frust-und-vezenkov-show-bayern-gegen-olympiakos-chancenlos-1283737"
   },
   {
-   "title": "NBA - Kyrie Irving: Trade-Gerüchte um Miami Heat, Detroit Pistons und Toronto Raptors",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNOVBTMTRrQ29sYXpPLVBKVllraUlIS09WY2llYy1QSWdJZGVON2xxb2FRME5pclNuaTg3OGxUOE9IR3RWTVlOTEpMbnp3WkhDWXR4WU1YT2s2bHF6aGpRZ3VETWVXbXlyT2NESGlTc25OZS01RHE5dEM2WHdxcFJMZExKNG12Q3R0SHVMcnY5cDZFV0hIUDh0dG10Ni00TXZfWGJDSE55U0Z0dlFTMmdEMFNDSzhRT29sUFBBX0tKbzZGWmZzUHFLMjJIdmlGeUk?oc=5"
+   "title": "Wann kommen Butler und Moody zurück? Kerr dämpft Warriors-Hoffnungen",
+   "url": "https://www.basketball-world.news/artikel/wann-kommen-butler-und-moody-zurueck-kerr-daempft-warriors-hoffnungen-1283783"
   },
   {
-   "title": "Unmut über Dyn-Übertragungen? CEO Heyden widerspricht Berichten entschieden",
-   "url": "https://www.basketball-world.news/artikel/unmut-ueber-dyn-uebertragungen-ceo-heyden-widerspricht-berichten-entschieden-1283597"
+   "title": "EuroLeague - Herbert Hainer sauer über \"permanentes Verlieren\": Warum Anton Gavel trotzdem fest im Sattel sitzt",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNV1J3cUJ4a0tOUTZZaU9ISEp6a1B1MnhWY2tPSkNBby1USTMtTXVrbm9TdnhkZEZNYU0tbHVpUF8wTnVuRHVralQ5dC0xanJDZEU3cm84Z0h6VEJvbjN1dW9hTERXdHA3clBaNnVySU9lRFR2NVdHcDJTdXJTV0hwNG81VS13WDdCRktTLXM1dUhsU2RFRHdfU3lSRUxESERWRHJqQmZCa1RGdW9kWHpoOHZVd29UcDNhUGVWRXk5SkxkMkxtXzJSSUliTnU?oc=5"
   },
   {
-   "title": "Trade-Zeichen verdichten sich: Diese Teams gelten als Anwärter auf einen Irving-Deal",
-   "url": "https://www.basketball-world.news/artikel/trade-zeichen-verdichten-sich-diese-teams-gelten-als-anwaerter-auf-einen-irving-deal-1283582"
+   "title": "\"Beide wollen den FC Bayern\": Hainer spricht über NBA Europe und EuroLeague | Entscheidung noch offen | Video",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYjVBWXo1MTVXNDR4bzZNbGNORmlGNmo5eFZvSEMzZzNheC1TVnFYcHJMODlySzdrc05VRlJfOWxQaHl6cnktdjhMbFVtWjB4MUxoeFowLVo4WXJja21ZaUM1TEJFZDl5MjJUUFBTRGtmYW1SbmxvcVhXXzdRZWd3dVRHdExHRC0yZlZFOWxfWDduclVDbG1rc0tSYkpnUl91d1ptWWdoQkNkTTVLZXc?oc=5"
   },
   {
-   "title": "Deutlicher Sieg: Würzburg hält Chance aufs Weiterkommen am Leben",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMk5lcFd3R1haUXF2Zk1ZZGlRS1ZVcktRdWdQaEJ0WnBLRXVLbC15MERweXRzcHd3d0NtbzFMSVVDajNRZXp2VThZRVlSZ25sazdYRllZRXg3SG9qMUw1emRIa1E2Q1BXZDR5M1BVVXJuaUtteFpucm1nWjJ1NmZmdGhqbzhOd1R2SDhveVNXMWVNQlpn?oc=5"
+   "title": "Hainer sauer über \"permanentes Verlieren\": Warum Gavel trotzdem fest im Sattel sitzt",
+   "url": "https://www.basketball-world.news/artikel/hainer-sauer-ueber-permanentes-verlieren-warum-gavel-trotzdem-fest-im-sattel-sitzt-1283820"
   },
   {
-   "title": "Copeland vergibt Rostocker Sieg bei Aris - Chemnitz gewinnt in Breslau",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTXlzdEdoZHhkQktybDhGdHNiT0sxOXpTQU94RFRUZklyZTN2SnFkcGd0cE9uSEphTGlSTDNvU3FlTTg4bGdoODMzTEdJdmxqRWdzR2pxVlptdTFYNjRmazcxQm5kWUdfdDBVWGlzWEVCS0pTMTBUTy1tSmVNa0VTQUp2bFo2QXJRRGdBOTh6UUp5bTlNVGV6RXdQMl8tZk1EeXZPcEhnU1JLdkZpSEpSdXlGamYxcTJRdGc?oc=5"
+   "title": "\"Beide wollen den FC Bayern\": Hainer spricht über NBA Europe und EuroLeague",
+   "url": "https://www.basketball-world.news/videos/beide-wollen-den-fc-bayern-hainer-spricht-ueber-nba-europe-und-euroleague-1283847"
   },
   {
-   "title": "Trotz Sieg gegen Prag: Alba verpasst Gruppensieg",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONHRpREdxMm5Ea1gzQzE0VlUtQzZCWGFWRV90TzdSSTgtNlczai1XdktvSUhncGRSbGttR0ZHX3I4bnNwSWc3dEtHTkl1V2ljQTFVVVZRRl9SNVBzcENEazNRTXJ5TUtoQ3ptb2xZVFRpaW1PSUU1QVZ6d25TRW1WeE9pVFlXWHBodl83YzZ0NFBoODBFOW4tTGFLVVZYQ2d6TDBXYnhRaUNUUQ?oc=5"
+   "title": "\"Eine schwierige Situation\": Lo spricht über Reservistenrolle in Kaunas",
+   "url": "https://www.basketball-world.news/artikel/eine-schwierige-situation-lo-spricht-ueber-reservistenrolle-in-kaunas-1283845"
   },
   {
-   "title": "NBA - Schröder und Anderson Jr. schocken LeBron: Hornets schlagen Philadelphia",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZW54ZlhELS1idF9xNHBnU1hKZ3RvMWFnWEVCbXZ3Y3U1Q29nSkFBMDVJSVpCeFN2ano4YmVRRUZydGpwOWQtWmxFbTdwdEphYmVvcFM3Z0Y0SzJtUTdPU0UxTHVfOENXMlhxLTFBUkRQVi1DWjJnNzJycUhkVVltUF9YUENJZEtWMFRCYmktYVFrWXM4ZTN3SXlGU2tkaDA?oc=5",
-   "radar": "Frust bei LeBron: Hornets schocken 76ers - Doncic glänzt bei kuriosem Lakers-Krimi",
-   "score": 32
+   "title": "BBL - Towers trennen sich von US-Guard Noah Thomasson",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObFAzQkF3bTlUb2lSaXpjeThXZ2tmdXYybjJZbHA4Vko1TW9JYTVoV1lmTmxZUWh1WnFWbFlHeGdvOUExZkpCaXlWLVRlVXZXSE5HbjNCLTdPOGxacUxIb2FKM3A0Rmh3enJZLVZCeEE1OE9hUXFndkpvSG95WjFQNzZvYzRwSjNDdkdCWEJseUp2dGo0Ymow?oc=5"
   },
   {
-   "title": "Drohender Aderlass für die EuroLeague: Diese Teams bekennen sich offenbar zur NBA",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdDhrLWF4NS1janpHWEJkYVVfNmRYbzBOdWFHLU1TckwtMHE2Y2h3UXk0Y1FJVlJPODAxYk0yUWlNMW5Lck02b2h6Smt6c19QZGJsVkxzcVFEN1dVck11aWs3YnpURVNyUXV2VGduNTQ3Q1o0amFmXzdtMEFUdlFNeTJ3cVhvclRidFZNYi1VYU1VR3RsT09ydktld0RlSTEwVkVyWS1leGVfWUg4ME1HLWZkVWVnWVVhUGtkdk16ZUFkWmkwMzc4dmVNbw?oc=5",
-   "radar": "NBA Europe: the teams on Adam Silver’s radar",
-   "score": 33
+   "title": "Ex-Bayer Dimitrijevic mit Gala - Rostocks Copeland verpasst die Sensation bei Aris",
+   "url": "https://www.basketball-world.news/videos/ex-bayer-dimitrijevic-mit-gala-rostocks-copeland-verpasst-die-sensation-bei-aris-1283728"
   },
   {
-   "title": "G-League-NBA - Hannes Steinbachs Gala reicht nicht: Greensboro Swarm scheitern im Showcase-Halbfinale",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcThFd3RxZHl3NHhpX0ZKT193ZVRUN2ZUYUsyRXF0TlBtMGJnb29OZW0tZkNCcUdNMl9KQ3R5VzR0TVFVakVHOElZMEJkaGl4ZEd4T2xiQjJLZWo2YXByOUhrYWtPbHd3TGJSLXp1U2hMVTU2d3NKQVM2V241RHc5UGNRSlBJUUNzbHBxWUlobDBhMHNWSW9RYUNiQmNiRk1UZElKWC1zTXkwcUVjLTRJdW9Jbm1KaDU2TzMyY19jVlFIWU9MRGxaWg?oc=5",
-   "radar": "Titeltraum für Hannes Steinbach platzt dramatisch - Gordon will Nuggets \"killen\": NBA, News und Gerüchte",
-   "score": 38
+   "title": "Misere bei den EWE Baskets Oldenburg: Srdjan Klaric nicht mehr Geschäftsführer",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdk9McVBRdG1RZ25aYWJ3SzhfNmZFcFExak14NU1ueFNoblgzTUxaTmNkWG5vMll6aEM0Q3ZZM2dxYXRfWFV0Ukl1Q1BPMkpsNkJnUExWUkNvVFpIUVhZUmdiU1hHdVdlSFZEQ3ExZThQNWZ6UUMwbjJhV1dWUW9DOTNPVHo5LWFJQ2lEY2ZJNUtyR1V6M2tweGZ3M19YTkE?oc=5"
   },
   {
-   "title": "NBA - Cooper Flagg stellt LeBron James in den Schatten: Die Teenager mit den meisten 40-Punkte-Spielen",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWGJ3bmN0aUFYYk9yS2owQkFFcFdWNU50ZFhFNEJ6a2JPSU5BM0JqY3o3b0ZUbUFtSldPdEJROGRPYmlzWmRFWUxydlNsTjRBdFVpRmNBWVZ0Vkt0NGhYcDZ6SEdwczRKTURKUE9HWE5KeW1nWFViUk5nUDBFeHJmTTRfZEE0SEdKNG8tSnpKMjYtY0k2a1JhNjB3RTJ4YndKOGU5c1BlOGJPNUtEc1FiR1JqcWhDRS1uWEI1VzJxQzlLUUx2UW1EYXQ3NHJuZjA?oc=5",
-   "radar": "Cooper Flagg Sets NBA Teen Scoring Records Before Turning 20",
+   "title": "Burnham hält Niners-Hoffnungs auf Niners-Weiterkommen am Leben",
+   "url": "https://www.basketball-world.news/videos/burnham-haelt-niners-hoffnungs-auf-niners-weiterkommen-am-leben-1283725"
+  },
+  {
+   "title": "Towers trennen sich von US-Guard Thomasson",
+   "url": "https://www.basketball-world.news/artikel/towers-trennen-sich-von-us-guard-thomasson-1283873"
+  },
+  {
+   "title": "Misere in Oldenburg: Baskets suchen neuen Manager",
+   "url": "https://www.basketball-world.news/artikel/misere-in-oldenburg-baskets-suchen-neuen-manager-1283898"
+  },
+  {
+   "title": "BBL - Spielmacher-Suche beendet: Löwen Braunschweig holen Guard aus Litauen",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR3dRQ2xjN0VoNm5UZHRobkVESldETUNyRmF6Q0V5ZFE5NDJrZS0tRXZvRVQ5U2VQQ3BSRF8xOWRDWkdhbHF0b0ZfNWFGUDBBdmg5RzR5N2ExQm5hYl9JdTg1Rl9YX0hlc2pQZ05ZQlRmd2tqd2Z4V3N6UEhwSmx5RHVmVHFHMU5uUHlPVEhDc0NKbXI2SmNqVlBqeWgwc216RW8zS3NqOXdNQQ?oc=5"
+  },
+  {
+   "title": "Spielmacher-Suche beendet: Löwen holen Guard aus Litauen",
+   "url": "https://www.basketball-world.news/artikel/spielmacher-suche-beendet-loewen-holen-guard-aus-litauen-1283930"
+  },
+  {
+   "title": "Verlängerungs-Drama in Porto: Telekom Baskets Bonn sichern Platz zwei und vermeidet Alba",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTDE5V1V2eDJQYUZkS0VQSFZHV0xmTnNOU1FUME1iV0I4Zm9FbFQxc196ZGNIT1ZyQWQ0azNEMERua0pUcUtMazJsTWV1bkxQZGJsNjdXNkpyREdpZ2M0NnR5cWpBOWNiWFRoM0hqWjJIS0NJRk1ZN25GZTVwMU05dVQ3MlhGRHI1a1ZCV3dGNll5SzFEbEpjNw?oc=5"
+  },
+  {
+   "title": "Gladiators Trier verlieren erstmals im FIBA Europe Cup - und treffen nun unter anderem auf Würzburg",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZm9Qa0EwMTRLeG1VYUJpdFZhQlE5b1ZnZ0JZVkhsWndTU1JUd3JBWUVINXZEbWZESkFyLVdTVktBSXlYaXB5ZFl2RjgwWnh0R0VLUnVJMS1OWWhxcWZYQTJQMHB0YWF5SlU4U0cwSGc2aWlyTE5FcDVFNzlRYVdSakJoN3dMTE81YTdpUFJMYkNDZw?oc=5"
+  },
+  {
+   "title": "Vechta dreht spät auf: Rasta übersteht erstmals in der Geschichte die Gruppenphase",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT3FISS1VOGljcHBYazdPTkFjbm9ZYS1KeXpxMHpJLTcyU1ptcUxRUWViUldPZFBoQzRrM25QZm1wYk9PZXJ0VXZCQlFMa0VLNHhKZVhyeGlhdEFCdjVaVHJXd1M3SkY3V0xzMHBua3pFYVdjY3o0SGVDU3dzUHpQRWl0SEJORWV2MW03eXpLTVEtRV81eW8xUjBXRjQ?oc=5"
+  },
+  {
+   "title": "NBA: Isaiah Hartenstein stark, Thunder erneut geschlagen - Cooper Flagg legt die nächste Gala nach",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQN2R6MlVNNjg3VHNkQk9FbndUVjlsc2hGVjEwX1E2eGtVbUltV0h5akJTdXRkYU16MEx5UmJsTlVqbXNCcE9jV2dUYTc4Wl9nQXZJTW5laXhabVJsTGJuVjRpUmFUbGlWT3pnb3owcUpCRFRkQkxJbDlWTzR6QVdNRlNCTzZoa1hSRXlDdExRR3FtSDdHajVaZnh3cjBPMlBBcGFEeGh4TnhKN2IxR1B5VWdYb1dRTll6Y2VULWJqd1FkUEpjZ0E?oc=5",
+   "radar": "US-Basketball: Thunder verlieren trotz starkem Isaiah Hartenstein",
+   "score": 37
+  },
+  {
+   "title": "Hartenstein stark, Thunder erneut geschlagen - Flagg legt die nächste Gala nach",
+   "url": "https://www.basketball-world.news/artikel/hartenstein-stark-thunder-erneut-geschlagen-flagg-legt-die-naechste-gala-nach-1283763",
+   "radar": "US-Basketball: Thunder verlieren trotz starkem Isaiah Hartenstein",
+   "score": 37
+  },
+  {
+   "title": "Auf dem Einrad in die Hall of Fame? NBA-Halbzeitikone Red Panda für Aufnahme nominiert",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUEF6V2lmTlpNZk5CV3F1RUQ0WndDQVNyZWZZNXVLYlZCbEg1YTJ4MDJ0Si10bzdGUmV2UTVlUU9ObDk0YVpGWjZhS1lFN0FPU2syeWhJZnZMMGNXemdJNkt2a3R4dDFZb0p6UkZSMW1DaUViWkoyd2JyOTMyRUtCTmNTZDUxWW5Sb09iU0NfVUIyaDkxWVRGLTNobzMxRGpQMUtjSHVLT0NlUkVYRUJxcVZ3Q092Rmp3SGNBRzQtemsyQmJM?oc=5",
+   "radar": "Derrick Rose among other NBA legends nominated for 2027 HOF Class",
    "score": 34
   },
   {
-   "title": "Trotz erneuter Fabelzahlen: Steinbach und Swarm scheitern im Showcase-Halbfinale",
-   "url": "https://www.basketball-world.news/artikel/trotz-erneuter-fabelzahlen-steinbach-und-swarm-scheitern-im-showcase-halbfinale-1283520",
-   "radar": "Titeltraum für Hannes Steinbach platzt dramatisch - Gordon will Nuggets \"killen\": NBA, News und Gerüchte",
-   "score": 38
-  },
-  {
-   "title": "Flagg stellt LeBron in den Schatten: Die Teenager mit den meisten 40-Punkte-Spielen",
-   "url": "https://www.basketball-world.news/slideshow/flagg-stellt-lebron-in-den-schatten-die-teenager-mit-den-meisten-40-punkte-spielen-1283514",
-   "radar": "Cooper Flagg Sets NBA Teen Scoring Records Before Turning 20",
+   "title": "Auf dem Einrad in die Hall of Fame? NBA-Halbzeitikone für Aufnahme nominiert",
+   "url": "https://www.basketball-world.news/artikel/auf-dem-einrad-in-die-hall-of-fame-nba-halbzeitikone-fuer-aufnahme-nominiert-1283859",
+   "radar": "Derrick Rose among other NBA legends nominated for 2027 HOF Class",
    "score": 34
   },
   {
-   "title": "Paukenschlag: Nike kündigt Durants Lebenszeit-Vertrag mit sofortiger Wirkung",
-   "url": "https://www.basketball-world.news/artikel/paukenschlag-nike-kuendigt-durants-lebenszeit-vertrag-mit-sofortiger-wirkung-1283499",
-   "radar": "Kevin Durant: Nike beendet lebenslangen Partnervertrag mit NBA-Superstar",
-   "score": 31
-  },
-  {
-   "title": "Für 10,5 Milliarden Dollar: NBA bekommt Team in Las Vegas",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN0NqczlndVAxX20za2xPR09FQmgyUGFpeWo2dkJfMkZ2OUhTYll1WGFJYzlyUEt2TTNsRUVvQksza0oyN190NHVobklNMnoyTkJxNThHdU1lWmQ5cWJ6WDhiQWFldEEzeEJxeTk0Z3FmdmRXYTN0a214bWFPNlZQU05qVFVpT1hSV1hsYXBLLVBTY2RrTS1nTHVaSGV0UG1GaG5zWVFGcUNONzQ?oc=5",
-   "radar": "NBA owners unanimously approve Las Vegas expansion team - ESPN Global",
-   "score": 32
+   "title": "Rückschlag im Spitzenspiel: Isaac Bonga und Panathinaikos unterliegen in Dubai",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLVlGbG1uNVhXZ2Y2WF9Wb2R3dElCbF8yUU50THlLNUdnREEtemNLVnJkRHhxMElyT242MEdMZ0FlZ3NmMVZDeHpUMDJKWkg2RlFONThPTmdVbm14ck8wVGlIcDAxaXd5bE5xNEtISDdMaFNxTElObVNBX3dwNTkyakRmellSYVRsbFNyUU4yLWJsMktRdUdnaGRMUS12UQ?oc=5",
+   "radar": "EuroLeague roundup: Milan makes history, Dubai and Valencia climb, Zvezda keeps rolling",
+   "score": 36
   }
  ],
  "hints": [
-  "Die Europapokal-Ergebnisse der deutschen Klubs fehlen trotz vorhandener Vereinsanfragen: Würzburg in der Champions League, Rostock und Chemnitz im EuroCup und Alba gegen Prag wurden nicht erfasst.",
-  "Die BBL-Medienpolitik fehlt komplett: Die Aussagen von Dyn-Chef Andreas Heyden zu Klubkritik und TV-Rechten tauchten in zwei Schlagzeilen auf, aber nicht im Radar.",
-  "Bei der NBA fehlen Gewerkschafts- und Ligapolitik (VanVleet zur Strafe gegen die Bucks, Kawhi-Deal hinter dem Rücken der Clippers) sowie die Trade-Gerüchte um Kyrie Irving.",
-  "Bayerns Nachbetrachtung des Spiels gegen Panathinaikos wurde ebenfalls verpasst, die NBA-Kernthemen deckt das Radar dagegen gut ab."
+  "BBL-Personalien fehlen komplett: die Trennung der Towers von Thomasson, Braunschweigs neuer Guard aus Litauen und das Aus von Geschäftsführer Klaric in Oldenburg tauchen im Radar nicht auf, obwohl es Vereinssuchen gibt.",
+  "Die Europapokal-Ergebnisse der deutschen Teams fehlen: Bonn und Vechta in der Champions League, Trier im FIBA Europe Cup sowie Rostock und Chemnitz im EuroCup.",
+  "Das Umfeld des FC Bayern fehlt ebenfalls: Hainers Kritik, die Debatte um Gavel, NBA Europe vs. EuroLeague und die Reaktionen nach der Olympiakos-Niederlage.",
+  "Bei der NBA fehlen Front-Office-News wie die Trennung der Bucks von GM Horst und Verletzungsupdates außerhalb der Stars, etwa Butler und Moody bei den Warriors; dazu kommen Deutsche im europäischen Ausland wie Lo in Kaunas."
  ],
  "added": {
   "queries": [
-   "Dyn (Basketball OR BBL) (Heyden OR TV-Rechte OR Übertragung) when:3d",
-   "(Würzburg OR Chemnitz OR Rostock OR \"Alba Berlin\") (EuroCup OR \"Champions League\") (Sieg OR Niederlage OR Weiterkommen) ",
-   "(\"Kyrie Irving\" trade OR VanVleet NBPA OR Kawhi Clippers NBA) when:2d"
+   "Basketball (trennt OR verpflichtet OR holt OR Geschäftsführer) BBL when:2d",
+   "(Hainer OR Gavel) \"FC Bayern\" Basketball when:2d",
+   "Bucks Horst (GM OR fired OR parts ways) when:2d"
   ],
   "people": {
-   "Andreas Heyden": 15
+   "Herbert Hainer": 25,
+   "Srdjan Klaric": 15
   }
  },
  "queries": [
-  {
-   "q": "Spurs (\"De'Aaron Fox\" OR injury OR \"out for weeks\") when:1d",
-   "lang": "en",
-   "day": "2026-12-15"
-  },
-  {
-   "q": "site:eurohoops.net when:2d",
-   "lang": "en",
-   "day": "2026-12-16"
-  },
-  {
-   "q": "(Hapoel OR Zalgiris) (Scariolo OR Itoudis OR coach) when:2d",
-   "lang": "en",
-   "day": "2026-12-16"
-  },
   {
    "q": "\"Dirk Nowitzki\" when:3d",
    "lang": "de",
@@ -243,6 +255,21 @@
    "q": "(\"Kyrie Irving\" trade OR VanVleet NBPA OR Kawhi Clippers NBA) when:2d",
    "lang": "en",
    "day": "2026-12-23"
+  },
+  {
+   "q": "Basketball (trennt OR verpflichtet OR holt OR Geschäftsführer) BBL when:2d",
+   "lang": "de",
+   "day": "2026-12-24"
+  },
+  {
+   "q": "(Hainer OR Gavel) \"FC Bayern\" Basketball when:2d",
+   "lang": "de",
+   "day": "2026-12-24"
+  },
+  {
+   "q": "Bucks Horst (GM OR fired OR parts ways) when:2d",
+   "lang": "en",
+   "day": "2026-12-24"
   }
  ],
  "people": {
@@ -253,7 +280,9 @@
   "Thorsten Leibenath": 20,
   "Daniel Müller": 20,
   "Robert Wintermantel": 15,
-  "Andreas Heyden": 15
+  "Andreas Heyden": 15,
+  "Herbert Hainer": 25,
+  "Srdjan Klaric": 15
  },
  "history": [
   {
@@ -383,6 +412,14 @@
    "weit_unten": 8,
    "verpasst": 11,
    "eigenformat": 80
+  },
+  {
+   "day": "2026-12-24",
+   "eigene": 147,
+   "getroffen": 6,
+   "weit_unten": 5,
+   "verpasst": 22,
+   "eigenformat": 114
   }
  ]
 }
