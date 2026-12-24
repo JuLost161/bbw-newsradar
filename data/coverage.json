@@ -27995,5 +27995,25 @@
 "C": 0
 },
 "score": 27
+},
+{
+"id": "ca32c137b9",
+"t": "2026-12-24T09:39:59.627918+00:00",
+"title": "Hornets Postgame: Jalen Suggs | Orlando Magic",
+"bbw": "NBA - Brandon Miller überragt, Dennis Schröder glänzt: Charlotte Hornets siegen bei Orlando Magic",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NBA.com"
+],
+"parts": {
+"G": 16,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 15
+},
+"score": 53
 }
 ]
