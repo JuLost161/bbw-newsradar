@@ -27426,5 +27426,69 @@
 "C": 0
 },
 "score": 30
+},
+{
+"id": "f1917656c9",
+"t": "2026-12-24T05:56:57.009453+00:00",
+"title": "Kevin Durant says his 'heart is with Nike,' wants to 'figure it out' with the shoe company",
+"bbw": "\"F*** Nike\": NBA-Stars attackieren Konzern nach Durant-Trennung",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:The Athletic",
+"star:Kevin Durant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 8,
+"Q": 10,
+"C": 10
+},
+"score": 44
+},
+{
+"id": "3c7d9081a0",
+"t": "2026-12-24T05:56:57.009453+00:00",
+"title": "Thunder's Isaiah Hartenstein: Delivers efficient double-double",
+"bbw": "Hartenstein stark, Thunder erneut geschlagen - Flagg legt die nächste Gala nach",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:CBS Sports",
+"ger:Hartenstein",
+"ger:Isaiah Hartenstein"
+],
+"parts": {
+"G": 34,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 0
+},
+"score": 26
+},
+{
+"id": "d200f70026",
+"t": "2026-12-24T05:56:57.009453+00:00",
+"title": "Kevin Durant says his 'heart is with Nike at all times,' days after it terminated his deal",
+"bbw": "\"F*** Nike\": NBA-Stars attackieren Konzern nach Durant-Trennung",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:ABC13 Houston",
+"star:Kevin Durant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 25
 }
 ]
