@@ -6452,6 +6452,13 @@
 "title": "Nach Diebstahl-Vorwurf: TV-Partner verklagt die Lakers",
 "datum": "2026-12-24",
 "typ": "Article",
+"text": "Der Streit zwischen den Los Angeles Lakers und Spectrum SportsNet geht vor Gericht. Der Sender hat den NBA-Klub verklagt und will die nächste Rate des 200-Millionen-Dollar-Vertrags nicht mehr zahlen. Damit steht der lukrativste lokale TV-Vertrag der Liga auf dem Spiel."
+},
+{
+"url": "https://www.basketball-world.news/artikel/nach-nur-244-tagen-divincenzo-vor-blitz-comeback-am-christmas-day-1284079",
+"title": "Nach nur 244 Tagen: DiVincenzo vor Blitz-Comeback am Christmas Day",
+"datum": "2026-12-24",
+"typ": "Article",
 "text": ""
 }
 ],
@@ -8833,7 +8840,8 @@
 "2026-12-15": 1,
 "2026-12-17": 2,
 "2026-12-18": 1,
-"2026-12-19": 1
+"2026-12-19": 1,
+"2026-12-24": 1
 },
 "SGA": {
 "2026-12-08": 1,
@@ -9031,7 +9039,7 @@
 "2026-12-21": 2,
 "2026-12-22": 9,
 "2026-12-23": 6,
-"2026-12-24": 8
+"2026-12-24": 9
 },
 "Würzburg Baskets": {
 "2026-12-10": 2,

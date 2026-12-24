@@ -28577,5 +28577,45 @@
 "C": 15
 },
 "score": 67
+},
+{
+"id": "50a5e3d2c3",
+"t": "2026-12-24T16:57:52.376342+00:00",
+"title": "Donte DiVincenzo To Make Season Debut On Friday",
+"bbw": "Nach nur 244 Tagen: DiVincenzo vor Blitz-Comeback am Christmas Day",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Hoops Rumors"
+],
+"parts": {
+"G": 8,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 15
+},
+"score": 57
+},
+{
+"id": "c29c9a4d55",
+"t": "2026-12-24T16:57:52.376342+00:00",
+"title": "DiVincenzo Returns for Timberwolves Christmas Day Game",
+"bbw": "Nach nur 244 Tagen: DiVincenzo vor Blitz-Comeback am Christmas Day",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Peradaban.id"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 10
+},
+"score": 25
 }
 ]
