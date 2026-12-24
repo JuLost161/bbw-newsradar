@@ -27731,5 +27731,159 @@
 "C": 15
 },
 "score": 26
+},
+{
+"id": "8417281201",
+"t": "2026-12-24T08:37:57.582924+00:00",
+"title": "Cooper Flagg show contro Sacramento: 39 punti e record di assist nella vittoria di Dallas",
+"bbw": "Uneigennütziger Flagg begeistert Coach May & Christie | NBA-Stimmen | Video",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:Pianeta Basket",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 4,
+"C": 15
+},
+"score": 63
+},
+{
+"id": "7a9717fed4",
+"t": "2026-12-24T08:37:57.582924+00:00",
+"title": "Jokić kreirao, Mari dominirao! Denver se poigravao sa Dončićevim Lejkersima",
+"bbw": "NBA: Stephen Curry knackt historische Scoring-Marke, Murray zerlegt Lakers, Double-Double für Isaiah Hartenstein",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Mozzart Sport",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 15
+},
+"score": 56
+},
+{
+"id": "8d28320c2b",
+"t": "2026-12-24T08:37:57.582924+00:00",
+"title": "Clippers stun Warriors as Aaron Gordon helps end losing streak",
+"bbw": "NBA: Stephen Curry knackt historische Scoring-Marke, Murray zerlegt Lakers, Double-Double für Isaiah Hartenstein",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:TalkBasket",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 5,
+"C": 15
+},
+"score": 54
+},
+{
+"id": "becee26ffd",
+"t": "2026-12-24T08:37:57.582924+00:00",
+"title": "Isaiah Hartenstein flies in for the alley-oop slam, 12/23/2026",
+"bbw": "NBA: Stephen Curry knackt historische Scoring-Marke, Murray zerlegt Lakers, Double-Double für Isaiah Hartenstein",
+"feat": [
+"comp:NBA",
+"type:Kontroverse",
+"src:Yahoo Sports",
+"ger:Hartenstein",
+"ger:Isaiah Hartenstein"
+],
+"parts": {
+"G": 34,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 6,
+"C": 0
+},
+"score": 41
+},
+{
+"id": "2ebfa921c7",
+"t": "2026-12-24T08:37:57.582924+00:00",
+"title": "Lakers’ Doncic suffers quad contusion, Christmas meeting with LeBron uncertain",
+"bbw": "NBA - Luka Doncic verletzt: Los Angeles Lakers bangen vor Christmas-Spiel gegen LeBron James",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Sportando",
+"star:Doncic",
+"star:Dončić",
+"star:LeBron"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 7,
+"C": 10
+},
+"score": 33
+},
+{
+"id": "8e8aa3fa89",
+"t": "2026-12-24T08:37:57.582924+00:00",
+"title": "Curry becomes 15th player in NBA history with 27,000 points",
+"bbw": "NBA: Stephen Curry knackt historische Scoring-Marke, Murray zerlegt Lakers, Double-Double für Isaiah Hartenstein",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:theScore",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 6,
+"C": 10
+},
+"score": 32
+},
+{
+"id": "d5ab15e053",
+"t": "2026-12-24T08:37:57.582924+00:00",
+"title": "Stephen Curry nella storia: 27.000 punti in carriera, ma Golden State perde contro i Clippers",
+"bbw": "NBA: Stephen Curry knackt historische Scoring-Marke, Murray zerlegt Lakers, Double-Double für Isaiah Hartenstein",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Pianeta Basket",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 29
 }
 ]
