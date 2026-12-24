@@ -28404,5 +28404,26 @@
 "C": 0
 },
 "score": 27
+},
+{
+"id": "51a5c43dfa",
+"t": "2026-12-24T13:01:05.808767+00:00",
+"title": "Warriors star Steph Curry becomes 15th player in NBA history to score 27K points",
+"bbw": "NBA - Stephen Curry knackt historische Marke und macht Top-10-Jagd: Die besten Scorer aller Zeiten",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:Yahoo Sports",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 6,
+"C": 15
+},
+"score": 38
 }
 ]
