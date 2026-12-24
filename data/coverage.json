@@ -27490,5 +27490,73 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "27fda9741f",
+"t": "2026-12-24T07:17:04.962209+00:00",
+"title": "Magic's Franz Wagner: Progressing well in recovery",
+"bbw": "NBA - Franz Wagner: Orlando Magic geben hoffnungsvolles Comeback-Update",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:CBS Sports",
+"ger:Franz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 15
+},
+"score": 53
+},
+{
+"id": "57f73c8a98",
+"t": "2026-12-24T07:17:04.962209+00:00",
+"title": "Luka Dončić exits Lakers-Nuggets game with right leg contusion",
+"bbw": "NBA - Luka Doncic verletzt: Los Angeles Lakers bangen vor Christmas-Spiel gegen LeBron James",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Athletic",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 10,
+"C": 15
+},
+"score": 48
+},
+{
+"id": "4c051e8e75",
+"t": "2026-12-24T07:17:04.962209+00:00",
+"title": "Magic Notes: Wagner, Banchero, Isaac, Penda, Vucevic, Richardson",
+"bbw": "NBA - Franz Wagner: Orlando Magic geben hoffnungsvolles Comeback-Update",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Hoops Rumors",
+"ger:Deutschland-Bezug",
+"ger:Franz Wagner",
+"ger:Wagner",
+"star:Banchero"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 7,
+"C": 0
+},
+"score": 36
 }
 ]
