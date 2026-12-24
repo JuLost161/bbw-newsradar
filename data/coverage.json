@@ -28617,5 +28617,25 @@
 "C": 10
 },
 "score": 25
+},
+{
+"id": "e314a34ccc",
+"t": "2026-12-24T17:17:44.650619+00:00",
+"title": "Donte DiVincenzo and one of the fastest Achilles recoveries in NBA history",
+"bbw": "NBA - Nach nur 244 Tagen: Donte DiVincenzo vor Blitz-Comeback am Christmas Day gegen OKC Thunder",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:ESPN"
+],
+"parts": {
+"G": 8,
+"K": 15,
+"T": 16,
+"S": 0,
+"Q": 9,
+"C": 15
+},
+"score": 37
 }
 ]
