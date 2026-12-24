@@ -28253,5 +28253,91 @@
 "C": 0
 },
 "score": 26
+},
+{
+"id": "aa709b72e8",
+"t": "2026-12-24T11:41:11.747688+00:00",
+"title": "Lakers crumble after Luka Doncic’s injury: ‘The energy just died’",
+"bbw": "NBA - Luka Doncic verletzt: Los Angeles Lakers bangen vor Christmas-Spiel gegen LeBron James",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:New York Post",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 6,
+"C": 10
+},
+"score": 37
+},
+{
+"id": "3249179fa4",
+"t": "2026-12-24T11:41:11.747688+00:00",
+"title": "Lakers suffer worst loss of season as Luka Doncic suffers leg injury",
+"bbw": "NBA - Luka Doncic verletzt: Los Angeles Lakers bangen vor Christmas-Spiel gegen LeBron James",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:New York Post",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 6,
+"C": 0
+},
+"score": 27
+},
+{
+"id": "4f3e291f92",
+"t": "2026-12-24T11:41:11.747688+00:00",
+"title": "Luka Doncic leaves game early with injury vs Nuggets",
+"bbw": "NBA - Luka Doncic verletzt: Los Angeles Lakers bangen vor Christmas-Spiel gegen LeBron James",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:New York Post",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 6,
+"C": 0
+},
+"score": 26
+},
+{
+"id": "1ec74a9bf7",
+"t": "2026-12-24T11:41:11.747688+00:00",
+"title": "Denver batte i Lakers 132-110: Murray firma 39 punti, Nuggets da record con 22 triple",
+"bbw": "Curry knackt historische Scoring-Marke, Murray zerlegt Lakers, Double-Double für Hartenstein",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:Pianeta Basket"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 25
 }
 ]

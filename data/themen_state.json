@@ -2843,13 +2843,6 @@
 "text": "Der Dreierwurf gewinnt zunehmend an Bedeutung. Acht der 15 besten Dreierschützen der NBA-Geschichte sind noch aktiv. "
 },
 {
-"url": "https://www.basketball-world.news/slideshow/harden-knackt-die-9000er-marke-die-besten-assistgeber-der-nba-geschichte-1049521",
-"title": "Harden knackt die 9.000er-Marke: Die besten Assistgeber der NBA-Geschichte",
-"datum": "2026-12-04",
-"typ": "Slideshow",
-"text": "John Stocktons Assist-Rekord scheint für die Ewigkeit gemacht. Mit über 15.800 Vorlagen und neun Titeln als bester Passgeber der Liga bleibt er unerreicht."
-},
-{
 "url": "https://www.basketball-world.news/artikel/nach-starker-u-18-em-deutsches-center-talent-zieht-es-in-die-usa-1277565",
 "title": "Nach starker U-18-EM: Deutsches Center-Talent zieht es in die USA",
 "datum": "2026-12-04",
@@ -6371,50 +6364,92 @@
 "text": "Drei deutsche Teams haben in der Basketball Champions League die Play-Ins erreicht. Hier gibt es die kommenden Gegner und welche Kontrahenten in der möglichen Zwischenrunde drohen."
 },
 {
+"url": "https://www.basketball-world.news/slideshow/harden-knackt-die-top-10-die-besten-assistgeber-der-nba-geschichte-1049521",
+"title": "Harden knackt die Top-10: Die besten Assistgeber der NBA-Geschichte",
+"datum": "2026-12-24",
+"typ": "Slideshow",
+"text": "John Stocktons Assist-Rekord scheint für die Ewigkeit gemacht. Mit über 15.800 Vorlagen und neun Titeln als bester Passgeber der Liga bleibt er unerreicht."
+},
+{
 "url": "bbw:1283982",
-"title": "Highlights von ratiopharm Ulm - PAOK Thessaloniki",
-"datum": "2026-12-23",
+"title": "Starker Sims reicht nicht: Ulm verspielt Heimsieg gegen PAOK",
+"datum": "2026-12-24",
 "typ": "VideoTeaser",
-"text": "Die Highlights des Spiels ratiopharm Ulm gegen PAOK Thessaloniki (Eurocup 2026/27, 11. Spieltag)."
+"text": "Ratiopharm Ulm hat gegen PAOK Thessaloniki lange auf den Heimsieg hoffen dürfen, musste sich nach einer schwachen Schlussphase aber mit 77:81 geschlagen geben. Jaylen Sims führte die Ulmer mit 22 Punkten an."
 },
 {
 "url": "bbw:1283997",
-"title": "Highlights von La Laguna Tenerife - Skyliners Frankfurt",
+"title": "Frankfurt zeigt Moral - doch Teneriffas Heimfestung hält",
 "datum": "2026-12-24",
 "typ": "VideoTeaser",
-"text": "Die Highlights des Spiels La Laguna Tenerife gegen Skyliners Frankfurt (Eurocup 2026/27, 11. Spieltag)."
+"text": "Die Skyliners Frankfurt haben sich beim EuroCup-Tabellenführer La Laguna Tenerife mehrfach zurückgekämpft, mussten sich am Ende aber mit 76:89 geschlagen geben. Isaiah Swope führte die Hessen mit 22 Punkten an."
+},
+{
+"url": "bbw:1284005",
+"title": "Miller überragt, Schröder glänzt von der Bank: Hornets siegen auch bei den Magic",
+"datum": "2026-12-24",
+"typ": "FixtureReport",
+"text": "Die Charlotte Hornets haben bei den Orlando Magic mit 129:114 gewonnen und damit das sechste der vergangenen sieben Spiele für sich entschieden. Brandon Miller führte die ersatzgeschwächten Gäste mit 35 Punkten an, Dennis Schröder kam von der Bank auf 19 Zähler."
 },
 {
 "url": "https://www.basketball-world.news/artikel/curry-knackt-historische-scoring-marke-murray-zerlegt-lakers-double-double-fuer-hartenstein-1284006",
 "title": "Curry knackt historische Scoring-Marke, Murray zerlegt Lakers, Double-Double für Hartenstein",
 "datum": "2026-12-24",
 "typ": "Article",
-"text": ""
+"text": "Jamal Murray trifft acht Dreier und führt Denver zum 132:110 bei den Lakers. Stephen Curry knackt mit 32 Zählern die 27.000-Punkte-Marke, verliert aber bei den Clippers. Rookie Aday Mara und Isaiah Hartenstein führen OKC zum Sieg, Boston gewinnt zum zehnten Mal in Folge."
+},
+{
+"url": "bbw:1284007",
+"title": "39 Punkte, 15 Assists: Nächste Flagg-Gala bei Mavs-Zittersieg in Sacramento",
+"datum": "2026-12-24",
+"typ": "FixtureReport",
+"text": "Cooper Flagg hat die Dallas Mavericks mit einer Gala zum dritten Sieg in Folge geführt. Beim 117:111 bei den Sacramento Kings gelangen dem 20-Jährigen 39 Punkte und so viele Assists wie nie zuvor in seiner NBA-Karriere. In der Schlussphase wurde Caleb Martin zum Matchwinner."
 },
 {
 "url": "https://www.basketball-world.news/artikel/neuer-co-star-fuer-wagner-magic-haben-sich-offenbar-nach-davis-erkundigt-1284008",
 "title": "Neuer Co-Star für Wagner? Magic haben sich offenbar nach Davis erkundigt",
 "datum": "2026-12-24",
 "typ": "Article",
-"text": ""
+"text": "Die Orlando Magic sollen schon vor der Saison bei den Washington Wizards wegen Anthony Davis angefragt haben. Ein Trade wäre finanziell heikel - und würde auch die Zukunft von Paolo Banchero an der Seite von Franz Wagner berühren."
 },
 {
 "url": "https://www.basketball-world.news/artikel/anders-als-durant-lebron-gibt-liga-anteile-ab-und-bleibt-bei-nike-1284009",
 "title": "Anders als Durant: LeBron gibt Liga-Anteile ab und bleibt bei Nike",
 "datum": "2026-12-24",
 "typ": "Article",
-"text": ""
+"text": "LeBron James bleibt Nike-Athlet. Der Superstar der Philadelphia 76ers trennt sich von seinen Anteilen an der Futures Basketball League, deretwegen Kevin Durant seinen Vertrag auf Lebenszeit verloren hatte. Die neue Jugendliga büßt damit ihren wohl prominentesten Geldgeber ein."
 },
 {
 "url": "https://www.basketball-world.news/artikel/comeback-kommt-naeher-magic-geben-hoffnungsvolles-update-zu-wagner-1284012",
 "title": "Comeback kommt näher: Magic geben hoffnungsvolles Update zu Wagner",
 "datum": "2026-12-24",
 "typ": "Article",
-"text": ""
+"text": "Franz Wagner macht nach seiner Knöchelverletzung Fortschritte und soll in der kommenden Woche auf das Trainingsparkett zurückkehren. Auch Paolo Banchero nähert sich seinem Comeback. Für die Orlando Magic wäre das Duo die dringend benötigte Verstärkung."
+},
+{
+"url": "https://www.basketball-world.news/artikel/mein-herz-ist-immer-bei-nike-durant-will-nach-dem-rauswurf-zurueck-1284014",
+"title": "\"Mein Herz ist immer bei Nike\": Durant will nach dem Rauswurf zurück",
+"datum": "2026-12-24",
+"typ": "Article",
+"text": "Zwei Tage nach dem Aus seines Vertrags auf Lebenszeit hat Kevin Durant erstmals vor Reportern über den Bruch mit Nike gesprochen. Der Star der Houston Rockets setzt auf eine Einigung und trägt weiter seine Signature-Schuhe. Die entscheidende Frage ließ er aber offen."
 },
 {
 "url": "https://www.basketball-world.news/artikel/nach-zusammenprall-und-auswechslung-so-steht-es-um-doncic-1284015",
 "title": "Nach Zusammenprall und Auswechslung: So steht es um Doncic",
+"datum": "2026-12-24",
+"typ": "Article",
+"text": "Die Los Angeles Lakers sorgen sich vor dem Christmas-Spiel gegen LeBron James um Luka Doncic. Der Topscorer der NBA zog sich beim 110:132 gegen die Denver Nuggets eine Prellung am rechten Oberschenkel zu. Eine erste Einschätzung macht aber Hoffnung."
+},
+{
+"url": "https://www.basketball-world.news/artikel/nach-sieg-in-orlando-sonderlob-fuer-schroeder-und-steinbach-1284021",
+"title": "Nach Sieg in Orlando: Sonderlob für Schröder und Steinbach",
+"datum": "2026-12-24",
+"typ": "Article",
+"text": "Dennis Schröder hat mit 19 Punkten von der Bank zum 129:114 der Charlotte Hornets bei den Orlando Magic beigetragen. Trainer Charles Lee hob den DBB-Kapitän und auch Rookie Hannes Steinbach hervor - ein Zeichen, wie wertvoll die Tiefe im Kader derzeit ist."
+},
+{
+"url": "https://www.basketball-world.news/artikel/nach-diebstahl-vorwurf-tv-partner-verklagt-die-lakers-1284029",
+"title": "Nach Diebstahl-Vorwurf: TV-Partner verklagt die Lakers",
 "datum": "2026-12-24",
 "typ": "Article",
 "text": ""
@@ -8255,7 +8290,8 @@
 "2026-12-19": 1,
 "2026-12-21": 9,
 "2026-12-22": 2,
-"2026-12-23": 8
+"2026-12-23": 8,
+"2026-12-24": 1
 },
 "Anthony Davis": {
 "2026-12-07": 12,
@@ -8378,7 +8414,7 @@
 "2026-12-21": 17,
 "2026-12-22": 20,
 "2026-12-23": 19,
-"2026-12-24": 10
+"2026-12-24": 11
 },
 "Isaiah Hartenstein": {
 "2026-12-07": 2,
