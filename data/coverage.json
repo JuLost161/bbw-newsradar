@@ -27580,5 +27580,156 @@
 "C": 0
 },
 "score": 32
+},
+{
+"id": "324d807abe",
+"t": "2026-12-24T07:57:15.505125+00:00",
+"title": "Brandon Miller with 22 Points vs. Orlando Magic",
+"bbw": "NBA - Brandon Miller überragt, Dennis Schröder glänzt: Charlotte Hornets siegen bei Orlando Magic",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NBA.com"
+],
+"parts": {
+"G": 16,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 15
+},
+"score": 37
+},
+{
+"id": "3653b806ff",
+"t": "2026-12-24T07:57:15.505125+00:00",
+"title": "Hornets' Dennis Schroder: Provides scoring punch off bench",
+"bbw": "NBA - Brandon Miller überragt, Dennis Schröder glänzt: Charlotte Hornets siegen bei Orlando Magic",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:CBS Sports",
+"ger:Dennis Schroder",
+"ger:Dennis Schröder",
+"ger:Schröder"
+],
+"parts": {
+"G": 34,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 6
+},
+"score": 34
+},
+{
+"id": "4101d41758",
+"t": "2026-12-24T07:57:15.505125+00:00",
+"title": "LeBron James to stay with Nike, has sold stake in Futures Basketball League",
+"bbw": "NBA - LeBron James bleibt bei Nike und verkauft Anteile an Futures Basketball League",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Athletic",
+"star:LeBron"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 10,
+"C": 15
+},
+"score": 34
+},
+{
+"id": "b444cecc89",
+"t": "2026-12-24T07:57:15.505125+00:00",
+"title": "All eyes on Luka Doncic injury with Lakers set for Christmas battle with LeBron, 76ers",
+"bbw": "NBA - Luka Doncic verletzt: Los Angeles Lakers bangen vor Christmas-Spiel gegen LeBron James",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:USA Today",
+"star:Doncic",
+"star:Dončić",
+"star:LeBron"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 32
+},
+{
+"id": "3983cc97bb",
+"t": "2026-12-24T07:57:15.505125+00:00",
+"title": "Basketball: NBA: Schröder beschenkt Charlotte - Statement von Durant",
+"bbw": "NBA - Brandon Miller überragt, Dennis Schröder glänzt: Charlotte Hornets siegen bei Orlando Magic",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Main-Post",
+"ger:Schröder"
+],
+"parts": {
+"G": 32,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 0
+},
+"score": 30
+},
+{
+"id": "9025650b9e",
+"t": "2026-12-24T07:57:15.505125+00:00",
+"title": "Hannes Steinbach vs Orlando Magic: stats and game log",
+"bbw": "Nach Sieg in Orlando: Sonderlob für Schröder und Steinbach",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BasketNews.com",
+"ger:Hannes Steinbach",
+"ger:Steinbach"
+],
+"parts": {
+"G": 26,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 0
+},
+"score": 26
+},
+{
+"id": "baf8cae4a1",
+"t": "2026-12-24T07:57:15.505125+00:00",
+"title": "LeBron James Staying with Nike After KD's Exit, Star Says He's Selling Equity in Futures League",
+"bbw": "Nach Durant-Aus: Droht auch LeBron die Trennung von Nike?",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:Bleacher Report",
+"star:LeBron"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 10,
+"Q": 7,
+"C": 15
+},
+"score": 26
 }
 ]
