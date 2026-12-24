@@ -28015,5 +28015,49 @@
 "C": 15
 },
 "score": 53
+},
+{
+"id": "5c652d8d6e",
+"t": "2026-12-24T10:20:07.401372+00:00",
+"title": "Lakers, doppia batosta: perdono contro Denver e si fa male Doncic. Knicks, è crisi nerissima",
+"bbw": "NBA - Luka Doncic verletzt: Los Angeles Lakers bangen vor Christmas-Spiel gegen LeBron James",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:La Gazzetta dello Sport",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 15
+},
+"score": 56
+},
+{
+"id": "7bb6ee1243",
+"t": "2026-12-24T10:20:07.401372+00:00",
+"title": "Dennis Schroder Scores 19 Points In Win Over Magic",
+"bbw": "Nach Sieg in Orlando: Sonderlob für Schröder und Steinbach",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:FanDuel",
+"ger:Dennis Schroder",
+"ger:Dennis Schröder"
+],
+"parts": {
+"G": 34,
+"K": 15,
+"T": 8,
+"S": 0,
+"Q": 4,
+"C": 10
+},
+"score": 39
 }
 ]
