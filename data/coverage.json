@@ -28532,5 +28532,27 @@
 "C": 10
 },
 "score": 43
+},
+{
+"id": "15a482d6be",
+"t": "2026-12-24T14:41:45.315755+00:00",
+"title": "Isaiah Hartenstein News: Double-doubles in victory",
+"bbw": "NBA: Isaiah Hartenstein stark, Thunder erneut geschlagen - Cooper Flagg legt die nächste Gala nach",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:RotoWire",
+"ger:Hartenstein",
+"ger:Isaiah Hartenstein"
+],
+"parts": {
+"G": 34,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 35
 }
 ]
