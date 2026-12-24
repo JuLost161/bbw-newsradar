@@ -28059,5 +28059,50 @@
 "C": 10
 },
 "score": 39
+},
+{
+"id": "ca3e84eba4",
+"t": "2026-12-24T10:40:23.041335+00:00",
+"title": "Cooper Flagg exposes Kings' biggest weakness as Mavericks win in Sacramento",
+"bbw": "Uneigennütziger Flagg begeistert Coach May & Christie | NBA-Stimmen | Video",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:Yahoo Sports",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 8,
+"S": 10,
+"Q": 6,
+"C": 15
+},
+"score": 56
+},
+{
+"id": "9938f33ed0",
+"t": "2026-12-24T10:40:23.041335+00:00",
+"title": "Verletzungssorgen um Doncic - Hoffnung bei Franz Wagner: NBA, News und Gerüchte",
+"bbw": "NBA - Franz Wagner: Orlando Magic geben hoffnungsvolles Comeback-Update",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:SPOX",
+"ger:Franz Wagner",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 47
 }
 ]
