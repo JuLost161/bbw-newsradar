@@ -28189,5 +28189,69 @@
 "C": 0
 },
 "score": 22
+},
+{
+"id": "4454ce7e48",
+"t": "2026-12-24T11:20:43.329128+00:00",
+"title": "Mavericks Cooper Flagg’s Girlfriend Goes Viral Amid His Historic Game vs Kings",
+"bbw": "NBA: Isaiah Hartenstein stark, Thunder erneut geschlagen - Cooper Flagg legt die nächste Gala nach",
+"feat": [
+"comp:NBA",
+"type:Aufreger/Kurioses",
+"src:Heavy.com",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 14,
+"S": 10,
+"Q": 4,
+"C": 15
+},
+"score": 72
+},
+{
+"id": "4b71097505",
+"t": "2026-12-24T11:20:43.329128+00:00",
+"title": "Spectrum SportsNet sues Lakers as network prepares to stop broadcast payments",
+"bbw": "NBA - Los Angeles Lakers von TV-Partner Spectrum SportsNet verklagt: Streit um 200-Millionen-Dollar-Vertrag",
+"feat": [
+"comp:NBA",
+"type:Kontroverse",
+"src:The Athletic"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 10,
+"C": 10
+},
+"score": 35
+},
+{
+"id": "b9c614a67d",
+"t": "2026-12-24T11:20:43.329128+00:00",
+"title": "Cooper Flagg (39 PTS & 15 AST) at Sacramento Kings | December 23, 2026",
+"bbw": "NBA: Isaiah Hartenstein stark, Thunder erneut geschlagen - Cooper Flagg legt die nächste Gala nach",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BVM Sports",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 26
 }
 ]
