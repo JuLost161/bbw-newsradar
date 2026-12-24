@@ -28767,5 +28767,47 @@
 "C": 0
 },
 "score": 29
+},
+{
+"id": "6f5a6f15c7",
+"t": "2026-12-24T22:55:45.141801+00:00",
+"title": "Thunder news: Isaiah Hartenstein snaps OKC record with eye-popping stat",
+"bbw": "Hartenstein stark, Thunder erneut geschlagen - Flagg legt die nächste Gala nach",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:ClutchPoints",
+"ger:Hartenstein",
+"ger:Isaiah Hartenstein"
+],
+"parts": {
+"G": 34,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 44
+},
+{
+"id": "9ff9510647",
+"t": "2026-12-24T22:55:45.141801+00:00",
+"title": "Adam Silver 'pretty confident' NBA will finalize Seattle expansion team",
+"bbw": "Für 10,5 Milliarden Dollar: NBA bekommt Team in Las Vegas",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Athletic"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 10,
+"C": 15
+},
+"score": 26
 }
 ]

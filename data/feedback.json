@@ -9866,6 +9866,66 @@
 "removed": null,
 "reasons": null,
 "ki": null
+},
+{
+"mid": "umg-auto-nd-el-E2026-184",
+"t": 1798153416,
+"id": "nd-el-E2026-184",
+"kind": "thema",
+"grade": 4,
+"label": null,
+"comment": "",
+"feat": [
+"typ:nachdreh",
+"fmt:Nachdreh",
+"comp:EuroLeague",
+"typ:team",
+"team:FC Bayern Munich",
+"tag:werktag",
+"phase:hauptrunde",
+"phase:hauptrunde|typ:nachdreh",
+"phase:hauptrunde|fmt:Nachdreh",
+"phase:hauptrunde|comp:EuroLeague",
+"phase:hauptrunde|typ:team"
+],
+"parts": {},
+"title": "Nachdreh: FC Bayern München – Olympiacos Piraeus",
+"score": null,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
+},
+{
+"mid": "umg-sug-th-tm-crvenazvezdameridi-we",
+"t": 1798153416,
+"id": "th-tm-crvenazvezdameridi-we",
+"kind": "thema",
+"grade": 4,
+"label": null,
+"comment": "",
+"feat": [
+"typ:team",
+"fmt:Analyse",
+"team:Crvena Zvezda Meridianbet Belgrade",
+"comp:EuroLeague",
+"lage:wende",
+"ger:David Krämer",
+"ger:Nick Weiler-Babb",
+"tag:werktag",
+"phase:hauptrunde",
+"phase:hauptrunde|typ:team",
+"phase:hauptrunde|fmt:Analyse",
+"phase:hauptrunde|comp:EuroLeague",
+"news:heiss"
+],
+"parts": {},
+"title": "Vier Siege in Folge: Wie Crvena Zvezda mit Krämer und Weiler-Babb oben angreift",
+"score": null,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
 }
 ]
 }
