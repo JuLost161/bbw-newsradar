@@ -28554,5 +28554,28 @@
 "C": 0
 },
 "score": 35
+},
+{
+"id": "0e780f2c3e",
+"t": "2026-12-24T15:42:20.241437+00:00",
+"title": "Cooper Flagg joins Kobe Bryant in NBA history after 15-assist night",
+"bbw": "NBA: Isaiah Hartenstein stark, Thunder erneut geschlagen - Cooper Flagg legt die nächste Gala nach",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:Yahoo Sports",
+"star:Cooper Flagg",
+"star:Flagg",
+"star:Kobe Bryant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 6,
+"C": 15
+},
+"score": 67
 }
 ]
