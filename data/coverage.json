@@ -29477,5 +29477,46 @@
 "C": 0
 },
 "score": 26
+},
+{
+"id": "ef920aeea3",
+"t": "2026-12-25T13:08:33.138677+00:00",
+"title": "Knicks, Karl-Anthony Towns agree to 4-year, $220M extension: Sources",
+"bbw": "220 Millionen Dollar: Towns vor Mega-Vertrag bei Knicks",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:The Athletic"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 20,
+"S": 0,
+"Q": 10,
+"C": 15
+},
+"score": 39
+},
+{
+"id": "1fd178b37e",
+"t": "2026-12-25T13:08:33.138677+00:00",
+"title": "NBA insider reveals previously unknown interest in Anthony Davis",
+"bbw": "NBA - Anthony Davis: Orlando Magic sollen sich vor der Saison nach Trade erkundigt haben",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:TalkBasket",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 16,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 5,
+"C": 0
+},
+"score": 35
 }
 ]
