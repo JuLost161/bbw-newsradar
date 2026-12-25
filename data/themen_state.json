@@ -2843,13 +2843,6 @@
 "text": "Der Dreierwurf gewinnt zunehmend an Bedeutung. Acht der 15 besten Dreierschützen der NBA-Geschichte sind noch aktiv. "
 },
 {
-"url": "https://www.basketball-world.news/slideshow/harden-knackt-die-9000er-marke-die-besten-assistgeber-der-nba-geschichte-1049521",
-"title": "Harden knackt die 9.000er-Marke: Die besten Assistgeber der NBA-Geschichte",
-"datum": "2026-12-04",
-"typ": "Slideshow",
-"text": "John Stocktons Assist-Rekord scheint für die Ewigkeit gemacht. Mit über 15.800 Vorlagen und neun Titeln als bester Passgeber der Liga bleibt er unerreicht."
-},
-{
 "url": "https://www.basketball-world.news/artikel/nach-starker-u-18-em-deutsches-center-talent-zieht-es-in-die-usa-1277565",
 "title": "Nach starker U-18-EM: Deutsches Center-Talent zieht es in die USA",
 "datum": "2026-12-04",
@@ -6371,6 +6364,13 @@
 "text": "Drei deutsche Teams haben in der Basketball Champions League die Play-Ins erreicht. Hier gibt es die kommenden Gegner und welche Kontrahenten in der möglichen Zwischenrunde drohen."
 },
 {
+"url": "https://www.basketball-world.news/slideshow/harden-knackt-die-top-10-die-besten-assistgeber-der-nba-geschichte-1049521",
+"title": "Harden knackt die Top-10: Die besten Assistgeber der NBA-Geschichte",
+"datum": "2026-12-24",
+"typ": "Slideshow",
+"text": "John Stocktons Assist-Rekord scheint für die Ewigkeit gemacht. Mit über 15.800 Vorlagen und neun Titeln als bester Passgeber der Liga bleibt er unerreicht."
+},
+{
 "url": "https://www.basketball-world.news/slideshow/diese-laender-europas-stellen-die-meisten-aktiven-nba-spieler-1283235",
 "title": "Diese Länder Europas stellen die meisten aktiven NBA-Spieler",
 "datum": "2026-12-24",
@@ -8181,7 +8181,7 @@
 "2026-12-22": 10,
 "2026-12-23": 5,
 "2026-12-24": 8,
-"2026-12-25": 1
+"2026-12-25": 2
 },
 "Giannis": {
 "2026-12-07": 3,
@@ -8286,7 +8286,7 @@
 "2026-12-22": 8,
 "2026-12-23": 5,
 "2026-12-24": 6,
-"2026-12-25": 3
+"2026-12-25": 4
 },
 "DBBL": {
 "2026-12-07": 2,
@@ -8351,7 +8351,7 @@
 "2026-12-22": 4,
 "2026-12-23": 5,
 "2026-12-24": 2,
-"2026-12-25": 2
+"2026-12-25": 3
 },
 "Steinbach": {
 "2026-12-07": 1,
@@ -8401,7 +8401,7 @@
 "2026-12-22": 27,
 "2026-12-23": 27,
 "2026-12-24": 23,
-"2026-12-25": 19
+"2026-12-25": 20
 },
 "Franz Wagner": {
 "2026-12-07": 3,
