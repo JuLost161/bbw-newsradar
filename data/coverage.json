@@ -29851,5 +29851,111 @@
 "C": 0
 },
 "score": 29
+},
+{
+"id": "f0e4dbebc2",
+"t": "2026-12-25T20:32:36.290012+00:00",
+"title": "Wembanyama si prende il Natale: gli Spurs spezzano il tabù Knicks",
+"bbw": "Wemby dominiert Finals-Rematch: Spurs gelingt Revanche gegen die Knicks",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Sportando",
+"star:Wembanyama"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 7,
+"C": 15
+},
+"score": 58
+},
+{
+"id": "4a03e81490",
+"t": "2026-12-25T20:32:36.290012+00:00",
+"title": "Knicks' new KAT deal looks like a steal next to Joel Embiid's 76ers contact",
+"bbw": "Weihnachtsgeschenk für Towns: Knicks binden ihren Meister-Center langfristig",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Sixer Sense",
+"star:Joel Embiid"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 4,
+"S": 7,
+"Q": 4,
+"C": 15
+},
+"score": 45
+},
+{
+"id": "1bedca2ea3",
+"t": "2026-12-25T20:32:36.290012+00:00",
+"title": "Richard Jefferson Nods to Kevin Durant's 'Pancakes' Troll During Knicks vs. Spurs Broadcast",
+"bbw": "Nächste Runde im Zoff mit Durant: Jefferson kramt alte Finals-Statistik heraus",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Bleacher Report",
+"star:Kevin Durant"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 7,
+"C": 0
+},
+"score": 33
+},
+{
+"id": "af6d599b18",
+"t": "2026-12-25T20:32:36.290012+00:00",
+"title": "Malade et touché à un quadriceps, Luka Doncic absent pour le match des Lakers contre les Sixers en NBA",
+"bbw": "Weihnachts-Schock für die Lakers: Doncic verpasst Wiedersehen mit LeBron",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:L'Équipe (Basket)",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 30
+},
+{
+"id": "5f5424f99f",
+"t": "2026-12-25T20:32:36.290012+00:00",
+"title": "Il Natale Nba si apre con un grande Wemby: segna 41 punti e gli Spurs vincono a New York",
+"bbw": "Wemby dominiert Finals-Rematch: Spurs gelingt Revanche gegen die Knicks",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:La Gazzetta dello Sport",
+"star:Wemby"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 28
 }
 ]
