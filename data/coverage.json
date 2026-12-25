@@ -30063,5 +30063,112 @@
 "C": 0
 },
 "score": 27
+},
+{
+"id": "a2e42a2329",
+"t": "2026-12-25T21:34:45.417123+00:00",
+"title": "What happened to Victor Wembanyama? Spurs star suffers injury exit vs. Knicks",
+"bbw": "NBA - Victor Wembanyama schreibt NBA-Christmas-Geschichte - sieht aber keine Genugtuung",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:BasketNews.com",
+"star:Wembanyama"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 8,
+"C": 15
+},
+"score": 75
+},
+{
+"id": "b8c8fcf819",
+"t": "2026-12-25T21:34:45.417123+00:00",
+"title": "What we learned on NBA Christmas: Victor Wembanyama, Spurs show Knicks they've grown up",
+"bbw": "NBA - Victor Wembanyama schreibt NBA-Christmas-Geschichte - sieht aber keine Genugtuung",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:The Athletic",
+"star:Wembanyama"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 6,
+"S": 10,
+"Q": 10,
+"C": 0
+},
+"score": 38
+},
+{
+"id": "81a275f9f5",
+"t": "2026-12-25T21:34:45.417123+00:00",
+"title": "Why Isn’t Luka Doncic Playing Today? Latest Injury News for Lakers-76ers",
+"bbw": "NBA - Weihnachts-Schock für die Los Angeles Lakers: Luka Doncic verpasst Wiedersehen mit LeBron James",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Heavy.com",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 31
+},
+{
+"id": "30dbf6df64",
+"t": "2026-12-25T21:34:45.417123+00:00",
+"title": "Why isn't Luka Dončić playing for Lakers on Christmas Day?",
+"bbw": "NBA - Weihnachts-Schock für die Los Angeles Lakers: Luka Doncic verpasst Wiedersehen mit LeBron James",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:USA Today",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 30
+},
+{
+"id": "8ac87e0aa8",
+"t": "2026-12-25T21:34:45.417123+00:00",
+"title": "Victor Wembanyama sends warning to New York Knicks after Christmas win",
+"bbw": "NBA - Victor Wembanyama schreibt NBA-Christmas-Geschichte - sieht aber keine Genugtuung",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:BasketNews.com",
+"star:Wembanyama"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 8,
+"S": 10,
+"Q": 8,
+"C": 0
+},
+"score": 29
 }
 ]
