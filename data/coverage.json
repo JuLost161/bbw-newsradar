@@ -29704,5 +29704,26 @@
 "C": 0
 },
 "score": 42
+},
+{
+"id": "40373b6907",
+"t": "2026-12-25T18:51:42.749754+00:00",
+"title": "LeBron, frecciata ai tifosi dei Lakers: il confronto con Philadelphia",
+"bbw": "NBA - LeBron James fühlte sich bei den Los Angeles Lakers nicht genug wertgeschätzt",
+"feat": [
+"comp:NBA",
+"type:Aufreger/Kurioses",
+"src:Sportando",
+"star:LeBron"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 14,
+"S": 10,
+"Q": 7,
+"C": 6
+},
+"score": 58
 }
 ]
