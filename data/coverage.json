@@ -28938,5 +28938,28 @@
 "C": 6
 },
 "score": 34
+},
+{
+"id": "a2e9ac2c3c",
+"t": "2026-12-25T04:29:30.073682+00:00",
+"title": "Cooper Flagg Makes NBA History Matching Kobe Bryant's Ultra-Rare Stat Before Christmas",
+"bbw": "NBA: Isaiah Hartenstein stark, Thunder erneut geschlagen - Cooper Flagg legt die nächste Gala nach",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:Bleacher Report",
+"star:Cooper Flagg",
+"star:Flagg",
+"star:Kobe Bryant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 7,
+"C": 15
+},
+"score": 70
 }
 ]
