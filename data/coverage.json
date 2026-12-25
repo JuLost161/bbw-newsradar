@@ -29682,5 +29682,27 @@
 "C": 0
 },
 "score": 28
+},
+{
+"id": "f45c4f2c8b",
+"t": "2026-12-25T18:11:30.860786+00:00",
+"title": "Bilan NBA : Isaiah Hartenstein signe un double-double, Sergio de Larrea se distingue",
+"bbw": "Curry knackt historische Scoring-Marke, Murray zerlegt Lakers, Double-Double für Hartenstein",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:parisbasketball.paris",
+"ger:Hartenstein",
+"ger:Isaiah Hartenstein"
+],
+"parts": {
+"G": 34,
+"K": 15,
+"T": 20,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 42
 }
 ]
