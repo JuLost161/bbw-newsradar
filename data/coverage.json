@@ -28918,5 +28918,25 @@
 "C": 15
 },
 "score": 43
+},
+{
+"id": "ccc544034e",
+"t": "2026-12-25T03:09:00.057396+00:00",
+"title": "Defense falters for shorthanded Magic vs. Hornets: ‘It just wasn’t enough’",
+"bbw": "NBA - Brandon Miller überragt, Dennis Schröder glänzt: Charlotte Hornets siegen bei Orlando Magic",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Orlando Sentinel"
+],
+"parts": {
+"G": 14,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 6
+},
+"score": 34
 }
 ]
