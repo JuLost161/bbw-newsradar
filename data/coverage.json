@@ -29957,5 +29957,47 @@
 "C": 0
 },
 "score": 28
+},
+{
+"id": "6bfd61dcfd",
+"t": "2026-12-25T20:52:39.107008+00:00",
+"title": "Victor Wembanyama makes Christmas history in NBA Finals rematch vs. Knicks",
+"bbw": "NBA - Wemby dominiert Finals-Rematch: San Antonio Spurs gelingt Revanche gegen die New York Knicks",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:BasketNews.com",
+"star:Wembanyama"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 8,
+"C": 15
+},
+"score": 65
+},
+{
+"id": "2284a06810",
+"t": "2026-12-25T20:52:39.107008+00:00",
+"title": "LeBron takes swipe at Lakers crowd while praising Philadelphia fans",
+"bbw": "NBA - LeBron James fühlte sich bei den Los Angeles Lakers nicht genug wertgeschätzt",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Sportando",
+"star:LeBron"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 7,
+"C": 6
+},
+"score": 30
 }
 ]
