@@ -29725,5 +29725,110 @@
 "C": 6
 },
 "score": 58
+},
+{
+"id": "913340f4a6",
+"t": "2026-12-25T19:32:27.133976+00:00",
+"title": "NBA teams ready to take a major gamble on Anthony Davis",
+"bbw": "NBA - Anthony Davis: Orlando Magic sollen sich vor der Saison nach Trade erkundigt haben",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BasketNews.com",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 8,
+"C": 10
+},
+"score": 52
+},
+{
+"id": "810a713029",
+"t": "2026-12-25T19:32:27.133976+00:00",
+"title": "Golden State Warriors Will Now Make BIG Trade After Karl-Anthony Towns Extension From NY Knicks?",
+"bbw": "Weihnachtsgeschenk für Towns: Knicks binden ihren Meister-Center langfristig",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:Yahoo Sports"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 20,
+"S": 0,
+"Q": 6,
+"C": 10
+},
+"score": 35
+},
+{
+"id": "00c04eb896",
+"t": "2026-12-25T19:32:27.133976+00:00",
+"title": "DeMar DeRozan and the Denver Nuggets are parting ways",
+"bbw": "Nach sechs Minuten selbst ausgewechselt: DeRozan vor dem Aus in Denver",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Eurohoops"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 15
+},
+"score": 32
+},
+{
+"id": "6a1f5aba99",
+"t": "2026-12-25T19:32:27.133976+00:00",
+"title": "Doncic tests positive for flu, will not attend Lakers-Sixers Christmas game",
+"bbw": "Weihnachts-Schock für die Lakers: Doncic verpasst Wiedersehen mit LeBron",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Sportando",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 7,
+"C": 6
+},
+"score": 31
+},
+{
+"id": "2b6d802406",
+"t": "2026-12-25T19:32:27.133976+00:00",
+"title": "Los Angeles Lakers, Luka Doncic ha anche l’influenza: non sarà in panchina contro i Sixers",
+"bbw": "Weihnachts-Schock für die Lakers: Doncic verpasst Wiedersehen mit LeBron",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Sportando",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 7,
+"C": 0
+},
+"score": 29
 }
 ]
