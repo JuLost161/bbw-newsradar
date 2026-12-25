@@ -29620,5 +29620,26 @@
 "C": 15
 },
 "score": 57
+},
+{
+"id": "3b20865306",
+"t": "2026-12-25T17:10:46.454144+00:00",
+"title": "76ers' Joel Embiid: Ruled out for Christmas Day",
+"bbw": "NBA - Weihnachts-Schock für die Los Angeles Lakers: Luka Doncic verpasst Wiedersehen mit LeBron James",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:CBS Sports",
+"star:Joel Embiid"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 7,
+"C": 15
+},
+"score": 40
 }
 ]
