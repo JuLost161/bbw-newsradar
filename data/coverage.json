@@ -29999,5 +29999,47 @@
 "C": 6
 },
 "score": 30
+},
+{
+"id": "ef1e84d0bf",
+"t": "2026-12-25T21:12:56.482898+00:00",
+"title": "Victor Wembanyama shakes off ankle scare, takes over on Christmas Day",
+"bbw": "NBA - Victor Wembanyama schreibt NBA-Christmas-Geschichte - sieht aber keine Genugtuung",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Sportando",
+"star:Wembanyama"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 7,
+"C": 0
+},
+"score": 31
+},
+{
+"id": "9d50f10ec8",
+"t": "2026-12-25T21:12:56.482898+00:00",
+"title": "Victor Wembanyama shines with 41 points as Spurs hold off Knicks for Christmas Day win",
+"bbw": "NBA - Victor Wembanyama schreibt NBA-Christmas-Geschichte - sieht aber keine Genugtuung",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:Yahoo Sports",
+"star:Wembanyama"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 8,
+"S": 10,
+"Q": 6,
+"C": 0
+},
+"score": 27
 }
 ]
