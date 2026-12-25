@@ -29178,5 +29178,45 @@
 "C": 15
 },
 "score": 29
+},
+{
+"id": "608de58358",
+"t": "2026-12-25T09:27:11.431417+00:00",
+"title": "Knicks’ Josh Hart gives Karl-Anthony Towns a big shoutout after his contract extension",
+"bbw": "220 Millionen Dollar: Towns vor Mega-Vertrag bei Knicks",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:Yahoo Sports"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 20,
+"S": 0,
+"Q": 6,
+"C": 10
+},
+"score": 49
+},
+{
+"id": "aaba42e82c",
+"t": "2026-12-25T09:27:11.431417+00:00",
+"title": "Six-time All-Star eyeing Nuggets exit as potential suitors emerge",
+"bbw": "NBA - Nach sechs Minuten selbst ausgewechselt: Demar DeRozan vor dem Aus bei den Denver Nuggets",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 8,
+"C": 15
+},
+"score": 46
 }
 ]
