@@ -28983,5 +28983,27 @@
 "C": 15
 },
 "score": 27
+},
+{
+"id": "36449ba71c",
+"t": "2026-12-25T07:10:37.340612+00:00",
+"title": "'Finally': Why Isaiah Hartenstein is suddenly attempting 3-pointers",
+"bbw": "NBA: Stephen Curry knackt historische Scoring-Marke, Murray zerlegt Lakers, Double-Double für Isaiah Hartenstein",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:OKC Thunder Wire",
+"ger:Hartenstein",
+"ger:Isaiah Hartenstein"
+],
+"parts": {
+"G": 34,
+"K": 15,
+"T": 6,
+"S": 0,
+"Q": 4,
+"C": 10
+},
+"score": 56
 }
 ]
