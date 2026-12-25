@@ -29073,5 +29073,26 @@
 "C": 10
 },
 "score": 25
+},
+{
+"id": "686c3df552",
+"t": "2026-12-25T08:06:41.216747+00:00",
+"title": "Flagg's 39 points, career-high 15 assists help Mavs edge Kings",
+"bbw": "NBA - 39 Punkte, 15 Assists: Cooper Flagg führt Dallas Mavericks zu Zittersieg bei den Sacramento Kings",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:theScore",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 6,
+"C": 15
+},
+"score": 29
 }
 ]
