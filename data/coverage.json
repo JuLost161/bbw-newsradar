@@ -30001,8 +30001,30 @@
 "score": 30
 },
 {
+"id": "ef4d4ae300",
+"t": "2026-12-25T21:17:54.543677+00:00",
+"title": "Lakers suffer another Luka Doncic setback ahead of Christmas Day game",
+"bbw": "NBA - Weihnachts-Schock für die Los Angeles Lakers: Luka Doncic verpasst Wiedersehen mit LeBron James",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BasketNews.com",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 8,
+"C": 6
+},
+"score": 34
+},
+{
 "id": "ef1e84d0bf",
-"t": "2026-12-25T21:12:56.482898+00:00",
+"t": "2026-12-25T21:17:54.543677+00:00",
 "title": "Victor Wembanyama shakes off ankle scare, takes over on Christmas Day",
 "bbw": "NBA - Victor Wembanyama schreibt NBA-Christmas-Geschichte - sieht aber keine Genugtuung",
 "feat": [
@@ -30023,7 +30045,7 @@
 },
 {
 "id": "9d50f10ec8",
-"t": "2026-12-25T21:12:56.482898+00:00",
+"t": "2026-12-25T21:17:54.543677+00:00",
 "title": "Victor Wembanyama shines with 41 points as Spurs hold off Knicks for Christmas Day win",
 "bbw": "NBA - Victor Wembanyama schreibt NBA-Christmas-Geschichte - sieht aber keine Genugtuung",
 "feat": [
