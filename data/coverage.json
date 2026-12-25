@@ -29260,5 +29260,45 @@
 "C": 0
 },
 "score": 24
+},
+{
+"id": "0c22a10618",
+"t": "2026-12-25T10:47:39.955197+00:00",
+"title": "“No One More Deserving” – Jordyn Woods Celebrates Karl-Anthony Towns After He Bags $220M Knicks Extension On Their Engagement Anniversary",
+"bbw": "NBA - Weihnachtsgeschenk für Karl-Anthony Towns: New York Knicks binden ihren Meister-Center langfristig",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:Yahoo Sports"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 20,
+"S": 0,
+"Q": 6,
+"C": 15
+},
+"score": 62
+},
+{
+"id": "96b8770edf",
+"t": "2026-12-25T10:47:39.955197+00:00",
+"title": "Karl-Anthony Towns gave massive hint that $220 million Knicks contract was coming",
+"bbw": "NBA - Weihnachtsgeschenk für Karl-Anthony Towns: New York Knicks binden ihren Meister-Center langfristig",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:New York Post"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 6,
+"C": 15
+},
+"score": 30
 }
 ]
