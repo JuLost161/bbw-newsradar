@@ -28852,5 +28852,49 @@
 "C": 0
 },
 "score": 31
+},
+{
+"id": "0412b08133",
+"t": "2026-12-25T01:16:25.743028+00:00",
+"title": "Luka Dončić will miss Lakers' Christmas game vs. 76ers with injury",
+"bbw": "NBA - Luka Doncic verletzt: Los Angeles Lakers bangen vor Christmas-Spiel gegen LeBron James",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:The Athletic",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 10,
+"C": 10
+},
+"score": 49
+},
+{
+"id": "47dc3508d8",
+"t": "2026-12-25T01:16:25.743028+00:00",
+"title": "Lakers’ Luka Doncic Hit With More Bad News After Latest Injury",
+"bbw": "NBA - Luka Doncic verletzt: Los Angeles Lakers bangen vor Christmas-Spiel gegen LeBron James",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Yahoo Sports",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 6,
+"C": 0
+},
+"score": 31
 }
 ]
