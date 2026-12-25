@@ -29408,5 +29408,29 @@
 "C": 15
 },
 "score": 45
+},
+{
+"id": "914f32859d",
+"t": "2026-12-25T12:08:19.460259+00:00",
+"title": "Orlando Magic checked on Anthony Davis: a proposed trade keeps Banchero and Wagner",
+"bbw": "NBA - Anthony Davis: Orlando Magic sollen sich vor der Saison nach Trade erkundigt haben",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Sportando",
+"ger:Franz Wagner",
+"ger:Wagner",
+"star:Anthony Davis",
+"star:Banchero"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 7,
+"C": 10
+},
+"score": 69
 }
 ]
