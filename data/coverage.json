@@ -29387,5 +29387,26 @@
 "C": 6
 },
 "score": 35
+},
+{
+"id": "f68d6be33f",
+"t": "2026-12-25T11:48:05.701864+00:00",
+"title": "Kevin Durant Claps Back at JR Smith, Kevin Love, Cavs Champs Dissing His Warriors Decision in Video",
+"bbw": "NBA - Nächste Runde im Zoff mit Kevin Durant: Richard Jefferson kramt alte Finals-Statistik heraus",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Bleacher Report",
+"star:Kevin Durant"
+],
+"parts": {
+"G": 8,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 7,
+"C": 15
+},
+"score": 45
 }
 ]
