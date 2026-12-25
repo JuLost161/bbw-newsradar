@@ -29830,5 +29830,26 @@
 "C": 0
 },
 "score": 29
+},
+{
+"id": "8f9acbfd14",
+"t": "2026-12-25T20:12:15.506121+00:00",
+"title": "Wemby drops 41, the Spurs beat the Knicks in a Christmas day classic",
+"bbw": "LIVE! Finals-Neuauflage zu Weihnachten: Wemby mit San Antonio zu Gast bei den Knicks",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:Eurohoops",
+"star:Wemby"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 8,
+"S": 10,
+"Q": 8,
+"C": 0
+},
+"score": 29
 }
 ]
