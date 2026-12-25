@@ -29518,5 +29518,27 @@
 "C": 0
 },
 "score": 35
+},
+{
+"id": "ad87641331",
+"t": "2026-12-25T13:49:02.930273+00:00",
+"title": "Shams on KAT signing 4-yr/ $220M extension + Luka Doncic ruled OUT for 76ers-Lakers | SportsCenter",
+"bbw": "NBA - Weihnachts-Schock für die Los Angeles Lakers: Luka Doncic verpasst Wiedersehen mit LeBron James",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:BVM Sports",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 20,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 25
 }
 ]
