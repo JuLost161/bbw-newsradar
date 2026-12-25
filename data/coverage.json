@@ -30357,5 +30357,68 @@
 "C": 0
 },
 "score": 28
+},
+{
+"id": "e7ffe9d4c2",
+"t": "2026-12-25T23:15:45.692421+00:00",
+"title": "Knicks kept knocking Victor Wembanyama down, but he can’t be toppled any longer",
+"bbw": "NBA - Victor Wembanyama schreibt NBA-Christmas-Geschichte - sieht aber keine Genugtuung",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Athletic",
+"star:Wembanyama"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 10,
+"C": 0
+},
+"score": 38
+},
+{
+"id": "ff2488e9ee",
+"t": "2026-12-25T23:15:45.692421+00:00",
+"title": "« On en a gardé de grosses cicatrices » : six mois après la finale perdue face aux Knicks, Victor Wembanyama et les Spurs ont relevé la tête à New York",
+"bbw": "NBA - Victor Wembanyama schreibt NBA-Christmas-Geschichte - sieht aber keine Genugtuung",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:L'Équipe (Basket)",
+"star:Wembanyama"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 32
+},
+{
+"id": "0d49762776",
+"t": "2026-12-25T23:15:45.692421+00:00",
+"title": "Wembanyama uses another huge game on Christmas to make sure the Spurs finish the Knicks this time",
+"bbw": "NBA - Victor Wembanyama schreibt NBA-Christmas-Geschichte - sieht aber keine Genugtuung",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yahoo",
+"star:Wembanyama"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 27
 }
 ]
