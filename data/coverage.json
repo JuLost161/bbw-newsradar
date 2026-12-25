@@ -28896,5 +28896,27 @@
 "C": 0
 },
 "score": 31
+},
+{
+"id": "6c1321a63e",
+"t": "2026-12-25T01:48:52.286064+00:00",
+"title": "Lakers' Luka Doncic is out for Christmas Day against the Philadelphia 76ers due to a right quad contusion.",
+"bbw": "NBA - Luka Doncic verletzt: Los Angeles Lakers bangen vor Christmas-Spiel gegen LeBron James",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Shams Charania (via Bluesky)",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 10,
+"C": 15
+},
+"score": 43
 }
 ]
