@@ -9926,6 +9926,34 @@
 "removed": null,
 "reasons": null,
 "ki": null
+},
+{
+"mid": "umg-sug-th-tm-armaniolimpiamilan-we",
+"t": 1798159137,
+"id": "th-tm-armaniolimpiamilan-we",
+"kind": "thema",
+"grade": 4,
+"label": null,
+"comment": "",
+"feat": [
+"typ:team",
+"fmt:Analyse",
+"team:Armani Olimpia Milan",
+"comp:EuroLeague",
+"lage:wende",
+"tag:werktag",
+"phase:hauptrunde",
+"phase:hauptrunde|typ:team",
+"phase:hauptrunde|fmt:Analyse",
+"phase:hauptrunde|comp:EuroLeague"
+],
+"parts": {},
+"title": "Milan mit sieben Siegen in Serie: Kommt der Favorit jetzt in Fahrt?",
+"score": null,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
 }
 ]
 }
