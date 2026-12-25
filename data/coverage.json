@@ -29300,5 +29300,92 @@
 "C": 15
 },
 "score": 30
+},
+{
+"id": "ac06721385",
+"t": "2026-12-25T11:28:04.288389+00:00",
+"title": "Durant riaccende la rivalità con i Cavs: «Non volevo più vederli bere champagne»",
+"bbw": "NBA - Nächste Runde im Zoff mit Kevin Durant: Richard Jefferson kramt alte Finals-Statistik heraus",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Sportando"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 15
+},
+"score": 44
+},
+{
+"id": "5afc6f44ba",
+"t": "2026-12-25T11:28:04.288389+00:00",
+"title": "Orlando Magic, sondaggio per Anthony Davis. L’ipotesi senza sacrificare Banchero e Wagner",
+"bbw": "Neuer Co-Star für Wagner? Magic haben sich offenbar nach Davis erkundigt",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Sportando",
+"ger:Franz Wagner",
+"ger:Wagner",
+"star:Anthony Davis",
+"star:Banchero"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 7,
+"C": 6
+},
+"score": 40
+},
+{
+"id": "ffd5f1f809",
+"t": "2026-12-25T11:28:04.288389+00:00",
+"title": "How Giannis and Bam's communication, trust has powered the Heat's rise in the East",
+"bbw": "Christmas-Kracher als Härtetest: Sind Giannis' Heat wirklich titelreif?",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:The Athletic",
+"star:Giannis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 10,
+"Q": 10,
+"C": 0
+},
+"score": 36
+},
+{
+"id": "922b053f7d",
+"t": "2026-12-25T11:28:04.288389+00:00",
+"title": "Jokic reflects on Aaron Gordon trade: 'Feeling a bit sad'",
+"bbw": "\"Definitiv unter den Top fünf\": Jokic wird wegen Gordon-Trade emotional",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BasketNews.com",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 8,
+"C": 6
+},
+"score": 35
 }
 ]
