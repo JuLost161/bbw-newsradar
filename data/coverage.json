@@ -29641,5 +29641,46 @@
 "C": 15
 },
 "score": 40
+},
+{
+"id": "8f87980fcb",
+"t": "2026-12-25T17:31:15.867569+00:00",
+"title": "Orlando Magic is considering signing Anthony Davis",
+"bbw": "Neuer Co-Star für Wagner? Magic haben sich offenbar nach Davis erkundigt",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Blog de Basket",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 16,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 31
+},
+{
+"id": "ece7b3432c",
+"t": "2026-12-25T17:31:15.867569+00:00",
+"title": "NBA Christmas Day on ABC and ESPN starting at 12 pm ET:",
+"bbw": "Wer zeigt die NBA Christmas Games heute live im TV und Stream?",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Shams Charania (via Bluesky)"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 10,
+"C": 0
+},
+"score": 28
 }
 ]
