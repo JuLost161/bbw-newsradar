@@ -29005,5 +29005,50 @@
 "C": 10
 },
 "score": 56
+},
+{
+"id": "bac2c5c753",
+"t": "2026-12-25T07:30:42.484184+00:00",
+"title": "No habrá duelo LeBron-Doncic en Navidad",
+"bbw": "NBA - Luka Doncic verletzt: Los Angeles Lakers bangen vor Christmas-Spiel gegen LeBron James",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Mundo Deportivo (Baloncesto)",
+"star:Doncic",
+"star:Dončić",
+"star:LeBron"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 5,
+"C": 15
+},
+"score": 59
+},
+{
+"id": "67030a509b",
+"t": "2026-12-25T07:30:42.484184+00:00",
+"title": "Isaiah Hartenstein snaps Thunder record with eye-popping stat",
+"bbw": "NBA: Stephen Curry knackt historische Scoring-Marke, Murray zerlegt Lakers, Double-Double für Isaiah Hartenstein",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:ClutchPoints",
+"ger:Hartenstein",
+"ger:Isaiah Hartenstein"
+],
+"parts": {
+"G": 34,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 42
 }
 ]
