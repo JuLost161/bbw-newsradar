@@ -30170,5 +30170,66 @@
 "C": 0
 },
 "score": 29
+},
+{
+"id": "9bac4bbe05",
+"t": "2026-12-25T22:15:25.683860+00:00",
+"title": "Sources: Gary Trent Jr. to sign with Blazers after agreeing to release from Bucks - via @ESPN App",
+"bbw": "Nach Mega-Strafe: Bucks und Trent Jr. einigen sich auf Vertragsauflösung",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:Shams Charania (via Bluesky)"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 20,
+"S": 0,
+"Q": 10,
+"C": 15
+},
+"score": 46
+},
+{
+"id": "d7748957a7",
+"t": "2026-12-25T22:15:25.683860+00:00",
+"title": "Victor Wembanyama makes Christmas history in win vs. Knicks",
+"bbw": "NBA - Victor Wembanyama schreibt NBA-Christmas-Geschichte - sieht aber keine Genugtuung",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:BasketNews.com",
+"star:Wembanyama"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 8,
+"C": 10
+},
+"score": 46
+},
+{
+"id": "47c5b4a73e",
+"t": "2026-12-25T22:15:25.683860+00:00",
+"title": "Boston Celtics ruin Miami's Christmas with historic blowout win",
+"bbw": "Höchster Sieg am Christmas Day seit 66 Jahren: Celtics demontieren Miami",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 8,
+"C": 0
+},
+"score": 32
 }
 ]

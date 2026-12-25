@@ -6546,8 +6546,29 @@
 "text": "Die NBA Christmas Games sind seit vielen Jahren ein Highlight im Kalender der besten Basketballliga der Welt. Auch in Deutschland sind sie zu sehen. Hier gibt es alle Informationen zur Übertragung im Stream und TV."
 },
 {
+"url": "bbw:1284152",
+"title": "Wemby dominiert Finals-Rematch: Spurs gelingt Revanche gegen die Knicks",
+"datum": "2026-12-25",
+"typ": "FixtureReport",
+"text": "Die San Antonio Spurs haben das NBA Christmas Game bei den New York Knicks für sich entschieden. Bei der Neuauflage der Finals 2026 war Victor Wembanyama der überragende Mann, der Franzose musste aber auch einen kleinen Schockmoment überstehen."
+},
+{
 "url": "https://www.basketball-world.news/artikel/abschied-von-den-lakers-lebron-fuehlte-sich-nicht-genug-wertgeschaetzt-1284159",
 "title": "Abschied von den Lakers: LeBron fühlte sich nicht genug wertgeschätzt",
+"datum": "2026-12-25",
+"typ": "Article",
+"text": "LeBron James verließ nach acht Jahren die Los Angeles Lakers zugunsten der Philadelphia 76ers. Dessen Berater Rich Paul verriet nun, dass dem 41-Jährigen am Ende die Wertschätzung gefehlt habe."
+},
+{
+"url": "https://www.basketball-world.news/artikel/haben-uns-nicht-revanchiert-wemby-historisch-spuert-aber-keine-genugtuung-1284165",
+"title": "\"Haben uns nicht revanchiert\": Wemby historisch, spürt aber keine Genugtuung",
+"datum": "2026-12-25",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/nach-mega-strafe-bucks-und-trent-jr-einigen-sich-auf-vertragsaufloesung-1284167",
+"title": "Nach Mega-Strafe: Bucks und Trent Jr. einigen sich auf Vertragsauflösung",
 "datum": "2026-12-25",
 "typ": "Article",
 "text": ""
@@ -8437,7 +8458,7 @@
 "2026-12-22": 4,
 "2026-12-23": 5,
 "2026-12-24": 2,
-"2026-12-25": 3
+"2026-12-25": 6
 },
 "Steinbach": {
 "2026-12-07": 1,
@@ -8487,7 +8508,7 @@
 "2026-12-22": 27,
 "2026-12-23": 27,
 "2026-12-24": 23,
-"2026-12-25": 25
+"2026-12-25": 30
 },
 "Franz Wagner": {
 "2026-12-07": 3,
