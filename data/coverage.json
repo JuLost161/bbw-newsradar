@@ -30231,5 +30231,109 @@
 "C": 0
 },
 "score": 32
+},
+{
+"id": "3daa6c15d8",
+"t": "2026-12-25T22:35:27.771681+00:00",
+"title": "KAT surprised to get extension from Knicks after delayed talks",
+"bbw": "NBA - Weihnachtsgeschenk für Karl-Anthony Towns: New York Knicks binden ihren Meister-Center langfristig",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:theScore"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 20,
+"S": 0,
+"Q": 6,
+"C": 15
+},
+"score": 56
+},
+{
+"id": "5d824681ee",
+"t": "2026-12-25T22:35:27.771681+00:00",
+"title": "Le choc est devenu un récital : les Celtics d'un excellent Jayson Tatum largement vainqueurs face au Heat",
+"bbw": "NBA - Christmas-Kracher als Härtetest: Sind Giannis' Miami Heat wirklich titelreif?",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:L'Équipe (Basket)",
+"star:Jayson Tatum"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 4,
+"C": 15
+},
+"score": 55
+},
+{
+"id": "cc3b649c89",
+"t": "2026-12-25T22:35:27.771681+00:00",
+"title": "Wemby drops 41, the Spurs beat the Knicks in a Christmas day classic, Boston destroys Miami",
+"bbw": "NBA - Wemby dominiert Finals-Rematch: San Antonio Spurs gelingt Revanche gegen die New York Knicks",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:Eurohoops",
+"star:Wemby"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 8,
+"S": 10,
+"Q": 8,
+"C": 15
+},
+"score": 39
+},
+{
+"id": "eb0ab9a324",
+"t": "2026-12-25T22:35:27.771681+00:00",
+"title": "Victor Wembanyama, solo uno spavento: rientra e decide la sfida di Natale",
+"bbw": "NBA - Victor Wembanyama schreibt NBA-Christmas-Geschichte - sieht aber keine Genugtuung",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Sportando",
+"star:Wembanyama"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 7,
+"C": 0
+},
+"score": 28
+},
+{
+"id": "24cd5b76a1",
+"t": "2026-12-25T22:35:27.771681+00:00",
+"title": "Caitlin Clark Hypes Wemby's Clutch Heroics as Spurs Beat Knicks in NBA Finals Rematch on Christmas",
+"bbw": "NBA - Victor Wembanyama schreibt NBA-Christmas-Geschichte - sieht aber keine Genugtuung",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:Bleacher Report",
+"star:Wemby"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 8,
+"S": 10,
+"Q": 7,
+"C": 6
+},
+"score": 27
 }
 ]
