@@ -7640,35 +7640,6 @@
 }
 },
 "jetzt": {
-"ms-el-stl-thomas_walkup-pablo_prigioni": {
-"t": 1798095604.5682247,
-"e": {
-"id": "ms-el-stl-thomas_walkup-pablo_prigioni",
-"typ": "Meilenstein",
-"datum": "2026-12-24",
-"kurz": "EL: Walkup → Pl. 10 Stl",
-"titel": "Thomas Walkup hat Pablo Prigioni überholt, jetzt Platz 10 der ewigen EuroLeague-Steals-Liste",
-"detail": "Aktuell 324 Steals",
-"jetzt": true,
-"spiele": null,
-"liga": "EuroLeague",
-"anlass": "Walkup überholt Prigioni",
-"feat": [
-"typ:Meilenstein",
-"liste:el-stl",
-"art:platz",
-"spieler:Thomas Walkup",
-"liga:EuroLeague",
-"top10"
-],
-"slide": {
-"art": "neu",
-"titel": "Meiste Steals in der EuroLeague (geplant, noch ohne ID)"
-},
-"score": 83,
-"mark": null
-}
-},
 "ms-pts-stephen_curry-": {
 "t": 1798113808.480928,
 "e": {
