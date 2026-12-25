@@ -29432,5 +29432,50 @@
 "C": 10
 },
 "score": 69
+},
+{
+"id": "98a65659dd",
+"t": "2026-12-25T12:48:32.888073+00:00",
+"title": "Dončić propušta božićni spektakl",
+"bbw": "NBA - Weihnachts-Schock für die Los Angeles Lakers: Luka Doncic verpasst Wiedersehen mit LeBron James",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Mozzart Sport",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 15
+},
+"score": 57
+},
+{
+"id": "08c4e5441c",
+"t": "2026-12-25T12:48:32.888073+00:00",
+"title": "Doncic se pierde el reencuentro navideño con LeBron: el 4-1 de los Lakers sin él que matiza la alarma",
+"bbw": "NBA - Weihnachts-Schock für die Los Angeles Lakers: Luka Doncic verpasst Wiedersehen mit LeBron James",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Solobasket",
+"star:Doncic",
+"star:Dončić",
+"star:LeBron"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 5,
+"C": 0
+},
+"score": 26
 }
 ]
