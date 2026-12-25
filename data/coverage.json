@@ -30420,5 +30420,47 @@
 "C": 0
 },
 "score": 27
+},
+{
+"id": "1fdc331d1a",
+"t": "2026-12-25T23:38:12.524993+00:00",
+"title": "Wembanyama youngest with multiple 40-point games on Christmas",
+"bbw": "NBA - Victor Wembanyama schreibt NBA-Christmas-Geschichte - sieht aber keine Genugtuung",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NBA.com",
+"star:Wembanyama"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 8,
+"C": 0
+},
+"score": 28
+},
+{
+"id": "b338a15b5b",
+"t": "2026-12-25T23:38:12.524993+00:00",
+"title": "Il Natale Nba si apre con 41 punti di Wemby e gli Spurs vincono a New York. Celtics a valanga sugli Heat: +46",
+"bbw": "NBA - Wemby dominiert Finals-Rematch: San Antonio Spurs gelingt Revanche gegen die New York Knicks",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:La Gazzetta dello Sport",
+"star:Wemby"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 28
 }
 ]
