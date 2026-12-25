@@ -29116,5 +29116,45 @@
 "C": 0
 },
 "score": 36
+},
+{
+"id": "93c831c5ea",
+"t": "2026-12-25T08:46:47.845344+00:00",
+"title": "Reporting for @SportsCenter @ Night on the New York Knicks and Karl-Anthony Towns reaching a $220 million extension on Christmas Eve ahead of NBA Finals rematch:",
+"bbw": "220 Millionen Dollar: Towns vor Mega-Vertrag bei Knicks",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:Shams Charania (via Bluesky)"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 20,
+"S": 0,
+"Q": 10,
+"C": 6
+},
+"score": 32
+},
+{
+"id": "9d0ef7bfd5",
+"t": "2026-12-25T08:46:47.845344+00:00",
+"title": "New York Knicks, Karl-Anthony Towns rinnova: quattro anni e 220 milioni di dollari",
+"bbw": "220 Millionen Dollar: Towns vor Mega-Vertrag bei Knicks",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:Sportando"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 20,
+"S": 0,
+"Q": 7,
+"C": 6
+},
+"score": 30
 }
 ]
