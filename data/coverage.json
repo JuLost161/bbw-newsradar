@@ -29600,5 +29600,25 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "b872e5754f",
+"t": "2026-12-25T16:30:45.380197+00:00",
+"title": "Why did KAT's Knicks extension come together now?",
+"bbw": "NBA - Weihnachtsgeschenk für Karl-Anthony Towns: New York Knicks binden ihren Meister-Center langfristig",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:ESPN"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 20,
+"S": 0,
+"Q": 9,
+"C": 15
+},
+"score": 57
 }
 ]
