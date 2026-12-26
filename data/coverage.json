@@ -31219,5 +31219,87 @@
 "C": 15
 },
 "score": 49
+},
+{
+"id": "7eec8d7bef",
+"t": "2026-12-26T09:10:06.353556+00:00",
+"title": "Basketball: Hartenstein siegt im \"Christmas Game\"",
+"bbw": "NBA - Gilgeous-Alexander und McCain überragen, Hartenstein trifft Dagger-Dreier: Thunder siegen in Minnesota",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:SPORT1",
+"ger:Hartenstein"
+],
+"parts": {
+"G": 32,
+"K": 15,
+"T": 8,
+"S": 0,
+"Q": 6,
+"C": 15
+},
+"score": 77
+},
+{
+"id": "35854b52a6",
+"t": "2026-12-26T09:10:06.353556+00:00",
+"title": "NBA: LeBron gewinnt historisches Vater-Sohn-Duell",
+"bbw": "Historischer Moment: LeBron James gewinnt erstes Vater-Sohn-Duell | NBA-Highlights | Video",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:SPORT1",
+"star:LeBron"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 6,
+"C": 6
+},
+"score": 36
+},
+{
+"id": "0dbfbcf4f9",
+"t": "2026-12-26T09:10:06.353556+00:00",
+"title": "Nach NBA-Vertragsskandal: Trent Jr. bei Bucks entlassen - neues Team steht fest",
+"bbw": "NBA - Nach Mega-Strafe: Milwaukee Bucks und Gary Trent Jr. einigen sich auf Vertragsauflösung",
+"feat": [
+"comp:NBA",
+"type:Aufreger/Kurioses",
+"src:SPOX"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 14,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 29
+},
+{
+"id": "71d799753a",
+"t": "2026-12-26T09:10:06.353556+00:00",
+"title": "Basketball: Nach Millionenstrafe für Bucks: Trent Jr. zurück in Portland",
+"bbw": "NBA - Nach Mega-Strafe: Milwaukee Bucks und Gary Trent Jr. einigen sich auf Vertragsauflösung",
+"feat": [
+"comp:NBA",
+"type:Sperre/Strafe",
+"src:Volksfreund"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 14,
+"S": 0,
+"Q": 7,
+"C": 15
+},
+"score": 27
 }
 ]
