@@ -30545,5 +30545,47 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "7e088c1b31",
+"t": "2026-12-26T01:17:02.708957+00:00",
+"title": "What we learned on NBA Christmas: Victor Wembanyama, Spurs show Knicks they’ve grown up",
+"bbw": "NBA - Victor Wembanyama schreibt NBA-Christmas-Geschichte - sieht aber keine Genugtuung",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:The Athletic",
+"star:Wembanyama"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 6,
+"S": 10,
+"Q": 10,
+"C": 0
+},
+"score": 36
+},
+{
+"id": "dd1d3a8d55",
+"t": "2026-12-26T01:17:02.708957+00:00",
+"title": "LeBron, 76ers spoil Luka-less Lakers’ Christmas with blowout loss",
+"bbw": "LeBron überragt bei Rückkehr nach L.A. - Lakers unterliegen Sixers ohne Doncic",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:New York Post",
+"star:LeBron"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 8,
+"S": 10,
+"Q": 6,
+"C": 0
+},
+"score": 25
 }
 ]
