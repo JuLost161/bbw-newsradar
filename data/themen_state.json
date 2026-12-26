@@ -6728,8 +6728,22 @@
 "text": "Am 13. Spieltag der easycredit BBL haben die Niners Chemnitz einen Derby-Sieg beim Syntainics MBC gefeiert. Dabei trafen beide Teams kaum noch draußen, jedoch setzte sich Chemnitz dank eines starken Phlandrous Fleming durch."
 },
 {
+"url": "bbw:1284251",
+"title": "20-Punkte-Comeback: Vechta schlägt Bonn",
+"datum": "2026-12-26",
+"typ": "FixtureReport",
+"text": "Am 13. Spieltag der easycredit BBL hat RASTA Vechta gegen die Telekom Baskets Bonn einen wichtigen Sieg gefeiert. Die Rheinländer führten im zweiten Viertel bereits mit 20 Punkten, ehe die Norddeutschen dank des starken Matt Lewis das Comeback einleiten konnten."
+},
+{
 "url": "https://www.basketball-world.news/videos/ueberraschung-an-der-ostsee-braunschweig-gelingt-sieg-in-rostock-1284271",
 "title": "Überraschung an der Ostsee: Braunschweig gelingt Sieg in Rostock",
+"datum": "2026-12-26",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/videos/sensation-in-hagen-aufsteiger-phoenix-schlaegt-die-bayern-1284274",
+"title": "Sensation in Hagen - Aufsteiger Phoenix schlägt die Bayern",
 "datum": "2026-12-26",
 "typ": "Article",
 "text": ""
@@ -6946,7 +6960,7 @@
 "pts": 6,
 "comp": "NBA",
 "team": "Charlotte Hornets",
-"text": "6 Pkt, 5 Reb, 0 Ast, 2/3 FG in 10 Min."
+"text": "6 Pkt, 5 Reb, 0 Ast, 2/3 FG in 16 Min."
 }
 },
 "Isaac Bonga": {
@@ -8142,11 +8156,11 @@
 },
 "espn-nba-401910188": {
 "datum": "2026-12-26",
-"gs": 13.4,
-"pts": 16,
+"gs": 17.1,
+"pts": 20,
 "comp": "NBA",
 "team": "Charlotte Hornets",
-"text": "16 Pkt, 2 Reb, 4 Ast, 6/10 FG, 3/5 Dreier in 21 Min."
+"text": "20 Pkt, 2 Reb, 4 Ast, 7/11 FG, 3/5 Dreier in 25 Min."
 }
 },
 "Christian Anderson": {
