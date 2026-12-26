@@ -31093,5 +31093,110 @@
 "C": 15
 },
 "score": 56
+},
+{
+"id": "b16e3170dc",
+"t": "2026-12-26T08:09:47.682219+00:00",
+"title": "Starker Wembanyama: Spurs feiern Prestigeerfolg bei den Knicks",
+"bbw": "NBA - Victor Wembanyama schreibt NBA-Christmas-Geschichte - sieht aber keine Genugtuung",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:SPORT1",
+"star:Wembanyama"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 8,
+"S": 10,
+"Q": 6,
+"C": 15
+},
+"score": 55
+},
+{
+"id": "7ce1a07dc6",
+"t": "2026-12-26T08:09:47.682219+00:00",
+"title": "Jokic shares his favorite Christmas gift: “Maybe a saddle”",
+"bbw": "NBA - Nikola Jokic verrät bestes Weihnachtsgeschenk: Ein Sattel von Aaron Gordon",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Eurohoops",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 8,
+"C": 0
+},
+"score": 33
+},
+{
+"id": "ce7bb87817",
+"t": "2026-12-26T08:09:47.682219+00:00",
+"title": "Denver, Jokić comments on DeRozan stepping away: “I’m sad, but it’s his decision”",
+"bbw": "NBA - Nach sechs Minuten selbst ausgewechselt: Demar DeRozan vor dem Aus bei den Denver Nuggets",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Sportando",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 7,
+"C": 0
+},
+"score": 31
+},
+{
+"id": "bb5de94748",
+"t": "2026-12-26T08:09:47.682219+00:00",
+"title": "Knicks' Towns 'surprised' by timing of contract extension",
+"bbw": "NBA - Weihnachtsgeschenk für Karl-Anthony Towns: New York Knicks binden ihren Meister-Center langfristig",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:ESPN"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 20,
+"S": 0,
+"Q": 9,
+"C": 0
+},
+"score": 25
+},
+{
+"id": "ec7cc8ee10",
+"t": "2026-12-26T08:09:47.682219+00:00",
+"title": "And-Ones: Hezonja, Diallo, Awards, Lakers’ TV Deal, More",
+"bbw": "NBA - Mario Hezonja vor Abschied von den Cleveland Cavaliers? Berater spricht wohl mit EuroLeague-Klubs",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:Hoops Rumors"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 0
+},
+"score": 17
 }
 ]
