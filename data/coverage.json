@@ -30875,5 +30875,92 @@
 "C": 15
 },
 "score": 70
+},
+{
+"id": "76caeac625",
+"t": "2026-12-26T07:06:11.137111+00:00",
+"title": "NBA Christmas Games: Überragender Wemby erlegt Knicks - LeBron feiert Lakers-Rückkehr",
+"bbw": "NBA - Victor Wembanyama schreibt NBA-Christmas-Geschichte - sieht aber keine Genugtuung",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:SPOX",
+"star:LeBron",
+"star:Wemby"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 15
+},
+"score": 63
+},
+{
+"id": "36773f01cc",
+"t": "2026-12-26T07:06:11.137111+00:00",
+"title": "Božićni Jokić se vratio! Tripl-dabl mašina protutnjala pored Karija",
+"bbw": "Triple-Double an Weihnachten: Jokic führt Nuggets zum Sieg bei Currys Warriors",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Meridian Sport",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 15
+},
+"score": 50
+},
+{
+"id": "c21b8a64ef",
+"t": "2026-12-26T07:06:11.137111+00:00",
+"title": "Timberwolves' Anthony Edwards starts on-court workouts, targeting January return",
+"bbw": "NBA - Anthony Edwards plant Comeback für die Minnesota Timberwolves im Januar",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ESPN Philippines",
+"star:Anthony Edwards"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 9,
+"C": 15
+},
+"score": 29
+},
+{
+"id": "fb5662a0b1",
+"t": "2026-12-26T07:06:11.137111+00:00",
+"title": "OKC Thunder’s Isaiah Hartenstein Is Quietly Adding a New Wrinkle to His Game",
+"bbw": "NBA - Anthony Edwards plant Comeback für die Minnesota Timberwolves im Januar",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:roundtable.io",
+"ger:Hartenstein",
+"ger:Isaiah Hartenstein"
+],
+"parts": {
+"G": 34,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 17
 }
 ]
