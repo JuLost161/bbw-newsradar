@@ -1,127 +1,5 @@
 [
 {
-"id": "97f022e216",
-"t": "2026-12-06T19:56:33.370530+00:00",
-"title": "Stephen Curry expected to return Monday: Warriors' struggles during his absence show how much they need him",
-"bbw": "NBA - Golden State Warriors hoffen auf Rückkehr von Stephen Curry gegen die New Orleans Pelicans",
-"feat": [
-"comp:NBA",
-"type:Stimmen/Analyse",
-"src:CBS Sports NBA",
-"star:Stephen Curry",
-"star:Curry"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 6,
-"S": 10,
-"Q": 7,
-"C": 6
-}
-},
-{
-"id": "29bde9c11e",
-"t": "2026-12-06T20:36:55.967934+00:00",
-"title": "Skyliners Frankfurt ziehen Braunschweig früh den Stecker",
-"bbw": "LIVE! Frankfurt in Braunschweig deutlich vorne",
-"feat": [
-"comp:BBL",
-"type:Meldung",
-"src:Sportschau",
-"ger:BBL",
-"ger:Löwen Braunschweig",
-"ger:Skyliners"
-],
-"parts": {
-"G": 25,
-"K": 14,
-"T": 4,
-"S": 0,
-"Q": 8,
-"C": 10
-}
-},
-{
-"id": "de99071790",
-"t": "2026-12-06T20:46:16.582025+00:00",
-"title": "Paul George explains 'watch your mouth' incident with Pistons fan",
-"bbw": "NBA - Paul George gerät im NBA-Cup-Viertelfinale bei den Detroit Pistons mit Fan aneinander",
-"feat": [
-"comp:NBA",
-"type:Stimmen/Analyse",
-"src:BasketNews.com"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 6,
-"S": 0,
-"Q": 8,
-"C": 10
-}
-},
-{
-"id": "6bb013fa2c",
-"t": "2026-12-06T20:53:34.637016+00:00",
-"title": "Jayson Tatum takes 'big step' with efficient night in Celtics' NBA Cup win",
-"bbw": "NBA - Jayson Tatum und Payton Pritchard drehen das Spiel: Boston Celtics werfen Detroit Pistons aus dem NBA Cup",
-"feat": [
-"comp:NBA",
-"type:Spiel",
-"src:ESPN",
-"star:Jayson Tatum"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 8,
-"S": 8,
-"Q": 9,
-"C": 6
-}
-},
-{
-"id": "eef9433f6a",
-"t": "2026-12-06T21:30:16.245572+00:00",
-"title": "Player of the Night - Jayson Tatum - December 5",
-"bbw": "NBA - Jayson Tatum und Payton Pritchard drehen das Spiel: Boston Celtics werfen Detroit Pistons aus dem NBA Cup",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:NBA.com",
-"star:Jayson Tatum"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 8,
-"Q": 8,
-"C": 6
-}
-},
-{
-"id": "e4ada8fb10",
-"t": "2026-12-06T21:48:46.805979+00:00",
-"title": "Ja Morant, Trail Blazers make unwanted NBA Cup history against Grizzlies",
-"bbw": "NBA - Cam Spencer überragt von der Bank: Memphis Grizzlies werfen Portland Trail Blazers aus dem NBA Cup",
-"feat": [
-"comp:NBA",
-"type:Rekord",
-"src:BasketNews.com",
-"star:Ja Morant"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 12,
-"S": 7,
-"Q": 8,
-"C": 0
-}
-},
-{
 "id": "6da346b8da",
 "t": "2026-12-06T21:56:51.453168+00:00",
 "title": "Steph Curry Set to Return from Oblique Injury, Latest Rumors on Warriors Star's Status",
@@ -31702,5 +31580,134 @@
 "C": 0
 },
 "score": 15
+},
+{
+"id": "8e30697bd3",
+"t": "2026-12-26T19:12:55.044137+00:00",
+"title": "Luka Dončić gives $100 gift cards to Lakers arena workers on Christmas",
+"bbw": "Nach 140 Espressomaschinen: Doncic beschenkt auch 1.700 Hallenmitarbeiter",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Athletic",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 10,
+"C": 15
+},
+"score": 67
+},
+{
+"id": "5cac53d4bb",
+"t": "2026-12-26T19:12:55.044137+00:00",
+"title": "Thunder's Isaiah Hartenstein: Records four defensive stocks",
+"bbw": "SGA und McCain überragen, Hartenstein trifft Dagger-Dreier: Thunder siegen in Minnesota",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:CBS Sports",
+"ger:Hartenstein",
+"ger:Isaiah Hartenstein"
+],
+"parts": {
+"G": 34,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 7,
+"C": 6
+},
+"score": 49
+},
+{
+"id": "d8d0396216",
+"t": "2026-12-26T19:12:55.044137+00:00",
+"title": "Jared McCain gives Thunder exactly what Shai Gilgeous-Alexander has been missing",
+"bbw": "SGA und McCain überragen, Hartenstein trifft Dagger-Dreier: Thunder siegen in Minnesota",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:Yahoo Sports",
+"star:Gilgeous-Alexander"
+],
+"parts": {
+"G": 8,
+"K": 15,
+"T": 6,
+"S": 9,
+"Q": 6,
+"C": 0
+},
+"score": 34
+},
+{
+"id": "d443207800",
+"t": "2026-12-26T19:12:55.044137+00:00",
+"title": "Knicks make it official, sign Karl-Anthony Towns to a big extension",
+"bbw": "Weihnachtsgeschenk für Towns: Knicks binden ihren Meister-Center langfristig",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:USA Today"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 20,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 30
+},
+{
+"id": "b7bdd65a39",
+"t": "2026-12-26T19:12:55.044137+00:00",
+"title": "Isaiah Hartenstein Expands His Shooting Range for OKC Thunder",
+"bbw": "SGA und McCain überragen, Hartenstein trifft Dagger-Dreier: Thunder siegen in Minnesota",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Peradaban.id",
+"ger:Hartenstein",
+"ger:Isaiah Hartenstein"
+],
+"parts": {
+"G": 34,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 26
+},
+{
+"id": "4b36352c19",
+"t": "2026-12-26T19:12:55.044137+00:00",
+"title": "Isaiah Hartenstein’s Three-Point Surge Adds Flexibility for Thunder",
+"bbw": "SGA und McCain überragen, Hartenstein trifft Dagger-Dreier: Thunder siegen in Minnesota",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:gadget.qoo10.co.id",
+"ger:Hartenstein",
+"ger:Isaiah Hartenstein"
+],
+"parts": {
+"G": 34,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 26
 }
 ]
