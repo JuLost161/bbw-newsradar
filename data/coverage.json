@@ -30812,5 +30812,47 @@
 "C": 10
 },
 "score": 31
+},
+{
+"id": "9acb93f0f1",
+"t": "2026-12-26T06:26:05.665023+00:00",
+"title": "LeBron Puts a Bow on His Complicated Lakers Legacy",
+"bbw": "LeBron überragt bei Rückkehr nach L.A. - Lakers unterliegen Sixers ohne Doncic",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Sports Illustrated",
+"star:LeBron"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 29
+},
+{
+"id": "a9c03e4fa1",
+"t": "2026-12-26T06:26:05.665023+00:00",
+"title": "LeBron James set incredible milestones in Sixers blowout win over Lakers",
+"bbw": "LeBron überragt bei Rückkehr nach L.A. - Lakers unterliegen Sixers ohne Doncic",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:BasketNews.com",
+"star:LeBron"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 8,
+"C": 0
+},
+"score": 25
 }
 ]
