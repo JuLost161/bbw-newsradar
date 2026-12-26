@@ -30462,5 +30462,25 @@
 "C": 0
 },
 "score": 28
+},
+{
+"id": "e309ff0d11",
+"t": "2026-12-26T00:36:37.730286+00:00",
+"title": "Miami Heat vs Boston Celtics Dec 25, 2026 NBA Blueprint",
+"bbw": "Höchster Sieg am Christmas Day seit 66 Jahren: Celtics demontieren Miami",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NBA.com"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 10
+},
+"score": 28
 }
 ]
