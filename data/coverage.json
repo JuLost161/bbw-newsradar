@@ -30648,5 +30648,45 @@
 "C": 6
 },
 "score": 28
+},
+{
+"id": "0c9da27eeb",
+"t": "2026-12-26T03:44:41.039936+00:00",
+"title": "KAT Admits He Was 'Surprised' Knicks Contract Was Finalized Before Christmas in New Video",
+"bbw": "NBA - Weihnachtsgeschenk für Karl-Anthony Towns: New York Knicks binden ihren Meister-Center langfristig",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Bleacher Report"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 15
+},
+"score": 49
+},
+{
+"id": "9f5f3e3d32",
+"t": "2026-12-26T03:44:41.039936+00:00",
+"title": "Karl-Anthony Towns took less to keep the Knicks together: 'Our book is not written yet'",
+"bbw": "NBA - Weihnachtsgeschenk für Karl-Anthony Towns: New York Knicks binden ihren Meister-Center langfristig",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Athletic"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 10,
+"C": 0
+},
+"score": 29
 }
 ]
