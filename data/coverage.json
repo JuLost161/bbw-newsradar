@@ -1,26 +1,5 @@
 [
 {
-"id": "dff3ab3dd6",
-"t": "2026-12-07T02:52:15.345226+00:00",
-"title": "Magic’s Franz Wagner reflects on ‘Fourth Quarter Franz’ hype after taking down Cavs",
-"bbw": "\"Hebt das Spiel auf neues Niveau\": Tristan da Silva adelt Franz Wagner | NBA, Orlando Magic",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:ClutchPoints",
-"ger:Franz Wagner",
-"ger:Wagner"
-],
-"parts": {
-"G": 40,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 4,
-"C": 0
-}
-},
-{
 "id": "1a8b97fc6a",
 "t": "2026-12-07T04:44:45.602496+00:00",
 "title": "Orlando Magic vs Cleveland Cavaliers | December 6, 2026 | NBA Matchup",
@@ -31712,5 +31691,28 @@
 "C": 15
 },
 "score": 29
+},
+{
+"id": "20f70bc913",
+"t": "2026-12-26T23:00:33.628640+00:00",
+"title": "Basketball: Niners Chemnitz entscheiden Derby beim Syntainics MBC für sich",
+"bbw": "Chemnitz gelingt Derby-Sieg beim MBC",
+"feat": [
+"comp:BBL",
+"type:Meldung",
+"src:MDR.de",
+"ger:BBL",
+"ger:MBC",
+"ger:Niners Chemnitz"
+],
+"parts": {
+"G": 25,
+"K": 14,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 6
+},
+"score": 27
 }
 ]
