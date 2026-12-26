@@ -30854,5 +30854,26 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "9f22cf3d16",
+"t": "2026-12-26T06:46:08.659862+00:00",
+"title": "SGA breaks an all-time Thunder record in win over Timberwolves",
+"bbw": "SGA und McCain überragen, Hartenstein trifft Dagger-Dreier: Thunder siegen in Minnesota",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:BasketNews.com",
+"star:SGA"
+],
+"parts": {
+"G": 8,
+"K": 15,
+"T": 12,
+"S": 9,
+"Q": 8,
+"C": 15
+},
+"score": 70
 }
 ]
