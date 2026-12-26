@@ -30587,5 +30587,46 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "54e7a709ae",
+"t": "2026-12-26T02:04:20.476948+00:00",
+"title": "What the Towns Extension Means for Knicks Moving Forward",
+"bbw": "Weihnachtsgeschenk für Towns: Knicks binden ihren Meister-Center langfristig",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:Sports Illustrated"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 20,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 31
+},
+{
+"id": "fb7e11469a",
+"t": "2026-12-26T02:04:20.476948+00:00",
+"title": "Father-Son duel: LeBron faces off against Bronny",
+"bbw": "Historisches Vater-Sohn-Duell? Bronny fiebert Wiedersehen mit LeBron entgegen",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NBA.com",
+"star:LeBron"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 8,
+"C": 6
+},
+"score": 29
 }
 ]
