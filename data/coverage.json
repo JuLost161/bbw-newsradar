@@ -1,50 +1,5 @@
 [
 {
-"id": "a4d36359ae",
-"t": "2026-12-06T19:54:52.116512+00:00",
-"title": "Darum spielt Franz Wagner so gut wie noch nie!",
-"bbw": "\"Hebt das Spiel auf neues Niveau\": Tristan da Silva adelt Franz Wagner | NBA, Orlando Magic",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Sport Bild",
-"ger:Franz Wagner",
-"ger:Wagner"
-],
-"parts": {
-"G": 40,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 6,
-"C": 10
-}
-},
-{
-"id": "efc6f68509",
-"t": "2026-12-06T19:54:52.116512+00:00",
-"title": "Bayern empfängt Bonn zum BBL-Spitzenspiel in München",
-"bbw": "BBL - Niels Giffey sticht von der Bank: FC Bayern München beendet Siegesserie der Telekom Baskets Bonn",
-"feat": [
-"comp:BBL",
-"type:Meldung",
-"src:SuaraGarut.ID",
-"ger:BBL",
-"ger:Bayern Basketball",
-"ger:Bayern München",
-"ger:FC Bayern",
-"ger:Telekom Baskets"
-],
-"parts": {
-"G": 30,
-"K": 14,
-"T": 4,
-"S": 0,
-"Q": 4,
-"C": 10
-}
-},
-{
 "id": "f7bb7c7805",
 "t": "2026-12-06T19:56:33.370530+00:00",
 "title": "Golden State's Stephen Curry is expected to return to action on Monday against the New Orleans Pelicans after missing nearly one month due to an oblique abdominal tear, sources …",
@@ -31705,5 +31660,47 @@
 "C": 6
 },
 "score": 38
+},
+{
+"id": "5c66bf3860",
+"t": "2026-12-26T17:51:59.640021+00:00",
+"title": "Großzügige Aktion von NBA-Star Doncic",
+"bbw": "Nach 140 Espressomaschinen: Doncic beschenkt auch 1.700 Hallenmitarbeiter",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:SPORT1",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 6,
+"C": 6
+},
+"score": 53
+},
+{
+"id": "cc95311ffe",
+"t": "2026-12-26T17:51:59.640021+00:00",
+"title": "Gary Trent Jr. set to make Trail Blazers debut against Wizards",
+"bbw": "Nach Millionenstrafe für Bucks: Trent Jr. zurück in Portland",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 0
+},
+"score": 28
 }
 ]
