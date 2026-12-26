@@ -31495,5 +31495,49 @@
 "C": 0
 },
 "score": 29
+},
+{
+"id": "e4c5835536",
+"t": "2026-12-26T11:51:01.857033+00:00",
+"title": "Jared McCain reacts to Isaiah Hartenstein’s ‘game-winner’",
+"bbw": "NBA - Gilgeous-Alexander und McCain überragen, Hartenstein trifft Dagger-Dreier: Thunder siegen in Minnesota",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:TalkBasket",
+"ger:Hartenstein",
+"ger:Isaiah Hartenstein"
+],
+"parts": {
+"G": 34,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 5,
+"C": 0
+},
+"score": 40
+},
+{
+"id": "f736bf974a",
+"t": "2026-12-26T11:51:01.857033+00:00",
+"title": "Nikola Jokic reacts to DeMar DeRozan’s absence",
+"bbw": "NBA - Nach sechs Minuten selbst ausgewechselt: Demar DeRozan vor dem Aus bei den Denver Nuggets",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:TalkBasket",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 5,
+"C": 0
+},
+"score": 29
 }
 ]
