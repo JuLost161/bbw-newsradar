@@ -6756,11 +6756,11 @@
 "text": "Ratiopharm Ulm feierte gegen die Gladiators Trier einen wichtigen Heimsieg. Für die Gäste ist dies wettbewerbsübergreifend die dritte Niederlage in Folge."
 },
 {
-"url": "https://www.basketball-world.news/videos/trotz-starkem-swope-frankfurt-verliert-in-ludwigsburg-1284286",
+"url": "bbw:1284286",
 "title": "Trotz starkem Swope: Frankfurt verliert in Ludwigsburg",
 "datum": "2026-12-26",
-"typ": "Article",
-"text": ""
+"typ": "VideoTeaser",
+"text": "Die MHP Riesen Ludwigsburg haben gegen die Skyliners Frankfurt einen knappen Heimerfolg feiern können. Damit haben die Schwaben nun fünf Partien in Folge gewonnen und sind neuer Tabellenzweiter."
 }
 ],
 "spiele": {
@@ -8613,7 +8613,7 @@
 "2026-12-24": 20,
 "2026-12-25": 19,
 "2026-12-26": 21,
-"2026-12-27": 11
+"2026-12-27": 15
 },
 "Jalen Brunson": {
 "2026-12-07": 5,
@@ -8685,7 +8685,7 @@
 "2026-12-24": 24,
 "2026-12-25": 9,
 "2026-12-26": 7,
-"2026-12-27": 4
+"2026-12-27": 5
 },
 "Wemby": {
 "2026-12-07": 1,
@@ -8877,7 +8877,7 @@
 "2026-12-24": 15,
 "2026-12-25": 10,
 "2026-12-26": 20,
-"2026-12-27": 15
+"2026-12-27": 17
 },
 "Jokić": {
 "2026-12-07": 1
