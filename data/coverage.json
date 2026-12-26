@@ -1,26 +1,5 @@
 [
 {
-"id": "f4c03333b0",
-"t": "2026-12-06T19:54:52.116512+00:00",
-"title": "NBA, Stephen Curry set to return Monday against New Orleans",
-"bbw": "NBA - Golden State Warriors hoffen auf Rückkehr von Stephen Curry gegen die New Orleans Pelicans",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Sportando",
-"star:Stephen Curry",
-"star:Curry"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 10,
-"Q": 7,
-"C": 15
-}
-},
-{
 "id": "a4d36359ae",
 "t": "2026-12-06T19:54:52.116512+00:00",
 "title": "Darum spielt Franz Wagner so gut wie noch nie!",
@@ -31704,5 +31683,27 @@
 "C": 10
 },
 "score": 15
+},
+{
+"id": "48fde75474",
+"t": "2026-12-26T17:11:20.466788+00:00",
+"title": "Lakers Land Unfortunate Luka Doncic Injury Return Update After 22-Point 76ers Loss",
+"bbw": "NBA - Weihnachts-Schock für die Los Angeles Lakers: Luka Doncic verpasst Wiedersehen mit LeBron James",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Yahoo Sports",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 6,
+"C": 6
+},
+"score": 38
 }
 ]
