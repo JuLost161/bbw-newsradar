@@ -31623,5 +31623,47 @@
 "C": 0
 },
 "score": 29
+},
+{
+"id": "5814e8bf8f",
+"t": "2026-12-26T15:10:18.555790+00:00",
+"title": "Story on Karl-Anthony Towns’ extension, how cost certainty in 2027-28 can affect the Knicks leading into this season’s trade deadline and more:",
+"bbw": "NBA - Weihnachtsgeschenk für Karl-Anthony Towns: New York Knicks binden ihren Meister-Center langfristig",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:Fred Katz (Bluesky)"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 20,
+"S": 0,
+"Q": 8,
+"C": 10
+},
+"score": 33
+},
+{
+"id": "8761d01117",
+"t": "2026-12-26T15:10:18.555790+00:00",
+"title": "NBA-Star als Weihnachtsmann: Doncic beschenkt Arena-Mitarbeiter",
+"bbw": "NBA - Luka Doncic beschenkt 1.700 Hallenmitarbeiter der Los Angeles Lakers zu Weihnachten",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:SPORT1",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 6,
+"C": 0
+},
+"score": 32
 }
 ]
