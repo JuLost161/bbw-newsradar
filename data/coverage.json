@@ -31454,5 +31454,26 @@
 "C": 6
 },
 "score": 23
+},
+{
+"id": "713d64e664",
+"t": "2026-12-26T10:30:30.670231+00:00",
+"title": "LeBron, Bronny make NBA history with 1st father-son showdown | Daily Sabah",
+"bbw": "Historisches Vater-Sohn-Duell: Bronny stoppt LeBron bei NBA-Premiere",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:Daily Sabah",
+"star:LeBron"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 28
 }
 ]
