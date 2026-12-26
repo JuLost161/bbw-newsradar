@@ -1,26 +1,5 @@
 [
 {
-"id": "85522c5e0c",
-"t": "2026-12-06T19:54:52.116512+00:00",
-"title": "Stephen Curry Injury Update, Latest on Warriors Star's Return Timeline Amid Oblique Issue",
-"bbw": "NBA - Golden State Warriors hoffen auf Rückkehr von Stephen Curry gegen die New Orleans Pelicans",
-"feat": [
-"comp:NBA",
-"type:Verletzung",
-"src:Bleacher Report",
-"star:Stephen Curry",
-"star:Curry"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 16,
-"S": 10,
-"Q": 7,
-"C": 15
-}
-},
-{
 "id": "f4c03333b0",
 "t": "2026-12-06T19:54:52.116512+00:00",
 "title": "NBA, Stephen Curry set to return Monday against New Orleans",
@@ -31685,5 +31664,45 @@
 "C": 15
 },
 "score": 40
+},
+{
+"id": "ebacfacacc",
+"t": "2026-12-26T16:51:15.528355+00:00",
+"title": "Bundesliga - Bayern-Basketballer patzen überraschend in Hagen - Bayern",
+"bbw": "Aufsteiger gelingt Sensation: Phoenix Hagen schlägt den FC Bayern",
+"feat": [
+"comp:BBL",
+"type:Meldung",
+"src:SZ.de"
+],
+"parts": {
+"G": 0,
+"K": 14,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 10
+},
+"score": 32
+},
+{
+"id": "441fdac627",
+"t": "2026-12-26T16:51:15.528355+00:00",
+"title": "DeMar DeRozan's future with the Nuggets revealed after the Lakers game incident",
+"bbw": "NBA - Nach sechs Minuten selbst ausgewechselt: Demar DeRozan vor dem Aus bei den Denver Nuggets",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 10
+},
+"score": 15
 }
 ]
