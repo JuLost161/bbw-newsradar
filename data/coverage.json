@@ -30688,5 +30688,45 @@
 "C": 0
 },
 "score": 29
+},
+{
+"id": "66e3405ef9",
+"t": "2026-12-26T04:04:51.007698+00:00",
+"title": "Gary Trent Jr. is Returning to Blazers on Minimum Deal",
+"bbw": "NBA - Nach Mega-Strafe: Milwaukee Bucks und Gary Trent Jr. einigen sich auf Vertragsauflösung",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yahoo Sports"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 6,
+"C": 15
+},
+"score": 58
+},
+{
+"id": "371df16c67",
+"t": "2026-12-26T04:04:51.007698+00:00",
+"title": "NBA Insider Questions Bucks Owner Jimmy Haslam as Jon Horst Takes Heat for Gary Trent Jr. Contract Situation",
+"bbw": "NBA - Nach Mega-Strafe: Milwaukee Bucks und Gary Trent Jr. einigen sich auf Vertragsauflösung",
+"feat": [
+"comp:NBA",
+"type:Kontroverse",
+"src:BasketballNews.com"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 4,
+"C": 6
+},
+"score": 26
 }
 ]
