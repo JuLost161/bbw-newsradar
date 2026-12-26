@@ -30962,5 +30962,114 @@
 "C": 0
 },
 "score": 17
+},
+{
+"id": "c854b28eeb",
+"t": "2026-12-26T07:26:32.046096+00:00",
+"title": "Isaiah Hartenstein’s New 3-Point Range Adds Option for Thunder Frontcourt",
+"bbw": "SGA und McCain überragen, Hartenstein trifft Dagger-Dreier: Thunder siegen in Minnesota",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:gadget.qoo10.co.id",
+"ger:Hartenstein",
+"ger:Isaiah Hartenstein"
+],
+"parts": {
+"G": 34,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 10
+},
+"score": 41
+},
+{
+"id": "6bfad9a9fd",
+"t": "2026-12-26T07:26:32.046096+00:00",
+"title": "NBA Christmas Games: Wemby-Wahnsinn gegen Knicks - LeBron feiert Lakers-Rückkehr",
+"bbw": "Nach Stichelei gegen Fans: LeBron bei Lakers-Rückkehr ausgebuht",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:SPOX",
+"star:LeBron",
+"star:Wemby"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 33
+},
+{
+"id": "4f3ac09737",
+"t": "2026-12-26T07:26:32.046096+00:00",
+"title": "Jokic closes Christmas with triple-double in win over Warriors",
+"bbw": "Triple-Double an Weihnachten: Jokic führt Nuggets zum Sieg bei Currys Warriors",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:theScore",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 8,
+"S": 10,
+"Q": 6,
+"C": 10
+},
+"score": 31
+},
+{
+"id": "c62d551486",
+"t": "2026-12-26T07:26:32.046096+00:00",
+"title": "Shai Gilgeous-Alexander, Jared McCain combine for 69 as Thunder spoil Wolves' first Christmas home game",
+"bbw": "SGA und McCain überragen, Hartenstein trifft Dagger-Dreier: Thunder siegen in Minnesota",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yahoo",
+"star:Gilgeous-Alexander"
+],
+"parts": {
+"G": 8,
+"K": 15,
+"T": 4,
+"S": 9,
+"Q": 4,
+"C": 0
+},
+"score": 27
+},
+{
+"id": "b47447640d",
+"t": "2026-12-26T07:26:32.046096+00:00",
+"title": "Les Nuggets de Nikola Jokic ruinent la soirée des Warriors",
+"bbw": "Triple-Double an Weihnachten: Jokic führt Nuggets zum Sieg bei Currys Warriors",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BeBasket",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 25
 }
 ]

@@ -6586,6 +6586,20 @@
 "datum": "2026-12-26",
 "typ": "FixtureReport",
 "text": "LeBron James hat eine erfolgreiche Rückkehr nach Los Angeles gefeiert. Mit den Philadelphia 76ers siegte der 41-Jährige bei den Lakers und hatte dabei einige sehr guten Phasen im Spiel. Die Kalifornier vermissten dagegen den erkrankten Luka Doncic schmerzlich."
+},
+{
+"url": "https://www.basketball-world.news/artikel/nach-stichelei-gegen-fans-lebron-bei-lakers-rueckkehr-ausgebuht-1284187",
+"title": "Nach Stichelei gegen Fans: LeBron bei Lakers-Rückkehr ausgebuht",
+"datum": "2026-12-26",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/comeback-verzoegert-sich-weiter-wann-edwards-zurueckkehren-soll-1284188",
+"title": "Comeback verzögert sich weiter: Wann Edwards zurückkehren soll",
+"datum": "2026-12-26",
+"typ": "Article",
+"text": ""
 }
 ],
 "spiele": {
@@ -8852,7 +8866,7 @@
 "2026-12-23": 55,
 "2026-12-24": 36,
 "2026-12-25": 22,
-"2026-12-26": 22
+"2026-12-26": 23
 },
 "Gilgeous-Alexander": {
 "2026-12-07": 1,
@@ -9222,7 +9236,8 @@
 "2026-12-16": 1,
 "2026-12-21": 1,
 "2026-12-23": 2,
-"2026-12-24": 1
+"2026-12-24": 1,
+"2026-12-26": 1
 },
 "James Harden": {
 "2026-12-10": 1,
@@ -9559,7 +9574,8 @@
 "Bayern München": {
 "2026-12-17": 2,
 "2026-12-24": 1,
-"2026-12-25": 2
+"2026-12-25": 2,
+"2026-12-26": 2
 },
 "Kareem Abdul-Jabbar": {
 "2026-12-17": 1
@@ -9623,7 +9639,7 @@
 "krise": "2026-12-14"
 },
 "Golden State Warriors": {
-"krise": "2026-12-08"
+"krise": "2026-12-26"
 },
 "Lietkabelis Panevezys": {
 "krise": "2026-12-09"
