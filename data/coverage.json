@@ -31301,5 +31301,158 @@
 "C": 15
 },
 "score": 27
+},
+{
+"id": "3783651738",
+"t": "2026-12-26T09:30:27.626748+00:00",
+"title": "Nuggets’ Nikola Jokic records third Christmas triple-double and surpasses Russell Westbrook",
+"bbw": "Triple-Double an Weihnachten: Jokic führt Nuggets zum Sieg bei Currys Warriors",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:Yahoo Sports",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 6,
+"C": 15
+},
+"score": 47
+},
+{
+"id": "acb97027ff",
+"t": "2026-12-26T09:30:27.626748+00:00",
+"title": "Dans la salle de Golden State, Nikola Jokic porte des Nuggets remis en selle",
+"bbw": "Triple-Double an Weihnachten: Jokic führt Nuggets zum Sieg bei Currys Warriors",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:L'Équipe (Basket)",
+"star:Stephen Curry",
+"star:Curry",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 31
+},
+{
+"id": "facb19cf28",
+"t": "2026-12-26T09:30:27.626748+00:00",
+"title": "Nikola Jokic overtakes Oscar Robertson in a win over Warriors on the all-time list",
+"bbw": "Triple-Double an Weihnachten: Jokic führt Nuggets zum Sieg bei Currys Warriors",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:BasketNews.com",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 8,
+"S": 10,
+"Q": 8,
+"C": 0
+},
+"score": 28
+},
+{
+"id": "8062e63176",
+"t": "2026-12-26T09:30:27.626748+00:00",
+"title": "Luka Claus returns as Doncic surprises Lakers' arena staff with Christmas gift",
+"bbw": "Nach 140 Espressomaschinen: Doncic beschenkt auch 1.700 Hallenmitarbeiter",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ESPN",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 9,
+"C": 6
+},
+"score": 28
+},
+{
+"id": "c9bdd6e8ed",
+"t": "2026-12-26T09:30:27.626748+00:00",
+"title": "LeBron batte Bronny: Phila domina contro i Lakers nella sfida padre-figlio. Vincono anche Okc e Denver",
+"bbw": "Historisches Vater-Sohn-Duell: Bronny stoppt LeBron bei NBA-Premiere",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:La Gazzetta dello Sport",
+"star:LeBron"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 28
+},
+{
+"id": "54b296a3bf",
+"t": "2026-12-26T09:30:27.626748+00:00",
+"title": "Nikola Jokic credits Nuggets’ energy shift after Warriors win",
+"bbw": "Triple-Double an Weihnachten: Jokic führt Nuggets zum Sieg bei Currys Warriors",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:TalkBasket",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 8,
+"S": 10,
+"Q": 5,
+"C": 6
+},
+"score": 26
+},
+{
+"id": "d30437150d",
+"t": "2026-12-26T09:30:27.626748+00:00",
+"title": "Euroleague : Un contrat TV record en Grèce",
+"bbw": "Größter Deal der Ligageschichte: EuroLeague kassiert in Griechenland Rekordsumme",
+"feat": [
+"comp:EuroLeague",
+"type:Rekord",
+"src:BasketEurope.com"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 12,
+"S": 0,
+"Q": 4,
+"C": 6
+},
+"score": 23
 }
 ]
