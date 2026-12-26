@@ -31539,5 +31539,48 @@
 "C": 0
 },
 "score": 29
+},
+{
+"id": "d4941105a4",
+"t": "2026-12-26T12:11:27.578005+00:00",
+"title": "Shai Gilgeous-Alexander passes Kevin Durant for top mark in Thunder history",
+"bbw": "NBA - Gilgeous-Alexander und McCain überragen, Hartenstein trifft Dagger-Dreier: Thunder siegen in Minnesota",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:Yahoo Sports",
+"star:Gilgeous-Alexander",
+"star:Kevin Durant"
+],
+"parts": {
+"G": 8,
+"K": 15,
+"T": 12,
+"S": 9,
+"Q": 6,
+"C": 0
+},
+"score": 34
+},
+{
+"id": "aa016d8b27",
+"t": "2026-12-26T12:11:27.578005+00:00",
+"title": "Oklahoma City espugna il Target Center: Gilgeous-Alexander e McCain firmano il successo per 107-114",
+"bbw": "SGA und McCain überragen, Hartenstein trifft Dagger-Dreier: Thunder siegen in Minnesota",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Sportando",
+"star:Gilgeous-Alexander"
+],
+"parts": {
+"G": 8,
+"K": 15,
+"T": 12,
+"S": 9,
+"Q": 7,
+"C": 6
+},
+"score": 31
 }
 ]

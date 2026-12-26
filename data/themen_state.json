@@ -6606,18 +6606,32 @@
 "title": "Nach Stichelei gegen Fans: LeBron bei Lakers-Rückkehr ausgebuht",
 "datum": "2026-12-26",
 "typ": "Article",
-"text": ""
+"text": "Acht Jahre spielte LeBron James für die Los Angeles Lakers, bei seiner Rückkehr mit den Philadelphia 76ers wurde er dennoch ausgebuht."
 },
 {
 "url": "https://www.basketball-world.news/artikel/comeback-verzoegert-sich-weiter-wann-edwards-zurueckkehren-soll-1284188",
 "title": "Comeback verzögert sich weiter: Wann Edwards zurückkehren soll",
 "datum": "2026-12-26",
 "typ": "Article",
+"text": "Erst Donte DiVincenzo, bald auch Anthony Edwards? Der Superstar der Minnesota Timberwolves steht nach seiner Knie-OP wieder auf dem Trainingscourt und hat ein Zeitfenster für sein Comeback. Etwas länger als zunächst erhofft müssen sich die Wolves aber gedulden."
+},
+{
+"url": "https://www.basketball-world.news/slideshow/lebron-bronny-und-diese-nba-spieler-treten-in-die-fussstapfen-ihrer-vaeter-1066190",
+"title": "LeBron, Bronny und? Diese NBA-Spieler treten in die Fußstapfen ihrer Väter",
+"datum": "2026-12-26",
+"typ": "Slideshow",
 "text": ""
 },
 {
 "url": "https://www.basketball-world.news/artikel/aus-der-rotation-geflogen-hezonja-offenbar-vor-rueckkehr-nach-europa-1284190",
 "title": "Aus der Rotation geflogen: Hezonja offenbar vor Rückkehr nach Europa",
+"datum": "2026-12-26",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/rueckkehr-nach-oesterreich-recht-wahrscheinlich-poeltl-spricht-ueber-seine-zukunft-1284191",
+"title": "Rückkehr nach Österreich \"recht wahrscheinlich\": Pöltl spricht über seine Zukunft",
 "datum": "2026-12-26",
 "typ": "Article",
 "text": ""
@@ -6653,6 +6667,13 @@
 {
 "url": "https://www.basketball-world.news/artikel/groesster-deal-der-ligageschichte-euroleague-kassiert-in-griechenland-rekordsumme-1284199",
 "title": "Größter Deal der Ligageschichte: EuroLeague kassiert in Griechenland Rekordsumme",
+"datum": "2026-12-26",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/titel-ja-liebe-nein-warum-lebron-und-die-lakers-nie-richtig-zusammenfanden-1284226",
+"title": "Titel ja, Liebe nein: Warum LeBron und die Lakers nie richtig zusammenfanden",
 "datum": "2026-12-26",
 "typ": "Article",
 "text": ""
@@ -8941,7 +8962,7 @@
 "2026-12-23": 4,
 "2026-12-24": 4,
 "2026-12-25": 1,
-"2026-12-26": 9
+"2026-12-26": 17
 },
 "Mumbru": {
 "2026-12-07": 3,
