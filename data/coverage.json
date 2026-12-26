@@ -31198,5 +31198,26 @@
 "C": 0
 },
 "score": 17
+},
+{
+"id": "af5f22772d",
+"t": "2026-12-26T08:29:56.978483+00:00",
+"title": "Victor Wembanyama Injured on Karl-Anthony Towns Flagrant Foul, Returns for Spurs vs. Knicks",
+"bbw": "NBA - Victor Wembanyama schreibt NBA-Christmas-Geschichte - sieht aber keine Genugtuung",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Bleacher Report",
+"star:Wembanyama"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 7,
+"C": 15
+},
+"score": 49
 }
 ]
