@@ -31071,5 +31071,27 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "7ba9b0d981",
+"t": "2026-12-26T07:46:21.719769+00:00",
+"title": "Nikola Jokic firma la tripla doppia numero 205: Denver batte Golden State a Natale",
+"bbw": "Triple-Double an Weihnachten: Jokic führt Nuggets zum Sieg bei Currys Warriors",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Pianeta Basket",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 15
+},
+"score": 56
 }
 ]
