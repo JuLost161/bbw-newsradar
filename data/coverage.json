@@ -1,46 +1,5 @@
 [
 {
-"id": "d2e5fca906",
-"t": "2026-12-06T23:20:21.849505+00:00",
-"title": "Steph Curry sends message to Klay Thompson after Ray Allen milestone, gets hilarious reply",
-"bbw": "NBA - Stephen Curry verrät kuriose Antwort von Klay Thompson nach Rekord gegen Ray Allen",
-"feat": [
-"comp:NBA",
-"type:Rekord",
-"src:BasketNews.com",
-"star:Curry"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 12,
-"S": 8,
-"Q": 8,
-"C": 0
-}
-},
-{
-"id": "612810674f",
-"t": "2026-12-06T23:26:48.583245+00:00",
-"title": "Sources: Warriors expect Stephen Curry back vs. Pelicans on Monday",
-"bbw": "NBA - Golden State Warriors hoffen auf Rückkehr von Stephen Curry gegen die New Orleans Pelicans",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:ESPN Philippines",
-"star:Stephen Curry",
-"star:Curry"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 10,
-"Q": 9,
-"C": 15
-}
-},
-{
 "id": "9eca9b4c50",
 "t": "2026-12-06T23:26:48.583245+00:00",
 "title": "Steve Kerr says Stephen Curry will likely be capped …",
@@ -31711,5 +31670,47 @@
 "C": 6
 },
 "score": 32
+},
+{
+"id": "3fbe2646ca",
+"t": "2026-12-26T21:02:31.806731+00:00",
+"title": "Lakers' Luka Dončić gives $100 gift cards to arena workers on Christmas",
+"bbw": "Nach 140 Espressomaschinen: Doncic beschenkt auch 1.700 Hallenmitarbeiter",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Athletic",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 10,
+"C": 15
+},
+"score": 65
+},
+{
+"id": "4d9bafa9b7",
+"t": "2026-12-26T21:02:31.806731+00:00",
+"title": "Trent makes Blazers debut after being released by Bucks",
+"bbw": "Nach Millionenstrafe für Bucks: Trent Jr. zurück in Portland",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:ESPN"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 20,
+"S": 0,
+"Q": 9,
+"C": 10
+},
+"score": 34
 }
 ]
