@@ -6719,6 +6719,13 @@
 "datum": "2026-12-26",
 "typ": "FixtureReport",
 "text": "Am 13. Spieltag der easycredit BBL trafen die MHP Riesen Ludwigsburg auf die Skyliners Frankfurt. Die Schwaben konnten dabei einen umkämpften Comeback-Sieg feiern - der fünfte in Folge. Ludwigsburg ist damit Zweiter hinter dem FC Bayern."
+},
+{
+"url": "bbw:1284249",
+"title": "Chemnitz gelingt Derby-Sieg beim MBC",
+"datum": "2026-12-26",
+"typ": "FixtureReport",
+"text": "Am 13. Spieltag der easycredit BBL haben die Niners Chemnitz einen Derby-Sieg beim Syntainics MBC gefeiert. Dabei trafen beide Teams kaum noch draußen, jedoch setzte sich Chemnitz dank eines starken Phlandrous Fleming durch."
 }
 ],
 "spiele": {
@@ -6921,11 +6928,11 @@
 },
 "espn-nba-401910188": {
 "datum": "2026-12-26",
-"gs": 4.7,
-"pts": 4,
+"gs": 6.3,
+"pts": 6,
 "comp": "NBA",
 "team": "Charlotte Hornets",
-"text": "4 Pkt, 4 Reb, 0 Ast, 2/2 FG in 6 Min."
+"text": "6 Pkt, 5 Reb, 0 Ast, 2/3 FG in 9 Min."
 }
 },
 "Isaac Bonga": {
@@ -8121,11 +8128,11 @@
 },
 "espn-nba-401910188": {
 "datum": "2026-12-26",
-"gs": 10.5,
-"pts": 11,
+"gs": 13.5,
+"pts": 14,
 "comp": "NBA",
 "team": "Charlotte Hornets",
-"text": "11 Pkt, 0 Reb, 1 Ast, 4/4 FG, 2/2 Dreier in 7 Min."
+"text": "14 Pkt, 1 Reb, 1 Ast, 5/5 FG, 3/3 Dreier in 10 Min."
 }
 },
 "Christian Anderson": {
@@ -8211,11 +8218,11 @@
 },
 "espn-nba-401910188": {
 "datum": "2026-12-26",
-"gs": -0.7,
+"gs": -0.4,
 "pts": 0,
 "comp": "NBA",
 "team": "Charlotte Hornets",
-"text": "0 Pkt, 0 Reb, 0 Ast, 0/1 FG, 0/1 Dreier in 6 Min."
+"text": "0 Pkt, 0 Reb, 0 Ast, 0/2 FG, 0/1 Dreier in 10 Min."
 }
 },
 "Ismet Akpinar": {
@@ -8455,7 +8462,7 @@
 "2026-12-23": 2,
 "2026-12-24": 1,
 "2026-12-25": 7,
-"2026-12-26": 3
+"2026-12-26": 4
 },
 "Paolo Banchero": {
 "2026-12-07": 5,
@@ -9073,7 +9080,8 @@
 "2026-12-22": 6,
 "2026-12-23": 3,
 "2026-12-24": 3,
-"2026-12-25": 1
+"2026-12-25": 1,
+"2026-12-26": 1
 },
 "ALBA BERLIN": {
 "2026-12-07": 1,
