@@ -30482,5 +30482,68 @@
 "C": 10
 },
 "score": 28
+},
+{
+"id": "069e6d8e48",
+"t": "2026-12-26T00:56:45.122128+00:00",
+"title": "As LeBron returns to L.A., he's been everything the Sixers thought he would be",
+"bbw": "LeBron überragt bei Rückkehr nach L.A. - Lakers unterliegen Sixers ohne Doncic",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Athletic",
+"star:LeBron"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 10,
+"C": 6
+},
+"score": 37
+},
+{
+"id": "328b833f2b",
+"t": "2026-12-26T00:56:45.122128+00:00",
+"title": "LeBron, Bronny become 1st father-son opponents in Big 4 pro leagues",
+"bbw": "Historisches Vater-Sohn-Duell? Bronny fiebert Wiedersehen mit LeBron entgegen",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:theScore",
+"star:LeBron"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 6,
+"C": 0
+},
+"score": 28
+},
+{
+"id": "d296ea4d25",
+"t": "2026-12-26T00:56:45.122128+00:00",
+"title": "LeBron leads 76ers past Lakers in return to L.A.",
+"bbw": "LeBron überragt bei Rückkehr nach L.A. - Lakers unterliegen Sixers ohne Doncic",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:theScore",
+"star:LeBron"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 6,
+"C": 0
+},
+"score": 25
 }
 ]
