@@ -30728,5 +30728,27 @@
 "C": 6
 },
 "score": 26
+},
+{
+"id": "baca4d3a70",
+"t": "2026-12-26T04:45:12.196861+00:00",
+"title": "Isaiah Hartenstein Adds Three Point Threat to OKC Thunder",
+"bbw": "NBA: Stephen Curry knackt historische Scoring-Marke, Murray zerlegt Lakers, Double-Double für Isaiah Hartenstein",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Limapagi",
+"ger:Hartenstein",
+"ger:Isaiah Hartenstein"
+],
+"parts": {
+"G": 34,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 15
+},
+"score": 67
 }
 ]
