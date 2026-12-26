@@ -7952,77 +7952,7 @@
 ]
 }
 },
-"jetzt": {
-"ms-pts-stephen_curry-": {
-"t": 1798113808.480928,
-"e": {
-"id": "ms-pts-stephen_curry-",
-"typ": "Meilenstein",
-"datum": "2026-12-24",
-"kurz": "Curry 27.000 Pkt",
-"titel": "Stephen Curry hat die 27.000-Punkte-Marke geknackt",
-"detail": "Aktuell 27.022 Punkte",
-"jetzt": true,
-"spiele": null,
-"liga": "NBA",
-"anlass": "Curry knackt die 27.000",
-"feat": [
-"typ:Meilenstein",
-"liste:pts",
-"art:marke",
-"spieler:Stephen Curry",
-"liga:NBA"
-],
-"slide": {
-"art": "update",
-"id": "1062729",
-"titel": "Meiste Punkte",
-"zuletzt": "2026-12-19",
-"web_titel": "Steph Curry klettert weiter: Die besten Scorer der NBA-Geschichte"
-},
-"score": 80,
-"mark": null,
-"headline": "Curry knackt die 27.000: Die besten Scorer der NBA-Geschichte"
-}
-},
-"ms-ast-james_harden-isiah_thomas": {
-"t": 1798113808.4809306,
-"e": {
-"id": "ms-ast-james_harden-isiah_thomas",
-"typ": "Meilenstein",
-"datum": "2026-12-24",
-"kurz": "Harden → Pl. 10 Ast",
-"titel": "James Harden hat Isiah Thomas überholt, jetzt Platz 10 der ewigen Assists-Liste",
-"detail": "Aktuell 9.068 Assists",
-"jetzt": true,
-"spiele": null,
-"liga": "NBA",
-"anlass": "Harden überholt Thomas",
-"feat": [
-"typ:Meilenstein",
-"liste:ast",
-"art:platz",
-"spieler:James Harden",
-"liga:NBA",
-"top10"
-],
-"slide": {
-"art": "update",
-"id": "1049521",
-"titel": "Meiste Assists",
-"zuletzt": "2026-12-24",
-"web_titel": "James Harden knackt die 9.000er-Marke: Die besten Assistgeber der NBA-Geschichte"
-},
-"score": 98,
-"auto_done": {
-"datum": "2026-12-24",
-"headline": "Harden knackt die Top-10: Die besten Assistgeber der NBA-Geschichte"
-},
-"mark": null,
-"headline": "Harden zieht an Isiah Thomas vorbei: Die besten Assistgeber der NBA-Geschichte"
-}
-}
-},
+"jetzt": {},
 "seit": {
 "ms-pts-demar_derozan-hakeem_olajuwon": "2026-12-07",
 "ms-pts-stephen_curry-demar_derozan": "2026-12-07",
