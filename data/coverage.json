@@ -1,25 +1,5 @@
 [
 {
-"id": "6da346b8da",
-"t": "2026-12-06T21:56:51.453168+00:00",
-"title": "Steph Curry Set to Return from Oblique Injury, Latest Rumors on Warriors Star's Status",
-"bbw": "NBA - Golden State Warriors hoffen auf Rückkehr von Stephen Curry gegen die New Orleans Pelicans",
-"feat": [
-"comp:NBA",
-"type:Verletzung",
-"src:Bleacher Report",
-"star:Curry"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 16,
-"S": 10,
-"Q": 7,
-"C": 15
-}
-},
-{
 "id": "05eb240d39",
 "t": "2026-12-06T21:56:51.453168+00:00",
 "title": "Klay Thompson sends message to Stephen Curry about breaking NBA 3-Point record",
@@ -31709,5 +31689,27 @@
 "C": 0
 },
 "score": 26
+},
+{
+"id": "02402a7586",
+"t": "2026-12-26T19:41:47.183119+00:00",
+"title": "Ayo Dosunmu pins Isaiah Hartenstein's shot on the glass",
+"bbw": "NBA - Gilgeous-Alexander und McCain überragen, Hartenstein trifft Dagger-Dreier: Thunder siegen in Minnesota",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ESPN",
+"ger:Hartenstein",
+"ger:Isaiah Hartenstein"
+],
+"parts": {
+"G": 34,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 9,
+"C": 15
+},
+"score": 56
 }
 ]
