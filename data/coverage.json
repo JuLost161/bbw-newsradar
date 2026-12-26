@@ -30750,5 +30750,45 @@
 "C": 15
 },
 "score": 67
+},
+{
+"id": "10d8a71ec8",
+"t": "2026-12-26T05:05:25.180226+00:00",
+"title": "David Adelman Addresses DeMar DeRozan’s Absence, Says Front Office ‘Will Handle It’",
+"bbw": "NBA - Nach sechs Minuten selbst ausgewechselt: Demar DeRozan vor dem Aus bei den Denver Nuggets",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:Hoops Rumors"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 0,
+"Q": 7,
+"C": 10
+},
+"score": 32
+},
+{
+"id": "96a3271203",
+"t": "2026-12-26T05:05:25.180226+00:00",
+"title": "Donte DiVincenzo rejoins Wolves for Christmas, 8 months after Achilles injury",
+"bbw": "NBA - Nach nur 244 Tagen: Donte DiVincenzo vor Blitz-Comeback am Christmas Day gegen OKC Thunder",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:NBA.com"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 0,
+"Q": 8,
+"C": 15
+},
+"score": 30
 }
 ]

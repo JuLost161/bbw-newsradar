@@ -1,82 +1,119 @@
 {
- "date": "2026-12-25",
- "built": "2026-12-25T06:13+01:00",
- "from": "2026-12-24T22:00+01:00",
- "to": "2026-12-25T06:00+01:00",
- "summary": "Die Knicks verlängern mit Karl-Anthony Towns bis 2030/31 für 220 Millionen Dollar, Hartenstein beendet bei den Thunder eine Franchise-Rekordserie von 30 Dreier-Fehlversuchen, Luka Doncic fehlt den Lakers.",
+ "date": "2026-12-26",
+ "built": "2026-12-26T06:09+01:00",
+ "from": "2026-12-25T22:00+01:00",
+ "to": "2026-12-26T06:00+01:00",
+ "summary": "Isaiah Hartenstein holt beim Thunder-Sieg 8 Punkte, 9 Rebounds und 3 Steals, Shai Gilgeous-Alexander erzielt 38 Punkte, Jared McCain 31, und die Bucks entlassen Gary Trent Jr.",
  "themes": [
   {
-   "id": "ef920aeea3",
-   "title": "Knicks verlängern mit Karl-Anthony Towns um vier Jahre für 220 Millionen Dollar",
-   "score": 76,
-   "tier": "top",
-   "source": "The Athletic",
-   "link": "https://www.nytimes.com/athletic/7555793/2026/12/24/knicks-karl-anthony-towns-extension/",
-   "breaking": "Vertrag",
-   "covered": false
-  },
-  {
-   "id": "67030a509b",
-   "title": "Thunder: Hartenstein beendet Franchise-Rekord von 30 Dreier-Fehlversuchen in Folge",
-   "score": 73,
-   "tier": "top",
-   "source": "Yahoo Sports",
-   "link": "https://sports.yahoo.com/nba/articles/isaiah-hartenstein-snaps-thunder-record-234010887.html",
-   "breaking": null,
-   "covered": false
-  },
-  {
-   "id": "c40c3d9aad",
-   "title": "Lakers: Luka Doncic fehlt gegen Philadelphia wegen Quadrizeps-Prellung",
-   "score": 67,
+   "id": "baca4d3a70",
+   "title": "Thunder: Hartenstein trifft zuletzt 4 von 6 Dreiern",
+   "score": 68,
    "tier": "wichtig",
-   "source": "Hoops Rumors",
-   "link": "https://www.hoopsrumors.com/2026/12/injury-notes-doncic-curry-nuggets-knicks-caruso-kuminga.html",
+   "source": "Limapagi",
+   "link": "https://www.limapagi.id/en/hartenstein-three-point-threat-okc",
+   "breaking": null,
+   "covered": true
+  },
+  {
+   "id": "873136688b",
+   "title": "Mavericks: Flagg erreicht seltene Marke wie Kobe Bryant vor Weihnachten",
+   "score": 60,
+   "tier": "wichtig",
+   "source": "Demokratis.co.id",
+   "link": "https://demokratis.co.id/en/cooper-flagg-kobe-bryant-milestone",
    "breaking": null,
    "covered": false
   },
   {
-   "id": "9f08644c8b",
-   "title": "NBA: Adam Silver zuversichtlich, dass Seattle als Nächstes folgt",
+   "id": "8062e63176",
+   "title": "Lakers: Dončić beschenkt Arena-Personal zu Weihnachten",
    "score": 59,
    "tier": "wichtig",
-   "source": "Hoops Rumors",
-   "link": "https://www.hoopsrumors.com/2026/12/expansion-relocation-notes-seattle-vegas-louisville-mexico-city.html",
+   "source": "ESPN",
+   "link": "https://www.espn.com/nba/story/_/id/50879890/luka-doncic-lakers-staff-christmas-gift",
    "breaking": null,
    "covered": false
   },
   {
-   "id": "44b8c63990",
-   "title": "Knicks: Karl-Anthony Towns verlängert bis 2030/31 für 220 Millionen Dollar",
-   "score": 58,
+   "id": "9bac4bbe05",
+   "title": "Bucks entlassen Gary Trent Jr., Rückkehr zu den Blazers laut ESPN geplant",
+   "score": 55,
    "tier": "wichtig",
-   "source": "Yahoo Sports",
-   "link": "https://sports.yahoo.com/nba/articles/knicks-karl-anthony-towns-posts-014514037.html",
+   "source": "Shams Charania (via Bluesky)",
+   "link": "https://bsky.app/profile/shamsbot.bsky.social/post/3n5jlqttblq2q",
+   "breaking": null,
+   "covered": true
+  },
+  {
+   "id": "4fad3ffd34",
+   "title": "Lakers: Doncic verteilt Weihnachtsgeschenke an Arena-Personal",
+   "score": 55,
+   "tier": "wichtig",
+   "source": "New York Post",
+   "link": "https://nypost.com/2026/12/25/sports/luka-doncic-lakers-arena-workers-christmas-gifts/",
    "breaking": null,
    "covered": false
   }
  ],
- "stars": [],
- "germans": [],
+ "stars": [
+  {
+   "name": "Shai Gilgeous-Alexander",
+   "team": "Oklahoma City Thunder",
+   "comp": "NBA",
+   "text": "38 Pkt, 4 Reb, 7 Ast, 3 Stl, 3 Blk, 15/23 FG, 2/5 Dreier in 38 Min.",
+   "tag": "38 PTS",
+   "opp": "Timberwolves",
+   "won": true,
+   "result": "107:114",
+   "link": "https://www.nba.com/games?date=2026-12-25",
+   "perf": 42.2,
+   "de": false
+  },
+  {
+   "name": "Jared McCain",
+   "team": "Oklahoma City Thunder",
+   "comp": "NBA",
+   "text": "31 Pkt, 5 Reb, 1 Ast, 11/20 FG, 5/9 Dreier in 34 Min.",
+   "tag": "31 PTS",
+   "opp": "Timberwolves",
+   "won": true,
+   "result": "107:114",
+   "link": "https://www.nba.com/games?date=2026-12-25",
+   "perf": 27.4,
+   "de": false
+  },
+  {
+   "name": "LeBron James",
+   "team": "Philadelphia 76ers",
+   "comp": "NBA",
+   "text": "24 Pkt, 12 Reb, 6 Ast, 8/14 FG, 2/3 Dreier in 32 Min.",
+   "tag": "24 PTS · Double-Double",
+   "opp": "Lakers",
+   "won": true,
+   "result": "104:126",
+   "link": "https://www.nba.com/games?date=2026-12-25",
+   "perf": 26.7,
+   "de": false
+  }
+ ],
+ "germans": [
+  {
+   "name": "Isaiah Hartenstein",
+   "team": "Oklahoma City Thunder",
+   "comp": "NBA",
+   "text": "8 Pkt, 9 Reb, 2 Ast, 3 Stl, 3/8 FG, 2/4 Dreier in 32 Min.",
+   "tag": "8 PTS",
+   "opp": "Timberwolves",
+   "won": true,
+   "result": "107:114",
+   "link": "https://www.nba.com/games?date=2026-12-25",
+   "perf": 10.0,
+   "de": true
+  }
+ ],
  "ereignisse": {
-  "top": [
-   {
-    "id": "ms-pts-stephen_curry-",
-    "typ": "Meilenstein",
-    "titel": "Stephen Curry hat die 27.000-Punkte-Marke geknackt",
-    "score": 80,
-    "slide": "1062729",
-    "headline": "Curry knackt die 27.000: Die besten Scorer der NBA-Geschichte"
-   },
-   {
-    "id": "ms-el-stl-thomas_walkup-pablo_prigioni",
-    "typ": "Meilenstein",
-    "titel": "Thomas Walkup hat Pablo Prigioni überholt, jetzt Platz 10 der ewigen EuroLeague-Steals-Liste",
-    "score": 73,
-    "slide": null,
-    "headline": null
-   }
-  ],
+  "top": [],
   "auffrischen": 5
  }
 }
