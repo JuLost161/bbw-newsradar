@@ -31582,5 +31582,46 @@
 "C": 6
 },
 "score": 31
+},
+{
+"id": "7e3a12f68c",
+"t": "2026-12-26T14:11:49.283409+00:00",
+"title": "Veteran guard plans Trail Blazers reunion after Bucks release, source says",
+"bbw": "NBA - Nach Mega-Strafe: Milwaukee Bucks und Gary Trent Jr. einigen sich auf Vertragsauflösung",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:KATU"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 0,
+"Q": 4,
+"C": 15
+},
+"score": 39
+},
+{
+"id": "a619b655ad",
+"t": "2026-12-26T14:11:49.283409+00:00",
+"title": "Dai Meneghin agli Andretti alla sfida tra LeBron e Bronny: quando i padri giocano contro i figli",
+"bbw": "NBA - Historisches Vater-Sohn-Duell: Bronny James stoppt LeBron James",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:La Gazzetta dello Sport",
+"star:LeBron"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 29
 }
 ]
