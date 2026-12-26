@@ -6726,6 +6726,20 @@
 "datum": "2026-12-26",
 "typ": "FixtureReport",
 "text": "Am 13. Spieltag der easycredit BBL haben die Niners Chemnitz einen Derby-Sieg beim Syntainics MBC gefeiert. Dabei trafen beide Teams kaum noch draußen, jedoch setzte sich Chemnitz dank eines starken Phlandrous Fleming durch."
+},
+{
+"url": "https://www.basketball-world.news/videos/ueberraschung-an-der-ostsee-braunschweig-gelingt-sieg-in-rostock-1284271",
+"title": "Überraschung an der Ostsee: Braunschweig gelingt Sieg in Rostock",
+"datum": "2026-12-26",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/videos/ulm-stuerzt-gladiators-trier-in-die-krise-1284279",
+"title": "Ulm stürzt Gladiators Trier in die Krise",
+"datum": "2026-12-26",
+"typ": "Article",
+"text": ""
 }
 ],
 "spiele": {
@@ -6932,7 +6946,7 @@
 "pts": 6,
 "comp": "NBA",
 "team": "Charlotte Hornets",
-"text": "6 Pkt, 5 Reb, 0 Ast, 2/3 FG in 9 Min."
+"text": "6 Pkt, 5 Reb, 0 Ast, 2/3 FG in 10 Min."
 }
 },
 "Isaac Bonga": {
@@ -8128,11 +8142,11 @@
 },
 "espn-nba-401910188": {
 "datum": "2026-12-26",
-"gs": 13.5,
+"gs": 12.8,
 "pts": 14,
 "comp": "NBA",
 "team": "Charlotte Hornets",
-"text": "14 Pkt, 1 Reb, 1 Ast, 5/5 FG, 3/3 Dreier in 10 Min."
+"text": "14 Pkt, 1 Reb, 2 Ast, 5/7 FG, 3/4 Dreier in 14 Min."
 }
 },
 "Christian Anderson": {
@@ -8218,11 +8232,11 @@
 },
 "espn-nba-401910188": {
 "datum": "2026-12-26",
-"gs": -0.4,
-"pts": 0,
+"gs": 1.6,
+"pts": 3,
 "comp": "NBA",
 "team": "Charlotte Hornets",
-"text": "0 Pkt, 0 Reb, 0 Ast, 0/2 FG, 0/1 Dreier in 10 Min."
+"text": "3 Pkt, 0 Reb, 0 Ast, 1/4 FG, 1/2 Dreier in 12 Min."
 }
 },
 "Ismet Akpinar": {
@@ -9145,7 +9159,8 @@
 "2026-12-21": 8,
 "2026-12-22": 2,
 "2026-12-23": 1,
-"2026-12-24": 1
+"2026-12-24": 1,
+"2026-12-26": 1
 },
 "Hukporti": {
 "2026-12-07": 1,
@@ -9355,7 +9370,8 @@
 "2026-12-16": 2,
 "2026-12-17": 1,
 "2026-12-18": 1,
-"2026-12-23": 1
+"2026-12-23": 1,
+"2026-12-26": 1
 },
 "Salary Cap": {
 "2026-12-09": 2,
