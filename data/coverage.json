@@ -1,68 +1,5 @@
 [
 {
-"id": "05eb240d39",
-"t": "2026-12-06T21:56:51.453168+00:00",
-"title": "Klay Thompson sends message to Stephen Curry about breaking NBA 3-Point record",
-"bbw": "Nach Gratulation zu Dreier-Meilenstein: Curry verrät kuriose Antwort von Thompson",
-"feat": [
-"comp:NBA",
-"type:Rekord",
-"src:BasketNews.com",
-"star:Stephen Curry",
-"star:Curry"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 12,
-"S": 10,
-"Q": 8,
-"C": 10
-}
-},
-{
-"id": "56ff44fae0",
-"t": "2026-12-06T22:19:22.961521+00:00",
-"title": "Stephen Curry back at Warriors practice as he nears return",
-"bbw": "NBA - Golden State Warriors hoffen auf Rückkehr von Stephen Curry gegen die New Orleans Pelicans",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:ESPN",
-"star:Stephen Curry",
-"star:Curry"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 10,
-"Q": 9,
-"C": 6
-}
-},
-{
-"id": "9b7780ce1e",
-"t": "2026-12-06T23:15:16.184568+00:00",
-"title": "Stephen Curry offers hopeful update on Warriors return",
-"bbw": "NBA - Golden State Warriors hoffen auf Rückkehr von Stephen Curry gegen die New Orleans Pelicans",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:TalkBasket",
-"star:Stephen Curry",
-"star:Curry"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 10,
-"Q": 5,
-"C": 0
-}
-},
-{
 "id": "d2e5fca906",
 "t": "2026-12-06T23:20:21.849505+00:00",
 "title": "Steph Curry sends message to Klay Thompson after Ray Allen milestone, gets hilarious reply",
@@ -31711,5 +31648,68 @@
 "C": 15
 },
 "score": 56
+},
+{
+"id": "2bc6d74880",
+"t": "2026-12-26T20:21:58.880051+00:00",
+"title": "Karl-Anthony Towns' Knicks Contract Details Revealed After Landing $220M Extension",
+"bbw": "NBA - Weihnachtsgeschenk für Karl-Anthony Towns: New York Knicks binden ihren Meister-Center langfristig",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:Bleacher Report"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 20,
+"S": 0,
+"Q": 7,
+"C": 10
+},
+"score": 40
+},
+{
+"id": "1f539e1fed",
+"t": "2026-12-26T20:21:58.880051+00:00",
+"title": "Wembanyama leads Spurs past Knicks, LeBron makes triumphant return to LA",
+"bbw": "NBA - Victor Wembanyama schreibt NBA-Christmas-Geschichte - sieht aber keine Genugtuung",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yahoo",
+"star:LeBron",
+"star:Wembanyama"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 15
+},
+"score": 38
+},
+{
+"id": "fa3fdb0622",
+"t": "2026-12-26T20:21:58.880051+00:00",
+"title": "Richard Jefferson Credits Warriors' Core in Kevin Durant Exchange",
+"bbw": "NBA - Nächste Runde im Zoff mit Kevin Durant: Richard Jefferson kramt alte Finals-Statistik heraus",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yahoo Sports",
+"star:Kevin Durant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 6,
+"C": 6
+},
+"score": 32
 }
 ]
