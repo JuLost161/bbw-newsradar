@@ -30628,5 +30628,25 @@
 "C": 6
 },
 "score": 29
+},
+{
+"id": "cb6e9590fb",
+"t": "2026-12-26T03:24:33.083633+00:00",
+"title": "Nuggets HC Addresses DeMar DeRozan Being Away from Team, Subbing Himself Out of Game vs. Lakers",
+"bbw": "NBA - Nach sechs Minuten selbst ausgewechselt: Demar DeRozan vor dem Aus bei den Denver Nuggets",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Bleacher Report"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 6
+},
+"score": 28
 }
 ]
