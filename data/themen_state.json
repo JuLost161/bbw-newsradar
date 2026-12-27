@@ -7208,11 +7208,11 @@
 },
 "acb-105495": {
 "datum": "2026-12-27",
-"gs": 1.0,
+"gs": 0.3,
 "pts": 2,
 "comp": "Ausland",
 "team": "Recoletas Salud San Pablo Burgos",
-"text": "2 Pkt, 0 Reb, 0 Ast, 1/2 FG, 0/1 Dreier in 2 Min."
+"text": "2 Pkt, 0 Reb, 0 Ast, 1/3 FG, 0/1 Dreier in 6 Min."
 }
 },
 "Johann Grunloh": {
@@ -7448,7 +7448,7 @@
 "pts": 0,
 "comp": "Ausland",
 "team": "Unicaja",
-"text": "0 Pkt, 0 Reb, 0 Ast, 0/0 FG in 0 Min."
+"text": "0 Pkt, 0 Reb, 0 Ast, 0/0 FG in 3 Min."
 }
 },
 "Ben Defty": {
@@ -7680,11 +7680,11 @@
 },
 "aba-26-121": {
 "datum": "2026-12-27",
-"gs": -2.4,
+"gs": -3.1,
 "pts": 0,
 "comp": "Ausland",
 "team": "Crvena zvezda Meridianbet",
-"text": "0 Pkt, 0 Reb, 1 Ast, 0/3 FG, 0/1 Dreier in 8 Min."
+"text": "0 Pkt, 0 Reb, 1 Ast, 0/4 FG, 0/1 Dreier in 9 Min."
 }
 },
 "David Krämer": {
@@ -8710,7 +8710,7 @@
 "2026-12-15": 8,
 "2026-12-16": 8,
 "2026-12-23": 1,
-"2026-12-27": 1
+"2026-12-27": 2
 },
 "Wagner": {
 "2026-12-07": 5,
