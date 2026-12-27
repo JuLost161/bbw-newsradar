@@ -1,27 +1,5 @@
 [
 {
-"id": "99b967e52e",
-"t": "2026-12-07T08:56:29.058472+00:00",
-"title": "JJ Redick shares tough Luka Doncic news after concerning injury vs OKC Thunder",
-"bbw": "\"Wäre es mein linkes Bein gewesen …\": Doncic gibt Einblick in Verletzungsschreck",
-"feat": [
-"comp:NBA",
-"type:Verletzung",
-"src:BasketNews.com",
-"star:Doncic",
-"star:Dončić"
-],
-"parts": {
-"G": 8,
-"K": 15,
-"T": 16,
-"S": 10,
-"Q": 8,
-"C": 15
-},
-"score": 75
-},
-{
 "id": "254bfdbd36",
 "t": "2026-12-07T08:56:29.058472+00:00",
 "title": "Tony Allen criticizes Victor Wembanyama’s offensive decisions",
@@ -31718,5 +31696,27 @@
 "C": 15
 },
 "score": 55
+},
+{
+"id": "3a345f09ec",
+"t": "2026-12-27T09:44:30.613052+00:00",
+"title": "Cooper Flagg nella storia: 41 punti e 15 assist, Dallas rimonta Phoenix e vince",
+"bbw": "NBA: Cooper Flagg liefert nächste Gala - Dallas Mavericks setzen Siegesserie fort",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Pianeta Basket",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 28
 }
 ]
