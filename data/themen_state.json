@@ -6761,6 +6761,13 @@
 "datum": "2026-12-26",
 "typ": "VideoTeaser",
 "text": "Die MHP Riesen Ludwigsburg haben gegen die Skyliners Frankfurt einen knappen Heimerfolg feiern können. Damit haben die Schwaben nun fünf Partien in Folge gewonnen und sind neuer Tabellenzweiter."
+},
+{
+"url": "https://www.basketball-world.news/videos/deutlicher-sieg-im-derby-chemnitz-gewinnt-beim-mbc-1284300",
+"title": "Deutlicher Sieg im Derby: Chemnitz gewinnt beim MBC",
+"datum": "2026-12-27",
+"typ": "Article",
+"text": ""
 }
 ],
 "spiele": {
@@ -6852,6 +6859,14 @@
 "comp": "NBA",
 "team": "Orlando Magic",
 "text": "10 Pkt, 6 Reb, 3 Ast, 4 Stl, 4/9 FG, 2/4 Dreier in 39 Min."
+},
+"espn-nba-401910191": {
+"datum": "2026-12-27",
+"gs": 3.4,
+"pts": 6,
+"comp": "NBA",
+"team": "Orlando Magic",
+"text": "6 Pkt, 1 Reb, 0 Ast, 2/3 FG, 2/3 Dreier in 5 Min."
 }
 },
 "Franz Wagner": {
@@ -8810,7 +8825,7 @@
 "2026-12-24": 17,
 "2026-12-25": 30,
 "2026-12-26": 30,
-"2026-12-27": 6
+"2026-12-27": 8
 },
 "Isaiah Hartenstein": {
 "2026-12-07": 2,
@@ -9007,7 +9022,7 @@
 "2026-12-24": 7,
 "2026-12-25": 9,
 "2026-12-26": 9,
-"2026-12-27": 2
+"2026-12-27": 7
 },
 "Hannes Steinbach": {
 "2026-12-07": 1,
@@ -9112,7 +9127,7 @@
 "2026-12-24": 4,
 "2026-12-25": 1,
 "2026-12-26": 18,
-"2026-12-27": 1
+"2026-12-27": 6
 },
 "Mumbru": {
 "2026-12-07": 3,

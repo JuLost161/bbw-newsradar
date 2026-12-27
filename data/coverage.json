@@ -1,25 +1,5 @@
 [
 {
-"id": "d5c561fe63",
-"t": "2026-12-07T05:59:42.066641+00:00",
-"title": "NBA: Wagner's 37 points drive Magic to 4th straight road win over Cavaliers",
-"bbw": "\"Hebt das Spiel auf neues Niveau\": Tristan da Silva adelt Franz Wagner | NBA, Orlando Magic",
-"feat": [
-"comp:NBA",
-"type:Spiel",
-"src:GMA Network",
-"ger:Wagner"
-],
-"parts": {
-"G": 36,
-"K": 15,
-"T": 8,
-"S": 0,
-"Q": 4,
-"C": 15
-}
-},
-{
 "id": "a025be2412",
 "t": "2026-12-07T06:40:06.179400+00:00",
 "title": "Wagner’s 37 points drive Magic to 4th straight road win over Cavaliers",
@@ -31715,5 +31695,26 @@
 "C": 0
 },
 "score": 27
+},
+{
+"id": "996dbf6e97",
+"t": "2026-12-27T00:21:31.613825+00:00",
+"title": "OKC Thunder unwraps 'surreal' NBA Christmas win vs Timberwolves behind SGA, Jared McCain",
+"bbw": "SGA und McCain überragen, Hartenstein trifft Dagger-Dreier: Thunder siegen in Minnesota",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:The Oklahoman",
+"star:SGA"
+],
+"parts": {
+"G": 8,
+"K": 15,
+"T": 8,
+"S": 9,
+"Q": 7,
+"C": 6
+},
+"score": 25
 }
 ]
