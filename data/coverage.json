@@ -1,25 +1,5 @@
 [
 {
-"id": "a025be2412",
-"t": "2026-12-07T06:40:06.179400+00:00",
-"title": "Wagner’s 37 points drive Magic to 4th straight road win over Cavaliers",
-"bbw": "\"Hebt das Spiel auf neues Niveau\": Tristan da Silva adelt Franz Wagner | NBA, Orlando Magic",
-"feat": [
-"comp:NBA",
-"type:Spiel",
-"src:FASTBREAK.com.ph",
-"ger:Wagner"
-],
-"parts": {
-"G": 36,
-"K": 15,
-"T": 8,
-"S": 0,
-"Q": 4,
-"C": 15
-}
-},
-{
 "id": "685389e3a7",
 "t": "2026-12-07T06:40:06.179400+00:00",
 "title": "AJ Dybantsa surpasses LeBron James in historic feat Cooper Flagg couldn't match",
@@ -31716,5 +31696,25 @@
 "C": 6
 },
 "score": 25
+},
+{
+"id": "02f2db3c88",
+"t": "2026-12-27T01:21:33.027339+00:00",
+"title": "Knicks sign Karl-Anthony Towns to 4-year contract extension",
+"bbw": "NBA - Weihnachtsgeschenk für Karl-Anthony Towns: New York Knicks binden ihren Meister-Center langfristig",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:NBA.com"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 20,
+"S": 0,
+"Q": 8,
+"C": 15
+},
+"score": 37
 }
 ]
