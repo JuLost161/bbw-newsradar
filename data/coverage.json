@@ -1,26 +1,5 @@
 [
 {
-"id": "0fb8962cac",
-"t": "2026-12-07T08:44:27.044341+00:00",
-"title": "New 76ers Rumors on 'Veteran Big Man' Search to Add Depth Behind Joel Embiid",
-"bbw": "NBA - Die Center-Suche der Sixers: Warum es so kompliziert ist - und mögliche Kandidaten",
-"feat": [
-"comp:NBA",
-"type:Gerücht",
-"src:Bleacher Report",
-"star:Joel Embiid"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 12,
-"S": 7,
-"Q": 7,
-"C": 6
-},
-"score": 18
-},
-{
 "id": "99b967e52e",
 "t": "2026-12-07T08:56:29.058472+00:00",
 "title": "JJ Redick shares tough Luka Doncic news after concerning injury vs OKC Thunder",
@@ -31719,5 +31698,25 @@
 "C": 0
 },
 "score": 28
+},
+{
+"id": "6b6e7969ab",
+"t": "2026-12-27T09:04:12.397227+00:00",
+"title": "Olympiacos officially sign new guard after he parts ways with former team",
+"bbw": "EuroLeague - Spitzenreiter rüstet weiter auf: Olympiakos Piräus schnappt sich Jordan Loyd",
+"feat": [
+"comp:EuroLeague",
+"type:Transfer offiziell",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 20,
+"S": 0,
+"Q": 8,
+"C": 15
+},
+"score": 55
 }
 ]
