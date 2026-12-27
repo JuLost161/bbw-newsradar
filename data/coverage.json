@@ -1,26 +1,5 @@
 [
 {
-"id": "8a9b690927",
-"t": "2026-12-07T09:14:45.376726+00:00",
-"title": "Celtics and Grizzlies in the NBA Cup semifinals, Avdija didn’t make it",
-"bbw": "Das sind die Halbfinals im NBA Cup",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Eurohoops",
-"ger:Iisalo"
-],
-"parts": {
-"G": 16,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 8,
-"C": 6
-},
-"score": 29
-},
-{
 "id": "30d5550754",
 "t": "2026-12-07T09:14:45.376726+00:00",
 "title": "Why Jontay Porter took a 'blowtorch' to NBA career amid gambling addiction: 'I was risking everything'",
@@ -31730,5 +31709,27 @@
 "C": 15
 },
 "score": 27
+},
+{
+"id": "d77c01adb9",
+"t": "2026-12-27T13:02:57.589188+00:00",
+"title": "Najmlađi ikad – Cooper Flagg ispisao istoriju",
+"bbw": "Cooper Flagg schreibt wieder NBA-Geschichte für Dallas Mavericks - und findet das Haar in der Suppe",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Basketball Sphere",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 26
 }
 ]
