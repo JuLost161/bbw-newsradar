@@ -6777,17 +6777,38 @@
 "text": "Die Niners Chemnitz haben beim Syntainics MBC einen letztlich deutlichen Sieg im Ost-Derby feiern können. Besonders im Schlussviertel konnten sich die Gäste absetzen."
 },
 {
-"url": "https://www.basketball-world.news/slideshow/nur-ein-team-zahlt-mehr-als-die-magic-die-teuersten-nba-kader-2026-27-1155446",
-"title": "Nur ein Team zahlt mehr als die Magic: Die teuersten NBA-Kader 2026/27",
+"url": "bbw:1284306",
+"title": "Schröder stark in Form: Ersatzgeschwächte Hornets überraschen in Atlanta",
 "datum": "2026-12-27",
-"typ": "Slideshow",
-"text": ""
+"typ": "FixtureReport",
+"text": "Für die Charlotte Hornets läuft es weiter gut in der NBA. Dennis Schröder überzeugt beim Sieg gegen sein Ex-Team."
+},
+{
+"url": "bbw:1284308",
+"title": "Bane springt für Wagner ein: Magic erkämpfen sich nächsten Heimsieg",
+"datum": "2026-12-27",
+"typ": "FixtureReport",
+"text": "Die Orlando Magic haben auch ohne den weiter verletzten Franz Wagner einen Heimsieg gegen die Toronto Raptors eingefahren. Gegen die Kanadier war es eine zähe Angelegenheit - mit dem besseren Ende für das Team aus Florida."
 },
 {
 "url": "https://www.basketball-world.news/artikel/flagg-liefert-naechste-gala-mavericks-setzen-siegesserie-fort-1284309",
 "title": "Flagg liefert nächste Gala - Mavericks setzen Siegesserie fort",
 "datum": "2026-12-27",
 "typ": "Article",
+"text": "Cooper Flagg ist derzeit nicht zu stoppen, entsprechend gewinnen die Dallas Mavericks erneut. Diesmal reicht ein starkes viertes Viertel gegen die Phoenix Suns. Die Detroit Pistons gewinner weiter ohne ihre beiden All-Stars Cade Cunningham und Jalen Duren."
+},
+{
+"url": "https://www.basketball-world.news/artikel/verdient-bayern-ratlos-nach-blamage-bei-aufsteiger-hagen-1284311",
+"title": "\"Verdient\": Bayern ratlos nach Blamage bei Aufsteiger Hagen",
+"datum": "2026-12-27",
+"typ": "Article",
+"text": "Der FC Bayern München kassiert ausgerechnet bei Aufsteiger Phoenix Hagen die zweite Saisonniederlage in der Bundesliga. Nationalspieler Oscar da Silva nahm im Anschluss kein Blatt vor den Mund."
+},
+{
+"url": "https://www.basketball-world.news/slideshow/nur-ein-team-zahlt-mehr-als-die-magic-die-teuersten-nba-kader-2026-27-1155446",
+"title": "Nur ein Team zahlt mehr als die Magic: Die teuersten NBA-Kader 2026/27",
+"datum": "2026-12-27",
+"typ": "Slideshow",
 "text": ""
 },
 {
@@ -6835,6 +6856,13 @@
 {
 "url": "https://www.basketball-world.news/artikel/derby-fluch-haelt-an-chemnitz-zu-physisch-fuer-den-mbc-1284349",
 "title": "Derby-Fluch hält an: Chemnitz zu physisch für den MBC",
+"datum": "2026-12-27",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/videos/lob-fuer-dallas-youngster-flagg-fuer-sein-alter-unglaublich-reif-1284356",
+"title": "Lob für Dallas-Youngster Flagg: \"Für sein Alter unglaublich reif\"",
 "datum": "2026-12-27",
 "typ": "Article",
 "text": ""
@@ -7683,6 +7711,14 @@
 "comp": "EuroLeague",
 "team": "CRVENA ZVEZDA MERIDIANBET BELGRADE",
 "text": "3 Pkt, 1 Reb, 1 Ast, 1/4 FG, 1/4 Dreier in 16 Min."
+},
+"aba-26-121": {
+"datum": "2026-12-27",
+"gs": 0.3,
+"pts": 0,
+"comp": "Ausland",
+"team": "Crvena zvezda Meridianbet",
+"text": "0 Pkt, 0 Reb, 0 Ast, 0/1 FG, 0/1 Dreier in 2 Min."
 }
 },
 "Mathieu Grujicic": {
@@ -9381,7 +9417,7 @@
 "2026-12-24": 2,
 "2026-12-25": 2,
 "2026-12-26": 8,
-"2026-12-27": 4
+"2026-12-27": 5
 },
 "Expansion": {
 "2026-12-08": 10,

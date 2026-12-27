@@ -1,28 +1,5 @@
 [
 {
-"id": "f7a2de7c3e",
-"t": "2026-12-07T09:14:45.376726+00:00",
-"title": "Dennis Schroder injury update ahead of Raptors",
-"bbw": "Plötzlich geht es ganz schnell: Schröders Comeback doch früher als gedacht",
-"feat": [
-"comp:NBA",
-"type:Verletzung",
-"src:TalkBasket",
-"ger:Dennis Schroder",
-"ger:Dennis Schröder",
-"ger:Schröder"
-],
-"parts": {
-"G": 34,
-"K": 15,
-"T": 10,
-"S": 0,
-"Q": 5,
-"C": 0
-},
-"score": 16
-},
-{
 "id": "667a9fb3d3",
 "t": "2026-12-07T09:52:15.172932+00:00",
 "title": "Former NBA player admits to gambling $500 million before lifetime ban",
@@ -31733,5 +31710,28 @@
 "C": 6
 },
 "score": 36
+},
+{
+"id": "12ea843f0a",
+"t": "2026-12-27T15:04:02.762461+00:00",
+"title": "NBA roundup: Monster performance for Cooper Flagg, Schroder shines for Hornets",
+"bbw": "Cooper Flagg schreibt wieder NBA-Geschichte für Dallas Mavericks - und findet das Haar in der Suppe",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Eurohoops",
+"ger:Schröder",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 32,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 8,
+"C": 0
+},
+"score": 31
 }
 ]
