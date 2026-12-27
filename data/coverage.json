@@ -1,47 +1,5 @@
 [
 {
-"id": "b913d374c4",
-"t": "2026-12-07T07:54:55.967726+00:00",
-"title": "Doncic, Reaves lead Lakers past Thunder in 1st meeting since playoffs",
-"bbw": "Caruso tragisch in den Schlusssekunden: Lakers gewinnen Krimi in OKC",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:theScore",
-"star:Doncic",
-"star:Dončić"
-],
-"parts": {
-"G": 8,
-"K": 15,
-"T": 4,
-"S": 10,
-"Q": 6,
-"C": 6
-},
-"score": 32
-},
-{
-"id": "20b660665b",
-"t": "2026-12-07T07:54:55.967726+00:00",
-"title": "Dejounte Murray denies rumors about why he wanted to leave the Pelicans",
-"bbw": "\"Hat mich verletzt\": Murray wehrt sich gegen Charakter-Vorwürfe",
-"feat": [
-"comp:NBA",
-"type:Gerücht",
-"src:BasketNews.com"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 12,
-"S": 0,
-"Q": 8,
-"C": 10
-},
-"score": 29
-},
-{
 "id": "3229d902ca",
 "t": "2026-12-07T07:54:55.967726+00:00",
 "title": "‘Unwatchable,’ ‘Thank Goodness We Have the Browns’ — Cleveland Fans Fed Up With Cavaliers As Magic Hand Donovan Mitchell and Co. 5th Loss in 6 Games",
@@ -31713,5 +31671,45 @@
 "C": 6
 },
 "score": 26
+},
+{
+"id": "a275f63622",
+"t": "2026-12-27T05:02:31.025815+00:00",
+"title": "The Orlando Magic held off Toronto's offensive threats down the stretch.",
+"bbw": "NBA - Desmond Bane springt für Franz Wagner ein: Orlando Magic erkämpfen sich nächsten Heimsieg",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NBA.com"
+],
+"parts": {
+"G": 16,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 15
+},
+"score": 50
+},
+{
+"id": "42d0ad2c9e",
+"t": "2026-12-27T05:02:31.025815+00:00",
+"title": "Toronto Raptors vs. Orlando Magic: Game Highlights",
+"bbw": "NBA - Jakob Pöltl von den Toronto Raptors spricht über Rückkehr nach Österreich",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ESPN"
+],
+"parts": {
+"G": 16,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 9,
+"C": 15
+},
+"score": 27
 }
 ]
