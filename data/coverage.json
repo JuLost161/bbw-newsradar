@@ -1,27 +1,5 @@
 [
 {
-"id": "b3e2532fc3",
-"t": "2026-12-07T08:44:27.044341+00:00",
-"title": "Nikola Jokic says Nuggets need to stop talking and start doing",
-"bbw": "NBA - Denver Nuggets in der Krise: Wächst bei Nikola Jokic der Frust?",
-"feat": [
-"comp:NBA",
-"type:Stimmen/Analyse",
-"src:TalkBasket",
-"star:Jokic",
-"star:Jokić"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 6,
-"S": 10,
-"Q": 5,
-"C": 0
-},
-"score": 32
-},
-{
 "id": "8871e05b03",
 "t": "2026-12-07T08:44:27.044341+00:00",
 "title": "Sixers continue to consider signing Kevin Love",
@@ -31719,5 +31697,25 @@
 "C": 15
 },
 "score": 27
+},
+{
+"id": "8a075069d1",
+"t": "2026-12-27T08:23:55.636008+00:00",
+"title": "Desmond Bane leads Magic comeback against Raptors",
+"bbw": "NBA - Desmond Bane springt für Franz Wagner ein: Orlando Magic erkämpfen sich nächsten Heimsieg",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:TalkBasket"
+],
+"parts": {
+"G": 16,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 5,
+"C": 15
+},
+"score": 62
 }
 ]
