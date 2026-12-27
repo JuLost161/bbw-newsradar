@@ -1,27 +1,5 @@
 [
 {
-"id": "984513d236",
-"t": "2026-12-07T10:37:49.995609+00:00",
-"title": "Magic's Tristan da Silva: Drill four threes in victory",
-"bbw": "Kein Fehlwurf! Diese NBA-Stars trafen noch mehr Dreier als da Silva",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:CBS Sports",
-"ger:Tristan da Silva",
-"ger:da Silva"
-],
-"parts": {
-"G": 34,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 7,
-"C": 6
-},
-"score": 31
-},
-{
 "id": "54e80059f4",
 "t": "2026-12-07T10:37:49.995609+00:00",
 "title": "D'Angelo Russell offered to Euroleague clubs",
@@ -31740,6 +31718,27 @@
 "T": 4,
 "S": 0,
 "Q": 6,
+"C": 0
+},
+"score": 26
+},
+{
+"id": "460a40413e",
+"t": "2026-12-27T22:50:18.690908+00:00",
+"title": "BBL - In attesa della Baglietto Tortona, il Rostock si fa sorprendere dal Braunschweig",
+"bbw": "Überraschung in Rostock: Löwen Braunschweig gelingt Befreiungsschlag",
+"feat": [
+"comp:BBL",
+"type:Meldung",
+"src:Pianeta Basket",
+"ger:BBL"
+],
+"parts": {
+"G": 22,
+"K": 14,
+"T": 4,
+"S": 0,
+"Q": 4,
 "C": 0
 },
 "score": 26
