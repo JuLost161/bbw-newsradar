@@ -1,25 +1,5 @@
 [
 {
-"id": "8871e05b03",
-"t": "2026-12-07T08:44:27.044341+00:00",
-"title": "Sixers continue to consider signing Kevin Love",
-"bbw": "NBA - Kevin Love bei den Philadelphia 76ers im Gespräch: Wackelt Ariel Hukportis Kaderplatz?",
-"feat": [
-"comp:NBA",
-"type:Transfer offiziell",
-"src:TalkBasket"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 20,
-"S": 0,
-"Q": 5,
-"C": 0
-},
-"score": 29
-},
-{
 "id": "0fb8962cac",
 "t": "2026-12-07T08:44:27.044341+00:00",
 "title": "New 76ers Rumors on 'Veteran Big Man' Search to Add Depth Behind Joel Embiid",
@@ -31717,5 +31697,27 @@
 "C": 15
 },
 "score": 62
+},
+{
+"id": "0eab79a969",
+"t": "2026-12-27T08:44:05.835509+00:00",
+"title": "Isaiah Hartenstein making everyone forget about his historic shooting slump",
+"bbw": "NBA - Warum Isaiah Hartenstein plötzlich mehr Dreier für die Oklahoma City Thunder nimmt",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:Thunderous Intentions",
+"ger:Hartenstein",
+"ger:Isaiah Hartenstein"
+],
+"parts": {
+"G": 34,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 28
 }
 ]
