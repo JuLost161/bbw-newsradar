@@ -1,26 +1,5 @@
 [
 {
-"id": "5e426276c0",
-"t": "2026-12-07T07:54:55.967726+00:00",
-"title": "DBBL-Pokal: DBBL-Pokal: Alba-Basketballerinnen ziehen ins Viertelfinale ein",
-"bbw": "DBBL - ALBA Berlin zieht nach Sieg gegen Herner TC ins Pokal-Viertelfinale ein",
-"feat": [
-"comp:ProA/DBBL",
-"type:Meldung",
-"src:sportschau.de",
-"ger:DBBL"
-],
-"parts": {
-"G": 18,
-"K": 8,
-"T": 8,
-"S": 0,
-"Q": 8,
-"C": 0
-},
-"score": 18
-},
-{
 "id": "f25df077ff",
 "t": "2026-12-07T08:15:06.901670+00:00",
 "title": "Hornets' Dennis Schroder: Set to return Monday",
@@ -31721,5 +31700,25 @@
 "C": 0
 },
 "score": 51
+},
+{
+"id": "42425e3b6f",
+"t": "2026-12-27T07:23:29.729446+00:00",
+"title": "Orlando rimonta Toronto: Desmond Bane trascina i Magic con 29 punti",
+"bbw": "NBA - Desmond Bane springt für Franz Wagner ein: Orlando Magic erkämpfen sich nächsten Heimsieg",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Pianeta Basket"
+],
+"parts": {
+"G": 14,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 27
 }
 ]
