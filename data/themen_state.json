@@ -6721,6 +6721,20 @@
 "text": "Am 13. Spieltag der easycredit BBL trafen die MHP Riesen Ludwigsburg auf die Skyliners Frankfurt. Die Schwaben konnten dabei einen umkämpften Comeback-Sieg feiern - der fünfte in Folge. Ludwigsburg ist damit Zweiter hinter dem FC Bayern."
 },
 {
+"url": "bbw:1284249",
+"title": "Chemnitz gelingt Derby-Sieg beim MBC",
+"datum": "2026-12-26",
+"typ": "FixtureReport",
+"text": "Am 13. Spieltag der easycredit BBL haben die Niners Chemnitz einen Derby-Sieg beim Syntainics MBC gefeiert. Dabei trafen beide Teams kaum noch draußen, jedoch setzte sich Chemnitz dank eines starken Phlandrous Fleming durch."
+},
+{
+"url": "bbw:1284251",
+"title": "20-Punkte-Comeback: Vechta schlägt Bonn",
+"datum": "2026-12-26",
+"typ": "FixtureReport",
+"text": "Am 13. Spieltag der easycredit BBL hat RASTA Vechta gegen die Telekom Baskets Bonn einen wichtigen Sieg gefeiert. Die Rheinländer führten im zweiten Viertel bereits mit 20 Punkten, ehe die Norddeutschen dank des starken Matt Lewis das Comeback einleiten konnten."
+},
+{
 "url": "bbw:1284271",
 "title": "Überraschung an der Ostsee: Braunschweig gelingt Sieg in Rostock",
 "datum": "2026-12-26",
@@ -6749,20 +6763,6 @@
 "text": "Die MHP Riesen Ludwigsburg haben gegen die Skyliners Frankfurt einen knappen Heimerfolg feiern können. Damit haben die Schwaben nun fünf Partien in Folge gewonnen und sind neuer Tabellenzweiter."
 },
 {
-"url": "bbw:1284249",
-"title": "Chemnitz gelingt Derby-Sieg beim MBC",
-"datum": "2026-12-27",
-"typ": "FixtureReport",
-"text": "Am 13. Spieltag der easycredit BBL haben die Niners Chemnitz einen Derby-Sieg beim Syntainics MBC gefeiert. Dabei trafen beide Teams kaum noch draußen, jedoch setzte sich Chemnitz dank eines starken Phlandrous Fleming durch."
-},
-{
-"url": "bbw:1284251",
-"title": "20-Punkte-Comeback: Vechta schlägt Bonn",
-"datum": "2026-12-27",
-"typ": "FixtureReport",
-"text": "Am 13. Spieltag der easycredit BBL hat RASTA Vechta gegen die Telekom Baskets Bonn einen wichtigen Sieg gefeiert. Die Rheinländer führten im zweiten Viertel bereits mit 20 Punkten, ehe die Norddeutschen dank des starken Matt Lewis das Comeback einleiten konnten."
-},
-{
 "url": "bbw:1284299",
 "title": "Comeback nach -20: Vechta feiert Heimsieg gegen Bonn",
 "datum": "2026-12-27",
@@ -6775,6 +6775,13 @@
 "datum": "2026-12-27",
 "typ": "VideoTeaser",
 "text": "Die Niners Chemnitz haben beim Syntainics MBC einen letztlich deutlichen Sieg im Ost-Derby feiern können. Besonders im Schlussviertel konnten sich die Gäste absetzen."
+},
+{
+"url": "https://www.basketball-world.news/artikel/flagg-liefert-naechste-gala-mavericks-setzen-siegesserie-fort-1284309",
+"title": "Flagg liefert nächste Gala - Mavericks setzen Siegesserie fort",
+"datum": "2026-12-27",
+"typ": "Article",
+"text": ""
 }
 ],
 "spiele": {
@@ -9093,7 +9100,7 @@
 "2026-12-24": 10,
 "2026-12-25": 2,
 "2026-12-26": 2,
-"2026-12-27": 1
+"2026-12-27": 2
 },
 "Cooper Flagg": {
 "2026-12-07": 2,
