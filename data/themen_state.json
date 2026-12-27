@@ -7205,6 +7205,14 @@
 "comp": "EuroCup",
 "team": "RECOLETAS SALUD SAN PABLO BURGOS",
 "text": "5 Pkt, 1 Reb, 2 Ast, 2/4 FG, 1/1 Dreier in 17 Min."
+},
+"acb-105495": {
+"datum": "2026-12-27",
+"gs": 1.0,
+"pts": 2,
+"comp": "Ausland",
+"team": "Recoletas Salud San Pablo Burgos",
+"text": "2 Pkt, 0 Reb, 0 Ast, 1/2 FG, 0/1 Dreier in 2 Min."
 }
 },
 "Johann Grunloh": {
@@ -7433,6 +7441,14 @@
 "comp": "Champions League",
 "team": "Unicaja",
 "text": "10 Pkt, 1 Reb, 2 Ast, 3/6 FG, 3/6 Dreier in 26 Min."
+},
+"acb-105496": {
+"datum": "2026-12-27",
+"gs": -0.4,
+"pts": 0,
+"comp": "Ausland",
+"team": "Unicaja",
+"text": "0 Pkt, 0 Reb, 0 Ast, 0/0 FG in 0 Min."
 }
 },
 "Ben Defty": {
@@ -7664,11 +7680,11 @@
 },
 "aba-26-121": {
 "datum": "2026-12-27",
-"gs": -1.7,
+"gs": -2.4,
 "pts": 0,
 "comp": "Ausland",
 "team": "Crvena zvezda Meridianbet",
-"text": "0 Pkt, 0 Reb, 1 Ast, 0/2 FG in 5 Min."
+"text": "0 Pkt, 0 Reb, 1 Ast, 0/3 FG, 0/1 Dreier in 8 Min."
 }
 },
 "David Krämer": {
@@ -7722,11 +7738,11 @@
 },
 "aba-26-121": {
 "datum": "2026-12-27",
-"gs": -1.8,
-"pts": 0,
+"gs": 1.4,
+"pts": 4,
 "comp": "Ausland",
 "team": "Crvena zvezda Meridianbet",
-"text": "0 Pkt, 0 Reb, 0 Ast, 0/2 FG, 0/1 Dreier in 5 Min."
+"text": "4 Pkt, 0 Reb, 1 Ast, 1/3 FG, 1/2 Dreier in 11 Min."
 }
 },
 "Mathieu Grujicic": {
