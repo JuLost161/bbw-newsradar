@@ -1,27 +1,5 @@
 [
 {
-"id": "685389e3a7",
-"t": "2026-12-07T06:40:06.179400+00:00",
-"title": "AJ Dybantsa surpasses LeBron James in historic feat Cooper Flagg couldn't match",
-"bbw": "Dybantsa übertrumpft LeBron, Sengün überragt bei hitzigem Duell - Jokic glänzt",
-"feat": [
-"comp:NBA",
-"type:Rekord",
-"src:BasketNews.com",
-"star:LeBron",
-"star:Cooper Flagg",
-"star:Flagg"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 12,
-"S": 10,
-"Q": 8,
-"C": 6
-}
-},
-{
 "id": "b648a620d9",
 "t": "2026-12-07T07:25:53.776088+00:00",
 "title": "Austin Reaves makes hilarious comment on Alex Caruso turnover for Lakers win",
@@ -31716,5 +31694,27 @@
 "C": 15
 },
 "score": 37
+},
+{
+"id": "32148da5e8",
+"t": "2026-12-27T01:41:46.006507+00:00",
+"title": "Jokić reveals his favourite Christmas gift from Gordon",
+"bbw": "NBA - Nikola Jokic verrät bestes Weihnachtsgeschenk: Ein Sattel von Aaron Gordon",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:KarloBag.eu",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 26
 }
 ]
