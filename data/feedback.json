@@ -10165,6 +10165,33 @@
 "removed": null,
 "reasons": null,
 "ki": null
+},
+{
+"mid": "umg-sug-th-st-hannessteinbach",
+"t": 1798413220,
+"id": "th-st-hannessteinbach",
+"kind": "thema",
+"grade": 4,
+"label": null,
+"comment": "",
+"feat": [
+"typ:geschichte",
+"fmt:Analyse",
+"star:Hannes Steinbach",
+"comp:NBA",
+"tag:werktag",
+"phase:hauptrunde",
+"phase:hauptrunde|typ:geschichte",
+"phase:hauptrunde|fmt:Analyse",
+"phase:hauptrunde|comp:NBA"
+],
+"parts": {},
+"title": "Hannes Steinbach: Einordnung der Lage",
+"score": null,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
 }
 ]
 }
