@@ -1,67 +1,5 @@
 [
 {
-"id": "8bcd19962c",
-"t": "2026-12-07T07:46:41.613146+00:00",
-"title": "Paul George on altercation with fan: 'He crossed the line'",
-"bbw": "NBA - Paul George gerät im NBA-Cup-Viertelfinale bei den Detroit Pistons mit Fan aneinander",
-"feat": [
-"comp:NBA",
-"type:Aufreger/Kurioses",
-"src:HoopsHype"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 14,
-"S": 0,
-"Q": 8,
-"C": 15
-},
-"score": 25
-},
-{
-"id": "22a78f93b3",
-"t": "2026-12-07T07:54:55.967726+00:00",
-"title": "76ers consider signing former LeBron James star teammate",
-"bbw": "Um Stars zu entlasten: 76ers auf der Suche nach mehr Tiefe",
-"feat": [
-"comp:NBA",
-"type:Transfer offiziell",
-"src:BasketNews.com",
-"star:LeBron"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 20,
-"S": 10,
-"Q": 8,
-"C": 15
-},
-"score": 83
-},
-{
-"id": "7eac893f77",
-"t": "2026-12-07T07:54:55.967726+00:00",
-"title": "FC Bayern gegen Bonn: Spielbericht",
-"bbw": "BBL - Niels Giffey sticht von der Bank: FC Bayern München beendet Siegesserie der Telekom Baskets Bonn",
-"feat": [
-"comp:BBL",
-"type:Meldung",
-"src:FC Bayern",
-"ger:FC Bayern"
-],
-"parts": {
-"G": 30,
-"K": 14,
-"T": 4,
-"S": 0,
-"Q": 4,
-"C": 0
-},
-"score": 40
-},
-{
 "id": "b913d374c4",
 "t": "2026-12-07T07:54:55.967726+00:00",
 "title": "Doncic, Reaves lead Lakers past Thunder in 1st meeting since playoffs",
@@ -31714,5 +31652,66 @@
 "C": 0
 },
 "score": 28
+},
+{
+"id": "49cc869840",
+"t": "2026-12-27T04:42:16.236289+00:00",
+"title": "Christian Anderson Jr. Makes First Start vs. Hawks",
+"bbw": "NBA - Dennis Schröder stark in Form: Ersatzgeschwächte Charlotte Hornets überraschen in Atlanta",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:roundtable.io",
+"ger:Christian Anderson"
+],
+"parts": {
+"G": 26,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 10
+},
+"score": 52
+},
+{
+"id": "c1f53c312b",
+"t": "2026-12-27T04:42:16.236289+00:00",
+"title": "Après une fin de match décousue, Charlotte s'offre Atlanta et confirme sa bonne forme en NBA",
+"bbw": "NBA - Dennis Schröder stark in Form: Ersatzgeschwächte Charlotte Hornets überraschen in Atlanta",
+"feat": [
+"comp:NBA",
+"type:Kontroverse",
+"src:L'Équipe (Basket)"
+],
+"parts": {
+"G": 8,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 26
+},
+{
+"id": "6a76483384",
+"t": "2026-12-27T04:42:16.236289+00:00",
+"title": "Naz Reid with 31 points vs. Atlanta Hawks",
+"bbw": "NBA - Dennis Schröder stark in Form: Ersatzgeschwächte Charlotte Hornets überraschen in Atlanta",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yahoo Sports"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 6,
+"C": 6
+},
+"score": 26
 }
 ]
