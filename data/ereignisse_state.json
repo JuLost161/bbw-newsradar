@@ -159,6 +159,10 @@
 "1066190": {
 "datum": "2026-12-26",
 "headline": "LeBron, Bronny und? Diese NBA-Spieler treten in die Fußstapfen ihrer Väter"
+},
+"1155446": {
+"datum": "2026-12-27",
+"headline": "Nur ein Team zahlt mehr als die Magic: Die teuersten NBA-Kader 2026/27"
 }
 },
 "werte": {
@@ -171,12 +175,12 @@
 "pts:Giannis Antetokounmpo": 22320,
 "reb:LeBron James": 12254,
 "reb:Andre Drummond": 11658,
-"reb:DeAndre Jordan": 10899,
+"reb:DeAndre Jordan": 10906,
 "reb:Rudy Gobert": 10888,
 "reb:Nikola Vučević": 10834,
 "ast:LeBron James": 12172,
 "ast:James Harden": 9068,
-"ast:Jrue Holiday": 6879,
+"ast:Jrue Holiday": 6883,
 "ast:Mike Conley": 6816,
 "ast:Stephen Curry": 6814,
 "ast:Nikola Jokić": 6343,
@@ -186,8 +190,8 @@
 "stl:Mike Conley": 1649,
 "stl:Paul George": 1648,
 "stl:Stephen Curry": 1616,
-"stl:Jrue Holiday": 1561,
-"blk:Brook Lopez": 2173,
+"stl:Jrue Holiday": 1566,
+"blk:Brook Lopez": 2175,
 "blk:Anthony Davis": 1889,
 "blk:Rudy Gobert": 1873,
 "blk:DeAndre Jordan": 1581,
@@ -201,20 +205,20 @@
 "3pm:LeBron James": 2680,
 "3pm:Paul George": 2526,
 "3pm:Kevin Durant": 2426,
-"3pm:Buddy Hield": 2273,
+"3pm:Buddy Hield": 2275,
 "3pm:CJ McCollum": 2205,
 "3pm:Tim Hardaway Jr.": 2085,
 "3pm:Mike Conley": 2002,
 "3pm:Kyrie Irving": 1928,
 "3pm:Donovan Mitchell": 1920,
-"3pm:Jrue Holiday": 1769,
+"3pm:Jrue Holiday": 1771,
 "3pm:Luka Dončić": 1751,
 "3pm:Bradley Beal": 1724,
 "3pm:Zach LaVine": 1693,
 "3pm:Jayson Tatum": 1682,
 "3pm:Kentavious Caldwell-Pope": 1630,
 "3pm:Harrison Barnes": 1600,
-"3pm:Devin Booker": 1611,
+"3pm:Devin Booker": 1615,
 "gp:LeBron James": 1646,
 "gp:DeMar DeRozan": 1290,
 "gp:James Harden": 1250,
@@ -227,7 +231,7 @@
 "tripdbl:Josh Giddey": 33,
 "tripdbl:Draymond Green": 33,
 "tripdbl:Ben Simmons": 33,
-"pts-de:Dennis Schröder": 12647,
+"pts-de:Dennis Schröder": 12667,
 "pts-de:Franz Wagner": 6819,
 "pts-de:Moritz Wagner": 3756,
 "pts-de:Isaiah Hartenstein": 3264,
@@ -1624,7 +1628,7 @@
 "el-gp:Mckinley Wright IV": 54,
 "el-pts-de:Nick Weiler-Babb": 1469,
 "el-pts-de:Oscar da Silva": 954,
-"pts-de:Christian Anderson": 196,
+"pts-de:Christian Anderson": 202,
 "el-pts:Kenan Kamenjas": 179,
 "el-reb:Kenan Kamenjas": 150,
 "el-ast:Kenan Kamenjas": 26,
@@ -1661,7 +1665,7 @@
 "el-gp:Frank Ntilikina": 59,
 "el-gp:Olek Balcerowski": 49,
 "gp:Al Horford": 1210,
-"gp:Brook Lopez": 1209
+"gp:Brook Lopez": 1210
 },
 "snapshots": {
 "pts": {

@@ -1,69 +1,5 @@
 [
 {
-"id": "66a0b1d084",
-"t": "2026-12-07T09:03:19.145027+00:00",
-"title": "Kevin Love an option for the Sixers?",
-"bbw": "NBA - Kevin Love bei den Philadelphia 76ers im Gespräch: Wackelt Ariel Hukportis Kaderplatz?",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:HoopsHype"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 8,
-"C": 6
-},
-"score": 27
-},
-{
-"id": "0ca2bb0577",
-"t": "2026-12-07T09:14:45.376726+00:00",
-"title": "Luka Dončić, despite injured calf, draws late-game charge in win against Thunder",
-"bbw": "\"Wäre es mein linkes Bein gewesen\": Doncic gibt Einblick in Verletzungsschreck",
-"feat": [
-"comp:NBA",
-"type:Verletzung",
-"src:The Athletic",
-"star:Doncic",
-"star:Dončić"
-],
-"parts": {
-"G": 8,
-"K": 15,
-"T": 16,
-"S": 10,
-"Q": 10,
-"C": 10
-},
-"score": 63
-},
-{
-"id": "4c4303824c",
-"t": "2026-12-07T09:14:45.376726+00:00",
-"title": "Franz Wagner helps Magic in 4th for 118-105 win over Cavaliers",
-"bbw": "Die NBA entdeckt \"Fourth Quarter Franz\": Wagner erklärt sein Erfolgsgeheimnis",
-"feat": [
-"comp:NBA",
-"type:Spiel",
-"src:TalkBasket",
-"ger:Franz Wagner",
-"ger:Wagner"
-],
-"parts": {
-"G": 40,
-"K": 15,
-"T": 8,
-"S": 0,
-"Q": 5,
-"C": 6
-},
-"score": 35
-},
-{
 "id": "8a9b690927",
 "t": "2026-12-07T09:14:45.376726+00:00",
 "title": "Celtics and Grizzlies in the NBA Cup semifinals, Avdija didn’t make it",
@@ -31725,5 +31661,74 @@
 "C": 6
 },
 "score": 35
+},
+{
+"id": "3636e0c6db",
+"t": "2026-12-27T12:02:40.606735+00:00",
+"title": "NBA roundup: Monster performance for Cooper Flagg, Dennis Schroder shines for Hornets",
+"bbw": "\"Findet seinen Rhythmus\": Schröder steigert sich - Charlotte flirtet mit Play-Ins",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Eurohoops",
+"ger:Dennis Schroder",
+"ger:Dennis Schröder",
+"ger:Schröder",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 34,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 8,
+"C": 0
+},
+"score": 40
+},
+{
+"id": "1e42354269",
+"t": "2026-12-27T12:02:40.606735+00:00",
+"title": "Thunder’s Aday Mara Forcing Major Isaiah Hartenstein Change",
+"bbw": "Warum Hartenstein plötzlich mehr Dreier für die Thunder nimmt",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yahoo Sports",
+"ger:Hartenstein",
+"ger:Isaiah Hartenstein"
+],
+"parts": {
+"G": 34,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 6,
+"C": 0
+},
+"score": 31
+},
+{
+"id": "d96360c7fa",
+"t": "2026-12-27T12:02:40.606735+00:00",
+"title": "Nikola Jokic Makes NBA History With Rare Stat From Nuggets' Win vs. Warriors in Christmas Day Game",
+"bbw": "Triple-Double an Weihnachten: Jokic führt Nuggets zum Sieg bei Currys Warriors",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:Bleacher Report",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 7,
+"C": 15
+},
+"score": 27
 }
 ]

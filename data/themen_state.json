@@ -6721,20 +6721,6 @@
 "text": "Am 13. Spieltag der easycredit BBL trafen die MHP Riesen Ludwigsburg auf die Skyliners Frankfurt. Die Schwaben konnten dabei einen umkämpften Comeback-Sieg feiern - der fünfte in Folge. Ludwigsburg ist damit Zweiter hinter dem FC Bayern."
 },
 {
-"url": "bbw:1284249",
-"title": "Chemnitz gelingt Derby-Sieg beim MBC",
-"datum": "2026-12-26",
-"typ": "FixtureReport",
-"text": "Am 13. Spieltag der easycredit BBL haben die Niners Chemnitz einen Derby-Sieg beim Syntainics MBC gefeiert. Dabei trafen beide Teams kaum noch draußen, jedoch setzte sich Chemnitz dank eines starken Phlandrous Fleming durch."
-},
-{
-"url": "bbw:1284251",
-"title": "20-Punkte-Comeback: Vechta schlägt Bonn",
-"datum": "2026-12-26",
-"typ": "FixtureReport",
-"text": "Am 13. Spieltag der easycredit BBL hat RASTA Vechta gegen die Telekom Baskets Bonn einen wichtigen Sieg gefeiert. Die Rheinländer führten im zweiten Viertel bereits mit 20 Punkten, ehe die Norddeutschen dank des starken Matt Lewis das Comeback einleiten konnten."
-},
-{
 "url": "bbw:1284271",
 "title": "Überraschung an der Ostsee: Braunschweig gelingt Sieg in Rostock",
 "datum": "2026-12-26",
@@ -6763,6 +6749,20 @@
 "text": "Die MHP Riesen Ludwigsburg haben gegen die Skyliners Frankfurt einen knappen Heimerfolg feiern können. Damit haben die Schwaben nun fünf Partien in Folge gewonnen und sind neuer Tabellenzweiter."
 },
 {
+"url": "bbw:1284249",
+"title": "Chemnitz gelingt Derby-Sieg beim MBC",
+"datum": "2026-12-27",
+"typ": "FixtureReport",
+"text": "Am 13. Spieltag der easycredit BBL haben die Niners Chemnitz einen Derby-Sieg beim Syntainics MBC gefeiert. Dabei trafen beide Teams kaum noch draußen, jedoch setzte sich Chemnitz dank eines starken Phlandrous Fleming durch."
+},
+{
+"url": "bbw:1284251",
+"title": "20-Punkte-Comeback: Vechta schlägt Bonn",
+"datum": "2026-12-27",
+"typ": "FixtureReport",
+"text": "Am 13. Spieltag der easycredit BBL hat RASTA Vechta gegen die Telekom Baskets Bonn einen wichtigen Sieg gefeiert. Die Rheinländer führten im zweiten Viertel bereits mit 20 Punkten, ehe die Norddeutschen dank des starken Matt Lewis das Comeback einleiten konnten."
+},
+{
 "url": "bbw:1284299",
 "title": "Comeback nach -20: Vechta feiert Heimsieg gegen Bonn",
 "datum": "2026-12-27",
@@ -6777,8 +6777,64 @@
 "text": "Die Niners Chemnitz haben beim Syntainics MBC einen letztlich deutlichen Sieg im Ost-Derby feiern können. Besonders im Schlussviertel konnten sich die Gäste absetzen."
 },
 {
+"url": "https://www.basketball-world.news/slideshow/nur-ein-team-zahlt-mehr-als-die-magic-die-teuersten-nba-kader-2026-27-1155446",
+"title": "Nur ein Team zahlt mehr als die Magic: Die teuersten NBA-Kader 2026/27",
+"datum": "2026-12-27",
+"typ": "Slideshow",
+"text": ""
+},
+{
 "url": "https://www.basketball-world.news/artikel/flagg-liefert-naechste-gala-mavericks-setzen-siegesserie-fort-1284309",
 "title": "Flagg liefert nächste Gala - Mavericks setzen Siegesserie fort",
+"datum": "2026-12-27",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/warum-hartenstein-ploetzlich-mehr-dreier-fuer-die-thunder-nimmt-1284312",
+"title": "Warum Hartenstein plötzlich mehr Dreier für die Thunder nimmt",
+"datum": "2026-12-27",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/findet-seinen-rhythmus-schroeder-steigert-sich-charlotte-flirtet-mit-play-ins-1284317",
+"title": "\"Findet seinen Rhythmus\": Schröder steigert sich - Charlotte flirtet mit Play-Ins",
+"datum": "2026-12-27",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/videos/flagg-mit-autoritaet-mavs-youngster-packt-den-monsterdunk-aus-1284322",
+"title": "Flagg mit Autorität: Mavs-Youngster packt den Monsterdunk aus",
+"datum": "2026-12-27",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/spitzenreiter-ruestet-weiter-auf-olympiakos-schnappt-sich-loyd-1284324",
+"title": "Spitzenreiter rüstet weiter auf: Olympiakos schnappt sich Loyd",
+"datum": "2026-12-27",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/flagg-schreibt-wieder-nba-geschichte-und-findet-das-haar-in-der-suppe-1284336",
+"title": "Flagg schreibt wieder NBA-Geschichte - und findet das Haar in der Suppe",
+"datum": "2026-12-27",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/erbaermlich-ex-bundestrainer-herbert-mit-rundumschlag-gegen-eigenes-team-1284344",
+"title": "\"Erbärmlich\": Ex-Bundestrainer Herbert mit Rundumschlag gegen eigenes Team",
+"datum": "2026-12-27",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/derby-fluch-haelt-an-chemnitz-zu-physisch-fuer-den-mbc-1284349",
+"title": "Derby-Fluch hält an: Chemnitz zu physisch für den MBC",
 "datum": "2026-12-27",
 "typ": "Article",
 "text": ""
