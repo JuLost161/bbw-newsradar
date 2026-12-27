@@ -1,69 +1,5 @@
 [
 {
-"id": "f25df077ff",
-"t": "2026-12-07T08:15:06.901670+00:00",
-"title": "Hornets' Dennis Schroder: Set to return Monday",
-"bbw": "NBA - Dennis Schröder vor früherem Comeback bei den Charlotte Hornets gegen die Toronto Raptors",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:CBS Sports",
-"ger:Dennis Schroder",
-"ger:Dennis Schröder",
-"ger:Schröder"
-],
-"parts": {
-"G": 34,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 7,
-"C": 15
-},
-"score": 43
-},
-{
-"id": "48eefe4f6b",
-"t": "2026-12-07T08:24:08.646867+00:00",
-"title": "Steph Curry is nearing return, may play Monday vs. Pelicans",
-"bbw": "NBA - Golden State Warriors hoffen auf Rückkehr von Stephen Curry gegen die New Orleans Pelicans",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Eurohoops",
-"star:Curry"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 8,
-"Q": 8,
-"C": 0
-},
-"score": 38
-},
-{
-"id": "b2237a4a86",
-"t": "2026-12-07T08:28:32.122760+00:00",
-"title": "Former Lakers star leaves China, draws interest from NBA, EuroLeague teams",
-"bbw": "Basketball - China-Abenteuer beendet: Ex-All-Star D'Angelo Russell weckt Interesse aus Europa und der NBA",
-"feat": [
-"comp:EuroLeague",
-"type:Meldung",
-"src:BasketNews.com"
-],
-"parts": {
-"G": 0,
-"K": 11,
-"T": 4,
-"S": 0,
-"Q": 8,
-"C": 0
-},
-"score": 26
-},
-{
 "id": "ac7647dd82",
 "t": "2026-12-07T08:44:27.044341+00:00",
 "title": "76ers denken über Verpflichtung von NBA-Champion und LeBron-Kumpel nach",
@@ -31718,6 +31654,70 @@
 "S": 0,
 "Q": 4,
 "C": 0
+},
+"score": 27
+},
+{
+"id": "be0ea320b5",
+"t": "2026-12-27T07:43:39.517916+00:00",
+"title": "OKC Thunder continue to fully trust Isaiah Hartenstein's 3-pointer",
+"bbw": "NBA - Warum Isaiah Hartenstein plötzlich mehr Dreier für die Oklahoma City Thunder nimmt",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:OKC Thunder Wire",
+"ger:Hartenstein",
+"ger:Isaiah Hartenstein"
+],
+"parts": {
+"G": 34,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 29
+},
+{
+"id": "e496aca7ad",
+"t": "2026-12-27T07:43:39.517916+00:00",
+"title": "Desmond Bane Scores 29 as Magic Erase 13-Point Deficit and Smother Raptors 94-84 in Stunning Comeback Win",
+"bbw": "NBA - Desmond Bane springt für Franz Wagner ein: Orlando Magic erkämpfen sich nächsten Heimsieg",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:International Business Times Australia"
+],
+"parts": {
+"G": 16,
+"K": 15,
+"T": 8,
+"S": 0,
+"Q": 4,
+"C": 15
+},
+"score": 28
+},
+{
+"id": "518b2be4e0",
+"t": "2026-12-27T07:43:39.517916+00:00",
+"title": "Cooper Flagg dazzles with 41 points as Dallas beats Phoenix",
+"bbw": "NBA: Cooper Flagg liefert nächste Gala - Dallas Mavericks setzen Siegesserie fort",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:Sportando",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 8,
+"S": 10,
+"Q": 7,
+"C": 6
 },
 "score": 27
 }
