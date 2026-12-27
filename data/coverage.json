@@ -1,26 +1,5 @@
 [
 {
-"id": "c940089db8",
-"t": "2026-12-07T07:54:55.967726+00:00",
-"title": "Steinbach Leads Swarm Past Blue Coats",
-"bbw": "30-Punkte-Gala: Hannes Steinbach überzeugt weiter in der G League",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Wisevoter",
-"ger:Steinbach"
-],
-"parts": {
-"G": 26,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 4,
-"C": 0
-},
-"score": 21
-},
-{
 "id": "0aa7ccd43e",
 "t": "2026-12-07T07:54:55.967726+00:00",
 "title": "NBA Cup Semifinals Set As Celtics, Grizzlies Advance",
@@ -31717,5 +31696,25 @@
 "C": 0
 },
 "score": 26
+},
+{
+"id": "b4c848be77",
+"t": "2026-12-27T06:43:14.569330+00:00",
+"title": "Le résumé de Magic - Raptors",
+"bbw": "NBA - Desmond Bane springt für Franz Wagner ein: Orlando Magic erkämpfen sich nächsten Heimsieg",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:L'Équipe (Basket)"
+],
+"parts": {
+"G": 14,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 15
+},
+"score": 55
 }
 ]
