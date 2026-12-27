@@ -1,27 +1,5 @@
 [
 {
-"id": "da3879ac8d",
-"t": "2026-12-07T10:37:49.995609+00:00",
-"title": "Cleveland Cavaliers guard Peyton Watson (8) shoots as Orlando Magic forward Tristan da Silva (23) defends during the first half of Sunday\\'s game in Cleveland.",
-"bbw": "Wagner-Gala im Schlussviertel: Orlando setzt Siegesserie in Cleveland fort",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Sandusky Register",
-"ger:Tristan da Silva",
-"ger:da Silva"
-],
-"parts": {
-"G": 34,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 4,
-"C": 0
-},
-"score": 25
-},
-{
 "id": "b98e772f3b",
 "t": "2026-12-07T10:53:31.425642+00:00",
 "title": "Magic 118-105 Cavaliers (Dec 6, 2026) Final Score",
@@ -31744,5 +31722,26 @@
 "C": 10
 },
 "score": 57
+},
+{
+"id": "627d9dda8d",
+"t": "2026-12-27T23:50:47.530540+00:00",
+"title": "Sans Shai Gilgeous-Alexander et ses autres stars, Oklahoma City s'offre Houston en NBA",
+"bbw": "NBA - Blamage für Rockets: Houston geht gegen extrem ersatzgeschwächt Thunder unter",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:L'Équipe (Basket)",
+"star:Gilgeous-Alexander"
+],
+"parts": {
+"G": 8,
+"K": 15,
+"T": 4,
+"S": 9,
+"Q": 4,
+"C": 15
+},
+"score": 59
 }
 ]
