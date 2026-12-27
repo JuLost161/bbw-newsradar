@@ -1,25 +1,5 @@
 [
 {
-"id": "30d5550754",
-"t": "2026-12-07T09:14:45.376726+00:00",
-"title": "Why Jontay Porter took a 'blowtorch' to NBA career amid gambling addiction: 'I was risking everything'",
-"bbw": "\"Die NBA wusste davon\": Lebenslang gesperrter Spieler erhebt brisante Vorwürfe",
-"feat": [
-"comp:NBA",
-"type:Stimmen/Analyse",
-"src:CBS Sports NBA"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 6,
-"S": 0,
-"Q": 7,
-"C": 0
-},
-"score": 20
-},
-{
 "id": "3ff8fec1e2",
 "t": "2026-12-07T09:14:45.376726+00:00",
 "title": "D’Angelo Russell leaves China, offered to EuroLeague teams",
@@ -31731,5 +31711,25 @@
 "C": 0
 },
 "score": 26
+},
+{
+"id": "0c5cfcaf22",
+"t": "2026-12-27T13:22:57.727372+00:00",
+"title": "2 Winners, 2 Losers in Magic Victory vs. Raptors",
+"bbw": "NBA - Desmond Bane springt für Franz Wagner ein: Orlando Magic erkämpfen sich nächsten Heimsieg",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Sports Illustrated"
+],
+"parts": {
+"G": 14,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 15
+},
+"score": 54
 }
 ]
