@@ -1,25 +1,5 @@
 [
 {
-"id": "b69ed3fd48",
-"t": "2026-12-07T09:52:15.172932+00:00",
-"title": "Mercato, D'Angelo Russell lascia la Cina: interesse dalla NBA e dall'EuroLeague",
-"bbw": "Basketball - China-Abenteuer beendet: Ex-All-Star D'Angelo Russell weckt Interesse aus Europa und der NBA",
-"feat": [
-"comp:EuroLeague",
-"type:Gerücht",
-"src:Pianeta Basket"
-],
-"parts": {
-"G": 0,
-"K": 11,
-"T": 12,
-"S": 0,
-"Q": 4,
-"C": 0
-},
-"score": 26
-},
-{
 "id": "0ef4156de0",
 "t": "2026-12-07T10:12:21.351061+00:00",
 "title": "Unaufhaltsame Dominanz: Deutsche NBA-Hoffnung Hannes Steinbach setzt nächstes Ausrufezeichen",
@@ -31736,5 +31716,31 @@
 "C": 15
 },
 "score": 38
+},
+{
+"id": "5fa0230308",
+"t": "2026-12-27T18:21:13.176874+00:00",
+"title": "easyCredit BBL: Veolia Towers Hamburg treffen auf ALBA BERLIN",
+"bbw": "BBL - Ogbe und Kangudia lassen Hamburg beben: Towers schlagen Alba erneut",
+"feat": [
+"comp:BBL",
+"type:Meldung",
+"src:Dosya Haber",
+"ger:ALBA BERLIN",
+"ger:Alba Berlin",
+"ger:BBL",
+"ger:Towers Hamburg",
+"ger:Veolia Towers",
+"ger:easyCredit BBL"
+],
+"parts": {
+"G": 28,
+"K": 14,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 26
 }
 ]
