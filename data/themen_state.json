@@ -7620,11 +7620,11 @@
 },
 "acb-105498": {
 "datum": "2026-12-27",
-"gs": 7.2,
-"pts": 9,
+"gs": 9.5,
+"pts": 11,
 "comp": "Ausland",
 "team": "Valencia Basket",
-"text": "9 Pkt, 5 Reb, 0 Ast, 4/5 FG, 1/1 Dreier in 16 Min."
+"text": "11 Pkt, 6 Reb, 0 Ast, 5/6 FG, 1/1 Dreier in 20 Min."
 }
 },
 "Karim Jallow": {
@@ -9861,7 +9861,8 @@
 "2026-12-12": 2,
 "2026-12-13": 2,
 "2026-12-14": 1,
-"2026-12-15": 1
+"2026-12-15": 1,
+"2026-12-27": 1
 },
 "Scottie Pippen": {
 "2026-12-12": 4,
