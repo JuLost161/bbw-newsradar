@@ -1,25 +1,5 @@
 [
 {
-"id": "3ff8fec1e2",
-"t": "2026-12-07T09:14:45.376726+00:00",
-"title": "D’Angelo Russell leaves China, offered to EuroLeague teams",
-"bbw": "China-Abenteuer beendet: Ex-All-Star weckt Interesse aus Europa und der NBA",
-"feat": [
-"comp:EuroLeague",
-"type:Meldung",
-"src:Eurohoops"
-],
-"parts": {
-"G": 0,
-"K": 11,
-"T": 4,
-"S": 0,
-"Q": 8,
-"C": 0
-},
-"score": 20
-},
-{
 "id": "f7a2de7c3e",
 "t": "2026-12-07T09:14:45.376726+00:00",
 "title": "Dennis Schroder injury update ahead of Raptors",
@@ -31731,5 +31711,27 @@
 "C": 15
 },
 "score": 54
+},
+{
+"id": "42e8efa78c",
+"t": "2026-12-27T14:23:31.462345+00:00",
+"title": "Cooper Flagg says he needs to keep 'working on' reducing turnovers",
+"bbw": "Cooper Flagg schreibt wieder NBA-Geschichte für Dallas Mavericks - und findet das Haar in der Suppe",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:Yahoo Sports",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 10,
+"Q": 6,
+"C": 6
+},
+"score": 36
 }
 ]
