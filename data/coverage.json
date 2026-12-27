@@ -1,26 +1,5 @@
 [
 {
-"id": "74cd112cef",
-"t": "2026-12-07T10:37:49.995609+00:00",
-"title": "Cavs have had no answer for Franz Wagner all night, but they really haven't been able to do anything with him over the last few minutes.",
-"bbw": "Die NBA entdeckt \"Fourth Quarter Franz\": Wagner erklärt sein Erfolgsgeheimnis",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Keith Smith (Bluesky)",
-"ger:Franz Wagner"
-],
-"parts": {
-"G": 40,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 6,
-"C": 0
-},
-"score": 29
-},
-{
 "id": "da3879ac8d",
 "t": "2026-12-07T10:37:49.995609+00:00",
 "title": "Cleveland Cavaliers guard Peyton Watson (8) shoots as Orlando Magic forward Tristan da Silva (23) defends during the first half of Sunday\\'s game in Cleveland.",
@@ -31744,5 +31723,26 @@
 "C": 0
 },
 "score": 26
+},
+{
+"id": "9d59694c62",
+"t": "2026-12-27T23:30:37.525375+00:00",
+"title": "Sans Shai Gilgeous-Alexander et ses autres stars, Oklahoma s'offre Houston en NBA",
+"bbw": "NBA LIVE! Extrem ersatzgeschwächt: Kann OKC Houston trotzdem ärgern?",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:L'Équipe (Basket)",
+"star:Gilgeous-Alexander"
+],
+"parts": {
+"G": 8,
+"K": 15,
+"T": 4,
+"S": 9,
+"Q": 4,
+"C": 10
+},
+"score": 57
 }
 ]
