@@ -1,26 +1,5 @@
 [
 {
-"id": "70f282ee7a",
-"t": "2026-12-07T09:03:19.145027+00:00",
-"title": "Flagg became the second teenager in NBA history to …",
-"bbw": "NBA - Nur noch einer vor Cooper Flagg: Die Teenager mit den meisten Karrierepunkten",
-"feat": [
-"comp:NBA",
-"type:Rekord",
-"src:HoopsHype",
-"star:Flagg"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 12,
-"S": 9,
-"Q": 8,
-"C": 0
-},
-"score": 44
-},
-{
 "id": "66a0b1d084",
 "t": "2026-12-07T09:03:19.145027+00:00",
 "title": "Kevin Love an option for the Sixers?",
@@ -31723,5 +31702,28 @@
 "C": 0
 },
 "score": 30
+},
+{
+"id": "66a57b5f82",
+"t": "2026-12-27T11:42:21.033990+00:00",
+"title": "Hornets' Dennis Schroder: Pops for 20 in Saturday's start",
+"bbw": "\"Findet seinen Rhythmus\": Dennis Schröder steigert sich - Charlotte Hornets flirten mit Play-Ins,NBA",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:CBS Sports",
+"ger:Dennis Schroder",
+"ger:Dennis Schröder",
+"ger:Schröder"
+],
+"parts": {
+"G": 34,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 6
+},
+"score": 35
 }
 ]
