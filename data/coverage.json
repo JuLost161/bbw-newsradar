@@ -1,26 +1,5 @@
 [
 {
-"id": "0aa7ccd43e",
-"t": "2026-12-07T07:54:55.967726+00:00",
-"title": "NBA Cup Semifinals Set As Celtics, Grizzlies Advance",
-"bbw": "NBA Cup: Das sind die Halbfinals - Paarungen und Termine",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Hoops Rumors",
-"star:Jayson Tatum"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 8,
-"Q": 7,
-"C": 0
-},
-"score": 21
-},
-{
 "id": "5e426276c0",
 "t": "2026-12-07T07:54:55.967726+00:00",
 "title": "DBBL-Pokal: DBBL-Pokal: Alba-Basketballerinnen ziehen ins Viertelfinale ein",
@@ -31716,5 +31695,31 @@
 "C": 15
 },
 "score": 55
+},
+{
+"id": "01efceb492",
+"t": "2026-12-27T07:03:26.451352+00:00",
+"title": "NBA Roundup: Cooper Flagg zaubert einfach weiter - Dennis Schröder und Christian Anderson nehmen Revanche in der alten Heimat",
+"bbw": "NBA - Dennis Schröder stark in Form: Ersatzgeschwächte Charlotte Hornets überraschen in Atlanta",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:SPOX",
+"ger:Christian Anderson",
+"ger:Dennis Schroder",
+"ger:Dennis Schröder",
+"ger:Schröder",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 34,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 51
 }
 ]
