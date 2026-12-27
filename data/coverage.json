@@ -1,27 +1,5 @@
 [
 {
-"id": "43f603ef56",
-"t": "2026-12-07T07:46:41.613146+00:00",
-"title": "NBA roundup: Sengun erupts for 35, Jokic posts triple-double, Luka beats Shai",
-"bbw": "Dybantsa übertrumpft LeBron, Sengün überragt bei hitzigem Duell - Jokic glänzt",
-"feat": [
-"comp:NBA",
-"type:Spiel",
-"src:Eurohoops",
-"star:Jokic",
-"star:Jokić"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 8,
-"S": 10,
-"Q": 8,
-"C": 0
-},
-"score": 33
-},
-{
 "id": "8bcd19962c",
 "t": "2026-12-07T07:46:41.613146+00:00",
 "title": "Paul George on altercation with fan: 'He crossed the line'",
@@ -31716,5 +31694,25 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "d3c0a29ff2",
+"t": "2026-12-27T04:22:19.103012+00:00",
+"title": "Gary Trent Jr. sends message to Bucks after joining Trail Blazers",
+"bbw": "Nach Millionenstrafe für Bucks: Trent Jr. zurück in Portland",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 0
+},
+"score": 28
 }
 ]
