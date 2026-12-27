@@ -1,26 +1,5 @@
 [
 {
-"id": "3e8ae7f50f",
-"t": "2026-12-07T10:37:49.995609+00:00",
-"title": "3 stats that prove Franz Wagner is one of NBA's most clutch players",
-"bbw": "Die NBA entdeckt \"Fourth Quarter Franz\": Wagner erklärt sein Erfolgsgeheimnis",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Yahoo Sports",
-"ger:Franz Wagner"
-],
-"parts": {
-"G": 40,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 6,
-"C": 0
-},
-"score": 32
-},
-{
 "id": "984513d236",
 "t": "2026-12-07T10:37:49.995609+00:00",
 "title": "Magic's Tristan da Silva: Drill four threes in victory",
@@ -31744,5 +31723,25 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "c0bdd19499",
+"t": "2026-12-27T22:10:12.536237+00:00",
+"title": "Darts-WM: Das steckt hinter Schindlers besonderem Jubel nach Bullseye",
+"bbw": "\"Pitcher geflogen\": Darts-Fans rasten aus und feiern Schindler | Nach Neun-Darter | Video",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:SPORT1"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 6,
+"C": 0
+},
+"score": 26
 }
 ]
