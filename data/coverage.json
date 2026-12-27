@@ -1,24 +1,5 @@
 [
 {
-"id": "1a8b97fc6a",
-"t": "2026-12-07T04:44:45.602496+00:00",
-"title": "Orlando Magic vs Cleveland Cavaliers | December 6, 2026 | NBA Matchup",
-"bbw": "NBA - Franz Wagner mit Gala im Schlussviertel: Orlando Magic setzen Siegesserie in Cleveland fort",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:theScore"
-],
-"parts": {
-"G": 16,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 6,
-"C": 0
-}
-},
-{
 "id": "d5c561fe63",
 "t": "2026-12-07T05:59:42.066641+00:00",
 "title": "NBA: Wagner's 37 points drive Magic to 4th straight road win over Cavaliers",
@@ -31712,6 +31693,26 @@
 "S": 0,
 "Q": 7,
 "C": 6
+},
+"score": 27
+},
+{
+"id": "c52c2ce252",
+"t": "2026-12-27T00:01:04.496802+00:00",
+"title": "Cavaliers' Forward Mario Hezonja's Agent Reportedly Talking to European Teams Amidst Benching",
+"bbw": "NBA - Mario Hezonja vor Abschied von den Cleveland Cavaliers? Berater spricht wohl mit EuroLeague-Klubs",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Sports Illustrated"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 4,
+"C": 0
 },
 "score": 27
 }
