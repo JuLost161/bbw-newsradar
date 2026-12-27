@@ -1,26 +1,5 @@
 [
 {
-"id": "ac7647dd82",
-"t": "2026-12-07T08:44:27.044341+00:00",
-"title": "76ers denken über Verpflichtung von NBA-Champion und LeBron-Kumpel nach",
-"bbw": "NBA - Kevin Love bei den Philadelphia 76ers im Gespräch: Wackelt Ariel Hukportis Kaderplatz?",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:SPOX",
-"star:LeBron"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 10,
-"Q": 4,
-"C": 15
-},
-"score": 61
-},
-{
 "id": "b3e2532fc3",
 "t": "2026-12-07T08:44:27.044341+00:00",
 "title": "Nikola Jokic says Nuggets need to stop talking and start doing",
@@ -31718,6 +31697,26 @@
 "S": 10,
 "Q": 7,
 "C": 6
+},
+"score": 27
+},
+{
+"id": "74510815d9",
+"t": "2026-12-27T08:03:56.568954+00:00",
+"title": "Magic 94-84 Raptors (Dec 26, 2026) Game Recap",
+"bbw": "Spielschema | Orlando Magic - Toronto Raptors 94:84 | Woche 10 | NBA 2026/27",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:ESPN"
+],
+"parts": {
+"G": 16,
+"K": 15,
+"T": 8,
+"S": 0,
+"Q": 9,
+"C": 15
 },
 "score": 27
 }
