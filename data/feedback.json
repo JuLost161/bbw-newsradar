@@ -10283,6 +10283,34 @@
 "removed": null,
 "reasons": null,
 "ki": null
+},
+{
+"mid": "umg-sug-th-ni-kitradedeadlinemon",
+"t": 1798497964,
+"id": "th-ni-kitradedeadlinemon",
+"kind": "thema",
+"grade": 4,
+"label": null,
+"comment": "",
+"feat": [
+"typ:slide",
+"fmt:Slide",
+"idee:neu",
+"idee:kitradedeadlinemon",
+"comp:NBA",
+"tag:werktag",
+"phase:hauptrunde",
+"phase:hauptrunde|typ:slide",
+"phase:hauptrunde|fmt:Slide",
+"phase:hauptrunde|comp:NBA"
+],
+"parts": {},
+"title": "Trade-Deadline-Monitor: Alle Deals der NBA-Saison 2026/27 im Überblick",
+"score": null,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
 }
 ]
 }
