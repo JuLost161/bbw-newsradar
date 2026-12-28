@@ -10192,6 +10192,39 @@
 "removed": null,
 "reasons": null,
 "ki": null
+},
+{
+"mid": "umg-sug-th-tm-clevelandcavaliers-we",
+"t": 1798430930,
+"id": "th-tm-clevelandcavaliers-we",
+"kind": "thema",
+"grade": 4,
+"label": null,
+"comment": "",
+"feat": [
+"typ:team",
+"fmt:Analyse",
+"team:Cleveland Cavaliers",
+"comp:NBA",
+"lage:wende",
+"ger:Johann Grunloh",
+"ger:Johann Grünloh",
+"tag:werktag",
+"phase:hauptrunde",
+"tag:nba-frei",
+"phase:hauptrunde|typ:team",
+"phase:hauptrunde|fmt:Analyse",
+"phase:hauptrunde|comp:NBA",
+"tag:nba-frei|fmt:Analyse",
+"news:heiss"
+],
+"parts": {},
+"title": "Cavaliers mit drei Siegen am Stück: Kommt Cleveland bei 14-17 in Fahrt?",
+"score": null,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
 }
 ]
 }
