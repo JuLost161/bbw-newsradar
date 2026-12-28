@@ -1,25 +1,5 @@
 [
 {
-"id": "7ee5866708",
-"t": "2026-12-08T00:40:42.574887+00:00",
-"title": "Knicks owner Dolan gives Trump championship ring; staffers still waiting",
-"bbw": "NBA: Knicks-Besitzer James Dolan überreicht Donald Trump Meisterring - Team bleibt fern",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:ESPN"
-],
-"parts": {
-"G": 6,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 9,
-"C": 6
-},
-"score": 25
-},
-{
 "id": "6b6e40fa36",
 "t": "2026-12-08T02:28:19.994046+00:00",
 "title": "Donte DiVincenzo’s Latest Footage Will Get Timberwolves Fans Talking",
@@ -31766,5 +31746,26 @@
 "C": 10
 },
 "score": 27
+},
+{
+"id": "d06c6afcf4",
+"t": "2026-12-28T14:21:45.340020+00:00",
+"title": "When Kevin Durant revealed what will instantly trigger is NBA retirement",
+"bbw": "\"Bester Spieler außerhalb der NBA\": Darum verschiebt James sein Karriereende",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:Yahoo",
+"star:Kevin Durant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 20
 }
 ]
