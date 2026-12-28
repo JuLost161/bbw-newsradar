@@ -1,48 +1,5 @@
 [
 {
-"id": "21b6a8bd30",
-"t": "2026-12-07T23:52:22.164652+00:00",
-"title": "NBA: Franz Wagner scores 21 of his 37 points in fourth quarter to lead Magic to victory",
-"bbw": "Die NBA entdeckt \"Fourth Quarter Franz\": Wagner erklärt sein Erfolgsgeheimnis",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Digg",
-"ger:Franz Wagner",
-"ger:Wagner"
-],
-"parts": {
-"G": 40,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 4,
-"C": 0
-},
-"score": 38
-},
-{
-"id": "30dc184b79",
-"t": "2026-12-07T23:59:13.676989+00:00",
-"title": "Quick: I think the Blazers are going to make a move for Anthony Davis",
-"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:HoopsHype",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 8,
-"Q": 8,
-"C": 0
-},
-"score": 26
-},
-{
 "id": "7ee5866708",
 "t": "2026-12-08T00:40:42.574887+00:00",
 "title": "Knicks owner Dolan gives Trump championship ring; staffers still waiting",
@@ -31763,5 +31720,51 @@
 "C": 10
 },
 "score": 82
+},
+{
+"id": "b9aac1b9e4",
+"t": "2026-12-28T13:00:41.349444+00:00",
+"title": "FC Bayern gegen Ludwigsburg: Die Infos zum BBL-Spiel",
+"bbw": "BBL: Wer zeigt Bayern gegen Ludwigsburg heute live im TV und Stream?",
+"feat": [
+"comp:BBL",
+"type:Meldung",
+"src:FC Bayern Munich",
+"ger:BBL",
+"ger:Bayern Basketball",
+"ger:FC Bayern",
+"ger:Riesen Ludwigsburg"
+],
+"parts": {
+"G": 30,
+"K": 14,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 6
+},
+"score": 40
+},
+{
+"id": "7d06b5c3b6",
+"t": "2026-12-28T13:00:41.349444+00:00",
+"title": "Austin Reaves powers through illness for 40-point night to lead Luka Doncic-less Lakers to win",
+"bbw": "\"MVP\"-Rufe für kranken Reaves: Lakers-Star liefert heldenhafte Gala",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:New York Post",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 8,
+"S": 10,
+"Q": 6,
+"C": 10
+},
+"score": 27
 }
 ]

@@ -10225,6 +10225,35 @@
 "removed": null,
 "reasons": null,
 "ki": null
+},
+{
+"mid": "umg-sug-th-tm-virtusbologna-we",
+"t": 1798463062,
+"id": "th-tm-virtusbologna-we",
+"kind": "thema",
+"grade": 4,
+"label": null,
+"comment": "",
+"feat": [
+"typ:team",
+"fmt:Analyse",
+"team:Virtus Bologna",
+"comp:EuroLeague",
+"lage:wende",
+"tag:werktag",
+"phase:hauptrunde",
+"phase:hauptrunde|typ:team",
+"phase:hauptrunde|fmt:Analyse",
+"phase:hauptrunde|comp:EuroLeague",
+"news:heiss"
+],
+"parts": {},
+"title": "Wie Virtus Bologna aus der Krise fand",
+"score": null,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
 }
 ]
 }
