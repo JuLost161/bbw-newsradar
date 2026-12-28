@@ -1,46 +1,5 @@
 [
 {
-"id": "b8d1594fc4",
-"t": "2026-12-07T19:11:13.509339+00:00",
-"title": "Franz Wagner JOINS NBA’s Elite & Knicks Skid Raises SERIOUS Offense Questions",
-"bbw": "Die NBA entdeckt \"Fourth Quarter Franz\": Wagner erklärt sein Erfolgsgeheimnis",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:kens5.com",
-"ger:Franz Wagner"
-],
-"parts": {
-"G": 40,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 4,
-"C": 0
-},
-"score": 36
-},
-{
-"id": "e75a80412f",
-"t": "2026-12-07T19:11:13.509339+00:00",
-"title": "4th-quarter Franz locks in huge Magic win",
-"bbw": "Die NBA entdeckt \"Fourth Quarter Franz\": Wagner erklärt sein Erfolgsgeheimnis",
-"feat": [
-"comp:NBA",
-"type:Spiel",
-"src:FOX 35 Orlando"
-],
-"parts": {
-"G": 14,
-"K": 15,
-"T": 8,
-"S": 0,
-"Q": 4,
-"C": 0
-},
-"score": 25
-},
-{
 "id": "8aa2656639",
 "t": "2026-12-07T19:33:32.480534+00:00",
 "title": "NBA rumors: Anthony Davis to Blazers, Kevin Love to 76ers, Brook Lopez to Raptors",
@@ -31749,5 +31708,48 @@
 "C": 0
 },
 "score": 28
+},
+{
+"id": "275333d82a",
+"t": "2026-12-28T09:26:20.725160+00:00",
+"title": "Austin Reaves deflects MVP talk to Doncic: “The MVP is sitting”",
+"bbw": "\"MVP\"-Rufe für kranken Reaves: Lakers-Star liefert heldenhafte Gala",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Eurohoops",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 8,
+"C": 0
+},
+"score": 31
+},
+{
+"id": "c336d11133",
+"t": "2026-12-28T09:26:20.725160+00:00",
+"title": "NBA : Le Heat perd encore, Giannis Antetokounmpo s'emporte",
+"bbw": "NBA - Giannis Antetokounmpo kritisiert Miami Heat nach Niederlage gegen die Charlotte Hornets um Dennis Schröder",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BeBasket",
+"star:Giannis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 25
 }
 ]
