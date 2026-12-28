@@ -6968,11 +6968,11 @@
 },
 "espn-nba-401910199": {
 "datum": "2026-12-27",
-"gs": 12.9,
+"gs": 12.2,
 "pts": 16,
 "comp": "NBA",
 "team": "Orlando Magic",
-"text": "16 Pkt, 3 Reb, 2 Ast, 7/12 FG, 2/6 Dreier in 24 Min."
+"text": "16 Pkt, 3 Reb, 2 Ast, 7/13 FG, 2/7 Dreier in 28 Min."
 }
 },
 "Franz Wagner": {
@@ -7092,11 +7092,11 @@
 },
 "espn-nba-401910197": {
 "datum": "2026-12-27",
-"gs": 5.2,
+"gs": 5.5,
 "pts": 4,
 "comp": "NBA",
 "team": "Charlotte Hornets",
-"text": "4 Pkt, 6 Reb, 2 Ast, 1/4 FG in 15 Min."
+"text": "4 Pkt, 7 Reb, 2 Ast, 1/4 FG in 19 Min."
 }
 },
 "Isaac Bonga": {
@@ -8352,7 +8352,7 @@
 "pts": 13,
 "comp": "NBA",
 "team": "Charlotte Hornets",
-"text": "13 Pkt, 2 Reb, 5 Ast, 5/9 FG, 1/3 Dreier in 26 Min."
+"text": "13 Pkt, 2 Reb, 5 Ast, 5/9 FG, 1/3 Dreier in 27 Min."
 }
 },
 "Christian Anderson": {
@@ -8446,11 +8446,11 @@
 },
 "espn-nba-401910197": {
 "datum": "2026-12-27",
-"gs": 8.8,
+"gs": 6.7,
 "pts": 7,
 "comp": "NBA",
 "team": "Charlotte Hornets",
-"text": "7 Pkt, 1 Reb, 5 Ast, 2/4 FG, 1/2 Dreier in 16 Min."
+"text": "7 Pkt, 1 Reb, 5 Ast, 2/5 FG, 1/3 Dreier in 20 Min."
 }
 },
 "Ismet Akpinar": {
@@ -8695,7 +8695,7 @@
 "2026-12-25": 23,
 "2026-12-26": 30,
 "2026-12-27": 14,
-"2026-12-28": 7
+"2026-12-28": 9
 },
 "Banchero": {
 "2026-12-07": 5,
@@ -8710,7 +8710,7 @@
 "2026-12-25": 7,
 "2026-12-26": 5,
 "2026-12-27": 5,
-"2026-12-28": 2
+"2026-12-28": 3
 },
 "Paolo Banchero": {
 "2026-12-07": 5,
@@ -9006,7 +9006,7 @@
 "2026-12-25": 7,
 "2026-12-26": 7,
 "2026-12-27": 2,
-"2026-12-28": 1
+"2026-12-28": 2
 },
 "Wembanyama": {
 "2026-12-07": 6,
@@ -9030,7 +9030,7 @@
 "2026-12-25": 30,
 "2026-12-26": 30,
 "2026-12-27": 17,
-"2026-12-28": 14
+"2026-12-28": 15
 },
 "Isaiah Hartenstein": {
 "2026-12-07": 2,
