@@ -1,25 +1,5 @@
 [
 {
-"id": "69a2063686",
-"t": "2026-12-07T10:53:31.425642+00:00",
-"title": "Basketball: Prozess statt Platzierung - Alba will „Identität aufbauen“",
-"bbw": "BBL - Prozess statt Platzierung: Wieso Alba Berlin nicht \"besessen sein\" will",
-"feat": [
-"comp:BBL",
-"type:Meldung",
-"src:Tagesspiegel"
-],
-"parts": {
-"G": 0,
-"K": 14,
-"T": 4,
-"S": 0,
-"Q": 7,
-"C": 6
-},
-"score": 21
-},
-{
 "id": "98af4a6e7b",
 "t": "2026-12-07T11:17:12.239224+00:00",
 "title": "New Anthony Davis Trade Rumors Update Wizards Star's Availability Ahead of 2027 NBA Deadline",
@@ -31741,5 +31721,26 @@
 "C": 15
 },
 "score": 45
+},
+{
+"id": "ba8c08b7a9",
+"t": "2026-12-28T06:05:05.393820+00:00",
+"title": "NBA: Nächster Sieg für Charlotte und Schröder",
+"bbw": "\"Findet seinen Rhythmus\": Schröder steigert sich - Charlotte flirtet mit Play-Ins",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:SPORT1",
+"ger:Schröder"
+],
+"parts": {
+"G": 32,
+"K": 15,
+"T": 8,
+"S": 0,
+"Q": 6,
+"C": 0
+},
+"score": 35
 }
 ]
