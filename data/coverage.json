@@ -1,25 +1,5 @@
 [
 {
-"id": "85e94c436e",
-"t": "2026-12-07T16:34:00.536865+00:00",
-"title": "NBA, EuroLeague Deal on 'Knife's Edge,' Latest Rumors Reveal Full Details on Contract Negotiations",
-"bbw": "NBA-Europe-Verhandlungen vor dem Ende - kommt jetzt der Alleingang?",
-"feat": [
-"comp:EuroLeague",
-"type:Gerücht",
-"src:Bleacher Report"
-],
-"parts": {
-"G": 0,
-"K": 11,
-"T": 12,
-"S": 0,
-"Q": 7,
-"C": 15
-},
-"score": 78
-},
-{
 "id": "48a25b0af6",
 "t": "2026-12-07T16:34:00.536865+00:00",
 "title": "\"Endlich zurück\": Dennis Schröder steht vor Comeback für die Charlotte Hornets",
@@ -31746,5 +31726,25 @@
 "C": 0
 },
 "score": 18
+},
+{
+"id": "7a38f791b7",
+"t": "2026-12-28T08:05:58.067319+00:00",
+"title": "Nikola Topic offers emotional message after breakout game for OKC Thunder",
+"bbw": "NBA - Blamage für Rockets: Houston geht gegen extrem ersatzgeschwächt Thunder unter",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 8,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 15
+},
+"score": 54
 }
 ]
