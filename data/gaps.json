@@ -1,123 +1,100 @@
 {
- "day": "2026-12-27",
- "at": "2026-12-27T06:04+01:00",
+ "day": "2026-12-28",
+ "at": "2026-12-28T06:10+01:00",
  "stats": {
-  "eigene": 244,
-  "getroffen": 10,
-  "weit_unten": 5,
-  "verpasst": 12,
-  "eigenformat": 217
+  "eigene": 116,
+  "getroffen": 0,
+  "weit_unten": 8,
+  "verpasst": 5,
+  "eigenformat": 103
  },
  "missed": [
   {
-   "title": "NBA - Nach Stichelei gegen Fans: LeBron James bei Rückkehr der Los Angeles Lakers ausgebuht",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS0VzRmJyb0UtSzJRX2FtVzM5a3hDTTJGbHpUeV83QmNLUjFzU2FnMFZfNEcxQmZyTVpYVFFrcS1VQ0lfNzhaaGdmRi1PS1VmUlMtdTJVY3dMdU91UFlTS2h5LW0xeEUwQXAtclE5LUg3QnpOdGVZTXk2dE80RjBETkU3dlhHZURXN1dXUlNtT3p6cVI2RWU5ZXFYbl9nb3lEVTh5X0x5NGJHX1MwZFZUd0Fraw?oc=5"
+   "title": "EuroLeague - Spitzenreiter rüstet weiter auf: Olympiakos Piräus schnappt sich Jordan Loyd",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdndMUEFBQkItYTEwaWR4MS02T3hkSUYxbXg4bEVaODlFcEdkcml0VHE2dTZQUXpKUnl6Z0VuR3VHbEtKM2FweXB2amY1ZThZRG9BYnJsVXdsd3djcDRMaEVnLUdBVlU2Q2NELVhrT1JUU0pfby1IQmxhN1BHYXROb3FHVTVzRVZBY1lDYnpHR1pRTllGbTJQaERBSDh4aWNWaFFVczExUmtvclFEVkZlcU5R?oc=5"
   },
   {
-   "title": "NBA - Anthony Edwards plant Comeback für die Minnesota Timberwolves im Januar",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWWdTQ1pZUFJjdEQzdWFGd0ZYY0hRM1RzV1U3Sm01VFVZNHVLQmY4dFROWUFMaW9jUjkzTlo4Ukk4Qy1SMURBelpMcEQwLVI4UnBtWWFjVi1UY2I3ZjVGVXpRUjhFUktITHdlV3pwdGNkN0cwLTlWRlhnRk9tSXpqSmFYRWdiaVJ2SERUUjN6eU5tNVFHX0xfbXBRNFlldkFUM3ViZUtsaFNTb21ZcXNXaGI2dw?oc=5"
+   "title": "Spitzenreiter rüstet weiter auf: Olympiakos schnappt sich Loyd",
+   "url": "https://www.basketball-world.news/artikel/spitzenreiter-ruestet-weiter-auf-olympiakos-schnappt-sich-loyd-1284324"
   },
   {
-   "title": "Nach Stichelei gegen Fans: LeBron bei Lakers-Rückkehr ausgebuht",
-   "url": "https://www.basketball-world.news/artikel/nach-stichelei-gegen-fans-lebron-bei-lakers-rueckkehr-ausgebuht-1284187"
+   "title": "\"Erbärmlich\": Ex-Bundestrainer Gordon Herbert mit Rundumschlag gegen eigenes Team",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNWFxdHVNSEtOZlR0ZWpwVU5oMzhyTU1sV0pKY1lFY1JqWnBhcGtEYzFLWXh3Sm9qRmpFTjZnbUZRN1JWWF9raWtiS0pFSFlCdEZObVd0cWFKQ3Y3SzFDVF9EZElLUm1tUE5iNHEtX2FPSW1adFBpeW5yVDZNMXUtODVZbGRfZk56WXlnM1kzMHRMdURySUVRM20tNXUwaWZ3MVByOW55bkFka0MxdE1SQnowY0hJcUtjSE5Vd05Raw?oc=5"
   },
   {
-   "title": "NBA - Mario Hezonja vor Abschied von den Cleveland Cavaliers? Berater spricht wohl mit EuroLeague-Klubs",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTVNjV1ZLdGUyMWJTSnNRMFk5YnJyTzdKd183Z1FsY2NnM0pxS2JOSjZEMjFRSnREM0tWZTFpUkJMR0ctYUpydFVtbGpFSk5wTDhtV1JIWmF2VGRVc0hTcVg5YVgyTnpaWjhVaGJ1UGxBZ1VRSEVFNmU5eXVsa3A5X0dqejM1T0FhWjU2WFRSclA4NTh2TmtNWUU0eDczZVFQZmlNTlFleHhSSk93MFZiQ01KMkdZSFdFcXc?oc=5"
+   "title": "Pöltl-Comeback, Rossi-Assist, Raimann-Verletzung: Österreicher mit Niederlagen im US-Sport",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNM05pNUtaaDVhVHNrWnVwQkpxSE95ZUF5czFsblJsUG1aazFPbmF6T0Vka19pbnpNOS0yelNJdzU2ZGlWMi1pcDlxSXEyY1Q3SlZCMWhtaDAza2c0T1pVRWMwUDFpdW5pc1RIdkg0RzFCOWpOdTVYME91UGlTaE9XSnNWTE5JYkViUzhfZVp2TkpyTW1KUXlvbWRYdXFIS0JHWUFlb3BLaWV2WS1SRC10QnAtZWF4cnMwakJrVjhCMTUzQjF0dHc?oc=5"
   },
   {
-   "title": "NBA - Nikola Jokic verrät bestes Weihnachtsgeschenk: Ein Sattel von Aaron Gordon",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTGlDQ0lyb3pkcHFVaXhCNjRQV0ZKTHBLbkVDdzVWcmVpU1Y0TGNTOUdYN2ZYVFdCelBYMTVlU05tMXYxRmZ5dU1reGFtZ0hjS2x0QjNXVjl2dUZnVWk2dnJldU1DOXBualowUWJTZjBQSUlZOFg1c3NmTkR5cDdLNzZiUkE0WTJ0UjMxNF9UdUtGSVR3aHhzMkNweXBCNzB3S25UU0VYYThuRVdfU1h0RnVkUEhYbnc1ZmZjbU1XOFdUbXM?oc=5"
+   "title": "\"Erbärmlich\": Ex-Bundestrainer Herbert mit Rundumschlag gegen eigenes Team",
+   "url": "https://www.basketball-world.news/artikel/erbaermlich-ex-bundestrainer-herbert-mit-rundumschlag-gegen-eigenes-team-1284344"
   },
   {
-   "title": "Comeback verzögert sich weiter: Wann Edwards zurückkehren soll",
-   "url": "https://www.basketball-world.news/artikel/comeback-verzoegert-sich-weiter-wann-edwards-zurueckkehren-soll-1284188"
-  },
-  {
-   "title": "Aus der Rotation geflogen: Hezonja offenbar vor Rückkehr nach Europa",
-   "url": "https://www.basketball-world.news/artikel/aus-der-rotation-geflogen-hezonja-offenbar-vor-rueckkehr-nach-europa-1284190"
-  },
-  {
-   "title": "Ein Sattel vom Ex-Teamkollegen: Jokic verrät sein bestes Weihnachtsgeschenk",
-   "url": "https://www.basketball-world.news/artikel/ein-sattel-vom-ex-teamkollegen-jokic-verraet-sein-bestes-weihnachtsgeschenk-1284194"
-  },
-  {
-   "title": "EuroLeague - Rekord-TV-Vertrag in Griechenland: Skai sichert sich Rechte bis 2033",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNalpjVDNsUTF5SHh1ODBra3d3ZmhMSlhjbkJlNzJ0bU9qSGtGT0FORVRSb2ZZcUlJazA5aXg0aHhaRVUwNzB5RjF1MGZ2UVlNQk10Vy1nVEJ2SlhUTENtaTNTbDZGWkZmbUg2dXNndjdnbW5lWHRleHBQZ2E2QVk0Zy1sT3p5dTlQUVRpb194d1U3VkkwUF81cUNTS2JHZlpaOGZPVXhkRjBvd1pXclk5d1ZabWJlLVQxZWlvVzVwTDJCek9wNTFKeWtfaw?oc=5"
-  },
-  {
-   "title": "Größter Deal der Ligageschichte: EuroLeague kassiert in Griechenland Rekordsumme",
-   "url": "https://www.basketball-world.news/artikel/groesster-deal-der-ligageschichte-euroleague-kassiert-in-griechenland-rekordsumme-1284199"
-  },
-  {
-   "title": "NBA - Jakob Pöltl von den Toronto Raptors spricht über Rückkehr nach Österreich",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOR3B5akZyS1JkbnVsOGsxOEJtRkJoLWtwQVN1VVRULUp1cS1xS3JDaVdXUHphbTM5Q3RqQTJPdUp2TkxjZU50SnREWW12eVdENkxvMVFfd3VHTG5QaXRmZVY2TXJlN0p0MnpVYmw3NHZHM1dOWTdOeGxrSVJhNVRFbG5oQ0VJOFFrVVhCTGFUMDZNTERjYUtyektqVC1RT3dPNUFQdEtoelF4eGh3cG9UVlRvbmtfbGhmeEZPUmNEOHVZcVdTZWJKb3JMUWU?oc=5"
-  },
-  {
-   "title": "Rückkehr nach Österreich \"recht wahrscheinlich\": Pöltl spricht über seine Zukunft",
-   "url": "https://www.basketball-world.news/artikel/rueckkehr-nach-oesterreich-recht-wahrscheinlich-poeltl-spricht-ueber-seine-zukunft-1284191"
-  },
-  {
-   "title": "NBA - LeBron James überragt bei Rückkehr nach L.A. - Lakers unterliegen Philadelphis 76ers ohne Luka Doncic",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYno5ckpzS1ZrYmpyeUVXZDg0X19rMFVBaWJLQVdpNkhkT1hfT2VmQmF1MUNtSWFoZ1g5SXJwRzhST2dBb1lyLTl5VndWUFJkN1FOMjhjdTNKOV9TbDFtdFY2VzlUNERBTGQ3Xzh4S2lnczBLNnZNdXpDbkgwTWhRRTdxNUZ5UW9ON212VW02NFdIY3QwZEFzcg?oc=5",
-   "radar": "NBA on Christmas winners, losers: LeBron shines in LA return; Steph Curry, Warriors stumble",
-   "score": 30
-  },
-  {
-   "title": "NBA - Gilgeous-Alexander und McCain überragen, Hartenstein trifft Dagger-Dreier: Thunder siegen in Minnesota",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR3ptandKbmVhMC1wTHBoNmJFMldweEljbEZpTHJNcTJsT0dDdEtCd2h0SUtVdFNRZ3dBNnZIX3R3OTRzaVYtYlFoRHJSaUtfblpaQ3JGc1FmWUJaaUlTZFROZnk2TkdWQlU4cmpwUjhpMVZ5WHF1UGdaV2V5TTdSQUsybDdTWGNuRVN2TmpCRVUzS0hJSnFRaEd2ZGFza2F5Q0V2TE5JOHkyUQ?oc=5",
-   "radar": "Basketball: Hartenstein siegt im \"Christmas Game\"",
-   "score": 30
-  },
-  {
-   "title": "Wemby sorgt für Lacher: \"Dann wurde mir der Mittelfinger gezeigt\" | 41-Punkte-Gala | Video",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPODI3RzZkcVhnWm9YOXVldHpJYjZwWWF6RGVrRmhubENPZTVtYkRmNW9XZGN2Q291MWxVZWRISWhOOWlUUHhGN2hTbUlSaEJ3Zy03THBUeURvMFZYYUx0OWFWM0pCTHMzcHRKOUdWZkNjQXZ3cWcxb3dpTVV3ek02dk1rTGFoSDUzZVc1VFVWVl9aU2FrR1FpWjBpZGlKa1R5?oc=5",
-   "radar": "Wembanyama leads Spurs past Knicks, LeBron makes triumphant return to LA",
-   "score": 29
-  },
-  {
-   "title": "Wemby sorgt für Lacher: \"Dann wurde mir der Mittelfinger gezeigt\"",
-   "url": "https://www.basketball-world.news/videos/wemby-sorgt-fuer-lacher-dann-wurde-mir-der-mittelfinger-gezeigt-1284225",
-   "radar": "Wembanyama leads Spurs past Knicks, LeBron makes triumphant return to LA",
-   "score": 29
+   "title": "NBA - Dennis Schröder stark in Form: Ersatzgeschwächte Charlotte Hornets überraschen in Atlanta",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQ2NTSDdkbVlZQThHR3k0SWJRcWhaMVBxMF9ob0RETlNqNjdQemNDYkVnaGxkUm5sYTlWazNreVJ3eEJiUk1COGdCaWhMU2pqVWp4VDVOX1FKRDRMVjU5WFY0NTI3SjFOUzNJZ0JjWG9hc2lDWExnODRCcFhmaENMRHE0LWdOUUpBRGNTSGJMWWNzVGIwVTdWXw?oc=5",
+   "radar": "Hornets' Dennis Schroder: Pops for 20 in Saturday's start",
+   "score": 28
   },
   {
    "title": "NBA - Desmond Bane springt für Franz Wagner ein: Orlando Magic erkämpfen sich nächsten Heimsieg",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQa0k3Qm8xbTlwd3E2MmpNZXFocXRmZDNMUWpwWTJTR0wycVVUcmh3MzlkajgzaE55YlZ2UFFqbjZXQmhtV1Z1RUx6OTdad3B3MXRHQzNIMFFhQ0J3OENhQzBsaWVEaVRwdHpLMTN4dXN6bkkzdDVzREQ3RDhXcGZsbVVGcGk5TWJaYjZxLWdHTQ?oc=5",
-   "radar": "Magic 94 - Raptors 84 (12/26/2026): Bane's 29 Points Propel Win",
-   "score": 28
+   "radar": "Beede’s Breakdown: Magic lean on defense, handle business against Bucks",
+   "score": 34
+  },
+  {
+   "title": "NBA: Cooper Flagg liefert nächste Gala - Dallas Mavericks setzen Siegesserie fort",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdmw1cHRKQ2p2OF9RX2owdUhqTVJCQXVHUWhIUmVWUnlpeFJMelFBV3hrSkJoTnY3MVVycEwyS1p2b1Bja3dsUFVCQmNkME5BeFNIRXp5dTVEWVFNWmI5NHNlcVRSTjZ1YVBfQVhtNnZKV0c2OG0xSmt2bkpxRmFPMl9OcnNXc0VTQU5JRk55RWU2ZzlvS0tNbGkwSG1TNUxVMFd6VE1LdWV4Zml3UkhEeg?oc=5",
+   "radar": "Jordan Ott explains Suns’ defensive breakdown against Mavericks",
+   "score": 29
+  },
+  {
+   "title": "Flagg liefert nächste Gala - Mavericks setzen Siegesserie fort",
+   "url": "https://www.basketball-world.news/artikel/flagg-liefert-naechste-gala-mavericks-setzen-siegesserie-fort-1284309",
+   "radar": "Jordan Ott explains Suns’ defensive breakdown against Mavericks",
+   "score": 29
+  },
+  {
+   "title": "Cooper Flagg schreibt wieder NBA-Geschichte für Dallas Mavericks - und findet das Haar in der Suppe",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbi1WcnprSl9ISGFlZTNVWVVvbDZEclVtaV9rNXpDWERlNUgxc3NvQ3YwUmRrX3ozMXFxdWNPVFFBWXFKYnV2ZTdPeEtpSEZ1RUhRTmFHcnY1VE03N19Lb09uckxBRmlEOVRKYjdzOVp3a18xTFVuVzY2aVhKVG11bWZwN0U2UDlxazktbkl4aVE2bTZVTTllVE9Uekh2N2VPLXllazdaX01HQ29HczRKTGViSW9PdllFaUNj?oc=5",
+   "radar": "Jordan Ott explains Suns’ defensive breakdown against Mavericks",
+   "score": 29
+  },
+  {
+   "title": "Flagg schreibt wieder NBA-Geschichte - und findet das Haar in der Suppe",
+   "url": "https://www.basketball-world.news/artikel/flagg-schreibt-wieder-nba-geschichte-und-findet-das-haar-in-der-suppe-1284336",
+   "radar": "Jordan Ott explains Suns’ defensive breakdown against Mavericks",
+   "score": 29
+  },
+  {
+   "title": "Lob für Dallas-Youngster Flagg: \"Für sein Alter unglaublich reif\"",
+   "url": "https://www.basketball-world.news/videos/lob-fuer-dallas-youngster-flagg-fuer-sein-alter-unglaublich-reif-1284356",
+   "radar": "Jordan Ott explains Suns’ defensive breakdown against Mavericks",
+   "score": 29
+  },
+  {
+   "title": "NBA - Blamage für Rockets: Houston geht gegen extrem ersatzgeschwächt Thunder unter",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWk5xRXNYM3RJZ3g4eEFzSmk4LWpBVkNvT3RRXzRSZ0Z0WlZKUVV0ZXZSU2JCcHlfWHR6UklYaXhmWG9uLWNFUW9pU3NIX1dXemYzUlRkbHJsRG5XWnhYZ1kxMjZ3Q19pNXhtMk56blNjXzVoVXJOSldEdVhjNlNZNVpIS1ExV0s4b093SS1TZlVmMXY0UWdlYWtPVndHYlh5?oc=5",
+   "radar": "Rockets Lay an Egg in \"Nasty\" Loss to Short-Handed Thunder",
+   "score": 30
   }
  ],
  "hints": [
-  "Die Schlagzeilen-Liste ist stark verunreinigt: Der Großteil sind Fußball-, NFL- und Statistik-Seiten (Spielplan, Bilanz, Aufstellung, 'Fußball heute live 1928'), die nicht aus der Redaktion stammen dürften. Der Scraper der eigenen Schlagzei",
-  "Verpasst wurden NBA-Verletzungs- und Comeback-Updates wie die verzögerte Rückkehr von Anthony Edwards (nr 57/71) sowie Anekdoten rund um die Weihnachtsspiele: LeBron wird ausgebuht (55/62), Jokić bekommt einen Sattel von Aaron Gordon (65/82",
-  "Es fehlen Europa-Gerüchte und EuroLeague-Business-News, etwa Hezonjas möglicher Wechsel von den Cavaliers in die EuroLeague (64/80) und der Rekord-TV-Vertrag mit Skai in Griechenland (85/98). Diese Themen bringen Portale wie Eurohoops schne",
-  "Jakob Pöltl als DACH-relevanter NBA-Spieler fehlt dem Radar völlig (115/127)."
+  "Die NBA-Nachrichten mit deutschem Bezug (Schröder, Wagner/Magic, Thunder, Flagg) deckt das Radar gut ab; der Großteil der restlichen Schlagzeilen sind Nicht-Basketball-Themen, Datenseiten oder BBL-Eigenformate.",
+  "Verpasst wurde der EuroLeague-Transfer Jordan Loyd zu Olympiakos: Vereinsmeldungen griechischer Topklubs kommen offenbar zu spät oder gar nicht an.",
+  "Die Aussagen von Ex-Bundestrainer Gordon Herbert über sein aktuelles Team fehlten; zu Herbert gibt es weder einen Namen noch eine Suchanfrage.",
+  "Die Österreicher-Übersicht (Pöltl-Comeback) fehlte trotz vorhandener Pöltl-Suchanfrage; österreichische Quellen wie laola1.at fehlen offenbar."
  ],
  "added": {
   "queries": [
-   "\"Anthony Edwards\" (return OR comeback OR injury OR update) when:2d",
-   "\"Jakob Pöltl\" OR \"Jakob Poeltl\" when:3d",
-   "site:eurohoops.net when:2d"
+   "\"Gordon Herbert\" when:3d",
+   "(Olympiacos OR Olympiakos) (signs OR agreement OR \"joins\") basketball when:2d",
+   "site:laola1.at basketball when:3d"
   ],
-  "people": {}
+  "people": {
+   "Gordon Herbert": 25
+  }
  },
  "queries": [
-  {
-   "q": "Cavaliers (Mitchell OR Mobley OR Atkinson) when:2d",
-   "lang": "en",
-   "day": "2026-12-19"
-  },
-  {
-   "q": "Panathinaikos (Bayern OR Bonga OR Francisco) when:2d",
-   "lang": "en",
-   "day": "2026-12-20"
-  },
-  {
-   "q": "\"Bayern Basketball\" (Leibenath OR Transfer OR Guard) when:2d",
-   "lang": "de",
-   "day": "2026-12-20"
-  },
   {
    "q": "(Hornets OR \"Naz Reid\") trade when:2d",
    "lang": "en",
@@ -227,6 +204,21 @@
    "q": "site:eurohoops.net when:2d",
    "lang": "en",
    "day": "2026-12-27"
+  },
+  {
+   "q": "\"Gordon Herbert\" when:3d",
+   "lang": "en",
+   "day": "2026-12-28"
+  },
+  {
+   "q": "(Olympiacos OR Olympiakos) (signs OR agreement OR \"joins\") basketball when:2d",
+   "lang": "en",
+   "day": "2026-12-28"
+  },
+  {
+   "q": "site:laola1.at basketball when:3d",
+   "lang": "de",
+   "day": "2026-12-28"
   }
  ],
  "people": {
@@ -239,7 +231,8 @@
   "Robert Wintermantel": 15,
   "Andreas Heyden": 15,
   "Herbert Hainer": 25,
-  "Srdjan Klaric": 15
+  "Srdjan Klaric": 15,
+  "Gordon Herbert": 25
  },
  "history": [
   {
@@ -401,6 +394,14 @@
    "weit_unten": 5,
    "verpasst": 12,
    "eigenformat": 217
+  },
+  {
+   "day": "2026-12-28",
+   "eigene": 116,
+   "getroffen": 0,
+   "weit_unten": 8,
+   "verpasst": 5,
+   "eigenformat": 103
   }
  ]
 }

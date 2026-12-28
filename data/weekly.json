@@ -81,5 +81,29 @@
    "verpasst": 52
   },
   "vorschlaege": []
+ },
+ {
+  "week": "2026-W53",
+  "at": "2026-12-28T06:11+01:00",
+  "noten": {
+   "benotet": 0
+  },
+  "vorwoche": {
+   "benotet": 5,
+   "im_zielbereich": 40,
+   "abweichung": 3.2,
+   "zu_hoch": 2,
+   "zu_niedrig": 1,
+   "ki_n": 2,
+   "ki_treffer": 100
+  },
+  "abdeckung": {
+   "tage": 8,
+   "relevant": 193,
+   "oben": 31,
+   "unten": 28,
+   "verpasst": 41
+  },
+  "vorschlaege": []
  }
 ]
