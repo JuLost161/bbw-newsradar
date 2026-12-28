@@ -6147,13 +6147,6 @@
 "text": "In der Basketball Champions League stand der letzte Spieltag der Gruppenphase an. Dabei gewann Alba Berlin zwar gegen Prag, verpasste allerdings den Gruppensieg. Die BMA365 Bamberg Baskets haben unterdessen ihren ersten Sieg auf europäischem Parkett gefeiert."
 },
 {
-"url": "https://www.basketball-world.news/artikel/sky-oder-prime-wer-zeigt-die-nba-heute-live-im-tv-und-stream-1263335",
-"title": "Sky oder Prime: Wer zeigt die NBA heute live im TV und Stream?",
-"datum": "2026-12-23",
-"typ": "Article",
-"text": "Die NBA-Saison 2026/27 ist am 20. Oktober gestartet. Bis zu den Finals im Juni erwartet die Basketballwelt nahezu täglich Spiele. Hier erfahrt Ihr, welche Partien diese Woche bei Sky und Prime Video live im TV und Stream laufen, was die Abos kosten und wann sich der League Pass lohnt."
-},
-{
 "url": "https://www.basketball-world.news/artikel/nach-coup-im-europe-cup-so-geht-es-fuer-trier-international-weiter-1279542",
 "title": "Nach Coup im Europe Cup: So geht es für Trier international weiter",
 "datum": "2026-12-23",
@@ -6756,6 +6749,13 @@
 "text": "Wer gibt in der Saison 2026/27 am meisten für Spielergehälter aus? Hier sind die Top 15 nach Gesamtgehalt (Payroll) - ein Überblick über die teuersten Kader der NBA."
 },
 {
+"url": "https://www.basketball-world.news/artikel/sky-oder-prime-wer-zeigt-die-nba-heute-live-im-tv-und-stream-1263335",
+"title": "Sky oder Prime: Wer zeigt die NBA heute live im TV und Stream?",
+"datum": "2026-12-27",
+"typ": "Article",
+"text": "Die NBA-Saison 2026/27 ist am 20. Oktober gestartet. Bis zu den Finals im Juni erwartet die Basketballwelt nahezu täglich Spiele. Hier erfahrt Ihr, welche Partien diese Woche bei Sky und Prime Video live im TV und Stream laufen, was die Abos kosten und wann sich der League Pass lohnt."
+},
+{
 "url": "bbw:1284249",
 "title": "Chemnitz gelingt Derby-Sieg beim MBC",
 "datum": "2026-12-27",
@@ -6868,25 +6868,53 @@
 "text": "Head Coach Dusty May lobte Cooper Flagg in den höchsten Tönen, nachdem der Youngster die Dallas Mavericks mit seinen 41 Punkten und 15 Assists zu einem Comeback-Sieg gegen Phoenix geführt hat."
 },
 {
-"url": "https://www.basketball-world.news/videos/unglaubliche-ogbe-show-alba-stolpert-erneut-in-hamburg-1284414",
+"url": "bbw:1284358",
+"title": "Ogbe und Kangudia lassen Hamburg beben: Towers schlagen Alba erneut",
+"datum": "2026-12-27",
+"typ": "FixtureReport",
+"text": "Basketball: Alba Berlin wird für die Hamburg Towers so langsam zum Lieblingsgegner. Die Towers schlugen den Deutschen Meister beim Eventspiel in der Barclays Arena mit 95:91 und holen den dritten Sieg in Folge gegen Alba."
+},
+{
+"url": "bbw:1284401",
+"title": "Befreiungsschlag für Würzburg: Ausgerechnet im Derby in Bamberg platzt der Knoten",
+"datum": "2026-12-27",
+"typ": "FixtureReport",
+"text": "Basketball: Die Fitness First Würzburg Baskets beenden ihre Niederlagenserie in der BBL. Im Derby siegten die Würzburger souverän mit 96:81 bei den BMA365 Bamberg Baskets und gewinnen erstmals seit Oktober wieder in der heimischen Liga."
+},
+{
+"url": "bbw:1284407",
+"title": "\"Unglaublich dumme Fehler\": Frust bei Oldenburg nach nächstem Rückschlag immer größer",
+"datum": "2026-12-27",
+"typ": "FixtureReport",
+"text": "Basketball: Science City Jena feiert einen wichtigen Sieg im Abstiegskampf. Jena schlug die EWE Baskets Oldenburg mit 89:83 nach Verlängerung und sendet im Abstiegskampf ein wichtiges Lebenszeichen. Oldenburg steckt nach der erneuten Niederlage dagegen tief im Abstiegskampf."
+},
+{
+"url": "bbw:1284414",
 "title": "Unglaubliche Ogbe-Show - Alba stolpert erneut in Hamburg",
 "datum": "2026-12-27",
-"typ": "Article",
-"text": ""
+"typ": "VideoTeaser",
+"text": "Die Veolia Tower Hamburg schlagen Alba Berlin in einem spektakulären Duell. Kenneth Ogbe dreht im letzten Viertel komplett auf und entscheidet das Spiel mit seinem ehemaligen Verein fast im Alleingang."
 },
 {
-"url": "https://www.basketball-world.news/videos/hochspannung-in-der-overtime-jena-holt-ersten-sieg-seit-anfang-oktober-1284423",
+"url": "bbw:1284423",
 "title": "Hochspannung in der Overtime: Jena holt ersten Sieg seit Anfang Oktober",
 "datum": "2026-12-27",
-"typ": "Article",
-"text": ""
+"typ": "VideoTeaser",
+"text": "Basketball: Science City Jena feiert gegen die EWE Baskets Oldenburg einen wichtigen Sieg im Kampf um den Klassenerhalt. Die Krise bei den Oldenburgern vergrößert sich durch die erneute Niederlage."
 },
 {
-"url": "https://www.basketball-world.news/videos/wuerzburg-beendet-niederlagen-serie-dominanter-erfolg-im-frankenderby-1284432",
+"url": "bbw:1284432",
 "title": "Würzburg beendet Niederlagen-Serie: Dominanter Erfolg im Frankenderby",
 "datum": "2026-12-27",
-"typ": "Article",
-"text": ""
+"typ": "VideoTeaser",
+"text": "Die Fitness First Würzburg Baskets siegen im Frankenderby bei den BMA365 Bamberg Baskets. Durch den Erfolg endet die Würzburger Niederlagen-Serie in der BBL."
+},
+{
+"url": "bbw:1284435",
+"title": "Blamage für Rockets: Houston geht gegen extrem ersatzgeschwächte Thunder unter",
+"datum": "2026-12-28",
+"typ": "FixtureReport",
+"text": "Basketball: Die Houston Rocktes empfangen die Oklahoma City Thunder. Vor dem vermeintlichen Top-Spiel im Westen könnten die Vorzeichen kaum unterschiedlicher sein. Während Houston quasi mit allen Stars spielt, fehlen OKC gleich acht Spieler."
 }
 ],
 "spiele": {
