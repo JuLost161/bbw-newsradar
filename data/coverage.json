@@ -1,87 +1,5 @@
 [
 {
-"id": "b19bf25ac4",
-"t": "2026-12-08T06:28:34.067446+00:00",
-"title": "Curry, 'national treasure,' returns from 9-game absence, nets 47 in Warriors' win",
-"bbw": "Curry explodiert bei seiner Rückkehr - Warriors überstehen Krimi in New Orleans",
-"feat": [
-"comp:NBA",
-"type:Verletzung",
-"src:ESPN",
-"star:Curry"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 16,
-"S": 8,
-"Q": 9,
-"C": 0
-},
-"score": 32
-},
-{
-"id": "167f317cfb",
-"t": "2026-12-08T06:28:34.067446+00:00",
-"title": "Barnes’ career-high 54 leads Raptors to rout Hornets",
-"bbw": "NBA - Dennis Schröder gibt Hornets-Comeback - Gala von Scottie Barnes rettet die Raptors",
-"feat": [
-"comp:NBA",
-"type:Rekord",
-"src:TalkBasket"
-],
-"parts": {
-"G": 8,
-"K": 15,
-"T": 12,
-"S": 0,
-"Q": 5,
-"C": 0
-},
-"score": 28
-},
-{
-"id": "897498b016",
-"t": "2026-12-08T06:58:13.297555+00:00",
-"title": "NBA says it was unaware of Jontay Porter’s gambling before his ‘misconduct’ as a player",
-"bbw": "Wusste die NBA von Porters Spielsucht? Liga wehrt sich gegen Vorwürfe",
-"feat": [
-"comp:NBA",
-"type:Stimmen/Analyse",
-"src:Orlando Sentinel"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 6,
-"S": 0,
-"Q": 8,
-"C": 10
-},
-"score": 31
-},
-{
-"id": "96de41014e",
-"t": "2026-12-08T07:18:19.545837+00:00",
-"title": "Steph Curry scores 47 in return from torn oblique in Warriors win: 'He's better than ever'",
-"bbw": "Auf den Spuren von Michael Jordan: Curry sorgt für nächsten Meilenstein",
-"feat": [
-"comp:NBA",
-"type:Verletzung",
-"src:The Athletic",
-"star:Curry"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 16,
-"S": 10,
-"Q": 10,
-"C": 15
-},
-"score": 97
-},
-{
 "id": "88a3ba3707",
 "t": "2026-12-08T07:18:19.545837+00:00",
 "title": "L'ailier de Toronto Scottie Barnes bat le record de la saison avec 54 points contre Charlotte",
@@ -31761,5 +31679,90 @@
 "C": 15
 },
 "score": 51
+},
+{
+"id": "d917b77045",
+"t": "2026-12-28T21:22:10.937350+00:00",
+"title": "BBL: Bayern gewinnen Spitzenspiel gegen Ludwigsburg",
+"bbw": "BBL - Andreas Obst überragt: FC Bayern München rettet Topspielsieg gegen MHP Riesen Ludwigsburg ins Ziel",
+"feat": [
+"comp:BBL",
+"type:Meldung",
+"src:SPORT1",
+"ger:BBL",
+"ger:FC Bayern"
+],
+"parts": {
+"G": 30,
+"K": 14,
+"T": 4,
+"S": 0,
+"Q": 6,
+"C": 6
+},
+"score": 56
+},
+{
+"id": "60f249ae9b",
+"t": "2026-12-28T21:22:10.937350+00:00",
+"title": "Warriors’ Stephen Curry to undergo MRI after hyperextending knee Sunday vs. Suns",
+"bbw": "Stephen Curry vor dem Aus, Franz Wagner unter Druck? Diese NBA-Stars bangen um ihre Awards - 65-Spiele-Regel",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NBC Sports",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 28
+},
+{
+"id": "e57b73c076",
+"t": "2026-12-28T21:22:10.937350+00:00",
+"title": "(VIDEO) Obst rešetao i vratio Bayern na pobednički kolosek – asistirali mu Lučić i Washington",
+"bbw": "BBL - Andreas Obst überragt: FC Bayern München rettet Topspielsieg gegen MHP Riesen Ludwigsburg ins Ziel",
+"feat": [
+"comp:BBL",
+"type:Meldung",
+"src:Basketball Sphere",
+"ger:Obst"
+],
+"parts": {
+"G": 28,
+"K": 14,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 27
+},
+{
+"id": "f60518329c",
+"t": "2026-12-28T21:22:10.937350+00:00",
+"title": "Nuggets, DeRozan splitting ways after team waives him",
+"bbw": "NBA: Denver Nuggets entlassen offenbar DeMar DeRozan",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:KDVR"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 20,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 25
 }
 ]
