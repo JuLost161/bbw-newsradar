@@ -1,26 +1,5 @@
 [
 {
-"id": "98af4a6e7b",
-"t": "2026-12-07T11:17:12.239224+00:00",
-"title": "New Anthony Davis Trade Rumors Update Wizards Star's Availability Ahead of 2027 NBA Deadline",
-"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
-"feat": [
-"comp:NBA",
-"type:Gerücht",
-"src:Bleacher Report",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 12,
-"S": 8,
-"Q": 7,
-"C": 0
-},
-"score": 38
-},
-{
 "id": "77d5ae3b13",
 "t": "2026-12-07T11:17:12.239224+00:00",
 "title": "Potential Warriors trade package for Anthony Davis revealed",
@@ -31742,5 +31721,25 @@
 "C": 0
 },
 "score": 35
+},
+{
+"id": "adfe6c6761",
+"t": "2026-12-28T06:25:17.567156+00:00",
+"title": "Hornets erase 22-point deficit to top reeling Heat",
+"bbw": "NBA - Dennis Schröder dreht 22-Punkte-Rückstand in Miami",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:theScore"
+],
+"parts": {
+"G": 8,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 6,
+"C": 6
+},
+"score": 18
 }
 ]
