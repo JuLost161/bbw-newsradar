@@ -1,26 +1,5 @@
 [
 {
-"id": "1dbde51e5d",
-"t": "2026-12-08T05:48:20.422158+00:00",
-"title": "Steph Curry scores 47 points in return from torn oblique in Warriors' win over Pelicans",
-"bbw": "Curry explodiert bei seiner Rückkehr - Warriors überstehen Krimi in New Orleans",
-"feat": [
-"comp:NBA",
-"type:Verletzung",
-"src:The Athletic",
-"star:Curry"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 16,
-"S": 8,
-"Q": 10,
-"C": 15
-},
-"score": 68
-},
-{
 "id": "0f6e4e0471",
 "t": "2026-12-08T05:48:20.422158+00:00",
 "title": "Orlando Magic's Franz Wagner Named NBA Eastern Conference Player of the Week",
@@ -31766,5 +31745,27 @@
 "C": 0
 },
 "score": 31
+},
+{
+"id": "e824f9b383",
+"t": "2026-12-28T18:03:04.699706+00:00",
+"title": "Cooper Flagg tied his career high with 15 assists",
+"bbw": "Cooper Flagg schreibt wieder NBA-Geschichte für Dallas Mavericks - und findet das Haar in der Suppe",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:NBC Sports",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 34
 }
 ]
