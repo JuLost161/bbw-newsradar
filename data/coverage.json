@@ -1,26 +1,5 @@
 [
 {
-"id": "31e0f85704",
-"t": "2026-12-07T23:52:22.164652+00:00",
-"title": "Steve Kerr says Steph Curry will play tonight for …",
-"bbw": "NBA - Golden State Warriors hoffen auf Rückkehr von Stephen Curry gegen die New Orleans Pelicans",
-"feat": [
-"comp:NBA",
-"type:Stimmen/Analyse",
-"src:HoopsHype",
-"star:Curry"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 6,
-"S": 8,
-"Q": 8,
-"C": 15
-},
-"score": 80
-},
-{
 "id": "21b6a8bd30",
 "t": "2026-12-07T23:52:22.164652+00:00",
 "title": "NBA: Franz Wagner scores 21 of his 37 points in fourth quarter to lead Magic to victory",
@@ -31760,5 +31739,29 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "174f61b330",
+"t": "2026-12-28T12:40:47.118924+00:00",
+"title": "Dennis Schröder glänzt bei Heat-Debakel - erkrankter Austin Reaves macht Doncic MVP-Konkurrenz",
+"bbw": "NBA - Austin Reaves führt Lakers mit 40 Punkten zum Sieg",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:SPOX",
+"ger:Dennis Schroder",
+"ger:Dennis Schröder",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 34,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 10
+},
+"score": 82
 }
 ]
