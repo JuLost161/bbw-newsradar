@@ -1,26 +1,5 @@
 [
 {
-"id": "8aa2656639",
-"t": "2026-12-07T19:33:32.480534+00:00",
-"title": "NBA rumors: Anthony Davis to Blazers, Kevin Love to 76ers, Brook Lopez to Raptors",
-"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
-"feat": [
-"comp:NBA",
-"type:Gerücht",
-"src:FanSided",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 12,
-"S": 8,
-"Q": 4,
-"C": 0
-},
-"score": 44
-},
-{
 "id": "d9e8f1905f",
 "t": "2026-12-07T19:33:32.480534+00:00",
 "title": "Michael Jordan gifts $20 million to NBA Players Legacy Fund",
@@ -31751,5 +31730,25 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "a4cf774738",
+"t": "2026-12-28T09:39:12.187767+00:00",
+"title": "Austin Reaves plays through illness, scores 40 points for L.A.",
+"bbw": "NBA - Austin Reaves führt Lakers mit 40 Punkten zum Sieg",
+"feat": [
+"comp:Sonstiges",
+"type:Meldung",
+"src:NBA.com"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 15
+},
+"score": 27
 }
 ]
