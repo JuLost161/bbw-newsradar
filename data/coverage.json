@@ -1,25 +1,5 @@
 [
 {
-"id": "6b6e40fa36",
-"t": "2026-12-08T02:28:19.994046+00:00",
-"title": "Donte DiVincenzo’s Latest Footage Will Get Timberwolves Fans Talking",
-"bbw": "NBA: Donte DiVincenzo vor Comeback? Minnesota Timberwolves schicken Guard in die G League",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:NewsBreak: Local News & Alerts"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 4,
-"C": 0
-},
-"score": 26
-},
-{
 "id": "f4670027f3",
 "t": "2026-12-08T02:56:46.770914+00:00",
 "title": "NBA: Jontay Porter spricht über angebliche Wett-Einsätze in Millionenhöhe",
@@ -31767,5 +31747,25 @@
 "C": 0
 },
 "score": 20
+},
+{
+"id": "33bd92c278",
+"t": "2026-12-28T14:41:42.172520+00:00",
+"title": "NBA rumors: Knicks target backup center, Warriors' waiting game, plus latest on DeMar DeRozan's Nuggets future",
+"bbw": "NBA: Kommt Yves Missi aus New Orleans? New York Knicks suchen offenbar neuen Center",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:CBS Sports NBA"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 7,
+"C": 6
+},
+"score": 55
 }
 ]
