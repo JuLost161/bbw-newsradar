@@ -1,50 +1,5 @@
 [
 {
-"id": "8edb9fb3db",
-"t": "2026-12-08T06:08:41.992195+00:00",
-"title": "Stephen Curry makes NBA history in injury comeback game, joins LeBron and Jordan",
-"bbw": "Auf den Spuren von Michael Jordan: Curry sorgt für nächsten Meilenstein",
-"feat": [
-"comp:NBA",
-"type:Verletzung",
-"src:BasketNews.com",
-"star:LeBron",
-"star:Stephen Curry",
-"star:Curry"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 16,
-"S": 10,
-"Q": 8,
-"C": 0
-},
-"score": 49
-},
-{
-"id": "ae747619c4",
-"t": "2026-12-08T06:28:34.067446+00:00",
-"title": "Scottie Barnes (Toronto) bat le record de la saison en NBA avec 54 points contre Charlotte",
-"bbw": "NBA - Dennis Schröder gibt Hornets-Comeback - Gala von Scottie Barnes rettet die Raptors",
-"feat": [
-"comp:NBA",
-"type:Rekord",
-"src:L'Équipe (Basket)",
-"star:Doncic",
-"star:Dončić"
-],
-"parts": {
-"G": 8,
-"K": 15,
-"T": 12,
-"S": 10,
-"Q": 4,
-"C": 15
-},
-"score": 84
-},
-{
 "id": "b19bf25ac4",
 "t": "2026-12-08T06:28:34.067446+00:00",
 "title": "Curry, 'national treasure,' returns from 9-game absence, nets 47 in Warriors' win",
@@ -31764,5 +31719,47 @@
 "C": 10
 },
 "score": 28
+},
+{
+"id": "c1143ce946",
+"t": "2026-12-28T21:02:09.049754+00:00",
+"title": "Warriors' Stephen Curry to get MRI on knee, out vs. Phoenix",
+"bbw": "Stephen Curry vor dem Aus, Franz Wagner unter Druck? Diese NBA-Stars bangen um ihre Awards - 65-Spiele-Regel",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NBA.com",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 8,
+"C": 15
+},
+"score": 52
+},
+{
+"id": "02e463fd9e",
+"t": "2026-12-28T21:02:09.049754+00:00",
+"title": "DeMar DeRozan, Nuggets agree to part ways after less than half a season together: Sources",
+"bbw": "NBA: Denver Nuggets entlassen offenbar DeMar DeRozan",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:The Athletic"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 20,
+"S": 10,
+"Q": 10,
+"C": 15
+},
+"score": 51
 }
 ]
