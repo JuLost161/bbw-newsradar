@@ -1,45 +1,5 @@
 [
 {
-"id": "e9e0a976a7",
-"t": "2026-12-07T22:19:34.420760+00:00",
-"title": "Donald Trump receives fancier Knicks championship ring than assistant coaches: Sources",
-"bbw": "NBA: Knicks-Besitzer James Dolan überreicht Donald Trump Meisterring - Team bleibt fern",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:The Athletic"
-],
-"parts": {
-"G": 6,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 10,
-"C": 0
-},
-"score": 39
-},
-{
-"id": "cc4340862f",
-"t": "2026-12-07T22:32:24.023562+00:00",
-"title": "Michael Jordan's $20 million assist aims to help former NBA players navigate life after hoops",
-"bbw": "Historische 20-Millionen-Dollar-Spende: Michael Jordan hilft ehemaligen NBA-Profis",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:The Athletic"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 10,
-"C": 15
-},
-"score": 32
-},
-{
 "id": "4a5b6132dc",
 "t": "2026-12-07T23:00:01.638579+00:00",
 "title": "Knicks owner Dolan visits Trump without team, gives him ring",
@@ -31755,5 +31715,47 @@
 "C": 0
 },
 "score": 31
+},
+{
+"id": "31f43ff7e9",
+"t": "2026-12-28T11:40:04.675445+00:00",
+"title": "Warriors earn crushing Steph Curry injury update after Timberwolves game",
+"bbw": "NBA - Stephen Curry überstreckt sich das Knie: Golden State Warriors warten auf MRT-Ergebnis",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:BasketNews.com",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 8,
+"C": 15
+},
+"score": 45
+},
+{
+"id": "a859d118ab",
+"t": "2026-12-28T11:40:04.675445+00:00",
+"title": "Erik Spoelstra finally admits major problem with Giannis-led Heat",
+"bbw": "\"Allein auf einer Insel\": Spoelstra legt großes Heat-Problem offen",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BasketNews.com",
+"star:Giannis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 8,
+"C": 0
+},
+"score": 32
 }
 ]
