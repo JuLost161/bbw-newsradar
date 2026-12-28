@@ -1,46 +1,5 @@
 [
 {
-"id": "4a5b6132dc",
-"t": "2026-12-07T23:00:01.638579+00:00",
-"title": "Knicks owner Dolan visits Trump without team, gives him ring",
-"bbw": "NBA: Knicks-Besitzer James Dolan überreicht Donald Trump Meisterring - Team bleibt fern",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:ESPN"
-],
-"parts": {
-"G": 6,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 9,
-"C": 10
-},
-"score": 33
-},
-{
-"id": "2ec165f61d",
-"t": "2026-12-07T23:40:32.100146+00:00",
-"title": "Steph Curry will play tonight in New Orleans. He will start at point guard. Steve Kerr: “He’s ready.”",
-"bbw": "NBA - Golden State Warriors hoffen auf Rückkehr von Stephen Curry gegen die New Orleans Pelicans",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Anthony Slater (Bluesky)",
-"star:Curry"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 8,
-"Q": 8,
-"C": 10
-},
-"score": 71
-},
-{
 "id": "31e0f85704",
 "t": "2026-12-07T23:52:22.164652+00:00",
 "title": "Steve Kerr says Steph Curry will play tonight for …",
@@ -31757,5 +31716,49 @@
 "C": 0
 },
 "score": 32
+},
+{
+"id": "2133f7a74a",
+"t": "2026-12-28T12:20:27.260788+00:00",
+"title": "Hornets' Dennis Schroder: Directs offense with 17 points",
+"bbw": "\"Findet seinen Rhythmus\": Dennis Schröder steigert sich - Charlotte Hornets flirten mit Play-Ins,NBA",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:CBS Sports",
+"ger:Dennis Schroder",
+"ger:Dennis Schröder",
+"ger:Schröder"
+],
+"parts": {
+"G": 34,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 6
+},
+"score": 37
+},
+{
+"id": "16ea7fac4e",
+"t": "2026-12-28T12:20:27.260788+00:00",
+"title": "Austin Reaves drops 40 reminiscent of Michael Jordan’s finest moment",
+"bbw": "NBA - Austin Reaves führt Lakers mit 40 Punkten zum Sieg",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:New York Post",
+"star:Michael Jordan"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 7,
+"Q": 6,
+"C": 0
+},
+"score": 25
 }
 ]
