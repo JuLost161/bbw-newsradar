@@ -601,6 +601,20 @@
  },
  {
   "if": [
+   "comp:NBA",
+   "title:Vegas"
+  ],
+  "unless": [
+   "title:Highlight",
+   "title:Highlights",
+   "title:Summer League"
+  ],
+  "points": 6.0,
+  "reason": "Die Besitzerfrage beim künftigen Las-Vegas-Team (Walmart-Erbin, 13-Milliarden-Gebot) wurde aus mehreren Quellen umgesetzt, auch ohne das Wort 'expansion' im Tit",
+  "kind": "news"
+ },
+ {
+  "if": [
    "title:Inside the NBA"
   ],
   "unless": [],
@@ -641,19 +655,6 @@
   ],
   "points": 6.0,
   "reason": "Dejounte Murray ist nach seinem Trade ein Thema: Sein starkes Zitat bekam Note 2, sein Suns-Debüt Note 3, beide lagen zu niedrig.",
-  "kind": "news"
- },
- {
-  "if": [
-   "comp:NBA",
-   "title:suitors"
-  ],
-  "unless": [
-   "title:Highlight",
-   "title:Highlights"
-  ],
-  "points": 6.0,
-  "reason": "Meldungen über Interessenten im Trade-Poker (z. B. 'leading suitors for Anthony Davis') wurden aus Dutzenden Quellen umgesetzt.",
   "kind": "news"
  }
 ]

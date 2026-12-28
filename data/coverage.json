@@ -1,45 +1,5 @@
 [
 {
-"id": "f64d79fb98",
-"t": "2026-12-08T08:11:12.734933+00:00",
-"title": "Donald Trump: New York Knicks schicken Trikot und Meisterring statt Besuch ins Weiße Haus",
-"bbw": "NBA: Knicks-Besitzer James Dolan überreicht Donald Trump Meisterring - Team bleibt fern",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Spiegel"
-],
-"parts": {
-"G": 6,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 7,
-"C": 0
-},
-"score": 27
-},
-{
-"id": "e2010d36be",
-"t": "2026-12-08T08:31:22.027036+00:00",
-"title": "Scottie Barnes opens up after historic 54-point night",
-"bbw": "NBA - Dennis Schröder gibt Hornets-Comeback - Gala von Scottie Barnes rettet die Raptors",
-"feat": [
-"comp:NBA",
-"type:Rekord",
-"src:TalkBasket"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 12,
-"S": 0,
-"Q": 5,
-"C": 0
-},
-"score": 34
-},
-{
 "id": "26aea41420",
 "t": "2026-12-08T08:51:28.786582+00:00",
 "title": "Steph Curry reflects on 47-point return from injury",
@@ -31765,5 +31725,47 @@
 "C": 10
 },
 "score": 67
+},
+{
+"id": "709ab6cc61",
+"t": "2026-12-28T23:25:35.684759+00:00",
+"title": "Bayern siegt im Spitzenspiel gegen Verfolger Ludwigsburg und untermauert seine Tabellenführung",
+"bbw": "Tabellenführung gefestigt: Bayern-Sieg gegen Ludwigsburg im Video | BBL-Highlights | Video",
+"feat": [
+"comp:BBL",
+"type:Spiel",
+"src:easyCredit BBL",
+"ger:BBL",
+"ger:FC Bayern"
+],
+"parts": {
+"G": 30,
+"K": 14,
+"T": 8,
+"S": 0,
+"Q": 9,
+"C": 10
+},
+"score": 40
+},
+{
+"id": "8e77829b87",
+"t": "2026-12-28T23:25:35.684759+00:00",
+"title": "Knicks in serious trade talks for Pelicans center, potential package revealed",
+"bbw": "NBA: Kommt Yves Missi aus New Orleans? New York Knicks suchen offenbar neuen Center",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 8,
+"C": 0
+},
+"score": 25
 }
 ]

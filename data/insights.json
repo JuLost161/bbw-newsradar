@@ -730,5 +730,32 @@
   "added": [],
   "removed": [],
   "changed": []
+ },
+ {
+  "day": "2026-12-29",
+  "at": "2026-12-29T00:23+01:00",
+  "comments": 61,
+  "grades": 170,
+  "covered": 218,
+  "findings": [
+   "Reine Videoclips, Live-Scores, Statistikseiten und Vorberichte ohne neue Infos wurden durchweg gestrichen oder mit Note 6 bewertet, auch bei deutschen Spielern wie Hartenstein oder Moritz Wagner.",
+   "Starke Zitate und Kurioses liegen regelmäßig 25 bis 35 Punkte zu niedrig: Dejounte Murrays 'That hurt me', Iversons 'worst injury', der Fan-Sturz in Cleveland und Patty Mills' Visa-Problem bekamen alle Note 2.",
+   "Veraltete Meldungen werden konsequent aussortiert, selbst wenn das Thema passt: Schröders längst beendeter Ausfall, Franz Wagners Spieler-der-Woche-Ehrung und ein halbes Jahr alter Theis-Wechsel wurden gestrichen.",
+   "Umgesetzt wurden vor allem große NBA-Geschichten mit vielen Quellen: Cooper Flaggs Rekorde, Currys Knieverletzung, Reaves' 40 Punkte trotz Krankheit, die Towns-Verlängerung und die Entlassungen von DeRozan und Trent Jr.",
+   "NBA Europe und das Ringen mit der EuroLeague bleiben ein Top-Thema: Das Exklusivstück von The Athletic und Silvers Pläne bekamen Note 1."
+  ],
+  "added": [
+   {
+    "points": 6.0,
+    "reason": "Die Besitzerfrage beim künftigen Las-Vegas-Team (Walmart-Erbin, 13-Milliarden-Gebot) wurde aus mehreren Quellen umgesetzt, auch ohne das Wort 'expansion' im Tit"
+   }
+  ],
+  "removed": [
+   {
+    "points": 6.0,
+    "reason": "Meldungen über Interessenten im Trade-Poker (z. B. 'leading suitors for Anthony Davis') wurden aus Dutzenden Quellen umgesetzt."
+   }
+  ],
+  "changed": []
  }
 ]
