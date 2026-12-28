@@ -1,91 +1,5 @@
 [
 {
-"id": "77d5ae3b13",
-"t": "2026-12-07T11:17:12.239224+00:00",
-"title": "Potential Warriors trade package for Anthony Davis revealed",
-"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:BasketNews.com",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 8,
-"Q": 8,
-"C": 0
-},
-"score": 25
-},
-{
-"id": "01ebbdb296",
-"t": "2026-12-07T11:54:07.097476+00:00",
-"title": "Cavs are in free fall; lose 118-105 to Magic",
-"bbw": "\"Hebt das Spiel auf neues Niveau\": Tristan da Silva adelt Franz Wagner | NBA, Orlando Magic",
-"feat": [
-"comp:NBA",
-"type:Spiel",
-"src:Yahoo Sports"
-],
-"parts": {
-"G": 14,
-"K": 15,
-"T": 8,
-"S": 0,
-"Q": 6,
-"C": 15
-},
-"score": 60
-},
-{
-"id": "2bbb439757",
-"t": "2026-12-07T11:54:07.097476+00:00",
-"title": "Nur Luka Doncic ist in einer Kategorie besser: Franz Wagner hat in der NBA einen neuen Spitznamen",
-"bbw": "Die NBA entdeckt \"Fourth Quarter Franz\": Wagner erklärt sein Erfolgsgeheimnis",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:SPOX",
-"ger:Franz Wagner",
-"star:Doncic",
-"star:Dončić"
-],
-"parts": {
-"G": 40,
-"K": 15,
-"T": 4,
-"S": 10,
-"Q": 4,
-"C": 0
-},
-"score": 42
-},
-{
-"id": "aefcf75e31",
-"t": "2026-12-07T11:54:07.097476+00:00",
-"title": "Cavs Postgame: Franz Wagner",
-"bbw": "Die NBA entdeckt \"Fourth Quarter Franz\": Wagner erklärt sein Erfolgsgeheimnis",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:NBA.com",
-"ger:Franz Wagner",
-"ger:Wagner"
-],
-"parts": {
-"G": 40,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 8,
-"C": 6
-},
-"score": 39
-},
-{
 "id": "2c4ac9f2f4",
 "t": "2026-12-07T11:54:07.097476+00:00",
 "title": "Stephen Curry officially listed as questionable for Monday",
@@ -31736,6 +31650,90 @@
 "G": 8,
 "K": 15,
 "T": 4,
+"S": 0,
+"Q": 6,
+"C": 6
+},
+"score": 18
+},
+{
+"id": "976c69ca99",
+"t": "2026-12-28T06:45:05.039851+00:00",
+"title": "Porté par Yaxel Lendeborg, Golden State s'impose d'un point face à Minnesota mais s'inquiète pour Stephen Curry",
+"bbw": "NBA: Maxey mit 39 Punkten, Curry verletzt, Lendeborg stark",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:L'Équipe (Basket)",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 29
+},
+{
+"id": "319f7e591e",
+"t": "2026-12-28T06:45:05.039851+00:00",
+"title": "Dennis Schroder Scores 17 Points In Win Over Heat",
+"bbw": "\"Findet seinen Rhythmus\": Dennis Schröder steigert sich - Charlotte Hornets flirten mit Play-Ins,NBA",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:FanDuel",
+"ger:Dennis Schroder",
+"ger:Dennis Schröder"
+],
+"parts": {
+"G": 34,
+"K": 15,
+"T": 8,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 28
+},
+{
+"id": "3a55896ce8",
+"t": "2026-12-28T06:45:05.039851+00:00",
+"title": "Lakers 110-98 Grizzlies (Dec 27, 2026) Game Recap",
+"bbw": "NBA - Austin Reaves führt Lakers mit 40 Punkten zum Sieg",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:ESPN"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 8,
+"S": 0,
+"Q": 9,
+"C": 0
+},
+"score": 19
+},
+{
+"id": "5fcf93ce4c",
+"t": "2026-12-28T06:45:05.039851+00:00",
+"title": "Maxey erupts for 39 points as 76ers edge scrappy Clippers",
+"bbw": "NBA: Maxey mit 39 Punkten, Curry verletzt, Lendeborg stark",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:theScore"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 8,
 "S": 0,
 "Q": 6,
 "C": 6
