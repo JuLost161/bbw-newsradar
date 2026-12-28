@@ -1,50 +1,5 @@
 [
 {
-"id": "68f4a33c52",
-"t": "2026-12-08T04:41:21.252989+00:00",
-"title": "Scottie Barnes' 54 points tie Raptors record, pass Luka Dončić's for NBA season high",
-"bbw": "NBA - Dennis Schröder gibt Hornets-Comeback - Gala von Scottie Barnes rettet die Raptors",
-"feat": [
-"comp:NBA",
-"type:Rekord",
-"src:The Athletic",
-"star:Doncic",
-"star:Dončić"
-],
-"parts": {
-"G": 8,
-"K": 15,
-"T": 12,
-"S": 10,
-"Q": 10,
-"C": 15
-},
-"score": 59
-},
-{
-"id": "4ece85a496",
-"t": "2026-12-08T04:41:21.252989+00:00",
-"title": "NBA Roundup: Injury-hit Heat fall without Giannis; Curry, Schroder return",
-"bbw": "NBA - Dennis Schröder gibt Hornets-Comeback - Gala von Scottie Barnes rettet die Raptors",
-"feat": [
-"comp:NBA",
-"type:Verletzung",
-"src:Eurohoops",
-"ger:Schröder",
-"star:Curry",
-"star:Giannis"
-],
-"parts": {
-"G": 32,
-"K": 15,
-"T": 16,
-"S": 10,
-"Q": 8,
-"C": 0
-},
-"score": 58
-},
-{
 "id": "c474e6fa3b",
 "t": "2026-12-08T05:01:38.964455+00:00",
 "title": "Steph Curry’s wife Ayesha leaks his injury return status ahead of Warriors game",
@@ -31767,5 +31722,47 @@
 "C": 0
 },
 "score": 23
+},
+{
+"id": "90aa1df580",
+"t": "2026-12-28T16:02:07.663778+00:00",
+"title": "Stephen Curry To Undergo MRI On Right Knee",
+"bbw": "NBA - Stephen Curry überstreckt sich das Knie: Golden State Warriors warten auf MRT-Ergebnis",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Hoops Rumors",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 7,
+"C": 15
+},
+"score": 60
+},
+{
+"id": "5f5da9c3b5",
+"t": "2026-12-28T16:02:07.663778+00:00",
+"title": "Austin Reaves overcomes illness to drop 40 points in Lakers win over Grizzlies",
+"bbw": "\"MVP\"-Rufe für kranken Reaves: Lakers-Star liefert heldenhafte Gala",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:Yahoo Sports"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 8,
+"S": 10,
+"Q": 6,
+"C": 10
+},
+"score": 27
 }
 ]
