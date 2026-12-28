@@ -1,45 +1,5 @@
 [
 {
-"id": "25cdb04666",
-"t": "2026-12-08T07:38:30.110088+00:00",
-"title": "Scottie Barnes nella storia dei Raptors: 54 punti contro Charlotte, eguagliato il record di franchigia",
-"bbw": "NBA - Dennis Schröder gibt Hornets-Comeback - Gala von Scottie Barnes rettet die Raptors",
-"feat": [
-"comp:NBA",
-"type:Rekord",
-"src:Pianeta Basket"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 12,
-"S": 0,
-"Q": 4,
-"C": 0
-},
-"score": 31
-},
-{
-"id": "6978c564d1",
-"t": "2026-12-08T07:58:36.313983+00:00",
-"title": "Staying Hot: Barnes matches Raptors record with 54 points, now fourth in NBA scoring",
-"bbw": "NBA - Dennis Schröder gibt Hornets-Comeback - Gala von Scottie Barnes rettet die Raptors",
-"feat": [
-"comp:NBA",
-"type:Rekord",
-"src:battlefordsNOW"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 12,
-"S": 0,
-"Q": 4,
-"C": 0
-},
-"score": 30
-},
-{
 "id": "f64d79fb98",
 "t": "2026-12-08T08:11:12.734933+00:00",
 "title": "Donald Trump: New York Knicks schicken Trikot und Meisterring statt Besuch ins Weiße Haus",
@@ -31763,5 +31723,47 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "22c7dbc8c3",
+"t": "2026-12-28T23:02:57.010082+00:00",
+"title": "DeMar DeRozan Reportedly Apologized to Nuggets Players, Coaches Before Release from Contract",
+"bbw": "NBA: Denver Nuggets entlassen offenbar DeMar DeRozan",
+"feat": [
+"comp:NBA",
+"type:Aufreger/Kurioses",
+"src:Bleacher Report"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 14,
+"S": 0,
+"Q": 7,
+"C": 15
+},
+"score": 68
+},
+{
+"id": "76da45e220",
+"t": "2026-12-28T23:02:57.010082+00:00",
+"title": "Warriors' longtime insider drops positive Stephen Curry injury update",
+"bbw": "Stephen Curry vor dem Aus, Franz Wagner unter Druck? Diese NBA-Stars bangen um ihre Awards - 65-Spiele-Regel",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:BasketNews.com",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 8,
+"C": 10
+},
+"score": 67
 }
 ]

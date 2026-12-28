@@ -10311,6 +10311,37 @@
 "removed": null,
 "reasons": null,
 "ki": null
+},
+{
+"mid": "umg-sug-th-simonaslukosius-int",
+"t": 1798499209,
+"id": "th-simonaslukosius-int",
+"kind": "thema",
+"grade": 4,
+"label": null,
+"comment": "",
+"feat": [
+"typ:person",
+"fmt:Interview",
+"ger:Simonas Lukosius",
+"comp:Ausland",
+"luecke:hoch",
+"tag:wochenende",
+"phase:hauptrunde",
+"tag:bbl",
+"phase:hauptrunde|typ:person",
+"phase:hauptrunde|fmt:Interview",
+"phase:hauptrunde|comp:Ausland",
+"tag:wochenende|fmt:Interview",
+"tag:bbl|fmt:Interview"
+],
+"parts": {},
+"title": "Simonas Lukosius im Gespräch",
+"score": null,
+"done": null,
+"removed": null,
+"reasons": null,
+"ki": null
 }
 ]
 }
