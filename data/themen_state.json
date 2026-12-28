@@ -2955,13 +2955,6 @@
 "text": "Die NBA hält weiter an ihren Plänen für die NBA Europe ab Sommer 2027 fest. Laut Chus Bueno fehle für eine gemeinsame Liga inzwischen schlichtweg die Zeit. Welche Warnung der EuroLeague-CEO außerdem aussprach."
 },
 {
-"url": "https://www.basketball-world.news/artikel/diese-bbl-spiele-gibt-es-kostenlos-im-stream-und-tv-1054480",
-"title": "Diese BBL-Spiele gibt es kostenlos im Stream und TV",
-"datum": "2026-12-05",
-"typ": "Article",
-"text": "Die Saison in der BBL ist gestartet! Hier erfahrt Ihr, wo Ihr die nächsten Spiele im kostenlosen Stream und Live-TV verfolgen könnt."
-},
-{
 "url": "https://www.basketball-world.news/slideshow/nur-noch-einer-vor-flagg-die-teenager-mit-den-meisten-karrierepunkten-1271676",
 "title": "Nur noch einer vor Flagg: Die Teenager mit den meisten Karrierepunkten",
 "datum": "2026-12-05",
@@ -6749,6 +6742,13 @@
 "text": "Die MHP Riesen Ludwigsburg haben gegen die Skyliners Frankfurt einen knappen Heimerfolg feiern können. Damit haben die Schwaben nun fünf Partien in Folge gewonnen und sind neuer Tabellenzweiter."
 },
 {
+"url": "https://www.basketball-world.news/artikel/diese-bbl-spiele-gibt-es-kostenlos-im-stream-und-tv-1054480",
+"title": "Diese BBL-Spiele gibt es kostenlos im Stream und TV",
+"datum": "2026-12-27",
+"typ": "Article",
+"text": "Die Saison in der BBL ist gestartet! Hier erfahrt Ihr, wo Ihr die nächsten Spiele im kostenlosen Stream und Live-TV verfolgen könnt."
+},
+{
 "url": "https://www.basketball-world.news/slideshow/nur-ein-team-zahlt-mehr-als-die-magic-die-teuersten-nba-kader-2026-27-1155446",
 "title": "Nur ein Team zahlt mehr als die Magic: Die teuersten NBA-Kader 2026/27",
 "datum": "2026-12-27",
@@ -6861,8 +6861,29 @@
 "text": "13 Bundesliga-Duelle, nur ein Sieg: Gegen die Niners Chemnitz tut sich der MBC besonders schwer. Auch diesmal reichte ein starker Start nicht - woran es lag."
 },
 {
-"url": "https://www.basketball-world.news/videos/lob-fuer-dallas-youngster-flagg-fuer-sein-alter-unglaublich-reif-1284356",
+"url": "bbw:1284356",
 "title": "Lob für Dallas-Youngster Flagg: \"Für sein Alter unglaublich reif\"",
+"datum": "2026-12-27",
+"typ": "VideoTeaser",
+"text": "Head Coach Dusty May lobte Cooper Flagg in den höchsten Tönen, nachdem der Youngster die Dallas Mavericks mit seinen 41 Punkten und 15 Assists zu einem Comeback-Sieg gegen Phoenix geführt hat."
+},
+{
+"url": "https://www.basketball-world.news/videos/unglaubliche-ogbe-show-alba-stolpert-erneut-in-hamburg-1284414",
+"title": "Unglaubliche Ogbe-Show - Alba stolpert erneut in Hamburg",
+"datum": "2026-12-27",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/videos/hochspannung-in-der-overtime-jena-holt-ersten-sieg-seit-anfang-oktober-1284423",
+"title": "Hochspannung in der Overtime: Jena holt ersten Sieg seit Anfang Oktober",
+"datum": "2026-12-27",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/videos/wuerzburg-beendet-niederlagen-serie-dominanter-erfolg-im-frankenderby-1284432",
+"title": "Würzburg beendet Niederlagen-Serie: Dominanter Erfolg im Frankenderby",
 "datum": "2026-12-27",
 "typ": "Article",
 "text": ""
@@ -9197,7 +9218,7 @@
 "2026-12-25": 13,
 "2026-12-26": 2,
 "2026-12-27": 3,
-"2026-12-28": 1
+"2026-12-28": 2
 },
 "Dennis Schroder": {
 "2026-12-07": 5,
