@@ -1,45 +1,5 @@
 [
 {
-"id": "d9e8f1905f",
-"t": "2026-12-07T19:33:32.480534+00:00",
-"title": "Michael Jordan gifts $20 million to NBA Players Legacy Fund",
-"bbw": "Historische 20-Millionen-Dollar-Spende: Michael Jordan hilft ehemaligen NBA-Profis",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:ESPN"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 9,
-"C": 15
-},
-"score": 34
-},
-{
-"id": "af095b96a8",
-"t": "2026-12-07T20:13:11.761010+00:00",
-"title": "Fan hospitalized after falling to lower section of Rocket Arena during Cavaliers game",
-"bbw": "Bange Minuten in Cleveland: Zuschauer stürzt von einer Tribüne",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:New York Post"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 6,
-"C": 10
-},
-"score": 54
-},
-{
 "id": "6e624c2c7b",
 "t": "2026-12-07T20:33:18.511315+00:00",
 "title": "Steph Curry expected to return for Warriors vs. Pelicans on Monday night",
@@ -31750,5 +31710,47 @@
 "C": 15
 },
 "score": 27
+},
+{
+"id": "69533abd5c",
+"t": "2026-12-28T09:59:25.065490+00:00",
+"title": "Nouvelle blessure pour Stephen Curry, victime d'une hyperextension au genou !",
+"bbw": "NBA - Stephen Curry überstreckt sich das Knie: Golden State Warriors warten auf MRT-Ergebnis",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:BeBasket",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 4,
+"C": 6
+},
+"score": 30
+},
+{
+"id": "1cd1f81289",
+"t": "2026-12-28T09:59:25.065490+00:00",
+"title": "Lakers approach Bulls over potential trade, two targets revealed",
+"bbw": "NBA - Los Angeles Lakers fragen offenbar bei Chicago Bulls an: Jalen Smith und Isaac Okoro im Visier",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 8,
+"C": 0
+},
+"score": 29
 }
 ]
