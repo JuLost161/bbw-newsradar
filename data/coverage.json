@@ -1,28 +1,5 @@
 [
 {
-"id": "0f6e4e0471",
-"t": "2026-12-08T05:48:20.422158+00:00",
-"title": "Orlando Magic's Franz Wagner Named NBA Eastern Conference Player of the Week",
-"bbw": "Basketball - Zum zweiten Mal in seiner Karriere: Franz Wagner erhält NBA-Auszeichnung zum Spieler der Woche",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:NBA.com",
-"ger:Deutschland-Bezug",
-"ger:Franz Wagner",
-"ger:Wagner"
-],
-"parts": {
-"G": 40,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 8,
-"C": 15
-},
-"score": 42
-},
-{
 "id": "2489174539",
 "t": "2026-12-08T05:48:20.422158+00:00",
 "title": "Warriors starters tonight at Pelicans Steph Curry Brandin Podziemski Gui Santos Yaxel Lendeborg Draymond Green",
@@ -31767,5 +31744,26 @@
 "C": 0
 },
 "score": 34
+},
+{
+"id": "6a7828db9e",
+"t": "2026-12-28T18:43:16.883879+00:00",
+"title": "Curry to undergo MRI after hyperextending knee",
+"bbw": "NBA - Stephen Curry überstreckt sich das Knie: Golden State Warriors warten auf MRT-Ergebnis",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:theScore",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 6,
+"C": 15
+},
+"score": 54
 }
 ]
