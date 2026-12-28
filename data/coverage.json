@@ -1,25 +1,5 @@
 [
 {
-"id": "8c903dd440",
-"t": "2026-12-08T05:48:20.422158+00:00",
-"title": "Golden State Warriors vs New Orleans Pelicans Dec 7, 2026 NBA Blueprint",
-"bbw": "Curry explodiert bei seiner Rückkehr - Warriors überstehen Krimi in New Orleans",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:NBA.com"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 8,
-"C": 10
-},
-"score": 27
-},
-{
 "id": "f7b90947a9",
 "t": "2026-12-08T06:08:41.992195+00:00",
 "title": "Stephen Curry tucks in 47 in return: “Things worked out”",
@@ -31765,5 +31745,26 @@
 "C": 6
 },
 "score": 26
+},
+{
+"id": "e5e236ae9a",
+"t": "2026-12-28T19:43:47.127851+00:00",
+"title": "EuroLeague, Maccabi Tel Aviv: Daniel Theis escluso dalla lista, possibile trasferimento in un altro club",
+"bbw": "Basketball, EuroLeague: Abgang von Daniel Theis fix? Maccabi Tel Aviv nimmt Center aus Kaderliste",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:Pianeta Basket",
+"ger:Daniel Theis"
+],
+"parts": {
+"G": 28,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 34
 }
 ]
