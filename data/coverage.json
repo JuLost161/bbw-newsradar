@@ -1,128 +1,5 @@
 [
 {
-"id": "36be1bfc6b",
-"t": "2026-12-07T12:59:20.431101+00:00",
-"title": "NBA Turns To Individual EuroLeague Clubs After Rejecting Counteroffer",
-"bbw": "Paukenschlag: NBA-Europe-Verhandlungen vor dem Ende - kommt jetzt der Alleingang?",
-"feat": [
-"comp:EuroLeague",
-"type:Meldung",
-"src:RealGM"
-],
-"parts": {
-"G": 0,
-"K": 11,
-"T": 4,
-"S": 0,
-"Q": 4,
-"C": 0
-},
-"score": 26
-},
-{
-"id": "1228b4aab9",
-"t": "2026-12-07T13:39:43.193540+00:00",
-"title": "NBA set to approach EuroLeague clubs individually as partnership talks stall",
-"bbw": "Paukenschlag: NBA-Europe-Verhandlungen vor dem Ende - kommt jetzt der Alleingang?",
-"feat": [
-"comp:EuroLeague",
-"type:Meldung",
-"src:BasketNews.com"
-],
-"parts": {
-"G": 0,
-"K": 11,
-"T": 4,
-"S": 0,
-"Q": 8,
-"C": 6
-},
-"score": 68
-},
-{
-"id": "4e9fbaec6d",
-"t": "2026-12-07T13:39:43.193540+00:00",
-"title": "Luka Doncic battles through calf contusion, steers Lakers' win over Thunder",
-"bbw": "\"Wäre es mein linkes Bein gewesen\": Doncic gibt Einblick in Verletzungsschreck",
-"feat": [
-"comp:NBA",
-"type:Spiel",
-"src:ESPN",
-"star:Doncic",
-"star:Dončić"
-],
-"parts": {
-"G": 8,
-"K": 15,
-"T": 8,
-"S": 10,
-"Q": 9,
-"C": 15
-},
-"score": 61
-},
-{
-"id": "2c8055178d",
-"t": "2026-12-07T15:07:26.444495+00:00",
-"title": "Potential deal between NBA, EuroLeague teeters on 'knife's edge'",
-"bbw": "NBA-Europe-Verhandlungen vor dem Ende - kommt jetzt der Alleingang?",
-"feat": [
-"comp:EuroLeague",
-"type:Meldung",
-"src:The Athletic"
-],
-"parts": {
-"G": 0,
-"K": 11,
-"T": 4,
-"S": 0,
-"Q": 10,
-"C": 15
-},
-"score": 69
-},
-{
-"id": "308c93937e",
-"t": "2026-12-07T15:07:26.444495+00:00",
-"title": "Cavaliers fan taken to hospital after falling from club level to lower bowl",
-"bbw": "Bange Minuten in Cleveland: Zuschauer stürzt von einer Tribüne",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Sportsnet.ca"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 4,
-"C": 6
-},
-"score": 22
-},
-{
-"id": "765ccbe24c",
-"t": "2026-12-07T15:33:01.708154+00:00",
-"title": "Anthony Davis vor dem nächsten Trade? Zwei Teams sollen den NBA-Superstar im Visier haben",
-"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:SPOX",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 8,
-"Q": 4,
-"C": 0
-},
-"score": 33
-},
-{
 "id": "85e94c436e",
 "t": "2026-12-07T16:34:00.536865+00:00",
 "title": "NBA, EuroLeague Deal on 'Knife's Edge,' Latest Rumors Reveal Full Details on Contract Negotiations",
@@ -31741,5 +31618,133 @@
 "C": 0
 },
 "score": 26
+},
+{
+"id": "d799c577a0",
+"t": "2026-12-28T07:45:51.514502+00:00",
+"title": "Short-handed Clippers can’t complete comeback vs. LeBron-less 76ers",
+"bbw": "Maxey explodiert mit 39 Punkten, Lendeborg rettet Warriors, da Silva überzeugt",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Los Angeles Times",
+"star:LeBron"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 10
+},
+"score": 45
+},
+{
+"id": "3d1eb9d832",
+"t": "2026-12-28T07:45:51.514502+00:00",
+"title": "Warriors' Stephen Curry to have MRI on hyperextended knee",
+"bbw": "Nächste Sorge um Curry: Warriors-Star muss nach Wolves-Krimi zum MRT",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ESPN",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 9,
+"C": 15
+},
+"score": 43
+},
+{
+"id": "801fc3f001",
+"t": "2026-12-28T07:45:51.514502+00:00",
+"title": "Engins pyrotechniques lancés, parquet en feu et report : la rocambolesque finale de la Coupe de Turquie entre Galatasaray et Fenerbahçe stoppée en plein match",
+"bbw": "Istanbul-Derby eskaliert: Pokalfinale der Frauen nach Fackelwürfen abgebrochen",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:L'Équipe (Basket)"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 15
+},
+"score": 34
+},
+{
+"id": "b474c06bd4",
+"t": "2026-12-28T07:45:51.514502+00:00",
+"title": "Stephen Curry Leaves Warriors-Timberwolves Game with Apparent Ankle Injury",
+"bbw": "Nächste Sorge um Curry: Warriors-Star muss nach Wolves-Krimi zum MRT",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Sports Illustrated",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 29
+},
+{
+"id": "a1a89df5a8",
+"t": "2026-12-28T07:45:51.514502+00:00",
+"title": "Warriors: Stephen Curry si infortuna al ginocchio destro, salterà la sfida contro Phoenix",
+"bbw": "Nächste Sorge um Curry: Warriors-Star muss nach Wolves-Krimi zum MRT",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Pianeta Basket",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 28
+},
+{
+"id": "1269adaabf",
+"t": "2026-12-28T07:45:51.514502+00:00",
+"title": "NBA: Siege für deutsche Profis",
+"bbw": "NBA - Schröder, Steinbach und Anderson überzeugen beim Hornets-Comeback: Wie real ist Charlottes Lauf?",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:SPORT1",
+"ger:Deutschland-Bezug"
+],
+"parts": {
+"G": 18,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 6,
+"C": 0
+},
+"score": 18
 }
 ]

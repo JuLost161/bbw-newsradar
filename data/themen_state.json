@@ -6915,6 +6915,55 @@
 "datum": "2026-12-28",
 "typ": "FixtureReport",
 "text": "Basketball: Die Houston Rocktes empfangen die Oklahoma City Thunder. Vor dem vermeintlichen Top-Spiel im Westen könnten die Vorzeichen kaum unterschiedlicher sein. Während Houston quasi mit allen Stars spielt, fehlen OKC gleich acht Spieler."
+},
+{
+"url": "bbw:1284478",
+"title": "40 Punkte trotz Krankheit: Reaves führt Doncic-lose Lakers furios zum Sieg",
+"datum": "2026-12-28",
+"typ": "FixtureReport",
+"text": "Die Los Angeles Lakers haben nach zwei Niederlagen in die Erfolgsspur zurückgefunden: Angeführt vom kranken Austin Reaves, der 40 Punkte auflegte, gewannen die Kalifornier ohne Luka Doncic mit 110:98 gegen die Memphis Grizzlies. Zur Pause hatte L.A. noch zurückgelegen."
+},
+{
+"url": "bbw:1284479",
+"title": "Schröder überragend: Charlotte überrumpelt Miami nach 22-Punkte-Rückstand",
+"datum": "2026-12-28",
+"typ": "FixtureReport",
+"text": "Die Charlotte Hornets haben bei den Miami Heat einen 22-Punkte-Rückstand gedreht und mit 129:123 gewonnen. Neben dem überragenden Brandon Miller überzeugte Dennis Schröder als Regisseur, auch Hannes Steinbach und Christian Anderson halfen beim vierten Sieg in Serie."
+},
+{
+"url": "https://www.basketball-world.news/artikel/maxey-explodiert-mit-39-punkten-lendeborg-rettet-warriors-da-silva-ueberzeugt-1284480",
+"title": "Maxey explodiert mit 39 Punkten, Lendeborg rettet Warriors, da Silva überzeugt",
+"datum": "2026-12-28",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/naechste-sorge-um-curry-warriors-star-muss-nach-wolves-krimi-zum-mrt-1284484",
+"title": "Nächste Sorge um Curry: Warriors-Star muss nach Wolves-Krimi zum MRT",
+"datum": "2026-12-28",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/nach-blamage-gegen-schroeders-hornets-giannis-schlaegt-alarm-1284487",
+"title": "Nach Blamage gegen Schröders Hornets: Giannis schlägt Alarm",
+"datum": "2026-12-28",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/deutsche-hornets-ueberzeugen-beim-mega-comeback-wie-real-ist-charlottes-lauf-1284488",
+"title": "Deutsche Hornets überzeugen beim Mega-Comeback: Wie real ist Charlottes Lauf?",
+"datum": "2026-12-28",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/istanbul-derby-eskaliert-pokalfinale-der-frauen-nach-fackelwuerfen-abgebrochen-1284490",
+"title": "Istanbul-Derby eskaliert: Pokalfinale der Frauen nach Fackelwürfen abgebrochen",
+"datum": "2026-12-28",
+"typ": "Article",
+"text": ""
 }
 ],
 "spiele": {
@@ -8744,7 +8793,7 @@
 "2026-12-25": 23,
 "2026-12-26": 30,
 "2026-12-27": 14,
-"2026-12-28": 12
+"2026-12-28": 13
 },
 "Banchero": {
 "2026-12-07": 5,
@@ -10139,7 +10188,8 @@
 "2026-12-27": 7
 },
 "Kareem Abdul-Jabbar": {
-"2026-12-17": 1
+"2026-12-17": 1,
+"2026-12-28": 1
 },
 "Ivan Kharchenkov": {
 "2026-12-18": 1,
