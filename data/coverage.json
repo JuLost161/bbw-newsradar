@@ -1,46 +1,5 @@
 [
 {
-"id": "6e624c2c7b",
-"t": "2026-12-07T20:33:18.511315+00:00",
-"title": "Steph Curry expected to return for Warriors vs. Pelicans on Monday night",
-"bbw": "NBA - Golden State Warriors hoffen auf Rückkehr von Stephen Curry gegen die New Orleans Pelicans",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:The Athletic",
-"star:Curry"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 8,
-"Q": 10,
-"C": 15
-},
-"score": 49
-},
-{
-"id": "49833b1f83",
-"t": "2026-12-07T21:14:17.849799+00:00",
-"title": "The Knicks are the first NBA team to gift Trump with a championship ring over his two presidential terms. Trump now has rings from all major North American sports leagues (NBA, …",
-"bbw": "NBA: Knicks-Besitzer James Dolan überreicht Donald Trump Meisterring - Team bleibt fern",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Shams Charania (via Bluesky)"
-],
-"parts": {
-"G": 6,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 10,
-"C": 15
-},
-"score": 36
-},
-{
 "id": "bd48760638",
 "t": "2026-12-07T21:19:23.678731+00:00",
 "title": "AJ Dybantsa Reacts to Passing LeBron, Carmelo Anthony & Making NBA History in Wizards' Win vs Knicks",
@@ -31752,5 +31711,46 @@
 "C": 0
 },
 "score": 29
+},
+{
+"id": "a35cae8cec",
+"t": "2026-12-28T10:19:26.694028+00:00",
+"title": "Verzögert sich Franz Wagners Comeback? Giannis Antetokounmpo schlägt nach Heat-Debakel Alarm - NBA, News und Gerüchte",
+"bbw": "NBA - Giannis Antetokounmpo kritisiert Miami Heat nach Niederlage gegen die Charlotte Hornets um Dennis Schröder",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:SPOX",
+"star:Giannis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 33
+},
+{
+"id": "e748e964fb",
+"t": "2026-12-28T10:19:26.694028+00:00",
+"title": "Austin Reaves flips off camera in viral Lakers moment vs. Grizzlies",
+"bbw": "NBA - Austin Reaves führt Lakers mit 40 Punkten zum Sieg",
+"feat": [
+"comp:NBA",
+"type:Aufreger/Kurioses",
+"src:New York Post"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 14,
+"S": 0,
+"Q": 6,
+"C": 6
+},
+"score": 28
 }
 ]
