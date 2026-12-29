@@ -1,26 +1,5 @@
 [
 {
-"id": "a619137944",
-"t": "2026-12-08T13:22:59.880304+00:00",
-"title": "Raptors Get Major Update on Trading for Anthony Davis",
-"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:heavy.com",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 8,
-"Q": 4,
-"C": 0
-},
-"score": 30
-},
-{
 "id": "92ca100e97",
 "t": "2026-12-08T13:47:00.392941+00:00",
 "title": "Hornets shouldn't make Christian Anderson the victim of Dennis Schröder's return",
@@ -31763,5 +31742,25 @@
 "C": 0
 },
 "score": 27
+},
+{
+"id": "9909c58583",
+"t": "2026-12-29T12:42:30.706681+00:00",
+"title": "Cavaliers center explains his decision to wear vintage Chuck Taylors",
+"bbw": "\"Einer dieser Tage\": Cavaliers-Center sorgt mit Schuh-Auswahl für Gesprächsstoff",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 0,
+"Q": 8,
+"C": 0
+},
+"score": 18
 }
 ]
