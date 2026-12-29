@@ -1,28 +1,5 @@
 [
 {
-"id": "ac3c715e38",
-"t": "2026-12-08T09:31:50.263515+00:00",
-"title": "Warriors star Stephen Curry joins elite club with LeBron James, Michael Jordan in big return performance vs. Pelicans",
-"bbw": "Auf den Spuren von Michael Jordan: Curry sorgt für nächsten Meilenstein",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:ClutchPoints",
-"star:LeBron",
-"star:Stephen Curry",
-"star:Curry"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 10,
-"Q": 4,
-"C": 0
-},
-"score": 25
-},
-{
 "id": "fe14996280",
 "t": "2026-12-08T09:38:30.348998+00:00",
 "title": "Curry torna con 47 punti a 38 anni: «Non sono più lo stesso fisicamente, ma ho ancora fiducia nelle mie capacità»",
@@ -31768,5 +31745,25 @@
 "C": 0
 },
 "score": 18
+},
+{
+"id": "43efda2824",
+"t": "2026-12-29T04:53:52.850472+00:00",
+"title": "Nuggets coach sends strong message to DeMar DeRozan after exit",
+"bbw": "NBA: Denver Nuggets entlassen offenbar DeMar DeRozan",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 0
+},
+"score": 28
 }
 ]
