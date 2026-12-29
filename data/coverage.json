@@ -1,26 +1,5 @@
 [
 {
-"id": "03e2453666",
-"t": "2026-12-08T12:09:13.496952+00:00",
-"title": "Shams' Inside Pass: NBA buzz on Anthony Davis, Pelicans, expansion, trades",
-"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:ESPN",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 8,
-"Q": 9,
-"C": 0
-},
-"score": 36
-},
-{
 "id": "8f73413b73",
 "t": "2026-12-08T12:09:13.496952+00:00",
 "title": "Warriors coach uses 2-word truth bomb to sum up Steph Curry’s greatness",
@@ -31763,5 +31742,25 @@
 "C": 10
 },
 "score": 26
+},
+{
+"id": "6dd02246a4",
+"t": "2026-12-29T08:55:32.290221+00:00",
+"title": "Spektakuläre Trennung in der NBA: Denver Nuggets entlassen sechsmaligen All Star",
+"bbw": "NBA: Denver Nuggets entlassen offenbar DeMar DeRozan",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:SPOX"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 25
 }
 ]
