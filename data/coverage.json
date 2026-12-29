@@ -1,27 +1,5 @@
 [
 {
-"id": "8d7f3a729c",
-"t": "2026-12-08T15:17:45.104697+00:00",
-"title": "Stephen Curry scores 47 in his return from injury and the Warriors hold off the Pelicans 120-119",
-"bbw": "NBA - Stephen Curry nach 47-Punkte-Gala auf Kurs zur effizientesten Saison der NBA-Geschichte",
-"feat": [
-"comp:NBA",
-"type:Verletzung",
-"src:theScore",
-"star:Stephen Curry",
-"star:Curry"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 16,
-"S": 10,
-"Q": 6,
-"C": 6
-},
-"score": 31
-},
-{
 "id": "49bab8b593",
 "t": "2026-12-08T15:17:45.104697+00:00",
 "title": "Trois prétendants à la lutte pour récupérer Anthony Davis !",
@@ -31762,5 +31740,26 @@
 "C": 6
 },
 "score": 31
+},
+{
+"id": "aef241f66a",
+"t": "2026-12-29T21:50:25.391101+00:00",
+"title": "Why the Warriors cannot re-sign Draymond Green amid Anthony Davis trade",
+"bbw": "Golden State Warriors traden viermaligen Champion Green für Davis",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:Yahoo",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 27
 }
 ]
