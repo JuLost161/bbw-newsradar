@@ -1,48 +1,5 @@
 [
 {
-"id": "8ec3ee31cb",
-"t": "2026-12-08T11:31:19.654503+00:00",
-"title": "Große Ehre für Franz Wagner: Deutscher NBA-Star für herausragende Form ausgezeichnet",
-"bbw": "Basketball - Zum zweiten Mal in seiner Karriere: Franz Wagner erhält NBA-Auszeichnung zum Spieler der Woche",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:SPOX",
-"ger:Franz Wagner"
-],
-"parts": {
-"G": 40,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 4,
-"C": 15
-},
-"score": 73
-},
-{
-"id": "74e00cbdc3",
-"t": "2026-12-08T11:31:19.654503+00:00",
-"title": "Franz Wagner says Magic are not close to elite defense",
-"bbw": "Orlando Magic wieder eine Defensivmacht? Franz Wagner erklärt die Trendwende",
-"feat": [
-"comp:NBA",
-"type:Stimmen/Analyse",
-"src:TalkBasket",
-"ger:Franz Wagner",
-"ger:Wagner"
-],
-"parts": {
-"G": 40,
-"K": 15,
-"T": 6,
-"S": 0,
-"Q": 5,
-"C": 0
-},
-"score": 27
-},
-{
 "id": "1bb847aa26",
 "t": "2026-12-08T11:56:00.121736+00:00",
 "title": "Luka Doncic spricht über Schockmoment: \"Dann hätte ich nicht weitergespielt!\"",
@@ -31766,5 +31723,45 @@
 "C": 0
 },
 "score": 30
+},
+{
+"id": "813d34a7cd",
+"t": "2026-12-29T07:35:22.925848+00:00",
+"title": "Les Boston Celtics s'envolent dans le dernier quart-temps face à Cleveland et enchaînent une 12e victoire de suite",
+"bbw": "Pritchard führt Celtics zum zwölften Sieg in Serie, Booker übersteht Williams-Show",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:L'Équipe (Basket)"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 15
+},
+"score": 47
+},
+{
+"id": "55d7199cfc",
+"t": "2026-12-29T07:35:22.925848+00:00",
+"title": "Sources: Wolves expect Kuminga to miss 3 to 4 weeks with shoulder sprain",
+"bbw": "Erst gefeiert, dann verletzt: Kuminga erlebt bitteres Warriors-Wiedersehen",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:ESPN"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 0,
+"Q": 9,
+"C": 15
+},
+"score": 45
 }
 ]
