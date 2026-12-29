@@ -1,115 +1,146 @@
 {
- "day": "2026-12-28",
- "at": "2026-12-28T06:10+01:00",
+ "day": "2026-12-29",
+ "at": "2026-12-29T06:15+01:00",
  "stats": {
-  "eigene": 116,
-  "getroffen": 0,
-  "weit_unten": 8,
-  "verpasst": 5,
-  "eigenformat": 103
+  "eigene": 118,
+  "getroffen": 5,
+  "weit_unten": 12,
+  "verpasst": 11,
+  "eigenformat": 90
  },
  "missed": [
   {
-   "title": "EuroLeague - Spitzenreiter rüstet weiter auf: Olympiakos Piräus schnappt sich Jordan Loyd",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdndMUEFBQkItYTEwaWR4MS02T3hkSUYxbXg4bEVaODlFcEdkcml0VHE2dTZQUXpKUnl6Z0VuR3VHbEtKM2FweXB2amY1ZThZRG9BYnJsVXdsd3djcDRMaEVnLUdBVlU2Q2NELVhrT1JUU0pfby1IQmxhN1BHYXROb3FHVTVzRVZBY1lDYnpHR1pRTllGbTJQaERBSDh4aWNWaFFVczExUmtvclFEVkZlcU5R?oc=5"
+   "title": "NBA - Giannis Antetokounmpo kritisiert Miami Heat nach Niederlage gegen die Charlotte Hornets um Dennis Schröder",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSmNqSjF4RDZxM0tsaUNfb01tMDFHN21ET3NHOThpQjVVV3VpYndWVnJRU3pnR2pOZkFXaDRfeE5MbEVxTG1YRWVvQjctNjFjMkZSOEpVMm1CcWpMQmRUTUkxT0NoaGgxX19zYTNPMXN2R2dJaGRSeUJXWGFNdmxvdlktVS1qMnZSWUZjTVl5UG14UEw5bXVOdVBVQW5peE0wZF90QmoxMXRHT3lEOGhV?oc=5"
   },
   {
-   "title": "Spitzenreiter rüstet weiter auf: Olympiakos schnappt sich Loyd",
-   "url": "https://www.basketball-world.news/artikel/spitzenreiter-ruestet-weiter-auf-olympiakos-schnappt-sich-loyd-1284324"
+   "title": "NBA - Doch kein Comeback diese Woche? Orlando Magic geben Update zu Franz Wagner",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV0I3emVhZ2o3NG9pNF94QUpUaklvS2c4QTkyNTFsSi1LZS1QNDQ1ZHMtS25sQjlBWWc1ZVJhTXlZUURickdOM2Z4V2NhWW5WQ2tOUnRueWxaWkk3bDdqT3J0cWFGWUU2aGlkWHZEVDdfRUkwNE1GZDdzREhSM2t5QWNtS0V3cmxMel95TUhQM0ttUjdrV19zT2tpbkgwUTBHMVVHOUlHME9rdlB3Zmc?oc=5"
   },
   {
-   "title": "\"Erbärmlich\": Ex-Bundestrainer Gordon Herbert mit Rundumschlag gegen eigenes Team",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNWFxdHVNSEtOZlR0ZWpwVU5oMzhyTU1sV0pKY1lFY1JqWnBhcGtEYzFLWXh3Sm9qRmpFTjZnbUZRN1JWWF9raWtiS0pFSFlCdEZObVd0cWFKQ3Y3SzFDVF9EZElLUm1tUE5iNHEtX2FPSW1adFBpeW5yVDZNMXUtODVZbGRfZk56WXlnM1kzMHRMdURySUVRM20tNXUwaWZ3MVByOW55bkFka0MxdE1SQnowY0hJcUtjSE5Vd05Raw?oc=5"
+   "title": "Nach Blamage gegen Schröders Hornets: Giannis schlägt Alarm",
+   "url": "https://www.basketball-world.news/artikel/nach-blamage-gegen-schroeders-hornets-giannis-schlaegt-alarm-1284487"
   },
   {
-   "title": "Pöltl-Comeback, Rossi-Assist, Raimann-Verletzung: Österreicher mit Niederlagen im US-Sport",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNM05pNUtaaDVhVHNrWnVwQkpxSE95ZUF5czFsblJsUG1aazFPbmF6T0Vka19pbnpNOS0yelNJdzU2ZGlWMi1pcDlxSXEyY1Q3SlZCMWhtaDAza2c0T1pVRWMwUDFpdW5pc1RIdkg0RzFCOWpOdTVYME91UGlTaE9XSnNWTE5JYkViUzhfZVp2TkpyTW1KUXlvbWRYdXFIS0JHWUFlb3BLaWV2WS1SRC10QnAtZWF4cnMwakJrVjhCMTUzQjF0dHc?oc=5"
+   "title": "Istanbul-Derby eskaliert: Pokalfinale der Frauen nach Fackelwürfen abgebrochen",
+   "url": "https://www.basketball-world.news/artikel/istanbul-derby-eskaliert-pokalfinale-der-frauen-nach-fackelwuerfen-abgebrochen-1284490"
   },
   {
-   "title": "\"Erbärmlich\": Ex-Bundestrainer Herbert mit Rundumschlag gegen eigenes Team",
-   "url": "https://www.basketball-world.news/artikel/erbaermlich-ex-bundestrainer-herbert-mit-rundumschlag-gegen-eigenes-team-1284344"
+   "title": "Doch kein Comeback diese Woche? Magic geben Update zu Wagner",
+   "url": "https://www.basketball-world.news/artikel/doch-kein-comeback-diese-woche-magic-geben-update-zu-wagner-1284495"
   },
   {
-   "title": "NBA - Dennis Schröder stark in Form: Ersatzgeschwächte Charlotte Hornets überraschen in Atlanta",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQ2NTSDdkbVlZQThHR3k0SWJRcWhaMVBxMF9ob0RETlNqNjdQemNDYkVnaGxkUm5sYTlWazNreVJ3eEJiUk1COGdCaWhMU2pqVWp4VDVOX1FKRDRMVjU5WFY0NTI3SjFOUzNJZ0JjWG9hc2lDWExnODRCcFhmaENMRHE0LWdOUUpBRGNTSGJMWWNzVGIwVTdWXw?oc=5",
-   "radar": "Hornets' Dennis Schroder: Pops for 20 in Saturday's start",
-   "score": 28
+   "title": "NBA - Los Angeles Lakers fragen offenbar bei Chicago Bulls an: Jalen Smith und Isaac Okoro im Visier",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaTNTOHdXQ3JIT08tRDZZUW1ZRTh5WWF6WGRzVS1zRjB0RzA1M3RJM1VWMXpPZjVQQVRub2h5NWdnYmZubGZkSXNWU3BkVXU2b1FDckdwellIT1J0TXV6c0RaZHZjdkVoXzJGc2ZuSUhuQUJLMEI4N2lIMzdBRkZwVTlOQ1VMZVBIdV9GWnVmZG82Mk42VkF6aTRBLXY1UlRHODc2LWZVYkdSWmVsZ2FocTRrZ0E?oc=5"
   },
   {
-   "title": "NBA - Desmond Bane springt für Franz Wagner ein: Orlando Magic erkämpfen sich nächsten Heimsieg",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQa0k3Qm8xbTlwd3E2MmpNZXFocXRmZDNMUWpwWTJTR0wycVVUcmh3MzlkajgzaE55YlZ2UFFqbjZXQmhtV1Z1RUx6OTdad3B3MXRHQzNIMFFhQ0J3OENhQzBsaWVEaVRwdHpLMTN4dXN6bkkzdDVzREQ3RDhXcGZsbVVGcGk5TWJaYjZxLWdHTQ?oc=5",
-   "radar": "Beede’s Breakdown: Magic lean on defense, handle business against Bucks",
-   "score": 34
+   "title": "Lakers fragen offenbar bei Bulls an: Zwei Rollenspieler im Visier",
+   "url": "https://www.basketball-world.news/artikel/lakers-fragen-offenbar-bei-bulls-an-zwei-rollenspieler-im-visier-1284536"
   },
   {
-   "title": "NBA: Cooper Flagg liefert nächste Gala - Dallas Mavericks setzen Siegesserie fort",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdmw1cHRKQ2p2OF9RX2owdUhqTVJCQXVHUWhIUmVWUnlpeFJMelFBV3hrSkJoTnY3MVVycEwyS1p2b1Bja3dsUFVCQmNkME5BeFNIRXp5dTVEWVFNWmI5NHNlcVRSTjZ1YVBfQVhtNnZKV0c2OG0xSmt2bkpxRmFPMl9OcnNXc0VTQU5JRk55RWU2ZzlvS0tNbGkwSG1TNUxVMFd6VE1LdWV4Zml3UkhEeg?oc=5",
-   "radar": "Jordan Ott explains Suns’ defensive breakdown against Mavericks",
-   "score": 29
+   "title": "\"Allein auf einer Insel\": Spoelstra legt großes Heat-Problem offen",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSTN1bG83Ym9zbko5YllrYzEwVFd0Vm9zUDU5ZmYwRUJyZVRmTW9WUngzZk1VU0NCbFNZY2cwUDlDeTFYLThIRXV5MFhYVWprbUlVYTRZckNaaUlJd20ycEQ1STdYWV9XcXJ6VnIyNGlRaE1LdGFPUFdBXzhIX0swbTh1SkFuS0JMVEF2TEZhbWxJRl9NZGdESWsyRFZXX0RleVBCd3NGdTd5YWFfNHZRX2ctcU4?oc=5"
   },
   {
-   "title": "Flagg liefert nächste Gala - Mavericks setzen Siegesserie fort",
-   "url": "https://www.basketball-world.news/artikel/flagg-liefert-naechste-gala-mavericks-setzen-siegesserie-fort-1284309",
-   "radar": "Jordan Ott explains Suns’ defensive breakdown against Mavericks",
-   "score": 29
+   "title": "\"Bester Spieler außerhalb der NBA\": Darum verschiebt James sein Karriereende",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVmp2VndLcDE3UFJoZjc2dVFiM2FoZ3A5QVBmb3luRVlSLTBlaUFyblhDUUNmQ0NoWEZ5N184RWNmR2tGdXRvTDhkWGJJRTZ2ck1hd05EWTRQaDd6VnRvNjYxQ1M3aXgyR2xvNHhubjlscU5MQkRBYXZHTkZZaE9lcUZ1VWhFMklKYmZJNkdfNUxWSjZORU5XWnl2eEZwZmE3eV96UURKNGJXZTYtdjlNNWpFRzhoaWx6cGItY3RVWFp4Zw?oc=5"
   },
   {
-   "title": "Cooper Flagg schreibt wieder NBA-Geschichte für Dallas Mavericks - und findet das Haar in der Suppe",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbi1WcnprSl9ISGFlZTNVWVVvbDZEclVtaV9rNXpDWERlNUgxc3NvQ3YwUmRrX3ozMXFxdWNPVFFBWXFKYnV2ZTdPeEtpSEZ1RUhRTmFHcnY1VE03N19Lb09uckxBRmlEOVRKYjdzOVp3a18xTFVuVzY2aVhKVG11bWZwN0U2UDlxazktbkl4aVE2bTZVTTllVE9Uekh2N2VPLXllazdaX01HQ29HczRKTGViSW9PdllFaUNj?oc=5",
-   "radar": "Jordan Ott explains Suns’ defensive breakdown against Mavericks",
-   "score": 29
+   "title": "NBA: Kommt Yves Missi aus New Orleans? New York Knicks suchen offenbar neuen Center",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWTVIUGo5dlF0UDl5VkltU1J3OXdmQXVMaWw0LXVfalNYbTY2VVU3eEktYkhCQmlFRFkwU0xleUdvQjR3b0cwTHhkRm5Zemc1OE5VVDlFaTlQTWJJUkFBVUhFbjQwRUFwUWdvSFA5Mkx4UEpHN1RwczhmMDNlX1Y0M3l5bkpJOEF2RnpTNEJjZkhhRlgyZVBvRHdPeHFfYXlkQy1wZEFPRUN6aEJJc2YweC1wRHpGcG9ONV9Z?oc=5"
   },
   {
-   "title": "Flagg schreibt wieder NBA-Geschichte - und findet das Haar in der Suppe",
-   "url": "https://www.basketball-world.news/artikel/flagg-schreibt-wieder-nba-geschichte-und-findet-das-haar-in-der-suppe-1284336",
-   "radar": "Jordan Ott explains Suns’ defensive breakdown against Mavericks",
-   "score": 29
-  },
-  {
-   "title": "Lob für Dallas-Youngster Flagg: \"Für sein Alter unglaublich reif\"",
-   "url": "https://www.basketball-world.news/videos/lob-fuer-dallas-youngster-flagg-fuer-sein-alter-unglaublich-reif-1284356",
-   "radar": "Jordan Ott explains Suns’ defensive breakdown against Mavericks",
-   "score": 29
+   "title": "Kommt ein Big Man aus New Orleans? Knicks suchen offenbar neuen Center",
+   "url": "https://www.basketball-world.news/artikel/kommt-ein-big-man-aus-new-orleans-knicks-suchen-offenbar-neuen-center-1284603"
   },
   {
    "title": "NBA - Blamage für Rockets: Houston geht gegen extrem ersatzgeschwächt Thunder unter",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWk5xRXNYM3RJZ3g4eEFzSmk4LWpBVkNvT3RRXzRSZ0Z0WlZKUVV0ZXZSU2JCcHlfWHR6UklYaXhmWG9uLWNFUW9pU3NIX1dXemYzUlRkbHJsRG5XWnhYZ1kxMjZ3Q19pNXhtMk56blNjXzVoVXJOSldEdVhjNlNZNVpIS1ExV0s4b093SS1TZlVmMXY0UWdlYWtPVndHYlh5?oc=5",
-   "radar": "Rockets Lay an Egg in \"Nasty\" Loss to Short-Handed Thunder",
-   "score": 30
+   "radar": "Sans Shai Gilgeous-Alexander et ses autres stars, Oklahoma City s'offre Houston en NBA",
+   "score": 31
+  },
+  {
+   "title": "NBA - Austin Reaves führt Lakers mit 40 Punkten zum Sieg",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMWZ3Q0xCQkxrSVRmM19QRThDQl9ZdW1PTHZlRHdZM2lSU0M2ZTVFWllodDRzR2VOeUJUYnhuZnBfTHF3dDMzZ0tFNjlqMFRQOHRseTVkWkNXaUhlNllfSUZLUU9DQUE0amhXYnd4ZWJJdFliMHNtRkFqYk1wQjJrQzdqQ1Nwb2xINUpjQUJCQk03R0ROVHF5T05XR1BiVnM?oc=5",
+   "radar": "Austin Reaves drops 40 reminiscent of Michael Jordan’s finest moment",
+   "score": 33
+  },
+  {
+   "title": "NBA: Maxey mit 39 Punkten, Curry verletzt, Lendeborg stark",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPN3dnU1NGRWF3TG5taGltdURRYUlqeDN3OW8zcDZ4QTZPYkloQkpfc1paaUFXeV9YOTZIdktuQ1VXQ3E2N2o1Z1puVTdxVmV0d2c3R3VNMUZWZ1hWdENPNEtKWmRRUGgtcEdLbWlIb1R1SjZwbWVLQ0JDWExyaFVuWlZpUkZDYmQ3VzN5cmdhSjRONmlPaDdiV1VyVkVTWEQ1czUyWmZJMFJwbHBpU0hGdjJtRzBqdmpzT2J0Uy0zRFM1cFVtWGRvNG41Q0xtYXV6?oc=5",
+   "radar": "Maxey’s season-high 39 carries 76ers past Clippers",
+   "score": 29
+  },
+  {
+   "title": "Maxey explodiert mit 39 Punkten, Lendeborg rettet Warriors, da Silva überzeugt",
+   "url": "https://www.basketball-world.news/artikel/maxey-explodiert-mit-39-punkten-lendeborg-rettet-warriors-da-silva-ueberzeugt-1284480",
+   "radar": "Maxey’s season-high 39 carries 76ers past Clippers",
+   "score": 29
+  },
+  {
+   "title": "\"MVP\"-Rufe für kranken Reaves: Lakers-Star liefert heldenhafte Gala",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbkdHNGpYb0Z3empPdUphMVE1bkNzNTQ2dlBtT1RTLWNsMmc4c085VktwWlFKM0lLa2o3UDh4SWVqX25PbnpNTmlKUFA5QkFTVzV6TDNwM3E2Q1BfZ1dFcnZzbV8yU0JST2EwQnZmTEtzM2t2SEN2a093ZnhkWlFMNVhGWW9oaE50eVYyanp6RERyTkRvMWJGa2F6NXhqRHJOal83Tnd3M2Y5NHg0U2pGY25hM1FiZw?oc=5",
+   "radar": "Austin Reaves drops 40 reminiscent of Michael Jordan’s finest moment",
+   "score": 33
+  },
+  {
+   "title": "NBA: Karl-Anthony Towns schafft Klarheit - doch die New York Knicks haben ein ganz anderes Problem",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMFRlRDFkSC1SZGJiQkl2OVREa09ZYVQ0RS1hSGhZcnBuSDlWRmRKdFlKb21PYkxTRWZicG9HQVFWVGp3NmxCbEVzM0VvY01vV2tQRU0wdDlxbGt1UE41ZW4xd2NIOUlYcE0tYjd6RUVld0VZbkgwZ3MxOVRTREVRYXI3QWFRTmQ1RHM4dFdiTWsxa0tzZE52YkpUbG5BT19MT3pEWVlpcEo0OGpmcUZnUl9va2JVOGZfb2t3?oc=5",
+   "radar": "Knicks Extend KAT, Nuggets Finding Their Spark, and Unsung Heroes/Villains of the NBA",
+   "score": 29
+  },
+  {
+   "title": "Towns schafft Klarheit - doch die Knicks haben ein ganz anderes Problem",
+   "url": "https://www.basketball-world.news/artikel/towns-schafft-klarheit-doch-die-knicks-haben-ein-ganz-anderes-problem-1284519",
+   "radar": "Knicks Extend KAT, Nuggets Finding Their Spark, and Unsung Heroes/Villains of the NBA",
+   "score": 29
+  },
+  {
+   "title": "\"Einer dieser Tage\": Cavaliers-Center sorgt mit Schuh-Auswahl für Gesprächsstoff",
+   "url": "https://www.basketball-world.news/artikel/einer-dieser-tage-cavaliers-center-sorgt-mit-schuh-auswahl-fuer-gespraechsstoff-1284639",
+   "radar": "Jarrett Allen joue en Converse avec Cleveland et signe un double-double face aux Wizards",
+   "score": 32
+  },
+  {
+   "title": "Basketball, EuroLeague: Abgang von Daniel Theis fix? Maccabi Tel Aviv nimmt Center aus Kaderliste",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQXJZMWdwV2dQSlA1a19ueXBKbjVTZ2VySl9yQUxMcWFpQk1md2NuOG9WeUZQV0F3bVc1RlRmTXJTLUxuTkZnVnp1NDlzYnpUSUZGYlRGWVdrZUROQzdBbFdNdGh1OHBBeWNvYTVCVk02dng0bUZLdWg3eFNNQ3dTOWhTaGN3MTZQZHVCVUhhalhDWENObE9wSm9aeklJaFloODV4Tg?oc=5",
+   "radar": "EuroLeague, Maccabi Tel Aviv: Daniel Theis escluso dalla lista, possibile trasferimento in un altro club",
+   "score": 27
+  },
+  {
+   "title": "Theis-Abgang fix? Maccabi nimmt Center aus Kaderliste",
+   "url": "https://www.basketball-world.news/artikel/theis-abgang-fix-maccabi-nimmt-center-aus-kaderliste-1284672",
+   "radar": "EuroLeague, Maccabi Tel Aviv: Daniel Theis escluso dalla lista, possibile trasferimento in un altro club",
+   "score": 27
+  },
+  {
+   "title": "NBA: Denver Nuggets entlassen offenbar DeMar DeRozan",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdk9WTG9nUmZkbnVvaFpCemtkQTZfUzVYdkQwNm8yeXdhakkzTzJHUUxIUUI4Wi1DdUstYnZoX0JGa1VWbnU1c1RrdGhzTmxEUks4b1c2cXBnSU1nb2pHUDJfOG5tRmJZTTVSc3BIdE9aM1dLX2ZMYUpEWE9uWEVzX3RMMV9VY3FPYldWVEFyQnAzQW5mS1doeldCOUw?oc=5",
+   "radar": "Sources: Nuggets granting veteran DeMar DeRozan his release",
+   "score": 32
+  },
+  {
+   "title": "Nuggets entlassen offenbar ehemaligen All-Star",
+   "url": "https://www.basketball-world.news/artikel/nuggets-entlassen-offenbar-ehemaligen-all-star-1284677",
+   "radar": "Sources: Nuggets granting veteran DeMar DeRozan his release",
+   "score": 32
   }
  ],
  "hints": [
-  "Die NBA-Nachrichten mit deutschem Bezug (Schröder, Wagner/Magic, Thunder, Flagg) deckt das Radar gut ab; der Großteil der restlichen Schlagzeilen sind Nicht-Basketball-Themen, Datenseiten oder BBL-Eigenformate.",
-  "Verpasst wurde der EuroLeague-Transfer Jordan Loyd zu Olympiakos: Vereinsmeldungen griechischer Topklubs kommen offenbar zu spät oder gar nicht an.",
-  "Die Aussagen von Ex-Bundestrainer Gordon Herbert über sein aktuelles Team fehlten; zu Herbert gibt es weder einen Namen noch eine Suchanfrage.",
-  "Die Österreicher-Übersicht (Pöltl-Comeback) fehlte trotz vorhandener Pöltl-Suchanfrage; österreichische Quellen wie laola1.at fehlen offenbar."
+  "Das Magic-Update zu Franz Wagner (Comeback verschoben) fehlte trotz passender Suchanfrage – offizielle Magic-Verletzungsmeldungen bzw. Orlando-Beatwriter werden offenbar nicht zuverlässig erfasst.",
+  "Trade-Gerüchte aus dem Rumor-Segment fehlten: Lakers-Anfrage bei den Bulls (Jalen Smith, Isaac Okoro) und Knicks-Interesse an Yves Missi – Aggregatoren wie HoopsHype und Knicks-/Bulls-Beatquellen sind unterrepräsentiert.",
+  "Heat-Interna nach der Hornets-Niederlage (Giannis-Kritik, Spoelstra-Zitat) und die EuroLeague-Personalie Mike James (verschobenes Karriereende) wurden nicht gefunden.",
+  "Ein Großteil der Liste sind fremde Sportarten, Daten-/Archivseiten und Videos; diese wurden als eigenformat markiert, sodass der Rest des Radars die Basketball-Nachrichten weitgehend abdeckte."
  ],
  "added": {
   "queries": [
-   "\"Gordon Herbert\" when:3d",
-   "(Olympiacos OR Olympiakos) (signs OR agreement OR \"joins\") basketball when:2d",
-   "site:laola1.at basketball when:3d"
+   "site:hoopshype.com rumors when:2d",
+   "Heat (Giannis OR Spoelstra) when:1d",
+   "\"Mike James\" Monaco when:3d"
   ],
-  "people": {
-   "Gordon Herbert": 25
-  }
+  "people": {}
  },
  "queries": [
-  {
-   "q": "(Hornets OR \"Naz Reid\") trade when:2d",
-   "lang": "en",
-   "day": "2026-12-20"
-  },
-  {
-   "q": "\"FC Bayern\" Basketball EuroLeague (Sieg OR Niederlage OR Rekord) when:1d",
-   "lang": "de",
-   "day": "2026-12-21"
-  },
-  {
-   "q": "Embiid (lawsuit OR court OR attorneys) when:2d",
-   "lang": "en",
-   "day": "2026-12-21"
-  },
   {
    "q": "\"Gladiators Trier\" Roland (DBB OR Nationalmannschaft) when:3d",
    "lang": "de",
@@ -219,6 +250,21 @@
    "q": "site:laola1.at basketball when:3d",
    "lang": "de",
    "day": "2026-12-28"
+  },
+  {
+   "q": "site:hoopshype.com rumors when:2d",
+   "lang": "en",
+   "day": "2026-12-29"
+  },
+  {
+   "q": "Heat (Giannis OR Spoelstra) when:1d",
+   "lang": "en",
+   "day": "2026-12-29"
+  },
+  {
+   "q": "\"Mike James\" Monaco when:3d",
+   "lang": "en",
+   "day": "2026-12-29"
   }
  ],
  "people": {
@@ -402,6 +448,14 @@
    "weit_unten": 8,
    "verpasst": 5,
    "eigenformat": 103
+  },
+  {
+   "day": "2026-12-29",
+   "eigene": 118,
+   "getroffen": 5,
+   "weit_unten": 12,
+   "verpasst": 11,
+   "eigenformat": 90
   }
  ]
 }

@@ -1,26 +1,5 @@
 [
 {
-"id": "fe14996280",
-"t": "2026-12-08T09:38:30.348998+00:00",
-"title": "Curry torna con 47 punti a 38 anni: «Non sono più lo stesso fisicamente, ma ho ancora fiducia nelle mie capacità»",
-"bbw": "Curry explodiert bei seiner Rückkehr - Warriors überstehen Krimi in New Orleans",
-"feat": [
-"comp:NBA",
-"type:Verletzung",
-"src:Pianeta Basket",
-"star:Curry"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 16,
-"S": 8,
-"Q": 4,
-"C": 15
-},
-"score": 78
-},
-{
 "id": "24b6e25ae2",
 "t": "2026-12-08T10:42:37.013357+00:00",
 "title": "Hapoel Tel Aviv owner Yannay reportedly regrets stepping back; Dedas considered as interim coach",
@@ -31765,5 +31744,25 @@
 "C": 0
 },
 "score": 28
+},
+{
+"id": "f2868f0558",
+"t": "2026-12-29T05:14:01.918936+00:00",
+"title": "Sources: Nuggets granting veteran DeMar DeRozan his release",
+"bbw": "NBA: Denver Nuggets entlassen offenbar DeMar DeRozan",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ESPN Singapore"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 9,
+"C": 15
+},
+"score": 32
 }
 ]
