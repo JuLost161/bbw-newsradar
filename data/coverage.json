@@ -1,26 +1,5 @@
 [
 {
-"id": "2fa44fc1bb",
-"t": "2026-12-08T13:47:00.392941+00:00",
-"title": "ESPN’s Shams Charania Reveals Hawks’ Anthony Davis Trade Plans",
-"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Heavy.com",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 8,
-"Q": 4,
-"C": 0
-},
-"score": 30
-},
-{
 "id": "57f7f5e47e",
 "t": "2026-12-08T14:04:02.565912+00:00",
 "title": "Buss family near deal to sell Lakers ownership stake, Jeanie would no longer be governor: Sources",
@@ -31758,5 +31737,25 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "3f7099d617",
+"t": "2026-12-29T13:42:53.730139+00:00",
+"title": "DeRozan Reportedly Gave Up Remaining Salary To Secure Release From Nuggets",
+"bbw": "NBA: Denver Nuggets entlassen offenbar DeMar DeRozan",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Hoops Rumors"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 7,
+"C": 0
+},
+"score": 31
 }
 ]
