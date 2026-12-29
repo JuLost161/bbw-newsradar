@@ -1,26 +1,5 @@
 [
 {
-"id": "8f73413b73",
-"t": "2026-12-08T12:09:13.496952+00:00",
-"title": "Warriors coach uses 2-word truth bomb to sum up Steph Curry’s greatness",
-"bbw": "Curry explodiert bei seiner Rückkehr - Warriors überstehen Krimi in New Orleans",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:New York Post",
-"star:Curry"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 8,
-"Q": 6,
-"C": 0
-},
-"score": 31
-},
-{
 "id": "a619137944",
 "t": "2026-12-08T13:22:59.880304+00:00",
 "title": "Raptors Get Major Update on Trading for Anthony Davis",
@@ -31762,5 +31741,27 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "55a7f672e1",
+"t": "2026-12-29T11:41:51.576554+00:00",
+"title": "Profitiert Hannes Steinbach? LeBrons 76ers wollen offenbar Hornets-Star per Trade",
+"bbw": "NBA - Philadelphia 76ers sprechen offenbar mit Charlotte Hornets über Trade für Moussa Diabate",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:SPOX",
+"ger:Hannes Steinbach",
+"ger:Steinbach"
+],
+"parts": {
+"G": 26,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 27
 }
 ]
