@@ -4075,6 +4075,67 @@
 "news:heiss"
 ],
 "titel": "Timberwolves: Starke Bilanz, schwache Form – nur vier Siege aus den letzten zehn"
+},
+"th-ni-kidaviszugoldensta": {
+"tage": [
+"2026-12-29"
+],
+"feat": [
+"typ:slide",
+"fmt:Slide",
+"idee:neu",
+"idee:kidaviszugoldensta",
+"comp:NBA",
+"tag:werktag",
+"phase:hauptrunde",
+"tag:bbl",
+"phase:hauptrunde|typ:slide",
+"phase:hauptrunde|fmt:Slide",
+"phase:hauptrunde|comp:NBA",
+"tag:bbl|fmt:Slide",
+"news:heiss"
+],
+"titel": "Davis zu Golden State: Die wichtigsten Warriors-Trades der Geschichte"
+},
+"th-ni-kiwembyvornediespi": {
+"tage": [
+"2026-12-29"
+],
+"feat": [
+"typ:slide",
+"fmt:Slide",
+"idee:neu",
+"idee:kiwembyvornediespi",
+"comp:NBA",
+"tag:werktag",
+"phase:hauptrunde",
+"tag:bbl",
+"phase:hauptrunde|typ:slide",
+"phase:hauptrunde|fmt:Slide",
+"phase:hauptrunde|comp:NBA",
+"tag:bbl|fmt:Slide"
+],
+"titel": "Wemby vorne: Die Spieler mit den meisten Fan-Stimmen bei All-Star-Wahlen"
+},
+"th-ni-kiwembyvslukadiekn": {
+"tage": [
+"2026-12-29"
+],
+"feat": [
+"typ:slide",
+"fmt:Slide",
+"idee:neu",
+"idee:kiwembyvslukadiekn",
+"comp:NBA",
+"tag:werktag",
+"phase:hauptrunde",
+"tag:bbl",
+"phase:hauptrunde|typ:slide",
+"phase:hauptrunde|fmt:Slide",
+"phase:hauptrunde|comp:NBA",
+"tag:bbl|fmt:Slide"
+],
+"titel": "Wemby vs. Luka: Die knappsten MVP-Rennen der NBA-Geschichte"
 }
 },
 "quote": {
@@ -4157,7 +4218,7 @@
 "typ:team",
 "fmt:Analyse"
 ],
-"t": 1798583675
+"t": 1798584898
 },
 "wk50-01": {
 "k": "erschienen",
@@ -4166,7 +4227,7 @@
 "typ:team",
 "fmt:Feature"
 ],
-"t": 1798583675
+"t": 1798584898
 },
 "wk50-02": {
 "k": "erschienen",
@@ -4175,7 +4236,7 @@
 "typ:team",
 "fmt:Feature"
 ],
-"t": 1798583675
+"t": 1798584898
 },
 "wk50-03": {
 "k": "erschienen",
@@ -4185,7 +4246,7 @@
 "fmt:Slide",
 "fmt:Slide-Update"
 ],
-"t": 1798583675
+"t": 1798584898
 },
 "wk50-04": {
 "k": "erschienen",
@@ -4194,7 +4255,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1798583675
+"t": 1798584898
 },
 "wk50-06": {
 "k": "erschienen",
@@ -4204,7 +4265,7 @@
 "fmt:Slide",
 "fmt:Slide-Update"
 ],
-"t": 1798583675
+"t": 1798584898
 },
 "wk50-07": {
 "k": "erschienen",
@@ -4213,7 +4274,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1798583675
+"t": 1798584898
 },
 "wk50-09": {
 "k": "erschienen",
@@ -4222,7 +4283,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1798583675
+"t": 1798584898
 },
 "wk50-05": {
 "k": "erschienen",
@@ -4231,7 +4292,7 @@
 "typ:geschichte",
 "fmt:Analyse"
 ],
-"t": 1798583675
+"t": 1798584898
 },
 "wk50-08": {
 "k": "liegen geblieben",
@@ -4240,7 +4301,7 @@
 "typ:person",
 "fmt:Kommentar"
 ],
-"t": 1798583675
+"t": 1798584898
 },
 "wk50-14": {
 "k": "erschienen",
@@ -4249,7 +4310,7 @@
 "typ:team",
 "fmt:Analyse"
 ],
-"t": 1798583675
+"t": 1798584898
 },
 "wk50-10": {
 "k": "liegen geblieben",
@@ -4258,7 +4319,7 @@
 "typ:team",
 "fmt:Analyse"
 ],
-"t": 1798583675
+"t": 1798584898
 },
 "wk50-11": {
 "k": "liegen geblieben",
@@ -4267,7 +4328,7 @@
 "typ:person",
 "fmt:Feature"
 ],
-"t": 1798583675
+"t": 1798584898
 },
 "wk50-12": {
 "k": "liegen geblieben",
@@ -4276,7 +4337,7 @@
 "typ:slide",
 "fmt:Slide"
 ],
-"t": 1798583675
+"t": 1798584898
 },
 "wk50-13": {
 "k": "liegen geblieben",
@@ -4285,7 +4346,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1798583675
+"t": 1798584898
 },
 "wk50-15": {
 "k": "liegen geblieben",
@@ -4294,7 +4355,7 @@
 "typ:geschichte",
 "fmt:Feature"
 ],
-"t": 1798583675
+"t": 1798584898
 },
 "wk50-16": {
 "k": "liegen geblieben",
@@ -4303,7 +4364,7 @@
 "typ:person",
 "fmt:Feature"
 ],
-"t": 1798583675
+"t": 1798584898
 },
 "wk50-17": {
 "k": "liegen geblieben",
@@ -4312,7 +4373,7 @@
 "typ:slide",
 "fmt:Slide"
 ],
-"t": 1798583675
+"t": 1798584898
 },
 "auto-seo-el-E2026-153": {
 "k": "liegen geblieben",
@@ -4322,7 +4383,7 @@
 "comp:EuroLeague",
 "typ:team"
 ],
-"t": 1798583675
+"t": 1798584898
 },
 "wk50-18": {
 "k": "liegen geblieben",
@@ -4331,7 +4392,7 @@
 "typ:person",
 "fmt:Feature"
 ],
-"t": 1798583675
+"t": 1798584898
 },
 "wk50-20": {
 "k": "liegen geblieben",
@@ -4340,7 +4401,7 @@
 "typ:team",
 "fmt:Feature"
 ],
-"t": 1798583675
+"t": 1798584898
 },
 "wk50-21": {
 "k": "liegen geblieben",
@@ -4349,7 +4410,7 @@
 "typ:person",
 "fmt:Feature"
 ],
-"t": 1798583675
+"t": 1798584898
 },
 "wk50-22": {
 "k": "liegen geblieben",
@@ -4358,7 +4419,7 @@
 "typ:slide",
 "fmt:Slide"
 ],
-"t": 1798583675
+"t": 1798584898
 },
 "auto-nd-el-E2026-153": {
 "k": "liegen geblieben",
@@ -4368,7 +4429,7 @@
 "comp:EuroLeague",
 "typ:team"
 ],
-"t": 1798583675
+"t": 1798584898
 },
 "wk50-23": {
 "k": "liegen geblieben",
@@ -4377,7 +4438,7 @@
 "typ:slide",
 "fmt:Slide"
 ],
-"t": 1798583675
+"t": 1798584898
 },
 "wk50-24": {
 "k": "liegen geblieben",
@@ -4386,7 +4447,7 @@
 "typ:slide",
 "fmt:Slide"
 ],
-"t": 1798583675
+"t": 1798584898
 },
 "pmxdlss0tpqu": {
 "k": "liegen geblieben",
@@ -4396,7 +4457,7 @@
 "comp:NBA",
 "typ:team"
 ],
-"t": 1798583675
+"t": 1798584898
 },
 "auto-seo-el-E2026-166": {
 "k": "liegen geblieben",
@@ -4406,7 +4467,7 @@
 "comp:EuroLeague",
 "typ:team"
 ],
-"t": 1798583675
+"t": 1798584898
 },
 "auto-nd-el-E2026-166": {
 "k": "liegen geblieben",
@@ -4416,7 +4477,7 @@
 "comp:EuroLeague",
 "typ:team"
 ],
-"t": 1798583675
+"t": 1798584898
 },
 "auto-seo-el-E2026-179": {
 "k": "liegen geblieben",
@@ -4426,7 +4487,7 @@
 "comp:EuroLeague",
 "typ:team"
 ],
-"t": 1798583675
+"t": 1798584898
 },
 "auto-nd-el-E2026-179": {
 "k": "liegen geblieben",
@@ -4436,7 +4497,7 @@
 "comp:EuroLeague",
 "typ:team"
 ],
-"t": 1798583675
+"t": 1798584898
 },
 "auto-seo-el-E2026-184": {
 "k": "liegen geblieben",
@@ -4446,7 +4507,7 @@
 "comp:EuroLeague",
 "typ:team"
 ],
-"t": 1798583675
+"t": 1798584898
 },
 "auto-nd-el-E2026-184": {
 "k": "liegen geblieben",
@@ -4456,7 +4517,7 @@
 "comp:EuroLeague",
 "typ:team"
 ],
-"t": 1798583675
+"t": 1798584898
 }
 },
 "kontext": {
