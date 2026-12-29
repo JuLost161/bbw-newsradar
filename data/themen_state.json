@@ -7863,11 +7863,11 @@
 },
 "el-E2026-192": {
 "datum": "2026-12-29",
-"gs": 7.6,
+"gs": 6.2,
 "pts": 9,
 "comp": "EuroLeague",
 "team": "VALENCIA BASKET",
-"text": "9 Pkt, 1 Reb, 2 Ast, 3/5 FG, 3/5 Dreier in 12 Min."
+"text": "9 Pkt, 1 Reb, 2 Ast, 3/5 FG, 3/5 Dreier in 16 Min."
 }
 },
 "Karim Jallow": {
@@ -9165,7 +9165,7 @@
 "2026-12-26": 7,
 "2026-12-27": 8,
 "2026-12-28": 8,
-"2026-12-29": 16
+"2026-12-29": 19
 },
 "Wemby": {
 "2026-12-08": 4,

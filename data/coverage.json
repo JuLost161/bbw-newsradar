@@ -1,25 +1,5 @@
 [
 {
-"id": "cab1dd3d56",
-"t": "2026-12-08T15:17:45.104697+00:00",
-"title": "NBA disputes Jontay Porter's claims that league knew about gambling addiction",
-"bbw": "Wusste die NBA von Porters Spielsucht? Liga wehrt sich gegen Vorwürfe",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:ESPN"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 9,
-"C": 10
-},
-"score": 40
-},
-{
 "id": "750a62c3c9",
 "t": "2026-12-08T15:17:45.104697+00:00",
 "title": "NBA Trade Rumor Hints Blazers Are Sleepers In Anthony Davis Saga",
@@ -31757,5 +31737,28 @@
 "C": 6
 },
 "score": 26
+},
+{
+"id": "f0d5992766",
+"t": "2026-12-29T21:10:16.001704+00:00",
+"title": "NBA: Anthony Davis vor Mega-Deal bei den Golden State Warriors",
+"bbw": "Golden State Warriors traden viermaligen Champion Green für Davis",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Spiegel",
+"star:Stephen Curry",
+"star:Curry",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 7,
+"C": 6
+},
+"score": 31
 }
 ]
