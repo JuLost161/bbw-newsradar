@@ -1,45 +1,5 @@
 [
 {
-"id": "24b6e25ae2",
-"t": "2026-12-08T10:42:37.013357+00:00",
-"title": "Hapoel Tel Aviv owner Yannay reportedly regrets stepping back; Dedas considered as interim coach",
-"bbw": "Widersprüchliche Berichte: Dimitris Itoudis bei Hapoel Tel Aviv vor Entlassung?",
-"feat": [
-"comp:EuroLeague",
-"type:Gerücht",
-"src:Sportando"
-],
-"parts": {
-"G": 0,
-"K": 11,
-"T": 12,
-"S": 0,
-"Q": 7,
-"C": 0
-},
-"score": 30
-},
-{
-"id": "7b741030cf",
-"t": "2026-12-08T10:52:16.673091+00:00",
-"title": "\"They haven't been forgotten\" - Michael Jordan makes $20 million move to help former NBA players in need",
-"bbw": "Historische 20-Millionen-Dollar-Spende: Michael Jordan hilft ehemaligen NBA-Profis",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Yahoo Sports"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 6,
-"C": 15
-},
-"score": 63
-},
-{
 "id": "8ec3ee31cb",
 "t": "2026-12-08T11:31:19.654503+00:00",
 "title": "Große Ehre für Franz Wagner: Deutscher NBA-Star für herausragende Form ausgezeichnet",
@@ -31764,5 +31724,47 @@
 "C": 15
 },
 "score": 32
+},
+{
+"id": "33f738e8ea",
+"t": "2026-12-29T07:14:53.184778+00:00",
+"title": "NBA: Boston baut Siegesserie aus",
+"bbw": "NBA: Booker mit 32 Punkten, Pritchard trifft sieben Dreier",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:SPORT1"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 6,
+"C": 15
+},
+"score": 50
+},
+{
+"id": "ace73e612c",
+"t": "2026-12-29T07:14:53.184778+00:00",
+"title": "Sans Stephen Curry, les Golden State Warriors passent près de l'exploit à Phoenix, Toronto enfonce New Orleans",
+"bbw": "NBA - Jakob Pöltl trifft fast alles: Toronto Raptors überrollen kriselnde New Orleans Pelicans",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:L'Équipe (Basket)",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 30
 }
 ]
