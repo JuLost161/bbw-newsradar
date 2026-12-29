@@ -1,27 +1,5 @@
 [
 {
-"id": "901e957887",
-"t": "2026-12-08T15:31:44.848399+00:00",
-"title": "Warriors’ Steve Kerr underscores Stephen Curry’s value after cooking Pelicans in return",
-"bbw": "NBA - Stephen Curry nach 47-Punkte-Gala auf Kurs zur effizientesten Saison der NBA-Geschichte",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Yahoo Sports",
-"star:Stephen Curry",
-"star:Curry"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 10,
-"Q": 6,
-"C": 0
-},
-"score": 43
-},
-{
 "id": "44851d13a6",
 "t": "2026-12-08T15:31:44.848399+00:00",
 "title": "‘What a joke of an owner’: Knicks blasted for ’embarrassing behavior’ after Donald Trump report",
@@ -31762,5 +31740,26 @@
 "C": 0
 },
 "score": 29
+},
+{
+"id": "4d99d7b2ec",
+"t": "2026-12-29T23:31:17.015095+00:00",
+"title": "Reporting for @SportsCenter on the Warriors-Wizards blockbuster Anthony Davis trade -- and what comes next for Draymond Green after 15 years in Golden State:",
+"bbw": "Golden State Warriors traden viermaligen Champion Green für Davis",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:Shams Charania (via Bluesky)",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 10,
+"Q": 10,
+"C": 15
+},
+"score": 68
 }
 ]
