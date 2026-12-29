@@ -1,46 +1,5 @@
 [
 {
-"id": "1fc4a5831c",
-"t": "2026-12-08T08:51:28.786582+00:00",
-"title": "Curry rientra con 47 punti, Bassey firma il colpo a New Orleans",
-"bbw": "Curry explodiert bei seiner Rückkehr - Warriors überstehen Krimi in New Orleans",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Sportando",
-"star:Curry"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 8,
-"Q": 7,
-"C": 0
-},
-"score": 34
-},
-{
-"id": "557018a29e",
-"t": "2026-12-08T09:11:51.230156+00:00",
-"title": "NBA Europe, cosa c’è di nuovo nel pezzo di The Athletic: la proposta di Bueno e gli incontri di Tatum",
-"bbw": "NBA-Europe-Verhandlungen vor dem Ende - kommt jetzt der Alleingang?",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Sportando"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 7,
-"C": 15
-},
-"score": 66
-},
-{
 "id": "47d476330a",
 "t": "2026-12-08T09:31:50.263515+00:00",
 "title": "Scottie Barnes after hearing that he was 1 point shy …",
@@ -31764,6 +31723,48 @@
 "S": 0,
 "Q": 6,
 "C": 6
+},
+"score": 25
+},
+{
+"id": "364c0e41f8",
+"t": "2026-12-29T01:44:45.315721+00:00",
+"title": "Warriors' Stephen Curry day-to-day with right knee bone bruise",
+"bbw": "Nächste Sorge um Curry: Warriors-Star muss nach Wolves-Krimi zum MRT",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:ESPN",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 9,
+"C": 15
+},
+"score": 78
+},
+{
+"id": "5ed4ee85e5",
+"t": "2026-12-29T01:44:45.315721+00:00",
+"title": "Denver Nuggets Make Final Decision on DeMar DeRozan's Future",
+"bbw": "NBA: Denver Nuggets entlassen offenbar DeMar DeRozan",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Heavy.com"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 10
 },
 "score": 25
 }
