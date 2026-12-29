@@ -1,25 +1,5 @@
 [
 {
-"id": "32ff18aa0e",
-"t": "2026-12-08T15:17:45.104697+00:00",
-"title": "Timberwolves' Donte DiVincenzo: Finishes G League practice",
-"bbw": "NBA: Donte DiVincenzo vor Comeback? Minnesota Timberwolves schicken Guard in die G League",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:CBS Sports"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 7,
-"C": 15
-},
-"score": 25
-},
-{
 "id": "901e957887",
 "t": "2026-12-08T15:31:44.848399+00:00",
 "title": "Warriors’ Steve Kerr underscores Stephen Curry’s value after cooking Pelicans in return",
@@ -31761,5 +31741,26 @@
 "C": 15
 },
 "score": 68
+},
+{
+"id": "ea3937bdbb",
+"t": "2026-12-29T22:30:54.667777+00:00",
+"title": "NBA Fans Sound Off on Anthony Davis, Draymond Green's Stunning Warriors-Wizards Trade",
+"bbw": "Golden State Warriors traden viermaligen Champion Green für Davis",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Bleacher Report",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 7,
+"C": 0
+},
+"score": 29
 }
 ]
