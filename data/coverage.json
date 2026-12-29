@@ -1,26 +1,5 @@
 [
 {
-"id": "49bab8b593",
-"t": "2026-12-08T15:17:45.104697+00:00",
-"title": "Trois prétendants à la lutte pour récupérer Anthony Davis !",
-"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:BeBasket",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 8,
-"Q": 4,
-"C": 0
-},
-"score": 28
-},
-{
 "id": "32ff18aa0e",
 "t": "2026-12-08T15:17:45.104697+00:00",
 "title": "Timberwolves' Donte DiVincenzo: Finishes G League practice",
@@ -31761,5 +31740,26 @@
 "C": 0
 },
 "score": 27
+},
+{
+"id": "1a60dd5170",
+"t": "2026-12-29T22:10:39.905117+00:00",
+"title": "Wizards trade Anthony Davis to Warriors for package that includes Draymond Green: Sources",
+"bbw": "Golden State Warriors traden viermaligen Champion Green für Davis",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Athletic",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 10,
+"C": 15
+},
+"score": 68
 }
 ]
