@@ -1,47 +1,5 @@
 [
 {
-"id": "3498311edd",
-"t": "2026-12-08T15:01:00.355409+00:00",
-"title": "4 Anthony Davis landing spots as Wizards big is expected in a trade",
-"bbw": "Nächster Mega-Trade? Davis wohl vor erneutem Wechsel",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Yahoo",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 8,
-"Q": 4,
-"C": 0
-},
-"score": 30
-},
-{
-"id": "bf6c868392",
-"t": "2026-12-08T15:01:00.355409+00:00",
-"title": "New Anthony Davis Trade Buzz Puts the Warriors Back in the Picture",
-"bbw": "Nächster Mega-Trade? Davis wohl vor erneutem Wechsel",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Sportsnaut",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 8,
-"Q": 4,
-"C": 0
-},
-"score": 30
-},
-{
 "id": "cf5b7673df",
 "t": "2026-12-08T15:17:45.104697+00:00",
 "title": "Trade Suitors Emerge for Wizards, Anthony Davis Amid No Extension",
@@ -31758,5 +31716,46 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "8fe401b1b2",
+"t": "2026-12-29T19:49:31.702078+00:00",
+"title": "Un trade de très grande ampleur entre Washington et Golden State : Anthony Davis aux Warriors, Draymond Green chez les Wizards",
+"bbw": "Golden State Warriors traden viermaligen Champion Green für Davis",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:L'Équipe (Basket)",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 29
+},
+{
+"id": "c052b90271",
+"t": "2026-12-29T19:49:31.702078+00:00",
+"title": "Medien: Warriors holen NBA-Star Davis",
+"bbw": "Golden State Warriors traden viermaligen Champion Green für Davis",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:SPORT1"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 6,
+"C": 0
+},
+"score": 26
 }
 ]
