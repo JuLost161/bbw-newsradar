@@ -1,26 +1,5 @@
 [
 {
-"id": "525ccbc04e",
-"t": "2026-12-08T14:04:02.565912+00:00",
-"title": "Warriors, Raptors, Hawks in the mix for Anthony Davis",
-"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:HoopsHype",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 8,
-"Q": 8,
-"C": 0
-},
-"score": 40
-},
-{
 "id": "ec4ab1351f",
 "t": "2026-12-08T14:24:13.480571+00:00",
 "title": "Davis is a target for the Raptors, who want to see …",
@@ -31758,5 +31737,26 @@
 "C": 0
 },
 "score": 27
+},
+{
+"id": "d8931f5548",
+"t": "2026-12-29T16:24:11.351062+00:00",
+"title": "Iman Shumpert eviscerates Kevin Durant in four-minute, profanity-laced tirade",
+"bbw": "NBA - Iman Shumpert kontert Kevin Durant: Streit um Wechsel zu den Golden State Warriors geht weiter",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:New York Post",
+"star:Kevin Durant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 6,
+"C": 6
+},
+"score": 31
 }
 ]
