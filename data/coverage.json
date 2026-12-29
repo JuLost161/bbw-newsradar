@@ -1,45 +1,5 @@
 [
 {
-"id": "9dd16c1e61",
-"t": "2026-12-08T15:01:00.355409+00:00",
-"title": "Michael Jordan donates $20 million to support peers through NBA Players Legacy Fund",
-"bbw": "Historische 20-Millionen-Dollar-Spende: Jordan hilft ehemaligen NBA-Profis",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Yahoo Sports"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 6,
-"C": 15
-},
-"score": 77
-},
-{
-"id": "7eaed80f47",
-"t": "2026-12-08T15:01:00.355409+00:00",
-"title": "I was the immature one in the whole situation,\" Green …",
-"bbw": "Einstiger Faustschlag gegen Poole beschäftigt Green: \"Ich war der Unreife\"",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:HoopsHype"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 8,
-"C": 10
-},
-"score": 46
-},
-{
 "id": "3498311edd",
 "t": "2026-12-08T15:01:00.355409+00:00",
 "title": "4 Anthony Davis landing spots as Wizards big is expected in a trade",
@@ -31756,5 +31716,47 @@
 "C": 6
 },
 "score": 28
+},
+{
+"id": "c9d7208e48",
+"t": "2026-12-29T19:29:21.144459+00:00",
+"title": "The Warriors are trading for Anthony Davis. It costs them Draymond Green, Kristaps Porzingis, Moses Moody and a 2032 unprotected first rounder. Initial ESPN story",
+"bbw": "Golden State Warriors traden viermaligen Champion Green für Davis",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Anthony Slater (Bluesky)",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 8,
+"C": 6
+},
+"score": 30
+},
+{
+"id": "8169bf5b03",
+"t": "2026-12-29T19:29:21.144459+00:00",
+"title": "Warriors-Wizards trade grades: Draymond Green era ends, Anthony Davis’ begins",
+"bbw": "Golden State Warriors traden viermaligen Champion Green für Davis",
+"feat": [
+"comp:NBA",
+"type:Meinung",
+"src:The Athletic",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 3,
+"S": 8,
+"Q": 10,
+"C": 0
+},
+"score": 25
 }
 ]
