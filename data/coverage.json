@@ -1,47 +1,5 @@
 [
 {
-"id": "1bb847aa26",
-"t": "2026-12-08T11:56:00.121736+00:00",
-"title": "Luka Doncic spricht über Schockmoment: \"Dann hätte ich nicht weitergespielt!\"",
-"bbw": "\"Wäre es mein linkes Bein gewesen\": Doncic gibt Einblick in Verletzungsschreck",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:SPOX",
-"star:Doncic",
-"star:Dončić"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 10,
-"Q": 4,
-"C": 15
-},
-"score": 43
-},
-{
-"id": "b9e86e10f0",
-"t": "2026-12-08T12:09:13.496952+00:00",
-"title": "Draymond Green reflects on Jordan Poole beef: 'He was a lot more mature than me'",
-"bbw": "Einstiger Faustschlag gegen Poole beschäftigt Green: \"Ich war der Unreife\"",
-"feat": [
-"comp:NBA",
-"type:Aufreger/Kurioses",
-"src:The Athletic"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 14,
-"S": 0,
-"Q": 10,
-"C": 15
-},
-"score": 46
-},
-{
 "id": "03e2453666",
 "t": "2026-12-08T12:09:13.496952+00:00",
 "title": "Shams' Inside Pass: NBA buzz on Anthony Davis, Pelicans, expansion, trades",
@@ -31763,5 +31721,47 @@
 "C": 15
 },
 "score": 45
+},
+{
+"id": "40c623d42a",
+"t": "2026-12-29T07:55:03.436336+00:00",
+"title": "Das beste Team der NBA! Boston Celtics setzen historischen Lauf fort - Nikola Jokic mit Saison-Tiefstwert bei Nuggets-Pleite",
+"bbw": "NBA: Booker mit 32 Punkten, Pritchard trifft sieben Dreier",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:SPOX",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 4,
+"C": 15
+},
+"score": 65
+},
+{
+"id": "fd319458fd",
+"t": "2026-12-29T07:55:03.436336+00:00",
+"title": "Los Denver Nuggets dicen adiós a DeMar DeRozan: “Es triste”",
+"bbw": "NBA: Denver Nuggets entlassen offenbar DeMar DeRozan",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Mundo Deportivo (Baloncesto)"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 5,
+"C": 10
+},
+"score": 26
 }
 ]
