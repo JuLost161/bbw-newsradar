@@ -1,50 +1,5 @@
 [
 {
-"id": "92ca100e97",
-"t": "2026-12-08T13:47:00.392941+00:00",
-"title": "Hornets shouldn't make Christian Anderson the victim of Dennis Schröder's return",
-"bbw": "Schröder zurück, Anderson auf der Bank: Das deutsche Dilemma der Hornets",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Swarm and Sting",
-"ger:Christian Anderson",
-"ger:Dennis Schroder",
-"ger:Dennis Schröder",
-"ger:Schröder"
-],
-"parts": {
-"G": 34,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 4,
-"C": 0
-},
-"score": 44
-},
-{
-"id": "77ebe87b03",
-"t": "2026-12-08T13:47:00.392941+00:00",
-"title": "Anthony Davis, Washington Wizards reportedly heading toward trade before deadline",
-"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
-"feat": [
-"comp:NBA",
-"type:Gerücht",
-"src:Eurohoops",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 12,
-"S": 8,
-"Q": 8,
-"C": 0
-},
-"score": 44
-},
-{
 "id": "2fa44fc1bb",
 "t": "2026-12-08T13:47:00.392941+00:00",
 "title": "ESPN’s Shams Charania Reveals Hawks’ Anthony Davis Trade Plans",
@@ -31762,5 +31717,46 @@
 "C": 0
 },
 "score": 18
+},
+{
+"id": "ffe1d32488",
+"t": "2026-12-29T13:22:50.521002+00:00",
+"title": "Sources -- Nuggets granting veteran DeMar DeRozan his release",
+"bbw": "NBA: Denver Nuggets entlassen offenbar DeMar DeRozan",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ESPN"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 9,
+"C": 15
+},
+"score": 30
+},
+{
+"id": "f83ccbf8f7",
+"t": "2026-12-29T13:22:50.521002+00:00",
+"title": "Heat news: Giannis Antetokounmpo refuses to feel sorry amid 3-game skid",
+"bbw": "NBA - Giannis Antetokounmpo kritisiert Miami Heat nach Niederlage gegen die Charlotte Hornets um Dennis Schröder",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ClutchPoints",
+"star:Giannis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 25
 }
 ]
