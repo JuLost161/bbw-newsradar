@@ -1,26 +1,5 @@
 [
 {
-"id": "26aea41420",
-"t": "2026-12-08T08:51:28.786582+00:00",
-"title": "Steph Curry reflects on 47-point return from injury",
-"bbw": "Curry explodiert bei seiner Rückkehr - Warriors überstehen Krimi in New Orleans",
-"feat": [
-"comp:NBA",
-"type:Verletzung",
-"src:TalkBasket",
-"star:Curry"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 16,
-"S": 8,
-"Q": 5,
-"C": 15
-},
-"score": 79
-},
-{
 "id": "1fc4a5831c",
 "t": "2026-12-08T08:51:28.786582+00:00",
 "title": "Curry rientra con 47 punti, Bassey firma il colpo a New Orleans",
@@ -31765,6 +31744,26 @@
 "S": 0,
 "Q": 8,
 "C": 0
+},
+"score": 25
+},
+{
+"id": "ae5369748e",
+"t": "2026-12-29T00:43:58.383615+00:00",
+"title": "Report: Nuggets releasing DeRozan",
+"bbw": "NBA: Denver Nuggets entlassen offenbar DeMar DeRozan",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:theScore"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 6,
+"C": 6
 },
 "score": 25
 }
