@@ -1,25 +1,5 @@
 [
 {
-"id": "57f7f5e47e",
-"t": "2026-12-08T14:04:02.565912+00:00",
-"title": "Buss family near deal to sell Lakers ownership stake, Jeanie would no longer be governor: Sources",
-"bbw": "Lakers-Drama vor Ende? Buss-Familie will wohl restliche Anteile verkaufen",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:The Athletic"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 10,
-"C": 15
-},
-"score": 58
-},
-{
 "id": "525ccbc04e",
 "t": "2026-12-08T14:04:02.565912+00:00",
 "title": "Warriors, Raptors, Hawks in the mix for Anthony Davis",
@@ -31757,5 +31737,26 @@
 "C": 0
 },
 "score": 31
+},
+{
+"id": "a5882defb8",
+"t": "2026-12-29T15:43:56.156848+00:00",
+"title": "Iman Shumpert to unfollow Kevin Durant",
+"bbw": "NBA - Iman Shumpert kontert Kevin Durant: Streit um Wechsel zu den Golden State Warriors geht weiter",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:TalkBasket",
+"star:Kevin Durant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 5,
+"C": 0
+},
+"score": 27
 }
 ]
