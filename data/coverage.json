@@ -1,47 +1,5 @@
 [
 {
-"id": "ec4ab1351f",
-"t": "2026-12-08T14:24:13.480571+00:00",
-"title": "Davis is a target for the Raptors, who want to see …",
-"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
-"feat": [
-"comp:NBA",
-"type:Gerücht",
-"src:HoopsHype"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 12,
-"S": 0,
-"Q": 8,
-"C": 6
-},
-"score": 61
-},
-{
-"id": "cab83b12ed",
-"t": "2026-12-08T14:24:13.480571+00:00",
-"title": "Stephen Curry on pace for the most efficient season in NBA history",
-"bbw": "NBA - Stephen Curry nach 47-Punkte-Gala auf Kurs zur effizientesten Saison der NBA-Geschichte",
-"feat": [
-"comp:NBA",
-"type:Rekord",
-"src:BasketNews.com",
-"star:Stephen Curry",
-"star:Curry"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 12,
-"S": 10,
-"Q": 8,
-"C": 0
-},
-"score": 48
-},
-{
 "id": "44cd0ea633",
 "t": "2026-12-08T14:46:01.392237+00:00",
 "title": "Latest Anthony Davis Trade News Could Be Good for Celtics",
@@ -31758,5 +31716,46 @@
 "C": 6
 },
 "score": 31
+},
+{
+"id": "f037e73052",
+"t": "2026-12-29T17:04:31.194627+00:00",
+"title": "BBL: Oldenburg ernennt Zollner zum Sportmanager",
+"bbw": "\"Identität entwickeln\": EWE Baskets Oldenburg verpflichten Sportdirektor Matthias Zollner",
+"feat": [
+"comp:BBL",
+"type:Meldung",
+"src:SPORT1",
+"ger:BBL"
+],
+"parts": {
+"G": 22,
+"K": 14,
+"T": 4,
+"S": 0,
+"Q": 6,
+"C": 0
+},
+"score": 28
+},
+{
+"id": "39ab821290",
+"t": "2026-12-29T17:04:31.194627+00:00",
+"title": "Contract details of DeMar DeRozan's Nuggets exit revealed",
+"bbw": "NBA: Denver Nuggets entlassen offenbar DeMar DeRozan",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 0
+},
+"score": 26
 }
 ]
