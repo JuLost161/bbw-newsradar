@@ -1,25 +1,5 @@
 [
 {
-"id": "47d476330a",
-"t": "2026-12-08T09:31:50.263515+00:00",
-"title": "Scottie Barnes after hearing that he was 1 point shy …",
-"bbw": "NBA - Dennis Schröder gibt Hornets-Comeback - Gala von Scottie Barnes rettet die Raptors",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:HoopsHype"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 8,
-"C": 6
-},
-"score": 29
-},
-{
 "id": "ac3c715e38",
 "t": "2026-12-08T09:31:50.263515+00:00",
 "title": "Warriors star Stephen Curry joins elite club with LeBron James, Michael Jordan in big return performance vs. Pelicans",
@@ -31767,5 +31747,26 @@
 "C": 10
 },
 "score": 25
+},
+{
+"id": "8755873316",
+"t": "2026-12-29T03:53:38.300921+00:00",
+"title": "Basketball: Baskets Oldenburg im freien Fall",
+"bbw": "\"Unglaublich dumme Fehler\": Frust bei Oldenburg nach nächstem Rückschlag in der BBL immer größer",
+"feat": [
+"comp:BBL",
+"type:Meldung",
+"src:buten un binnen",
+"ger:Baskets Oldenburg"
+],
+"parts": {
+"G": 25,
+"K": 14,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 18
 }
 ]
