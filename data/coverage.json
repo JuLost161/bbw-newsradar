@@ -1,68 +1,5 @@
 [
 {
-"id": "73e5681716",
-"t": "2026-12-08T17:56:30.214074+00:00",
-"title": "Washington Wizards Get Big Update On Anthony Davis Rumors",
-"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
-"feat": [
-"comp:NBA",
-"type:Gerücht",
-"src:Yardbarker",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 12,
-"S": 8,
-"Q": 4,
-"C": 0
-},
-"score": 38
-},
-{
-"id": "cba1a3d95d",
-"t": "2026-12-08T17:56:30.214074+00:00",
-"title": "Report: Celtics are not among the leading suitors for Anthony Davis",
-"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:NewsBreak: Local News & Alerts",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 8,
-"Q": 4,
-"C": 0
-},
-"score": 35
-},
-{
-"id": "0a6b8bf7fb",
-"t": "2026-12-08T17:56:30.214074+00:00",
-"title": "SI:AM | Steph Curry Gives Warriors Their Mojo Back",
-"bbw": "Curry explodiert bei seiner Rückkehr - Warriors überstehen Krimi in New Orleans",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Sports Illustrated",
-"star:Curry"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 8,
-"Q": 4,
-"C": 0
-},
-"score": 33
-},
-{
 "id": "5373641e35",
 "t": "2026-12-08T17:56:30.214074+00:00",
 "title": "Denver Nuggets in difficoltà: i dubbi sul futuro di Jokic e un progetto sempre più costoso",
@@ -31769,5 +31706,69 @@
 "C": 15
 },
 "score": 30
+},
+{
+"id": "e29a76df09",
+"t": "2026-12-30T10:29:20.486218+00:00",
+"title": "What's next for Draymond Green after blockbuster trade? Why veteran may not stick around long for the Wizards",
+"bbw": "\"Für jeden Titelanwärter ein Gewinn\": Lockt LeBron Green zu den 76ers?",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:CBS Sports NBA",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 8,
+"Q": 7,
+"C": 15
+},
+"score": 60
+},
+{
+"id": "a519be7e49",
+"t": "2026-12-30T10:29:20.486218+00:00",
+"title": "Spektakulärer Trade: Warriors holen Anthony Davis",
+"bbw": "Golden State Warriors traden viermaligen Champion Green für Davis",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Sportschau",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 8,
+"C": 15
+},
+"score": 30
+},
+{
+"id": "b5571e2350",
+"t": "2026-12-30T10:29:20.486218+00:00",
+"title": "Stephen Curry (knee) considered day-to-day",
+"bbw": "NBA - Golden State Warriors atmen nach MRT auf: Stephen Curry kommt mit Knochenprellung davon",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:NBC Sports",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 25
 }
 ]
