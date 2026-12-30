@@ -7737,6 +7737,14 @@
 "comp": "Ausland",
 "team": "Recoletas Salud San Pablo Burgos",
 "text": "2 Pkt, 1 Reb, 0 Ast, 1/6 FG, 0/3 Dreier in 12 Min."
+},
+"el-U2026-177": {
+"datum": "2026-12-30",
+"gs": -1.1,
+"pts": 0,
+"comp": "EuroCup",
+"team": "RECOLETAS SALUD SAN PABLO BURGOS",
+"text": "0 Pkt, 0 Reb, 1 Ast, 0/2 FG, 0/1 Dreier in 05 Min."
 }
 },
 "Johann Grunloh": {
@@ -9442,7 +9450,7 @@
 "2026-12-27": 19,
 "2026-12-28": 18,
 "2026-12-29": 18,
-"2026-12-30": 15
+"2026-12-30": 16
 },
 "Jalen Brunson": {
 "2026-12-09": 9,
