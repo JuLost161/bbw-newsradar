@@ -1,68 +1,5 @@
 [
 {
-"id": "3a40e1f3c7",
-"t": "2026-12-09T04:10:37.330439+00:00",
-"title": "Anthony Davis Trade: 3 Suitors, Warriors Lead The Market",
-"bbw": "Nächster Mega-Trade? Davis wohl vor erneutem Wechsel",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Respect My Region",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 8,
-"Q": 4,
-"C": 0
-},
-"score": 31
-},
-{
-"id": "3b126c39a0",
-"t": "2026-12-09T04:10:37.330439+00:00",
-"title": "Shams: Raptors, Warriors, Hawks are leading suitors for Anthony Davis",
-"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:TSN",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 8,
-"Q": 4,
-"C": 0
-},
-"score": 31
-},
-{
-"id": "ce3faef1c0",
-"t": "2026-12-09T05:16:39.377922+00:00",
-"title": "Shams expects Wizards will trade Anthony Davis before deadline",
-"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:ESPN",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 8,
-"Q": 9,
-"C": 0
-},
-"score": 29
-},
-{
 "id": "63023da137",
 "t": "2026-12-09T05:57:06.355705+00:00",
 "title": "Skip Bayless doesn’t understand why Wizards’ Anthony Davis is ‘so coveted’ on trade market",
@@ -31788,5 +31725,70 @@
 "C": 15
 },
 "score": 32
+},
+{
+"id": "2e675600ac",
+"t": "2026-12-30T19:19:19.839841+00:00",
+"title": "\"Unglaublicher\" Flagg und LeBron-Rekord verzaubern NBA - Anderson und Hartenstein stark",
+"bbw": "Nächste Gala vom Mavs-Star: Flagg führt Dallas zum fünften Sieg in Serie",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:SPOX",
+"ger:Hartenstein",
+"star:LeBron",
+"star:Flagg"
+],
+"parts": {
+"G": 32,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 4,
+"C": 15
+},
+"score": 77
+},
+{
+"id": "ac807e5ded",
+"t": "2026-12-30T19:19:19.839841+00:00",
+"title": "FC Bayern Munich – Besiktas Fuzul Istanbul: ficha y horario | EuroLeague 2026-27",
+"bbw": "Wer zeigt Bayern gegen Besiktas jetzt live im TV und Stream?",
+"feat": [
+"comp:EuroLeague",
+"type:Transfer offiziell",
+"src:Gigantes del Basket",
+"ger:Bayern Munich",
+"ger:FC Bayern"
+],
+"parts": {
+"G": 30,
+"K": 11,
+"T": 20,
+"S": 0,
+"Q": 4,
+"C": 10
+},
+"score": 34
+},
+{
+"id": "890100e30e",
+"t": "2026-12-30T19:19:19.839841+00:00",
+"title": "3 Unique Things Draymond Green Would Bring to 76ers If Signed",
+"bbw": "\"Für jeden Titelanwärter ein Gewinn\": Lockt LeBron Green zu den 76ers?",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Sports Illustrated"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 25
 }
 ]

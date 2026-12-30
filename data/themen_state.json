@@ -7204,13 +7204,6 @@
 "text": "Am zwölften Spieltag des EuroCup standen am Dienstagabend zwei Spiele mit deutscher Beteiligung an. Die Niners Chemnitz gaben in Bourg eine komfortable Führung aus der Hand, während die Rostock Seawolves gegen Derthona Basket eine deutliche Niederlage hinnehmen mussten."
 },
 {
-"url": "https://www.basketball-world.news/artikel/statt-neuer-privat-liga-fiebich-wechselt-zu-europaeischem-topklub-1284874",
-"title": "Statt neuer Privat-Liga: Fiebich wechselt zu europäischem Topklub",
-"datum": "2026-12-29",
-"typ": "Article",
-"text": "Leonie Fiebich hat bei Fenerbahce Istanbul unterschrieben. Die deutsche WNBA-Spielerin wird für den Rest der Saison in der Türkei spielen und dort in Luisa Geiselsöder auf eine Mitspielerin aus der deutschen Nationalmannschaft treffen."
-},
-{
 "url": "https://www.basketball-world.news/artikel/golden-state-warriors-traden-viermaligen-champion-green-fuer-davis-1284886",
 "title": "Golden State Warriors traden viermaligen Champion Green für Davis",
 "datum": "2026-12-29",
@@ -7251,6 +7244,13 @@
 "datum": "2026-12-30",
 "typ": "Slideshow",
 "text": "Basketball: Auch im Alter von nun 42 Jahren ruft LeBron James in der NBA weiter Bestleistungen ab. Dabei hat seit seinem Draft im Jahr 2003 zahlreiche Rekorde gesammelt und Meilensteine durchbrochen. Eine Auswahl."
+},
+{
+"url": "https://www.basketball-world.news/artikel/statt-neuer-privat-liga-fiebich-wechselt-zu-fenerbahce-1284874",
+"title": "Statt neuer Privat-Liga: Fiebich wechselt zu Fenerbahce",
+"datum": "2026-12-30",
+"typ": "Article",
+"text": "Leonie Fiebich hat bei Fenerbahce Istanbul unterschrieben. Die deutsche WNBA-Spielerin wird für den Rest der Saison in der Türkei spielen und dort in Luisa Geiselsöder auf eine Mitspielerin aus der deutschen Nationalmannschaft treffen."
 },
 {
 "url": "bbw:1284918",
@@ -7758,7 +7758,7 @@
 "pts": 14,
 "comp": "EuroCup",
 "team": "RECOLETAS SALUD SAN PABLO BURGOS",
-"text": "14 Pkt, 7 Reb, 3 Ast, 6/10 FG, 2/4 Dreier in 24 Min."
+"text": "14 Pkt, 7 Reb, 3 Ast, 6/10 FG, 2/4 Dreier in 26 Min."
 }
 },
 "Johann Grunloh": {
@@ -9683,7 +9683,7 @@
 "2026-12-27": 17,
 "2026-12-28": 10,
 "2026-12-29": 7,
-"2026-12-30": 14
+"2026-12-30": 21
 },
 "Hartenstein": {
 "2026-12-19": 1,
@@ -10252,7 +10252,7 @@
 "2026-12-23": 21,
 "2026-12-24": 9,
 "2026-12-27": 1,
-"2026-12-30": 1
+"2026-12-30": 3
 },
 "Anthony Edwards": {
 "2026-12-09": 1,
