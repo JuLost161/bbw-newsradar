@@ -1,26 +1,5 @@
 [
 {
-"id": "9b4155584b",
-"t": "2026-12-08T20:46:27.833929+00:00",
-"title": "Wizards' stance on Anthony Davis extension opens door for a Blazers trade",
-"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
-"feat": [
-"comp:NBA",
-"type:Transfer offiziell",
-"src:Rip City Project",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 20,
-"S": 8,
-"Q": 4,
-"C": 0
-},
-"score": 35
-},
-{
 "id": "c89adbb054",
 "t": "2026-12-08T20:46:27.833929+00:00",
 "title": "3 teams are pursuing an Anthony Davis trade",
@@ -31784,5 +31763,26 @@
 "C": 15
 },
 "score": 63
+},
+{
+"id": "55eb786c5b",
+"t": "2026-12-30T15:52:09.106061+00:00",
+"title": "Rich Paul says Draymond Green understands trade",
+"bbw": "\"Verstehe es total\": So reagierte Green auf seinen Warriors-Abschied",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:TalkBasket",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 8,
+"Q": 5,
+"C": 0
+},
+"score": 23
 }
 ]
