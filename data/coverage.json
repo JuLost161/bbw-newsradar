@@ -1,48 +1,5 @@
 [
 {
-"id": "6f93ea4ad8",
-"t": "2026-12-09T06:17:14.756642+00:00",
-"title": "Celtics beat Hawks behind Jayson Tatum to reach NBA Cup final",
-"bbw": "NBA Cup - Jayson Tatum dominiert: Celtics ziehen erstmals in Finale ein",
-"feat": [
-"comp:NBA",
-"type:Spiel",
-"src:ESPN",
-"star:Jayson Tatum"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 8,
-"S": 8,
-"Q": 9,
-"C": 10
-},
-"score": 31
-},
-{
-"id": "d835a8b4f2",
-"t": "2026-12-09T07:43:24.559674+00:00",
-"title": "Wemby talks scoring leap, viral dunk: “A man amongst kids”",
-"bbw": "NBA - \"Mann unter Kindern\": Victor Wembanyama kaum zu stoppen",
-"feat": [
-"comp:NBA",
-"type:Aufreger/Kurioses",
-"src:Eurohoops",
-"star:Wembanyama",
-"star:Wemby"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 14,
-"S": 10,
-"Q": 8,
-"C": 0
-},
-"score": 38
-},
-{
 "id": "52f9488d78",
 "t": "2026-12-09T08:03:30.838299+00:00",
 "title": "Tuomas Iisalo sends bold message to Wembanyama, Spurs ahead of NBA Cup Semis",
@@ -31792,5 +31749,47 @@
 "C": 15
 },
 "score": 27
+},
+{
+"id": "6db31ff1cd",
+"t": "2026-12-30T21:59:01.985668+00:00",
+"title": "What Anthony Davis Landing in Golden State Means and What’s Next for the Warriors",
+"bbw": "Golden State Warriors traden viermaligen Champion Green für Davis",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:Yahoo Sports",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 8,
+"Q": 6,
+"C": 6
+},
+"score": 31
+},
+{
+"id": "1fa8f7b662",
+"t": "2026-12-30T21:59:01.985668+00:00",
+"title": "Anthony Davis, Draymond Green blockbuster trade shocks the sports world",
+"bbw": "NBA: Golden State Warriors-Rückkehr ausgeschlossen - wohin Draymond Green ebenfalls nicht wechseln darf",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ESPN",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 9,
+"C": 10
+},
+"score": 26
 }
 ]
