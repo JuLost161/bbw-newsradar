@@ -7740,11 +7740,11 @@
 },
 "el-U2026-177": {
 "datum": "2026-12-30",
-"gs": -1.1,
-"pts": 0,
+"gs": 4.6,
+"pts": 5,
 "comp": "EuroCup",
 "team": "RECOLETAS SALUD SAN PABLO BURGOS",
-"text": "0 Pkt, 0 Reb, 1 Ast, 0/2 FG, 0/1 Dreier in 06 Min."
+"text": "5 Pkt, 4 Reb, 1 Ast, 2/5 FG, 1/2 Dreier in 12 Min."
 }
 },
 "Johann Grunloh": {
@@ -10489,7 +10489,8 @@
 "2026-12-19": 1,
 "2026-12-20": 1,
 "2026-12-21": 1,
-"2026-12-23": 1
+"2026-12-23": 1,
+"2026-12-30": 1
 },
 "Larry Bird": {
 "2026-12-11": 2,
