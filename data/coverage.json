@@ -1,26 +1,5 @@
 [
 {
-"id": "63023da137",
-"t": "2026-12-09T05:57:06.355705+00:00",
-"title": "Skip Bayless doesn’t understand why Wizards’ Anthony Davis is ‘so coveted’ on trade market",
-"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
-"feat": [
-"comp:NBA",
-"type:Gerücht",
-"src:Yahoo Sports",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 12,
-"S": 8,
-"Q": 6,
-"C": 15
-},
-"score": 87
-},
-{
 "id": "dd26d92403",
 "t": "2026-12-09T05:57:06.355705+00:00",
 "title": "NBA Roundup: Wemby’s hot start propels Spurs into Cup Final",
@@ -31790,5 +31769,26 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "54a6414bb7",
+"t": "2026-12-30T19:39:38.622575+00:00",
+"title": "Paul Pierce urges Draymond Green to join Celtics",
+"bbw": "\"Für jeden Titelanwärter ein Gewinn\": Lockt LeBron Green zu den 76ers?",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:TalkBasket",
+"star:Paul Pierce"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 7,
+"Q": 5,
+"C": 15
+},
+"score": 49
 }
 ]
