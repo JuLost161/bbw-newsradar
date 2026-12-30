@@ -1,65 +1,5 @@
 [
 {
-"id": "fe20d3123d",
-"t": "2026-12-08T16:12:51.081309+00:00",
-"title": "Joe Dumars wanted to bring discipline to Pelicans. His son may be 'undermining' that goal",
-"bbw": "Brisanter Bericht erhebt schwere Vorwürfe gegen Sohn von Pelicans-Boss Dumars",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:The Athletic"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 10,
-"C": 6
-},
-"score": 31
-},
-{
-"id": "13ba4d18a7",
-"t": "2026-12-08T16:50:47.703440+00:00",
-"title": "Sources: Buss family set to sell remaining Lakers stake, with Kushner as governor",
-"bbw": "Lakers-Drama vor Ende? Buss-Familie will wohl restliche Anteile verkaufen",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:ESPN La Crosse 105.5"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 9,
-"C": 15
-},
-"score": 61
-},
-{
-"id": "2ec9eebce8",
-"t": "2026-12-08T16:50:47.703440+00:00",
-"title": "NBA: Trump bekommt Ring im Wert von 230.000 Euro geschenkt",
-"bbw": "NBA: Knicks-Besitzer James Dolan überreicht Donald Trump Meisterring - Team bleibt fern",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:BILD"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 6,
-"C": 15
-},
-"score": 56
-},
-{
 "id": "4b230019e6",
 "t": "2026-12-08T16:50:47.703440+00:00",
 "title": "Hornets' Christian Anderson: Plays reduced role Monday",
@@ -31768,5 +31708,67 @@
 "C": 0
 },
 "score": 29
+},
+{
+"id": "91c791b178",
+"t": "2026-12-30T07:34:20.289962+00:00",
+"title": "Top NBA Insider Names Lakers As Draymond Green Favorites",
+"bbw": "\"Für jeden Titelanwärter ein Gewinn\": Lockt LeBron Green zu den 76ers?",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yahoo Sports"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 6,
+"C": 15
+},
+"score": 51
+},
+{
+"id": "1fdcb8d2db",
+"t": "2026-12-30T07:34:20.289962+00:00",
+"title": "Shams Charania says Warriors are already exploring next step with Anthony Davis",
+"bbw": "Golden State Warriors traden viermaligen Champion Green für Davis",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:Yahoo",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 28
+},
+{
+"id": "d83c4c7e61",
+"t": "2026-12-30T07:34:20.289962+00:00",
+"title": "LeBron James posts historic triple-double, addresses Draymond Green rumors",
+"bbw": "\"Für jeden Titelanwärter ein Gewinn\": Lockt LeBron Green zu den 76ers?",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Eurohoops",
+"star:LeBron"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 8,
+"C": 6
+},
+"score": 26
 }
 ]
