@@ -1,26 +1,5 @@
 [
 {
-"id": "488331c1fc",
-"t": "2026-12-08T18:54:11.898947+00:00",
-"title": "Raptors Trade Pitch Lands Anthony Davis After Shams Report",
-"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Heavy.com",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 8,
-"Q": 4,
-"C": 0
-},
-"score": 33
-},
-{
 "id": "e07f6cde23",
 "t": "2026-12-08T18:54:11.898947+00:00",
 "title": "Insider Gives Obvious Answer to Suns, Anthony Davis Trade Buzz",
@@ -31781,5 +31760,25 @@
 "C": 10
 },
 "score": 26
+},
+{
+"id": "c7ce9386a8",
+"t": "2026-12-30T13:30:56.162673+00:00",
+"title": "How would Draymond Green fit the Celtics if the Wizards buy him out?",
+"bbw": "\"Für jeden Titelanwärter ein Gewinn\": Lockt LeBron Green zu den 76ers?",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:The Athletic"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 0,
+"Q": 10,
+"C": 15
+},
+"score": 58
 }
 ]
