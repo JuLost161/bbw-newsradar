@@ -1,26 +1,5 @@
 [
 {
-"id": "2301e4b7b2",
-"t": "2026-12-09T04:10:37.330439+00:00",
-"title": "Wizards expected to trade Anthony Davis by deadline; Warriors, Raptors and Hawks leading suitors: Report",
-"bbw": "Nächster Mega-Trade? Davis wohl vor erneutem Wechsel",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:AOL.com",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 8,
-"Q": 4,
-"C": 0
-},
-"score": 31
-},
-{
 "id": "3a40e1f3c7",
 "t": "2026-12-09T04:10:37.330439+00:00",
 "title": "Anthony Davis Trade: 3 Suitors, Warriors Lead The Market",
@@ -31789,5 +31768,25 @@
 "C": 0
 },
 "score": 29
+},
+{
+"id": "04c3d0ecc5",
+"t": "2026-12-30T18:58:59.932412+00:00",
+"title": "Why Draymond Green can't sign with the Warriors even if the Wizards waive him",
+"bbw": "Warriors-Rückkehr ausgeschlossen - wohin Draymond ebenfalls nicht wechseln darf",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:Yahoo Sports"
+],
+"parts": {
+"G": 14,
+"K": 15,
+"T": 20,
+"S": 0,
+"Q": 6,
+"C": 15
+},
+"score": 32
 }
 ]
