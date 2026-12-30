@@ -1,46 +1,5 @@
 [
 {
-"id": "8f5365592f",
-"t": "2026-12-08T17:10:55.730270+00:00",
-"title": "Why the Blazers Should Trade for Anthony Davis (And Why They Shouldn’t)",
-"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
-"feat": [
-"comp:NBA",
-"type:Stimmen/Analyse",
-"src:Sports Illustrated",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 6,
-"S": 8,
-"Q": 4,
-"C": 0
-},
-"score": 33
-},
-{
-"id": "1363abc177",
-"t": "2026-12-08T17:36:23.255984+00:00",
-"title": "REACTION: Cleveland Cavaliers COLLAPSE Against Orlando Magic! | Scary Struggles CONTINUE for Cavs!",
-"bbw": "NBA - Franz Wagner mit Gala im Schlussviertel: Orlando Magic setzen Siegesserie in Cleveland fort",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:KSDK"
-],
-"parts": {
-"G": 16,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 4,
-"C": 0
-},
-"score": 25
-},
-{
 "id": "efe5d2c87f",
 "t": "2026-12-08T17:56:30.214074+00:00",
 "title": "Insider reveals Warriors' potential path to forming Big Four with Anthony Davis",
@@ -31769,5 +31728,47 @@
 "C": 6
 },
 "score": 31
+},
+{
+"id": "647d7616e4",
+"t": "2026-12-30T09:48:50.936558+00:00",
+"title": "Golden State Warriors holen Anthony Davis",
+"bbw": "Golden State Warriors traden viermaligen Champion Green für Davis",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Sportschau",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 8,
+"C": 15
+},
+"score": 31
+},
+{
+"id": "96f5c7486f",
+"t": "2026-12-30T09:48:50.936558+00:00",
+"title": "LeBron defers to Sixers' front office, touts Draymond Green's value to contenders",
+"bbw": "\"Für jeden Titelanwärter ein Gewinn\": Lockt LeBron Green zu den 76ers?",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ESPN",
+"star:LeBron"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 9,
+"C": 0
+},
+"score": 30
 }
 ]
