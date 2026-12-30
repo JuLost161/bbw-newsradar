@@ -1,46 +1,5 @@
 [
 {
-"id": "4e1497dc7e",
-"t": "2026-12-08T20:26:27.624282+00:00",
-"title": "Warriors named among leading suitors for Wizards star Anthony Davis",
-"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:AOL.com",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 8,
-"Q": 4,
-"C": 0
-},
-"score": 32
-},
-{
-"id": "39e68bd380",
-"t": "2026-12-08T20:26:27.624282+00:00",
-"title": "Scottie Barnes makes Raptors history after win over Hornets",
-"bbw": "NBA - Dennis Schröder gibt Hornets-Comeback - Gala von Scottie Barnes rettet die Raptors",
-"feat": [
-"comp:NBA",
-"type:Rekord",
-"src:Yahoo Sports"
-],
-"parts": {
-"G": 8,
-"K": 15,
-"T": 12,
-"S": 0,
-"Q": 6,
-"C": 0
-},
-"score": 29
-},
-{
 "id": "1cf85ecc22",
 "t": "2026-12-08T20:46:27.833929+00:00",
 "title": "Reporting for NBA Today -- with no extension talks to come between the Wizards and Anthony Davis, trade routes are expected for the 10-time All-Star:",
@@ -31784,5 +31743,46 @@
 "C": 0
 },
 "score": 28
+},
+{
+"id": "034cf9003b",
+"t": "2026-12-30T15:11:44.206838+00:00",
+"title": "Draymond Green helped build the Warriors' dynasty. His final sacrifice was leaving it",
+"bbw": "\"Verstehe es total\": So reagierte Green auf seinen Warriors-Abschied",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Athletic"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 10,
+"C": 0
+},
+"score": 27
+},
+{
+"id": "7e21f87d8d",
+"t": "2026-12-30T15:11:44.206838+00:00",
+"title": "Paul Pierce Sends 8-Word Message Clowning Draymond Green After Warriors Trade, Calling Back to Infamous ‘You Thought You Was Kobe (Bryant)’ Diss",
+"bbw": "\"Verstehe es total\": So reagierte Green auf seinen Warriors-Abschied",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yahoo Sports",
+"star:Paul Pierce"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 7,
+"Q": 6,
+"C": 10
+},
+"score": 25
 }
 ]
