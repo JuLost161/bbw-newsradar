@@ -1,26 +1,5 @@
 [
 {
-"id": "7504161332",
-"t": "2026-12-08T17:10:55.730270+00:00",
-"title": "Raptors Interested in Anthony Davis Trade, But Here's Why It's the Wrong Move",
-"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
-"feat": [
-"comp:NBA",
-"type:Gerücht",
-"src:Sports Illustrated",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 12,
-"S": 8,
-"Q": 4,
-"C": 0
-},
-"score": 39
-},
-{
 "id": "3bab076773",
 "t": "2026-12-08T17:10:55.730270+00:00",
 "title": "Steph Curry’s Thunderous Return Emphasizes Why Warriors Can’t Waste His Greatness and Must Go All-In",
@@ -31769,5 +31748,26 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "5e131d09e8",
+"t": "2026-12-30T08:48:13.750047+00:00",
+"title": "Shams: Warriors acquire Anthony Davis in trade",
+"bbw": "Golden State Warriors traden viermaligen Champion Green für Davis",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:NBC Sports",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 20,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 26
 }
 ]
