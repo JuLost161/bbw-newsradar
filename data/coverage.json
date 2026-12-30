@@ -1,26 +1,5 @@
 [
 {
-"id": "2deeda8ff3",
-"t": "2026-12-08T15:56:10.067713+00:00",
-"title": "Raptors Among Leading Suitors for Anthony Davis",
-"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Wisevoter",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 8,
-"Q": 4,
-"C": 0
-},
-"score": 32
-},
-{
 "id": "803c90c043",
 "t": "2026-12-08T16:12:51.081309+00:00",
 "title": "Report: Warriors, Raptors, Hawks eyeing Wizards' Davis",
@@ -31762,6 +31741,28 @@
 "S": 10,
 "Q": 5,
 "C": 0
+},
+"score": 31
+},
+{
+"id": "0c19b09fd4",
+"t": "2026-12-30T02:31:40.531592+00:00",
+"title": "Leo Fiebich ficha por el Fenerbahçe hasta final de temporada cuando iba a jugar en Project B",
+"bbw": "Basketball: Statt neuer Privat-Liga: Leonie Fiebich wechselt zu Fenerbahce Istanbul",
+"feat": [
+"comp:EuroLeague",
+"type:Transfer offiziell",
+"src:Gigantes del Basket",
+"ger:Fiebich",
+"ger:Leonie Fiebich"
+],
+"parts": {
+"G": 28,
+"K": 11,
+"T": 20,
+"S": 0,
+"Q": 4,
+"C": 6
 },
 "score": 31
 }
