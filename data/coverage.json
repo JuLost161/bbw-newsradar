@@ -1,26 +1,5 @@
 [
 {
-"id": "a0e5e07e55",
-"t": "2026-12-08T16:12:51.081309+00:00",
-"title": "No Extension Talks Expected For Anthony Davis, Wizards",
-"bbw": "Nächster Mega-Trade? Davis wohl vor erneutem Wechsel",
-"feat": [
-"comp:NBA",
-"type:Transfer offiziell",
-"src:Hoops Rumors",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 20,
-"S": 8,
-"Q": 7,
-"C": 6
-},
-"score": 46
-},
-{
 "id": "422278f3ca",
 "t": "2026-12-08T16:12:51.081309+00:00",
 "title": "Golden State Warriors continue to monitor Anthony Davis as potential trade target",
@@ -31766,5 +31745,26 @@
 "C": 0
 },
 "score": 27
+},
+{
+"id": "e93999d164",
+"t": "2026-12-30T03:32:36.841574+00:00",
+"title": "Let's go inside the Anthony Davis-to-Golden State blockbuster -- how it happened and what happens next -- with the deeply reported @jakelfischer.bsky.social Latest:",
+"bbw": "Golden State Warriors traden viermaligen Champion Green für Davis",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Marc Stein (Bluesky)",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 10,
+"C": 15
+},
+"score": 62
 }
 ]
