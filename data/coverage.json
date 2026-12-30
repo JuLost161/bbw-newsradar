@@ -1,89 +1,5 @@
 [
 {
-"id": "aee069311d",
-"t": "2026-12-08T21:14:16.541008+00:00",
-"title": "Mavericks’ Anthony Davis Trade Haul Shaped by Injuries After Wait",
-"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
-"feat": [
-"comp:NBA",
-"type:Verletzung",
-"src:Yardbarker",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 16,
-"S": 8,
-"Q": 4,
-"C": 0
-},
-"score": 37
-},
-{
-"id": "5ae4348253",
-"t": "2026-12-08T21:14:16.541008+00:00",
-"title": "3 NBA Teams 'Leading' Candidates For Anthony Davis Trade",
-"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Yardbarker",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 8,
-"Q": 4,
-"C": 0
-},
-"score": 33
-},
-{
-"id": "fd06e388fb",
-"t": "2026-12-08T21:34:21.560576+00:00",
-"title": "Why Another Anthony Davis to the Warriors Trade Rumor Won't Fool Me",
-"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
-"feat": [
-"comp:NBA",
-"type:Gerücht",
-"src:Yahoo Sports",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 12,
-"S": 8,
-"Q": 6,
-"C": 0
-},
-"score": 42
-},
-{
-"id": "41e174cd78",
-"t": "2026-12-08T21:34:21.560576+00:00",
-"title": "Anthony Davis to the Warriors? Shams with the latest on AD’s future",
-"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:ESPN",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 8,
-"Q": 9,
-"C": 0
-},
-"score": 34
-},
-{
 "id": "2d1717a8ec",
 "t": "2026-12-08T21:57:36.978725+00:00",
 "title": "‘There Have Been No Extension Talks’ – Shams Charania Pours Cold Water On Anthony Davis’ Wizards Future, Names 3 ‘Leading Suitors’",
@@ -31786,5 +31702,89 @@
 "C": 15
 },
 "score": 61
+},
+{
+"id": "0c5e76c55a",
+"t": "2026-12-30T16:18:15.922988+00:00",
+"title": "The Bounce: The Draymond Green-Anthony Davis trade, from all angles",
+"bbw": "Golden State Warriors traden viermaligen Champion Green für Davis",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Athletic"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 10,
+"C": 15
+},
+"score": 63
+},
+{
+"id": "1f3c0fc7f6",
+"t": "2026-12-30T16:18:15.922988+00:00",
+"title": "Komentari na vest Prvi presek glasanja za Ol star: Jokić deveti na Zapadu, Vembi i Janis na vrhu",
+"bbw": "Wagner nicht in den Top 10: Die ersten Zahlen fürs All-Star Game",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Mozzart Sport",
+"star:Jokic",
+"star:Jokić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 15
+},
+"score": 34
+},
+{
+"id": "9efd1f7e7c",
+"t": "2026-12-30T16:18:15.922988+00:00",
+"title": "Why Draymond Green (almost certainly) can't return to Warriors this season",
+"bbw": "Warriors-Rückkehr ausgeschlossen - wohin Draymond ebenfalls nicht wechseln darf",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:The Athletic"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 0,
+"Q": 10,
+"C": 0
+},
+"score": 31
+},
+{
+"id": "6d26000b3a",
+"t": "2026-12-30T16:18:15.922988+00:00",
+"title": "Anthony Davis Is a Risk Worth Taking for Steph Curry",
+"bbw": "Noch einmal All-in für Currys fünften Ring: War der Davis-Trade die richtige Entscheidung?",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Ringer",
+"star:Curry",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 17
 }
 ]
