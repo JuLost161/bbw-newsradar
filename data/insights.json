@@ -757,5 +757,22 @@
    }
   ],
   "changed": []
+ },
+ {
+  "day": "2026-12-30",
+  "at": "2026-12-30T05:33+01:00",
+  "comments": 61,
+  "grades": 171,
+  "covered": 218,
+  "findings": [
+   "Alles zu Dirk Nowitzki und Dennis Schröder bekam Note 1 und lag trotzdem 26 bis 38 Punkte zu niedrig.",
+   "Starke O-Töne tragen ein Thema auch ohne deutschen Bezug: Dejounte Murray, Allen Iverson und Michael Jordan bekamen Note 2 und lagen 13 bis 35 Punkte zu niedrig.",
+   "Veraltete Meldungen werden konsequent gestrichen, selbst bei Top-Themen wie Franz Wagners Auszeichnung, Theis' Wechsel oder Schröders längst beendetem Ausfall.",
+   "Kuriose, außergewöhnliche Geschichten (Fan-Sturz in Cleveland, Patty Mills in den USA festgesessen) werden mit Note 2 deutlich besser bewertet als vom Radar erwartet.",
+   "Umgesetzt wurden vor allem Großthemen aus vielen Quellen: Cooper Flaggs Rekorde, Currys Knieverletzung, der Davis-Green-Trade und DeRozans Entlassung."
+  ],
+  "added": [],
+  "removed": [],
+  "changed": []
  }
 ]
