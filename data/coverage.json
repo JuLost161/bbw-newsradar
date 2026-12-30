@@ -1,89 +1,5 @@
 [
 {
-"id": "36a6311e2d",
-"t": "2026-12-08T15:31:44.848399+00:00",
-"title": "The Nuggets’ Clock Is Ticking to Find Answers for Nikola Jokić",
-"bbw": "NBA - Nikola Jokic und Denver Nuggets hinken Ansprüchen hinterher: Die vielen Probleme in der Analyse",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Sports Illustrated",
-"star:Jokic",
-"star:Jokić"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 10,
-"Q": 4,
-"C": 0
-},
-"score": 28
-},
-{
-"id": "a564fd4d43",
-"t": "2026-12-08T15:31:44.848399+00:00",
-"title": "Exclusive | Trump gifted Knicks jersey, first NBA championship ring during White House visit",
-"bbw": "NBA: Knicks-Besitzer James Dolan überreicht Donald Trump Meisterring - Team bleibt fern",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:New York Post"
-],
-"parts": {
-"G": 6,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 6,
-"C": 10
-},
-"score": 25
-},
-{
-"id": "90aac2b035",
-"t": "2026-12-08T15:56:10.067713+00:00",
-"title": "Warriors’ Steve Kerr calls Steph Curry ‘national treasure’ after 47 points vs. Pelicans",
-"bbw": "Curry explodiert bei seiner Rückkehr - Warriors überstehen Krimi in New Orleans",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Yahoo Sports",
-"star:Curry"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 8,
-"Q": 6,
-"C": 0
-},
-"score": 42
-},
-{
-"id": "7b6b5622cb",
-"t": "2026-12-08T15:56:10.067713+00:00",
-"title": "Shams Charania: Hawks among the leading suitors for Anthony Davis",
-"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Yardbarker",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 8,
-"Q": 4,
-"C": 6
-},
-"score": 37
-},
-{
 "id": "8d7dcdfb31",
 "t": "2026-12-08T15:56:10.067713+00:00",
 "title": "Warriors, Raptors eye Anthony Davis as Wizards face decision",
@@ -31762,5 +31678,90 @@
 "C": 6
 },
 "score": 32
+},
+{
+"id": "10d39453d2",
+"t": "2026-12-30T00:51:16.448750+00:00",
+"title": "Warriors made the trade they hoped they wouldn’t have to make. Now the question is health",
+"bbw": "Golden State Warriors traden viermaligen Champion Green für Davis",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Athletic",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 10,
+"C": 15
+},
+"score": 62
+},
+{
+"id": "e57971b31c",
+"t": "2026-12-30T00:51:16.448750+00:00",
+"title": "Stephen Curry (knee) will not play on Wednesday",
+"bbw": "Warriors atmen nach MRT auf: Curry kommt mit Knochenprellung davon",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NBC Sports",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 6
+},
+"score": 31
+},
+{
+"id": "e2486af4cb",
+"t": "2026-12-30T00:51:16.448750+00:00",
+"title": "Fiebich retourne en EuroLeague et quitte Project B",
+"bbw": "Statt neuer Privat-Liga: Fiebich wechselt zu europäischem Topklub",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:BeBasket",
+"ger:Fiebich"
+],
+"parts": {
+"G": 26,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 22
+},
+{
+"id": "140f8fc67b",
+"t": "2026-12-30T00:51:16.448750+00:00",
+"title": "Timberwolves lose another starter amid Anthony Edwards' absence",
+"bbw": "Verletzungssorgen der Timberwolves wachsen: Auch Kuminga fällt wochenlang aus",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:AOL.com",
+"star:Anthony Edwards"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 20
 }
 ]
