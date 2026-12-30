@@ -1,26 +1,5 @@
 [
 {
-"id": "3bab076773",
-"t": "2026-12-08T17:10:55.730270+00:00",
-"title": "Steph Curry’s Thunderous Return Emphasizes Why Warriors Can’t Waste His Greatness and Must Go All-In",
-"bbw": "Curry explodiert bei seiner Rückkehr - Warriors überstehen Krimi in New Orleans",
-"feat": [
-"comp:NBA",
-"type:Stimmen/Analyse",
-"src:Sports Illustrated",
-"star:Curry"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 6,
-"S": 8,
-"Q": 4,
-"C": 0
-},
-"score": 35
-},
-{
 "id": "8f5365592f",
 "t": "2026-12-08T17:10:55.730270+00:00",
 "title": "Why the Blazers Should Trade for Anthony Davis (And Why They Shouldn’t)",
@@ -31769,5 +31748,26 @@
 "C": 0
 },
 "score": 26
+},
+{
+"id": "eff97609f4",
+"t": "2026-12-30T09:08:24.756589+00:00",
+"title": "Niners Chemnitz verlieren Eurocup-Spiel in Bourg-en-Bresse",
+"bbw": "Chemnitz verspielt 17-Punkte-Führung - Seawolves verlieren daheim deutlich",
+"feat": [
+"comp:EuroCup/BCL/FEC",
+"type:Meldung",
+"src:Freie Presse",
+"ger:Niners Chemnitz"
+],
+"parts": {
+"G": 25,
+"K": 14,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 6
+},
+"score": 31
 }
 ]
