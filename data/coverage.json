@@ -1,69 +1,5 @@
 [
 {
-"id": "6b5cd3636a",
-"t": "2026-12-08T19:14:43.873400+00:00",
-"title": "Stephen Curry glückt märchenhaftes Comeback in der NBA - Scottie Barnes schreibt Raptors-Geschichte und zerlegt Schröders Hornets",
-"bbw": "Nach 47-Punkte-Gala: Curry auf Kurs zur effizientesten Saison der NBA-Geschichte",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:SPOX",
-"star:Stephen Curry",
-"star:Curry"
-],
-"parts": {
-"G": 8,
-"K": 15,
-"T": 4,
-"S": 10,
-"Q": 4,
-"C": 0
-},
-"score": 27
-},
-{
-"id": "216d72d6da",
-"t": "2026-12-08T19:34:39.992959+00:00",
-"title": "Anthony Davis trade market opens as extension talks stall",
-"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
-"feat": [
-"comp:NBA",
-"type:Gerücht",
-"src:Yardbarker",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 12,
-"S": 8,
-"Q": 4,
-"C": 0
-},
-"score": 40
-},
-{
-"id": "a110410969",
-"t": "2026-12-08T20:06:26.178539+00:00",
-"title": "Leading teams in Anthony Davis trade sweepstakes revealed",
-"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:BasketNews.com",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 8,
-"Q": 8,
-"C": 15
-},
-"score": 47
-},
-{
 "id": "4e1497dc7e",
 "t": "2026-12-08T20:26:27.624282+00:00",
 "title": "Warriors named among leading suitors for Wizards star Anthony Davis",
@@ -31785,5 +31721,68 @@
 "C": 6
 },
 "score": 32
+},
+{
+"id": "e4cbc273d2",
+"t": "2026-12-30T14:51:40.091822+00:00",
+"title": "LeBron celebrates final night as a 41-year-old with his fastest triple-double",
+"bbw": "LeBron mit Triple-Double bei Sixers-Gala - Doncic feiert starkes Comeback im Topspiel",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:theScore",
+"star:LeBron"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 6,
+"C": 0
+},
+"score": 29
+},
+{
+"id": "8c1f360b6a",
+"t": "2026-12-30T14:51:40.091822+00:00",
+"title": "Anthony Davis zu den Warriors: Perfekter Mega-Trade oder fatale Fehleinschätzung?",
+"bbw": "Golden State Warriors traden viermaligen Champion Green für Davis",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:SPOX",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 29
+},
+{
+"id": "d17f3c6c50",
+"t": "2026-12-30T14:51:40.091822+00:00",
+"title": "Anthony Davis to Warriors - ESPN Global",
+"bbw": "Golden State Warriors traden viermaligen Champion Green für Davis",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ESPN Global",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 9,
+"C": 0
+},
+"score": 28
 }
 ]
