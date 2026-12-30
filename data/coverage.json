@@ -1,46 +1,5 @@
 [
 {
-"id": "9570c6501b",
-"t": "2026-12-09T05:57:06.355705+00:00",
-"title": "Celtics, Spurs Advance To NBA Cup Final",
-"bbw": "NBA Cup - Jayson Tatum dominiert: Celtics ziehen erstmals in Finale ein",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Hoops Rumors",
-"star:Jayson Tatum"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 8,
-"Q": 7,
-"C": 6
-},
-"score": 61
-},
-{
-"id": "003e18d030",
-"t": "2026-12-09T05:57:06.355705+00:00",
-"title": "Boston Celtics vs Atlanta Hawks Dec 8, 2026 NBA Blueprint",
-"bbw": "NBA Cup - Jayson Tatum dominiert: Celtics ziehen erstmals in Finale ein",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:NBA.com"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 8,
-"C": 15
-},
-"score": 48
-},
-{
 "id": "3c4b333d31",
 "t": "2026-12-09T05:57:06.355705+00:00",
 "title": "NBA Cup winners, losers: Jayson Tatum's shooting, Celtics' pace doom Hawks",
@@ -31790,5 +31749,48 @@
 "C": 15
 },
 "score": 64
+},
+{
+"id": "040e3f4aa1",
+"t": "2026-12-30T20:19:45.085465+00:00",
+"title": "BBL: Hamburg Towers werfen Löwen Braunschweig in die Krise",
+"bbw": "Dank starkem Zwischenspurt: Hamburg gewinnt in Braunschweig",
+"feat": [
+"comp:BBL",
+"type:Meldung",
+"src:BILD",
+"ger:BBL",
+"ger:Löwen Braunschweig"
+],
+"parts": {
+"G": 25,
+"K": 14,
+"T": 4,
+"S": 0,
+"Q": 6,
+"C": 15
+},
+"score": 30
+},
+{
+"id": "0b4f0ea983",
+"t": "2026-12-30T20:19:45.085465+00:00",
+"title": "LeBron James vouches for Draymond Green after blockbuster trade, but will leave it up to 76ers' front office",
+"bbw": "\"Für jeden Titelanwärter ein Gewinn\": Lockt LeBron Green zu den 76ers?",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:CBS Sports NBA",
+"star:LeBron"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 7,
+"C": 15
+},
+"score": 25
 }
 ]

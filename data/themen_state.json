@@ -8025,6 +8025,14 @@
 "comp": "Ausland",
 "team": "Unicaja",
 "text": "0 Pkt, 0 Reb, 1 Ast, 0/1 FG in 9 Min."
+},
+"acb-105505": {
+"datum": "2026-12-30",
+"gs": 0.0,
+"pts": 0,
+"comp": "Ausland",
+"team": "Unicaja",
+"text": "0 Pkt, 0 Reb, 0 Ast, 0/0 FG in 6 Min."
 }
 },
 "Ben Defty": {
@@ -8288,11 +8296,11 @@
 },
 "el-E2026-200": {
 "datum": "2026-12-30",
-"gs": 2.2,
+"gs": 0.2,
 "pts": 3,
 "comp": "EuroLeague",
 "team": "CRVENA ZVEZDA MERIDIANBET BELGRADE",
-"text": "3 Pkt, 2 Reb, 0 Ast, 1/2 FG, 1/2 Dreier in 01 Min."
+"text": "3 Pkt, 2 Reb, 0 Ast, 1/2 FG, 1/2 Dreier in 05 Min."
 }
 },
 "David Krämer": {
@@ -8354,11 +8362,11 @@
 },
 "el-E2026-200": {
 "datum": "2026-12-30",
-"gs": -1.0,
+"gs": -0.7,
 "pts": 0,
 "comp": "EuroLeague",
 "team": "CRVENA ZVEZDA MERIDIANBET BELGRADE",
-"text": "0 Pkt, 0 Reb, 1 Ast, 0/1 FG, 0/1 Dreier in 05 Min."
+"text": "0 Pkt, 0 Reb, 1 Ast, 0/2 FG, 0/2 Dreier in 07 Min."
 }
 },
 "Mathieu Grujicic": {
@@ -9547,7 +9555,7 @@
 "2026-12-27": 7,
 "2026-12-28": 3,
 "2026-12-29": 6,
-"2026-12-30": 7
+"2026-12-30": 8
 },
 "Anthony Davis": {
 "2026-12-09": 29,
