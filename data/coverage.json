@@ -1,26 +1,5 @@
 [
 {
-"id": "8d7dcdfb31",
-"t": "2026-12-08T15:56:10.067713+00:00",
-"title": "Warriors, Raptors eye Anthony Davis as Wizards face decision",
-"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:TalkBasket",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 8,
-"Q": 5,
-"C": 0
-},
-"score": 34
-},
-{
 "id": "2deeda8ff3",
 "t": "2026-12-08T15:56:10.067713+00:00",
 "title": "Raptors Among Leading Suitors for Anthony Davis",
@@ -31763,5 +31742,27 @@
 "C": 0
 },
 "score": 20
+},
+{
+"id": "e06cc6a73c",
+"t": "2026-12-30T01:51:20.842187+00:00",
+"title": "Warriors provide injury update on Steph Curry",
+"bbw": "NBA - Golden State Warriors atmen nach MRT auf: Stephen Curry kommt mit Knochenprellung davon",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:TalkBasket",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 5,
+"C": 0
+},
+"score": 31
 }
 ]
