@@ -1,47 +1,5 @@
 [
 {
-"id": "52f9488d78",
-"t": "2026-12-09T08:03:30.838299+00:00",
-"title": "Tuomas Iisalo sends bold message to Wembanyama, Spurs ahead of NBA Cup Semis",
-"bbw": "NBA Cup - Tuomas Iisalo schwärmt von Victor Wembanyama: \"Vielleicht die beste Saison aller Zeiten\"",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:BasketNews.com",
-"ger:Iisalo",
-"star:Wembanyama"
-],
-"parts": {
-"G": 16,
-"K": 15,
-"T": 4,
-"S": 10,
-"Q": 8,
-"C": 6
-},
-"score": 50
-},
-{
-"id": "ea8bddd383",
-"t": "2026-12-09T08:03:30.838299+00:00",
-"title": "Sogar die Eltern der Spieler sind besorgt: Völliges Chaos bei NBA-Team New Orleans Pelicans",
-"bbw": "NBA - Schwere Vorwürfe gegen Jordan Dumars: Sohn von Joe Dumars sorgt bei den New Orleans Pelicans für Unruhe",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:SPOX"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 4,
-"C": 0
-},
-"score": 25
-},
-{
 "id": "f941dd33e2",
 "t": "2026-12-09T08:23:32.090600+00:00",
 "title": "4 takeaways: Tatum-led Celtics drop Hawks to advance to NBA Cup Championship",
@@ -31791,5 +31749,46 @@
 "C": 10
 },
 "score": 26
+},
+{
+"id": "f8d68374ce",
+"t": "2026-12-30T22:19:13.615774+00:00",
+"title": "Wembanyama and Antetokounmpo Lead NBA All-Star Fan Voting Amid Generational Shift",
+"bbw": "NBA - Erste Zahlen für All-Star-Voting veröffentlicht: Franz Wagner auf Rang 13 im Osten",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Taiwan Times",
+"star:Wembanyama"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 15
+},
+"score": 49
+},
+{
+"id": "f2ad1869a5",
+"t": "2026-12-30T22:19:13.615774+00:00",
+"title": "Draymond Green rumors: Why a trade or a buyout may not be the only options after Wizards blockbuster deal",
+"bbw": "NBA: Golden State Warriors-Rückkehr ausgeschlossen - wohin Draymond Green ebenfalls nicht wechseln darf",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:CBS Sports NBA"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 7,
+"C": 0
+},
+"score": 30
 }
 ]
