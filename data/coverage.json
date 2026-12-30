@@ -1,26 +1,5 @@
 [
 {
-"id": "dd26d92403",
-"t": "2026-12-09T05:57:06.355705+00:00",
-"title": "NBA Roundup: Wemby’s hot start propels Spurs into Cup Final",
-"bbw": "Dank Wemby-Gala: Spurs ziehen ins Finale ein - Harper verletzt",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Eurohoops",
-"star:Wemby"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 10,
-"Q": 8,
-"C": 15
-},
-"score": 66
-},
-{
 "id": "9570c6501b",
 "t": "2026-12-09T05:57:06.355705+00:00",
 "title": "Celtics, Spurs Advance To NBA Cup Final",
@@ -31790,5 +31769,26 @@
 "C": 15
 },
 "score": 49
+},
+{
+"id": "d827515589",
+"t": "2026-12-30T19:59:31.280818+00:00",
+"title": "Anthony Davis' agent says he thought trade to Warriors 'was done last year'",
+"bbw": "\"Verstehe es total\": So reagierte Green auf seinen Warriors-Abschied",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:The Athletic",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 8,
+"Q": 10,
+"C": 15
+},
+"score": 64
 }
 ]
