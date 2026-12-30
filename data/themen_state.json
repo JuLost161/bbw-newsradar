@@ -7881,11 +7881,11 @@
 },
 "espn-mens-college-basketball-401920958": {
 "datum": "2026-12-30",
-"gs": 6.0,
-"pts": 6,
+"gs": 9.4,
+"pts": 10,
 "comp": "NCAA",
 "team": "Arizona State Sun Devils",
-"text": "6 Pkt, 2 Reb, 1 Ast, 2/3 FG in 11 Min."
+"text": "10 Pkt, 2 Reb, 1 Ast, 4/5 FG in 15 Min."
 }
 },
 "Vincent Neugebauer": {
@@ -8365,11 +8365,11 @@
 },
 "espn-mens-college-basketball-401911344": {
 "datum": "2026-12-30",
-"gs": 2.2,
+"gs": 3.5,
 "pts": 2,
 "comp": "NCAA",
 "team": "Utah Utes",
-"text": "2 Pkt, 2 Reb, 1 Ast, 1/1 FG in 5 Min."
+"text": "2 Pkt, 5 Reb, 1 Ast, 1/1 FG in 12 Min."
 }
 },
 "Elias Rapieque": {
@@ -9489,7 +9489,7 @@
 "2026-12-27": 17,
 "2026-12-28": 10,
 "2026-12-29": 7,
-"2026-12-30": 9
+"2026-12-30": 11
 },
 "Hartenstein": {
 "2026-12-19": 1,
@@ -10000,7 +10000,8 @@
 "2026-12-25": 1,
 "2026-12-26": 4,
 "2026-12-27": 8,
-"2026-12-28": 8
+"2026-12-28": 8,
+"2026-12-30": 1
 },
 "Seawolves": {
 "2026-12-09": 1,
@@ -10721,6 +10722,9 @@
 "krise": "2026-12-29"
 },
 "Balkan Botevgrad": {
+"krise": "2026-12-30"
+},
+"Miami Heat": {
 "krise": "2026-12-30"
 }
 }
