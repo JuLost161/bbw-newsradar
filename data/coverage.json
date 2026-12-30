@@ -1,25 +1,5 @@
 [
 {
-"id": "f941dd33e2",
-"t": "2026-12-09T08:23:32.090600+00:00",
-"title": "4 takeaways: Tatum-led Celtics drop Hawks to advance to NBA Cup Championship",
-"bbw": "NBA Cup - Jayson Tatum dominiert: Celtics ziehen erstmals in Finale ein",
-"feat": [
-"comp:NBA",
-"type:Stimmen/Analyse",
-"src:NBA.com"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 6,
-"S": 0,
-"Q": 8,
-"C": 15
-},
-"score": 50
-},
-{
 "id": "4a791dd029",
 "t": "2026-12-09T08:43:46.943355+00:00",
 "title": "Raptors' Kawhi Leonard (knee) says not playing is 'frustrating'",
@@ -31790,5 +31770,27 @@
 "C": 0
 },
 "score": 30
+},
+{
+"id": "c591267cfa",
+"t": "2026-12-30T22:39:48.264751+00:00",
+"title": "Hamburg Towers verschärfen Braunschweiger Krise",
+"bbw": "Vechta entscheidet Derby, Bonn schlägt Hagen - Hamburg gewinnt in Braunschweig",
+"feat": [
+"comp:BBL",
+"type:Meldung",
+"src:Sportschau",
+"ger:BBL",
+"ger:Löwen Braunschweig"
+],
+"parts": {
+"G": 25,
+"K": 14,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 0
+},
+"score": 16
 }
 ]

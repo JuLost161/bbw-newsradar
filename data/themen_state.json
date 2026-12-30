@@ -7345,10 +7345,17 @@
 },
 {
 "url": "bbw:1285064",
-"title": "LIVE! Duell gegen Hamburg: Kommt Braunschweig noch zurück?",
+"title": "LIVE! Hamburg zieht in Braunschweig davon",
 "datum": "2026-12-30",
 "typ": "FixtureReport",
 "text": "Am 14. Spieltag der easycredit BBL kommt es zum Duell zwischen den Basketball Löwen Braunschweig und den Hamburg Towers. Beide Teams konnten am Wochenende wichtige Siege einfahren. Können sich die Hanseaten in Richtung Play-In-Ränge absetzen oder machen die Löwen den Abstiegskampf spannender?"
+},
+{
+"url": "bbw:1285069",
+"title": "LIVE! Start fünf Minuten verspätet: Gelingt Bayern gegen Besiktas versöhnlicher Jahresabschluss?",
+"datum": "2026-12-30",
+"typ": "FixtureReport",
+"text": "Der FC Bayern München empfängt am 20. Spieltag der EuroLeague Besiktas Istanbul. Das Hinspiel ging verloren, nun soll zum Jahresabschluss gegen die Türken die düstere Heimbilanz von einem Sieg aus neun Spielen aufgebessert werden. Gelingt dies den Münchnern?"
 },
 {
 "url": "https://www.basketball-world.news/artikel/live-efes-fuehrt-im-krisenduell-gegen-barca-deutlich-olympiakos-bei-asvel-1285070",
@@ -7370,6 +7377,34 @@
 "datum": "2026-12-30",
 "typ": "Article",
 "text": "Am Mittwochabend stehen zwei Spiele des 14. Spieltags in der easycredit BBL an. Rasta Vechta empfängt die kriselnden EWE Baskets Oldenburg zum Nordwest-Derby. Phoenix Hagen gastiert bei den Telekom Baskets Bonn und möchte gegen das nächste Topteam überraschen."
+},
+{
+"url": "https://www.basketball-world.news/artikel/vechta-entscheidet-derby-bonn-schlaegt-hagen-hamburg-gewinnt-in-braunschweig-1285099",
+"title": "Vechta entscheidet Derby, Bonn schlägt Hagen - Hamburg gewinnt in Braunschweig",
+"datum": "2026-12-30",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/videos/trotz-gala-von-mintz-und-swope-skyliners-verlieren-knapp-in-rumaenien-1285100",
+"title": "Trotz Gala von Mintz und Swope: Skyliners verlieren knapp in Rumänien",
+"datum": "2026-12-30",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/videos/dank-watson-und-rataj-ulm-verspielt-fuehrung-und-gewinnt-dennoch-1285124",
+"title": "Dank Watson und Rataj: Ulm verspielt Führung und gewinnt dennoch",
+"datum": "2026-12-30",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/videos/drama-in-den-schlusssekunden-bayern-gibt-sieg-gegen-besiktas-aus-der-hand-1285128",
+"title": "Drama in den Schlusssekunden: Bayern gibt Sieg gegen Besiktas aus der Hand",
+"datum": "2026-12-30",
+"typ": "Article",
+"text": ""
 }
 ],
 "spiele": {
@@ -9526,7 +9561,7 @@
 "2026-12-27": 1,
 "2026-12-28": 10,
 "2026-12-29": 7,
-"2026-12-30": 1
+"2026-12-30": 2
 },
 "DBBL": {
 "2026-12-19": 2,
@@ -9729,7 +9764,8 @@
 "2026-12-20": 1
 },
 "Löwen Braunschweig": {
-"2026-12-23": 1
+"2026-12-23": 1,
+"2026-12-30": 1
 },
 "BBL": {
 "2026-12-11": 2,
@@ -10974,6 +11010,9 @@
 "krise": "2026-12-30"
 },
 "Miami Heat": {
+"krise": "2026-12-30"
+},
+"Paris Basketball": {
 "krise": "2026-12-30"
 }
 }
