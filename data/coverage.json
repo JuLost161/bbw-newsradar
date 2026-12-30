@@ -1,47 +1,5 @@
 [
 {
-"id": "efe5d2c87f",
-"t": "2026-12-08T17:56:30.214074+00:00",
-"title": "Insider reveals Warriors' potential path to forming Big Four with Anthony Davis",
-"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:BasketNews.com",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 10,
-"Q": 8,
-"C": 6
-},
-"score": 47
-},
-{
-"id": "3c813b7b48",
-"t": "2026-12-08T17:56:30.214074+00:00",
-"title": "Leading candidates for Anthony Davis trade revealed",
-"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:BasketNews.com",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 8,
-"Q": 8,
-"C": 0
-},
-"score": 39
-},
-{
 "id": "73e5681716",
 "t": "2026-12-08T17:56:30.214074+00:00",
 "title": "Washington Wizards Get Big Update On Anthony Davis Rumors",
@@ -31768,6 +31726,47 @@
 "S": 10,
 "Q": 9,
 "C": 0
+},
+"score": 30
+},
+{
+"id": "fcf9bc1138",
+"t": "2026-12-30T10:09:10.753429+00:00",
+"title": "WNBA-Pause: Fiebich unterschreibt in Istanbul",
+"bbw": "Basketball: Statt neuer Privat-Liga: Leonie Fiebich wechselt zu Fenerbahce Istanbul",
+"feat": [
+"comp:WNBA",
+"type:Transfer offiziell",
+"src:SPORT1",
+"ger:Fiebich"
+],
+"parts": {
+"G": 26,
+"K": 6,
+"T": 24,
+"S": 0,
+"Q": 6,
+"C": 0
+},
+"score": 32
+},
+{
+"id": "a95dae7c76",
+"t": "2026-12-30T10:09:10.753429+00:00",
+"title": "Draymond Green preferred next destinations after Warriors trade revealed",
+"bbw": "Golden State Warriors traden viermaligen Champion Green für Davis",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 15
 },
 "score": 30
 }
