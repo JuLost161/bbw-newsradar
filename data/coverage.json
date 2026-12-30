@@ -1,88 +1,5 @@
 [
 {
-"id": "8d090600d0",
-"t": "2026-12-08T22:42:26.147497+00:00",
-"title": "NBA expansion talks HEATING! + All 6 Buss siblings agree to sell Lakers",
-"bbw": "Lakers-Drama vor Ende? Buss-Familie will wohl restliche Anteile verkaufen",
-"feat": [
-"comp:NBA",
-"type:Transfer offiziell",
-"src:ESPN"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 20,
-"S": 0,
-"Q": 9,
-"C": 15
-},
-"score": 66
-},
-{
-"id": "571f101764",
-"t": "2026-12-08T22:58:50.871233+00:00",
-"title": "Is Anthony Davis Worth the Price for the Toronto Raptors?",
-"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Yahoo Sports",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 8,
-"Q": 6,
-"C": 15
-},
-"score": 77
-},
-{
-"id": "54c31405a7",
-"t": "2026-12-08T23:19:16.457212+00:00",
-"title": "New NBA Trade Rumors on Warriors 'Intensely' Looking at Moves amid Anthony Davis Links",
-"bbw": "Nächster Mega-Trade? Davis wohl vor erneutem Wechsel",
-"feat": [
-"comp:NBA",
-"type:Gerücht",
-"src:Bleacher Report",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 12,
-"S": 8,
-"Q": 7,
-"C": 15
-},
-"score": 49
-},
-{
-"id": "ef25001f3e",
-"t": "2026-12-08T23:19:16.457212+00:00",
-"title": "Raptors Cautiously Waiting to Make Major Move Despite Anthony Davis Rumors",
-"bbw": "Nächster Mega-Trade? Davis wohl vor erneutem Wechsel",
-"feat": [
-"comp:NBA",
-"type:Gerücht",
-"src:Sports Illustrated",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 12,
-"S": 8,
-"Q": 4,
-"C": 15
-},
-"score": 48
-},
-{
 "id": "14fd5b9259",
 "t": "2026-12-09T01:02:57.371326+00:00",
 "title": "Raptors Trade for Anthony Davis Would Have 1 Big Obstacle",
@@ -31787,5 +31704,89 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "5ed77c6c88",
+"t": "2026-12-30T16:58:16.588196+00:00",
+"title": "Cooper Flagg ranks among NBA's top stars in first All-Star voting numbers",
+"bbw": "NBA - Erste Zahlen für All-Star-Voting veröffentlicht: Franz Wagner auf Rang 13 im Osten",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Dallas News",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 15
+},
+"score": 35
+},
+{
+"id": "c85490f3ad",
+"t": "2026-12-30T16:58:16.588196+00:00",
+"title": "Wizards look to expand Anthony Davis trade, possibly reroute Draymond Green: Sources",
+"bbw": "NBA: Golden State Warriors-Rückkehr ausgeschlossen - wohin Draymond Green ebenfalls nicht wechseln darf",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:The Athletic",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 8,
+"S": 8,
+"Q": 10,
+"C": 0
+},
+"score": 29
+},
+{
+"id": "d7d329bc5f",
+"t": "2026-12-30T16:58:16.588196+00:00",
+"title": "Kevin Durant has mum two-word reaction to Warriors trading Draymond Green",
+"bbw": "\"Verstehe es total\": So reagierte Green auf seinen Warriors-Abschied",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yahoo Sports",
+"star:Kevin Durant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 6,
+"C": 6
+},
+"score": 28
+},
+{
+"id": "8a54da267c",
+"t": "2026-12-30T16:58:16.588196+00:00",
+"title": "What It Would Take for the Lakers to Land Draymond Green",
+"bbw": "NBA: Golden State Warriors-Rückkehr ausgeschlossen - wohin Draymond Green ebenfalls nicht wechseln darf",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:Sports Illustrated"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 0,
+"Q": 4,
+"C": 15
+},
+"score": 26
 }
 ]
