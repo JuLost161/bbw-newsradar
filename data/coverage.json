@@ -1,47 +1,5 @@
 [
 {
-"id": "41f1805780",
-"t": "2026-12-09T02:07:12.852531+00:00",
-"title": "Curry : « Ça fait plaisir de voir le ballon entrer »",
-"bbw": "Auf den Spuren von Michael Jordan: Curry sorgt für nächsten Meilenstein",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:L'Équipe (Basket)",
-"star:Curry"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 8,
-"Q": 4,
-"C": 15
-},
-"score": 45
-},
-{
-"id": "3904ee1317",
-"t": "2026-12-09T03:28:47.205055+00:00",
-"title": "Pacific Notes: Murray, Curry, Podziemski, Green, Poole, Clippers",
-"bbw": "Einstiger Faustschlag gegen Poole beschäftigt Green: \"Ich war der Unreife\"",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Hoops Rumors",
-"star:Curry"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 8,
-"Q": 7,
-"C": 0
-},
-"score": 37
-},
-{
 "id": "2301e4b7b2",
 "t": "2026-12-09T04:10:37.330439+00:00",
 "title": "Wizards expected to trade Anthony Davis by deadline; Warriors, Raptors and Hawks leading suitors: Report",
@@ -31789,5 +31747,47 @@
 "C": 0
 },
 "score": 27
+},
+{
+"id": "091b42f1c4",
+"t": "2026-12-30T18:38:52.801480+00:00",
+"title": "More Notes On Warriors/Wizards Trade",
+"bbw": "NBA - Dybantsa rückt in den Mittelpunkt: Was der Trade für die Wizards bedeutet",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Hoops Rumors",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 7,
+"C": 0
+},
+"score": 32
+},
+{
+"id": "7129e29e54",
+"t": "2026-12-30T18:38:52.801480+00:00",
+"title": "There is Still Time for the Bulls to Capitalize on the Warriors' Anthony Davis Trade",
+"bbw": "Golden State Warriors traden viermaligen Champion Green für Davis",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Sports Illustrated",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 29
 }
 ]
