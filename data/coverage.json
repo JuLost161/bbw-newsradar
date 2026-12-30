@@ -1,111 +1,5 @@
 [
 {
-"id": "5373641e35",
-"t": "2026-12-08T17:56:30.214074+00:00",
-"title": "Denver Nuggets in difficoltà: i dubbi sul futuro di Jokic e un progetto sempre più costoso",
-"bbw": "NBA - Nikola Jokic und Denver Nuggets hinken Ansprüchen hinterher: Die vielen Probleme in der Analyse",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Pianeta Basket",
-"star:Jokic",
-"star:Jokić"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 10,
-"Q": 4,
-"C": 0
-},
-"score": 31
-},
-{
-"id": "c704ee49f8",
-"t": "2026-12-08T18:16:49.460740+00:00",
-"title": "Why Grizzlies believe NBA Cup pressure is on Victor Wembanyama, Spurs",
-"bbw": "NBA Cup - Tuomas Iisalo schwärmt von Victor Wembanyama: \"Vielleicht die beste Saison aller Zeiten\"",
-"feat": [
-"comp:NBA",
-"type:Stimmen/Analyse",
-"src:Yahoo Sports",
-"star:Wembanyama"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 6,
-"S": 10,
-"Q": 6,
-"C": 6
-},
-"score": 58
-},
-{
-"id": "e988ccf23c",
-"t": "2026-12-08T18:16:49.460740+00:00",
-"title": "Tuomas Iisalo on Victor Wembanyama: 'We might be witnessing the best season in NBA history'",
-"bbw": "NBA Cup - Tuomas Iisalo schwärmt von Victor Wembanyama: \"Vielleicht die beste Saison aller Zeiten\"",
-"feat": [
-"comp:NBA",
-"type:Rekord",
-"src:Yahoo Sports",
-"ger:Iisalo",
-"star:Wembanyama"
-],
-"parts": {
-"G": 16,
-"K": 15,
-"T": 12,
-"S": 10,
-"Q": 6,
-"C": 6
-},
-"score": 49
-},
-{
-"id": "8b80e7a837",
-"t": "2026-12-08T18:16:49.460740+00:00",
-"title": "Anthony Davis landing spots: Ranking top fits for star big man as Raptors, Warriors, more emerge as suitors",
-"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:CBS Sports NBA",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 8,
-"Q": 7,
-"C": 0
-},
-"score": 36
-},
-{
-"id": "7df0981b0d",
-"t": "2026-12-08T18:16:49.460740+00:00",
-"title": "Timberwolves Recall Donte DiVincenzo After Same-Day G League Assignment",
-"bbw": "NBA: Donte DiVincenzo vor Comeback? Minnesota Timberwolves schicken Guard in die G League",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Yahoo Sports"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 6,
-"C": 0
-},
-"score": 29
-},
-{
 "id": "b6c5bd0506",
 "t": "2026-12-08T18:16:49.460740+00:00",
 "title": "Son of Pelicans VP of basketball operations Joe Dumars reportedly disrupting 'disciplined' culture team is trying to build",
@@ -31770,5 +31664,115 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "9fde519889",
+"t": "2026-12-30T10:49:38.293453+00:00",
+"title": "Cooper Flagg suffers right biceps injury, X-rays come back negative",
+"bbw": "Nächste Gala vom Mavs-Star: Flagg führt Dallas zum fünften Sieg in Serie",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:Sportando",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 7,
+"C": 15
+},
+"score": 67
+},
+{
+"id": "85546c5b2f",
+"t": "2026-12-30T10:49:38.293453+00:00",
+"title": "NBA: Golden State Warriors und Anthony Davis vor Mega-Deal",
+"bbw": "Golden State Warriors traden viermaligen Champion Green für Davis",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Sportschau",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 8,
+"C": 15
+},
+"score": 32
+},
+{
+"id": "7749cb06a8",
+"t": "2026-12-30T10:49:38.293453+00:00",
+"title": "Hornets Postgame | Christian Anderson ‑ 12/29/26",
+"bbw": "Anderson glänzt gegen Magic: Hornets feiern deutlichen Sieg im deutschen Duell",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NBA.com",
+"ger:Christian Anderson"
+],
+"parts": {
+"G": 26,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 0
+},
+"score": 30
+},
+{
+"id": "aba62f52aa",
+"t": "2026-12-30T10:49:38.293453+00:00",
+"title": "LeBron James, Cooper Flagg combine to make NBA history with triple-double prowess",
+"bbw": "LeBron mit Triple-Double bei Sixers-Gala - Doncic feiert starkes Comeback im Topspiel",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:Yahoo Sports",
+"star:LeBron",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 6,
+"C": 0
+},
+"score": 26
+},
+{
+"id": "436cd8cfab",
+"t": "2026-12-30T10:49:38.293453+00:00",
+"title": "40 points pour Luka Doncic et Shai Gilgeous-Alexander, les Sixers écrasent les Kings",
+"bbw": "LeBron mit Triple-Double bei Sixers-Gala - Doncic feiert starkes Comeback im Topspiel",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BeBasket",
+"star:Doncic",
+"star:Dončić",
+"star:Gilgeous-Alexander"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 26
 }
 ]
