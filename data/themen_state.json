@@ -8028,11 +8028,11 @@
 },
 "acb-105505": {
 "datum": "2026-12-30",
-"gs": 6.0,
+"gs": 5.2,
 "pts": 7,
 "comp": "Ausland",
 "team": "Unicaja",
-"text": "7 Pkt, 1 Reb, 0 Ast, 3/3 FG, 1/1 Dreier in 17 Min."
+"text": "7 Pkt, 1 Reb, 1 Ast, 3/4 FG, 1/2 Dreier in 21 Min."
 }
 },
 "Ben Defty": {
@@ -8296,11 +8296,11 @@
 },
 "el-E2026-200": {
 "datum": "2026-12-30",
-"gs": 0.4,
+"gs": -0.3,
 "pts": 3,
 "comp": "EuroLeague",
 "team": "CRVENA ZVEZDA MERIDIANBET BELGRADE",
-"text": "3 Pkt, 4 Reb, 0 Ast, 1/2 FG, 1/2 Dreier in 13 Min."
+"text": "3 Pkt, 4 Reb, 1 Ast, 1/4 FG, 1/2 Dreier in 20 Min."
 }
 },
 "David Krämer": {
@@ -8362,11 +8362,11 @@
 },
 "el-E2026-200": {
 "datum": "2026-12-30",
-"gs": 1.4,
+"gs": 1.7,
 "pts": 4,
 "comp": "EuroLeague",
 "team": "CRVENA ZVEZDA MERIDIANBET BELGRADE",
-"text": "4 Pkt, 1 Reb, 1 Ast, 2/4 FG, 0/2 Dreier in 14 Min."
+"text": "4 Pkt, 1 Reb, 1 Ast, 2/5 FG, 0/3 Dreier in 18 Min."
 }
 },
 "Mathieu Grujicic": {
@@ -10531,7 +10531,7 @@
 "2026-12-20": 1,
 "2026-12-28": 2,
 "2026-12-29": 1,
-"2026-12-30": 1
+"2026-12-30": 2
 },
 "Dwight Howard": {
 "2026-12-11": 2,
