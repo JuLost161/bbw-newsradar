@@ -1,46 +1,5 @@
 [
 {
-"id": "14fd5b9259",
-"t": "2026-12-09T01:02:57.371326+00:00",
-"title": "Raptors Trade for Anthony Davis Would Have 1 Big Obstacle",
-"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
-"feat": [
-"comp:NBA",
-"type:Verletzung",
-"src:Yahoo Sports",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 16,
-"S": 8,
-"Q": 6,
-"C": 15
-},
-"score": 88
-},
-{
-"id": "e83bcdc77c",
-"t": "2026-12-09T02:07:12.852531+00:00",
-"title": "Patty Mills stuck in the USA, could miss next EuroLeague game",
-"bbw": "EuroLeague - Patty Mills sitzt wegen Visaproblemen in den USA fest und fehlt ASVEL Villeurbanne",
-"feat": [
-"comp:EuroLeague",
-"type:Meldung",
-"src:Eurohoops"
-],
-"parts": {
-"G": 0,
-"K": 11,
-"T": 4,
-"S": 0,
-"Q": 8,
-"C": 0
-},
-"score": 18
-},
-{
 "id": "41f1805780",
 "t": "2026-12-09T02:07:12.852531+00:00",
 "title": "Curry : « Ça fait plaisir de voir le ballon entrer »",
@@ -31788,5 +31747,47 @@
 "C": 15
 },
 "score": 26
+},
+{
+"id": "9cf52258fe",
+"t": "2026-12-30T18:18:53.590510+00:00",
+"title": "How Draymond Green really reacted after Warriors traded him in Anthony Davis deal",
+"bbw": "\"Verstehe es total\": So reagierte Green auf seinen Warriors-Abschied",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:USA Today",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 20,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 32
+},
+{
+"id": "085a2fac2c",
+"t": "2026-12-30T18:18:53.590510+00:00",
+"title": "What Draymond Green Told His Agent After the Warriors Agreed to Trade Him for Anthony Davis",
+"bbw": "\"Verstehe es total\": So reagierte Green auf seinen Warriors-Abschied",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:NewsBreak: Local News & Alerts",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 20,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 27
 }
 ]
