@@ -1,161 +1,134 @@
 {
- "day": "2026-12-29",
- "at": "2026-12-29T06:15+01:00",
+ "day": "2026-12-30",
+ "at": "2026-12-30T06:15+01:00",
  "stats": {
-  "eigene": 118,
-  "getroffen": 5,
-  "weit_unten": 12,
-  "verpasst": 11,
-  "eigenformat": 90
+  "eigene": 195,
+  "getroffen": 7,
+  "weit_unten": 3,
+  "verpasst": 21,
+  "eigenformat": 164
  },
  "missed": [
   {
-   "title": "NBA - Giannis Antetokounmpo kritisiert Miami Heat nach Niederlage gegen die Charlotte Hornets um Dennis Schröder",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSmNqSjF4RDZxM0tsaUNfb01tMDFHN21ET3NHOThpQjVVV3VpYndWVnJRU3pnR2pOZkFXaDRfeE5MbEVxTG1YRWVvQjctNjFjMkZSOEpVMm1CcWpMQmRUTUkxT0NoaGgxX19zYTNPMXN2R2dJaGRSeUJXWGFNdmxvdlktVS1qMnZSWUZjTVl5UG14UEw5bXVOdVBVQW5peE0wZF90QmoxMXRHT3lEOGhV?oc=5"
+   "title": "NBA - Jakob Pöltl trifft fast alles: Toronto Raptors überrollen kriselnde New Orleans Pelicans",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLUF4WjJqX2JnRUZEbEJWb3RnLUNxZ1JMRHVPLTBIZzhxLV9PTExWTjZGQ2dKWU9GelRTY1RMcHk3dUlDajBjVHFjQnNrS0lVa1FQRVJmekNGc0c3blAxeldRUlRfbUthZUdhTVpYOXZiakt3RWphMkhNQlNaUV9YdTJfUDZLajFOWnhCYVhWbi13UUFfdkp1clFabUhkY2M?oc=5"
   },
   {
-   "title": "NBA - Doch kein Comeback diese Woche? Orlando Magic geben Update zu Franz Wagner",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV0I3emVhZ2o3NG9pNF94QUpUaklvS2c4QTkyNTFsSi1LZS1QNDQ1ZHMtS25sQjlBWWc1ZVJhTXlZUURickdOM2Z4V2NhWW5WQ2tOUnRueWxaWkk3bDdqT3J0cWFGWUU2aGlkWHZEVDdfRUkwNE1GZDdzREhSM2t5QWNtS0V3cmxMel95TUhQM0ttUjdrV19zT2tpbkgwUTBHMVVHOUlHME9rdlB3Zmc?oc=5"
+   "title": "NBA - Philadelphia 76ers sprechen offenbar mit Charlotte Hornets über Trade für Moussa Diabate",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQTlpSGI3dFZnNUw0NW1VMTBoZnhvSVh6NlNHM0RqcXlOc1Nxa1dtUkhBYzFtQk1WbzZnQThuSmtLdXNZTk5pbW41NE9qR2N3amlDbmY3VHoxc0lFX3RGSG1GdVpDZGNXQy1nUEFERnFDZUNvU2diRHBqTTV2bTFKMTFwQmZlZVItLTJsRFBSNEdDY2Mtd1ZhMDltV1k5WlpHdFQtVDBUYWdBMW1TNUJDWEp6X0Y?oc=5"
   },
   {
-   "title": "Nach Blamage gegen Schröders Hornets: Giannis schlägt Alarm",
-   "url": "https://www.basketball-world.news/artikel/nach-blamage-gegen-schroeders-hornets-giannis-schlaegt-alarm-1284487"
+   "title": "NBA - Steve Kerr kritisiert Donald Trump nach US-Angriff auf Kuba: Klare Worte des Golden-State-Warriors-Coaches",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSjk5VVRMM2xBM3R0OUlHTWJCWk42Q1VtOVp3U3hlSHV2U0F6VjY4SVlfV3JNRWp5R3h1TkhpMmlMdU9uY0RaM1N2eDhPVzNkdlIzX2N0ZWNsVkVxNGlXa0RWNHB4cGpBb1ZiVF8zOXpEUnVYWHlOZXJRcHJpdlNadUlLX0h5cHlmQnY3TS11V01hTkZuNGhScGxhVk13QzlWWnFfMkJOM3lyZGlzU2YtN1lWeVNESFBvbXRFcWtFMWg2WDlYdzRFbVBMYno?oc=5"
   },
   {
-   "title": "Istanbul-Derby eskaliert: Pokalfinale der Frauen nach Fackelwürfen abgebrochen",
-   "url": "https://www.basketball-world.news/artikel/istanbul-derby-eskaliert-pokalfinale-der-frauen-nach-fackelwuerfen-abgebrochen-1284490"
+   "title": "NBA - DeMar DeRozan offiziell entlassen: Denver-Nuggets-Coach David Adelman äußert sich zur Trennung",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQM1A0Z0xUS0dWblllZEtMS1A4TlhEdVlxZHh4dmRiMU9SUzhiZXM1bml3SGFOeTNkWWljTTRYNEI2TG9oQW9QVHZ0VlN3M2h2RWRvYk4zaGx6akVlcEFHSUpVQnZKZFJRV0dOOWRiRUdza1JmSkg0dHViT2pQbFRNLVhobldxNFQ5eGxfN05kdjdjTkpkSHhXRUdoTl9YelFlYXhJY2hzenQ0Zllhckp5bjNuQmd6VU1MZU10bl9YTkZqUFVmLVJLQmpxVno?oc=5"
   },
   {
-   "title": "Doch kein Comeback diese Woche? Magic geben Update zu Wagner",
-   "url": "https://www.basketball-world.news/artikel/doch-kein-comeback-diese-woche-magic-geben-update-zu-wagner-1284495"
+   "title": "NBA - Iman Shumpert kontert Kevin Durant: Streit um Wechsel zu den Golden State Warriors geht weiter",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMGJGZHI4aGZ1OTBKN3NzSkZsUWdmeG5BdmNXRmFjbzBURWpNWXJJdXlWX25wSnMwZ3lpUGhlYVpwLTNuZDlxNXk4ZVFHRVJWNURQSnFLYkc0UUkzb212c1BHRVdDbWtCcVZ0bTZ2TXR6bC1lY3lkM2FLNFZOTEFXU0V2MzJITThJUG1hV3B2V0RJU1hESUlYUTVvc3V5c2xmZWFKZkxhT2VZc1M0NW5uNVpxdkdHOEh1YUhBQXI2dEZUV1BaNlhkLWtEZw?oc=5"
   },
   {
-   "title": "NBA - Los Angeles Lakers fragen offenbar bei Chicago Bulls an: Jalen Smith und Isaac Okoro im Visier",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaTNTOHdXQ3JIT08tRDZZUW1ZRTh5WWF6WGRzVS1zRjB0RzA1M3RJM1VWMXpPZjVQQVRub2h5NWdnYmZubGZkSXNWU3BkVXU2b1FDckdwellIT1J0TXV6c0RaZHZjdkVoXzJGc2ZuSUhuQUJLMEI4N2lIMzdBRkZwVTlOQ1VMZVBIdV9GWnVmZG82Mk42VkF6aTRBLXY1UlRHODc2LWZVYkdSWmVsZ2FocTRrZ0E?oc=5"
+   "title": "EuroLeague - Daniel Theis vor Abschied von Maccabi Tel Aviv: So geht es für den deutschen Center weiter",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNUVliZk1SNGRzQWhmY0RDdC0zTktrTXhtY3pHZmNkUnJ5TzNyNng0eHBfWFY2YzBnM2E5b2JVWnRHczBxdklwMWgxTGI2bzZBRFBBZXdqREluaFpSS2hRODlLS1BWaDh6RFR4R0h2ZjRrYmczd2hBMHhOc0x6Wk5GVEh4V1hUQ3dXamxxcy1jYk55a1QzelF2SGZDWU5JM2hOMUU3NnQ5cU1JQVFlQnpoUzZ2c1h2NmU5VXpVYUhfZF9yUUtrNDRBelBVblpmWGlDcWRSenNuU2NDYzQwcE9Da2hn?oc=5"
   },
   {
-   "title": "Lakers fragen offenbar bei Bulls an: Zwei Rollenspieler im Visier",
-   "url": "https://www.basketball-world.news/artikel/lakers-fragen-offenbar-bei-bulls-an-zwei-rollenspieler-im-visier-1284536"
+   "title": "Zoff um Warriors-Wechsel geht weiter: Shumpert verspottet Durant als \"Rollenspieler\"",
+   "url": "https://www.basketball-world.news/artikel/zoff-um-warriors-wechsel-geht-weiter-shumpert-verspottet-durant-als-rollenspieler-1284736"
   },
   {
-   "title": "\"Allein auf einer Insel\": Spoelstra legt großes Heat-Problem offen",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSTN1bG83Ym9zbko5YllrYzEwVFd0Vm9zUDU5ZmYwRUJyZVRmTW9WUngzZk1VU0NCbFNZY2cwUDlDeTFYLThIRXV5MFhYVWprbUlVYTRZckNaaUlJd20ycEQ1STdYWV9XcXJ6VnIyNGlRaE1LdGFPUFdBXzhIX0swbTh1SkFuS0JMVEF2TEZhbWxJRl9NZGdESWsyRFZXX0RleVBCd3NGdTd5YWFfNHZRX2ctcU4?oc=5"
+   "title": "Mehr Platz für Steinbach? 76ers wohl an Hornets-Big interessiert",
+   "url": "https://www.basketball-world.news/artikel/mehr-platz-fuer-steinbach-76ers-wohl-an-hornets-big-interessiert-1284732"
   },
   {
-   "title": "\"Bester Spieler außerhalb der NBA\": Darum verschiebt James sein Karriereende",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVmp2VndLcDE3UFJoZjc2dVFiM2FoZ3A5QVBmb3luRVlSLTBlaUFyblhDUUNmQ0NoWEZ5N184RWNmR2tGdXRvTDhkWGJJRTZ2ck1hd05EWTRQaDd6VnRvNjYxQ1M3aXgyR2xvNHhubjlscU5MQkRBYXZHTkZZaE9lcUZ1VWhFMklKYmZJNkdfNUxWSjZORU5XWnl2eEZwZmE3eV96UURKNGJXZTYtdjlNNWpFRzhoaWx6cGItY3RVWFp4Zw?oc=5"
+   "title": "Kerr kritisiert Trump nach Angriff auf Kuba: \"Warum suchen wir uns immer neue Kriege?\"",
+   "url": "https://www.basketball-world.news/artikel/kerr-kritisiert-trump-nach-angriff-auf-kuba-warum-suchen-wir-uns-immer-neue-kriege-1284735"
   },
   {
-   "title": "NBA: Kommt Yves Missi aus New Orleans? New York Knicks suchen offenbar neuen Center",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWTVIUGo5dlF0UDl5VkltU1J3OXdmQXVMaWw0LXVfalNYbTY2VVU3eEktYkhCQmlFRFkwU0xleUdvQjR3b0cwTHhkRm5Zemc1OE5VVDlFaTlQTWJJUkFBVUhFbjQwRUFwUWdvSFA5Mkx4UEpHN1RwczhmMDNlX1Y0M3l5bkpJOEF2RnpTNEJjZkhhRlgyZVBvRHdPeHFfYXlkQy1wZEFPRUN6aEJJc2YweC1wRHpGcG9ONV9Z?oc=5"
+   "title": "\"So habe ich mir das nicht gewünscht\": Nuggets-Coach selbstkritisch nach DeRozan-Aus",
+   "url": "https://www.basketball-world.news/artikel/so-habe-ich-mir-das-nicht-gewuenscht-nuggets-coach-selbstkritisch-nach-derozan-aus-1284729"
   },
   {
-   "title": "Kommt ein Big Man aus New Orleans? Knicks suchen offenbar neuen Center",
-   "url": "https://www.basketball-world.news/artikel/kommt-ein-big-man-aus-new-orleans-knicks-suchen-offenbar-neuen-center-1284603"
+   "title": "Auch die WM spielt eine Rolle: Wie es für Theis nach dem Maccabi-Missverständnis jetzt weitergeht",
+   "url": "https://www.basketball-world.news/artikel/auch-die-wm-spielt-eine-rolle-wie-es-fuer-theis-nach-dem-maccabi-missverstaendnis-jetzt-weitergeht-1284738"
   },
   {
-   "title": "NBA - Blamage für Rockets: Houston geht gegen extrem ersatzgeschwächt Thunder unter",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWk5xRXNYM3RJZ3g4eEFzSmk4LWpBVkNvT3RRXzRSZ0Z0WlZKUVV0ZXZSU2JCcHlfWHR6UklYaXhmWG9uLWNFUW9pU3NIX1dXemYzUlRkbHJsRG5XWnhYZ1kxMjZ3Q19pNXhtMk56blNjXzVoVXJOSldEdVhjNlNZNVpIS1ExV0s4b093SS1TZlVmMXY0UWdlYWtPVndHYlh5?oc=5",
-   "radar": "Sans Shai Gilgeous-Alexander et ses autres stars, Oklahoma City s'offre Houston en NBA",
-   "score": 31
+   "title": "NBA - Victor Wembanyama spricht über die Schattenseiten des Ruhms",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMFRRN1lqZ1dobE8tbGcwMWJLbGlTRnBKNmlNWkMxVk1YcHJXR3ktUExuOUVxd2JXUThCU25YUmZxYjlIZGhsWGU5SjhWY0JYM1p5RGdPQlFuVUR6RjAzcDRsTDJYSl95WExHWmNDLWdPa25XS1pPRV9EY3BGa1Fxd2tTOFFkZ25xUGlIMERRdUw4M0J1bV91WkxqSTNqX1Nfb3BSQg?oc=5"
   },
   {
-   "title": "NBA - Austin Reaves führt Lakers mit 40 Punkten zum Sieg",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMWZ3Q0xCQkxrSVRmM19QRThDQl9ZdW1PTHZlRHdZM2lSU0M2ZTVFWllodDRzR2VOeUJUYnhuZnBfTHF3dDMzZ0tFNjlqMFRQOHRseTVkWkNXaUhlNllfSUZLUU9DQUE0amhXYnd4ZWJJdFliMHNtRkFqYk1wQjJrQzdqQ1Nwb2xINUpjQUJCQk03R0ROVHF5T05XR1BiVnM?oc=5",
-   "radar": "Austin Reaves drops 40 reminiscent of Michael Jordan’s finest moment",
+   "title": "\"Invasive\" Fans: Wemby beklagt Schattenseiten des Ruhms",
+   "url": "https://www.basketball-world.news/artikel/invasive-fans-wemby-beklagt-schattenseiten-des-ruhms-1284770"
+  },
+  {
+   "title": "BBL - Alba Berlin gegen Rostock Seawolves: Schon 11.000 Tickets für das Silvesterspiel verkauft",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNd0xQSTJJNksxZEhSWWo0eEVDQ1MxR2Vaa2djX0FQMDdQVF9OajF5aFlLM2RDWnVGcXBBLVc4dnBFSFhqRVYyNDgxMUdlUTNYR3hockNSYXBNOGtUQzd2LVJqbjRBaE52WFRoMFlaOXg2TWdjbW9OM2p4dld6Ynk4RnlLMXFtRGJEYjNOMkl1OG9wajFfRk9sZzhQamF1M21LNFNaMC1yLTZPNS1XOWwtQUFQdHA5OXlFVjgyT25SeENocUZZWVJv?oc=5"
+  },
+  {
+   "title": "Schon 11.000 Tickets verkauft: Alba erwartet Mega-Kulisse zum Silvester-Topspiel",
+   "url": "https://www.basketball-world.news/artikel/schon-11000-tickets-verkauft-alba-erwartet-mega-kulisse-zum-silvester-topspiel-1284777"
+  },
+  {
+   "title": "BBL - Ulm und Simi Shittu lösen Vertrag auf: Sengfelder-Nachfolger schon wieder weg",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQ0ZIX1Y2c2hSYzRwbmdmMzlRRnlUSGhBWmNxcFBvSENkWHM3NzQ2OVc0b081eTIxWDZ1QjgwS20wdkZTUUVFZk1tQ2t5azRDR0podGNMQ2JLUEJwU3FvMTFjT3A5NVBCSmhWWjR4a252T2dMcWluUEJhQjREWTNTUGhsVzJoRlNBdGFwMkx5eW8yTW5nazVGVHQ3d2tmRTBBRFV0eUF2b1k0X2NfaDJXb0lBRDA3emIza0N6SmdJTnd2Rlp1cUFZdUJ2aw?oc=5"
+  },
+  {
+   "title": "Saison erneut in Gefahr? Das teure Haliburton-Dilemma der Pacers",
+   "url": "https://www.basketball-world.news/artikel/saison-erneut-in-gefahr-das-teure-haliburton-dilemma-der-pacers-1282645"
+  },
+  {
+   "title": "Sengfelder-Nachfolger schon wieder weg: Ulm und Center Shittu gehen getrennte Wege",
+   "url": "https://www.basketball-world.news/artikel/sengfelder-nachfolger-schon-wieder-weg-ulm-und-center-shittu-gehen-getrennte-wege-1284778"
+  },
+  {
+   "title": "\"Identität entwickeln\": EWE Baskets Oldenburg verpflichten Sportdirektor Matthias Zollner",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVVNSY2xjRGdTZnlWcGNxR056clAweGVRTVNhVW9IaTV3NkpyVUhGZ0ROT1piMExJRzV2RzF5VmJfRnFseW9MWGRnQ2pGSktJRDlqNWJSLURnZnNzdFJxLVlQNUhWM01abFMtWVpyVU9HVXdjdFBlRlYtSEdtYVhLLXROZmFTckFQUS1fcmVObGpNaDlTaEZCd2tzVk5LYVVZSzNnbUJsOV9HSTdzQ1pTWXNXSVM?oc=5"
+  },
+  {
+   "title": "\"Identität entwickeln\": Oldenburg verpflichtet neuen Sportdirektor",
+   "url": "https://www.basketball-world.news/artikel/identitaet-entwickeln-oldenburg-verpflichtet-neuen-sportdirektor-1284836"
+  },
+  {
+   "title": "Bonga verliert Topspiel bei Fenerbahce - Hapoel gewinnt enges Derby",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOUhPb3RnYk1tbFhDYVYwc25SUzAzU3V3Ny1iVW9kUWdKc2lsWFdGMlJJWl9LRG9Qa3NNOTk1dFJfMG1hMC1iaGZ4ZTNmY0RwU1lUSG4tZHB1emhkQkpIN1llRGN4UC1rVG12VDZSRW1pN1V1cS1xVEFCdXhXX1ZNLUpiTlkzQVBvc0xTcllUa0toSWNGVTRyaGxyWWs1MkRnaGFydUZYTTVvWHljcXZpXzRqYUdzQQ?oc=5"
+  },
+  {
+   "title": "EuroLeague, Basketball: Geldstrafen für Partizan Belgrad und Hapoel Tel Aviv-Besitzer - auch Tony Parker muss zahlen",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaHQzMlV3LTdWSEpDT25Zd2RFRE5XRWhEYnZ5VXBrUC1MdjViLXVxNzcyOVptVDlPenB6NlNZVkpwRWt3UUVXWDlBLWhrT3Z0UF91N3VGbDdmWHQ2N3RSbDg0X3NLY0JBRDZlazVETDk0WmlCMnBwVVpMaTR5TEYwb1p0RF84RHJBWVVDMUN4RjY0V2ZoRktBeFQ2RDdtbUdpQjB3dE5rVjYwSjctRjBMZk9od2pfV3ZVMlZWemRrdnpRUQ?oc=5",
+   "radar": "Partizan, Parker, Yannay hit hard by Euroleague disciplinary sanctions",
    "score": 33
   },
   {
-   "title": "NBA: Maxey mit 39 Punkten, Curry verletzt, Lendeborg stark",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPN3dnU1NGRWF3TG5taGltdURRYUlqeDN3OW8zcDZ4QTZPYkloQkpfc1paaUFXeV9YOTZIdktuQ1VXQ3E2N2o1Z1puVTdxVmV0d2c3R3VNMUZWZ1hWdENPNEtKWmRRUGgtcEdLbWlIb1R1SjZwbWVLQ0JDWExyaFVuWlZpUkZDYmQ3VzN5cmdhSjRONmlPaDdiV1VyVkVTWEQ1czUyWmZJMFJwbHBpU0hGdjJtRzBqdmpzT2J0Uy0zRFM1cFVtWGRvNG41Q0xtYXV6?oc=5",
-   "radar": "Maxey’s season-high 39 carries 76ers past Clippers",
-   "score": 29
-  },
-  {
-   "title": "Maxey explodiert mit 39 Punkten, Lendeborg rettet Warriors, da Silva überzeugt",
-   "url": "https://www.basketball-world.news/artikel/maxey-explodiert-mit-39-punkten-lendeborg-rettet-warriors-da-silva-ueberzeugt-1284480",
-   "radar": "Maxey’s season-high 39 carries 76ers past Clippers",
-   "score": 29
-  },
-  {
-   "title": "\"MVP\"-Rufe für kranken Reaves: Lakers-Star liefert heldenhafte Gala",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbkdHNGpYb0Z3empPdUphMVE1bkNzNTQ2dlBtT1RTLWNsMmc4c085VktwWlFKM0lLa2o3UDh4SWVqX25PbnpNTmlKUFA5QkFTVzV6TDNwM3E2Q1BfZ1dFcnZzbV8yU0JST2EwQnZmTEtzM2t2SEN2a093ZnhkWlFMNVhGWW9oaE50eVYyanp6RERyTkRvMWJGa2F6NXhqRHJOal83Tnd3M2Y5NHg0U2pGY25hM1FiZw?oc=5",
-   "radar": "Austin Reaves drops 40 reminiscent of Michael Jordan’s finest moment",
+   "title": "Geldstrafen für Partizan und Hapoel-Besitzer - auch Tony Parker muss zahlen",
+   "url": "https://www.basketball-world.news/artikel/geldstrafen-fuer-partizan-und-hapoel-besitzer-auch-tony-parker-muss-zahlen-1284835",
+   "radar": "Partizan, Parker, Yannay hit hard by Euroleague disciplinary sanctions",
    "score": 33
   },
   {
-   "title": "NBA: Karl-Anthony Towns schafft Klarheit - doch die New York Knicks haben ein ganz anderes Problem",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMFRlRDFkSC1SZGJiQkl2OVREa09ZYVQ0RS1hSGhZcnBuSDlWRmRKdFlKb21PYkxTRWZicG9HQVFWVGp3NmxCbEVzM0VvY01vV2tQRU0wdDlxbGt1UE41ZW4xd2NIOUlYcE0tYjd6RUVld0VZbkgwZ3MxOVRTREVRYXI3QWFRTmQ1RHM4dFdiTWsxa0tzZE52YkpUbG5BT19MT3pEWVlpcEo0OGpmcUZnUl9va2JVOGZfb2t3?oc=5",
-   "radar": "Knicks Extend KAT, Nuggets Finding Their Spark, and Unsung Heroes/Villains of the NBA",
-   "score": 29
-  },
-  {
-   "title": "Towns schafft Klarheit - doch die Knicks haben ein ganz anderes Problem",
-   "url": "https://www.basketball-world.news/artikel/towns-schafft-klarheit-doch-die-knicks-haben-ein-ganz-anderes-problem-1284519",
-   "radar": "Knicks Extend KAT, Nuggets Finding Their Spark, and Unsung Heroes/Villains of the NBA",
-   "score": 29
-  },
-  {
-   "title": "\"Einer dieser Tage\": Cavaliers-Center sorgt mit Schuh-Auswahl für Gesprächsstoff",
-   "url": "https://www.basketball-world.news/artikel/einer-dieser-tage-cavaliers-center-sorgt-mit-schuh-auswahl-fuer-gespraechsstoff-1284639",
-   "radar": "Jarrett Allen joue en Converse avec Cleveland et signe un double-double face aux Wizards",
-   "score": 32
-  },
-  {
-   "title": "Basketball, EuroLeague: Abgang von Daniel Theis fix? Maccabi Tel Aviv nimmt Center aus Kaderliste",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQXJZMWdwV2dQSlA1a19ueXBKbjVTZ2VySl9yQUxMcWFpQk1md2NuOG9WeUZQV0F3bVc1RlRmTXJTLUxuTkZnVnp1NDlzYnpUSUZGYlRGWVdrZUROQzdBbFdNdGh1OHBBeWNvYTVCVk02dng0bUZLdWg3eFNNQ3dTOWhTaGN3MTZQZHVCVUhhalhDWENObE9wSm9aeklJaFloODV4Tg?oc=5",
-   "radar": "EuroLeague, Maccabi Tel Aviv: Daniel Theis escluso dalla lista, possibile trasferimento in un altro club",
-   "score": 27
-  },
-  {
-   "title": "Theis-Abgang fix? Maccabi nimmt Center aus Kaderliste",
-   "url": "https://www.basketball-world.news/artikel/theis-abgang-fix-maccabi-nimmt-center-aus-kaderliste-1284672",
-   "radar": "EuroLeague, Maccabi Tel Aviv: Daniel Theis escluso dalla lista, possibile trasferimento in un altro club",
-   "score": 27
-  },
-  {
-   "title": "NBA: Denver Nuggets entlassen offenbar DeMar DeRozan",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdk9WTG9nUmZkbnVvaFpCemtkQTZfUzVYdkQwNm8yeXdhakkzTzJHUUxIUUI4Wi1DdUstYnZoX0JGa1VWbnU1c1RrdGhzTmxEUks4b1c2cXBnSU1nb2pHUDJfOG5tRmJZTTVSc3BIdE9aM1dLX2ZMYUpEWE9uWEVzX3RMMV9VY3FPYldWVEFyQnAzQW5mS1doeldCOUw?oc=5",
-   "radar": "Sources: Nuggets granting veteran DeMar DeRozan his release",
-   "score": 32
-  },
-  {
-   "title": "Nuggets entlassen offenbar ehemaligen All-Star",
-   "url": "https://www.basketball-world.news/artikel/nuggets-entlassen-offenbar-ehemaligen-all-star-1284677",
-   "radar": "Sources: Nuggets granting veteran DeMar DeRozan his release",
-   "score": 32
+   "title": "Verletzungssorgen der Timberwolves wachsen: Auch Kuminga fällt wochenlang aus",
+   "url": "https://www.basketball-world.news/artikel/verletzungssorgen-der-timberwolves-wachsen-auch-kuminga-faellt-wochenlang-aus-1284775",
+   "radar": "Timberwolves lose another starter amid Anthony Edwards' absence",
+   "score": 37
   }
  ],
  "hints": [
-  "Das Magic-Update zu Franz Wagner (Comeback verschoben) fehlte trotz passender Suchanfrage – offizielle Magic-Verletzungsmeldungen bzw. Orlando-Beatwriter werden offenbar nicht zuverlässig erfasst.",
-  "Trade-Gerüchte aus dem Rumor-Segment fehlten: Lakers-Anfrage bei den Bulls (Jalen Smith, Isaac Okoro) und Knicks-Interesse an Yves Missi – Aggregatoren wie HoopsHype und Knicks-/Bulls-Beatquellen sind unterrepräsentiert.",
-  "Heat-Interna nach der Hornets-Niederlage (Giannis-Kritik, Spoelstra-Zitat) und die EuroLeague-Personalie Mike James (verschobenes Karriereende) wurden nicht gefunden.",
-  "Ein Großteil der Liste sind fremde Sportarten, Daten-/Archivseiten und Videos; diese wurden als eigenformat markiert, sodass der Rest des Radars die Basketball-Nachrichten weitgehend abdeckte."
+  "Der Schlagzeilen-Feed enthält überwiegend Datenseiten und Nicht-Basketball-Inhalte (Fußball, Darts, NFL, NHL); diese wurden als eigenformat markiert und sollten besser vorab herausgefiltert werden.",
+  "BBL-Vereinsnachrichten fehlen trotz vorhandener Vereinsanfragen komplett: Ulms Vertragsauflösung mit Shittu, Oldenburgs neuer Sportdirektor Zollner und Albas Silvester-Ticketrekord – offenbar werden diese deutschen Treffer zu niedrig bewert",
+  "Deutsche Profis im Ausland gingen verloren: Theis' Abschied von Maccabi Tel Aviv und Bongas Spiel bei Fenerbahce, ebenso Pöltl (Raptors) – obwohl passende Suchanfragen existieren, was auf ein Scoring- statt Quellenproblem hindeutet.",
+  "Das Radar ist stark auf das Davis/Green-Trade-Thema fixiert und verpasst andere NBA-Meldungen wie DeRozans Entlassung in Denver, Kerrs Trump-Kritik, Shumpert vs. Durant, Wembanyamas Ruhm-Aussagen und den 76ers-Diabate-Trade mit Steinbach-Be"
  ],
  "added": {
   "queries": [
-   "site:hoopshype.com rumors when:2d",
-   "Heat (Giannis OR Spoelstra) when:1d",
-   "\"Mike James\" Monaco when:3d"
+   "\"Maccabi Tel Aviv\" (Theis OR basketball) when:2d",
+   "NBA (waived OR released OR \"parts ways\" OR \"trade talks\") when:1d",
+   "BBL (Vertrag aufgelöst OR Sportdirektor OR Zuschauerrekord OR Tickets) when:2d"
   ],
-  "people": {}
+  "people": {
+   "Matthias Zollner": 20
+  }
  },
  "queries": [
-  {
-   "q": "\"Gladiators Trier\" Roland (DBB OR Nationalmannschaft) when:3d",
-   "lang": "de",
-   "day": "2026-12-21"
-  },
-  {
-   "q": "\"Daniel Müller\" OR Wintermantel BBL when:3d",
-   "lang": "de",
-   "day": "2026-12-22"
-  },
-  {
-   "q": "Banchero trade (Nets OR Magic OR Mobley) when:2d",
-   "lang": "en",
-   "day": "2026-12-22"
-  },
   {
    "q": "Embiid (injury OR out OR knee OR sidelined) when:1d",
    "lang": "en",
@@ -265,6 +238,21 @@
    "q": "\"Mike James\" Monaco when:3d",
    "lang": "en",
    "day": "2026-12-29"
+  },
+  {
+   "q": "\"Maccabi Tel Aviv\" (Theis OR basketball) when:2d",
+   "lang": "en",
+   "day": "2026-12-30"
+  },
+  {
+   "q": "NBA (waived OR released OR \"parts ways\" OR \"trade talks\") when:1d",
+   "lang": "en",
+   "day": "2026-12-30"
+  },
+  {
+   "q": "BBL (Vertrag aufgelöst OR Sportdirektor OR Zuschauerrekord OR Tickets) when:2d",
+   "lang": "de",
+   "day": "2026-12-30"
   }
  ],
  "people": {
@@ -278,7 +266,8 @@
   "Andreas Heyden": 15,
   "Herbert Hainer": 25,
   "Srdjan Klaric": 15,
-  "Gordon Herbert": 25
+  "Gordon Herbert": 25,
+  "Matthias Zollner": 20
  },
  "history": [
   {
@@ -456,6 +445,14 @@
    "weit_unten": 12,
    "verpasst": 11,
    "eigenformat": 90
+  },
+  {
+   "day": "2026-12-30",
+   "eigene": 195,
+   "getroffen": 7,
+   "weit_unten": 3,
+   "verpasst": 21,
+   "eigenformat": 164
   }
  ]
 }
