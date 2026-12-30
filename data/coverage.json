@@ -1,47 +1,5 @@
 [
 {
-"id": "5f4860687d",
-"t": "2026-12-08T19:14:43.873400+00:00",
-"title": "3 NBA Teams ‘Leading’ Candidates For Anthony Davis Trade",
-"bbw": "Nächster Mega-Trade? Davis wohl vor erneutem Wechsel",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:The Spun",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 8,
-"Q": 4,
-"C": 0
-},
-"score": 32
-},
-{
-"id": "ca31b15663",
-"t": "2026-12-08T19:14:43.873400+00:00",
-"title": "47-Punkte-Gala! Curry überragt bei Comeback-Sieg",
-"bbw": "Nach 47-Punkte-Gala: Curry auf Kurs zur effizientesten Saison der NBA-Geschichte",
-"feat": [
-"comp:NBA",
-"type:Spiel",
-"src:SPORT1",
-"star:Curry"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 8,
-"S": 8,
-"Q": 6,
-"C": 0
-},
-"score": 31
-},
-{
 "id": "d7fb945f9e",
 "t": "2026-12-08T19:14:43.873400+00:00",
 "title": "Patty Mills remains in the US due to unexpected issue ahead of EuroLeague Round 16",
@@ -31780,5 +31738,51 @@
 "C": 0
 },
 "score": 22
+},
+{
+"id": "5dac22844d",
+"t": "2026-12-30T14:11:32.212234+00:00",
+"title": "Cooper Flagg Joins Michael Jordan in Exclusive NBA History With Incredible Performance",
+"bbw": "Nächste Gala vom Mavs-Star: Flagg führt Dallas zum fünften Sieg in Serie",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:Yahoo Sports",
+"star:Cooper Flagg",
+"star:Flagg",
+"star:Michael Jordan"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 6,
+"C": 15
+},
+"score": 65
+},
+{
+"id": "fdddaa1daf",
+"t": "2026-12-30T14:11:32.212234+00:00",
+"title": "Cooper Flagg on keeping Giannis Antetokounmpo to only 12 points",
+"bbw": "Nächste Gala vom Mavs-Star: Flagg führt Dallas zum fünften Sieg in Serie",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:TalkBasket",
+"star:Cooper Flagg",
+"star:Flagg",
+"star:Giannis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 5,
+"C": 10
+},
+"score": 33
 }
 ]
