@@ -1,26 +1,5 @@
 [
 {
-"id": "3c4b333d31",
-"t": "2026-12-09T05:57:06.355705+00:00",
-"title": "NBA Cup winners, losers: Jayson Tatum's shooting, Celtics' pace doom Hawks",
-"bbw": "NBA Cup - Jayson Tatum dominiert: Celtics ziehen erstmals in Finale ein",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:USA Today",
-"star:Jayson Tatum"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 8,
-"Q": 4,
-"C": 0
-},
-"score": 31
-},
-{
 "id": "6f93ea4ad8",
 "t": "2026-12-09T06:17:14.756642+00:00",
 "title": "Celtics beat Hawks behind Jayson Tatum to reach NBA Cup final",
@@ -31792,5 +31771,26 @@
 "C": 15
 },
 "score": 25
+},
+{
+"id": "8b9fcaf255",
+"t": "2026-12-30T21:20:30.516144+00:00",
+"title": "Kevin Durant Responds After OKC Fan Endorses Iman Shumpert’s Ring-chasing Jab",
+"bbw": "Zoff um Warriors-Wechsel geht weiter: Shumpert verspottet Durant als \"Rollenspieler\"",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yahoo Sports",
+"star:Kevin Durant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 6,
+"C": 15
+},
+"score": 27
 }
 ]
