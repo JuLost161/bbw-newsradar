@@ -193,7 +193,7 @@
 "ast:Stephen Curry": 6818,
 "ast:Nikola Jokić": 6357,
 "ast:Damian Lillard": 6145,
-"stl:LeBron James": 2442,
+"stl:LeBron James": 2445,
 "stl:James Harden": 1823,
 "stl:Mike Conley": 1649,
 "stl:Paul George": 1653,
@@ -9220,7 +9220,46 @@
 ]
 }
 },
-"jetzt": {},
+"jetzt": {
+"ms-stl-lebron_james-gary_payton": {
+"t": 1798608992.3926451,
+"e": {
+"id": "ms-stl-lebron_james-gary_payton",
+"typ": "Meilenstein",
+"datum": "2026-12-30",
+"kurz": "James → Pl. 6 Stl",
+"titel": "LeBron James hat Gary Payton überholt, jetzt Platz 6 der ewigen Steals-Liste",
+"detail": "Aktuell 2.445 Steals",
+"jetzt": true,
+"spiele": null,
+"liga": "NBA",
+"anlass": "James überholt Payton",
+"feat": [
+"typ:Meilenstein",
+"liste:stl",
+"art:platz",
+"spieler:LeBron James",
+"liga:NBA",
+"top10"
+],
+"slide": {
+"art": "update",
+"id": "1072693",
+"titel": "Meiste Steals",
+"zuletzt": "2025-10-27",
+"web_titel": "Klare Sache an der Spitze: Die Spieler mit den meisten Steals aller Zeiten"
+},
+"score": 98,
+"mark": null,
+"headline": "LeBron überholt Payton: Die Spieler mit den meisten Steals aller Zeiten",
+"idee": {
+"art": "update",
+"headline": "Mike James überholt de Colo: Die Spieler mit den meisten Steals der EuroLeague-Geschichte",
+"begruendung": "Die Slide 'Meiste Steals in der EuroLeague' ist im Bestand als 'noch keine' geführt und taucht auch in keiner bisherigen Headline auf. Der Meilenstein liefert den Aufhänger, und die Strecke ergänzt die bestehenden EuroLeague-Bestenlisten im gewohnten Stil. (gibt es schon als 1072693 „Meiste Steals“,"
+}
+}
+}
+},
 "seit": {
 "ms-pts-demar_derozan-hakeem_olajuwon": "2026-12-07",
 "ms-pts-stephen_curry-demar_derozan": "2026-12-07",
