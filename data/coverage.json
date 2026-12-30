@@ -1,92 +1,5 @@
 [
 {
-"id": "4b230019e6",
-"t": "2026-12-08T16:50:47.703440+00:00",
-"title": "Hornets' Christian Anderson: Plays reduced role Monday",
-"bbw": "Schröder zurück, Anderson auf der Bank: Das deutsche Dilemma der Hornets",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:CBS Sports",
-"ger:Christian Anderson"
-],
-"parts": {
-"G": 26,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 7,
-"C": 0
-},
-"score": 32
-},
-{
-"id": "81eb8f0d89",
-"t": "2026-12-08T16:50:47.703440+00:00",
-"title": "NBA News: Insider Reveals What Anthony Davis Wants for His Future as Warriors and Others Circle Around",
-"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
-"feat": [
-"comp:NBA",
-"type:Stimmen/Analyse",
-"src:BasketballNews.com",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 6,
-"S": 8,
-"Q": 4,
-"C": 0
-},
-"score": 32
-},
-{
-"id": "4ea878f48e",
-"t": "2026-12-08T17:10:55.730270+00:00",
-"title": "This Stephen Curry stat proves that there’s nobody like him",
-"bbw": "NBA - Stephen Curry nach 47-Punkte-Gala auf Kurs zur effizientesten Saison der NBA-Geschichte",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Yahoo Sports",
-"star:Stephen Curry",
-"star:Curry"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 10,
-"Q": 6,
-"C": 0
-},
-"score": 45
-},
-{
-"id": "6cb52e9578",
-"t": "2026-12-08T17:10:55.730270+00:00",
-"title": "Warriors have path to land Anthony Davis",
-"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:TalkBasket",
-"star:Stephen Curry",
-"star:Curry",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 10,
-"Q": 5,
-"C": 0
-},
-"score": 45
-},
-{
 "id": "7504161332",
 "t": "2026-12-08T17:10:55.730270+00:00",
 "title": "Raptors Interested in Anthony Davis Trade, But Here's Why It's the Wrong Move",
@@ -31770,5 +31683,91 @@
 "C": 6
 },
 "score": 26
+},
+{
+"id": "5280dc8c6b",
+"t": "2026-12-30T08:07:59.631848+00:00",
+"title": "Where Luka Doncic, Austin Reaves rank in first All-Star voting returns",
+"bbw": "NBA - Erste Zahlen für All-Star-Voting veröffentlicht: Franz Wagner auf Rang 13 im Osten",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Yahoo Sports",
+"star:Doncic",
+"star:Dončić"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 6,
+"C": 15
+},
+"score": 58
+},
+{
+"id": "366198fe7a",
+"t": "2026-12-30T08:07:59.631848+00:00",
+"title": "LeBron posts triple-double ahead of 42nd birthday as 76ers blow out Kings",
+"bbw": "LeBron mit Triple-Double bei Sixers-Gala - Doncic feiert starkes Comeback im Topspiel",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:theScore",
+"star:LeBron"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 6,
+"C": 15
+},
+"score": 39
+},
+{
+"id": "efd4bc4c08",
+"t": "2026-12-30T08:07:59.631848+00:00",
+"title": "Draymond Green podría irse a los Sixers con LeBron tras ser desterrado por los Warriors",
+"bbw": "\"Für jeden Titelanwärter ein Gewinn\": Lockt LeBron Green zu den 76ers?",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Mundo Deportivo (Baloncesto)",
+"star:LeBron",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 5,
+"C": 0
+},
+"score": 31
+},
+{
+"id": "dbb6ffd202",
+"t": "2026-12-30T08:07:59.631848+00:00",
+"title": "LeBron defers to Sixers front office, touts Draymond Green's value to contenders",
+"bbw": "\"Für jeden Titelanwärter ein Gewinn\": Lockt LeBron Green zu den 76ers?",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:6abc Philadelphia",
+"star:LeBron"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 25
 }
 ]
