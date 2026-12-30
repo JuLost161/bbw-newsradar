@@ -1,25 +1,5 @@
 [
 {
-"id": "803c90c043",
-"t": "2026-12-08T16:12:51.081309+00:00",
-"title": "Report: Warriors, Raptors, Hawks eyeing Wizards' Davis",
-"bbw": "Nächster Mega-Trade? Davis wohl vor erneutem Wechsel",
-"feat": [
-"comp:NBA",
-"type:Gerücht",
-"src:theScore"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 12,
-"S": 0,
-"Q": 6,
-"C": 15
-},
-"score": 60
-},
-{
 "id": "a0e5e07e55",
 "t": "2026-12-08T16:12:51.081309+00:00",
 "title": "No Extension Talks Expected For Anthony Davis, Wizards",
@@ -31765,5 +31745,26 @@
 "C": 6
 },
 "score": 31
+},
+{
+"id": "512528f135",
+"t": "2026-12-30T02:51:51.674103+00:00",
+"title": "Gilbert Arenas reacts to Warriors trading Draymond Green",
+"bbw": "Golden State Warriors traden viermaligen Champion Green für Davis",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:TalkBasket",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 5,
+"C": 0
+},
+"score": 27
 }
 ]
