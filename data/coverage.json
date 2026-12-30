@@ -1,25 +1,5 @@
 [
 {
-"id": "38a2c56ad8",
-"t": "2026-12-08T16:12:51.081309+00:00",
-"title": "Draymond Green hugs Jordan Poole years after punch: ‘He was a lot more mature than me’",
-"bbw": "Einstiger Faustschlag gegen Poole beschäftigt Green: \"Ich war der Unreife\"",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:The Athletic"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 10,
-"C": 6
-},
-"score": 33
-},
-{
 "id": "fe20d3123d",
 "t": "2026-12-08T16:12:51.081309+00:00",
 "title": "Joe Dumars wanted to bring discipline to Pelicans. His son may be 'undermining' that goal",
@@ -31766,5 +31746,27 @@
 "C": 0
 },
 "score": 28
+},
+{
+"id": "d74ed33cb0",
+"t": "2026-12-30T06:13:40.753292+00:00",
+"title": "Magic Johnson Shares Honest Reaction to Former Laker Anthony Davis Joining Warriors",
+"bbw": "Golden State Warriors traden viermaligen Champion Green für Davis",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Sports Illustrated",
+"star:Anthony Davis",
+"star:Magic Johnson"
+],
+"parts": {
+"G": 14,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 29
 }
 ]
