@@ -1,25 +1,5 @@
 [
 {
-"id": "0d5d23ffd5",
-"t": "2026-12-09T10:25:51.247956+00:00",
-"title": "NBA trade rumors 2026-27: Pelicans not talking Zion Williamson trade, will talk Trey Murphy, others",
-"bbw": "NBA - Nach Dejounte Murray-Trade: New Orleans Pelicans könnten weitere Spieler traden",
-"feat": [
-"comp:NBA",
-"type:Gerücht",
-"src:NBC Sports"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 12,
-"S": 0,
-"Q": 4,
-"C": 15
-},
-"score": 38
-},
-{
 "id": "aed82812c5",
 "t": "2026-12-09T13:14:44.622353+00:00",
 "title": "Daniel Theis issued a 5-figure fine by Maccabi",
@@ -31789,5 +31769,27 @@
 "C": 0
 },
 "score": 30
+},
+{
+"id": "afe483951a",
+"t": "2026-12-31T03:10:13.546314+00:00",
+"title": "LeBron Drops Unusual Reaction to Anthony Davis-Warriors Trade After 76ers Linked to Former Teammate",
+"bbw": "\"Für jeden Titelanwärter ein Gewinn\": Lockt LeBron Green zu den 76ers?",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Bleacher Report",
+"star:LeBron",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 7,
+"C": 0
+},
+"score": 25
 }
 ]
