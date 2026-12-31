@@ -1,69 +1,5 @@
 [
 {
-"id": "e622b1e3f1",
-"t": "2026-12-10T09:31:35.658974+00:00",
-"title": "Hornets' Naz Reid Responds to Lakers, Heat Trade Rumors on IG Ahead of NBA Deadline",
-"bbw": "Brisantes Trade-Gerücht um Schröder-Teamkollegen: Reid will wohl weg",
-"feat": [
-"comp:NBA",
-"type:Gerücht",
-"src:Bleacher Report"
-],
-"parts": {
-"G": 8,
-"K": 15,
-"T": 12,
-"S": 0,
-"Q": 7,
-"C": 6
-},
-"score": 25
-},
-{
-"id": "04ea8a73be",
-"t": "2026-12-10T09:51:40.329539+00:00",
-"title": "Nikola Jokic calls out Nuggets’ biggest problem",
-"bbw": "\"Das sind Ausreden\": Jokic spricht Klartext über Nuggets-Probleme",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:TalkBasket",
-"star:Jokic",
-"star:Jokić"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 10,
-"Q": 5,
-"C": 0
-},
-"score": 31
-},
-{
-"id": "b683279283",
-"t": "2026-12-10T10:52:21.642700+00:00",
-"title": "Lakers rule out Luka Doncic vs. Jazz due to calf contusion",
-"bbw": "Kann er das durchhalten? Das zweischneidige Schwert der Lakers mit Doncic",
-"feat": [
-"comp:NBA",
-"type:Verletzung",
-"src:ESPN",
-"star:Doncic",
-"star:Dončić"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 16,
-"S": 10,
-"Q": 9,
-"C": 15
-},
-"score": 38
-},
-{
 "id": "0c68ae8ac0",
 "t": "2026-12-10T10:52:21.642700+00:00",
 "title": "Naz Reid requests trade, eyes Lakers and Heat, per report",
@@ -31786,5 +31722,66 @@
 "C": 0
 },
 "score": 28
+},
+{
+"id": "649ccf984c",
+"t": "2026-12-31T18:28:35.137792+00:00",
+"title": "Former Lakers guard leaves French club after just four months",
+"bbw": "Scharfe Worte zur Trennung: Beverley muss Dordogne nach nur vier Monaten verlassen",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 15
+},
+"score": 46
+},
+{
+"id": "da237e4bac",
+"t": "2026-12-31T18:28:35.137792+00:00",
+"title": "Wemby Leads First All-Star Fan Returns",
+"bbw": "Zweikampf zwischen Wemby und Luka: Die ersten Zahlen fürs All-Star Game",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Sports Illustrated",
+"star:Wemby"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 10
+},
+"score": 32
+},
+{
+"id": "475f240357",
+"t": "2026-12-31T18:28:35.137792+00:00",
+"title": "PAOK officially inks Omer Yurtseven",
+"bbw": "Verstärkung für Trinchieri-Team: PAOK verpflichtet Yurtseven bis 2029",
+"feat": [
+"comp:EuroLeague",
+"type:Transfer offiziell",
+"src:Eurohoops"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 20,
+"S": 0,
+"Q": 8,
+"C": 15
+},
+"score": 29
 }
 ]
