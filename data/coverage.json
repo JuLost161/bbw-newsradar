@@ -1,25 +1,5 @@
 [
 {
-"id": "d29613db46",
-"t": "2026-12-09T09:06:57.332765+00:00",
-"title": "Dylan Harper Injury: Latest updates as Spurs star exits NBA Cup vs Grizzlies",
-"bbw": "NBA - Dylan Harper verletzt, anderer Forward ebenfalls raus: San Antonio Spurs vor Finale mit Personalsorgen",
-"feat": [
-"comp:NBA",
-"type:Verletzung",
-"src:BasketNews.com"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 16,
-"S": 10,
-"Q": 8,
-"C": 15
-},
-"score": 45
-},
-{
 "id": "c90252fd42",
 "t": "2026-12-09T09:06:57.332765+00:00",
 "title": "Dennis Schroder News: Scores eight points in return",
@@ -31791,5 +31771,25 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "a91628ef8c",
+"t": "2026-12-31T01:20:18.248873+00:00",
+"title": "New Draymond Green Rumors Reveal Possible Landing Spot Amid Lakers, 76ers, Celtics Buzz After Trade",
+"bbw": "\"Für jeden Titelanwärter ein Gewinn\": Lockt LeBron Green zu den 76ers?",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Bleacher Report"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 7,
+"C": 0
+},
+"score": 29
 }
 ]
