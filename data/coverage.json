@@ -1,25 +1,5 @@
 [
 {
-"id": "0c68ae8ac0",
-"t": "2026-12-10T10:52:21.642700+00:00",
-"title": "Naz Reid requests trade, eyes Lakers and Heat, per report",
-"bbw": "Brisantes Trade-Gerücht um Schröder-Teamkollegen: Reid will wohl weg",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:TalkBasket"
-],
-"parts": {
-"G": 8,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 5,
-"C": 0
-},
-"score": 25
-},
-{
 "id": "2d4d8557a5",
 "t": "2026-12-10T11:23:09.848144+00:00",
 "title": "NBA trade watch: Why Pacers could be sellers, AD’s action plan, Naz Reid buzz, and more",
@@ -31783,5 +31763,25 @@
 "C": 15
 },
 "score": 29
+},
+{
+"id": "672d2cd7dc",
+"t": "2026-12-31T18:48:28.216037+00:00",
+"title": "Gilbert Arenas: Draymond Green guarantees Spurs a championship",
+"bbw": "NBA - Nach Blockbuster-Trade: Diese Teams haben Draymond Green wohl auf dem Radar",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:TalkBasket"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 5,
+"C": 10
+},
+"score": 26
 }
 ]
