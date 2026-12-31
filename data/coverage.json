@@ -1,109 +1,5 @@
 [
 {
-"id": "e085b3af8f",
-"t": "2026-12-10T07:27:47.494444+00:00",
-"title": "Hornets: Naz Reid Reportedly Requests Trade, With Two Destinations in Mind",
-"bbw": "NBA - Brisantes Trade-Gerücht um Dennis-Schröder-Teamkollegen: Naz Reid will die Charlotte Hornets wohl verlassen",
-"feat": [
-"comp:NBA",
-"type:Gerücht",
-"src:Yahoo Sports"
-],
-"parts": {
-"G": 8,
-"K": 15,
-"T": 12,
-"S": 0,
-"Q": 6,
-"C": 6
-},
-"score": 27
-},
-{
-"id": "543b59af20",
-"t": "2026-12-10T08:07:55.629381+00:00",
-"title": "NBA Europe, Adam Silver: «Nel 2027 potremmo partire con un torneo preliminare»",
-"bbw": "\"Nie ein kommerzieller Erfolg\": Silver schießt gegen die EuroLeague",
-"feat": [
-"comp:NBA",
-"type:Verletzung",
-"src:Sportando"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 16,
-"S": 0,
-"Q": 7,
-"C": 6
-},
-"score": 29
-},
-{
-"id": "3cdf97e473",
-"t": "2026-12-10T08:28:07.578737+00:00",
-"title": "NBA Trade Rumor: Lakers Handed Major Boost After 6'9\" Big Man Makes Private Request",
-"bbw": "NBA - Brisantes Trade-Gerücht um Dennis-Schröder-Teamkollegen: Naz Reid will die Charlotte Hornets wohl verlassen",
-"feat": [
-"comp:NBA",
-"type:Gerücht",
-"src:BasketballNews.com"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 12,
-"S": 0,
-"Q": 4,
-"C": 0
-},
-"score": 23
-},
-{
-"id": "2a1f20a6b1",
-"t": "2026-12-10T09:11:59.363964+00:00",
-"title": "Pistons Have ‘Strong’ Interest in Anthony Davis Trade, NBA Insider Says",
-"bbw": "NBA - Nächster Interessent für Anthony Davis: Neues Team bringt sich wohl in Stellung",
-"feat": [
-"comp:NBA",
-"type:Gerücht",
-"src:Yahoo Sports",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 12,
-"S": 8,
-"Q": 6,
-"C": 6
-},
-"score": 37
-},
-{
-"id": "1f7dfe928d",
-"t": "2026-12-10T09:31:35.658974+00:00",
-"title": "Hornets-Flop vor Abgang? Brisante Gerüchte um Teamkollegen von Dennis Schröder",
-"bbw": "Brisantes Trade-Gerücht um Schröder-Teamkollegen: Reid will wohl weg",
-"feat": [
-"comp:NBA",
-"type:Gerücht",
-"src:SPOX",
-"ger:Dennis Schroder",
-"ger:Dennis Schröder",
-"ger:Schröder"
-],
-"parts": {
-"G": 34,
-"K": 15,
-"T": 12,
-"S": 0,
-"Q": 4,
-"C": 0
-},
-"score": 43
-},
-{
 "id": "e622b1e3f1",
 "t": "2026-12-10T09:31:35.658974+00:00",
 "title": "Hornets' Naz Reid Responds to Lakers, Heat Trade Rumors on IG Ahead of NBA Deadline",
@@ -31786,5 +31682,109 @@
 "C": 15
 },
 "score": 44
+},
+{
+"id": "19d510b2d8",
+"t": "2026-12-31T17:44:01.307575+00:00",
+"title": "Former Houston Rockets center officially signs with PAOK",
+"bbw": "EuroCup - Omer Yurtseven wechselt zu PAOK Thessaloniki: Vertrag bis 2029 beim Team von Andrea Trinchieri",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 20,
+"S": 0,
+"Q": 8,
+"C": 15
+},
+"score": 32
+},
+{
+"id": "ee81a62e8c",
+"t": "2026-12-31T17:44:01.307575+00:00",
+"title": "Knicks' Mike Brown Explains Ejection vs. Jazz in Viral Video, 'Never Had That Happen to Me Before'",
+"bbw": "\"Extrem respektlos\": Knicks-Coach Brown fliegt nach Schiedsrichter-Konfrontation vom Feld",
+"feat": [
+"comp:NBA",
+"type:Aufreger/Kurioses",
+"src:Bleacher Report"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 14,
+"S": 0,
+"Q": 7,
+"C": 6
+},
+"score": 32
+},
+{
+"id": "441542698a",
+"t": "2026-12-31T17:44:01.307575+00:00",
+"title": "Mark Daigneault Says Isaiah Hartenstein's 3 Point Shooting Is No Fluke",
+"bbw": "NBA - Isaiah Hartenstein erklärt Dreier-Boom bei den Oklahoma City Thunder mit einer App",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:Yahoo",
+"ger:Hartenstein",
+"ger:Isaiah Hartenstein"
+],
+"parts": {
+"G": 34,
+"K": 15,
+"T": 6,
+"S": 0,
+"Q": 4,
+"C": 6
+},
+"score": 32
+},
+{
+"id": "48550e02e8",
+"t": "2026-12-31T17:44:01.307575+00:00",
+"title": "Knicks coach Mike Brown ejected, felt 'disrespected' after ref turned his back",
+"bbw": "\"Extrem respektlos\": Knicks-Coach Brown fliegt nach Schiedsrichter-Konfrontation vom Feld",
+"feat": [
+"comp:NBA",
+"type:Sperre/Strafe",
+"src:ESPN"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 14,
+"S": 0,
+"Q": 9,
+"C": 15
+},
+"score": 28
+},
+{
+"id": "719271ee97",
+"t": "2026-12-31T17:44:01.307575+00:00",
+"title": "How a phone app helped Isaiah Hartenstein unlock 3-point shot",
+"bbw": "NBA - Isaiah Hartenstein erklärt Dreier-Boom bei den Oklahoma City Thunder mit einer App",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:OKC Thunder Wire",
+"ger:Hartenstein",
+"ger:Isaiah Hartenstein"
+],
+"parts": {
+"G": 34,
+"K": 15,
+"T": 6,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 28
 }
 ]
