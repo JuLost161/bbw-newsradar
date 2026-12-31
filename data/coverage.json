@@ -1,25 +1,5 @@
 [
 {
-"id": "19b3bc3eb0",
-"t": "2026-12-10T06:08:15.008988+00:00",
-"title": "Lorenzo Brown reveals he considered retirement before Hapoel move",
-"bbw": "\"Karma schlägt immer zurück\": Ehemaliger EuroLeague-Star rechnet mit Ex-Klubs ab",
-"feat": [
-"comp:EuroLeague",
-"type:Meldung",
-"src:TalkBasket"
-],
-"parts": {
-"G": 0,
-"K": 11,
-"T": 4,
-"S": 0,
-"Q": 5,
-"C": 10
-},
-"score": 37
-},
-{
 "id": "3147508245",
 "t": "2026-12-10T06:08:15.008988+00:00",
 "title": "Celtics Notes: NBA Cup, Tatum, Stevens, Robinson",
@@ -31785,5 +31765,26 @@
 "C": 15
 },
 "score": 37
+},
+{
+"id": "6fe5d342b9",
+"t": "2026-12-31T17:04:08.202490+00:00",
+"title": "Warriors want Anthony Davis extension after trade. Here's what we know",
+"bbw": "NBA - Anthony Davis bekommt bei den Golden State Warriors seine alte Rückennummer 3 zurück",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:USA Today",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 20,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 32
 }
 ]

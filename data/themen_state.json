@@ -6749,13 +6749,6 @@
 "text": "Wer gibt in der Saison 2026/27 am meisten für Spielergehälter aus? Hier sind die Top 15 nach Gesamtgehalt (Payroll) - ein Überblick über die teuersten Kader der NBA."
 },
 {
-"url": "https://www.basketball-world.news/artikel/sky-oder-prime-wer-zeigt-die-nba-heute-live-im-tv-und-stream-1263335",
-"title": "Sky oder Prime: Wer zeigt die NBA heute live im TV und Stream?",
-"datum": "2026-12-27",
-"typ": "Article",
-"text": "Die NBA-Saison 2026/27 ist am 20. Oktober gestartet. Bis zu den Finals im Juni erwartet die Basketballwelt nahezu täglich Spiele. Hier erfahrt Ihr, welche Partien diese Woche bei Sky und Prime Video live im TV und Stream laufen, was die Abos kosten und wann sich der League Pass lohnt."
-},
-{
 "url": "bbw:1284249",
 "title": "Chemnitz gelingt Derby-Sieg beim MBC",
 "datum": "2026-12-27",
@@ -7391,6 +7384,13 @@
 "datum": "2026-12-30",
 "typ": "VideoTeaser",
 "text": "Ratiopharm Ulm hat im EuroCup gegen Lietkabelis Panevezys eine zeitweise 17-Punkte-Führung eingebüßt und sich am Ende dennoch gegen die Litauer durchgesetzt."
+},
+{
+"url": "https://www.basketball-world.news/artikel/sky-oder-prime-wer-zeigt-die-nba-heute-live-im-tv-und-stream-1263335",
+"title": "Sky oder Prime: Wer zeigt die NBA heute live im TV und Stream?",
+"datum": "2026-12-31",
+"typ": "Article",
+"text": "Die NBA-Saison 2026/27 ist am 20. Oktober gestartet. Bis zu den Finals im Juni erwartet die Basketballwelt nahezu täglich Spiele. Hier erfahrt Ihr, welche Partien diese Woche bei Sky und Prime Video live im TV und Stream laufen, was die Abos kosten und wann sich der League Pass lohnt."
 },
 {
 "url": "https://www.basketball-world.news/artikel/die-halbjahresnoten-fuer-die-deutschen-legionaere-in-der-euroleague-1284653",
@@ -10862,7 +10862,7 @@
 "2026-12-28": 1,
 "2026-12-29": 4,
 "2026-12-30": 4,
-"2026-12-31": 6
+"2026-12-31": 7
 },
 "Andreas Obst": {
 "2026-12-13": 1,
