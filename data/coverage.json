@@ -1,47 +1,5 @@
 [
 {
-"id": "8a74cfb5cb",
-"t": "2026-12-09T16:16:54.780136+00:00",
-"title": "Victor Wembanyama drops 35 as Spurs steamroll Grizzlies to reach NBA Cup final",
-"bbw": "NBA Cup - Tuomas Iisalo schwärmt von Victor Wembanyama: \"Vielleicht die beste Saison aller Zeiten\"",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:ESPN",
-"star:Wembanyama"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 10,
-"Q": 9,
-"C": 10
-},
-"score": 34
-},
-{
-"id": "2c40d25e8c",
-"t": "2026-12-09T16:16:54.780136+00:00",
-"title": "Wembanyama travolge Memphis: Spurs di nuovo in finale di NBA Cup",
-"bbw": "NBA Cup - Tuomas Iisalo schwärmt von Victor Wembanyama: \"Vielleicht die beste Saison aller Zeiten\"",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Sportando",
-"star:Wembanyama"
-],
-"parts": {
-"G": 6,
-"K": 15,
-"T": 4,
-"S": 10,
-"Q": 7,
-"C": 10
-},
-"score": 31
-},
-{
 "id": "ea880ddbc1",
 "t": "2026-12-09T16:16:54.780136+00:00",
 "title": "Vidéo : les 35 points de Victor Wembanyama contre les Memphis Grizzlies, synonymes de qualification en finale de la NBA Cup",
@@ -31792,5 +31750,46 @@
 "C": 15
 },
 "score": 57
+},
+{
+"id": "e2dc1702f6",
+"t": "2026-12-31T07:52:15.675921+00:00",
+"title": "‘I Was Snorkeling’ — ESPN’s Brian Windhorst Reveals Hilarious Way He Learned of Anthony Davis-Draymond Green Trade",
+"bbw": "\"Verstehe es total\": So reagierte Green auf seinen Warriors-Abschied",
+"feat": [
+"comp:NBA",
+"type:Aufreger/Kurioses",
+"src:Yahoo Sports",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 14,
+"K": 15,
+"T": 14,
+"S": 8,
+"Q": 6,
+"C": 15
+},
+"score": 72
+},
+{
+"id": "a2fa13a457",
+"t": "2026-12-31T07:52:15.675921+00:00",
+"title": "Erstmals seit 67 Jahren! Celtics in der NBA unschlagbar - Knicks-Coach mit Eklat",
+"bbw": "NBA: Celtics bauen Siegesserie aus - Devin Booker und Suns ringen 76ers im Krimi nieder",
+"feat": [
+"comp:NBA",
+"type:Aufreger/Kurioses",
+"src:SPOX"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 14,
+"S": 0,
+"Q": 4,
+"C": 15
+},
+"score": 58
 }
 ]
