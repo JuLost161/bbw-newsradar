@@ -1,45 +1,5 @@
 [
 {
-"id": "56393ac420",
-"t": "2026-12-10T12:43:53.941035+00:00",
-"title": "Adam Silver calls Seattle NBA return a “sure thing”",
-"bbw": "NBA - Seattle-Comeback rückt näher: Fällt schon nächste Woche die Entscheidung?",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:TalkBasket"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 5,
-"C": 6
-},
-"score": 23
-},
-{
-"id": "6a8d9b9570",
-"t": "2026-12-10T13:17:10.393098+00:00",
-"title": "Caitlin Clark, Indiana Fever franchise get new GM from Orlando Magic",
-"bbw": "Caitlin Clark, WNBA: Indiana Fever holen neuen GM - von den Orlando Magic",
-"feat": [
-"comp:WNBA",
-"type:Meldung",
-"src:Yahoo Sports"
-],
-"parts": {
-"G": 16,
-"K": 6,
-"T": 8,
-"S": 0,
-"Q": 6,
-"C": 0
-},
-"score": 27
-},
-{
 "id": "b233caa2a0",
 "t": "2026-12-10T14:38:05.180405+00:00",
 "title": "New NBA Trade Rumors on Trey Murphy's Availability After Pelicans' Dejounte Murray-Jalen Green Deal",
@@ -31784,5 +31744,46 @@
 "C": 15
 },
 "score": 57
+},
+{
+"id": "86759fa341",
+"t": "2026-12-31T23:45:12.064892+00:00",
+"title": "Wizards deal All-Star big man Anthony Davis to Warriors",
+"bbw": "Neue Ära in Golden State: Wann feiert Davis sein Warriors-Debüt?",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NBA.com",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 8,
+"C": 15
+},
+"score": 31
+},
+{
+"id": "f57ed77e4d",
+"t": "2026-12-31T23:45:12.064892+00:00",
+"title": "Wizards have no interest in Draymond Green buyout",
+"bbw": "NBA: Golden State Warriors-Rückkehr ausgeschlossen - wohin Draymond Green ebenfalls nicht wechseln darf",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:TalkBasket"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 5,
+"C": 0
+},
+"score": 25
 }
 ]
