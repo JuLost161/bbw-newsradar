@@ -774,5 +774,32 @@
   "added": [],
   "removed": [],
   "changed": []
+ },
+ {
+  "day": "2026-12-31",
+  "at": "2026-12-31T05:10+01:00",
+  "comments": 61,
+  "grades": 171,
+  "covered": 218,
+  "findings": [
+   "Alles zu Dirk Nowitzki und Dennis Schröder ist Top-Thema: Ein Nowitzki-Zitat lag 38 Punkte, Schröders Rückkehr-Meldung 26 Punkte zu niedrig.",
+   "Reine Video-Clips, Live-Scores, Statistikseiten und Vorberichte werden konsequent gestrichen – auch bei deutschen Spielern wie Hartenstein oder Moritz Wagner.",
+   "Kuriose und außergewöhnliche Geschichten (Cavs-Fan stürzt von der Tribüne, Patty Mills in den USA festgesteckt, Currys Sohn als Fan von Jamal Cain) bekamen Note 2 und lagen 23 bis 29 Punkte zu niedrig.",
+   "Strafen, Sperren und vollzogene Trades werden verlässlich aufgegriffen: Stewarts 60.000-Dollar-Strafe lag 13 Punkte zu niedrig, ein Trade ist laut Redaktion immer mindestens Note 2.",
+   "Veraltete Meldungen fliegen trotz deutschem Bezug raus: Theis' Wechsel nach Hamburg, Franz Wagners Spieler-der-Woche-Auszeichnung und Schröders längst beendeter Ausfall wurden gestrichen."
+  ],
+  "added": [
+   {
+    "points": 8.0,
+    "reason": "Hannes Steinbach ist laut Redaktion ein sehr relevanter deutscher Youngster und lief mehrfach unter den meistgelesenen Artikeln; kurze Spielzusammenfassungen wi"
+   }
+  ],
+  "removed": [
+   {
+    "points": 8.0,
+    "reason": "Hannes Steinbach ist laut Redaktion ein sehr relevanter deutscher Youngster und lief mehrfach unter den meistgelesenen Artikeln (Rang 2 und 5)."
+   }
+  ],
+  "changed": []
  }
 ]

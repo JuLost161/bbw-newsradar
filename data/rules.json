@@ -507,10 +507,11 @@
   "unless": [
    "title:Highlight",
    "title:Highlights",
-   "title:dunk"
+   "title:dunk",
+   "title:past"
   ],
   "points": 8.0,
-  "reason": "Hannes Steinbach ist laut Redaktion ein sehr relevanter deutscher Youngster und lief mehrfach unter den meistgelesenen Artikeln (Rang 2 und 5).",
+  "reason": "Hannes Steinbach ist laut Redaktion ein sehr relevanter deutscher Youngster und lief mehrfach unter den meistgelesenen Artikeln; kurze Spielzusammenfassungen wi",
   "kind": "news"
  },
  {
@@ -537,7 +538,7 @@
    "title:dunk"
   ],
   "points": 6.0,
-  "reason": "Christian Anderson wurde mehrfach umgesetzt (Hornets-Siegesserie, Schröders Lob); Naz Reids Forderung an ihn lief unter den meistgelesenen Artikeln.",
+  "reason": "Christian Anderson wurde mehrfach umgesetzt (Hornets-Siegesserie, Schröders Lob, Postgame-Video); Naz Reids Forderung an ihn lief unter den meistgelesenen Artik",
   "kind": "news"
  },
  {
@@ -577,7 +578,7 @@
    "title:Highlights"
   ],
   "points": 10.0,
-  "reason": "Das Kräftemessen zwischen NBA und EuroLeague ist ein Top-Thema: Das Exklusivstück von The Athletic bekam Note 1 und lag 33 Punkte zu niedrig.",
+  "reason": "Das Kräftemessen zwischen NBA und EuroLeague ist ein Top-Thema: Das Exklusivstück von The Athletic bekam Note 1, lag 33 Punkte zu niedrig und wurde umgesetzt.",
   "kind": "news"
  },
  {
