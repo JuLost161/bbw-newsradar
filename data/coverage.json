@@ -1,25 +1,5 @@
 [
 {
-"id": "fa501bcbdd",
-"t": "2026-12-09T23:37:27.387731+00:00",
-"title": "Former NBA Player apologizes to the Bucks for gambling",
-"bbw": "Wettbetrug in der NBA: Malik Beasley gesteht vor US-Gericht",
-"feat": [
-"comp:NBA",
-"type:Aufreger/Kurioses",
-"src:Sports Illustrated"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 14,
-"S": 0,
-"Q": 4,
-"C": 15
-},
-"score": 64
-},
-{
 "id": "c135c50cbe",
 "t": "2026-12-10T02:48:13.569975+00:00",
 "title": "Tuomas Iisalo makes historic claim about Victor Wembanyama",
@@ -31786,5 +31766,25 @@
 "C": 0
 },
 "score": 37
+},
+{
+"id": "87baa4b63e",
+"t": "2026-12-31T15:43:10.583234+00:00",
+"title": "Mike Brown explains ejection after confrontation with referee",
+"bbw": "\"Extrem respektlos\": Knicks-Coach Brown fliegt nach Schiedsrichter-Konfrontation vom Feld",
+"feat": [
+"comp:NBA",
+"type:Aufreger/Kurioses",
+"src:TalkBasket"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 14,
+"S": 0,
+"Q": 5,
+"C": 15
+},
+"score": 48
 }
 ]
