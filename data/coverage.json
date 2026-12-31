@@ -1,26 +1,5 @@
 [
 {
-"id": "aed82812c5",
-"t": "2026-12-09T13:14:44.622353+00:00",
-"title": "Daniel Theis issued a 5-figure fine by Maccabi",
-"bbw": "EuroLeague - Ärger für Daniel Theis: Maccabi Tel Aviv verhängt Geldstrafe gegen DBB-Star",
-"feat": [
-"comp:EuroLeague",
-"type:Kontroverse",
-"src:BasketNews.com",
-"ger:Daniel Theis"
-],
-"parts": {
-"G": 28,
-"K": 11,
-"T": 12,
-"S": 0,
-"Q": 8,
-"C": 0
-},
-"score": 37
-},
-{
 "id": "603f82cfe5",
 "t": "2026-12-09T13:54:57.611759+00:00",
 "title": "\"Looks like a man amongst kids\" – Victor Wembanyama on fending off all five Grizzlies on one play",
@@ -31789,6 +31768,26 @@
 "S": 10,
 "Q": 7,
 "C": 0
+},
+"score": 25
+},
+{
+"id": "63e78a7b16",
+"t": "2026-12-31T04:30:56.423911+00:00",
+"title": "Mavericks Not On Reported Draymond Green Buyout Shortlist",
+"bbw": "NBA: Golden State Warriors-Rückkehr ausgeschlossen - wohin Draymond Green ebenfalls nicht wechseln darf",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Dallas Hoops Journal"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 4,
+"C": 6
 },
 "score": 25
 }
