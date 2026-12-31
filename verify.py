@@ -71,6 +71,9 @@ def _date(page):
     return None
 
 
+FEHL = set()  # in diesem Lauf gescheiterte Links: nicht zweimal versuchen
+
+
 def check(items, now, min_score=30, limit=60, max_age_h=96):
     """Löst Google-Links der wichtigsten Themen auf, ersetzt sie durch die Original-URL
     und gibt die Themen zurück, deren Artikel tatsächlich älter als max_age_h ist."""
@@ -78,7 +81,7 @@ def check(items, now, min_score=30, limit=60, max_age_h=96):
         cache = json.load(open(CACHE))
     except Exception:
         cache = {}
-    todo = [x for x in items if x["score"] >= min_score and "news.google.com" in x["link"]][:limit]
+    todo = [x for x in items if x["score"] >= min_score and "news.google.com" in x["link"] and x["link"].split("?")[0] not in FEHL][:limit]
 
     def work(x):
         key = x["link"].split("?")[0]
@@ -97,7 +100,9 @@ def check(items, now, min_score=30, limit=60, max_age_h=96):
         for x, r in ex.map(work, todo):
             if r.get("err") and len(errs) < 2:
                 errs.append(r["err"])
-            if not r.get("fail"):
+            if r.get("fail"):
+                FEHL.add(x["link"].split("?")[0])
+            else:
                 cache[x["link"].split("?")[0]] = r
             if r.get("url"):
                 resolved += 1

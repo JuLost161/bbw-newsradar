@@ -92,6 +92,14 @@ def fetch(items):
     return {"neu_geladen": ok, "ohne_text": fail, "mit_text": have}
 
 
+def anhaengen(items):
+    """Hängt gespeicherte Texte an, ohne etwas zu laden."""
+    ids = _load()["id"]
+    for x in items:
+        t = (ids.get(x["id"]) or {}).get("text")
+        if t and not x.get("_text"): x["_text"] = t
+
+
 def text_by_id(iid):
     return (_load()["id"].get(iid) or {}).get("text", "")
 

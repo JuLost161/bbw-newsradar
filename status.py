@@ -57,6 +57,9 @@ def pruefen(fehler_datei=os.path.join(HERE, ".lauf_fehler")):
     s = feed.get("summaryStatus") or {}
     if s.get("fehler") or s.get("hinweis"):
         w.append({"was": "Claude", "art": "ki", "text": "KI-Zusammenfassungen ausgefallen: " + str(s.get("fehler") or s.get("hinweis"))[:120]})
+    j = feed.get("judgeStatus") or {}
+    if j.get("fehler") and not j.get("neu_beurteilt") and j.get("offen", 99) >= 10:  # nicht schon wegen einzelner Themen warnen
+        w.append({"was": "KI-Auswahl", "art": "ki", "text": "KI-Auswahl ausgefallen, ungeprüfte Themen bleiben im Feed: " + str(j["fehler"])[:100]})
     ok, failed = feed.get("sourcesOk") or [], feed.get("sourcesFailed") or []
     if len(failed) >= 5 or ok and len(failed) > 0.2 * (len(ok) + len(failed)):
         w.append({"was": "Quellen", "art": "quellen", "text": "%d News-Quellen nicht erreichbar" % len(failed)})

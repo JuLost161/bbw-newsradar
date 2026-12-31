@@ -684,6 +684,7 @@ def main():
         if (x.get("fb") or {}).get("done") and not x.get("covered"):
             x["covered"] = {"title": "Von der Redaktion als umgesetzt markiert", "url": None, "manual": True,
                             "time": datetime.fromtimestamp(x["fb"]["dt"], timezone.utc).isoformat() if x["fb"].get("dt") else None}
+    geprueft = {x["id"] for x in out[:140]}  # so viele Themen prüft dedupe.merge auf Doppelungen
     try:  # Doppelungen, die die Wortähnlichkeit nicht erkennt, prüft Claude
         import dedupe
         try:
@@ -730,20 +731,27 @@ def main():
         astat = {"vorher": astat, "nachher": a2}
     except Exception as e:
         astat = {"fehler": str(e)[:100]}
+    try:  # Texte, die ein früherer Lauf für Aufsteiger geladen hat (siehe unten), auch dem KI-Urteil geben
+        articles.anhaengen(out)
+    except Exception:
+        pass
+    drop, unsure = [], []
     try:  # KI-Urteil: News-Charakter (sonst raus), erwartete Note (Baustein R), Neuigkeitswert
         import judge
         th = CFG["thresholds"]
-        J, jstat = judge.judge([x for x in out if not (x.get("fb") or {}).get("grade")][:80], LEARN, [b["title"] for b in bbw])
-        drop, unsure = [], []
-        for x in out:
+        J, jstat = judge.judge([x for x in out if not (x.get("fb") or {}).get("grade")], LEARN, [b["title"] for b in bbw])
+        for rang, x in enumerate(out):
             u = J.get(x["id"])
             if not u or (x.get("fb") or {}).get("grade"): continue
             x["ki"] = {"note": u["note"], "neu": u["neu"], "grund": u["grund"]}
             if judge.raus(x, u):
+                x["tier"] = "rest"
                 drop.append(x); continue
             gap = judge.BAND_MID[u["note"]] - x["score"]
-            if abs(gap) >= 20 and not x.get("fb"): unsure.append((abs(gap), x))
+            if abs(gap) >= 20 and not x.get("fb"): unsure.append((abs(gap), x, rang))
             r = judge.points(x["score"], u)
+            if r > 0 and x["id"] not in geprueft:  # nicht auf Doppelungen geprüft: nicht nach oben heben
+                r = min(r, max(0, th["beobachten"] - 1 - x["score"]))
             x["parts"]["R"] = r
             x["score"] = max(0, min(100, x["score"] + r))
             x["tier"] = "top" if x["score"] >= th["top"] else "wichtig" if x["score"] >= th["wichtig"] else "beobachten" if x["score"] >= th["beobachten"] else "rest"
@@ -752,12 +760,22 @@ def main():
         out.sort(key=lambda x: -x["score"])
         jstat["aussortiert"] = [x["title"][:90] + (" · " + J[x["id"]]["art"] if J[x["id"]].get("art") else "") for x in drop]
         # „Bitte benoten“: Wo System und KI weit auseinanderliegen, bringt eine Note dem Algorithmus am meisten
-        for _, x in sorted([t for t in unsure if t[1]["id"] not in ids and t[1]["score"] >= 30], key=lambda t: -t[0])[:8]:
-            x["ask"] = True
+        # (höchstens die Hälfte davon von weiter hinten, sonst fragt das Radar nur noch nach Randthemen)
+        fragen = sorted([t for t in unsure if t[1]["score"] >= 30], key=lambda t: -t[0])
+        hinten = [t for t in fragen if t[2] >= 80][:4]
+        for t in [t for t in fragen if t[2] < 80][:8 - len(hinten)] + hinten:
+            t[1]["ask"] = True
         jstat["bitte_benoten"] = sum(1 for x in out if x.get("ask"))
     except Exception as e:
         jstat = {"fehler": str(e)[:100]}
     wettbewerb_plaetze(out)
+    try:  # Aufsteiger durch das KI-Urteil: Erscheinungsdatum und Artikeltext nachholen (beides wird gespeichert, kostet also nur einmal)
+        stale, vstat["aufsteiger"] = verify.check(out[:80], NOW)
+        ids = {x["id"] for x in stale}
+        out = [x for x in out if x["id"] not in ids]
+        astat["aufsteiger"] = articles.fetch(text_targets(out))
+    except Exception as e:
+        vstat["aufsteiger"] = {"fehler": str(e)[:100]}
     try:
         import summarize
         sstat = summarize.add_summaries(out[:160])
@@ -791,7 +809,7 @@ def main():
         x.pop("_text", None)  # Artikeltexte bleiben intern
     try:  # Quellen-Bilanz der letzten 7 Tage (Themen, davon wichtig/top, Noten, umgesetzt)
         import quellen
-        QW = quellen.bilanz(quellen.record(out, NOW), LEARN.state, set(CFG.get("quellen_neu", {}).get("namen", [])))
+        QW = quellen.bilanz(quellen.record(out + drop, NOW), LEARN.state, set(CFG.get("quellen_neu", {}).get("namen", [])))
         QW["seit"] = CFG.get("quellen_neu", {}).get("seit")
     except Exception as e:
         QW = {"fehler": str(e)[:100]}

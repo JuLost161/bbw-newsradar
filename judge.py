@@ -8,14 +8,17 @@ basketball-world.news der letzten Tage. Ergebnis je Thema:
   (Kriterien der Redaktion aus dem Blindvergleich vom 31.12.2026)
 - note: 1 bis 6, wie die Redaktion das Thema vermutlich benoten würde -> Baustein R im Score
 - neu: False, wenn der Artikel nur Bekanntes wiederholt (oder wir es schon gebracht haben) -> Abzug
-Jedes Thema wird einmal beurteilt (Cache .cache/judge.json); kommt später der Artikeltext dazu, einmal neu.
+Jedes Thema wird einmal beurteilt (Cache .cache/judge.json); kommt später der Artikeltext dazu oder wächst es auf drei Quellen, je einmal neu.
+Beurteilt werden alle Themen, die stärksten zuerst, höchstens MAX_NEU neue je Lauf. Der Rest folgt in den nächsten Läufen und bleibt so lange im Feed.
 Nach einer Änderung der Kriterien KRITERIEN hochzählen, dann werden auch die gespeicherten Themen neu beurteilt.
 """
-import json, os
+import json, os, time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 CACHE = os.path.join(HERE, ".cache", "judge.json")
 KRITERIEN = 2  # Fassung der Auswahlkriterien in SYSTEM
+MAX_NEU = 80   # neue Urteile je Lauf (zwei Anfragen zu 40)
+MAX_SEK = 120  # danach keine weitere Anfrage: Der ganze Lauf hat nur 15 Minuten
 ARTEN = ["Ereignis", "Verletzung", "Wechsel oder Vertrag", "Gerücht", "Aussage oder Reaktion", "Auszeichnung oder Rekord", "Hintergrund mit Neuigkeit",
          "Sammelmeldung", "Kurioses", "Spielbericht", "Einzelleistung im Spiel", "Vorschau", "Rückblick oder Bestenliste", "Porträt", "Kommentar", "Analyse",
          "Statistik- oder Terminseite", "Liveticker oder Spielszene", "Werbung oder Service", "Video oder Galerie"]
@@ -38,6 +41,8 @@ Für jedes Thema entscheidest du drei Dinge:
    - unbekannte Spieler aus G League, College oder kleinen Ligen ohne deutschen Bezug
    Trotzdem true:
    - Rekord, Bestmarke oder Rekordkurs eines bekannten Spielers, auch wenn er aus einem einzelnen Spiel stammt
+   - Aussage, Lob, Kritik oder Forderung bekannter TV-Experten, Ex-Profis, Trainer und Spieler (art "Aussage oder Reaktion"), auch zu einem Trade
+     oder einer Spielszene. Kommentar ist nur der Meinungstext eines Autors oder einer Redaktion.
    - Verletzung, Sperre, Eklat oder Aussage rund um ein Spiel, O-Töne nach dem Spiel (Postgame, Pressekonferenz) und Themen mit typ "O-Töne (Verein)"
    - Einzelleistung, Analyse, Porträt oder Bilanz über deutsche Spieler oder deutsche Klubs (kein Spielbericht, keine Vorschau)
    - Einordnung einer laufenden Entwicklung (art "Hintergrund mit Neuigkeit"): Vertrags- oder Trade-Lage eines bekannten Spielers, neue Rolle nach einem Wechsel,
@@ -92,13 +97,21 @@ def _hits():
         return []
 
 
+def stand(x):
+    """Grundlage eines Urteils. Kommt etwas dazu, wird neu beurteilt: Aus einer einzelnen Schlagzeile kann eine große Geschichte werden."""
+    return {"k": KRITERIEN, "txt": bool(x.get("_text")), "viele": len(x.get("sources") or []) >= 3}
+
+
 def judge(items, learner, headlines):
     """items: Themen (dict mit id, title, sources, _text). Gibt ({id: urteil}, status) zurück; ohne Claude ({}, status)."""
     try:
         cache = json.load(open(CACHE, encoding="utf-8"))
     except Exception:
         cache = {}
-    todo = [x for x in items if cache.get(x["id"], {}).get("k") != KRITERIEN or (x.get("_text") and not cache[x["id"]].get("txt"))]
+    def need(x):
+        c, s = cache.get(x["id"], {}), stand(x)
+        return c.get("k") != KRITERIEN or s["txt"] and not c.get("txt") or s["viele"] and not c.get("viele")
+    todo, start = [x for x in items if need(x)][:MAX_NEU], time.time()
     status = {"neu_beurteilt": 0}
     if todo:
         import llm
@@ -106,25 +119,43 @@ def judge(items, learner, headlines):
             status["hinweis"] = "kein Claude-Zugang"
         else:
             prof = json.dumps(profile(learner, headlines), ensure_ascii=False)
-            for i in range(0, len(todo), 40):
-                part = todo[i:i + 40]
+            stapel, fehler = [todo[i:i + 40] for i in range(0, len(todo), 40)], 0
+            einzeln = []  # Themen, an denen eine Anfrage allein gescheitert ist
+            while stapel:
+                if (status["neu_beurteilt"] or fehler) and time.time() - start > MAX_SEK:
+                    break
+                part = stapel.pop(0)
                 payload = [{"id": x["id"], "schlagzeilen": [x["title"]] + [s["title"] for s in x["sources"] if s["title"] != x["title"]][:3],
                             "quelle": x["source"], "typ": x.get("type", ""), "deutsch": x.get("german") or [], "artikel": x.get("_text", "")[:900]} for x in part]
                 try:
                     data = llm.ask_json(SYSTEM, "PROFIL DER REDAKTION:\n" + prof + "\n\nTHEMEN:\n" + json.dumps(payload, ensure_ascii=False), SCHEMA, model=llm.MODEL_FAST)
                 except Exception as e:
-                    status["fehler"] = str(e)[:120]
-                    break
-                by = {x["id"]: x for x in part}
+                    # Oft liegt es an einem einzigen Thema: Stapel halbieren, damit es die anderen nicht aufhält
+                    status["fehler"], fehler = str(e)[:120], fehler + 1
+                    if fehler == 5:  # fünfmal nacheinander: Claude ist ausgefallen, weiter im nächsten Lauf
+                        break
+                    if len(part) > 1:
+                        stapel += [part[:len(part) // 2], part[len(part) // 2:]]
+                    else:
+                        einzeln.append(part[0])
+                    continue
+                fehler, by = 0, {x["id"]: x for x in part}
                 for u in data.get("urteile", []):
                     if u.get("id") in by and u.get("note") in BAND_MID and isinstance(u.get("news"), bool) and isinstance(u.get("neu"), bool):
-                        cache[u["id"]] = {"k": KRITERIEN, "art": str(u.get("art", "")), "news": bool(u["news"]), "note": u["note"], "neu": bool(u["neu"]),
-                                          "grund": str(u.get("grund", ""))[:120], "txt": bool(by[u["id"]].get("_text"))}
+                        c, s = cache.get(u["id"], {}), stand(by[u["id"]])
+                        cache[u["id"]] = {**s, "txt": s["txt"] or bool(c.get("txt")), "viele": s["viele"] or bool(c.get("viele")),
+                                          "art": str(u.get("art", "")), "news": bool(u["news"]), "note": u["note"], "neu": bool(u["neu"]),
+                                          "grund": str(u.get("grund", ""))[:120]}
                         status["neu_beurteilt"] += 1
+            for x in einzeln if status["neu_beurteilt"] else []:  # Claude läuft, nur diese Themen nicht: beim zweiten Mal aussetzen, bis Text oder Quellen dazukommen
+                c = cache.get(x["id"], {})
+                cache[x["id"]] = stand(x) if c.get("fehl") else {**c, "fehl": True}
             os.makedirs(os.path.dirname(CACHE), exist_ok=True)
             json.dump(dict(list(cache.items())[-6000:]), open(CACHE, "w", encoding="utf-8"), ensure_ascii=False)
-    res = {x["id"]: cache[x["id"]] for x in items if x["id"] in cache}
+    res = {x["id"]: cache[x["id"]] for x in items if "note" in cache.get(x["id"], {})}
     status["beurteilt"] = len(res)
+    status["offen"] = sum(1 for x in items if need(x))
+    if not status["offen"]: status.pop("fehler", None)  # beim zweiten Versuch geklappt
     return res, status
 
 
