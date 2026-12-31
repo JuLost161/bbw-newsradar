@@ -1,27 +1,5 @@
 [
 {
-"id": "c135c50cbe",
-"t": "2026-12-10T02:48:13.569975+00:00",
-"title": "Tuomas Iisalo makes historic claim about Victor Wembanyama",
-"bbw": "NBA Cup - Tuomas Iisalo schwärmt von Victor Wembanyama: \"Vielleicht die beste Saison aller Zeiten\"",
-"feat": [
-"comp:NBA",
-"type:Rekord",
-"src:TalkBasket",
-"ger:Iisalo",
-"star:Wembanyama"
-],
-"parts": {
-"G": 16,
-"K": 15,
-"T": 12,
-"S": 10,
-"Q": 5,
-"C": 0
-},
-"score": 30
-},
-{
 "id": "0c7fe8668f",
 "t": "2026-12-10T04:35:28.087509+00:00",
 "title": "Wembanyama scores 35, Spurs return to Cup final",
@@ -31786,5 +31764,27 @@
 "C": 15
 },
 "score": 48
+},
+{
+"id": "8957a61a33",
+"t": "2026-12-31T16:23:25.891289+00:00",
+"title": "Magic's Franz Wagner: Remains sidelined",
+"bbw": "NBA - Franz Wagner nicht in den Top 10: Die ersten Fan-Votes fürs All-Star Game",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:CBS Sports",
+"ger:Franz Wagner",
+"ger:Wagner"
+],
+"parts": {
+"G": 40,
+"K": 15,
+"T": 16,
+"S": 0,
+"Q": 7,
+"C": 10
+},
+"score": 28
 }
 ]
