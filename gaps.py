@@ -20,7 +20,7 @@ Du bekommst die eigenen Schlagzeilen der Redaktion (deutsch) und die aktuellen R
 1. zuordnung: Ordne JEDE eigene Schlagzeile dem Radar-Thema zu, das dieselbe Nachricht behandelt (Index aus der Radar-Liste), oder -1, wenn das Radar sie nicht hatte.
    Gleiche Nachricht heißt: gleiches Ereignis bzw. gleiche Information, nicht nur gleicher Spieler.
    eigenformat = true für Artikel, die die Redaktion ohnehin selbst produziert und für die kein Radar nötig ist:
-   BBL-/Pokal-Spielberichte, Ergebnis- und Tabellenübersichten, Rankings, Re-Drafts, Slideshows, Features, Kommentare, TV-Hinweise.
+   Spielberichte und Vorschauen zu einzelnen Spielen (alle Wettbewerbe), Ergebnis- und Tabellenübersichten, Jahresrückblicke, Rankings, Re-Drafts, Slideshows, Features, Kommentare, TV-Hinweise.
 2. hinweise: 1 bis 4 kurze deutsche Sätze, welche Quellen oder Themenfelder dem Radar offenbar fehlen (konkret, belegt durch verpasste Schlagzeilen).
    Wenn kaum etwas fehlt, sag das.
 3. suchanfragen: höchstens 3 neue Google-News-Suchanfragen, die verpasste Themen künftig finden würden. Format wie die vorhandenen,

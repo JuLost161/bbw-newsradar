@@ -739,7 +739,7 @@ def main():
             u = J.get(x["id"])
             if not u or (x.get("fb") or {}).get("grade"): continue
             x["ki"] = {"note": u["note"], "neu": u["neu"], "grund": u["grund"]}
-            if not u["news"] and not x.get("fb"):
+            if judge.raus(x, u):
                 drop.append(x); continue
             gap = judge.BAND_MID[u["note"]] - x["score"]
             if abs(gap) >= 20 and not x.get("fb"): unsure.append((abs(gap), x))
@@ -750,7 +750,7 @@ def main():
         ids = {x["id"] for x in drop}
         out = [x for x in out if x["id"] not in ids]
         out.sort(key=lambda x: -x["score"])
-        jstat["aussortiert"] = [x["title"][:90] for x in drop][:25]
+        jstat["aussortiert"] = [x["title"][:90] + (" · " + J[x["id"]]["art"] if J[x["id"]].get("art") else "") for x in drop]
         # „Bitte benoten“: Wo System und KI weit auseinanderliegen, bringt eine Note dem Algorithmus am meisten
         for _, x in sorted([t for t in unsure if t[1]["id"] not in ids and t[1]["score"] >= 30], key=lambda t: -t[0])[:8]:
             x["ask"] = True
