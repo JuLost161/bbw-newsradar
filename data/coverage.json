@@ -1,26 +1,5 @@
 [
 {
-"id": "6549e0feb9",
-"t": "2026-12-09T19:00:01.906234+00:00",
-"title": "Traumfinale im NBA Cup dank Galaauftritten von Wembanyama und Tatum",
-"bbw": "Tatum dominiert: Celtics ziehen erstmals in Finale ein",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:SPOX",
-"star:Wembanyama"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 10,
-"Q": 4,
-"C": 15
-},
-"score": 55
-},
-{
 "id": "a368358414",
 "t": "2026-12-09T19:19:59.270187+00:00",
 "title": "Grizzlies coach explains why Victor Wembanyama has the 'runway' to be the greatest player of all time",
@@ -31787,5 +31766,26 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "ae151a487b",
+"t": "2026-12-31T11:32:32.539966+00:00",
+"title": "FC Bayern-Jahr 2026 in Zahlen - Faktenfeuerwerk",
+"bbw": "Die Jahresbilanz 2026: Bayern macht's wieder dreistellig - aber stellt nicht den Top-Torjäger",
+"feat": [
+"comp:BBL",
+"type:Meldung",
+"src:FC Bayern Munich",
+"ger:FC Bayern"
+],
+"parts": {
+"G": 30,
+"K": 14,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 24
 }
 ]
