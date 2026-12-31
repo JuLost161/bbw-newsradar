@@ -1,25 +1,5 @@
 [
 {
-"id": "3b488246aa",
-"t": "2026-12-10T11:23:09.848144+00:00",
-"title": "Chris Paul linked to surprising Lakers move under new ownership",
-"bbw": "15 Jahre nach geplatztem Mega-Trade: Paul wohl vor Engagement bei den Lakers",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:BasketNews.com"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 8,
-"C": 0
-},
-"score": 30
-},
-{
 "id": "56393ac420",
 "t": "2026-12-10T12:43:53.941035+00:00",
 "title": "Adam Silver calls Seattle NBA return a “sure thing”",
@@ -31783,5 +31763,26 @@
 "C": 0
 },
 "score": 29
+},
+{
+"id": "fa01d2b0b0",
+"t": "2026-12-31T21:21:17.959154+00:00",
+"title": "Wembanyama bat le record de Gervin et entre dans l'histoire des Spurs",
+"bbw": "NBA - Trotz starkem Christian Anderson: Wemby und Castle beenden die Hornets-Serie",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:BeBasket",
+"star:Wembanyama"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 4,
+"C": 15
+},
+"score": 57
 }
 ]
