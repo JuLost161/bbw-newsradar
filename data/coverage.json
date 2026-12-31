@@ -1,46 +1,5 @@
 [
 {
-"id": "a619e616a0",
-"t": "2026-12-09T16:37:02.544244+00:00",
-"title": "Victor Wembanyama Just Had the Play of the Year vs. the Grizzlies. What He Said After Made It Better.",
-"bbw": "\"Mann unter Kindern\": Wemby frotzelt gegen die Grizzlies",
-"feat": [
-"comp:NBA",
-"type:Stimmen/Analyse",
-"src:Sports Illustrated",
-"star:Wembanyama"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 6,
-"S": 10,
-"Q": 4,
-"C": 15
-},
-"score": 74
-},
-{
-"id": "6ac4b6e923",
-"t": "2026-12-09T17:27:27.307567+00:00",
-"title": "Dylan Harper et Keldon Johnson incertains pour la finale de NBA Cup face aux Celtics",
-"bbw": "Harper verletzt, anderer Forward ebenfalls raus: Spurs vor Finale mit Personalsorgen",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:L'Équipe (Basket)"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 4,
-"C": 0
-},
-"score": 26
-},
-{
 "id": "26f1b4703f",
 "t": "2026-12-09T18:07:40.054060+00:00",
 "title": "Blockbuster Proposal Would Send Paolo Banchero Out West",
@@ -31790,5 +31749,45 @@
 "C": 6
 },
 "score": 28
+},
+{
+"id": "a0b672ef0c",
+"t": "2026-12-31T09:12:55.955577+00:00",
+"title": "Tyrese Maxey: ‘I don’t think Book tried to hurt him’",
+"bbw": "Booker-Foul sorgt für Schreckmoment: Edgecombe nach hartem Sturz verletzt",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:TalkBasket"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 5,
+"C": 0
+},
+"score": 22
+},
+{
+"id": "a4594bd8aa",
+"t": "2026-12-31T09:12:55.955577+00:00",
+"title": "Celtics beat Bulls 115-100 for 13th straight regular-season win",
+"bbw": "Celtics bauen Siegesserie aus - Booker und Suns ringen Philly im Krimi nieder",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:theScore"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 8,
+"S": 0,
+"Q": 6,
+"C": 6
+},
+"score": 20
 }
 ]
