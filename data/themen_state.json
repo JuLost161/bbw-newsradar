@@ -7537,21 +7537,21 @@
 "title": "Verstärkung für Trinchieri-Team: PAOK verpflichtet Yurtseven bis 2029",
 "datum": "2026-12-31",
 "typ": "Article",
-"text": ""
+"text": "PAOK Thessaloniki hat sich kurz vor dem Jahreswechsel prominent verstärkt: Omer Yurtseven unterschrieb beim EuroCup-Teilnehmer bis 2029. Für den türkischen Vize-Europameister ist es nach zehn Monaten die Rückkehr nach Griechenland. Dort trifft er auf den früheren Bayern-Coach Andrea Trinchieri."
 },
 {
 "url": "https://www.basketball-world.news/artikel/scharfe-worte-zur-trennung-beverley-muss-dordogne-nach-nur-vier-monaten-verlassen-1285244",
 "title": "Scharfe Worte zur Trennung: Beverley muss Dordogne nach nur vier Monaten verlassen",
 "datum": "2026-12-31",
 "typ": "Article",
-"text": ""
+"text": "Das Kapitel Patrick Beverley ist bei Boulazac Basket Dordogne nach nur vier Ligaspielen schon wieder beendet. Der französische Erstligist verabschiedet den früheren NBA-Guard mit deutlichen Worten. Für den 38-Jährigen ist es nicht das erste vorzeitige Aus in Europa."
 },
 {
 "url": "https://www.basketball-world.news/artikel/nach-0-30-durststrecke-bei-okc-hartenstein-erklaert-dreier-boom-mit-einer-app-1285245",
 "title": "Nach 0/30-Durststrecke bei OKC: Hartenstein erklärt Dreier-Boom mit einer App",
 "datum": "2026-12-31",
 "typ": "Article",
-"text": ""
+"text": "Isaiah Hartenstein trifft für die Oklahoma City Thunder plötzlich aus der Distanz. Nach dem Sieg gegen Milwaukee verriet der deutsche Center, dass ihm eine App zur Visualisierung geholfen hat. Für das ersatzgeschwächte OKC kommt sein neuer Wurf genau zur richtigen Zeit."
 }
 ],
 "spiele": {
@@ -9210,11 +9210,11 @@
 },
 "espn-nba-401910226": {
 "datum": "2026-12-31",
-"gs": 0.9,
+"gs": 1.3,
 "pts": 2,
 "comp": "NBA",
 "team": "Charlotte Hornets",
-"text": "2 Pkt, 2 Reb, 0 Ast, 1/3 FG, 0/1 Dreier in 10 Min."
+"text": "2 Pkt, 2 Reb, 2 Ast, 1/3 FG, 0/1 Dreier in 15 Min."
 }
 },
 "Christian Anderson": {
@@ -9324,11 +9324,11 @@
 },
 "espn-nba-401910226": {
 "datum": "2026-12-31",
-"gs": 1.6,
-"pts": 3,
+"gs": 7.7,
+"pts": 9,
 "comp": "NBA",
 "team": "Charlotte Hornets",
-"text": "3 Pkt, 1 Reb, 0 Ast, 1/3 FG, 1/2 Dreier in 6 Min."
+"text": "9 Pkt, 2 Reb, 2 Ast, 3/7 FG, 1/4 Dreier in 13 Min."
 }
 },
 "Ismet Akpinar": {
