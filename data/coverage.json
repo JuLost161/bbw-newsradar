@@ -1,27 +1,5 @@
 [
 {
-"id": "26f1b4703f",
-"t": "2026-12-09T18:07:40.054060+00:00",
-"title": "Blockbuster Proposal Would Send Paolo Banchero Out West",
-"bbw": "NBA - Trade-Szenarien für Paolo Banchero: Was die Orlando Magic für den Star-Forward bekommen könnten",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:NBA Trade Rumors",
-"star:Paolo Banchero",
-"star:Banchero"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 8,
-"Q": 4,
-"C": 0
-},
-"score": 26
-},
-{
 "id": "d4375cf944",
 "t": "2026-12-09T18:07:40.054060+00:00",
 "title": "Wemby leads Spurs to 2nd straight NBA Cup title game",
@@ -31789,5 +31767,26 @@
 "C": 6
 },
 "score": 20
+},
+{
+"id": "02bef333d6",
+"t": "2026-12-31T09:51:50.905601+00:00",
+"title": "Knicks’ Jalen Brunson, Karl-Anthony Towns slip in first fan returns for 2027 NBA All-Star Game",
+"bbw": "NBA - Erste Zahlen für All-Star-Voting veröffentlicht: Franz Wagner auf Rang 13 im Osten",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:New York Daily News",
+"star:Jalen Brunson"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 4,
+"S": 7,
+"Q": 4,
+"C": 15
+},
+"score": 43
 }
 ]
