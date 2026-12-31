@@ -7674,7 +7674,7 @@
 "pts": 6,
 "comp": "NBA",
 "team": "Orlando Magic",
-"text": "6 Pkt, 0 Reb, 0 Ast, 2/4 FG, 2/4 Dreier in 14 Min."
+"text": "6 Pkt, 1 Reb, 0 Ast, 2/5 FG, 2/5 Dreier in 21 Min."
 }
 },
 "Franz Wagner": {
@@ -9696,7 +9696,8 @@
 "2026-12-25": 1,
 "2026-12-26": 1,
 "2026-12-27": 1,
-"2026-12-30": 1
+"2026-12-30": 1,
+"2026-12-31": 1
 },
 "Moritz Wagner": {
 "2026-12-10": 6,
