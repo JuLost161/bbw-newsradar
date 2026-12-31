@@ -5,7 +5,7 @@ Claude liest Schlagzeilen und (wo vorhanden) den Artikelanfang zusammen mit dem 
 basketball-world.news der letzten Tage. Ergebnis je Thema:
 - art: Art des Textes (ARTEN), hilft beim Einordnen und erklärt, warum etwas rausfliegt
 - news: False bei Spielbericht, Vorschau, Rückblick, Kommentar, Analyse ohne neuen Fakt, Liveticker, Werbung … -> fliegt raus
-  (Kriterien der Redaktion aus dem Blindvergleich vom 31.12.2026)
+  (Kriterien der Redaktion aus Blindvergleich und Durchsicht der aussortierten Meldungen vom 31.12.2026)
 - note: 1 bis 6, wie die Redaktion das Thema vermutlich benoten würde -> Baustein R im Score
 - neu: False, wenn der Artikel nur Bekanntes wiederholt (oder wir es schon gebracht haben) -> Abzug
 Jedes Thema wird einmal beurteilt (Cache .cache/judge.json); kommt später der Artikeltext dazu oder wächst es auf drei Quellen, je einmal neu.
@@ -42,7 +42,11 @@ Für jedes Thema entscheidest du drei Dinge:
    Trotzdem true:
    - Rekord, Bestmarke oder Rekordkurs eines bekannten Spielers, auch wenn er aus einem einzelnen Spiel stammt
    - Aussage, Lob, Kritik oder Forderung bekannter TV-Experten, Ex-Profis, Trainer und Spieler (art "Aussage oder Reaktion"), auch zu einem Trade
-     oder einer Spielszene. Kommentar ist nur der Meinungstext eines Autors oder einer Redaktion.
+     oder einer Spielszene: Zeigt sich ein Trainer von einem Star beeindruckt, ist das eine Aussage und keine Spielszene.
+     Kommentar ist nur der Meinungstext eines Autors oder einer Redaktion.
+   - Porträt über einen der größten aktuellen NBA-Stars oder Toptalente
+   - ligaweite Übersicht zu Verträgen der laufenden Saison, etwa alle Kandidaten für eine Vertragsverlängerung (art "Hintergrund mit Neuigkeit").
+     Listen zu einem einzelnen Team, einer Position oder früheren Jahren bleiben Statistikseiten.
    - Verletzung, Sperre, Eklat oder Aussage rund um ein Spiel, O-Töne nach dem Spiel (Postgame, Pressekonferenz) und Themen mit typ "O-Töne (Verein)"
    - Einzelleistung, Analyse, Porträt oder Bilanz über deutsche Spieler oder deutsche Klubs (kein Spielbericht, keine Vorschau)
    - Einordnung einer laufenden Entwicklung (art "Hintergrund mit Neuigkeit"): Vertrags- oder Trade-Lage eines bekannten Spielers, neue Rolle nach einem Wechsel,
