@@ -1,26 +1,5 @@
 [
 {
-"id": "0c7fe8668f",
-"t": "2026-12-10T04:35:28.087509+00:00",
-"title": "Wembanyama scores 35, Spurs return to Cup final",
-"bbw": "Dank Wemby-Gala: Spurs ziehen ins Finale ein - Harper verletzt",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:NBC Sports",
-"star:Wembanyama"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 10,
-"Q": 4,
-"C": 15
-},
-"score": 48
-},
-{
 "id": "19b3bc3eb0",
 "t": "2026-12-10T06:08:15.008988+00:00",
 "title": "Lorenzo Brown reveals he considered retirement before Hapoel move",
@@ -31786,5 +31765,25 @@
 "C": 10
 },
 "score": 28
+},
+{
+"id": "9c0729aaca",
+"t": "2026-12-31T16:43:31.363499+00:00",
+"title": "Knicks coach Mike Brown erupts at official after ejection: 'Thought he had a little smirk'",
+"bbw": "\"Extrem respektlos\": Knicks-Coach Brown fliegt nach Schiedsrichter-Konfrontation vom Feld",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:The Athletic"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 20,
+"S": 0,
+"Q": 10,
+"C": 15
+},
+"score": 37
 }
 ]
