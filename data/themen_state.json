@@ -7670,11 +7670,11 @@
 },
 "espn-nba-401910229": {
 "datum": "2026-12-31",
-"gs": 2.6,
-"pts": 6,
+"gs": 5.6,
+"pts": 11,
 "comp": "NBA",
 "team": "Orlando Magic",
-"text": "6 Pkt, 1 Reb, 0 Ast, 2/5 FG, 2/5 Dreier in 21 Min."
+"text": "11 Pkt, 1 Reb, 1 Ast, 4/8 FG, 3/7 Dreier in 27 Min."
 }
 },
 "Franz Wagner": {
@@ -8139,6 +8139,14 @@
 "comp": "NCAA",
 "team": "Marquette Golden Eagles",
 "text": "13 Pkt, 5 Reb, 1 Ast, 5/7 FG in 23 Min."
+},
+"espn-mens-college-basketball-401920582": {
+"datum": "2026-12-31",
+"gs": 0.0,
+"pts": 0,
+"comp": "NCAA",
+"team": "Marquette Golden Eagles",
+"text": "0 Pkt, 0 Reb, 0 Ast, 0/0 FG in 1 Min."
 }
 },
 "Ivan Kharchenkov": {
