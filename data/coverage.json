@@ -1,48 +1,5 @@
 [
 {
-"id": "a368358414",
-"t": "2026-12-09T19:19:59.270187+00:00",
-"title": "Grizzlies coach explains why Victor Wembanyama has the 'runway' to be the greatest player of all time",
-"bbw": "NBA Cup - Tuomas Iisalo schwärmt von Victor Wembanyama: \"Vielleicht die beste Saison aller Zeiten\"",
-"feat": [
-"comp:NBA",
-"type:Stimmen/Analyse",
-"src:CBS Sports NBA",
-"ger:Iisalo",
-"star:Wembanyama"
-],
-"parts": {
-"G": 16,
-"K": 15,
-"T": 6,
-"S": 10,
-"Q": 7,
-"C": 0
-},
-"score": 43
-},
-{
-"id": "ec7285d28d",
-"t": "2026-12-09T20:34:07.398279+00:00",
-"title": "How Celtics Can Turn Anthony Davis Trade Rumors Into Reality",
-"bbw": "Nächster Mega-Trade? Davis wohl vor erneutem Wechsel",
-"feat": [
-"comp:NBA",
-"type:Gerücht",
-"src:Yahoo Sports",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 12,
-"S": 8,
-"Q": 6,
-"C": 15
-},
-"score": 93
-},
-{
 "id": "ed841ee679",
 "t": "2026-12-09T20:34:07.398279+00:00",
 "title": "Grizzlies coach gets honest about Victor Wembanyama, makes bold all-time claim",
@@ -31787,5 +31744,47 @@
 "C": 0
 },
 "score": 24
+},
+{
+"id": "59dd569f69",
+"t": "2026-12-31T12:13:18.141300+00:00",
+"title": "Which 5 Teams Have Shown Interest In Draymond Green After Warriors Trade?",
+"bbw": "Nach Blockbuster-Trade: Diese Teams haben Green wohl auf dem Radar",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:BasketballNews.com"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 26
+},
+{
+"id": "8d3b84ae35",
+"t": "2026-12-31T12:13:18.141300+00:00",
+"title": "Victor Wembanyama, Giannis Antetokounmpo lead All-Star vote",
+"bbw": "Zweikampf zwischen Wemby und Luka: Die ersten Zahlen fürs All-Star Game",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ESPN",
+"star:Wembanyama",
+"star:Giannis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 9,
+"C": 15
+},
+"score": 25
 }
 ]
