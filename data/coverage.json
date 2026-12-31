@@ -1,25 +1,5 @@
 [
 {
-"id": "4a791dd029",
-"t": "2026-12-09T08:43:46.943355+00:00",
-"title": "Raptors' Kawhi Leonard (knee) says not playing is 'frustrating'",
-"bbw": "\"Sehr frustrierend\": Kawhi-Rückkehr verzögert sich weiter",
-"feat": [
-"comp:NBA",
-"type:Stimmen/Analyse",
-"src:ESPN"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 6,
-"S": 0,
-"Q": 9,
-"C": 15
-},
-"score": 47
-},
-{
 "id": "d0eeb85dc1",
 "t": "2026-12-09T08:43:46.943355+00:00",
 "title": "Insider Names 3 Teams As Frontrunners As Anthony Davis To Be Traded",
@@ -31792,5 +31772,25 @@
 "C": 0
 },
 "score": 16
+},
+{
+"id": "801b511757",
+"t": "2026-12-31T00:19:50.369768+00:00",
+"title": "Milwaukee Bucks – Philadelphia 76ers: ficha y horario | NBA 2026-27",
+"bbw": "NBA - Philadelphia 76ers sprechen offenbar mit Charlotte Hornets über Trade für Moussa Diabate",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:Gigantes del Basket"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 20,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 25
 }
 ]
