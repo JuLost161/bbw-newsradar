@@ -1,26 +1,5 @@
 [
 {
-"id": "603f82cfe5",
-"t": "2026-12-09T13:54:57.611759+00:00",
-"title": "\"Looks like a man amongst kids\" – Victor Wembanyama on fending off all five Grizzlies on one play",
-"bbw": "\"Mann unter Kindern\": Wemby frotzelt gegen die Grizzlies",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Yahoo Sports",
-"star:Wembanyama"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 10,
-"Q": 6,
-"C": 15
-},
-"score": 80
-},
-{
 "id": "477db477f5",
 "t": "2026-12-09T13:54:57.611759+00:00",
 "title": "Indiana Fever to hire Orlando Magic exec Becky Bonner as GM",
@@ -31790,5 +31769,27 @@
 "C": 6
 },
 "score": 25
+},
+{
+"id": "266760d2c8",
+"t": "2026-12-31T05:11:02.481429+00:00",
+"title": "'Könnte denken, Geld wächst hier an den Bäumen': Boss erklärt die Prinzipien des FC Bayern Basketball",
+"bbw": "\"Acht Ausrufezeichen\": Günther erklärt Eugene Germans Wert für Bayern",
+"feat": [
+"comp:BBL",
+"type:Stimmen/Analyse",
+"src:Abendzeitung München",
+"ger:Bayern Basketball",
+"ger:FC Bayern"
+],
+"parts": {
+"G": 30,
+"K": 14,
+"T": 6,
+"S": 0,
+"Q": 7,
+"C": 0
+},
+"score": 26
 }
 ]
