@@ -8142,11 +8142,11 @@
 },
 "espn-mens-college-basketball-401920582": {
 "datum": "2026-12-31",
-"gs": 0.2,
-"pts": 2,
+"gs": 1.8,
+"pts": 4,
 "comp": "NCAA",
 "team": "Marquette Golden Eagles",
-"text": "2 Pkt, 4 Reb, 0 Ast, 1/2 FG, 0/1 Dreier in 14 Min."
+"text": "4 Pkt, 5 Reb, 0 Ast, 2/3 FG, 0/1 Dreier in 14 Min."
 }
 },
 "Ivan Kharchenkov": {
@@ -9579,6 +9579,14 @@
 "comp": "NBA",
 "team": "Brooklyn Nets",
 "text": "6 Pkt, 4 Reb, 1 Ast, 2/4 FG, 1/1 Dreier in 11 Min."
+},
+"espn-nba-401910231": {
+"datum": "2026-12-31",
+"gs": 0.0,
+"pts": 0,
+"comp": "NBA",
+"team": "Brooklyn Nets",
+"text": "0 Pkt, 0 Reb, 0 Ast, 0/0 FG in -- Min."
 }
 }
 },
@@ -9949,7 +9957,7 @@
 "2026-12-29": 13,
 "2026-12-30": 19,
 "2026-12-31": 11,
-"2027-01-01": 8
+"2027-01-01": 9
 },
 "Isaiah Hartenstein": {
 "2026-12-11": 11,
@@ -10238,7 +10246,7 @@
 "2026-12-29": 9,
 "2026-12-30": 37,
 "2026-12-31": 25,
-"2027-01-01": 16
+"2027-01-01": 17
 },
 "Gilgeous-Alexander": {
 "2026-12-11": 6,
@@ -10301,7 +10309,8 @@
 "2026-12-27": 4,
 "2026-12-28": 5,
 "2026-12-30": 1,
-"2026-12-31": 2
+"2026-12-31": 2,
+"2027-01-01": 1
 },
 "ALBA BERLIN": {
 "2026-12-11": 2,
