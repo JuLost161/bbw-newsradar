@@ -1,26 +1,5 @@
 [
 {
-"id": "eaee1de5c2",
-"t": "2026-12-09T15:56:55.130098+00:00",
-"title": "Tombeurs des Atlanta Hawks, les Boston Celtics se hissent en finale de la NBA Cup pour la première fois",
-"bbw": "Tatum dominiert: Celtics ziehen erstmals in Finale ein",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:L'Équipe (Basket)",
-"star:Jayson Tatum"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 8,
-"Q": 4,
-"C": 10
-},
-"score": 29
-},
-{
 "id": "8a74cfb5cb",
 "t": "2026-12-09T16:16:54.780136+00:00",
 "title": "Victor Wembanyama drops 35 as Spurs steamroll Grizzlies to reach NBA Cup final",
@@ -31791,5 +31770,27 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "f51491c4ec",
+"t": "2026-12-31T07:11:46.372063+00:00",
+"title": "Los Celtics encadenan 13 victorias y los Warriors sobreviven sin Curry",
+"bbw": "NBA: Celtics bauen Siegesserie aus - Devin Booker und Suns ringen 76ers im Krimi nieder",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Mundo Deportivo (Baloncesto)",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 5,
+"C": 15
+},
+"score": 57
 }
 ]
