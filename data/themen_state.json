@@ -7352,10 +7352,10 @@
 },
 {
 "url": "bbw:1285069",
-"title": "LIVE! Start fünf Minuten verspätet: Gelingt Bayern gegen Besiktas versöhnlicher Jahresabschluss?",
+"title": "Mit der Schlusssirene: München verliert auch gegen Besiktas",
 "datum": "2026-12-30",
 "typ": "FixtureReport",
-"text": "Der FC Bayern München empfängt am 20. Spieltag der EuroLeague Besiktas Istanbul. Das Hinspiel ging verloren, nun soll zum Jahresabschluss gegen die Türken die düstere Heimbilanz von einem Sieg aus neun Spielen aufgebessert werden. Gelingt dies den Münchnern?"
+"text": "Der FC Bayern München hat am 20. Spieltag der EuroLeague gegen Besiktas Istanbul eine schmerzliche Heimniederlage kassiert. Dank eines starken Johannes Thiemann konnte man einen zwischenzeitlichen 13-Punkte-Rückstand aufholen, verlor allerdings in den letzten Minuten jeglichen roten Faden."
 },
 {
 "url": "https://www.basketball-world.news/artikel/live-efes-fuehrt-im-krisenduell-gegen-barca-deutlich-olympiakos-bei-asvel-1285070",
@@ -7383,26 +7383,47 @@
 "title": "Vechta entscheidet Derby, Bonn schlägt Hagen - Hamburg gewinnt in Braunschweig",
 "datum": "2026-12-30",
 "typ": "Article",
-"text": ""
+"text": "Am 14. Spieltag der easycredit BBL kam es am Mittwochabend zu gleich drei Duellen. Rasta Vechta konnte das Nordwest-Derby gegen die EWE Baskets Oldenburg für sich entscheiden. Die Telekom Baskets Bonn belohnten sich gegen Phoenix Hagen ebenso für starkes Schlussviertel und auch die Hamburg Towers ko"
 },
 {
-"url": "https://www.basketball-world.news/videos/trotz-gala-von-mintz-und-swope-skyliners-verlieren-knapp-in-rumaenien-1285100",
+"url": "bbw:1285100",
 "title": "Trotz Gala von Mintz und Swope: Skyliners verlieren knapp in Rumänien",
 "datum": "2026-12-30",
-"typ": "Article",
-"text": ""
+"typ": "VideoTeaser",
+"text": "Die Skyliners Frankfurt haben im EuroCup bei Cluj-Napoca trotz der Glanzleistungen des Guard-Duos aus Judah Mintz und Isaiah Swope verloren."
 },
 {
-"url": "https://www.basketball-world.news/videos/dank-watson-und-rataj-ulm-verspielt-fuehrung-und-gewinnt-dennoch-1285124",
+"url": "bbw:1285124",
 "title": "Dank Watson und Rataj: Ulm verspielt Führung und gewinnt dennoch",
 "datum": "2026-12-30",
+"typ": "VideoTeaser",
+"text": "Ratiopharm Ulm hat im EuroCup gegen Lietkabelis Panevezys eine zeitweise 17-Punkte-Führung eingebüßt und sich am Ende dennoch gegen die Litauer durchgesetzt."
+},
+{
+"url": "bbw:1285128",
+"title": "Drama in den Schlusssekunden: Bayern gibt Sieg gegen Besiktas aus der Hand",
+"datum": "2026-12-30",
+"typ": "VideoTeaser",
+"text": "Der FC Bayern München hat gegen Besiktas Istanbul eine bittere Heimniederlage kassiert. In den letzten Minuten des Schlussviertels verlor man jeglichen offensiven Rhythmus."
+},
+{
+"url": "https://www.basketball-world.news/videos/starkes-drittes-viertel-reicht-towers-gewinnen-in-braunschweig-1285112",
+"title": "Starkes drittes Viertel reicht: Towers gewinnen in Braunschweig",
+"datum": "2026-12-31",
 "typ": "Article",
 "text": ""
 },
 {
-"url": "https://www.basketball-world.news/videos/drama-in-den-schlusssekunden-bayern-gibt-sieg-gegen-besiktas-aus-der-hand-1285128",
-"title": "Drama in den Schlusssekunden: Bayern gibt Sieg gegen Besiktas aus der Hand",
-"datum": "2026-12-30",
+"url": "https://www.basketball-world.news/videos/hagen-verpasst-naechste-ueberraschung-in-bonn-1285120",
+"title": "Hagen verpasst nächste Überraschung in Bonn",
+"datum": "2026-12-31",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/videos/vechta-ueberrennt-oldenburg-im-schlussviertel-und-gewinnt-derby-1285122",
+"title": "Vechta überrennt Oldenburg im Schlussviertel und gewinnt Derby",
+"datum": "2026-12-31",
 "typ": "Article",
 "text": ""
 }
@@ -8721,11 +8742,11 @@
 },
 "espn-mens-college-basketball-401927338": {
 "datum": "2026-12-31",
-"gs": 5.1,
-"pts": 5,
+"gs": 11.2,
+"pts": 12,
 "comp": "NCAA",
 "team": "Richmond Spiders",
-"text": "5 Pkt, 3 Reb, 2 Ast, 1/2 FG in 13 Min."
+"text": "12 Pkt, 3 Reb, 2 Ast, 4/5 FG in 20 Min."
 }
 },
 "Nolan Adekunle": {
@@ -8881,11 +8902,11 @@
 },
 "espn-mens-college-basketball-401927334": {
 "datum": "2026-12-31",
-"gs": 5.3,
+"gs": 5.6,
 "pts": 5,
 "comp": "NCAA",
 "team": "Davidson Wildcats",
-"text": "5 Pkt, 3 Reb, 0 Ast, 2/2 FG, 1/1 Dreier in 8 Min."
+"text": "5 Pkt, 4 Reb, 0 Ast, 2/2 FG, 1/1 Dreier in 9 Min."
 }
 },
 "Jacob Patrick": {

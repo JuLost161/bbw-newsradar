@@ -1,91 +1,5 @@
 [
 {
-"id": "c90252fd42",
-"t": "2026-12-09T09:06:57.332765+00:00",
-"title": "Dennis Schroder News: Scores eight points in return",
-"bbw": "NBA - Dennis Schröder gibt Hornets-Comeback - Gala von Scottie Barnes rettet die Raptors",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:RotoWire",
-"ger:Dennis Schroder",
-"ger:Dennis Schröder"
-],
-"parts": {
-"G": 34,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 4,
-"C": 0
-},
-"score": 27
-},
-{
-"id": "90deb86fdd",
-"t": "2026-12-09T09:25:31.932863+00:00",
-"title": "NBA Cup winners and losers: Victor Wembanyama, Jayson Tatum take center stage as Spurs-Celtics final awaits",
-"bbw": "Tatum dominiert: Celtics ziehen erstmals in Finale ein",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:CBS Sports NBA",
-"star:Wembanyama",
-"star:Wemby",
-"star:Jayson Tatum"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 10,
-"Q": 7,
-"C": 0
-},
-"score": 40
-},
-{
-"id": "d8d6c95bcb",
-"t": "2026-12-09T09:25:31.932863+00:00",
-"title": "Spurs' Dylan Harper exits Cup semifinal with ankle injury",
-"bbw": "Harper verletzt, anderer Forward ebenfalls raus: Spurs vor Finale mit Personalsorgen",
-"feat": [
-"comp:NBA",
-"type:Verletzung",
-"src:NBA.com"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 16,
-"S": 10,
-"Q": 8,
-"C": 15
-},
-"score": 35
-},
-{
-"id": "c6ed0b6b9b",
-"t": "2026-12-09T10:05:38.801517+00:00",
-"title": "Former Kobe Bryant teammate says Lakers now successful without LeBron James",
-"bbw": "\"Können freier spielen\": Lakers-Legende mit Seitenhieb gegen LeBron James",
-"feat": [
-"comp:NBA",
-"type:Stimmen/Analyse",
-"src:BasketNews.com",
-"star:LeBron"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 6,
-"S": 10,
-"Q": 8,
-"C": 0
-},
-"score": 26
-},
-{
 "id": "70c691c797",
 "t": "2026-12-09T10:05:38.801517+00:00",
 "title": "Kawhi Leonard shares latest injury recovery update, potential Raptors return",
@@ -31791,5 +31705,88 @@
 "C": 0
 },
 "score": 29
+},
+{
+"id": "2df4d9dbca",
+"t": "2026-12-31T02:00:55.165034+00:00",
+"title": "Where could Draymond Green go next? Celtics, 76ers, Lakers, Wizards or somewhere else?",
+"bbw": "\"Für jeden Titelanwärter ein Gewinn\": Lockt LeBron Green zu den 76ers?",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Athletic",
+"star:LeBron"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 10,
+"C": 15
+},
+"score": 36
+},
+{
+"id": "f35e266843",
+"t": "2026-12-31T02:00:55.165034+00:00",
+"title": "Jonathan Kuminga injury gives Timberwolves one more challenge before Anthony Edwards returns",
+"bbw": "Verletzungssorgen der Timberwolves wachsen: Auch Kuminga fällt wochenlang aus",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:DAZN",
+"star:Anthony Edwards"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 26
+},
+{
+"id": "95e0a4b26e",
+"t": "2026-12-31T02:00:55.165034+00:00",
+"title": "Lakers, Spurs, 76ers competing for Draymond Green after Warriors trade - Insider",
+"bbw": "Warriors-Rückkehr ausgeschlossen - wohin Draymond ebenfalls nicht wechseln darf",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 0
+},
+"score": 26
+},
+{
+"id": "ed1d0b6862",
+"t": "2026-12-31T02:00:55.165034+00:00",
+"title": "Reports: Wizards trade Anthony Davis to Warriors",
+"bbw": "Golden State Warriors traden viermaligen Champion Green für Davis",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NBA.com",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 8,
+"C": 0
+},
+"score": 25
 }
 ]
