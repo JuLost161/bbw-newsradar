@@ -1,25 +1,5 @@
 [
 {
-"id": "2d4d8557a5",
-"t": "2026-12-10T11:23:09.848144+00:00",
-"title": "NBA trade watch: Why Pacers could be sellers, AD’s action plan, Naz Reid buzz, and more",
-"bbw": "Brisantes Trade-Gerücht um Schröder-Teamkollegen: Reid will wohl weg",
-"feat": [
-"comp:NBA",
-"type:Stimmen/Analyse",
-"src:The Athletic"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 6,
-"S": 0,
-"Q": 10,
-"C": 0
-},
-"score": 32
-},
-{
 "id": "3b488246aa",
 "t": "2026-12-10T11:23:09.848144+00:00",
 "title": "Chris Paul linked to surprising Lakers move under new ownership",
@@ -31783,5 +31763,25 @@
 "C": 10
 },
 "score": 26
+},
+{
+"id": "4916ec4a48",
+"t": "2026-12-31T20:20:44.561769+00:00",
+"title": "New Draymond Green Rumors on Wizards Contract Buyout amid Lakers, 76ers, Celtics Buzz",
+"bbw": "NBA: Golden State Warriors-Rückkehr ausgeschlossen - wohin Draymond Green ebenfalls nicht wechseln darf",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Bleacher Report"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 7,
+"C": 0
+},
+"score": 29
 }
 ]
