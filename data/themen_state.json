@@ -8542,11 +8542,11 @@
 },
 "espn-mens-college-basketball-401911577": {
 "datum": "2026-12-31",
-"gs": 12.9,
-"pts": 18,
+"gs": 21.2,
+"pts": 29,
 "comp": "NCAA",
 "team": "UT Martin Skyhawks",
-"text": "18 Pkt, 3 Reb, 4 Ast, 7/14 FG, 2/6 Dreier in 21 Min."
+"text": "29 Pkt, 6 Reb, 4 Ast, 11/18 FG, 4/8 Dreier in 27 Min."
 }
 },
 "Johann Grünloh": {
@@ -8700,11 +8700,11 @@
 },
 "espn-mens-college-basketball-401927335": {
 "datum": "2026-12-31",
-"gs": 0.8,
+"gs": 1.3,
 "pts": 3,
 "comp": "NCAA",
 "team": "Loyola Chicago Ramblers",
-"text": "3 Pkt, 0 Reb, 1 Ast, 1/3 FG, 1/2 Dreier in 14 Min."
+"text": "3 Pkt, 1 Reb, 1 Ast, 1/3 FG, 1/2 Dreier in 17 Min."
 }
 },
 "Amon Dörries": {
@@ -10939,6 +10939,9 @@
 },
 "Gladiators Trier": {
 "2026-12-30": 1
+},
+"Davi Remagen": {
+"2026-12-31": 1
 }
 },
 "team_lage": {
