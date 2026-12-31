@@ -1,26 +1,5 @@
 [
 {
-"id": "ea880ddbc1",
-"t": "2026-12-09T16:16:54.780136+00:00",
-"title": "Vidéo : les 35 points de Victor Wembanyama contre les Memphis Grizzlies, synonymes de qualification en finale de la NBA Cup",
-"bbw": "NBA Cup - Tuomas Iisalo schwärmt von Victor Wembanyama: \"Vielleicht die beste Saison aller Zeiten\"",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:L'Équipe (Basket)",
-"star:Wembanyama"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 10,
-"Q": 4,
-"C": 0
-},
-"score": 30
-},
-{
 "id": "a619e616a0",
 "t": "2026-12-09T16:37:02.544244+00:00",
 "title": "Victor Wembanyama Just Had the Play of the Year vs. the Grizzlies. What He Said After Made It Better.",
@@ -31791,5 +31770,25 @@
 "C": 15
 },
 "score": 58
+},
+{
+"id": "6ef757b214",
+"t": "2026-12-31T08:52:37.196097+00:00",
+"title": "Lakers gain key advantage on Draymond Green signing over rival teams",
+"bbw": "NBA - Nach Blockbuster-Trade: Diese Teams haben Draymond Green wohl auf dem Radar",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 20,
+"S": 0,
+"Q": 8,
+"C": 6
+},
+"score": 28
 }
 ]
