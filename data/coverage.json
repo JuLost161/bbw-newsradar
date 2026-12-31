@@ -1,26 +1,5 @@
 [
 {
-"id": "d0eeb85dc1",
-"t": "2026-12-09T08:43:46.943355+00:00",
-"title": "Insider Names 3 Teams As Frontrunners As Anthony Davis To Be Traded",
-"bbw": "NBA -Nächster Mega-Trade in Sicht? Anthony Davis könnte schon wieder das Team wechseln",
-"feat": [
-"comp:NBA",
-"type:Transfer offiziell",
-"src:NBA Trade Rumors",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 20,
-"S": 8,
-"Q": 4,
-"C": 6
-},
-"score": 32
-},
-{
 "id": "d29613db46",
 "t": "2026-12-09T09:06:57.332765+00:00",
 "title": "Dylan Harper Injury: Latest updates as Spurs star exits NBA Cup vs Grizzlies",
@@ -31787,6 +31766,26 @@
 "G": 0,
 "K": 15,
 "T": 20,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 25
+},
+{
+"id": "0c37b2c05b",
+"t": "2026-12-31T00:39:58.622327+00:00",
+"title": "Lakers Could Target Draymond Green After Warriors-Wizards Blockbuster Trade",
+"bbw": "\"Verstehe es total\": So reagierte Green auf seinen Warriors-Abschied",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Yahoo"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
 "S": 0,
 "Q": 4,
 "C": 0

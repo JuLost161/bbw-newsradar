@@ -8713,11 +8713,11 @@
 },
 "espn-mens-college-basketball-401927338": {
 "datum": "2026-12-31",
-"gs": 1.6,
-"pts": 2,
+"gs": 2.1,
+"pts": 3,
 "comp": "NCAA",
 "team": "Richmond Spiders",
-"text": "2 Pkt, 1 Reb, 0 Ast, 0/1 FG in 5 Min."
+"text": "3 Pkt, 2 Reb, 0 Ast, 0/1 FG in 6 Min."
 }
 },
 "Nolan Adekunle": {
@@ -8873,11 +8873,11 @@
 },
 "espn-mens-college-basketball-401927334": {
 "datum": "2026-12-31",
-"gs": 2.0,
-"pts": 2,
+"gs": 4.7,
+"pts": 5,
 "comp": "NCAA",
 "team": "Davidson Wildcats",
-"text": "2 Pkt, 1 Reb, 0 Ast, 1/1 FG in 3 Min."
+"text": "5 Pkt, 1 Reb, 0 Ast, 2/2 FG, 1/1 Dreier in 6 Min."
 }
 },
 "Jacob Patrick": {
@@ -9627,7 +9627,7 @@
 "2026-12-28": 8,
 "2026-12-29": 21,
 "2026-12-30": 45,
-"2026-12-31": 32
+"2026-12-31": 33
 },
 "Wemby": {
 "2026-12-10": 11,
@@ -10351,7 +10351,7 @@
 "2026-12-28": 3,
 "2026-12-29": 10,
 "2026-12-30": 10,
-"2026-12-31": 1
+"2026-12-31": 2
 },
 "Referee": {
 "2026-12-10": 14,
