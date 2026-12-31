@@ -9214,7 +9214,7 @@
 "pts": 5,
 "comp": "NBA",
 "team": "Charlotte Hornets",
-"text": "5 Pkt, 2 Reb, 1 Ast, 2/5 FG, 1/2 Dreier in 20 Min."
+"text": "5 Pkt, 2 Reb, 1 Ast, 2/5 FG, 1/2 Dreier in 22 Min."
 }
 },
 "Christian Anderson": {
@@ -9328,7 +9328,7 @@
 "pts": 9,
 "comp": "NBA",
 "team": "Charlotte Hornets",
-"text": "9 Pkt, 2 Reb, 3 Ast, 3/7 FG, 1/4 Dreier in 18 Min."
+"text": "9 Pkt, 2 Reb, 3 Ast, 3/7 FG, 1/4 Dreier in 20 Min."
 }
 },
 "Ismet Akpinar": {
@@ -9902,7 +9902,7 @@
 "2026-12-27": 2,
 "2026-12-28": 2,
 "2026-12-30": 1,
-"2026-12-31": 7
+"2026-12-31": 8
 },
 "Wembanyama": {
 "2026-12-10": 32,
@@ -10461,7 +10461,8 @@
 "2026-12-26": 4,
 "2026-12-27": 8,
 "2026-12-28": 8,
-"2026-12-30": 2
+"2026-12-30": 2,
+"2026-12-31": 2
 },
 "Seawolves": {
 "2026-12-15": 1,
