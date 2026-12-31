@@ -1,25 +1,5 @@
 [
 {
-"id": "70c691c797",
-"t": "2026-12-09T10:05:38.801517+00:00",
-"title": "Kawhi Leonard shares latest injury recovery update, potential Raptors return",
-"bbw": "\"Sehr frustrierend\": Kawhi-Rückkehr verzögert sich weiter",
-"feat": [
-"comp:NBA",
-"type:Verletzung",
-"src:BasketNews.com"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 16,
-"S": 0,
-"Q": 8,
-"C": 6
-},
-"score": 25
-},
-{
 "id": "0d5d23ffd5",
 "t": "2026-12-09T10:25:51.247956+00:00",
 "title": "NBA trade rumors 2026-27: Pelicans not talking Zion Williamson trade, will talk Trey Murphy, others",
@@ -31788,5 +31768,26 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "d9c47e5db6",
+"t": "2026-12-31T02:20:59.116399+00:00",
+"title": "NBA Trade Rumors 2026-27: Where might Draymond Green land? Anthony Davis extension, more",
+"bbw": "NBA: Golden State Warriors-Rückkehr ausgeschlossen - wohin Draymond Green ebenfalls nicht wechseln darf",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:NBC Sports",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 30
 }
 ]
