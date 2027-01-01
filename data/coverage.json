@@ -1,26 +1,5 @@
 [
 {
-"id": "72658f3d2e",
-"t": "2026-12-10T18:28:00.368926+00:00",
-"title": "Blazers Among Potential Anthony Davis Suitors?",
-"bbw": "NBA - Nächster Interessent für Anthony Davis: Neues Team bringt sich wohl in Stellung",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Hoops Rumors",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 8,
-"Q": 7,
-"C": 0
-},
-"score": 33
-},
-{
 "id": "2f99005316",
 "t": "2026-12-10T18:28:00.368926+00:00",
 "title": "Hornets’ Reid Considered Trade Candidate; Kings Have Interest",
@@ -31780,6 +31759,26 @@
 "T": 4,
 "S": 0,
 "Q": 7,
+"C": 0
+},
+"score": 25
+},
+{
+"id": "f902bb27dd",
+"t": "2027-01-01T04:04:14.048660+00:00",
+"title": "Mike Brown’s referee meltdown gives struggling Knicks an unexpected boost",
+"bbw": "\"Extrem respektlos\": Knicks-Coach Brown fliegt nach Schiedsrichter-Konfrontation vom Feld",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:New York Post"
+],
+"parts": {
+"G": 6,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 6,
 "C": 0
 },
 "score": 25
