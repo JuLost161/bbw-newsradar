@@ -1,27 +1,5 @@
 [
 {
-"id": "48ddab395d",
-"t": "2026-12-11T02:11:36.163388+00:00",
-"title": "Wemby questionable for NBA Cup Final: “I intend to play”",
-"bbw": "NBA - Personalsorgen vor dem Cup-Finale: San Antonio Spurs mehrere Wochen ohne Keldon Johnson",
-"feat": [
-"comp:NBA",
-"type:Verletzung",
-"src:Eurohoops",
-"star:Wembanyama",
-"star:Wemby"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 16,
-"S": 10,
-"Q": 8,
-"C": 10
-},
-"score": 51
-},
-{
 "id": "7bc6252c8d",
 "t": "2026-12-11T03:28:03.876793+00:00",
 "title": "Major Reason Revealed For Warriors Not Wanting Anthony Davis",
@@ -31788,5 +31766,25 @@
 "C": 0
 },
 "score": 31
+},
+{
+"id": "660ae12052",
+"t": "2027-01-01T10:44:38.751374+00:00",
+"title": "L'Asvel engage l'Américain aux 105 matches NBA Patrick Baldwin Jr pour aider son secteur intérieur décimé",
+"bbw": "EuroLeague: Ex-Warriors-Draftpick Baldwin verlässt Roter Stern",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:L'Équipe (Basket)"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 10
+},
+"score": 29
 }
 ]
