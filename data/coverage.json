@@ -1,25 +1,5 @@
 [
 {
-"id": "2f99005316",
-"t": "2026-12-10T18:28:00.368926+00:00",
-"title": "Hornets’ Reid Considered Trade Candidate; Kings Have Interest",
-"bbw": "NBA - Brisantes Trade-Gerücht um Dennis-Schröder-Teamkollegen: Naz Reid will die Charlotte Hornets wohl verlassen",
-"feat": [
-"comp:NBA",
-"type:Gerücht",
-"src:Hoops Rumors"
-],
-"parts": {
-"G": 8,
-"K": 15,
-"T": 12,
-"S": 0,
-"Q": 7,
-"C": 0
-},
-"score": 31
-},
-{
 "id": "4bdf490387",
 "t": "2026-12-10T18:28:00.368926+00:00",
 "title": "Anthony Davis Trade Rumors: Warriors, Hawks & Raptors Emerge As Top Suitors",
@@ -31782,5 +31762,26 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "9e1df54222",
+"t": "2027-01-01T05:02:39.374758+00:00",
+"title": "Wemby Makes NBA History in Spurs vs. Hornets with Impressive Stat Dating Back to 1973",
+"bbw": "NBA - Trotz starkem Christian Anderson: Wemby und Castle beenden die Hornets-Serie",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:Bleacher Report",
+"star:Wemby"
+],
+"parts": {
+"G": 8,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 7,
+"C": 0
+},
+"score": 29
 }
 ]

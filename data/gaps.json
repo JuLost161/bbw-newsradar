@@ -1,161 +1,138 @@
 {
- "day": "2026-12-31",
- "at": "2026-12-31T06:13+01:00",
+ "day": "2027-01-01",
+ "at": "2027-01-01T06:05+01:00",
  "stats": {
-  "eigene": 153,
-  "getroffen": 8,
-  "weit_unten": 2,
-  "verpasst": 26,
-  "eigenformat": 117
+  "eigene": 83,
+  "getroffen": 6,
+  "weit_unten": 11,
+  "verpasst": 10,
+  "eigenformat": 56
  },
  "missed": [
-  {
-   "title": "Van Gerwen nährt Favoritensterben - Greaves raus - Littler gibt sich keine Blöße",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPekh3WUJRcHRNVnAzU2wxajNkTVcyVmpWNUtFaWxEcjJsdG1sVjZ4cVVrd3NuTFpIRmlkTDl5MGJhempJeDRid2FmXy1pSUtFYTg1OTF0anFuV01ZNlptNDNvNjIweGdMQWxhX1Ita0EzelN3Uktic3pueGloZXBscWZ5ZkRnU2FDbXdWQVFVaU5wV01PR1c3aDdEOFlNWlJDOVo4TEx6RHVkSU5qVHQ2MHVRUGlQUQ?oc=5"
-  },
-  {
-   "title": "Mit Video: NFL: Richardson hilft mit vier Interceptions - Bengals feiern Weihnachts-Schützenfest",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUUlXY1JjMmtpbG9MUW5vcUdtZS11eUoyMDh3d3J3MnpPQTZTUFVUdlJ1a1B4M1otdnk0dFduekZGdzUzaFd1bkpLekJ6V3B6MC16VElNY3dnN21YYTNDSEtva3liRjk1bnZCNWEwY0lybzV1Z2ZKRlJpV2hqN0FRZ3dKbWVaSE5s?oc=5"
-  },
-  {
-   "title": "Schweden trifft nach 45 Sekunden: DEB-Junioren warten weiter aufs Erfolgserlebnis",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObWZleXVTWjBJb3ExUE85WXF4SENuLXlNblRaNURiNzBzeWNZQk1UWmw0U1hpaWhQM2lWX255NzJMQVVud043X2RRaFFoU2hwOVVfYXc3a2ROX3pMaDh2RUhRb3FKWEgzMmJ3Y3d3Q045VmR0bkZYeHdHQTVTMXl5NGR1U0xTOVZpNDBlOEpfQm10ZklVY1hDaXRibE1EbjlfYmUwZ0lOaTRkdjlfSmh3V1pzOVNheFU?oc=5"
-  },
-  {
-   "title": "Eishockey: U 20 unterliegt Titelverteidiger Schweden knapp",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYk9QQU5SZVZzamR3dzhzV09paDdIS1pkV19XZjRVbEVaZDhvd1pINE53RXUtT2FhVWpMbnRVdVN0R3dTdXJpOWxnZzV6MzBVTFdUT0U5Y05JOW9QUkZ1MUlTMGpmZm9DMUk2ay1raG5MLU1SY1RpckhIeXo2QWZKZ2k5Smg5UFdEX0pjcXpZbk9HRVBSTXRSaGpn?oc=5"
-  },
-  {
-   "title": "Statt neuer Privat-Liga: Fiebich wechselt zu Fenerbahce",
-   "url": "https://www.basketball-world.news/artikel/statt-neuer-privat-liga-fiebich-wechselt-zu-fenerbahce-1284874"
-  },
-  {
-   "title": "Topspiel-Krimi in Istanbul: Fenerbahce ringt Bonga und Panathinaikos nieder",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLXJya3dOR21LbFd0NTFjQTIzWDM3aXd3VldEWlRDdC1wMVdEMlprd3RjQWFXM3FVXzhQS0lBZFktRzRMSHBQNkEzd2VfUlpweWZVZXExZ3JjMnF5eUFnM0otNVJiR1gxdkwtRmRmdWlnUk14RUFqVngtdDhHYmpQYXYtWXZKcjFmdS1XQW5xM1dEOThHWVlESGNjb3JMLUozd2FMYXJnRVRTOVZRZmdV?oc=5"
-  },
-  {
-   "title": "Maresca zur Torwartfrage: \"Ich verspreche Ihnen, darüber denke ich nicht nach\" | Donnarumma auf der Bank | Video",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUnplS0V5QWNGWkJ3cnZjd2hveUFsTnIwdVZ2bXJqc3pldVhBRExpOVJobVhhNHRqcUVBRHk1Y3F2bDdKN1MxaDM0Y3JwZ3lGQkVXdEJkREpwS2pZYjd5dXJSVUs1QW50aFJEU2FHWThVSlZXdHdwWVJIVVRtcksycTZmSjJCMWhteTRJSjl4ckdrcFdPb2JscGRpNkhFYldjLXhxRzEyOFZWM2FaWElOTA?oc=5"
-  },
-  {
-   "title": "(k+) Kind im Interview: \"Eigentlich war ich ja schon tot\"",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPb1pRWmttOUpZc2tsOWNxVDhZaGRRaXF0VVVTdFpDZndvX3hnVEs4dHNEWjdYRkV5WWF3Z1JLamM5OFcyUGFUUVEtRHNNNEJ5NjBEUVgtYUEtaFJMUm9QZDM5S2Q3NHNFaEd6NWhfY3JseFNKVEcxeHE5bjNnVWhHcGRjdzJKRXR3dUpQRm15Vy0?oc=5"
-  },
-  {
-   "title": "Pochettino appelliert: \"Ein Spieler von Manchester United zu sein, ist ein Privileg\" | Vor Duell mit Sunderland | Video",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMmNxczB6S1JtY2VZWEdnMExzblNkME93T2hLR0QyblowUmN5eUNQM3JzYkpMYUJNYVJvWnNHU0h1emhqemtYbmJ5cVROZzFMN2d0SERHcTdueTZlbGZ0cC1QcEsySkxCRUFXaklTd0Q1UWZTWVVNVlRXSGVEQnlHYmZ4RFUyN2VFZXNTQ0FYSzBidjNCT01QUzc3dlppMTJsaEo0UGNnbHJsQjUxbVdTWXNyVkNTV1U?oc=5"
-  },
-  {
-   "title": "\"Verstehe es total\": So reagierte Green auf seinen Warriors-Abschied",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTmQyR0ZUdXZzcFRYMjk0MktfanJnUHRxYzJ0SlNQVjNxWHJLRmhDeGhOUGlCUDlTUW1HaGF2ekdBVGxVUmJ0VHkyY09jSlBmTXhoQkI2VVh4WDZVU3ktR0RNVEFiTlZES2N5N2p1RTUzXzZHNGM5dXBDZHVBbXJxSWFrQVN5bnhHQ0dyV3BJLVA4S3RhbzlfRXdGTjEzQ2R2N0FVZTltcFFsQTJucGJtdWJsMUxvQQ?oc=5"
-  },
-  {
-   "title": "Kein Einsatz seit September: Union und Juranovic lösen Vertrag auf",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUkVxQnFJSm5SQmF2WkVkRGVscHNGaE9wNnpvVjNlR044Nld5bklXUVBRMFNNWEI5ZWhpRWpwVEV3c1gydE5IeEtNTFNrMEhIUlRPaE1nWEdkMVluTlRQZWdZOUJyOW9xOGFZMkdqVWNYaDVsMktlVEhULWpkNEZRVEwtVDdOVDk3cDE0OFg5WXJaRmJGbVhDOXFDdUZJQVFLcDh5R21jMA?oc=5"
-  },
-  {
-   "title": "Bolognas Vitik auf dem Sprung nach Gladbach",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLTFPZUY2MmpNaDV6LWVEeXkyY25TVEZpWmhCUm9xVUZWY1EtcmZhSmlzWTFDUVZuT0k3QVowNkFNVkhfRWdGcW5mdktMSUc1TzA5aUNVTUZCNTNQZTRDMTlfVXVLbVVLaG1aZ3NRbm14b2QtWE85Vkl4eGVTRFpuT0JCYkhiU2pj?oc=5"
-  },
-  {
-   "title": "Hegering verlängert in Köln: \"Spiele hier bei meinem Traumverein\"",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRlEwVVNtcUtMY3doVXZJNlR3NTlmaDRVVEtZOGg4dDBNZEh1OV9NR0dJeFVzWjNacmxJRE5PWEtRdDZLOG96d1JqTC1tV2xQdll3UU1Nd2FpVXh4MnMwOWw5R0o3R2twQm5JcGZueW1zc19zYzFtX2FWZnZiMVRYWG5oTWR6VUFydWk0cklKVmVZcGZfRDFvSThXQ1U5Qk9tQUYxcg?oc=5"
-  },
-  {
-   "title": "(k+) Luft nach oben, frisches Geld und ein feines Gespür: Das Liverpool-Zeugnis 2026",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOU3NrSTRPMUwtUll1QnE3QzRTd0oxTDQyWFh4U2FhQzVPQTRNRXJONFFvVGFRSV9vTWpiQVR6MTYwMGJPMlhaR252NDZ5S2lGQUg4ZDdWblpGSDhhMVRCSWdoXzlXZ1RacDMtVXdpdG9qeEczelpwQU82Z0FuMFZoblgtRVR6TkR1SWVqZG5GZmxqakQ4YTN6eWRoSDB6MkhfQzdzUVdpUm1ZbldaUWlURGJjMzZRWlU?oc=5"
-  },
-  {
-   "title": "NBA: Golden State Warriors-Rückkehr ausgeschlossen - wohin Draymond Green ebenfalls nicht wechseln darf",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPb1RDbG51S2t4SVVidmxZaEluNHR5b2dwNDNZcmlad2ZRcTY1LWhTRWg5YkRUdUpHaDhOOWhzN0ZmaU5WbzdIMFJrNzdhTjZ6Q3dVMHFmdlpITlcwSEJsNGIyR0xQaEI3QUtwV1Q2ckhjUkZMWGcwUlAweG00ZFF3MEs0RFF1Y0VOMjVmSWUzTExuU1gwUU43anlWQ1RENWJJcW5KdEVUZ3JhYVRKUmlMUnBIa1JJcVJiNmFGdkRNRFdFNGJjZ3JJ?oc=5"
-  },
-  {
-   "title": "100 Millionen Dollar fürs Zocken: Die lukrativsten eSport-Titel 2026",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaWpvSDlBQjN3MHo5dFJxTUNvWHJ2a0NJbHNQQXlxUWxSZEV2VTBtLUJjOGpGd19GUUoyOF9BSzh5NUJfNGZWcGVjbjdkZHFkYnhBOGxCTmU0M3haYkVoSktrb1FiMGEwRWozVWtlZTRiaEV2R2tQemxITUxsSWFnQTRuY0R1eEFNazBzZV80R25fSHE0Q3VHa29YV0xwUVU2bVBxY1FKSXpkMDN2?oc=5"
-  },
-  {
-   "title": "Warriors-Rückkehr ausgeschlossen - wohin Draymond ebenfalls nicht wechseln darf",
-   "url": "https://www.basketball-world.news/artikel/warriors-rueckkehr-ausgeschlossen-wohin-draymond-ebenfalls-nicht-wechseln-darf-1285049"
-  },
-  {
-   "title": "Spannung bis zum Schluss: Schindlers bitteres WM-Aus im Video",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQ0tENWZjTERJU2t3VGhNRWstbi1DeEtaSENtZXF1RllWOXZ0ak5udVZBY0FSb2xhZC14dlhNcGV2SVpDM0RxeVpCSWIxWGhENmdDSGN0MjBUYTZhdi1nQklvWDdhQ0FOSVByVF9FOE50YkRvbXUzM0RtTXQ0RzRPSnU3enJpMDhubFJsN1l4M1Bwa05QRkp4Y0kxR0o?oc=5"
-  },
-  {
-   "title": "\"Martin Schindler, olé!\": Fans reagieren auf WM-Aus | Hoffnung auf nächstes Jahr | Video",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZHh0Yk1lM3lYdlp0dUdBVVZxcDhlTkV1elNZaFBqWmVIdlJBQ2NSLTg1c1kxX2R2RGZIMHc0OGlaOWxER3dnbWM3UnpOcC1nNVpGWkRhT1o1TGtPdmY4SEZSZ19QT2ppcEE0MGNJTzNDSkcxZWRpcnFQOEVKdkQtc2paYlc3VVk1?oc=5"
-  },
-  {
-   "title": "Nach Pleite zum Jahresabschluss: Forward verlässt den MBC",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeUdZWUpGdkdnMDBFTXIzdGhkTk0tcTg4LUhNemxEcHRFWl9LU0FIeDdKTmtseTMwai1KQWE4cVdHNVRhcWdjZDB2LWNYR2FBSjdwcDJEd1hJTTdRQzYtSFVET3pkcnZTOGJ3VndMeDZBTHQzYjdRbGxDTDA0UWN6RFJjRElFUEJxN3E3eXZTdUlJemhfbVNsUE1LTWlIOXloZmtJVktfM19qVGM?oc=5"
-  },
-  {
-   "title": "Mit der Schlusssirene: München verliert auch gegen Besiktas",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWmc3OHM1VTdmX1FUWDVnc0dJVVVTZURaSTZrRkI0LUhYRmZvZmlaUGctLUZJV1VqN3ZISDRnQVBUOTZ1LUZiYWw4NkNhMExsOC1tWkFtR3VxeXg0Y2VlelRsSm1hdDlKMVVaU0lLMXFkeDAwTEJOVnM3WllOQTJBZEhhNWVha0xxRUlIVU91NUlhUTZ5TE94OA?oc=5"
-  },
-  {
-   "title": "Schindler enttäuscht: \"Das hilft mir heute gar nichts\" | Nach WM-Aus gegen Gilding | Video",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQkpuaEprVjRJV0M4X1hNVUdFZjFBTlU1UGFaTHZJRzF5NUY2U3pqWWhhSURDcmc2V1pDcXNORTFNQWF3UUVYcElOXzB3LXFLQ0hneW96bTgzd2lhZmRhOUp1REhObU0wWTFfdFZ2NWJJenpQTXRndTZiMkJQd2tnSWhBbWo1QWJpTXRsNldpOWJNQQ?oc=5"
-  },
-  {
-   "title": "Dank Watson und Rataj: Ulm verspielt Führung und gewinnt dennoch",
-   "url": "https://www.basketball-world.news/videos/dank-watson-und-rataj-ulm-verspielt-fuehrung-und-gewinnt-dennoch-1285124"
-  },
-  {
-   "title": "Trotz Gala von Mintz und Swope: Skyliners verlieren knapp in Rumänien",
-   "url": "https://www.basketball-world.news/videos/trotz-gala-von-mintz-und-swope-skyliners-verlieren-knapp-in-rumaenien-1285100"
-  },
-  {
-   "title": "Drama in den Schlusssekunden: Bayern gibt Sieg gegen Besiktas aus der Hand",
-   "url": "https://www.basketball-world.news/videos/drama-in-den-schlusssekunden-bayern-gibt-sieg-gegen-besiktas-aus-der-hand-1285128"
-  },
   {
    "title": "\"Acht Ausrufezeichen\": Günther erklärt Eugene Germans Wert für Bayern",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTWc0eFRkMnl5MWpzU2xOUWRUb3JSSEhIdTlBNDVJQWVRQU0ycXZoZlN1RjF5R2JNNHhIcXFVTkF1ZjM1ZlpiQVVjNlFGRFJ1bmVuNUl6bEZ3M3kwa09MdmJyOURDVGs1ckNoVVhkc3JDVWhxX2YxbVAtLUFZSjc2RmN1SFlXMEIwT080UERMTEpJYXZLcEJQRTM5bjlDenhkRVpORl8xZDQ?oc=5"
   },
   {
-   "title": "LeBron mit Triple-Double bei Sixers-Gala - Doncic feiert starkes Comeback im Topspiel",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORkNpTkIwWXcxS3VPeGQ4UkJUWWs4MmlZOWZRbURFZkkteG5RdEU5ODAzQjJfNm5JM3NQc2N5aHU1S0huc2NZNmxLVDBsZUd1NFJ3ZmVLeU9KVUx6STRNUndhRUNDbzVHalMyZmt3aGhQNktyWEZCcjl3NDVGQmlRQThaZkxRRWFlb3JQV0g4NGtYMF81TWlYdThMLTNFLU5XbGhUQXdsdl9Ianh2NU8yeUhKUnhBSy1TYTlnczB4aUdtSm1OS2M4MHM4cXRjUQ?oc=5",
-   "radar": "Atlantic Notes: James, Embiid, Brown, Bilodeau, Celtics",
-   "score": 31
+   "title": "\"Dann werden wir wieder Weltmeister\": Günther glaubt weiter an Theis",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaHdSZU5haFhQQWdRdGVyaGpIc0Z4NGgxandQVDdsbGx5dmNqb1llVTdGMy1yT0pKRG9UQVI3THVrMUUyZUdwci13NzRVZV9UeGJVeUxkTjVxcVU1NHpFVUlVNGdrRF9MSmR0OHcyV2lZQWJEeHBUeWo1ZnAySjZNQmxRVjdobDZNczlEWm1BLVVuOW1QWm1Dcy1HSW9jQUlLN1JWSmItMDR1VlBxU0htcXIzOUFRVkU?oc=5"
   },
   {
-   "title": "\"Für jeden Titelanwärter ein Gewinn\": Lockt LeBron Green zu den 76ers?",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVTFBS1MzOE5TeHNRNjRSOU45MENBci0zSndyOWRnekpBcDZsVXRDRTJXMGliek1paEF0cmE3Sy0tMGl6MEdvdnNDRXVtMTFPZTNDNERBQVg0UFlDVmZZeXZ3c0dFNlQ1YlFSTHFUeTh0NVVMemppeEZjd0RTQzNGS2l6MzBmQU12QllqZG56TlNqUkRTRHJZZW1fR0VmcF9fUTlQZlAwVHV3bzN2SnlUMkktUkJJWERZc1E?oc=5",
-   "radar": "LeBron: Draymond 'adds value' to any title contender",
-   "score": 35
+   "title": "Verlängerung bei Bayern offen: Auch Lyon ist eine realistische Option für Gwinn",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOREpKMFdsaVlSU0FLREJRWTg3OXIxS1BITzdMNWNIVXhVR1VqcDBZSkFiNEFpQ1pydnVjdGdlREFtbDZ5MXJveU9UbWdqaUVFTEd1ZDdVQzFjUXp3NTJONktTc3M0NEsxdEZWNlFacHJSYjc1dmh1MGNic2tlLS1ZZUJYM2F1ZjBpcXk2eDJSbjNIcFJYdVU0TnI5cUF3eWx5MF92MzJoc0FVMGFIZEtCU3NVTTQ1RWV2OVE?oc=5"
+  },
+  {
+   "title": "Mohya dankt seiner Familie - und nennt seinen schärfsten Kritiker",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa1ppRUhOR1BTcXFmV2xtXzdSeW5GckxrR0dzbXM3NVdxWEh3SFhtT2R4Smd6ZnNjS3Z6ODh0T2VGdkZHVE0tYzZ5ZVhQWG9BQWMteTEwb3d5UFkwY1J3MDR4ZWxVdTFybjU4bjkwTXFRWEdWVWVBWWV0YzhhX0NKQm85X1Z5N0s2RHVPemJZNFprQzNSdmUxdmhhSmYyZF9oMUJyMQ?oc=5"
+  },
+  {
+   "title": "\"Spürbarer Impact\": Schüller wechselt auf Leihbasis nach Frankfurt",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcmJFUEtBWU55cHdaSUtHZHZnaThDVC0weXUxc0JnaDNQMFZab2Y4dXJJY1o1V1FGY0NTM0ZfeGF0bGVlSDZjLWFHUURDV0RrUllhMGN0S1pnMXZzY2JEY3JjNDVWLU4xMm14b0JqcWV0dHBRUF82c0Z4bUpMVXRHbFZNTzQ1ZUhUWXA1M2hEeHNGMFl1eWlEYkNuc09RTXBRQnpwSkF3?oc=5"
+  },
+  {
+   "title": "\"Unfinished Business\": Isakov wieder 3x3-Nationaltrainer in Österreich",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSW1NRU5VdVNvcmh1N0lYS3M0RHpYN1ZXdE1pTk5PZElhSmlKZG5TRy00SnEwM3Z4RVFMMVNUSTlRbE5DY2pjbzBZRXp3UnloYnRvTEotTDFPYkt4YVhvT05mZEtPV1hrVkZIZVR0LUNqcFFjQUN5cHFROU50c0xfaW9tV1pOMnotRTdVa2JRbmozT2JGQVlxSExva3MwdnJITXFFRF83SEdySDJGN3Nlb0c0N1hoZGJ4THc?oc=5"
+  },
+  {
+   "title": "NBA - Anthony Davis bekommt bei den Golden State Warriors seine alte Rückennummer 3 zurück",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZ3lPNlR5Tm40aGF3d0FyV3BnNHFKaGVGMTRrM2xZOVduYk9sVGFVZVRFaXFJUFJYN0NoVzh4NWladTdleGdlVnRid0poSkd5eXpfZEt0U3Z3VUFWc0t5dEFzYm0xSDV3RFU5THFXbkRwUUkwNzY0VVllOE1XVGZiWjZxNGdtc1I1dDh4V1VFU3JydHVBTlJfX3VzZTZaajFObFhZRmRQU2t0LVo0eFkzZllqUlV2bUc0ZzhIMEtlNWgyamJwaXpv?oc=5"
+  },
+  {
+   "title": "Zurück zu den Wurzeln: Davis bekommt bei den Warriors seine alte Rückennummer",
+   "url": "https://www.basketball-world.news/artikel/zurueck-zu-den-wurzeln-davis-bekommt-bei-den-warriors-seine-alte-rueckennummer-1285209"
+  },
+  {
+   "title": "Bayern II verliert den Kapitän: Heindl wechselt zur SV Ried",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPT25EMWdWLV9qZDZNR3dPV1ZmX0tsWWtYLWFfdnFSWUJncFNIeFVaeVhja0Z0TTc2QWppdFBQWktpU3FhdTA0d1docE5fd2VBTHRvUDgzYXQzbE1hUkU1YjJaUldfWDRYZFdjRm9XM0RuRURXV0c1MDNfM0YxZzNfUDZvZFF5NVZBN3lUM3BjZThXaVdmeG15Q28yaFRpdw?oc=5"
+  },
+  {
+   "title": "Biathlon-Hoffnung Grotian gibt vorzeitiges Saison-Aus bekannt",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNDFLTEE5MVVDWklVR3VTR2xWM1pLMFJ5Tndwd0I5WDRKXzlSQ3BMME5Ud3JweUtEUm9CTFlpX2lGdjZxMkNfZmdKMUFuQ2I1OEprVi1LeWFuYmluRDQwZk85MzhxYnhKeVdMcTJIWW5Ud3RSWEZKTC16cWNYSHJMSkd2Mk5fcXNSRzhZLWxoYko4U0E0cjJpVjdOREwwZmRG?oc=5"
+  },
+  {
+   "title": "NBA - Neue Ära in Golden State: Wann feiert Anthony Davis sein Warriors-Debüt?",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcW02YjJQdjRWLXpOZk5hbnQ5bkxhM0VwMk5VN2IxMkIyV3l6cHh4emJabnY5cWVpNE9UZXYwZmVESWJZVnlvcGhlRlVZNnJIN2V3eFRjUTJpNUFsMDlXTHZIcVVLUGJuUGlTZFlZUTNsT0FVUDhWLWhXcUhvTEVmYXNETy1fUHdDNUpYcExub1hPVUZoSTE1VWhTWEx3b0JYTEZpYnRobmN5ZWFGREgwVzZlR28?oc=5",
+   "radar": "‘(Stephen) Curry Has a 6’10+ Teammate!!!’ ‘Its Ring Season’ – Warriors Fans Hyped as Anthony Davis Trade Becomes Official",
+   "score": 28
+  },
+  {
+   "title": "Neue Ära in Golden State: Wann feiert Davis sein Warriors-Debüt?",
+   "url": "https://www.basketball-world.news/artikel/neue-aera-in-golden-state-wann-feiert-davis-sein-warriors-debuet-1285139",
+   "radar": "‘(Stephen) Curry Has a 6’10+ Teammate!!!’ ‘Its Ring Season’ – Warriors Fans Hyped as Anthony Davis Trade Becomes Official",
+   "score": 28
+  },
+  {
+   "title": "Kroos steigt aus der Icon League aus - Neues Format ab 2027",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ2Q2LVVBRTQ3SEJOVTdVblpPUldzN3dQUWRBbm40WWFKVXNkZjZJM1Jvby1zSUQ3Q2l0VEluM3Y3TG51YmxjcldreGg1SHVNblRIUzdDYnZxM1NmRnNpS1N6VEZ5eGlxMHZKSWpMWHVmOGJhbFZydVI1NVlteXVVbFRadXJIRERTNW9OeEZVVVFzeGpmdFFkSzR2NA?oc=5",
+   "radar": "Icon League: Toni Kroos steigt aus! Neuer Plan mit Dennis Schröder",
+   "score": 34
+  },
+  {
+   "title": "Icon League - Dennis Schröder nach Ausstieg von Toni Kroos offenbar in Zukunftspläne eingebunden",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSGZsbHN2Vld2czlPLUdUZnIxd1pST0VCUkZvTzR4N25KTzBHUmFNSUlIQTZPTHpPczN5ZmlZeFNtMjVlWWN0cEc4TWZHTlFIcVRHSlRwdU8zb3lZUjVhUmQ5Wm56R0c5aklWUWpMZWZlMkI2Z0txVHNxcTlQM2R3blZvenVnRThrRHdMR3FfS2hHVXU3RDRack1fREk3NDJlaHFpY2pPdnZWNEhUNFdIUjBuWUc4VVZDeFRaUjN4QWRodWlVbXUtYlZBaw?oc=5",
+   "radar": "Icon League: Toni Kroos steigt aus! Neuer Plan mit Dennis Schröder",
+   "score": 34
+  },
+  {
+   "title": "Nach Kroos-Ausstieg: Schröder offenbar an Übernahme der Icon League interessiert",
+   "url": "https://www.basketball-world.news/artikel/nach-kroos-ausstieg-schroeder-offenbar-an-uebernahme-der-icon-league-interessiert-1285210",
+   "radar": "Icon League: Toni Kroos steigt aus! Neuer Plan mit Dennis Schröder",
+   "score": 34
+  },
+  {
+   "title": "NBA - Isaiah Hartenstein erklärt Dreier-Boom bei den Oklahoma City Thunder mit einer App",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWE13VkY2ZUQ1U0ZDS0VFdnZ4Tkc1WGlHNVNzTjhKNUN6eHBFUm00elZmZnRwbWw2TUtsSXhacTZtNGJ1aGliMS11VFRvUF96cWNoNFRXNmQ3WlgtSEFqQ0E5Mkk4TmhsOXVfNVFrUmtCRy1TRXlCTlhPSk91SjZpSWZNX3ZRREtqWTUzWjBNT19oUmY3UmIwaGdpM0JRUVViVHNZUERuTTZRczRuYmMyZnRUYmVweDlLSjUxUHhSbVlQbGRDdWc?oc=5",
+   "radar": "Mark Daigneault Says Isaiah Hartenstein's 3 Point Shooting Is No Fluke",
+   "score": 34
+  },
+  {
+   "title": "EuroCup - Omer Yurtseven wechselt zu PAOK Thessaloniki: Vertrag bis 2029 beim Team von Andrea Trinchieri",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOVUyR2RjLUdGMzl4N211bVVQNHpiWDVqc0dwWmZVYWRILUNabTU0aERya3N1Z1VSOXh1Zjg1ZWxvRXBCcTFQb0x6eUt4NUJ6RGg2LVJrT1Z2UnVZX0MxSjBmVHdRczhlR3Rka0NhNFBMUVdwY09JWldaVU9oUnVhamRSaFZORmE3Vm1KaVhDcmpXWlFnWXVWTkVxbTB0WGtyRXcyTUg1eVBkOWtlRWZTRTVVQWczb0JMMmJvVA?oc=5",
+   "radar": "Former Houston Rockets center officially signs with PAOK",
+   "score": 28
+  },
+  {
+   "title": "Nach 0/30-Durststrecke bei OKC: Hartenstein erklärt Dreier-Boom mit einer App",
+   "url": "https://www.basketball-world.news/artikel/nach-0-30-durststrecke-bei-okc-hartenstein-erklaert-dreier-boom-mit-einer-app-1285245",
+   "radar": "Mark Daigneault Says Isaiah Hartenstein's 3 Point Shooting Is No Fluke",
+   "score": 34
+  },
+  {
+   "title": "Basketball - Boulazac Basket Dordogne trennt sich von Ex-NBA-Profi Patrick Beverley",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWUF1THpXUWZQRXdGNkNPdEdqM3A2a0dEU3czRlVsd0Y5c3QxSTZDUDNVV0VBTUFtLXdCRmJxZ1lOVFNxMjNVWm84MzZ6VmVyNE1xU3NRNmRDeWtGV05MdG1LTXFqYTByb2RaNldTSDJLcm5DRXpEa0gzSUduVTcxZ1ktSWtRZGtCbG9kNFd1YjAyRWNpWmxmVDdVNnFFZkY0M3RILVQzNE56cFI0bDcyUHY0OHZLMUZUV21NczA4aFE5cXpsZkkwVlNLZw?oc=5",
+   "radar": "Former Lakers guard leaves French club after just four months",
+   "score": 34
+  },
+  {
+   "title": "Verstärkung für Trinchieri-Team: PAOK verpflichtet Yurtseven bis 2029",
+   "url": "https://www.basketball-world.news/artikel/verstaerkung-fuer-trinchieri-team-paok-verpflichtet-yurtseven-bis-2029-1285220",
+   "radar": "Former Houston Rockets center officially signs with PAOK",
+   "score": 28
+  },
+  {
+   "title": "Scharfe Worte zur Trennung: Beverley muss Dordogne nach nur vier Monaten verlassen",
+   "url": "https://www.basketball-world.news/artikel/scharfe-worte-zur-trennung-beverley-muss-dordogne-nach-nur-vier-monaten-verlassen-1285244",
+   "radar": "Former Lakers guard leaves French club after just four months",
+   "score": 34
   }
  ],
  "hints": [
-  "Das Radar ist stark NBA-lastig und hatte keinen einzigen Treffer zu den Europapokal-Abenden deutscher Klubs: Bayern gegen Besiktas, Ulm gegen Panevezys und Skyliners in Cluj fehlen komplett, ebenso Bayern-Nachdrehs wie Günthers Aussagen zu ",
-  "Auch EuroLeague-Topspiele mit deutscher Beteiligung (Fenerbahce gegen Panathinaikos mit Bonga) und Personalien wie Fiebichs Wechsel zu Fenerbahce oder der Forward-Abgang beim MBC wurden trotz vorhandener Namens- und Klub-Suchanfragen nicht ",
-  "Bei NBA-Themen fehlte nur Draymond Greens eigene Reaktion und die Frage, wohin er nicht wechseln darf; ansonsten deckt das Radar die NBA gut ab.",
-  "Achtung: Der Schlagzeilen-Feed enthält viel Fremdmaterial (Fußball, Eishockey, Darts, NFL, Datenseiten), das bei der Trefferquote nicht als Radar-Lücke gewertet werden sollte."
+  "Das Radar deckt die NBA- und Transferthemen fast vollständig ab. Bei den Basketball-Meldungen fehlt nur wenig.",
+  "Es fehlen Experten-Interviews mit Per Günther zu Bayern (Eugene German) und zur Nationalmannschaft (Theis). Solche Aussagen stammen meist aus TV- oder Podcast-Formaten wie MagentaSport.",
+  "Österreichischer Basketball abseits der Profiligen fehlt, belegt durch die verpasste Meldung zu Isakov als 3x3-Nationaltrainer.",
+  "Kleinere NBA-Nebenmeldungen zum Davis-Trade fehlen, etwa die Rückennummer 3 bei den Warriors. Mehrere verpasste Schlagzeilen (Gwinn, Schüller, Heindl, Grotian, Mohya) betreffen gar keinen Basketball und sind für das Radar irrelevant."
  ],
  "added": {
   "queries": [
-   "(EuroCup OR EuroLeague) (Ulm OR Skyliners OR Chemnitz OR Bayern) when:2d",
-   "site:magentasport.de basketball when:2d",
-   "\"Draymond Green\" (reacts OR farewell OR Warriors exit OR restriction) when:1d"
+   "\"Per Günther\" (Bayern OR Theis OR Nationalmannschaft) when:3d",
+   "Österreich Basketball (3x3 OR Nationalteam OR Nationaltrainer) when:3d",
+   "\"Anthony Davis\" Warriors (jersey OR \"No. 3\" OR debut) when:2d"
   ],
-  "people": {}
+  "people": {
+   "Günther": 20
+  }
  },
  "queries": [
-  {
-   "q": "(\"Kyrie Irving\" trade OR VanVleet NBPA OR Kawhi Clippers NBA) when:2d",
-   "lang": "en",
-   "day": "2026-12-23"
-  },
-  {
-   "q": "Basketball (trennt OR verpflichtet OR holt OR Geschäftsführer) BBL when:2d",
-   "lang": "de",
-   "day": "2026-12-24"
-  },
-  {
-   "q": "(Hainer OR Gavel) \"FC Bayern\" Basketball when:2d",
-   "lang": "de",
-   "day": "2026-12-24"
-  },
   {
    "q": "Bucks Horst (GM OR fired OR parts ways) when:2d",
    "lang": "en",
@@ -265,6 +242,21 @@
    "q": "\"Draymond Green\" (reacts OR farewell OR Warriors exit OR restriction) when:1d",
    "lang": "en",
    "day": "2026-12-31"
+  },
+  {
+   "q": "\"Per Günther\" (Bayern OR Theis OR Nationalmannschaft) when:3d",
+   "lang": "de",
+   "day": "2027-01-01"
+  },
+  {
+   "q": "Österreich Basketball (3x3 OR Nationalteam OR Nationaltrainer) when:3d",
+   "lang": "de",
+   "day": "2027-01-01"
+  },
+  {
+   "q": "\"Anthony Davis\" Warriors (jersey OR \"No. 3\" OR debut) when:2d",
+   "lang": "en",
+   "day": "2027-01-01"
   }
  ],
  "people": {
@@ -279,7 +271,8 @@
   "Herbert Hainer": 25,
   "Srdjan Klaric": 15,
   "Gordon Herbert": 25,
-  "Matthias Zollner": 20
+  "Matthias Zollner": 20,
+  "Günther": 20
  },
  "history": [
   {
@@ -473,6 +466,14 @@
    "weit_unten": 2,
    "verpasst": 26,
    "eigenformat": 117
+  },
+  {
+   "day": "2027-01-01",
+   "eigene": 83,
+   "getroffen": 6,
+   "weit_unten": 11,
+   "verpasst": 10,
+   "eigenformat": 56
   }
  ]
 }
