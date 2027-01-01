@@ -1,26 +1,5 @@
 [
 {
-"id": "2baa55b39f",
-"t": "2026-12-10T22:03:00.192503+00:00",
-"title": "Olimpia Milano claim fifth consecutive win by defeating Bayern Munich",
-"bbw": "Euroleague - Auflösungserscheinungen gegen Olimpia Mailand: Krise des FC Bayern Basketball verschärft sich",
-"feat": [
-"comp:EuroLeague",
-"type:Spiel",
-"src:Sportando",
-"ger:Bayern Munich"
-],
-"parts": {
-"G": 30,
-"K": 11,
-"T": 8,
-"S": 0,
-"Q": 7,
-"C": 0
-},
-"score": 25
-},
-{
 "id": "c0e3d06946",
 "t": "2026-12-10T22:23:16.466163+00:00",
 "title": "Scariolo reportedly signs with Hapoel Tel Aviv as Itoudis coaches his final game",
@@ -31786,5 +31765,27 @@
 "C": 0
 },
 "score": 36
+},
+{
+"id": "87102553d7",
+"t": "2027-01-01T09:24:57.922530+00:00",
+"title": "Anthony Davis, Draymond Green Trade Finalized After Warriors, Wizards Reportedly Eyed 3-Team Deal",
+"bbw": "Neue Ära in Golden State: Wann feiert Davis sein Warriors-Debüt?",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Bleacher Report",
+"ger:Moritz Wagner",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 34,
+"K": 15,
+"T": 12,
+"S": 8,
+"Q": 7,
+"C": 15
+},
+"score": 49
 }
 ]
