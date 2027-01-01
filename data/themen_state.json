@@ -7663,7 +7663,7 @@
 "title": "Nicht nur basketball-world als App mit Live-Ticker und Push-Nachrichten",
 "datum": "2027-01-01",
 "typ": "Article",
-"text": "Seit einigen Tagen ist die App von basketball-world verfügbar und auch die anderen kicker sportwelten haben einen neuen Kanal erhalten: Wie im Basketball sind nun in Handball, Football und Eishockey ebenfalls News und Live-Tickern zu Vereinen oder Wettbewerben gezielt via Push-Mitteilung abonnierbar"
+"text": "Seit einigen Tagen ist die App von basketball-world verfügbar und auch die anderen kicker sportwelten haben einen neuen Kanal erhalten: Wie im Basketball sind nun in Handball, Football und Eishockey ebenfalls News, Ergebnisse und Live-Ticker zu Vereinen oder Wettbewerben gezielt via Push-Mitteilung "
 }
 ],
 "spiele": {
@@ -8751,6 +8751,14 @@
 "comp": "NCAA",
 "team": "Radford Highlanders",
 "text": "14 Pkt, 4 Reb, 1 Ast, 5/11 FG, 2/6 Dreier in 28 Min."
+},
+"espn-mens-college-basketball-401924033": {
+"datum": "2027-01-01",
+"gs": -0.7,
+"pts": 0,
+"comp": "NCAA",
+"team": "Radford Highlanders",
+"text": "0 Pkt, 1 Reb, 0 Ast, 0/0 FG in 4 Min."
 }
 },
 "Davi Remagen": {
@@ -10812,7 +10820,8 @@
 "Suspension": {
 "2026-12-20": 1,
 "2026-12-21": 1,
-"2026-12-23": 8
+"2026-12-23": 8,
+"2027-01-01": 1
 },
 "Telekom Baskets": {
 "2026-12-11": 2,

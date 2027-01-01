@@ -1,45 +1,5 @@
 [
 {
-"id": "0f88a4d822",
-"t": "2026-12-11T14:59:57.888506+00:00",
-"title": "Trey Murphy gives the Nets a legitimate building block entering his prime",
-"bbw": "NBA Trade: New Orleans schnappt sich Porter Jr. von den Nets",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:The Athletic"
-],
-"parts": {
-"G": 8,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 10,
-"C": 15
-},
-"score": 52
-},
-{
-"id": "db9424094b",
-"t": "2026-12-11T15:35:59.014059+00:00",
-"title": "More Notes On Pelicans/Nets Trade",
-"bbw": "NBA Trade: New Orleans schnappt sich Porter Jr. von den Nets",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Hoops Rumors"
-],
-"parts": {
-"G": 8,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 7,
-"C": 6
-},
-"score": 29
-},
-{
 "id": "b16bf4c7cb",
 "t": "2026-12-11T15:35:59.014059+00:00",
 "title": "Tomas Masiulis claims Zalgiris deserve boos from fans after Baskonia loss",
@@ -31789,5 +31749,48 @@
 "C": 0
 },
 "score": 17
+},
+{
+"id": "89b8021332",
+"t": "2027-01-01T21:09:06.040656+00:00",
+"title": "Warriors introduce Anthony Davis, who is expected to debut Saturday vs. Nets",
+"bbw": "Golden State Warriors traden viermaligen Champion Green für Davis",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Athletic",
+"ger:Moritz Wagner",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 34,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 10,
+"C": 15
+},
+"score": 87
+},
+{
+"id": "f90c2e3d6e",
+"t": "2027-01-01T21:09:06.040656+00:00",
+"title": "Anthony Davis willing to cover multiple roles for Golden State: 'Anything to win games'",
+"bbw": "Neue Ära in Golden State: Wann feiert Davis sein Warriors-Debüt?",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:BasketNews.com",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 8,
+"S": 8,
+"Q": 8,
+"C": 0
+},
+"score": 27
 }
 ]
