@@ -1,25 +1,5 @@
 [
 {
-"id": "c60991fcdf",
-"t": "2026-12-11T04:20:30.410363+00:00",
-"title": "And-Ones: Beasley, E. Davis, Inside The NBA, More",
-"bbw": "Wettbetrug in der NBA: Malik Beasley gesteht vor US-Gericht",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Hoops Rumors"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 7,
-"C": 15
-},
-"score": 45
-},
-{
 "id": "c73746b5c0",
 "t": "2026-12-11T05:19:03.954582+00:00",
 "title": "Silver sets NBA Europe qualifiers, addresses EuroLeague: “Never been commercial success”",
@@ -31790,5 +31770,26 @@
 "C": 6
 },
 "score": 53
+},
+{
+"id": "1952c59fa8",
+"t": "2027-01-01T12:46:07.677577+00:00",
+"title": "Patrick Baldwin Jr. completes midseason switch to Tony Parker’s ASVEL",
+"bbw": "EuroLeague: Ex-Warriors-Draftpick Baldwin verlässt Roter Stern",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:Eurohoops",
+"star:Tony Parker"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 4,
+"S": 7,
+"Q": 8,
+"C": 6
+},
+"score": 17
 }
 ]
