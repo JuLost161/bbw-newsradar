@@ -1,68 +1,5 @@
 [
 {
-"id": "82fdd8e7c0",
-"t": "2026-12-11T07:46:07.791405+00:00",
-"title": "Franz Wagner gets the basket plus the foul",
-"bbw": "Orlando Magic - Gala von Neuzugang reicht nicht: Siegesserie reißt gegen die Bulls",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:ESPN",
-"ger:Franz Wagner"
-],
-"parts": {
-"G": 40,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 9,
-"C": 15
-},
-"score": 63
-},
-{
-"id": "4e09f56d62",
-"t": "2026-12-11T07:46:07.791405+00:00",
-"title": "Kenny Atkinson holds long Cavs teem meeting after 50-point loss vs. Miami Heat",
-"bbw": "\"Müssen alles hinterfragen\": Cavs kündigen große Veränderungen nach Debakel an",
-"feat": [
-"comp:NBA",
-"type:Spiel",
-"src:BasketNews.com"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 8,
-"S": 0,
-"Q": 8,
-"C": 10
-},
-"score": 38
-},
-{
-"id": "94ed7af84a",
-"t": "2026-12-11T07:46:07.791405+00:00",
-"title": "Jokic sends message amid growing Nuggets frustration: “I’m not a loser”",
-"bbw": "\"Das sind Ausreden\": Jokic spricht Klartext über Nuggets-Probleme",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Eurohoops",
-"star:Jokic",
-"star:Jokić"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 10,
-"Q": 8,
-"C": 0
-},
-"score": 37
-},
-{
 "id": "ff0abe1e52",
 "t": "2026-12-11T07:46:07.791405+00:00",
 "title": "Nikola Jokic admits Nuggets still have no answers",
@@ -31793,5 +31730,66 @@
 "C": 15
 },
 "score": 32
+},
+{
+"id": "efcf87919a",
+"t": "2027-01-01T14:39:45.195931+00:00",
+"title": "Paolo Galbiati has been officially announced as Barça’s head coach",
+"bbw": "Nächster Trainerwechsel: Barcelona trennt sich von Doncic-Coach",
+"feat": [
+"comp:EuroLeague",
+"type:Transfer offiziell",
+"src:Eurohoops"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 20,
+"S": 0,
+"Q": 8,
+"C": 15
+},
+"score": 55
+},
+{
+"id": "fe8e5fd94b",
+"t": "2027-01-01T14:39:45.195931+00:00",
+"title": "Kristaps Porzingis to give away his $20M in buyout with Wizards",
+"bbw": "Porzingis vor Buyout bei den Wizards",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Eurohoops"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 15
+},
+"score": 49
+},
+{
+"id": "df79a2bc8e",
+"t": "2027-01-01T14:39:45.195931+00:00",
+"title": "Draymond Green remains with Wizards for now as Anthony Davis trade is finalized",
+"bbw": "Davis-Trade nun offiziell: Das sind die Parameter des Blockbuster-Deals",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Athletic",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 10,
+"C": 15
+},
+"score": 38
 }
 ]
