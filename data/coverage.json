@@ -1,26 +1,5 @@
 [
 {
-"id": "09fb39f986",
-"t": "2026-12-11T12:56:42.916739+00:00",
-"title": "Zaire, il figlio di Dwyane Wade, leggenda di Miami, è accusato di tentato omicidio",
-"bbw": "Sohn von NBA-Legende Dwyane Wade wegen versuchten Mordes angeklagt",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:La Gazzetta dello Sport",
-"star:Dwyane Wade"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 7,
-"Q": 4,
-"C": 6
-},
-"score": 26
-},
-{
 "id": "8e5b44e2cd",
 "t": "2026-12-11T13:15:47.949820+00:00",
 "title": "Versuchter Mord! Sohn von Dwyane Wade angeklagt",
@@ -31788,5 +31767,27 @@
 "C": 0
 },
 "score": 27
+},
+{
+"id": "c04b38cb38",
+"t": "2027-01-01T18:21:19.729577+00:00",
+"title": "Magic's Tristan da Silva: Continues double-digit scoring streak",
+"bbw": "NBA - Orlando Magic mit Tristan da Silva brandheiß von draußen - Denver Nuggets revanchieren sich gegen Minnesota",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:CBS Sports",
+"ger:Tristan da Silva",
+"ger:da Silva"
+],
+"parts": {
+"G": 34,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 6
+},
+"score": 35
 }
 ]
