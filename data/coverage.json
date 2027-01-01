@@ -1,26 +1,5 @@
 [
 {
-"id": "4bdf490387",
-"t": "2026-12-10T18:28:00.368926+00:00",
-"title": "Anthony Davis Trade Rumors: Warriors, Hawks & Raptors Emerge As Top Suitors",
-"bbw": "NBA - Nächster Interessent für Anthony Davis: Neues Team bringt sich wohl in Stellung",
-"feat": [
-"comp:NBA",
-"type:Gerücht",
-"src:Stadium Rant",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 12,
-"S": 8,
-"Q": 4,
-"C": 15
-},
-"score": 26
-},
-{
 "id": "5734fc33f3",
 "t": "2026-12-10T18:47:27.452623+00:00",
 "title": "Keldon Johnson OUT, Wemby and Harper Could Miss Spurs' NBA Cup Final",
@@ -31783,5 +31762,26 @@
 "C": 0
 },
 "score": 29
+},
+{
+"id": "71fb72a331",
+"t": "2027-01-01T05:22:54.115214+00:00",
+"title": "Anthony Davis attends Warriors game as he awaits blockbuster trade's completion",
+"bbw": "Neue Ära in Golden State: Wann feiert Davis sein Warriors-Debüt?",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Athletic",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 10,
+"C": 15
+},
+"score": 52
 }
 ]
