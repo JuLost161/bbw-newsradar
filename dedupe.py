@@ -5,8 +5,9 @@ Monday against New Orleans“ sind dieselbe Geschichte, teilen aber kaum Wörter
 Sobald neue Themen auftauchen, prüft Claude (Abo oder API, siehe llm.py) alle aktuellen Schlagzeilen und nennt
 Gruppen, die über dasselbe Ereignis berichten. Die Gruppen werden in .cache/dupes.json gemerkt und bei jedem Lauf
 angewendet; ohne neue Themen entsteht keine Anfrage.
+Das geschieht vor dem KI-Urteil (merge, obere 140 Themen). Die fertige Liste prüft danach endpruefung() noch einmal.
 """
-import json, os
+import json, os, re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 CACHE = os.path.join(HERE, ".cache", "dupes.json")
@@ -73,6 +74,7 @@ def merge(out, rescore):
             status["hinweis"] = "kein Claude-Zugang"
     os.makedirs(os.path.dirname(CACHE), exist_ok=True)
     json.dump(db, open(CACHE, "w", encoding="utf-8"))
+    rang = lambda x: (bool((x.get("fb") or {}).get("grade") or (x.get("fb") or {}).get("done")), x["score"])  # benotete Karten bleiben die Leitkarte
     # Gruppen anwenden (auch über Läufe hinweg: zwei ids derselben gespeicherten Gruppe gehören zusammen)
     parent = {}
     def find(a):
@@ -89,18 +91,18 @@ def merge(out, rescore):
         by_root.setdefault(find(x["id"]), []).append(x)
     # Jede Zusammenführung paarweise bestätigen lassen: Alte Gruppen können über Ketten fremde Themen verbinden
     groups = [g for g in by_root.values() if len(g) > 1]
-    pc, pst = check_pairs([(l["title"], x["title"]) for g in groups for l in [max(g, key=lambda x: x["score"])] for x in g if x is not l])
+    pc, pst = check_pairs([(l["title"], x["title"]) for g in groups for l in [max(g, key=rang)] for x in g if x is not l])
     status["paarpruefung"] = pst
     split_items = []
     for root, g in list(by_root.items()):
         if len(g) < 2: continue
-        lead = max(g, key=lambda x: x["score"])
+        lead = max(g, key=rang)
         keep = [x for x in g if x is lead or pc.get(_pkey(lead["title"], x["title"])) is True]
         split_items += [[x] for x in g if all(x is not k for k in keep)]
         by_root[root] = keep
     merged, dropped, alias = [], 0, {}
     for items in list(by_root.values()) + split_items:
-        lead = max(items, key=lambda x: x["score"])
+        lead = max(items, key=rang)
         for x in items:
             if x is lead:
                 continue
@@ -122,6 +124,19 @@ def merge(out, rescore):
     return merged, status
 
 
+def _juengste(x):
+    return max([s["time"] for s in x["sources"]] or [x["time"]])
+
+
+def _als_update(lead, x):
+    """Hängt Karte x als Update (oder „Vorher“) an lead; eigene Updates von x wandern mit."""
+    ups = (lead.get("updates") or []) + [{"id": x["id"], "title": x["title"], "aiTitle": x.get("aiTitle"), "source": x["source"], "link": x["link"], "time": _juengste(x)}]
+    ups += [u for u in x.get("updates") or [] if u["id"] not in {lead["id"]} | {v["id"] for v in ups}]
+    lead["updates"] = sorted(ups, key=lambda u: u["time"], reverse=True)[:6]
+    lead["newestH"] = min(lead["newestH"], x["newestH"])
+    lead["hinweis"] = sorted(set(lead.get("hinweis") or []) | set(x.get("hinweis") or [])) or None
+
+
 def attach_updates(items, chains, alias):
     """Fortsetzungen einer Geschichte erscheinen als Update auf einer Karte statt als eigene Karte.
     Jedes Thema gehört höchstens zu einer (der jüngsten) Fortsetzungsgruppe, damit alte Gruppen keine Ketten bilden.
@@ -138,17 +153,149 @@ def attach_updates(items, chains, alias):
     for ids in groups:
         g = [pos[i] for i in ids]
         lead = max(g, key=lambda x: x["score"])
-        ups = lead.setdefault("updates", [])
         for x in g:
-            if x is lead: continue
-            t = max(s["time"] for s in x["sources"]) if x["sources"] else x["time"]
-            ups.append({"id": x["id"], "title": x["title"], "aiTitle": x.get("aiTitle"), "source": x["source"], "link": x["link"], "time": t})
-            lead["newestH"] = min(lead["newestH"], x["newestH"])
-            lead["hinweis"] = sorted(set(lead.get("hinweis") or []) | set(x.get("hinweis") or [])) or None
+            if x is lead or lead.get("covered") and not x.get("covered") and (x.get("firstSeenH") or 0) < (lead.get("firstSeenH") or 0): continue
+            _als_update(lead, x)  # neue Entwicklung zu einem schon umgesetzten Thema bleibt eigene Karte
             gone.add(x["id"]); n += 1
-        ups.sort(key=lambda u: u["time"], reverse=True)
-        del ups[6:]
     return [x for x in items if x["id"] not in gone], n
+
+
+END_CACHE = os.path.join(HERE, ".cache", "endpruefung.json")  # {"paare": {"id|id": {"u": doppelt/stand/verschieden, "n": wie oft geprüft}}, "weg": [ids]}
+MAX_PAARE = 250  # je Lauf, der Rest folgt im nächsten
+END_SYSTEM = """Du prüfst die fertige Kartenliste eines Basketball-Newsradars. Eine deutsche Redaktion sieht jede Karte einzeln und soll nichts doppelt lesen.
+Du bekommst Karten (nr, original = Schlagzeilen der Quellen, deutsch = deutscher KI-Titel, kurz = Zusammenfassung, stand = Zeit der jüngsten Quelle)
+und Paare „a-b“, die Namen oder Wörter teilen. Entscheide für jedes Paar:
+- „doppelt“: Beide Karten melden dieselbe konkrete Nachricht: dasselbe Ereignis, dieselbe Aussage, denselben Insider-Bericht, dasselbe Foto oder Video.
+  Auch wenn eine Karte ein Detail mehr nennt, aus Sicht des anderen Teams schreibt, in einer anderen Sprache erscheint oder den Namen in der
+  Originalschlagzeile verschweigt („Former Lakers guard leaves French club“) – dann hilft der deutsche Titel.
+- „stand“: Dieselbe Geschichte, aber eine Karte zeigt nur einen älteren oder neueren Schritt (erst „MRT angekündigt“, dann „fällt zwei Wochen aus“;
+  erst „Trade steht bevor“, dann „Trade perfekt“; erst „Entscheidung offen“, dann „Nachfolger vor Einigung“).
+- „verschieden“: alles andere. Insbesondere derselbe Spieler oder dasselbe Team mit einem anderen Thema, verschiedene Spiele, verschiedene Verletzungen,
+  eine eigenständige Aussage, Reaktion, Analyse oder Meinung neben der Nachricht, zwei verschiedene Aussagen derselben Person.
+Der Originaltitel zählt mehr als der deutsche Titel: Der kann den Anlass statt des eigentlichen Themas nennen. Lobt z. B. ein Trainer eine Aktion aus
+einem Spiel, ist das eine eigene Nachricht neben dem Rekord aus demselben Spiel; zwei Karten mit demselben Lob sind dagegen doppelt.
+Sammelmeldungen mit mehreren eigenen Nachrichten („Notes“, „And-Ones“, „Roundup“) sind nie doppelt zu einer Einzelmeldung: „verschieden“.
+Ein Überblick über eine NBA-Nacht ist nur dann doppelt, wenn seine Schlagzeile dieselbe Leistung nach vorn stellt wie die andere Karte.
+Im Zweifel „verschieden“.
+Gib nur die Paare der Arten „doppelt“ und „stand“ zurück, genau so geschrieben wie in der Eingabe. Nicht genannte Paare gelten als „verschieden“."""
+END_SCHEMA = {"type": "object", "properties": {"doppelt": {"type": "array", "items": {"type": "string"}},
+              "stand": {"type": "array", "items": {"type": "string"}}}, "required": ["doppelt", "stand"], "additionalProperties": False}
+
+
+def endpruefung(items, merkmale, rescore, marke=lambda i: None, gestrichene=()):
+    """Zweite Doppelungsprüfung auf der fertigen Liste. merge() sieht nur die oberen 140 Themen vor dem KI-Urteil; danach rücken
+    andere nach, und erst jetzt gibt es deutsche Titel, die auch Schlagzeilen ohne Namen vergleichbar machen.
+    merkmale(x) -> (Namen, Wörter der Originaltitel, Wörter aus deutschem Titel und Zusammenfassung); marke(id) -> Note/Streichung der Redaktion;
+    gestrichene = von der Redaktion gestrichene Karten, nur zum Vergleichen: Ihre Doppelten sollen nicht neu auftauchen.
+    Nur Paare mit gemeinsamem Namen und weiteren gemeinsamen Wörtern gehen an Claude, jedes Ergebnis wird gespeichert
+    („verschieden“ wird einmal nachgeprüft). Doppelte werden eine Karte, ältere oder neuere Stände ein Update darauf."""
+    try:
+        db = json.load(open(END_CACHE, encoding="utf-8"))
+    except Exception:
+        db = {}
+    cache, zuletzt = db.get("paare") or {}, set(db.get("weg") or [])  # weg: im letzten Lauf in einer anderen Karte aufgegangen
+    key = lambda x, y: "|".join(sorted((x["id"], y["id"])))
+    karten_neu, items = items, list(items) + list(gestrichene)
+    M = [merkmale(x) for x in items]
+    paare = [(i, j) for i in range(len(karten_neu)) for j in range(i + 1, len(items))
+             if M[i][0] & M[j][0] and (len(M[i][1] & M[j][1]) >= 2 or len(M[i][2] & M[j][2]) >= 3)]
+    c = lambda p: cache.get(key(items[p[0]], items[p[1]])) or {}
+    offen = [p for p in paare if not c(p) or c(p)["u"] == "verschieden" and c(p)["n"] < 2]
+    todo = sorted(offen, key=lambda p: (bool(c(p)), p[1]))[:MAX_PAARE]  # erst die nie geprüften, darunter die oberen Karten
+    status = {"paare": len(paare), "geprueft": len(todo), "offen": len(offen) - len(todo)}
+    if todo:
+        import llm
+        if llm.available():
+            karten = [{"nr": n + 1, "original": [items[n]["title"]] + [s["title"] for s in items[n]["sources"] if s["title"] != items[n]["title"]][:2],
+                       "deutsch": items[n].get("aiTitle") or "", "kurz": (items[n].get("summary") or "")[:220],
+                       "stand": _juengste(items[n])[:16]} for n in sorted({n for p in todo for n in p})]
+            try:
+                data = llm.ask_json(END_SYSTEM, json.dumps({"karten": karten, "paare": ["%d-%d" % (i + 1, j + 1) for i, j in todo]}, ensure_ascii=False),
+                                    END_SCHEMA, model=llm.MODEL_FAST)
+                unklar = set()
+                def lesen(L):
+                    if not isinstance(L, list): raise RuntimeError("Antwort in falscher Form")
+                    out = set()
+                    for t in map(str, L):
+                        z = re.findall(r"\d+", t)
+                        m = re.match(r"\s*(\d+)\s*[-–]\s*(\d+)\s*[^\d\s–-]", t)
+                        if len(z) == 2 or m: out.add(tuple(sorted(int(n) - 1 for n in (z if len(z) == 2 else m.groups()))))
+                        else: unklar.update(int(n) - 1 for n in z)
+                    return out
+                dop, sta = lesen(data["doppelt"]), lesen(data["stand"])  # fehlt ein Feld, gilt die Antwort als Fehler und wird nicht gespeichert
+                if (data["doppelt"] or data["stand"]) and not (dop | sta) & set(todo):
+                    raise RuntimeError("Antwort passt zu keinem gefragten Paar")
+                for p in todo:
+                    if p not in dop | sta and set(p) <= unklar: continue  # unlesbarer Eintrag zu diesen Karten: nächstes Mal neu fragen
+                    k = key(items[p[0]], items[p[1]])
+                    cache[k] = {"u": "doppelt" if p in dop else "stand" if p in sta else "verschieden", "n": (cache.get(k) or {}).get("n", 0) + 1}
+            except Exception as e:
+                status["fehler"] = str(e)[:120]
+        else:
+            status["hinweis"] = "kein Claude-Zugang"
+    fb = lambda x: x.get("fb") or {}
+    bewertet = lambda x: bool(fb(x).get("grade") or fb(x).get("done"))
+    partner = {}  # gespeicherte Urteile gelten auch, wenn ein neuer deutscher Titel das Paar aus der Vorauswahl wirft
+    for k, v in cache.items():
+        if v["u"] != "verschieden":
+            a, b = k.split("|")
+            partner.setdefault(a, {})[b] = partner.setdefault(b, {})[a] = v["u"]
+    urteil = lambda x, y: (partner.get(x["id"]) or {}).get(y["id"])
+    # Gestrichen gilt für die Nachricht: Das Doppel einer gestrichenen Karte kommt nicht als neue Karte zurück
+    # (außer an ihm hängt schon eine neuere Entwicklung).
+    beginn = {x["id"]: -(x.get("firstSeenH") or 0) for x in items}  # vor dem Zusammenlegen: Wann begann die Nachricht? (größer = später)
+    neuer = lambda x, y: beginn[x["id"]] > beginn[y["id"]]
+    entw = {x["id"]: any(u["time"] > _juengste(x) for u in x.get("updates") or []) for x in items}  # trägt schon eine neuere Entwicklung
+    erledigt = lambda x: bewertet(x) or bool(x.get("covered"))
+    weg_red = {x["id"] for x in gestrichene}
+    gestrichen = {x["id"] for x in karten_neu if not bewertet(x) and not entw[x["id"]] and any(
+        v == "doppelt" and (i in weg_red or (marke(i) or {}).get("removed")) for i, v in (partner.get(x["id"]) or {}).items())}
+    frei = [x for x in karten_neu if x["id"] not in gestrichen]
+    # Leitkarte: bewertete vor Breaking vor Punkten. Was zuletzt in einer anderen Karte steckte, übernimmt erst mit 8 Punkten Vorsprung,
+    # sonst wechselt die sichtbare Karte ständig. Bewertete Karten gehen nie in einer anderen auf, nehmen ihre Doppelten aber mit.
+    frei.sort(key=lambda x: (not bewertet(x), not x.get("breaking"), -(x["score"] - (8 if x["id"] in zuletzt else 0))))
+    weg = set()
+    for n, lead in enumerate(frei):  # nur direkt bestätigte Paare, keine Ketten über Dritte
+        if lead["id"] in weg: continue
+        vorher = len(weg)
+        for x in frei[n + 1:]:
+            if x["id"] in weg or bewertet(x) or urteil(lead, x) != "doppelt": continue
+            if erledigt(lead) and entw[x["id"]] or x.get("covered") and entw[lead["id"]]: continue  # neue Entwicklung nicht an Erledigtem verstecken
+            entw[lead["id"]] |= entw[x["id"]]
+            links = {s["link"] for s in lead["sources"]}
+            lead["sources"] = sorted(lead["sources"] + [s for s in x["sources"] if s["link"] not in links], key=lambda s: s["time"], reverse=True)[:8]
+            lead["german"] = sorted(set(lead["german"]) | set(x["german"]))
+            lead["hinweis"] = sorted(set(lead.get("hinweis") or []) | set(x.get("hinweis") or [])) or None
+            lead["newestH"] = min(lead["newestH"], x["newestH"])
+            a, b = lead.get("firstSeenH") or 0, x.get("firstSeenH") or 0  # push.py meldet nur Frisches: Bei Breaking zählt das Alter der Breaking-Karte
+            lead["firstSeenH"] = max(a, b) if bool(lead.get("breaking")) == bool(x.get("breaking")) else a if lead.get("breaking") else b
+            lead["auch"] = (lead.get("auch") or []) + [x["id"]]  # push.py: schon verschickte Nachricht nicht noch einmal melden
+            for f in ("covered", "rival", "followup", "trend"):
+                if not lead.get(f) and x.get(f): lead[f] = x[f]
+            if x.get("breaking") and not lead.get("breaking") and not lead.get("breakingUpdate"):
+                lead["breaking"], lead["known"] = x["breaking"], x.get("known")
+            if x.get("updates"):
+                lead["updates"] = sorted((lead.get("updates") or []) + [t for t in x["updates"] if t["id"] != lead["id"]], key=lambda t: t["time"], reverse=True)[:6]
+            weg.add(x["id"])
+        if lead.get("covered") and lead.get("breaking"):  # wie in newsradar.py: schon umgesetzt braucht keine Eilmarkierung
+            lead["breaking"] = None; lead.pop("known", None)
+        if len(weg) > vorher and not bewertet(lead):
+            rescore(lead, len({s["name"] for s in lead["sources"]}))
+    n_doppelt, updates = len(weg), 0
+    vergeben = set()
+    for lead in frei:  # Stände
+        if lead["id"] in weg or lead["id"] in vergeben: continue
+        for x in frei:
+            if x is lead or x["id"] in weg or x["id"] in vergeben or bewertet(x) or x.get("breaking") or urteil(lead, x) != "stand": continue
+            # An einer erledigten Karte (Note, umgesetzt) hängt nur der ältere Stand, eine neue Entwicklung bleibt eigene Karte
+            if not neuer(lead, x) and (erledigt(lead) and not x.get("covered") or x.get("covered") and not lead.get("covered")): continue
+            if erledigt(lead) and entw[x["id"]]: continue
+            _als_update(lead, x)
+            weg.add(x["id"]); vergeben.add(lead["id"]); updates += 1
+    os.makedirs(os.path.dirname(END_CACHE), exist_ok=True)
+    json.dump({"paare": dict(list(cache.items())[-12000:]), "weg": sorted(weg)}, open(END_CACHE, "w", encoding="utf-8"))
+    status.update(zusammengefuehrt=n_doppelt, als_update=updates, gestrichen=len(gestrichen))
+    return [x for x in karten_neu if x["id"] not in weg and x["id"] not in gestrichen], status
 
 
 COVER_CACHE = os.path.join(HERE, ".cache", "coverage_checks.json")

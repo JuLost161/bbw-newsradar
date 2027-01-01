@@ -27,6 +27,12 @@ Regeln:
   „Michael Porter Jr. trade shows Orlando Magic won't move Paolo Banchero, Franz Wagner“ -> „Magic: Trotz Porter-Trade bleiben
   Banchero und Wagner unantastbar“ (nicht „Nets und Pelicans besiegeln Tausch …“); „Pelicans' next plan on Zion Williamson
   revealed after Trey Murphy III trade“ -> „Pelicans: Das ist der Plan mit Zion Williamson nach dem Murphy-Trade“.
+- Maßgeblich ist, was die Originalschlagzeile nach vorn stellt, auch wenn der Artikeltext mit dem Spielergebnis beginnt: Lob, Zitat oder
+  Reaktion bleibt Lob, Zitat oder Reaktion („Cooper Flagg Has 'Most Impressive Play I've Seen All Year,' Says Heat HC“ -> „Heat-Coach
+  Spoelstra über Flagg: ‚Beeindruckendster Spielzug des Jahres‘“, nicht „Flagg: 39 Punkte beim Sieg gegen Miami“), ein Rekord bleibt der Rekord.
+- Überblick über eine NBA-Nacht oder Sammelmeldung („Notes“, „And-Ones“, „Roundup“): im Titel als Überblick kenntlich machen und die
+  wichtigsten zwei bis drei Namen nennen, deutsche Spieler zuerst – nicht nur eine der Nachrichten herausgreifen. Nur Inhalte dieser
+  einen Meldung verwenden, nie etwas aus anderen Meldungen der Eingabe. Ein Artikel über eine Auswahl von Spielern ist kein Überblick.
 - Einordnungen, Meinungen und Gerüchte als solche kennzeichnen („laut Insider“, „könnte“, „Einschätzung“), nie als Tatsache formulieren."""
 
 SCHEMA = {

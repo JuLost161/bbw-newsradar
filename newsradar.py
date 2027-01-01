@@ -361,6 +361,12 @@ def nachnamen(t):
             out.add(w[-1])
     return out
 
+def merkmale(x):
+    """Woran dedupe.endpruefung mögliche Doppelungen erkennt: Namen, Wörter der Originaltitel, deutsche Wörter."""
+    ti, de = [x["title"]] + [s["title"] for s in x["sources"]], x.get("aiTitle") or ""
+    namen = set().union(*(nachnamen(t) | caps(t) for t in ti)) | nachnamen(de)
+    return ({norm(w).lower().rstrip(".'s’") for w in namen}, set().union(*(tokens(t) for t in ti)), tokens(de + " " + (x.get("summary") or "")))
+
 def wettbewerb_plaetze(out):
     """Feste Plätze: Das stärkste Thema je Wettbewerb (EuroLeague, BBL …) rückt in die oberen 30, wenn es nur knapp
     dahinter liegt (Baustein W, höchstens 20 Punkte). Sonst verdrängen die vielen NBA-Themen alles andere."""
@@ -679,7 +685,8 @@ def main():
         astat = articles.fetch(text_targets(out))
     except Exception as e:
         astat = {"fehler": str(e)[:100]}
-    out = [x for x in out if not (x.get("fb") or {}).get("removed")]  # von der Redaktion gestrichen
+    gestrichene = [x for x in out if (x.get("fb") or {}).get("removed")]  # von der Redaktion gestrichen
+    out = [x for x in out if not (x.get("fb") or {}).get("removed")]
     for x in out:  # von der Redaktion selbst als umgesetzt markiert
         if (x.get("fb") or {}).get("done") and not x.get("covered"):
             x["covered"] = {"title": "Von der Redaktion als umgesetzt markiert", "url": None, "manual": True,
@@ -778,16 +785,23 @@ def main():
         vstat["aufsteiger"] = {"fehler": str(e)[:100]}
     try:
         import summarize
-        sstat = summarize.add_summaries(out[:160])
+        sstat = summarize.add_summaries(out[:180])
         try:  # deutsche KI-Titel der früheren Karten, die jetzt Updates sind
             sc = json.load(open(summarize.CACHE2, encoding="utf-8"))
-            for x in out[:160]:
+            for x in out[:180]:
                 for u in x.get("updates") or []:
                     if (sc.get(u["id"]) or {}).get("t"): u["aiTitle"] = sc[u["id"]]["t"]
         except Exception:
             pass
     except Exception as e:
         sstat = {"fehler": str(e)[:100]}
+    try:  # Doppelungen in der fertigen Liste: Das KI-Urteil hat sie umsortiert, jetzt gibt es auch deutsche Titel
+        import dedupe
+        oben, dstat["endpruefung"] = dedupe.endpruefung(out[:180], merkmale, rescore, LEARN.mark, gestrichene)
+        out = oben + out[180:]  # 20 mehr als gezeigt, damit nach dem Zusammenlegen nur geprüfte Karten mit deutschem Titel nachrücken
+        out.sort(key=lambda x: (-x["score"], not x["parts"].get("W")))
+    except Exception as e:
+        dstat["endpruefung"] = {"fehler": str(e)[:100]}
     try:  # O-Töne deutscher Spieler und Social-Tipp (Instagram)
         import extras
         estat = extras.add(out[:160])

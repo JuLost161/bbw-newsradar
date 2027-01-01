@@ -44,6 +44,11 @@ def real_link(x):
     return next((s["link"] for s in x.get("sources", []) if s.get("link") and "news.google." not in s["link"]), x.get("link") or SITE)
 
 
+def ids(x):
+    """Die Karte und alle Doppelten, die in ihr aufgegangen sind (dedupe.endpruefung)."""
+    return [x["id"]] + (x.get("auch") or [])
+
+
 def run():
     cfg = json.load(open(os.path.join(HERE, "config.json"), encoding="utf-8"))
     topic = cfg["feedback"]["topic"] + "-push"
@@ -57,7 +62,10 @@ def run():
     st["sent"] = {k: v for k, v in st["sent"].items() if v > cut}
     todo = []
     for x in items:
-        if x["id"] in st["sent"] or x.get("covered"):
+        if any(i in st["sent"] for i in ids(x)):
+            for i in ids(x): st["sent"].setdefault(i, time.time())  # später aufgegangene Doppelte gelten auch als verschickt
+            continue
+        if x.get("covered"):
             continue
         fresh = (x.get("firstSeenH") or 99) <= 3
         if x.get("breaking") and fresh:
@@ -73,7 +81,7 @@ def run():
         st["ev_seeded"] = 1; ev = []
     if first:  # Stand merken, nichts verschicken
         for _, x in todo:
-            st["sent"][x["id"]] = time.time()
+            st["sent"].update({i: time.time() for i in ids(x)})
         st["brief"] = b.get("date")
         json.dump(st, open(STATE, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
         print("Push: Startstand gemerkt,", len(todo), "Themen")
@@ -90,7 +98,7 @@ def run():
                 send(topic, "BREAKING: " + title, msg, real_link(x), priority=5, tags=["rotating_light"])
             else:
                 send(topic, title, msg, real_link(x), priority=3, tags=["basketball"])
-            st["sent"][x["id"]] = time.time(); n += 1
+            st["sent"].update({i: time.time() for i in ids(x)}); n += 1
         except Exception as e:
             print("Push fehlgeschlagen:", e)
     if 7 <= now.hour < 23:
