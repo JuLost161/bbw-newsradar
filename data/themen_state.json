@@ -8142,11 +8142,11 @@
 },
 "espn-mens-college-basketball-401920582": {
 "datum": "2026-12-31",
-"gs": 1.4,
-"pts": 4,
+"gs": 3.4,
+"pts": 6,
 "comp": "NCAA",
 "team": "Marquette Golden Eagles",
-"text": "4 Pkt, 5 Reb, 0 Ast, 2/3 FG, 0/1 Dreier in 15 Min."
+"text": "6 Pkt, 6 Reb, 0 Ast, 2/4 FG, 0/2 Dreier in 19 Min."
 }
 },
 "Ivan Kharchenkov": {
@@ -9582,11 +9582,11 @@
 },
 "espn-nba-401910231": {
 "datum": "2026-12-31",
-"gs": 5.6,
+"gs": 4.9,
 "pts": 6,
 "comp": "NBA",
 "team": "Brooklyn Nets",
-"text": "6 Pkt, 1 Reb, 1 Ast, 2/4 FG, 0/1 Dreier in 7 Min."
+"text": "6 Pkt, 1 Reb, 1 Ast, 2/5 FG, 0/2 Dreier in 7 Min."
 }
 }
 },
@@ -9861,7 +9861,7 @@
 "2026-12-29": 2,
 "2026-12-30": 7,
 "2026-12-31": 6,
-"2027-01-01": 1
+"2027-01-01": 2
 },
 "Steinbach": {
 "2026-12-17": 1,
