@@ -7552,6 +7552,13 @@
 "datum": "2026-12-31",
 "typ": "Article",
 "text": "Isaiah Hartenstein trifft für die Oklahoma City Thunder plötzlich aus der Distanz. Nach dem Sieg gegen Milwaukee verriet der deutsche Center, dass ihm eine App zur Visualisierung geholfen hat. Für das ersatzgeschwächte OKC kommt sein neuer Wurf genau zur richtigen Zeit."
+},
+{
+"url": "https://www.basketball-world.news/videos/crockett-wahnsinn-entscheidet-silvesterduell-vor-mega-kulisse-1285242",
+"title": "Crockett-Wahnsinn entscheidet Silvesterduell vor Mega-Kulisse!",
+"datum": "2026-12-31",
+"typ": "Article",
+"text": ""
 }
 ],
 "spiele": {
@@ -8092,11 +8099,11 @@
 },
 "espn-nba-401910233": {
 "datum": "2027-01-01",
-"gs": 0.5,
+"gs": -0.6,
 "pts": 0,
 "comp": "NBA",
 "team": "Oklahoma City Thunder",
-"text": "0 Pkt, 1 Reb, 2 Ast, 0/1 FG, 0/1 Dreier in 13 Min."
+"text": "0 Pkt, 1 Reb, 2 Ast, 0/2 FG, 0/1 Dreier in 16 Min."
 }
 },
 "Sananda Fru": {
@@ -10582,7 +10589,8 @@
 "2026-12-26": 1,
 "2026-12-27": 4,
 "2026-12-28": 4,
-"2026-12-31": 8
+"2026-12-31": 8,
+"2027-01-01": 1
 },
 "DBB": {
 "2026-12-11": 1,
