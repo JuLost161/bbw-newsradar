@@ -49,6 +49,8 @@ Jede News lässt sich mit einer Note von 1 (sehr relevant) bis 6 (überhaupt nic
 
 Gelernt wird ohne KI-Schlüssel auf zwei Wegen: Merkmale gut oder schlecht benoteter Themen (±15 Punkte) und die Gewichte der Score-Bausteine per Ausgleichsrechnung (0,5–1,6, ab 8 Noten). Kommentare werden zu Regeln in `data/rules.json` (`rules.py`): automatisch mit Claude-Zugang, sonst bleiben sie in `data/rules_pending.json` liegen und können im Chat mit Claude übersetzt werden.
 
+**Bewertungsrunde** (`runde.py`): Einmal am Tag zieht der erste Lauf ab 5 Uhr zufällig zehn Meldungen, je zur Hälfte aus dem Feed und aus den von der KI aussortierten. Im Reiter „News“ werden sie benotet, ohne dass die Seite verrät, woher sie stammen. Diese Noten ändern weder Score noch Regeln noch Auswahl. Sie sind Lernmaterial und Messlatte für eine eigene Auswahl ohne KI-Anbieter und liegen in `data/feedback.json` (`kind: runde`), die gezogenen Meldungen in `data/bewertungsrunde.json`.
+
 ## KI-Zusammenfassungen
 
 `summarize.py` schreibt mit Claude kurze deutsche Zusammenfassungen, `rules.py` übersetzt Kommentare in Regeln. Beides braucht einen Claude-Zugang als Repo-Secret (Settings → Secrets and variables → Actions):
