@@ -1,25 +1,5 @@
 [
 {
-"id": "3a688807e6",
-"t": "2026-12-10T21:12:26.366005+00:00",
-"title": "Adam Silver reveals how GTA VI poses a challenge for the NBA",
-"bbw": "GTA VI Online: Multiplayer kommt wohl nicht vor Sommer 2027",
-"feat": [
-"comp:NBA",
-"type:Stimmen/Analyse",
-"src:BasketNews.com"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 6,
-"S": 0,
-"Q": 8,
-"C": 0
-},
-"score": 17
-},
-{
 "id": "2baa55b39f",
 "t": "2026-12-10T22:03:00.192503+00:00",
 "title": "Olimpia Milano claim fifth consecutive win by defeating Bayern Munich",
@@ -31782,5 +31762,29 @@
 "C": 15
 },
 "score": 54
+},
+{
+"id": "c2c89e9c96",
+"t": "2027-01-01T09:05:09.231279+00:00",
+"title": "\"He jumped like rent was due\", \"Bro had no chance\" - NBA Fans Go Wild As 6'1\" Dennis Schröder Fearlessly Takes On 7'4\" Victor Wembanyama For Jump Ball",
+"bbw": "Schröder geht bei kuriosem Duell mit Wembanyama viral",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Sportskeeda",
+"ger:Dennis Schroder",
+"ger:Dennis Schröder",
+"ger:Schröder",
+"star:Wembanyama"
+],
+"parts": {
+"G": 34,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 36
 }
 ]
