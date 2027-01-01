@@ -1,26 +1,5 @@
 [
 {
-"id": "901f96edd4",
-"t": "2026-12-11T03:47:58.425936+00:00",
-"title": "Celtics Reportedly Pursuing Anthony Davis Ahead of 2027 NBA Trade Deadline",
-"bbw": "NBA - Nächster Interessent für Anthony Davis: Neues Team bringt sich wohl in Stellung",
-"feat": [
-"comp:NBA",
-"type:Gerücht",
-"src:Wisevoter",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 12,
-"S": 8,
-"Q": 4,
-"C": 15
-},
-"score": 66
-},
-{
 "id": "c60991fcdf",
 "t": "2026-12-11T04:20:30.410363+00:00",
 "title": "And-Ones: Beasley, E. Davis, Inside The NBA, More",
@@ -31787,5 +31766,29 @@
 "C": 15
 },
 "score": 36
+},
+{
+"id": "cccba2bdcc",
+"t": "2027-01-01T12:25:52.827974+00:00",
+"title": "Kuriose Szene in der NBA: Dennis Schröder lieferte sich ungleiches Duell mit Victor Wembanyama",
+"bbw": "NBA - Dennis Schröder geht bei kuriosem Duell mit Victor Wembanyama viral",
+"feat": [
+"comp:NBA",
+"type:Aufreger/Kurioses",
+"src:SPOX",
+"ger:Dennis Schroder",
+"ger:Dennis Schröder",
+"ger:Schröder",
+"star:Wembanyama"
+],
+"parts": {
+"G": 34,
+"K": 15,
+"T": 14,
+"S": 10,
+"Q": 4,
+"C": 6
+},
+"score": 53
 }
 ]
