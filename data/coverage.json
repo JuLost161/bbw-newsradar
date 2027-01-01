@@ -1,47 +1,5 @@
 [
 {
-"id": "9b5a2038ca",
-"t": "2026-12-10T19:09:29.498393+00:00",
-"title": "Luka Dončić (calf) ruled out Thursday vs. Utah",
-"bbw": "Kann er das durchhalten? Das zweischneidige Schwert der Lakers mit Doncic",
-"feat": [
-"comp:NBA",
-"type:Verletzung",
-"src:NBC Sports",
-"star:Doncic",
-"star:Dončić"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 16,
-"S": 10,
-"Q": 4,
-"C": 15
-},
-"score": 59
-},
-{
-"id": "2d7dd8885d",
-"t": "2026-12-10T19:09:29.498393+00:00",
-"title": "Spurs are set to miss Keldon Johnson for a while due to an injury",
-"bbw": "Personalsorgen vor dem Cup-Finale: Spurs mehrere Wochen ohne Johnson",
-"feat": [
-"comp:NBA",
-"type:Verletzung",
-"src:BasketNews.com"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 16,
-"S": 10,
-"Q": 8,
-"C": 10
-},
-"score": 43
-},
-{
 "id": "d4de120938",
 "t": "2026-12-10T19:27:45.708755+00:00",
 "title": "Naz Reid seemingly denies report that he requested trade just months into Charlotte Hornets tenure",
@@ -31784,5 +31742,45 @@
 "C": 10
 },
 "score": 31
+},
+{
+"id": "ac40668ffa",
+"t": "2027-01-01T06:43:47.051738+00:00",
+"title": "Pacers Postgame: Desmond Bane",
+"bbw": "NBA - Orlando Magic mit Tristan da Silva brandheiß von draußen - Denver Nuggets revanchieren sich gegen Minnesota",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NBA.com"
+],
+"parts": {
+"G": 14,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 15
+},
+"score": 63
+},
+{
+"id": "ddf0b30b76",
+"t": "2027-01-01T06:43:47.051738+00:00",
+"title": "Minnesota Timberwolves vs. Denver Nuggets - December 31, 2026",
+"bbw": "NBA - Orlando Magic mit Tristan da Silva brandheiß von draußen - Denver Nuggets revanchieren sich gegen Minnesota",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Bleacher Report"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 6
+},
+"score": 25
 }
 ]
