@@ -1,25 +1,5 @@
 [
 {
-"id": "d4de120938",
-"t": "2026-12-10T19:27:45.708755+00:00",
-"title": "Naz Reid seemingly denies report that he requested trade just months into Charlotte Hornets tenure",
-"bbw": "NBA - Brisantes Trade-Gerücht um Dennis-Schröder-Teamkollegen: Naz Reid will die Charlotte Hornets wohl verlassen",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:CBS Sports NBA"
-],
-"parts": {
-"G": 8,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 7,
-"C": 0
-},
-"score": 27
-},
-{
 "id": "63682e478b",
 "t": "2026-12-10T20:11:26.935132+00:00",
 "title": "Warriors Reportedly a Top Destination for 10x All-Star Anthony Davis",
@@ -31782,5 +31762,25 @@
 "C": 6
 },
 "score": 25
+},
+{
+"id": "188ee82afe",
+"t": "2027-01-01T07:04:16.924102+00:00",
+"title": "Wizards Reportedly Don’t Plan To Buy Out Draymond Green",
+"bbw": "Warriors-Rückkehr ausgeschlossen - wohin Draymond ebenfalls nicht wechseln darf",
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Hoops Rumors"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 7,
+"C": 15
+},
+"score": 31
 }
 ]

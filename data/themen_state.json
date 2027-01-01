@@ -7566,6 +7566,13 @@
 "datum": "2026-12-31",
 "typ": "FixtureReport",
 "text": "Die San Antonio Spurs haben die Siegesserie der Charlotte Hornets beendet und beim 115:93 (55:58) ihren siebten Erfolg in Folge gefeiert. Victor Wembanyama kam auf 31 Punkte und 14 Rebounds, Stephon Castle legte 28 Punkte und 14 Assists auf."
+},
+{
+"url": "https://www.basketball-world.news/artikel/magic-brandheiss-von-draussen-nuggets-revanchieren-sich-gegen-minnesota-1285256",
+"title": "Magic brandheiß von draußen - Nuggets revanchieren sich gegen Minnesota",
+"datum": "2027-01-01",
+"typ": "Article",
+"text": ""
 }
 ],
 "spiele": {
@@ -9937,7 +9944,7 @@
 "2026-12-29": 17,
 "2026-12-30": 30,
 "2026-12-31": 17,
-"2027-01-01": 3
+"2027-01-01": 5
 },
 "Franz Wagner": {
 "2026-12-12": 12,
