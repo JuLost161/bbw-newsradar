@@ -742,7 +742,8 @@ def main():
         articles.anhaengen(out)
     except Exception:
         pass
-    drop, unsure = [], []
+    drop, unsure, J = [], [], {}
+    vor_urteil = {x["id"]: x["score"] for x in out}  # für runde.py
     try:  # KI-Urteil: News-Charakter (sonst raus), erwartete Note (Baustein R), Neuigkeitswert
         import judge
         th = CFG["thresholds"]
@@ -834,6 +835,15 @@ def main():
         res.update(results.run(CFG))
     except Exception as e:  # Ergebnisse dürfen den News-Lauf nie blockieren
         res.update({"results": [], "germanLines": [], "resultSources": {"fehler": str(e)[:120]}})
+    try:  # tägliche Bewertungsrunde: zehn gemischte Meldungen zum Benoten (Lernmaterial für eine eigene Auswahl)
+        import runde
+        res["runde"] = runde.lauf(out[:160], drop, J, NOW, tokens, vor_urteil, gestrichene)
+        # Offene Meldungen der Runde nicht zugleich in der Liste „aussortiert“ zeigen, sonst wird nicht mehr blind benotet
+        offen = tuple(m["titel"][:90] for m in res["runde"]["offen"] if m["titel"])
+        if offen and jstat.get("aussortiert"):
+            jstat["aussortiert"] = [t for t in jstat["aussortiert"] if not t.startswith(offen)]
+    except Exception as e:
+        res["rundeStatus"] = {"fehler": str(e)[:100]}
     try:
         res["items"] = performance_items(res["items"], res.get("germanLines") or [])
     except Exception as e:

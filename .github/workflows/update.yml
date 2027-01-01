@@ -31,7 +31,10 @@ jobs:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
+      # Neuester Stand des Zweigs statt Stand beim Auslösen: Ein Lauf aus der Warteschlange würde sonst die Daten des Laufs davor zurücksetzen
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
 
       - uses: actions/setup-python@v5
         with:

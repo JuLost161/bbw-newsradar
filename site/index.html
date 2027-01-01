@@ -89,12 +89,12 @@ label.chk input{width:16px;height:16px;accent-color:var(--or)}
 .grades button:first-child{border-left-width:1px;border-radius:4px 0 0 4px}
 .grades button:last-child{border-radius:0 4px 4px 0}
 .grades button{color:#fff;border-color:transparent;text-shadow:0 1px 1px rgba(0,0,0,.25)}
-.grades button[data-grade="1"]{background:#12b347}
-.grades button[data-grade="2"]{background:#6cc32b}
-.grades button[data-grade="3"]{background:#c9cc12;color:#1d1d00;text-shadow:none}
-.grades button[data-grade="4"]{background:#ffb300;color:#2a1a00;text-shadow:none}
-.grades button[data-grade="5"]{background:#ff6a1a}
-.grades button[data-grade="6"]{background:#ec1c24}
+.grades button[data-rdg="1"],.grades button[data-grade="1"]{background:#12b347}
+.grades button[data-rdg="2"],.grades button[data-grade="2"]{background:#6cc32b}
+.grades button[data-rdg="3"],.grades button[data-grade="3"]{background:#c9cc12;color:#1d1d00;text-shadow:none}
+.grades button[data-rdg="4"],.grades button[data-grade="4"]{background:#ffb300;color:#2a1a00;text-shadow:none}
+.grades button[data-rdg="5"],.grades button[data-grade="5"]{background:#ff6a1a}
+.grades button[data-rdg="6"],.grades button[data-grade="6"]{background:#ec1c24}
 .grades button:hover{filter:brightness(1.1)}
 .grades:has([aria-pressed=true]) button:not([aria-pressed=true]){opacity:.35}
 .grades button[aria-pressed=true]{position:relative;z-index:1;box-shadow:0 0 0 1.5px var(--bg),0 0 0 3px var(--ink)}
@@ -132,6 +132,18 @@ label.chk input{width:16px;height:16px;accent-color:var(--or)}
 .live{display:inline-block;font:700 10.5px Inter,sans-serif;letter-spacing:.06em;background:#c62828;color:#fff;padding:2px 5px;border-radius:3px;vertical-align:3px;margin-right:7px}
 .meta{font-size:13px;color:var(--mute);margin-top:2px}
 .ok{color:var(--good)}
+.runde{border:1px solid var(--rule);border-left:5px solid var(--or);border-radius:8px;padding:8px 12px;margin:10px 0;background:var(--panel)}
+.runde summary{cursor:pointer;font-weight:800;font-size:15px}
+.runde summary span{font-weight:500;font-size:13px;color:var(--mute);margin-left:4px}
+.runde .ttl{display:inline-block;margin-top:8px}
+.runde .rdm,.runde .rdh,.runde .rdl{font-size:12.5px;color:var(--mute);margin:4px 0 0}
+.runde ul{margin:6px 0 0;padding-left:18px;font-size:13px;color:var(--mute)}
+.runde .rdn{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin-top:10px}
+.runde .grades button{width:44px;height:38px;min-height:38px;font-size:16px}
+.runde .rdl{border-top:1px solid var(--rule);margin-top:10px;padding-top:8px}
+.runde .rdl button{min-height:26px;height:auto;font-size:12px;padding:3px 8px}
+.runde .rdl .chips{margin-top:6px;flex-wrap:wrap}
+.rdhint{width:100%;text-align:left;margin:10px 0 0;border-left:5px solid var(--or);background:var(--panel)}
 .merk{border:1px solid #ffb300;border-left:5px solid #ffb300;border-radius:8px;padding:8px 12px;margin:10px 0;background:linear-gradient(90deg,rgba(255,179,0,.16),rgba(255,179,0,.04));box-shadow:0 1px 6px rgba(255,179,0,.12)}
 .merk summary{cursor:pointer;font-weight:800;font-size:15px;letter-spacing:.01em}
 .merk .mstar{color:#ffb300;font-size:16px;margin-right:2px}
@@ -783,7 +795,7 @@ body{background:var(--page)}header{background:var(--bg)}.colhead{background:var(
 <nav class="mtabs" aria-label="Bereiche"><button data-p="start" aria-current="true">Start</button><button data-p="0">News</button><button data-p="1">Ergebnisse</button></nav>
 
 <main>
-<section class="col" id="sec-start" aria-labelledby="h-start"><div class="colhead sthead"><h2 id="h-start">Heute</h2></div><div id="stbody"><p class="empty">Wird geladen.</p></div></section>
+<section class="col" id="sec-start" aria-labelledby="h-start"><div class="colhead sthead"><h2 id="h-start">Heute</h2></div><button class="rdhint" id="rdhint" data-stgo="news" hidden></button><div id="stbody"><p class="empty">Wird geladen.</p></div></section>
 <section class="col" id="sec-news" aria-labelledby="h-news">
 <div class="colhead">
 <h2 id="h-news">News <small id="n-news"></small></h2>
@@ -804,6 +816,7 @@ body{background:var(--page)}header{background:var(--bg)}.colhead{background:var(
 <div class="ntop" id="ntop" role="group" aria-label="Inhaltlich filtern"></div>
 <div class="termine" id="termine" hidden></div>
 <details class="merk" id="merk" hidden><summary><span class="mstar">★</span> Merkliste <span id="merk-n"></span></summary><ul id="merk-list"></ul></details>
+<details class="runde" id="runde" hidden><summary>Bewertungsrunde <span id="rd-n"></span></summary><div id="rd-body"></div></details>
 <div id="list"><p class="empty">Meldungen werden geladen.</p></div>
 </section>
 
@@ -1205,6 +1218,52 @@ document.addEventListener('click',e=>{
   const o=e.target.closest('[data-cmt]');if(o){const f=$('c-'+o.dataset.cmt);f.hidden=!f.hidden;if(!f.hidden)f.querySelector('input').focus();return}
 });
 document.addEventListener('submit',e=>{const r=e.target.closest('[data-rmvform]');if(r){e.preventDefault();removeItem(r.dataset.rmvform,r.querySelector('input').value.trim(),[...r.querySelectorAll('[data-rchip][aria-pressed=true]')].map(b=>b.dataset.rchip));return}const f=e.target.closest('[data-cform]');if(!f)return;e.preventDefault();const v=f.querySelector('input').value.trim();if(!v)return;sendFb(f.dataset.cform,undefined,v);});
+
+// ---------- Bewertungsrunde: täglich zehn gemischte Meldungen benoten (Lernmaterial, ändert den Feed nicht; siehe runde.py) ----------
+// rdLoc: id -> {g: Note (0 = zurückgenommen), r: Gründe, t: Zeit, b: letzter Stand, der sicher angekommen ist, x: Meldung}
+let rdLoc={},rdLast=null,rdJetzt='',rdSperre=0;const rdSpaet=[];
+const rdLesen=()=>{try{const s=JSON.parse(localStorage.getItem('bbw-runde')||'{}');for(const k in s)if(s[k]&&s[k].x&&(!rdLoc[k]||s[k].t>rdLoc[k].t))rdLoc[k]=s[k]}catch(e){}};  // auch Noten aus einem zweiten Tab
+rdLesen();
+for(const k in rdLoc){const l=rdLoc[k],b=l.b||{g:0,r:[]};if(b.t!==l.t){l.g=b.g;l.r=b.r}}  // vor dem Ankommen geschlossen: letzter sicherer Stand gilt
+addEventListener('storage',e=>{if(e.key==='bbw-runde'){rdLesen();renderRunde()}});
+const rdFeed=()=>((D&&D.runde)||{}).offen||[];
+// Zurückgenommene, die der letzte Lauf noch als benotet führt (Noten holt er einige Minuten vor „generated“ ab)
+const rdZurueck=()=>{const F=new Set(rdFeed().map(x=>x.id)),ab=new Date(D.generated)-6e5;return Object.values(rdLoc).filter(l=>!l.g&&l.b&&l.t>ab&&!F.has(l.x.id)).map(l=>l.x)};
+const rdAlle=()=>D&&D.runde?[...rdZurueck(),...rdFeed()]:[];
+const rdRang=x=>x.id===rdJetzt?-2:rdSpaet.indexOf(x.id);
+const rdOffen=()=>rdAlle().filter(x=>!(rdLoc[x.id]||{}).g).sort((a,b)=>rdRang(a)-rdRang(b));
+function rdSave(){rdLesen();for(const k in rdLoc)if(Date.now()-rdLoc[k].t>7*864e5)delete rdLoc[k];try{localStorage.setItem('bbw-runde',JSON.stringify(rdLoc))}catch(e){}}
+function rdSend(x,g,r,ok){
+  const v=rdLoc[x.id]||{},t=Math.max(Date.now(),(v.t||0)+1);
+  rdLoc[x.id]={g,r,t,b:v.b||null,x};rdLast=g?x:null;rdJetzt=g?'':x.id;rdSave();renderRunde();
+  const gut=()=>{const l=rdLoc[x.id];if(l&&t>((l.b||{}).t||0)){l.b={g,r,t};rdSave()}if(ok)toast(ok)};
+  const weg=()=>{const l=rdLoc[x.id];if(!l||l.t!==t)return;  // eine neuere Eingabe gilt
+    const b=l.b||{g:0,r:[]};l.g=b.g;l.r=b.r;if(b.g)rdLast=x;else if(rdLast===x)rdLast=null;rdSave();renderRunde();
+    toast(b.g?'Änderung nicht gespeichert, bitte erneut versuchen':'Note nicht gespeichert, die Meldung kommt noch einmal')};
+  fetch('https://ntfy.sh/'+D.feedbackTopic,{method:'POST',body:JSON.stringify({id:x.id,kind:'runde',grade:g,reasons:r,title:x.titel}),keepalive:true}).then(a=>a.ok?gut():weg()).catch(weg);
+}
+function renderRunde(){
+  const el=$('runde'),h=$('rdhint'),R=D&&D.runde;
+  const L=R?rdOffen():[],neu=R?rdFeed().filter(x=>(rdLoc[x.id]||{}).g).length:0,ges=R?R.gesamt+neu-rdZurueck().length:0;
+  h.hidden=!L.length;h.textContent=L.length===1?'Noch 1 Meldung in der Bewertungsrunde →':`Noch ${L.length} Meldungen in der Bewertungsrunde →`;
+  el.hidden=!L.length&&!rdLast&&!neu;if(el.hidden)return;
+  $('rd-n').textContent=(L.length?`noch ${L.length} offen`:'für heute fertig')+` · bisher ${ges} bewertet`;
+  const x=L[0],l=rdLast&&rdLoc[rdLast.id];rdJetzt=x?x.id:'';  // bleibt beim Nachladen stehen
+  $('rd-body').innerHTML=(x?`<a class="ttl" href="${esc(safeUrl(x.link))}" target="_blank" rel="noopener">${esc(x.titel)}</a>
+<p class="rdm">${[x.quelle,x.comp,x.zeit?ago(new Date(x.zeit)):'',...(x.deutsch||[]).slice(0,3)].filter(Boolean).map(esc).join(' · ')}</p>
+${(x.weitere||[]).length?`<ul>${x.weitere.map(w=>`<li>${esc(w)}</li>`).join('')}</ul>`:''}
+<div class="rdn"><span class="grades" role="group" aria-label="Note von 1 sehr relevant bis 6 nicht relevant">${[1,2,3,4,5,6].map(n=>`<button data-rdg="${n}" data-id="${esc(x.id)}" aria-label="Note ${n}">${n}</button>`).join('')}</span>${L.length>1?`<button data-rdspaet="${esc(x.id)}">Später</button>`:''}</div>
+<p class="rdh">1 bis 4: gehört in den Feed. 5 oder 6: gehört nicht hinein.</p>`:'')
+  +(l?`<div class="rdl">Note ${l.g} für „${esc(rdLast.titel.length>70?rdLast.titel.slice(0,68)+' …':rdLast.titel)}“ <button data-rdweg>Zurücknehmen</button>${l.g>4?`<div class="chips" role="group" aria-label="Gründe"><span>Warum?</span>${RNEG.map(r=>`<button type="button" class="neg" data-rdr="${esc(r)}" aria-pressed="${l.r.includes(r)}">${esc(r)}</button>`).join('')}</div>`:''}</div>`:'');
+}
+document.addEventListener('click',e=>{
+  const g=e.target.closest('[data-rdg]');if(g){const x=rdAlle().find(i=>i.id===g.dataset.id);if(x&&Date.now()>rdSperre){rdSperre=Date.now()+500;rdSend(x,+g.dataset.rdg,[])}return}  // Sperre: Ein Doppeltipp träfe schon die nächste Meldung oder die Knöpfe darunter
+  const s=e.target.closest('[data-rdspaet]');if(s){const i=rdSpaet.indexOf(s.dataset.rdspaet);if(i>=0)rdSpaet.splice(i,1);rdSpaet.push(s.dataset.rdspaet);rdJetzt='';renderRunde();return}
+  const r=e.target.closest('[data-rdr]');if(r&&rdLast&&Date.now()>rdSperre){const l=rdLoc[rdLast.id],v=r.dataset.rdr;rdSend(rdLast,l.g,l.r.includes(v)?l.r.filter(w=>w!==v):[...l.r,v]);return}
+  if(e.target.closest('[data-rdweg]')&&rdLast&&Date.now()>rdSperre)rdSend(rdLast,0,[],'Note zurückgenommen');
+});
+$('runde').open=localStorage.getItem('bbw-runde-zu')!==dayKey(new Date().toISOString());
+$('runde').addEventListener('toggle',()=>{try{$('runde').open?localStorage.removeItem('bbw-runde-zu'):localStorage.setItem('bbw-runde-zu',dayKey(new Date().toISOString()))}catch(e){}});
 
 // ---------- News ----------
 const knownAt=iso=>{const d=new Date(iso),hm=d.toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'})+' Uhr';return dayKey(iso)===dayKey(new Date().toISOString())?hm:d.toLocaleDateString('de-DE',{weekday:'short',day:'2-digit',month:'2-digit'})+', '+hm};
@@ -2295,7 +2354,7 @@ async function load(manual){
     $('n-res').textContent=D.results.length+' Spiele'+(D.results.some(g=>g.state==='live')?' · live':'');
     fill('fComp',[...new Set(D.items.map(x=>x.comp))].sort());
     fill('rComp',[...new Set(D.results.map(x=>x.comp))].sort());
-    renderNews();renderDays();renderRes();renderLearned();syncMerk();loadBrief();markAI();loadVerl();if(EV){loadEv();loadPlan()}
+    renderNews();renderRunde();renderDays();renderRes();renderLearned();syncMerk();loadBrief();markAI();loadVerl();if(EV){loadEv();loadPlan()}
     if(manual)toast(prev===D.generated?'Schon aktuell, der nächste Datenlauf kommt in Kürze':'Neue Daten geladen');
   }catch(e){$('status').textContent='Die Daten konnten nicht geladen werden. Bitte später erneut versuchen.'}
   btn.classList.remove('spin');

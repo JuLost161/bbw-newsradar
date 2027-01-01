@@ -78,6 +78,8 @@ def latest(db=None):
     db = db or load()
     state = {}
     for e in sorted(db["events"], key=lambda e: e["t"]):
+        if e.get("kind") == "runde":  # Bewertungsrunde (runde.py): eigenes Lernmaterial, wirkt nicht auf Score, Regeln und Feed
+            continue
         s = state.setdefault(e["id"], {"id": e["id"], "kind": e.get("kind", "news"), "grade": None, "comment": "",
                                        "feat": [], "parts": {}, "title": "", "t": 0, "ct": 0, "done": False, "dt": 0, "removed": False, "rt": 0, "reasons": []})
         if e.get("label") == "clear" or e.get("grade") == 0:
@@ -99,6 +101,16 @@ def latest(db=None):
                 s[k] = e[k]
         s["t"] = e["t"]
     return {k: v for k, v in state.items() if v["grade"] or v["comment"] or v["done"] or v["removed"] or v["reasons"]}
+
+
+def runde(db=None):
+    """Noten der täglichen Bewertungsrunde: je Meldung die letzte, zurückgenommene (0) fallen weg."""
+    db = db or load()
+    noten = {}
+    for e in sorted(db["events"], key=lambda e: e["t"]):
+        if e.get("kind") == "runde" and e.get("grade") is not None:
+            noten[e["id"]] = {"grade": e["grade"], "reasons": e.get("reasons") or [], "t": e["t"]}
+    return {k: v for k, v in noten.items() if v["grade"]}
 
 
 def relevance(grade):
