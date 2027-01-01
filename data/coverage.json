@@ -1,26 +1,5 @@
 [
 {
-"id": "cdef5a02ef",
-"t": "2026-12-11T05:39:05.195538+00:00",
-"title": "Shams: Trail Blazers added to Anthony Davis suitors list",
-"bbw": "NBA - Nächster Interessent für Anthony Davis: Neues Team bringt sich wohl in Stellung",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:El-Balad.com",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 8,
-"Q": 4,
-"C": 0
-},
-"score": 32
-},
-{
 "id": "06d670e1fb",
 "t": "2026-12-11T06:45:45.299650+00:00",
 "title": "Franz Wagner finishes through contact, 12/10/2026",
@@ -31792,5 +31771,28 @@
 "C": 0
 },
 "score": 26
+},
+{
+"id": "bb5aacbc27",
+"t": "2027-01-01T13:18:39.830900+00:00",
+"title": "Draymond Green, en el aire con varios pretendientes, y Vukcevic se queda sin equipo",
+"bbw": "NBA - Nach Blockbuster-Trade: Diese Teams haben Draymond Green wohl auf dem Radar",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Encestando",
+"star:Stephen Curry",
+"star:Curry",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 25
 }
 ]
