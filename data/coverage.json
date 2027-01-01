@@ -1,25 +1,5 @@
 [
 {
-"id": "f7c23063a4",
-"t": "2026-12-11T06:45:45.299650+00:00",
-"title": "Heat beat Cavs by 50 for 2nd-largest win in team history",
-"bbw": "Heat verpassen Cavs brutale Abreibung, Lakers werfen Sieg weg, Sixers ausgebuht",
-"feat": [
-"comp:NBA",
-"type:Rekord",
-"src:theScore"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 12,
-"S": 0,
-"Q": 6,
-"C": 6
-},
-"score": 26
-},
-{
 "id": "82fdd8e7c0",
 "t": "2026-12-11T07:46:07.791405+00:00",
 "title": "Franz Wagner gets the basket plus the foul",
@@ -31793,5 +31773,25 @@
 "C": 15
 },
 "score": 50
+},
+{
+"id": "875193ffda",
+"t": "2027-01-01T14:19:14.346338+00:00",
+"title": "Paolo Galbiati has a deal with Barcelona to replace Sekulic",
+"bbw": "EuroLeague - Nächster Trainerwechsel: FC Barcelona trennt sich von Doncic-Coach",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:Eurohoops"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 15
+},
+"score": 32
 }
 ]
