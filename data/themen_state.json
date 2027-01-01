@@ -7540,6 +7540,13 @@
 "text": "PAOK Thessaloniki hat sich kurz vor dem Jahreswechsel prominent verstärkt: Omer Yurtseven unterschrieb beim EuroCup-Teilnehmer bis 2029. Für den türkischen Vize-Europameister ist es nach zehn Monaten die Rückkehr nach Griechenland. Dort trifft er auf den früheren Bayern-Coach Andrea Trinchieri."
 },
 {
+"url": "bbw:1285242",
+"title": "Crockett-Wahnsinn entscheidet Silvesterduell vor Mega-Kulisse!",
+"datum": "2026-12-31",
+"typ": "VideoTeaser",
+"text": "Die Rostock Seawolves haben das Silvesterduell bei Alba Berlin - wie schon vor drei Jahren - erneut gewonnen. Diesmal war es TJ Crockett, der die Partie im Schlussviertel entschied. Der US-Amerikaner erzielte 19 seiner 29 Punkte im Schlussviertel und verdarb den Hauptstädtern damit die Silvesterpart"
+},
+{
 "url": "https://www.basketball-world.news/artikel/scharfe-worte-zur-trennung-beverley-muss-dordogne-nach-nur-vier-monaten-verlassen-1285244",
 "title": "Scharfe Worte zur Trennung: Beverley muss Dordogne nach nur vier Monaten verlassen",
 "datum": "2026-12-31",
@@ -7554,11 +7561,11 @@
 "text": "Isaiah Hartenstein trifft für die Oklahoma City Thunder plötzlich aus der Distanz. Nach dem Sieg gegen Milwaukee verriet der deutsche Center, dass ihm eine App zur Visualisierung geholfen hat. Für das ersatzgeschwächte OKC kommt sein neuer Wurf genau zur richtigen Zeit."
 },
 {
-"url": "https://www.basketball-world.news/videos/crockett-wahnsinn-entscheidet-silvesterduell-vor-mega-kulisse-1285242",
-"title": "Crockett-Wahnsinn entscheidet Silvesterduell vor Mega-Kulisse!",
+"url": "bbw:1285253",
+"title": "Trotz starkem Anderson: Wemby und Castle beenden die Hornets-Serie",
 "datum": "2026-12-31",
-"typ": "Article",
-"text": ""
+"typ": "FixtureReport",
+"text": "Die San Antonio Spurs haben die Siegesserie der Charlotte Hornets beendet und beim 115:93 (55:58) ihren siebten Erfolg in Folge gefeiert. Victor Wembanyama kam auf 31 Punkte und 14 Rebounds, Stephon Castle legte 28 Punkte und 14 Assists auf."
 }
 ],
 "spiele": {
@@ -8099,7 +8106,7 @@
 },
 "espn-nba-401910233": {
 "datum": "2027-01-01",
-"gs": 0.8,
+"gs": 1.4,
 "pts": 0,
 "comp": "NBA",
 "team": "Oklahoma City Thunder",
