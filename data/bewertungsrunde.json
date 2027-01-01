@@ -1,0 +1,412 @@
+{
+"zuletzt": "2027-01-01",
+"ziehungen": {
+"2027-01-01": {
+"sichtbar": {
+"topf": 98,
+"gezogen": 5
+},
+"aussortiert": {
+"topf": 152,
+"gezogen": 5
+},
+"ohne": {
+"benotet": [],
+"umgesetzt": [
+"87102553d7",
+"44a855d1a3",
+"25a9a904d2",
+"c2c89e9c96",
+"441542698a",
+"9e1df54222",
+"266760d2c8",
+"660ae12052",
+"19d510b2d8",
+"18c450805c",
+"ac40668ffa",
+"cf1790bee6"
+],
+"gestrichen": []
+}
+}
+},
+"meldungen": [
+{
+"id": "r-2455b9e4f1",
+"tag": "2027-01-01",
+"titel": "Από πρωταγωνιστής στην Ευρώπη, θεατής στο NBA: Τι συμβαίνει με τον Χεζόνια στο Κλίβελαντ",
+"weitere": [],
+"quelle": "SDNA",
+"typ": "Meldung",
+"comp": "NBA",
+"deutsch": [],
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTE5qZVpKMGF3YnQxSGVvb2RXbE9qdnVZdHJBVVRkT0tjMDFUNWZ3QXhaMHMtVzNjeGNNWW9DR3VJaW5vS1hTSjFFbnhtdThaNWxBMjBiZ1Z0cUxoUkhtTVQ5RDdvN2NTMHJMUHRNUGhmRnVaVUk1eWh3bW4tRkJJQkdSOUt4N0RpR1Z4NUNydmdzWG54MVJsUUZYX3hacjFhOWZWVWxrUjB5Uzk0NjAyZE16aw?oc=5",
+"zeit": "2027-01-01T09:15:00+00:00",
+"lage": "sichtbar",
+"score": 31,
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:SDNA"
+],
+"geschuetzt": false,
+"claude": {
+"news": true,
+"note": 5,
+"art": "Hintergrund mit Neuigkeit",
+"neu": true,
+"k": 2,
+"txt": false,
+"viele": false
+}
+},
+{
+"id": "r-7b48c1cefe",
+"tag": "2027-01-01",
+"titel": "Herbert Jones (ankle) out Thursday vs. Lakers",
+"weitere": [],
+"quelle": "NBC Sports",
+"typ": "Meldung",
+"comp": "NBA",
+"deutsch": [],
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcy15OU5HNU5aaTZocWNPc2QyVmF1TUxsWmFmQXVkTEZmemx6cFBUT0VPeUpzQ1dLaExvc1BWbnJvXzNDczBxZVhKaHJnRjl0TkdOYzlCZkJ5dXRSNzBBMExzcVVLdC0tdWRoaWpRUktTR213WFJVQnlhUUJ1c3FrX0hqcF9WOWZMZnlxbEEycXFHTHNWSzB6VF9jd2xJaWJBaVdSTzRmeVNmX2Z0Qm5Z?oc=5",
+"zeit": "2027-01-01T03:59:54+00:00",
+"lage": "sichtbar",
+"score": 34,
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NBC Sports"
+],
+"geschuetzt": false,
+"claude": {
+"news": true,
+"note": 5,
+"art": "Verletzung",
+"neu": true,
+"k": 2,
+"txt": false,
+"viele": false
+}
+},
+{
+"id": "r-9c06e9115d",
+"tag": "2027-01-01",
+"titel": "How will Anthony Davis fit with Steph Curry and the Warriors? Let's go by the numbers",
+"weitere": [],
+"quelle": "The Athletic",
+"typ": "Stimmen/Analyse",
+"comp": "NBA",
+"deutsch": [],
+"link": "https://www.nytimes.com/athletic/7900070/2026/12/31/anthony-davis-steph-curry-draymond-green-trade-fit-warriors-wizards/",
+"zeit": "2026-12-31T12:51:11+00:00",
+"lage": "sichtbar",
+"score": 45,
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 8,
+"Q": 10,
+"C": 0
+},
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:The Athletic",
+"star:Curry",
+"star:Anthony Davis"
+],
+"geschuetzt": false,
+"claude": {
+"news": false,
+"note": 4,
+"art": "Analyse",
+"neu": false,
+"k": 2,
+"txt": true,
+"viele": true
+}
+},
+{
+"id": "r-955b21569d",
+"tag": "2027-01-01",
+"titel": "Knicks Eyeing Suns’ Dillon Brooks?",
+"weitere": [
+"New York Knicks interessati a Dillon Brooks: ostacoli economici per una possibile trade con Phoenix",
+"Dillon Brooks draws Knicks interest, but no trade talks with Suns yet",
+"Knicks discussing Dillon Brooks trade — but there’s a catch"
+],
+"quelle": "Hoops Rumors",
+"typ": "Gerücht",
+"comp": "NBA",
+"deutsch": [],
+"link": "https://www.hoopsrumors.com/2026/12/knicks-eyeing-suns-dillon-brooks.html",
+"zeit": "2027-01-01T01:39:33+00:00",
+"lage": "sichtbar",
+"score": 48,
+"parts": {
+"G": 6,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 7,
+"C": 15
+},
+"feat": [
+"comp:NBA",
+"type:Gerücht",
+"src:Hoops Rumors"
+],
+"geschuetzt": false,
+"claude": {
+"news": true,
+"note": 3,
+"art": "Gerücht",
+"neu": true,
+"k": 2,
+"txt": true,
+"viele": true
+}
+},
+{
+"id": "r-5c55970fa2",
+"tag": "2027-01-01",
+"titel": "NBA: Ελεύθεροι οι Βούκτσεβιτς και Γκιλ",
+"weitere": [],
+"quelle": "Gazzetta.gr",
+"typ": "Meldung",
+"comp": "NBA",
+"deutsch": [],
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRG0wQklCZHdXVWtBR3U3MjY2djV0SFRQck5BOUJmX2J1NG82X2RXSE01T3FXeHVpYTNrbGNFWm04QWlrUHM3c1NZYlc3NHEzU0N5U05HR3Vra2VPbmJ3SkJjRWxIckdHWWFYcWlfcEh4RlhaQXYxcFdFN0RqLTl5Y2RpME4waGlYb0w4QS1n0gGTAUFVX3lxTE1SZWVWcTBGMWpmeXhVSklhM1gwRWlycU5ESjctQXBNVmlZeVlyMTdvYkZCSlFiQ0xBSEMwejdDOVhVTlV0OEdudVUwNk04ZDhpaFFjQkZvRVh1bVRlLUtrREE3RE5fWDdoRWRyQWdMaFF1R1NqdHBPYmREZmEtVzB0V214cGRtdEw2REVvcGVkZXZCRQ?oc=5",
+"zeit": "2027-01-01T07:00:00+00:00",
+"lage": "sichtbar",
+"score": 30,
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Gazzetta.gr"
+],
+"geschuetzt": false,
+"claude": {
+"news": true,
+"note": 5,
+"art": "Wechsel oder Vertrag",
+"neu": true,
+"k": 2,
+"txt": false,
+"viele": false
+}
+},
+{
+"id": "r-8bda1ae048",
+"tag": "2027-01-01",
+"titel": "Toronto Raptors vs Los Angeles Clippers (02.01.2027) – Analiza i tip za klađenje",
+"weitere": [],
+"quelle": "Basketball Sphere",
+"typ": "Meldung",
+"comp": "NBA",
+"deutsch": [],
+"link": "https://basketballsphere.com/toronto-raptors-vs-los-angeles-clippers-02-01-2027-analiza-i-tip-za-kladjenje/",
+"zeit": "2027-01-01T07:37:39+00:00",
+"lage": "aussortiert",
+"score": 31,
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Basketball Sphere"
+],
+"geschuetzt": false,
+"claude": {
+"news": false,
+"note": 6,
+"art": "Vorschau",
+"neu": false,
+"k": 2,
+"txt": false,
+"viele": false
+}
+},
+{
+"id": "r-8b57c53d17",
+"tag": "2027-01-01",
+"titel": "Wembanyama despide 2026 con 31 y 14 en 28 minutos: los Spurs, 30-6",
+"weitere": [],
+"quelle": "Solobasket",
+"typ": "Meldung",
+"comp": "NBA",
+"deutsch": [],
+"link": "https://www.solobasket.com/nba/wembanyama-31-puntos-14-rebotes-spurs-hornets",
+"zeit": "2026-12-31T20:52:00+00:00",
+"lage": "aussortiert",
+"score": 35,
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 5,
+"C": 0
+},
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Solobasket",
+"star:Wembanyama"
+],
+"geschuetzt": false,
+"claude": {
+"news": false,
+"note": 5,
+"art": "Spielbericht",
+"neu": true,
+"k": 2,
+"txt": true,
+"viele": false
+}
+},
+{
+"id": "r-707b75944b",
+"tag": "2027-01-01",
+"titel": "Donovan Mitchell, Karl-Anthony Towns, Stephon Castle... les stats marquantes en NBA de la nuit du 31 décembre 2026 au 1 janvier 2027",
+"weitere": [],
+"quelle": "L'Équipe (Basket)",
+"typ": "Meldung",
+"comp": "NBA",
+"deutsch": [],
+"link": "https://www.lequipe.fr/Basket/Actualites/Donovan-mitchell-karl-anthony-towns-stephon-castle-les-stats-marquantes-en-nba-de-la-nuit-du-31-decembre-2026-au-1-janvier-2027/1754094#at_medium=RSS_feeds",
+"zeit": "2027-01-01T08:00:08+01:00",
+"lage": "aussortiert",
+"score": 38,
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:L'Équipe (Basket)"
+],
+"geschuetzt": false,
+"claude": {
+"news": false,
+"note": 6,
+"art": "Statistik- oder Terminseite",
+"neu": false,
+"k": 2,
+"txt": false,
+"viele": false
+}
+},
+{
+"id": "r-2638530dfe",
+"tag": "2027-01-01",
+"titel": "Sintesi - Kings - Suns - NBA",
+"weitere": [],
+"quelle": "La Gazzetta dello Sport",
+"typ": "Meldung",
+"comp": "NBA",
+"deutsch": [],
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeDhkTFJwSjVzZ0hGd3ZNRU9FNXdNZE1UMG90UEhMX1doZXNLcmJMTEZQRXYyZkZrdkd3NHNidDhnWWpZQ29GYWljMGkyejlyaElfYzJWU2hEdGxRODd2YlhObFVua0FTYWFDSTRQR1NSQkRtZkQtVXhPa0dnWTBqaHdLM3BLNVlHal95V1JWd2ZxUHM?oc=5",
+"zeit": "2026-12-31T23:15:54+00:00",
+"lage": "aussortiert",
+"score": 29,
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:La Gazzetta dello Sport"
+],
+"geschuetzt": false,
+"claude": {
+"news": false,
+"note": 6,
+"art": "Spielbericht",
+"neu": true,
+"k": 2,
+"txt": false,
+"viele": false
+}
+},
+{
+"id": "r-72f7e67098",
+"tag": "2027-01-01",
+"titel": "Stefan Balmazovic: stats, news, and records",
+"weitere": [],
+"quelle": "BasketNews.com",
+"typ": "Rekord",
+"comp": "Sonstiges",
+"deutsch": [],
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zVTd3XzhhNmlPc3RMTTUwMDhKdTVRMFR6QUVvZ0JmaXg5dWtHTGU5c2UyUlVSTWQ3NlBjSUxjTlFQQkw0RGZZc1ItanlKLTEzRjNnLTRtcDZEaVY0cUtoak5nY2dDNVJrU3RZ?oc=5",
+"zeit": "2027-01-01T04:56:07+00:00",
+"lage": "aussortiert",
+"score": 27,
+"parts": {
+"G": 0,
+"K": 3,
+"T": 12,
+"S": 0,
+"Q": 8,
+"C": 0
+},
+"feat": [
+"comp:Sonstiges",
+"type:Rekord",
+"src:BasketNews.com"
+],
+"geschuetzt": false,
+"claude": {
+"news": false,
+"note": 6,
+"art": "Statistik- oder Terminseite",
+"neu": false,
+"k": 2,
+"txt": false,
+"viele": false
+}
+}
+]
+}
