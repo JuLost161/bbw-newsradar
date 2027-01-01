@@ -1,45 +1,5 @@
 [
 {
-"id": "51a9f8a736",
-"t": "2026-12-11T14:11:58.189803+00:00",
-"title": "Atkinson: ‘Everything Is On The Table’ As Cavs Seek Turnaround",
-"bbw": "Heat verpassen Cavs brutale Abreibung, Lakers werfen Sieg weg, Sixers ausgebuht",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Hoops Rumors"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 7,
-"C": 15
-},
-"score": 55
-},
-{
-"id": "ae27503d6b",
-"t": "2026-12-11T14:32:01.852638+00:00",
-"title": "Zalgiris co-owner makes honest reaction after Masiulis exit",
-"bbw": "EuroLeague - Reaktion auf sportliche Talfahrt bei Zalgiris Kaunas: Trainer Masiulis zurückgetreten",
-"feat": [
-"comp:EuroLeague",
-"type:Meldung",
-"src:BasketNews.com"
-],
-"parts": {
-"G": 0,
-"K": 11,
-"T": 4,
-"S": 0,
-"Q": 8,
-"C": 0
-},
-"score": 22
-},
-{
 "id": "0f88a4d822",
 "t": "2026-12-11T14:59:57.888506+00:00",
 "title": "Trey Murphy gives the Nets a legitimate building block entering his prime",
@@ -31787,5 +31747,47 @@
 "C": 15
 },
 "score": 32
+},
+{
+"id": "a1133a2b3e",
+"t": "2027-01-01T20:01:55.736963+00:00",
+"title": "Stephen Curry pays tribute to Draymond Green after Warriors departure",
+"bbw": "\"Ikone unserer Franchise\": Warriors verabschieden Green - und kündigen Zeremonie an",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Sportando",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 7,
+"C": 10
+},
+"score": 32
+},
+{
+"id": "6309823b9f",
+"t": "2027-01-01T20:01:55.736963+00:00",
+"title": "Orlando Magic find their range, bury 20 threes to close 2026",
+"bbw": "NBA - Orlando Magic mit Tristan da Silva brandheiß von draußen - Denver Nuggets revanchieren sich gegen Minnesota",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Orlando Magic Daily"
+],
+"parts": {
+"G": 16,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 17
 }
 ]
