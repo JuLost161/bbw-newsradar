@@ -1,26 +1,5 @@
 [
 {
-"id": "7bc6252c8d",
-"t": "2026-12-11T03:28:03.876793+00:00",
-"title": "Major Reason Revealed For Warriors Not Wanting Anthony Davis",
-"bbw": "NBA - Nächster Interessent für Anthony Davis: Neues Team bringt sich wohl in Stellung",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Yahoo Sports",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 8,
-"Q": 6,
-"C": 6
-},
-"score": 40
-},
-{
 "id": "901f96edd4",
 "t": "2026-12-11T03:47:58.425936+00:00",
 "title": "Celtics Reportedly Pursuing Anthony Davis Ahead of 2027 NBA Trade Deadline",
@@ -31786,5 +31765,27 @@
 "C": 10
 },
 "score": 29
+},
+{
+"id": "1e7613779d",
+"t": "2027-01-01T11:46:00.655120+00:00",
+"title": "Stephen Curry Hypes Draymond Green's Warriors Career After AD Wizards Trade, 'Immortal Forever'",
+"bbw": "\"Ikone unserer Franchise\": Warriors verabschieden Green - und kündigen Zeremonie an",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Bleacher Report",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 7,
+"C": 15
+},
+"score": 36
 }
 ]
