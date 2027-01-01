@@ -1,27 +1,5 @@
 [
 {
-"id": "7298850283",
-"t": "2026-12-10T23:19:54.300912+00:00",
-"title": "\"Das ist unglaublich!\" Warum Wembanyama Dirk Nowitzki Angst einjagt",
-"bbw": "\"Das ist beängstigend\": Nowitzki staunt über Wembanyama",
-"feat": [
-"comp:NBA",
-"type:Stimmen/Analyse",
-"src:SPOX",
-"ger:Nowitzki",
-"star:Wembanyama"
-],
-"parts": {
-"G": 30,
-"K": 15,
-"T": 6,
-"S": 10,
-"Q": 4,
-"C": 0
-},
-"score": 40
-},
-{
 "id": "fca3cd84ca",
 "t": "2026-12-11T01:11:30.667782+00:00",
 "title": "\"Everything you love will be gone\" – Malik Beasley breaks his silence after pleading guilty in NBA gambling scandal",
@@ -31788,5 +31766,25 @@
 "C": 15
 },
 "score": 34
+},
+{
+"id": "6050fab11b",
+"t": "2027-01-01T10:04:33.397908+00:00",
+"title": "Mega-Trade in der NBA: Porzingis verzichtet auf 20 Millionen - Warriors ehren Green",
+"bbw": "\"Ikone unserer Franchise\": Warriors verabschieden Green - und kündigen Zeremonie an",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:SPOX"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 0
+},
+"score": 25
 }
 ]
