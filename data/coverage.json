@@ -1,26 +1,5 @@
 [
 {
-"id": "63682e478b",
-"t": "2026-12-10T20:11:26.935132+00:00",
-"title": "Warriors Reportedly a Top Destination for 10x All-Star Anthony Davis",
-"bbw": "NBA - Nächster Interessent für Anthony Davis: Neues Team bringt sich wohl in Stellung",
-"feat": [
-"comp:NBA",
-"type:Gerücht",
-"src:roundtable.io",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 12,
-"S": 8,
-"Q": 4,
-"C": 0
-},
-"score": 35
-},
-{
 "id": "cdbf7cdc61",
 "t": "2026-12-10T20:30:11.792514+00:00",
 "title": "Le patron de la NBA, Adam Silver, veut s'inspirer de GTA VI pour les retransmissions des rencontres",
@@ -31782,5 +31761,26 @@
 "C": 15
 },
 "score": 31
+},
+{
+"id": "41cfc69ae1",
+"t": "2027-01-01T07:24:08.434519+00:00",
+"title": "Warriors To Retire Draymond Green’s No. 23 Jersey",
+"bbw": "Neue Ära in Golden State: Wann feiert Davis sein Warriors-Debüt?",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Hoops Rumors",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 7,
+"C": 15
+},
+"score": 62
 }
 ]
