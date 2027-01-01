@@ -1,25 +1,5 @@
 [
 {
-"id": "c73746b5c0",
-"t": "2026-12-11T05:19:03.954582+00:00",
-"title": "Silver sets NBA Europe qualifiers, addresses EuroLeague: “Never been commercial success”",
-"bbw": "\"Nie ein kommerzieller Erfolg\": Silver schießt gegen die EuroLeague",
-"feat": [
-"comp:EuroLeague",
-"type:Meldung",
-"src:Eurohoops"
-],
-"parts": {
-"G": 0,
-"K": 11,
-"T": 4,
-"S": 0,
-"Q": 8,
-"C": 0
-},
-"score": 9
-},
-{
 "id": "cdef5a02ef",
 "t": "2026-12-11T05:39:05.195538+00:00",
 "title": "Shams: Trail Blazers added to Anthony Davis suitors list",
@@ -31791,5 +31771,26 @@
 "C": 6
 },
 "score": 17
+},
+{
+"id": "9ce9de1ae1",
+"t": "2027-01-01T12:58:23.916726+00:00",
+"title": "Anthony Davis Takes Over Familiar Warriors Locker Spot",
+"bbw": "NBA - Anthony Davis bekommt bei den Golden State Warriors seine alte Rückennummer 3 zurück",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NewsBreak: Local News & Alerts",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 26
 }
 ]
