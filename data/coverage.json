@@ -1,25 +1,5 @@
 [
 {
-"id": "b16bf4c7cb",
-"t": "2026-12-11T15:35:59.014059+00:00",
-"title": "Tomas Masiulis claims Zalgiris deserve boos from fans after Baskonia loss",
-"bbw": "Reaktion auf sportliche Talfahrt: Zalgiris-Trainer Masiulis zurückgetreten",
-"feat": [
-"comp:EuroLeague",
-"type:Spiel",
-"src:BasketNews.com"
-],
-"parts": {
-"G": 0,
-"K": 11,
-"T": 8,
-"S": 0,
-"Q": 8,
-"C": 6
-},
-"score": 25
-},
-{
 "id": "ed1bbf36dd",
 "t": "2026-12-11T16:55:28.765381+00:00",
 "title": "Sean Sweeney Gets Honest After Orlando Magic Fall to 1-7 at Home",
@@ -31792,5 +31772,26 @@
 "C": 0
 },
 "score": 27
+},
+{
+"id": "6421f07069",
+"t": "2027-01-01T22:09:13.779180+00:00",
+"title": "Anthony Davis Unveils New Warriors Jersey Number After Trade, Explains Reason for Switch",
+"bbw": "NBA - Anthony Davis bekommt bei den Golden State Warriors seine alte Rückennummer 3 zurück",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:Bleacher Report",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 8,
+"Q": 7,
+"C": 0
+},
+"score": 32
 }
 ]
