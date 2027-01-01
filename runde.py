@@ -96,16 +96,18 @@ def ziehen(db, noten, sichtbar, aussortiert, urteile, now, tokens, vorher=None, 
     return neue
 
 
-def _texte_merken(neue):
+def _texte_merken(meldungen):
+    """Artikelanfänge, soweit vorhanden. Ergänzt nur Fehlendes: Bricht der Lauf der Ziehung später ab, holt es der nächste nach."""
     try:
         import articles
         try:
             alle = json.load(open(TEXTE, encoding="utf-8"))
         except Exception:
             alle = {}
-        alle.update({m["id"]: t[:900] for m in neue for t in [articles.text_by_id(m["id"][2:])] if t})
-        os.makedirs(os.path.dirname(TEXTE), exist_ok=True)
-        json.dump(alle, open(TEXTE, "w", encoding="utf-8"), ensure_ascii=False)
+        neu = {m["id"]: t[:900] for m in meldungen if m["id"] not in alle for t in [articles.text_by_id(m["id"][2:])] if t}
+        if neu:
+            os.makedirs(os.path.dirname(TEXTE), exist_ok=True)
+            json.dump({**alle, **neu}, open(TEXTE, "w", encoding="utf-8"), ensure_ascii=False)
     except Exception as e:
         print("Bewertungsrunde: Artikelanfänge nicht gemerkt:", str(e)[:80])
 
@@ -120,14 +122,14 @@ def lauf(sichtbar, aussortiert, urteile, now, tokens, vorher=None, gestrichen=()
     import feedback
     noten, db = feedback.runde(), laden()
     zuletzt = db.get("zuletzt")
-    neue = ziehen(db, noten, sichtbar, aussortiert, urteile, now, tokens, vorher, gestrichen)
+    ziehen(db, noten, sichtbar, aussortiert, urteile, now, tokens, vorher, gestrichen)
     if db.get("zuletzt") != zuletzt:
         os.makedirs(os.path.dirname(PFAD), exist_ok=True)
         with open(PFAD + ".neu", "w", encoding="utf-8") as f:
             json.dump(db, f, ensure_ascii=False, indent=0)
         os.replace(PFAD + ".neu", PFAD)
-    if neue:
-        _texte_merken(neue)
+    ab = (now - timedelta(days=TAGE_OFFEN)).date().isoformat()
+    _texte_merken([m for m in db["meldungen"] if m["tag"] >= ab])
     offen = offene(db, noten, now)
     # ältere zuerst, je Tag gemischt (sonst verrät die Reihenfolge die Lage) und so, dass sie beim Benoten gleich bleibt
     offen.sort(key=lambda m: (m["tag"], hashlib.sha1((m["tag"] + m["id"]).encode()).hexdigest()))

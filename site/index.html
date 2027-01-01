@@ -1221,14 +1221,18 @@ document.addEventListener('submit',e=>{const r=e.target.closest('[data-rmvform]'
 
 // ---------- Bewertungsrunde: täglich zehn gemischte Meldungen benoten (Lernmaterial, ändert den Feed nicht; siehe runde.py) ----------
 // rdLoc: id -> {g: Note (0 = zurückgenommen), r: Gründe, t: Zeit, b: letzter Stand, der sicher angekommen ist, x: Meldung}
-let rdLoc={},rdLast=null,rdJetzt='',rdSperre=0;const rdSpaet=[];try{rdLoc=JSON.parse(localStorage.getItem('bbw-runde')||'{}')}catch(e){}
+let rdLoc={},rdLast=null,rdJetzt='',rdSperre=0;const rdSpaet=[];
+const rdLesen=()=>{try{const s=JSON.parse(localStorage.getItem('bbw-runde')||'{}');for(const k in s)if(s[k]&&s[k].x&&(!rdLoc[k]||s[k].t>rdLoc[k].t))rdLoc[k]=s[k]}catch(e){}};  // auch Noten aus einem zweiten Tab
+rdLesen();
+for(const k in rdLoc){const l=rdLoc[k],b=l.b||{g:0,r:[]};if(b.t!==l.t){l.g=b.g;l.r=b.r}}  // vor dem Ankommen geschlossen: letzter sicherer Stand gilt
+addEventListener('storage',e=>{if(e.key==='bbw-runde'){rdLesen();renderRunde()}});
 const rdFeed=()=>((D&&D.runde)||{}).offen||[];
 // Zurückgenommene, die der letzte Lauf noch als benotet führt (Noten holt er einige Minuten vor „generated“ ab)
 const rdZurueck=()=>{const F=new Set(rdFeed().map(x=>x.id)),ab=new Date(D.generated)-6e5;return Object.values(rdLoc).filter(l=>!l.g&&l.b&&l.t>ab&&!F.has(l.x.id)).map(l=>l.x)};
 const rdAlle=()=>D&&D.runde?[...rdZurueck(),...rdFeed()]:[];
 const rdRang=x=>x.id===rdJetzt?-2:rdSpaet.indexOf(x.id);
 const rdOffen=()=>rdAlle().filter(x=>!(rdLoc[x.id]||{}).g).sort((a,b)=>rdRang(a)-rdRang(b));
-function rdSave(){for(const k in rdLoc)if(Date.now()-rdLoc[k].t>7*864e5)delete rdLoc[k];try{localStorage.setItem('bbw-runde',JSON.stringify(rdLoc))}catch(e){}}
+function rdSave(){rdLesen();for(const k in rdLoc)if(Date.now()-rdLoc[k].t>7*864e5)delete rdLoc[k];try{localStorage.setItem('bbw-runde',JSON.stringify(rdLoc))}catch(e){}}
 function rdSend(x,g,r,ok){
   const v=rdLoc[x.id]||{},t=Math.max(Date.now(),(v.t||0)+1);
   rdLoc[x.id]={g,r,t,b:v.b||null,x};rdLast=g?x:null;rdJetzt=g?'':x.id;rdSave();renderRunde();
@@ -1236,7 +1240,7 @@ function rdSend(x,g,r,ok){
   const weg=()=>{const l=rdLoc[x.id];if(!l||l.t!==t)return;  // eine neuere Eingabe gilt
     const b=l.b||{g:0,r:[]};l.g=b.g;l.r=b.r;if(b.g)rdLast=x;else if(rdLast===x)rdLast=null;rdSave();renderRunde();
     toast(b.g?'Änderung nicht gespeichert, bitte erneut versuchen':'Note nicht gespeichert, die Meldung kommt noch einmal')};
-  fetch('https://ntfy.sh/'+D.feedbackTopic,{method:'POST',body:JSON.stringify({id:x.id,kind:'runde',grade:g,reasons:r,title:x.titel})}).then(a=>a.ok?gut():weg()).catch(weg);
+  fetch('https://ntfy.sh/'+D.feedbackTopic,{method:'POST',body:JSON.stringify({id:x.id,kind:'runde',grade:g,reasons:r,title:x.titel}),keepalive:true}).then(a=>a.ok?gut():weg()).catch(weg);
 }
 function renderRunde(){
   const el=$('runde'),h=$('rdhint'),R=D&&D.runde;
@@ -1253,10 +1257,10 @@ ${(x.weitere||[]).length?`<ul>${x.weitere.map(w=>`<li>${esc(w)}</li>`).join('')}
   +(l?`<div class="rdl">Note ${l.g} für „${esc(rdLast.titel.length>70?rdLast.titel.slice(0,68)+' …':rdLast.titel)}“ <button data-rdweg>Zurücknehmen</button>${l.g>4?`<div class="chips" role="group" aria-label="Gründe"><span>Warum?</span>${RNEG.map(r=>`<button type="button" class="neg" data-rdr="${esc(r)}" aria-pressed="${l.r.includes(r)}">${esc(r)}</button>`).join('')}</div>`:''}</div>`:'');
 }
 document.addEventListener('click',e=>{
-  const g=e.target.closest('[data-rdg]');if(g){const x=rdAlle().find(i=>i.id===g.dataset.id);if(x&&Date.now()>rdSperre){rdSperre=Date.now()+500;rdSend(x,+g.dataset.rdg,[])}return}  // Sperre: Ein Doppeltipp träfe schon die nächste Meldung
+  const g=e.target.closest('[data-rdg]');if(g){const x=rdAlle().find(i=>i.id===g.dataset.id);if(x&&Date.now()>rdSperre){rdSperre=Date.now()+500;rdSend(x,+g.dataset.rdg,[])}return}  // Sperre: Ein Doppeltipp träfe schon die nächste Meldung oder die Knöpfe darunter
   const s=e.target.closest('[data-rdspaet]');if(s){const i=rdSpaet.indexOf(s.dataset.rdspaet);if(i>=0)rdSpaet.splice(i,1);rdSpaet.push(s.dataset.rdspaet);rdJetzt='';renderRunde();return}
-  const r=e.target.closest('[data-rdr]');if(r&&rdLast){const l=rdLoc[rdLast.id],v=r.dataset.rdr;rdSend(rdLast,l.g,l.r.includes(v)?l.r.filter(w=>w!==v):[...l.r,v]);return}
-  if(e.target.closest('[data-rdweg]')&&rdLast)rdSend(rdLast,0,[],'Note zurückgenommen');
+  const r=e.target.closest('[data-rdr]');if(r&&rdLast&&Date.now()>rdSperre){const l=rdLoc[rdLast.id],v=r.dataset.rdr;rdSend(rdLast,l.g,l.r.includes(v)?l.r.filter(w=>w!==v):[...l.r,v]);return}
+  if(e.target.closest('[data-rdweg]')&&rdLast&&Date.now()>rdSperre)rdSend(rdLast,0,[],'Note zurückgenommen');
 });
 $('runde').open=localStorage.getItem('bbw-runde-zu')!==dayKey(new Date().toISOString());
 $('runde').addEventListener('toggle',()=>{try{$('runde').open?localStorage.removeItem('bbw-runde-zu'):localStorage.setItem('bbw-runde-zu',dayKey(new Date().toISOString()))}catch(e){}});
