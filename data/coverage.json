@@ -1,46 +1,5 @@
 [
 {
-"id": "5734fc33f3",
-"t": "2026-12-10T18:47:27.452623+00:00",
-"title": "Keldon Johnson OUT, Wemby and Harper Could Miss Spurs' NBA Cup Final",
-"bbw": "NBA - Personalsorgen vor dem Cup-Finale: San Antonio Spurs mehrere Wochen ohne Keldon Johnson",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Sports Illustrated",
-"star:Wemby"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 10,
-"Q": 4,
-"C": 15
-},
-"score": 67
-},
-{
-"id": "e6e1634e65",
-"t": "2026-12-10T19:09:29.498393+00:00",
-"title": "NBA issue a major fine to key Memphis Grizzlies big man",
-"bbw": "Nach Ausraster gegen Referee: Grizzlies-Center Stewart kommt mit Geldstrafe davon",
-"feat": [
-"comp:NBA",
-"type:Kontroverse",
-"src:BasketNews.com"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 12,
-"S": 0,
-"Q": 8,
-"C": 15
-},
-"score": 63
-},
-{
 "id": "9b5a2038ca",
 "t": "2026-12-10T19:09:29.498393+00:00",
 "title": "Luka Dončić (calf) ruled out Thursday vs. Utah",
@@ -31783,5 +31742,47 @@
 "C": 15
 },
 "score": 52
+},
+{
+"id": "eb10e6635d",
+"t": "2027-01-01T06:03:27.092809+00:00",
+"title": "Anthony Davis potential Warriors debut game revealed, per Insider",
+"bbw": "Neue Ära in Golden State: Wann feiert Davis sein Warriors-Debüt?",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BasketNews.com",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 8,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 8,
+"C": 15
+},
+"score": 32
+},
+{
+"id": "18c450805c",
+"t": "2027-01-01T06:03:27.092809+00:00",
+"title": "Christian Anderson Jr. vs San Antonio Spurs: stats and game log",
+"bbw": "NBA - Trotz starkem Christian Anderson: Wemby und Castle beenden die Hornets-Serie",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BasketNews.com",
+"ger:Christian Anderson"
+],
+"parts": {
+"G": 26,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 10
+},
+"score": 31
 }
 ]
