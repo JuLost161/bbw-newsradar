@@ -1,25 +1,5 @@
 [
 {
-"id": "eb1d563f84",
-"t": "2026-12-10T14:56:54.101715+00:00",
-"title": "What I’m Hearing on NBA trade market: Pacers could be sellers, AD watch, Naz Reid buzz and more",
-"bbw": "Brisantes Trade-Gerücht um Schröder-Teamkollegen: Reid will wohl weg",
-"feat": [
-"comp:NBA",
-"type:Gerücht",
-"src:The Athletic"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 12,
-"S": 0,
-"Q": 10,
-"C": 0
-},
-"score": 34
-},
-{
 "id": "231c473541",
 "t": "2026-12-10T15:37:18.720507+00:00",
 "title": "New Anthony Davis Trade Rumors Update Intriguing Landing Spot for Wizards Star",
@@ -31785,5 +31765,25 @@
 "C": 0
 },
 "score": 37
+},
+{
+"id": "20bc657b09",
+"t": "2027-01-01T01:46:06.044151+00:00",
+"title": "Warriors 'look forward' to retiring Draymond Green's jersey after finalizing trade",
+"bbw": "NBA - Noch einmal All-in für Currys fünften Ring: War der Davis-Trade die richtige Entscheidung?",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:The Athletic"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 10,
+"C": 15
+},
+"score": 77
 }
 ]
