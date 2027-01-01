@@ -1,27 +1,5 @@
 [
 {
-"id": "62a8b7b350",
-"t": "2026-12-11T13:31:45.946517+00:00",
-"title": "Hawks Linked to Anthony Davis, Anthony Edwards and Karl-Anthony Towns in Trade Speculation",
-"bbw": "NBA - Nächster Interessent für Anthony Davis: Neues Team bringt sich wohl in Stellung",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Wisevoter",
-"star:Anthony Edwards",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 8,
-"Q": 4,
-"C": 6
-},
-"score": 40
-},
-{
 "id": "51a9f8a736",
 "t": "2026-12-11T14:11:58.189803+00:00",
 "title": "Atkinson: ‘Everything Is On The Table’ As Cavs Seek Turnaround",
@@ -31789,5 +31767,25 @@
 "C": 15
 },
 "score": 66
+},
+{
+"id": "d69ce9acd2",
+"t": "2027-01-01T19:42:15.228816+00:00",
+"title": "Suns Notes: Booker, Bouyea, Flagrant Foul, Murray",
+"bbw": "Booker-Foul sorgt für Schreckmoment: Edgecombe nach hartem Sturz verletzt",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Hoops Rumors"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 15
+},
+"score": 32
 }
 ]
