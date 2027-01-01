@@ -1,26 +1,5 @@
 [
 {
-"id": "e01ba76b0e",
-"t": "2026-12-11T12:56:42.916739+00:00",
-"title": "Zaire Wade, son of Dwyane Wade, charged with attempted murder, animal cruelty",
-"bbw": "Sohn von NBA-Legende Dwyane Wade wegen versuchten Mordes angeklagt",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:The Athletic",
-"star:Dwyane Wade"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 7,
-"Q": 10,
-"C": 15
-},
-"score": 33
-},
-{
 "id": "09fb39f986",
 "t": "2026-12-11T12:56:42.916739+00:00",
 "title": "Zaire, il figlio di Dwyane Wade, leggenda di Miami, è accusato di tentato omicidio",
@@ -31788,5 +31767,26 @@
 "C": 15
 },
 "score": 29
+},
+{
+"id": "5fa4aa744c",
+"t": "2027-01-01T17:41:23.459963+00:00",
+"title": "As Steph Curry, Warriors Give Draymond Green a Heartfelt Goodbye, His NBA Future Hangs in the Balance",
+"bbw": "\"Ikone unserer Franchise\": Warriors verabschieden Green - und kündigen Zeremonie an",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Sports Illustrated",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 27
 }
 ]
