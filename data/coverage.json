@@ -1,67 +1,5 @@
 [
 {
-"id": "cdbf7cdc61",
-"t": "2026-12-10T20:30:11.792514+00:00",
-"title": "Le patron de la NBA, Adam Silver, veut s'inspirer de GTA VI pour les retransmissions des rencontres",
-"bbw": "GTA VI Online: Multiplayer kommt wohl nicht vor Sommer 2027",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:L'Équipe (Basket)"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 4,
-"C": 6
-},
-"score": 30
-},
-{
-"id": "07ab27f94d",
-"t": "2026-12-10T20:30:11.792514+00:00",
-"title": "EuroLeague roundup: Fenerbahce defeats Anadolu Efes in Istanbul derby",
-"bbw": "LIVE! Fenerbahce dominiert Istanbul-Derby - Baskonia schockt Zalgiris",
-"feat": [
-"comp:EuroLeague",
-"type:Spiel",
-"src:Eurohoops"
-],
-"parts": {
-"G": 0,
-"K": 11,
-"T": 8,
-"S": 0,
-"Q": 8,
-"C": 10
-},
-"score": 30
-},
-{
-"id": "8ea0fa7da4",
-"t": "2026-12-10T21:12:26.366005+00:00",
-"title": "Victor Wembanyama 'intends' to play in NBA Cup final, despite left knee bruise",
-"bbw": "Dank Wemby-Gala: Spurs ziehen ins Finale ein - Harper verletzt",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:The Athletic",
-"star:Wembanyama",
-"star:Wemby"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 10,
-"Q": 10,
-"C": 15
-},
-"score": 78
-},
-{
 "id": "3a688807e6",
 "t": "2026-12-10T21:12:26.366005+00:00",
 "title": "Adam Silver reveals how GTA VI poses a challenge for the NBA",
@@ -31782,5 +31720,67 @@
 "C": 15
 },
 "score": 62
+},
+{
+"id": "70f968ac0a",
+"t": "2027-01-01T08:04:48.751974+00:00",
+"title": "Warriors Acquire 10-Time NBA All-Star & NBA Champion Anthony Davis In Trade With Wizards",
+"bbw": "Davis-Trade nun offiziell: Das sind die Parameter des Blockbuster-Deals",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:NBA.com",
+"ger:Moritz Wagner",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 34,
+"K": 15,
+"T": 20,
+"S": 8,
+"Q": 8,
+"C": 15
+},
+"score": 82
+},
+{
+"id": "831168e338",
+"t": "2027-01-01T08:04:48.751974+00:00",
+"title": "ORL 135, IND 110: Magic coach Sean Sweeney Postgame Media Availability",
+"bbw": "Magic brandheiß von draußen - Nuggets revanchieren sich gegen Minnesota",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NBA.com"
+],
+"parts": {
+"G": 14,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 15
+},
+"score": 59
+},
+{
+"id": "25a9a904d2",
+"t": "2027-01-01T08:04:48.751974+00:00",
+"title": "12,5 Milliarden Dollar: Rekordverkauf der Los Angeles Lakers kurz vor Abschluss in der NBA",
+"bbw": "Vertrag für Verkauf der LA Lakers auf der Zielgeraden",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:SPOX"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 0,
+"Q": 4,
+"C": 15
+},
+"score": 54
 }
 ]
