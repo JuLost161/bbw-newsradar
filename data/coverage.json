@@ -1,26 +1,5 @@
 [
 {
-"id": "a35193cd7a",
-"t": "2026-12-11T09:40:06.004353+00:00",
-"title": "Miami senza pietà: Cleveland travolta al ritorno di Giannis",
-"bbw": "\"Müssen alles hinterfragen\": Cavs kündigen große Veränderungen an",
-"feat": [
-"comp:NBA",
-"type:Verletzung",
-"src:Sportando",
-"star:Giannis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 16,
-"S": 10,
-"Q": 7,
-"C": 15
-},
-"score": 55
-},
-{
 "id": "9abd3b2117",
 "t": "2026-12-11T10:00:25.989505+00:00",
 "title": "Neuer Trainer für DBB-Star Leonie Fiebich: New York Liberty holen WNBA-Champion",
@@ -31792,5 +31771,25 @@
 "C": 0
 },
 "score": 28
+},
+{
+"id": "8c293edf36",
+"t": "2027-01-01T16:20:10.002834+00:00",
+"title": "Patrick Baldwin Jr. joins ASVEL",
+"bbw": "EuroLeague: Ex-Warriors-Draftpick Baldwin verlässt Roter Stern",
+"feat": [
+"comp:EuroLeague",
+"type:Meldung",
+"src:Sportando"
+],
+"parts": {
+"G": 0,
+"K": 11,
+"T": 4,
+"S": 0,
+"Q": 7,
+"C": 10
+},
+"score": 34
 }
 ]
