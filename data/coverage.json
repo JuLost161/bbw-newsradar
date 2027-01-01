@@ -1,48 +1,5 @@
 [
 {
-"id": "9abd3b2117",
-"t": "2026-12-11T10:00:25.989505+00:00",
-"title": "Neuer Trainer für DBB-Star Leonie Fiebich: New York Liberty holen WNBA-Champion",
-"bbw": "WNBY: Neuer Head Coach für Satour Sabally und Leonie Fiebich",
-"feat": [
-"comp:WNBA",
-"type:Trainerwechsel",
-"src:SPOX",
-"ger:DBB",
-"ger:Fiebich",
-"ger:Leonie Fiebich"
-],
-"parts": {
-"G": 32,
-"K": 6,
-"T": 22,
-"S": 0,
-"Q": 4,
-"C": 0
-},
-"score": 34
-},
-{
-"id": "7b6e15be18",
-"t": "2026-12-11T12:12:25.928737+00:00",
-"title": "Pelicans-Nets trade grades: Brooklyn gets Trey Murphy III at a price that’s hard to pass up",
-"bbw": "NBA Trade: New Orleans schnappt sich Porter Jr. von den Nets",
-"feat": [
-"comp:NBA",
-"type:Meinung",
-"src:The Athletic"
-],
-"parts": {
-"G": 8,
-"K": 15,
-"T": 3,
-"S": 0,
-"Q": 10,
-"C": 15
-},
-"score": 59
-},
-{
 "id": "4bce46a21e",
 "t": "2026-12-11T12:56:42.916739+00:00",
 "title": "How Victor Wembanyama is separating himself in NBA MVP race",
@@ -31791,5 +31748,46 @@
 "C": 10
 },
 "score": 34
+},
+{
+"id": "c1154e743b",
+"t": "2027-01-01T16:40:50.360210+00:00",
+"title": "Spurs’ Victor Wembanyama Makes Franchise History With Record-Breaking Scoring Streak",
+"bbw": "NBA - Trotz starkem Christian Anderson: Wemby und Castle beenden die Hornets-Serie",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:Yahoo Sports",
+"star:Wembanyama"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 6,
+"C": 15
+},
+"score": 66
+},
+{
+"id": "6599d56c58",
+"t": "2027-01-01T16:40:50.360210+00:00",
+"title": "Jeanie Buss will no longer be Lakers' governor. What that means for her and the team",
+"bbw": "Vertrag für Verkauf der LA Lakers auf der Zielgeraden",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:The Athletic"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 0,
+"Q": 10,
+"C": 15
+},
+"score": 44
 }
 ]
