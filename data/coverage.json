@@ -1,27 +1,5 @@
 [
 {
-"id": "de1948b193",
-"t": "2026-12-10T14:56:54.101715+00:00",
-"title": "Is Luka Doncic playing tonight? Latest update on Lakers' superstar",
-"bbw": "Kann er das durchhalten? Das zweischneidige Schwert der Lakers mit Doncic",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:USA Today",
-"star:Doncic",
-"star:Dončić"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 10,
-"Q": 4,
-"C": 15
-},
-"score": 49
-},
-{
 "id": "eb1d563f84",
 "t": "2026-12-10T14:56:54.101715+00:00",
 "title": "What I’m Hearing on NBA trade market: Pacers could be sellers, AD watch, Naz Reid buzz and more",
@@ -31785,5 +31763,27 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "a42ec52d66",
+"t": "2027-01-01T01:05:51.138890+00:00",
+"title": "‘(Stephen) Curry Has a 6’10+ Teammate!!!’ ‘Its Ring Season’ – Warriors Fans Hyped as Anthony Davis Trade Becomes Official",
+"bbw": "Neue Ära in Golden State: Wann feiert Davis sein Warriors-Debüt?",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:Yahoo Sports",
+"star:Curry",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 20,
+"S": 8,
+"Q": 6,
+"C": 0
+},
+"score": 37
 }
 ]
