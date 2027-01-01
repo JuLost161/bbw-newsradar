@@ -9879,40 +9879,7 @@
 ]
 }
 },
-"jetzt": {
-"ms-el-reb-sasha_vezenkov-ante_tomic": {
-"t": 1798667030.2324831,
-"e": {
-"id": "ms-el-reb-sasha_vezenkov-ante_tomic",
-"typ": "Meilenstein",
-"datum": "2026-12-30",
-"kurz": "EL: Vezenkov → Pl. 13 Reb",
-"titel": "Sasha Vezenkov hat Ante Tomic überholt, jetzt Platz 13 der ewigen EuroLeague-Rebounds-Liste",
-"detail": "Aktuell 1.547 Rebounds",
-"jetzt": true,
-"spiele": null,
-"liga": "EuroLeague",
-"anlass": "Vezenkov überholt Tomic",
-"feat": [
-"typ:Meilenstein",
-"liste:el-reb",
-"art:platz",
-"spieler:Sasha Vezenkov",
-"liga:EuroLeague"
-],
-"slide": {
-"art": "update",
-"id": "1182513",
-"titel": "Meiste Rebounds in der EuroLeague",
-"zuletzt": "2026-01-14",
-"web_titel": "Tavares in Front: Die Spieler mit den meisten Rebounds in der EuroLeague"
-},
-"score": 80,
-"mark": null,
-"headline": "Vezenkov überholt Tomic: Die Spieler mit den meisten Rebounds in der EuroLeague"
-}
-}
-},
+"jetzt": {},
 "seit": {
 "ms-pts-demar_derozan-hakeem_olajuwon": "2026-12-07",
 "ms-pts-stephen_curry-demar_derozan": "2026-12-07",
