@@ -6735,6 +6735,13 @@
 "text": "Die MHP Riesen Ludwigsburg haben gegen die Skyliners Frankfurt einen knappen Heimerfolg feiern können. Damit haben die Schwaben nun fünf Partien in Folge gewonnen und sind neuer Tabellenzweiter."
 },
 {
+"url": "https://www.basketball-world.news/artikel/diese-bbl-spiele-gibt-es-kostenlos-im-stream-und-tv-1054480",
+"title": "Diese BBL-Spiele gibt es kostenlos im Stream und TV",
+"datum": "2026-12-27",
+"typ": "Article",
+"text": "Die Saison in der BBL ist gestartet! Hier erfahrt Ihr, wo Ihr die nächsten Spiele im kostenlosen Stream und Live-TV verfolgen könnt."
+},
+{
 "url": "https://www.basketball-world.news/slideshow/nur-ein-team-zahlt-mehr-als-die-magic-die-teuersten-nba-kader-2026-27-1155446",
 "title": "Nur ein Team zahlt mehr als die Magic: Die teuersten NBA-Kader 2026/27",
 "datum": "2026-12-27",
@@ -7554,13 +7561,6 @@
 "text": "Die San Antonio Spurs haben die Siegesserie der Charlotte Hornets beendet und beim 115:93 (55:58) ihren siebten Erfolg in Folge gefeiert. Victor Wembanyama kam auf 31 Punkte und 14 Rebounds, Stephon Castle legte 28 Punkte und 14 Assists auf."
 },
 {
-"url": "https://www.basketball-world.news/artikel/diese-bbl-spiele-gibt-es-kostenlos-im-stream-und-tv-1054480",
-"title": "Diese BBL-Spiele gibt es kostenlos im Stream und TV",
-"datum": "2027-01-01",
-"typ": "Article",
-"text": "Die Saison in der BBL ist gestartet! Hier erfahrt Ihr, wo Ihr die nächsten Spiele im kostenlosen Stream und Live-TV verfolgen könnt."
-},
-{
 "url": "https://www.basketball-world.news/artikel/washington-wizards-alle-spieler-vertraege-und-gehaelter-1080232",
 "title": "Washington Wizards: Alle Spieler, Verträge und Gehälter",
 "datum": "2027-01-01",
@@ -7790,11 +7790,11 @@
 },
 "espn-nba-401910236": {
 "datum": "2027-01-02",
-"gs": 0.3,
+"gs": -0.1,
 "pts": 0,
 "comp": "NBA",
 "team": "Orlando Magic",
-"text": "0 Pkt, 1 Reb, 0 Ast, 0/0 FG in 6 Min."
+"text": "0 Pkt, 2 Reb, 1 Ast, 0/3 FG, 0/2 Dreier in 13 Min."
 }
 },
 "Franz Wagner": {
