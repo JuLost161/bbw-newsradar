@@ -1,27 +1,5 @@
 [
 {
-"id": "ef896942c4",
-"t": "2026-12-11T21:50:54.985575+00:00",
-"title": "(VIDEO) Panathinaikos prekinuo crni niz, Isaac Bonga na MVP nivou",
-"bbw": "Bonga überragend: Panathinaikos beendet Horrorserie gegen Olympiakos",
-"feat": [
-"comp:EuroLeague",
-"type:Meldung",
-"src:Basketball Sphere",
-"ger:Bonga",
-"ger:Isaac Bonga"
-],
-"parts": {
-"G": 26,
-"K": 11,
-"T": 4,
-"S": 0,
-"Q": 4,
-"C": 0
-},
-"score": 26
-},
-{
 "id": "58d931dd33",
 "t": "2026-12-11T22:11:03.060152+00:00",
 "title": "Breaking Down The Four-Player Pelicans/Nets Trade",
@@ -31785,5 +31763,26 @@
 "C": 15
 },
 "score": 56
+},
+{
+"id": "a9ad06e747",
+"t": "2027-01-02T09:19:13.580280+00:00",
+"title": "Kevin Durant explodes after Mavs loss, loses patience with teammates",
+"bbw": "Durant wütet über Niederlagenserie der Rockets - und schlägt mehr Twitter vor",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:BasketNews.com",
+"star:Kevin Durant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 8,
+"S": 8,
+"Q": 8,
+"C": 0
+},
+"score": 24
 }
 ]

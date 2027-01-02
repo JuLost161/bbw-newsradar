@@ -7664,6 +7664,34 @@
 "datum": "2027-01-01",
 "typ": "Article",
 "text": "Seit einigen Tagen ist die App von basketball-world verfügbar und auch die anderen kicker sportwelten haben einen neuen Kanal erhalten: Wie im Basketball sind nun in Handball, Football und Eishockey ebenfalls News, Ergebnisse und Live-Ticker zu Vereinen oder Wettbewerben gezielt via Push-Mitteilung "
+},
+{
+"url": "bbw:1285371",
+"title": "Auch ohne Flagg: Mavs setzen Höhenflug in Houston fort",
+"datum": "2027-01-02",
+"typ": "FixtureReport",
+"text": "Die Dallas Mavericks haben ihr sechstes Spiel in Serie gewonnen. Bei den Houston Rockets siegten die Mavs auch ohne ihr Star-Duo bestehend aus Cooper Flagg und Kyrie Irving mit 114:104."
+},
+{
+"url": "https://www.basketball-world.news/artikel/historisches-triple-double-fuer-lebron-celtics-serie-immer-unheimlicher-1285372",
+"title": "Historisches Triple-Double für LeBron - Celtics-Serie immer unheimlicher",
+"datum": "2027-01-02",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/durant-wuetet-ueber-niederlagenserie-der-rockets-und-schlaegt-mehr-twitter-vor-1285380",
+"title": "Durant wütet über Niederlagenserie der Rockets - und schlägt mehr Twitter vor",
+"datum": "2027-01-02",
+"typ": "Article",
+"text": ""
+},
+{
+"url": "https://www.basketball-world.news/artikel/historisches-spiel-lebron-baut-triple-double-rekord-weiter-aus-1285388",
+"title": "Historisches Spiel: LeBron baut Triple-Double-Rekord weiter aus",
+"datum": "2027-01-02",
+"typ": "Article",
+"text": ""
 }
 ],
 "spiele": {
@@ -10071,7 +10099,7 @@
 "2026-12-28": 2,
 "2026-12-30": 1,
 "2026-12-31": 8,
-"2027-01-02": 1
+"2027-01-02": 7
 },
 "Wembanyama": {
 "2026-12-12": 44,
