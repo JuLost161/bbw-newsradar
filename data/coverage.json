@@ -1,26 +1,5 @@
 [
 {
-"id": "d1edd6aea7",
-"t": "2026-12-11T16:55:28.765381+00:00",
-"title": "New Anthony Davis Trade Rumors Reveal Mystery Teams 'Lurking' in Wizards Talks amid Hawks Buzz",
-"bbw": "NBA - Nächster Interessent für Anthony Davis: Neues Team bringt sich wohl in Stellung",
-"feat": [
-"comp:NBA",
-"type:Gerücht",
-"src:Bleacher Report",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 12,
-"S": 8,
-"Q": 7,
-"C": 6
-},
-"score": 47
-},
-{
 "id": "baabe34293",
 "t": "2026-12-11T17:35:46.779951+00:00",
 "title": "Aaron Gordon furiously confronts Nikola Jokic after defensive lapse",
@@ -31794,5 +31773,25 @@
 "C": 0
 },
 "score": 28
+},
+{
+"id": "11cde975d4",
+"t": "2027-01-02T00:50:39.584970+00:00",
+"title": "BREAKING: Wizards won’t reroute Draymond Green | Gill and Vukcevic waived",
+"bbw": "NBA - Nach Blockbuster-Trade: Diese Teams haben Draymond Green wohl auf dem Radar",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:Yahoo Sports"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 20,
+"S": 10,
+"Q": 6,
+"C": 15
+},
+"score": 26
 }
 ]
