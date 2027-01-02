@@ -1,153 +1,150 @@
 {
- "day": "2027-01-01",
- "at": "2027-01-01T06:05+01:00",
+ "day": "2027-01-02",
+ "at": "2027-01-02T06:19+01:00",
  "stats": {
-  "eigene": 83,
-  "getroffen": 6,
-  "weit_unten": 11,
-  "verpasst": 10,
-  "eigenformat": 56
+  "eigene": 144,
+  "getroffen": 7,
+  "weit_unten": 2,
+  "verpasst": 40,
+  "eigenformat": 95
  },
  "missed": [
   {
-   "title": "\"Acht Ausrufezeichen\": Günther erklärt Eugene Germans Wert für Bayern",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTWc0eFRkMnl5MWpzU2xOUWRUb3JSSEhIdTlBNDVJQWVRQU0ycXZoZlN1RjF5R2JNNHhIcXFVTkF1ZjM1ZlpiQVVjNlFGRFJ1bmVuNUl6bEZ3M3kwa09MdmJyOURDVGs1ckNoVVhkc3JDVWhxX2YxbVAtLUFZSjc2RmN1SFlXMEIwT080UERMTEpJYXZLcEJQRTM5bjlDenhkRVpORl8xZDQ?oc=5"
+   "title": "NFL: Silvester-Wahnsinn: Burrow und Chase führen Bengals zum AFC-North-Titel gegen Ravens",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8xY1hMZzdVVGpWeVJHYUFaTlJZUkZNbEFTQmd6bEI1WmpRWGZqN0VMMEQwcmVXWC1aUmk2c1haLWxBcEN6UlpCeGo4Rzh1TjMxMmlZOWNKdWRRNkp3V014QXBISTJYLUlFakxyMkJjVjdzR3RfNUlnbUhQc2o?oc=5"
   },
   {
-   "title": "\"Dann werden wir wieder Weltmeister\": Günther glaubt weiter an Theis",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaHdSZU5haFhQQWdRdGVyaGpIc0Z4NGgxandQVDdsbGx5dmNqb1llVTdGMy1yT0pKRG9UQVI3THVrMUUyZUdwci13NzRVZV9UeGJVeUxkTjVxcVU1NHpFVUlVNGdrRF9MSmR0OHcyV2lZQWJEeHBUeWo1ZnAySjZNQmxRVjdobDZNczlEWm1BLVVuOW1QWm1Dcy1HSW9jQUlLN1JWSmItMDR1VlBxU0htcXIzOUFRVkU?oc=5"
+   "title": "Ravens-Slapstick und Chase-Spektakel: Wilder Bengals-Sieg im Video | NFL - Highlights | Video",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNTJ1VVhSRnFKa0VNR19RaTJQblFybkZvUWwtNE4xNjF6dHJ0bW9XLVI3cWY4Sk4zZjB1ZEppejRWV1VNR0Z1bnhOMDBfeFRZRmkzMDVnX0hVaktBdFNCa0pUdkdVQjFoT2hvMkwyOURhc0F0TnU5YkFqSWo0N3ptM2tXY0pPd21IVDhZcHFvRy0zck1QdzJTNFMyMWM3SVFMS1Vr?oc=5"
   },
   {
-   "title": "Verlängerung bei Bayern offen: Auch Lyon ist eine realistische Option für Gwinn",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOREpKMFdsaVlSU0FLREJRWTg3OXIxS1BITzdMNWNIVXhVR1VqcDBZSkFiNEFpQ1pydnVjdGdlREFtbDZ5MXJveU9UbWdqaUVFTEd1ZDdVQzFjUXp3NTJONktTc3M0NEsxdEZWNlFacHJSYjc1dmh1MGNic2tlLS1ZZUJYM2F1ZjBpcXk2eDJSbjNIcFJYdVU0TnI5cUF3eWx5MF92MzJoc0FVMGFIZEtCU3NVTTQ1RWV2OVE?oc=5"
+   "title": "In Robben-Manier: VAR verwehrt Ilenikhena den Schlenzer | In der Nachspielzeit | Video",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRVEzUmMxQjQxZlFrREtWOUhFLXVkSFdlOTVyQ3Y2bWg0NWtzNVVsWk9EM3RLdEhLN0l4VUV4b1pQb2RvYVR2V054UUt4aTBYU0ZaeE5GYjJRN0N2amZmdjVVQS1MYjVoS0swR1JsbTZuZnNGT083aWhIakdtWnlBMGRpcXhtQXRfb0xLazlDUTZBNzVy?oc=5"
   },
   {
-   "title": "Mohya dankt seiner Familie - und nennt seinen schärfsten Kritiker",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa1ppRUhOR1BTcXFmV2xtXzdSeW5GckxrR0dzbXM3NVdxWEh3SFhtT2R4Smd6ZnNjS3Z6ODh0T2VGdkZHVE0tYzZ5ZVhQWG9BQWMteTEwb3d5UFkwY1J3MDR4ZWxVdTFybjU4bjkwTXFRWEdWVWVBWWV0YzhhX0NKQm85X1Z5N0s2RHVPemJZNFprQzNSdmUxdmhhSmYyZF9oMUJyMQ?oc=5"
+   "title": "\"Verliere Geld\": Satou Sabally über mögliche EM 2027 und ihr baldiges Comeback",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVFBpUkptS3E5WU9QcTVwTWZkdUJBV2dPMDdKSm01cXg2VTVZanJoQW1FYTFRUGU2Qy1aSGVOdGlzUUM1d0lsUUo2TmZWbXkwbU42ZDVYSzI1VTdyaGthbjB5MmZaZnFhZUc0R0dYdktzY0EzTU5yZFRhRk80eTJERnlDRXp6ZXJNWGdFWFVfWjV2YzRyTGgxbk5aS1Y3am5TMEQwRUU3X005Ny00SkZIaVRBaDJvaTI5b1gxcGxn?oc=5"
   },
   {
-   "title": "\"Spürbarer Impact\": Schüller wechselt auf Leihbasis nach Frankfurt",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcmJFUEtBWU55cHdaSUtHZHZnaThDVC0weXUxc0JnaDNQMFZab2Y4dXJJY1o1V1FGY0NTM0ZfeGF0bGVlSDZjLWFHUURDV0RrUllhMGN0S1pnMXZzY2JEY3JjNDVWLU4xMm14b0JqcWV0dHBRUF82c0Z4bUpMVXRHbFZNTzQ1ZUhUWXA1M2hEeHNGMFl1eWlEYkNuc09RTXBRQnpwSkF3?oc=5"
+   "title": "SGA lobt Thunder-Mentalität: \"Ist unser Rückgrat\" | Rückblick auf 2026 | Video",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYWxva3F2cTlKMDQ1VHdnTXJ5NVpCV0F2dU0xcW1rVjgyUWg5dnRlbWxqR0pzY1RRQVVIcmJMMm56RzVoTk50alVGTDg2dW5vTTlTNXUtc1JJRkVPVWVJU3cwMTRPc1NmNm9FSTlPLWdVY01NajFwdDFtME5DcFViNm16RHRsbk1GUEt5MA?oc=5"
   },
   {
-   "title": "\"Unfinished Business\": Isakov wieder 3x3-Nationaltrainer in Österreich",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSW1NRU5VdVNvcmh1N0lYS3M0RHpYN1ZXdE1pTk5PZElhSmlKZG5TRy00SnEwM3Z4RVFMMVNUSTlRbE5DY2pjbzBZRXp3UnloYnRvTEotTDFPYkt4YVhvT05mZEtPV1hrVkZIZVR0LUNqcFFjQUN5cHFROU50c0xfaW9tV1pOMnotRTdVa2JRbmozT2JGQVlxSExva3MwdnJITXFFRF83SEdySDJGN3Nlb0c0N1hoZGJ4THc?oc=5"
+   "title": "EuroLeague: Ex-Warriors-Draftpick Baldwin verlässt Roter Stern",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdjlQNUdWYVphVkRGbFU4WXJ1U25jVmFydXVQaDdka01PTjgwNFlmM3llYUxjbHlGYVpreWdvVEJmdm9fTGRraWVpc1VhclBlak9fR2FfdE5ObHRjUWc1d1dsdVFmeTk5MXYtLWNtVTNvdElSaDhubGotLU5RQlZkeWhGSTRzN2FsTlh5QlZmWUFrOUV3RUlqeDFjb2F4Q3ZISHdv?oc=5"
   },
   {
-   "title": "NBA - Anthony Davis bekommt bei den Golden State Warriors seine alte Rückennummer 3 zurück",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZ3lPNlR5Tm40aGF3d0FyV3BnNHFKaGVGMTRrM2xZOVduYk9sVGFVZVRFaXFJUFJYN0NoVzh4NWladTdleGdlVnRid0poSkd5eXpfZEt0U3Z3VUFWc0t5dEFzYm0xSDV3RFU5THFXbkRwUUkwNzY0VVllOE1XVGZiWjZxNGdtc1I1dDh4V1VFU3JydHVBTlJfX3VzZTZaajFObFhZRmRQU2t0LVo0eFkzZllqUlV2bUc0ZzhIMEtlNWgyamJwaXpv?oc=5"
+   "title": "Hungriger Gejagter: Zverev \"will weitermachen\"",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYWpYOXlEM1VSNHNzOWZZTzBRSjFQRTVBZXRIZWZ2OFBST2FlQTQyUVFDaFpoUDNxNThHNGVpaUVsakhwWDV2dk9ZeWcxX0p3TFRqcTY0eUhNWTNOWkZ6b2g2YU1fV1p3ZjdYRHlQMzJQMlJWdWkyQzd5cVNzQ0dYVVFTTTJfd2pi?oc=5"
   },
   {
-   "title": "Zurück zu den Wurzeln: Davis bekommt bei den Warriors seine alte Rückennummer",
-   "url": "https://www.basketball-world.news/artikel/zurueck-zu-den-wurzeln-davis-bekommt-bei-den-warriors-seine-alte-rueckennummer-1285209"
+   "title": "Teuchert wechselt nach Darmstadt",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObTdLdkpZbndIVUh3WC1SWllRUmV1YVR0WTdaeENuVTAzcGFkMW0ybWtVNkxKVXJUSGRmYV9pMWxpZ1M4bVAwbVVFQXFoVU5LLVAzdkVEdDZ6dWc3VGR6RXI1ZjZCTUtuZG1GTEQ0LTBvR0xfa1Z1R0NEUUJUZHRjalRPN1VYWVlJZGtGSQ?oc=5"
   },
   {
-   "title": "Bayern II verliert den Kapitän: Heindl wechselt zur SV Ried",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPT25EMWdWLV9qZDZNR3dPV1ZmX0tsWWtYLWFfdnFSWUJncFNIeFVaeVhja0Z0TTc2QWppdFBQWktpU3FhdTA0d1docE5fd2VBTHRvUDgzYXQzbE1hUkU1YjJaUldfWDRYZFdjRm9XM0RuRURXV0c1MDNfM0YxZzNfUDZvZFF5NVZBN3lUM3BjZThXaVdmeG15Q28yaFRpdw?oc=5"
+   "title": "\"Verliere Geld\": Sabally über mögliche EM 2027 und ihr baldiges Comeback",
+   "url": "https://www.basketball-world.news/artikel/verliere-geld-sabally-ueber-moegliche-em-2027-und-ihr-baldiges-comeback-1285270"
   },
   {
-   "title": "Biathlon-Hoffnung Grotian gibt vorzeitiges Saison-Aus bekannt",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNDFLTEE5MVVDWklVR3VTR2xWM1pLMFJ5Tndwd0I5WDRKXzlSQ3BMME5Ud3JweUtEUm9CTFlpX2lGdjZxMkNfZmdKMUFuQ2I1OEprVi1LeWFuYmluRDQwZk85MzhxYnhKeVdMcTJIWW5Ud3RSWEZKTC16cWNYSHJMSkd2Mk5fcXNSRzhZLWxoYko4U0E0cjJpVjdOREwwZmRG?oc=5"
+   "title": "Biathlon-Weltcup auf der Pokljuka: Zeitplan geändert",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcDJxbFNDbFIxWG9RY29QUkVSbm9UMi1uVGR0Wm1NeFQwTDhLMl9oQjFZa2E2X3lvY2RKLUVpSDdPWjNQcm9kckU4T0hLSDlISW92c2N4RlZQVjNGNlRHOWxuaFgxYU5nbGZyR3Q4TGtCQ3ZBaldSUVBWekUwaXczRlpDWHJna1ZjZFo5cWU3ZkhjV253?oc=5"
   },
   {
-   "title": "NBA - Neue Ära in Golden State: Wann feiert Anthony Davis sein Warriors-Debüt?",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcW02YjJQdjRWLXpOZk5hbnQ5bkxhM0VwMk5VN2IxMkIyV3l6cHh4emJabnY5cWVpNE9UZXYwZmVESWJZVnlvcGhlRlVZNnJIN2V3eFRjUTJpNUFsMDlXTHZIcVVLUGJuUGlTZFlZUTNsT0FVUDhWLWhXcUhvTEVmYXNETy1fUHdDNUpYcExub1hPVUZoSTE1VWhTWEx3b0JYTEZpYnRobmN5ZWFGREgwVzZlR28?oc=5",
-   "radar": "‘(Stephen) Curry Has a 6’10+ Teammate!!!’ ‘Its Ring Season’ – Warriors Fans Hyped as Anthony Davis Trade Becomes Official",
-   "score": 28
+   "title": "Ex-Warriors-Draftpick Baldwin verlässt Roter Stern",
+   "url": "https://www.basketball-world.news/artikel/ex-warriors-draftpick-baldwin-verlaesst-roter-stern-1285275"
   },
   {
-   "title": "Neue Ära in Golden State: Wann feiert Davis sein Warriors-Debüt?",
-   "url": "https://www.basketball-world.news/artikel/neue-aera-in-golden-state-wann-feiert-davis-sein-warriors-debuet-1285139",
-   "radar": "‘(Stephen) Curry Has a 6’10+ Teammate!!!’ ‘Its Ring Season’ – Warriors Fans Hyped as Anthony Davis Trade Becomes Official",
-   "score": 28
+   "title": "Zurück in der 2. Liga: Teuchert wechselt nach Darmstadt",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZmNSTEd6aExHai1YSmkyUUxqS05hNWxxdndkOVFLNDJFYmdGWWVvOEF6VHZ1MEF2T25qTzRzNEh6c1lBYUc3LVNTZFdGM3RrMHlJVXpEaGhacHg1Tm10ZXEwWDI3WlpfeE1rWmFLeEdCUkNHb1JKZEhEb3F3aHJ1QUE4Tk1ySk1PVkhhdFMwWEZHNHpGTjRz?oc=5"
   },
   {
-   "title": "Kroos steigt aus der Icon League aus - Neues Format ab 2027",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ2Q2LVVBRTQ3SEJOVTdVblpPUldzN3dQUWRBbm40WWFKVXNkZjZJM1Jvby1zSUQ3Q2l0VEluM3Y3TG51YmxjcldreGg1SHVNblRIUzdDYnZxM1NmRnNpS1N6VEZ5eGlxMHZKSWpMWHVmOGJhbFZydVI1NVlteXVVbFRadXJIRERTNW9OeEZVVVFzeGpmdFFkSzR2NA?oc=5",
-   "radar": "Icon League: Toni Kroos steigt aus! Neuer Plan mit Dennis Schröder",
-   "score": 34
+   "title": "Fotofinish: Gimmler verpasst Podest zum Auftakt der Tour de Ski knapp - Carl wird Sechste",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaFVVaVBjc29hWDc5c1JKaWZGZ2o3bmlUdjF1QS1RWlJmQVF5bEF5X2tUZU9VRWRxR29VLWc3S3FUN284NzZzc2JObHhyeWNyZWJFTTlUZzdBREtHNGtWaTZlYUtjZE9qMUpVbGVvWWF5MUtJdmhLQ0pVekZrR05Ta1RwQlRRRk1JczNMX1FFLWlxdm1RRzU1bFIzTGRkWklLbE91aEhobEpJd0xJeVZ1T2oyb1Jhek5Qc3U5Z0c2emZzdw?oc=5"
   },
   {
-   "title": "Icon League - Dennis Schröder nach Ausstieg von Toni Kroos offenbar in Zukunftspläne eingebunden",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSGZsbHN2Vld2czlPLUdUZnIxd1pST0VCUkZvTzR4N25KTzBHUmFNSUlIQTZPTHpPczN5ZmlZeFNtMjVlWWN0cEc4TWZHTlFIcVRHSlRwdU8zb3lZUjVhUmQ5Wm56R0c5aklWUWpMZWZlMkI2Z0txVHNxcTlQM2R3blZvenVnRThrRHdMR3FfS2hHVXU3RDRack1fREk3NDJlaHFpY2pPdnZWNEhUNFdIUjBuWUc4VVZDeFRaUjN4QWRodWlVbXUtYlZBaw?oc=5",
-   "radar": "Icon League: Toni Kroos steigt aus! Neuer Plan mit Dennis Schröder",
-   "score": 34
+   "title": "\"Nur ein Zwischenschritt\": Burrow gibt sich mit AFC-North-Titel nicht zufrieden",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN3dqN2F2YkdPb1ZrUXpMMG92XzV5TzA1eUJlSTc3bG5aYlBBd20xdXl4V2tEMFc3Yk5WUjBwc3M3Q1JaaTk1ZnhybVdvZEVISzNiRi1PbHNGd3JCTS1LS1dzS19wZHVabHp2U1llSVhvQTgyOUNoVE9OWVR0M0dRZGIwY2pqa2thSlFvMnBCNkZaOVBXS2p5WWgwRVNSMG1wYU1taDZGMWFNZEpFZ3N3ZTNn?oc=5"
   },
   {
-   "title": "Nach Kroos-Ausstieg: Schröder offenbar an Übernahme der Icon League interessiert",
-   "url": "https://www.basketball-world.news/artikel/nach-kroos-ausstieg-schroeder-offenbar-an-uebernahme-der-icon-league-interessiert-1285210",
-   "radar": "Icon League: Toni Kroos steigt aus! Neuer Plan mit Dennis Schröder",
-   "score": 34
+   "title": "Wück mit Blick auf die Frauen-WM: \"Ich zähle uns zum Favoritenkreis\"",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZktQTXpPbVNzSWplaDFRcFpkcE9mZG9RTEZGenFORFRjYk9iZ3NYSmNnZkNwV1pOdnQxYloxdVBnekNLY0ttWnZ0LWRmRmk4VUJZdUdQeEZLWEswWndoa2UxdkVwdXJFOTBMNFhhNE0xRFNEcVNLQXNrRm5Wd3RkVGhodHpJQnJKdXQ0TUN2M1ZLSWhQVXU2MXJlSXBtWWM2VjE2UUpleTg?oc=5"
   },
   {
-   "title": "NBA - Isaiah Hartenstein erklärt Dreier-Boom bei den Oklahoma City Thunder mit einer App",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWE13VkY2ZUQ1U0ZDS0VFdnZ4Tkc1WGlHNVNzTjhKNUN6eHBFUm00elZmZnRwbWw2TUtsSXhacTZtNGJ1aGliMS11VFRvUF96cWNoNFRXNmQ3WlgtSEFqQ0E5Mkk4TmhsOXVfNVFrUmtCRy1TRXlCTlhPSk91SjZpSWZNX3ZRREtqWTUzWjBNT19oUmY3UmIwaGdpM0JRUVViVHNZUERuTTZRczRuYmMyZnRUYmVweDlLSjUxUHhSbVlQbGRDdWc?oc=5",
-   "radar": "Mark Daigneault Says Isaiah Hartenstein's 3 Point Shooting Is No Fluke",
-   "score": 34
+   "title": "SGA lobt Thunder-Mentalität: \"Ist unser Rückgrat\"",
+   "url": "https://www.basketball-world.news/videos/sga-lobt-thunder-mentalitaet-ist-unser-rueckgrat-1285279"
   },
   {
-   "title": "EuroCup - Omer Yurtseven wechselt zu PAOK Thessaloniki: Vertrag bis 2029 beim Team von Andrea Trinchieri",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOVUyR2RjLUdGMzl4N211bVVQNHpiWDVqc0dwWmZVYWRILUNabTU0aERya3N1Z1VSOXh1Zjg1ZWxvRXBCcTFQb0x6eUt4NUJ6RGg2LVJrT1Z2UnVZX0MxSjBmVHdRczhlR3Rka0NhNFBMUVdwY09JWldaVU9oUnVhamRSaFZORmE3Vm1KaVhDcmpXWlFnWXVWTkVxbTB0WGtyRXcyTUg1eVBkOWtlRWZTRTVVQWczb0JMMmJvVA?oc=5",
-   "radar": "Former Houston Rockets center officially signs with PAOK",
-   "score": 28
+   "title": "Viel Wind: Neujahrsspringen beginnt früher als geplant",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUW1rLWZFLVhKWm1NdXdIdnZNbnBiRTNYTFBXLVh5Sm1VajFocGRpaHB0d3BRRGpyY053WGdmWlBMMUJ6UVZ4RmhOSWdEQXFWVkFyLW91czNKWnFJa0xPUlNJVWZFaF9PWms5UFNIWEZLdUZ5QlBIZzM3dElnOVlTV2g3aHB4UDVPZWx1bDFoWnl5cXJRakFn?oc=5"
   },
   {
-   "title": "Nach 0/30-Durststrecke bei OKC: Hartenstein erklärt Dreier-Boom mit einer App",
-   "url": "https://www.basketball-world.news/artikel/nach-0-30-durststrecke-bei-okc-hartenstein-erklaert-dreier-boom-mit-einer-app-1285245",
-   "radar": "Mark Daigneault Says Isaiah Hartenstein's 3 Point Shooting Is No Fluke",
-   "score": 34
+   "title": "Fürth befördert Petrovic zum Cheftrainer",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTDJfRzhlMUtjdmg4LW1fMWlGYmFtQ1gxNlItdWlVSjhqNlRiSDhEd3VULXM5Z2lhTG8xVXU0Q2xIWkFadUhsVG5JSWUya1FiNjR0QTZiSmpvbWZpTkhEMUVZYzlDT0d0Tkx6VDlxeEExQ1hBeElCZnRPU3V1dDJaZ3FjMlFWX0ZLWVR5dml0X0hCd2NMSFY1ZjJ3?oc=5"
   },
   {
-   "title": "Basketball - Boulazac Basket Dordogne trennt sich von Ex-NBA-Profi Patrick Beverley",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWUF1THpXUWZQRXdGNkNPdEdqM3A2a0dEU3czRlVsd0Y5c3QxSTZDUDNVV0VBTUFtLXdCRmJxZ1lOVFNxMjNVWm84MzZ6VmVyNE1xU3NRNmRDeWtGV05MdG1LTXFqYTByb2RaNldTSDJLcm5DRXpEa0gzSUduVTcxZ1ktSWtRZGtCbG9kNFd1YjAyRWNpWmxmVDdVNnFFZkY0M3RILVQzNE56cFI0bDcyUHY0OHZLMUZUV21NczA4aFE5cXpsZkkwVlNLZw?oc=5",
-   "radar": "Former Lakers guard leaves French club after just four months",
-   "score": 34
+   "title": "FUT 27 im Revisit-Test: Der Dopamin-Speicher geht auf dem Zahnfleisch",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ3NZYVA0N3A5V19wUDFVS1hvYjhpcm5LdlZnZGUzVEFNZld5MElOS0kzMkxLMkZxS195SGtNWVF5bHF5OVNBVzc3dTI3a25oQnhVa2twSWpRYVNaWTF2WWk1OG9rb0FZRkt6MkF0Nk14NmVDdFQ1VmJfS3N5ZFpnU0JMRWVZNXpDQlNkdTEzWWR6SkxYOWRPcXJIUVJMZlJ4Mm85TkZ0dXJxUQ?oc=5"
   },
   {
-   "title": "Verstärkung für Trinchieri-Team: PAOK verpflichtet Yurtseven bis 2029",
-   "url": "https://www.basketball-world.news/artikel/verstaerkung-fuer-trinchieri-team-paok-verpflichtet-yurtseven-bis-2029-1285220",
-   "radar": "Former Houston Rockets center officially signs with PAOK",
-   "score": 28
+   "title": "Rätselraten bei Hull wegen Stürmer Vaz: \"Ich weiß nicht, wo er ist\"",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUlZIcXFSRi1NazFPcUtSUDJzc0l0U2Q5cERPVERIQWowcmtLSTdhZC1XS214UlpTajlkR0Z4ekMyeGdSb1FqVXJpdHVrbmpPMS16NVVwcmxZSzR3ZzFYbzVGODVORnBVNkZpcHplMGgydy1DYTRXdmhUM2wxeEhFMXZzWVdvVG4zcWJUdUVtWElHZE9uVHJVNHFxWlI2YnppX3BVcVZfbw?oc=5"
   },
   {
-   "title": "Scharfe Worte zur Trennung: Beverley muss Dordogne nach nur vier Monaten verlassen",
-   "url": "https://www.basketball-world.news/artikel/scharfe-worte-zur-trennung-beverley-muss-dordogne-nach-nur-vier-monaten-verlassen-1285244",
-   "radar": "Former Lakers guard leaves French club after just four months",
-   "score": 34
+   "title": "\"Wird uns noch viel geben\": Maresca stärkt unzufriedenen Foden",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWkRsdWlUbEp6UTFwUy1rQWI0QlpzRWhpdjB1c3dKdmxnSFFzeUtZa0Fpb3pvUlMxcDBMdENya1V6VEQ5bUtpMkZUaDdrT3VZLXdWclJKMHhVVldoME9PM0JXc01CREtfUTlfYkhwTWNNMERhS25IQTlUMDJRWlp5VUlfcExTaE02NlBDRDJmNWwzWUZBLV9Tdl9Cay1RMG8?oc=5"
+  },
+  {
+   "title": "Barcelona kann wieder auf Lamine Yamal setzen",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYXRpaUlyN1hxakltN2RacDktRFhLS0l5by1GaENxUGcxb2d5RHdSTEhId1d5SDluV3VlU2d3X3pLNFcwRUcwT1FzTFhvSlZxYVdtejVFWXRyMjdLOHFUVEpMbVlEcjZmNXNzb2RFeDlOVEpQZS05LTVPbHd1YjlmMVNjd05teUROOThn?oc=5"
+  },
+  {
+   "title": "NBA - Kristaps Porzingis vor Buyout bei den Washington Wizards",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTW5MTVcxdEZlRklnM0hUTFhrRnVUMV9sdWdjeEFYN2J0bkxFbG1hOWYtTV9TMnVZek51UjRHa3R4MXgwZ3dDdy1MS1l1Sk1lc1RQSk5EcjhnSWZEOHpVYjJ0X0VIalFOWDNwR0JSUDNyRXo2MzVGMDVuMmRHRGNOV0NzX2lJd3Y5Q3ZoZWtSZw?oc=5"
+  },
+  {
+   "title": "Xabi Alonso: Rogers wird \"mit Sicherheit noch besser werden\" | Hohe Ablösesumme als Last? | Video",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYWd0ZldtNTd2dDU4U3JhdmR4bXBPdGVBaU83QjNSaEVrTVo0bjdjOUthTVRIWGdTNHJVZHhyX3JCMmZ6SFdHUjhJMElKeWIxMk9TcGh6YjRpbmt1VTl1TlJQR1p0YUdXT0o4UlRWajVTQ1JWWGJ5ZUlHaFFFeVRjR2VvWmQwcmlRRl9wSjNBTTlJMVBCd1Eteg?oc=5"
+  },
+  {
+   "title": "Porzingis vor Buyout bei den Wizards",
+   "url": "https://www.basketball-world.news/artikel/porzingis-vor-buyout-bei-den-wizards-1285312"
+  },
+  {
+   "title": "\"Bestens bekanntes Gesicht\": Bebou trainiert beim KSC mit",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOGRiVF9kYW1Da1U2TmItdnpmUzFiRlEtSXpBQ3ZGbG91SnYzaGc0NGswaVVnak5tcDJqeFlQMU5ZTjVLSVhtenAtUC0yM09tRV9DY05Qa1B4dkhCVTREbU5XbFNDTVNudnpCS0dGbmdweUF3NWthc0dYYXlqdFhreUxXaWRlTzBwWGh5M2ZvNzVNcW9Kbmdz?oc=5"
+  },
+  {
+   "title": "Wolfsburg verleiht Eigengewächs Hensel zum FCI",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcXlXYnFQSnRjSlNQNi1OVlgtclc5UWZsMEZncERHdFIxQlVwM0poelRBZWpLTzZsZTE3cTRWREtZQ3hRY2ptVGxQZlZEbDFNWnB3bHFwTEFwcU5SY2N1R29TdGZKWGt6TXQwV3NaUkRaMVFLWFoxTnhqUzhzdVhWcElmLVpZSGtselN4WGVoR1otb0ZxdFgxQzFuSGhwZ0dX?oc=5"
+  },
+  {
+   "title": "(k+) Königsklasse in weiter Ferne: Vier Gründe für Leipzigs nächste zähe Saison",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWXZuNVY1RkJjRG96OGhMbjRIcDI1MnJyamFPMF9aQ1FRWHRiajc0NGMwbFpZSWxONTZ2RmNoUkZRRDNOWlRYY2gwR1dHNld2NGtBZlFqNndyaU9tTW1KblNWay1YVnBmcmpfR05Qd1Y3a0dFN1lOdl9jUi1KbHNieVdlXzFIQ0R5bmptUkY1M2ljeUVUc1hkMGVNR0kwQkF0bHVJbWg1Mk5wZS05OHF5Umcxdi1MN3c?oc=5"
+  },
+  {
+   "title": "Zweimaliger Weltmeister Anderson scheitert im Viertelfinale",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR0h6dWNiVVJRV2ItOHV5RU8zM2ZrcVhlSXdWOEJKZ2N3OWtGOE4tVll0dG04RU5aZkluU0RiUkhLTElRQUZXQWhpRmoxZTE2cC1GR1hkZkQzbmU4Znk1QkJFZm9YaWN2T0pZMXVkeWthV0NVMXc2eFZvQ3p3TXRETzJ0NWpOdDVxajBLNU9hMXJ3aG5MQjh1SHpxcWZyZw?oc=5"
+  },
+  {
+   "title": "Warum Fiebich nun doch auf Project B verzichtet",
+   "url": "https://www.basketball-world.news/artikel/warum-fiebich-nun-doch-auf-project-b-verzichtet-1285315"
   }
  ],
  "hints": [
-  "Das Radar deckt die NBA- und Transferthemen fast vollständig ab. Bei den Basketball-Meldungen fehlt nur wenig.",
-  "Es fehlen Experten-Interviews mit Per Günther zu Bayern (Eugene German) und zur Nationalmannschaft (Theis). Solche Aussagen stammen meist aus TV- oder Podcast-Formaten wie MagentaSport.",
-  "Österreichischer Basketball abseits der Profiligen fehlt, belegt durch die verpasste Meldung zu Isakov als 3x3-Nationaltrainer.",
-  "Kleinere NBA-Nebenmeldungen zum Davis-Trade fehlen, etwa die Rückennummer 3 bei den Warriors. Mehrere verpasste Schlagzeilen (Gwinn, Schüller, Heindl, Grotian, Mohya) betreffen gar keinen Basketball und sind für das Radar irrelevant."
+  "Die meisten verpassten Schlagzeilen sind fachfremd (Fußball, NFL, Darts, Wintersport, Tennis) und für das Basketball-Radar irrelevant; im Basketball-Bereich fehlt nur wenig.",
+  "Die Aussagen von Satou Sabally zur EM 2027 und der Verzicht von Leonie Fiebich auf Project B fehlten trotz vorhandener englischer Namenssuche – deutschsprachige Interviews und Berichte zu den Nationalspielerinnen werden offenbar nicht erfas",
+  "Der drohende Buyout von Kristaps Porzingis bei den Wizards fehlte, obwohl das Radar Porzingis-Themen rund um Warriors-GM Dunleavy hatte – reine Buyout- und Vertragsmeldungen rutschen durch.",
+  "EuroLeague-Personalien aus dem Balkan (Abgang Baldwin bei Roter Stern) sowie Zitate-Stücke wie SGA über die Thunder-Mentalität wurden nicht gefunden."
  ],
  "added": {
   "queries": [
-   "\"Per Günther\" (Bayern OR Theis OR Nationalmannschaft) when:3d",
-   "Österreich Basketball (3x3 OR Nationalteam OR Nationaltrainer) when:3d",
-   "\"Anthony Davis\" Warriors (jersey OR \"No. 3\" OR debut) when:2d"
+   "(Sabally OR Fiebich) (Nationalmannschaft OR EM OR \"Project B\" OR Comeback) when:3d",
+   "\"Kristaps Porzingis\" (buyout OR Wizards OR waived) when:2d",
+   "(\"Crvena zvezda\" OR \"Red Star\" OR Partizan) basketball (leaves OR \"parts ways\" OR signs) when:2d"
   ],
-  "people": {
-   "Günther": 20
-  }
+  "people": {}
  },
  "queries": [
-  {
-   "q": "Bucks Horst (GM OR fired OR parts ways) when:2d",
-   "lang": "en",
-   "day": "2026-12-24"
-  },
-  {
-   "q": "\"Franz Wagner\" (injury OR return OR update OR comeback) when:2d",
-   "lang": "en",
-   "day": "2026-12-25"
-  },
-  {
-   "q": "(Curry OR Harden) (\"all-time\" OR \"top 10\" OR passes OR surpasses) when:2d",
-   "lang": "en",
-   "day": "2026-12-25"
-  },
   {
    "q": "NBA (milestone OR \"all-time list\" OR \"career record\") when:1d",
    "lang": "en",
@@ -257,6 +254,21 @@
    "q": "\"Anthony Davis\" Warriors (jersey OR \"No. 3\" OR debut) when:2d",
    "lang": "en",
    "day": "2027-01-01"
+  },
+  {
+   "q": "(Sabally OR Fiebich) (Nationalmannschaft OR EM OR \"Project B\" OR Comeback) when:3d",
+   "lang": "de",
+   "day": "2027-01-02"
+  },
+  {
+   "q": "\"Kristaps Porzingis\" (buyout OR Wizards OR waived) when:2d",
+   "lang": "en",
+   "day": "2027-01-02"
+  },
+  {
+   "q": "(\"Crvena zvezda\" OR \"Red Star\" OR Partizan) basketball (leaves OR \"parts ways\" OR signs) when:2d",
+   "lang": "en",
+   "day": "2027-01-02"
   }
  ],
  "people": {
@@ -474,6 +486,14 @@
    "weit_unten": 11,
    "verpasst": 10,
    "eigenformat": 56
+  },
+  {
+   "day": "2027-01-02",
+   "eigene": 144,
+   "getroffen": 7,
+   "weit_unten": 2,
+   "verpasst": 40,
+   "eigenformat": 95
   }
  ]
 }
