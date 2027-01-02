@@ -1,48 +1,5 @@
 [
 {
-"id": "63c1227e04",
-"t": "2026-12-12T08:00:54.708805+00:00",
-"title": "Keyonte George refroidit les Los Angeles Lakers d'un tir décisif devant leur public",
-"bbw": "Heat verpassen Cavs brutale Abreibung, Lakers werfen Sieg weg, Sixers ausgebuht",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:L'Équipe (Basket)",
-"star:Doncic",
-"star:Dončić"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 10,
-"Q": 4,
-"C": 15
-},
-"score": 35
-},
-{
-"id": "954857f2ab",
-"t": "2026-12-12T08:20:57.659556+00:00",
-"title": "Celtics top Spurs for Boston’s first NBA Cup title in homecoming for Brad Stevens",
-"bbw": "NBA Cup - Wemby fehlt die Hilfe: Abgezockte Celtics besiegen Spurs",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:The Athletic",
-"star:Jayson Tatum"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 8,
-"Q": 10,
-"C": 15
-},
-"score": 71
-},
-{
 "id": "b404c21d49",
 "t": "2026-12-12T08:20:57.659556+00:00",
 "title": "Celtics' Jayson Tatum says no to raising NBA Cup banner to TD Garden rafters",
@@ -31778,5 +31735,48 @@
 "C": 0
 },
 "score": 29
+},
+{
+"id": "c5f52edc6c",
+"t": "2027-01-02T12:20:27.924898+00:00",
+"title": "LeBron serve un assist spaziale in no-look per Embiid e poi esulta così: la top 5 della notte Nba",
+"bbw": "NBA - Historisches Triple-Double für LeBron James- Celtics-Serie immer unheimlicher",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:La Gazzetta dello Sport",
+"star:LeBron"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 15
+},
+"score": 54
+},
+{
+"id": "5da70fc966",
+"t": "2027-01-02T12:20:27.924898+00:00",
+"title": "Stephen Curry Reacts to Warriors Trading Draymond Green to Wizards for AD Without Consulting Him",
+"bbw": "\"War ein Schock\": Stephen Curry spricht erstmals über Draymond-Green-Trade der Golden State Warriors",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Bleacher Report",
+"star:Stephen Curry",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 7,
+"C": 0
+},
+"score": 26
 }
 ]
