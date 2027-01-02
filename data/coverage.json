@@ -1,46 +1,5 @@
 [
 {
-"id": "b404c21d49",
-"t": "2026-12-12T08:20:57.659556+00:00",
-"title": "Celtics' Jayson Tatum says no to raising NBA Cup banner to TD Garden rafters",
-"bbw": "NBA: Cup-Banner im TD Garden? Celtics-Stars mit klarer Meinung",
-"feat": [
-"comp:NBA",
-"type:Stimmen/Analyse",
-"src:ESPN",
-"star:Jayson Tatum"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 6,
-"S": 8,
-"Q": 9,
-"C": 0
-},
-"score": 35
-},
-{
-"id": "ac28dae5bd",
-"t": "2026-12-12T08:20:57.659556+00:00",
-"title": "\"Ich will mir keinen Ärger einhandeln\": Stars der Boston Celtics lehnen Banner für NBA-Cup-Triumph ab",
-"bbw": "NBA: Cup-Banner im TD Garden? Celtics-Stars mit klarer Meinung",
-"feat": [
-"comp:NBA",
-"type:Kontroverse",
-"src:SPOX"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 12,
-"S": 0,
-"Q": 4,
-"C": 0
-},
-"score": 32
-},
-{
 "id": "19e5c93514",
 "t": "2026-12-12T08:20:57.659556+00:00",
 "title": "NBA Cup, Jayson Tatum MVP dopo il calvario per l'infortunio: «Ho imparato a dare valore al presente»",
@@ -31778,5 +31737,46 @@
 "C": 0
 },
 "score": 26
+},
+{
+"id": "40c10b9230",
+"t": "2027-01-02T13:21:12.010982+00:00",
+"title": "Dunleavy Says Porzingis Left Warriors ‘High And Dry’",
+"bbw": "\"Mieser Zug\": Warriors-GM tritt gegen Porzinigs nach - der antwortet",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:Hoops Rumors"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 0,
+"Q": 7,
+"C": 15
+},
+"score": 47
+},
+{
+"id": "0b7cdcbb0b",
+"t": "2027-01-02T13:21:12.010982+00:00",
+"title": "Kevin Durant Says Rockets Need to 'Go Read Twitter' to See How 'Terrible' They Are amid Struggles",
+"bbw": "Durant wütet über Niederlagenserie der Rockets - und schlägt mehr Twitter vor",
+"feat": [
+"comp:NBA",
+"type:Stimmen/Analyse",
+"src:Bleacher Report",
+"star:Kevin Durant"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 6,
+"S": 8,
+"Q": 7,
+"C": 6
+},
+"score": 30
 }
 ]
