@@ -1,26 +1,5 @@
 [
 {
-"id": "0b864c10d1",
-"t": "2026-12-12T08:57:43.065315+00:00",
-"title": "Virtus Bologna opens new arena with a 100-point performance",
-"bbw": "Mumbru jubelt, Theis bleibt blass: Bologna überrollt Maccabi",
-"feat": [
-"comp:EuroLeague",
-"type:Meldung",
-"src:Eurohoops",
-"ger:Mumbru"
-],
-"parts": {
-"G": 30,
-"K": 11,
-"T": 4,
-"S": 0,
-"Q": 8,
-"C": 6
-},
-"score": 27
-},
-{
 "id": "b5e7ba227a",
 "t": "2026-12-12T09:17:50.290209+00:00",
 "title": "NBA Cup: Celtics' stress test of Victor Wembanyama raises questions about Spurs",
@@ -31777,5 +31756,25 @@
 "C": 15
 },
 "score": 42
+},
+{
+"id": "a0dc5f4010",
+"t": "2027-01-02T14:00:54.128882+00:00",
+"title": "Kristaps Porzingis responds to Warriors GM's harsh accusations",
+"bbw": "\"Mieser Zug\": Warriors-GM tritt gegen Porzinigs nach - der antwortet",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BasketNews.com"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 8,
+"C": 15
+},
+"score": 52
 }
 ]
