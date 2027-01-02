@@ -1,28 +1,5 @@
 [
 {
-"id": "06f24dfc7d",
-"t": "2026-12-12T07:40:59.044557+00:00",
-"title": "Franz Wagner hat noch Luft nach oben: Nowitzki traut dem deutschen NBA-Star Großes zu",
-"bbw": "Nowitzki erklärt: So kann Franz Wagner noch gefährlicher werden",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:SPOX",
-"ger:Deutschland-Bezug",
-"ger:Franz Wagner",
-"ger:Nowitzki"
-],
-"parts": {
-"G": 40,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 4,
-"C": 6
-},
-"score": 61
-},
-{
 "id": "0d76f1de65",
 "t": "2026-12-12T08:00:54.708805+00:00",
 "title": "Nowitzki traut Wagner Großes zu",
@@ -31782,5 +31759,26 @@
 "C": 0
 },
 "score": 28
+},
+{
+"id": "b08d4d9881",
+"t": "2027-01-02T11:40:10.783884+00:00",
+"title": "El viejo Rey vuelve a hacer historia",
+"bbw": "NBA - Historisches Triple-Double für LeBron James- Celtics-Serie immer unheimlicher",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:AS (Baloncesto)",
+"star:LeBron"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 4,
+"C": 15
+},
+"score": 44
 }
 ]
