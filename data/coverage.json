@@ -1,49 +1,5 @@
 [
 {
-"id": "baabe34293",
-"t": "2026-12-11T17:35:46.779951+00:00",
-"title": "Aaron Gordon furiously confronts Nikola Jokic after defensive lapse",
-"bbw": "NBA - Streit zwischen Nikola Jokic und Aaron Gordon bei den Denver Nuggets: \"Zeigen nicht die nötige Reife\"",
-"feat": [
-"comp:NBA",
-"type:Aufreger/Kurioses",
-"src:USA Today",
-"star:Jokic",
-"star:Jokić"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 14,
-"S": 10,
-"Q": 4,
-"C": 0
-},
-"score": 38
-},
-{
-"id": "eb72bf14c2",
-"t": "2026-12-11T17:35:46.779951+00:00",
-"title": "Nuggets Notes: Gordon, Jokic, DeRozan, Bagley, More",
-"bbw": "NBA - Streit zwischen Nikola Jokic und Aaron Gordon bei den Denver Nuggets: \"Zeigen nicht die nötige Reife\"",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Hoops Rumors",
-"star:Jokic",
-"star:Jokić"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 10,
-"Q": 7,
-"C": 0
-},
-"score": 27
-},
-{
 "id": "6aa926a7a8",
 "t": "2026-12-11T18:44:03.614277+00:00",
 "title": "Anthony Davis preferred trade destinations from Wizards revealed",
@@ -31793,5 +31749,45 @@
 "C": 15
 },
 "score": 26
+},
+{
+"id": "0e01d18b17",
+"t": "2027-01-02T03:55:40.860263+00:00",
+"title": "I Los Angeles Lakers cambiano proprietà: accordo con Iger e Kushner, manca solo l'ok Nba",
+"bbw": "NBA - Vertrag für Verkauf der Los Angeles Lakers auf der Zielgeraden",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:La Gazzetta dello Sport"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 4,
+"C": 15
+},
+"score": 41
+},
+{
+"id": "a92f345f09",
+"t": "2027-01-02T03:55:40.860263+00:00",
+"title": "Lakers could give Draymond Green best buyout destination",
+"bbw": "NBA - Nach Blockbuster-Trade: Diese Teams haben Draymond Green wohl auf dem Radar",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:TalkBasket"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 5,
+"C": 6
+},
+"score": 25
 }
 ]
