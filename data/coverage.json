@@ -1,48 +1,5 @@
 [
 {
-"id": "0985f895b8",
-"t": "2026-12-11T19:24:07.009302+00:00",
-"title": "NBA Europe und Euroleague: FC Bayern Basketball zwischen Krise und Zukunftsplan",
-"bbw": "Euroleague - Auflösungserscheinungen gegen Olimpia Mailand: Krise des FC Bayern Basketball verschärft sich",
-"feat": [
-"comp:EuroLeague",
-"type:Meldung",
-"src:Abendzeitung München",
-"ger:Bayern Basketball",
-"ger:FC Bayern"
-],
-"parts": {
-"G": 30,
-"K": 11,
-"T": 4,
-"S": 0,
-"Q": 7,
-"C": 0
-},
-"score": 26
-},
-{
-"id": "511ebf8839",
-"t": "2026-12-11T19:44:14.186278+00:00",
-"title": "Franz Wagner News: Struggles with turnovers in loss",
-"bbw": "Orlando Magic - Gala von Neuzugang reicht nicht: Siegesserie reißt gegen die Bulls",
-"feat": [
-"comp:NBA",
-"type:Spiel",
-"src:RotoWire",
-"ger:Franz Wagner"
-],
-"parts": {
-"G": 40,
-"K": 15,
-"T": 8,
-"S": 0,
-"Q": 4,
-"C": 15
-},
-"score": 64
-},
-{
 "id": "efd813ee0c",
 "t": "2026-12-11T19:44:14.186278+00:00",
 "title": "Cavaliers’ James Harden Issues Stern Warning After Humiliating 50-Point Loss",
@@ -31787,5 +31744,47 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "70c7f46180",
+"t": "2027-01-02T05:36:10.139869+00:00",
+"title": "Mavericks rule out Cooper Flagg (arm) against Rockets",
+"bbw": "NBA - Auch ohne Cooper Flagg: Dallas Mavericks setzen Höhenflug fort und überraschen bei den Houston Rockets",
+"feat": [
+"comp:NBA",
+"type:Verletzung",
+"src:ESPN",
+"star:Cooper Flagg",
+"star:Flagg"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 16,
+"S": 10,
+"Q": 9,
+"C": 15
+},
+"score": 36
+},
+{
+"id": "31310525f4",
+"t": "2027-01-02T05:36:10.139869+00:00",
+"title": "Mavericks rout Rockets 114-104 despite missing usual starters",
+"bbw": "NBA - Auch ohne Cooper Flagg: Dallas Mavericks setzen Höhenflug fort und überraschen bei den Houston Rockets",
+"feat": [
+"comp:NBA",
+"type:Spiel",
+"src:TalkBasket"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 8,
+"S": 0,
+"Q": 5,
+"C": 0
+},
+"score": 17
 }
 ]
