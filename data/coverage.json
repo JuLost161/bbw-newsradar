@@ -1,26 +1,5 @@
 [
 {
-"id": "19e5c93514",
-"t": "2026-12-12T08:20:57.659556+00:00",
-"title": "NBA Cup, Jayson Tatum MVP dopo il calvario per l'infortunio: «Ho imparato a dare valore al presente»",
-"bbw": "\"Full Circle Moment\": Emotionaler Tatum zum MVP des NBA Cups gewählt",
-"feat": [
-"comp:NBA",
-"type:Verletzung",
-"src:Pianeta Basket",
-"star:Jayson Tatum"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 16,
-"S": 8,
-"Q": 4,
-"C": 0
-},
-"score": 31
-},
-{
 "id": "0b864c10d1",
 "t": "2026-12-12T08:57:43.065315+00:00",
 "title": "Virtus Bologna opens new arena with a 100-point performance",
@@ -31778,5 +31757,25 @@
 "C": 6
 },
 "score": 30
+},
+{
+"id": "fe2f75fb7d",
+"t": "2027-01-02T13:40:51.499068+00:00",
+"title": "Steph on the Warriors trading Draymond: 'It was obviously a shock'",
+"bbw": "\"War ein Schock\": Stephen Curry spricht erstmals über Draymond-Green-Trade der Golden State Warriors",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:ESPN"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 0,
+"Q": 9,
+"C": 15
+},
+"score": 42
 }
 ]
