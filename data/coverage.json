@@ -1,110 +1,5 @@
 [
 {
-"id": "58d931dd33",
-"t": "2026-12-11T22:11:03.060152+00:00",
-"title": "Breaking Down The Four-Player Pelicans/Nets Trade",
-"bbw": "NBA Trade: New Orleans schnappt sich Porter Jr. von den Nets",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Hoops Rumors"
-],
-"parts": {
-"G": 8,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 7,
-"C": 0
-},
-"score": 27
-},
-{
-"id": "f24a0f847d",
-"t": "2026-12-11T22:31:20.121286+00:00",
-"title": "Bonga shines as Panathinaikos wins Greek derby",
-"bbw": "Bonga überragend: Panathinaikos beendet Horrorserie gegen Olympiakos",
-"feat": [
-"comp:EuroLeague",
-"type:Spiel",
-"src:Euroleague Basketball",
-"ger:Bonga"
-],
-"parts": {
-"G": 24,
-"K": 11,
-"T": 8,
-"S": 0,
-"Q": 9,
-"C": 10
-},
-"score": 31
-},
-{
-"id": "f810dd336e",
-"t": "2026-12-12T01:02:45.804849+00:00",
-"title": "Wizards rumors: Anthony Davis not discussing extension with Washington amid trade rumors",
-"bbw": "NBA - Nächster Interessent für Anthony Davis: Neues Team bringt sich wohl in Stellung",
-"feat": [
-"comp:NBA",
-"type:Gerücht",
-"src:ClutchPoints",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 12,
-"S": 8,
-"Q": 4,
-"C": 15
-},
-"score": 72
-},
-{
-"id": "95338a0ce5",
-"t": "2026-12-12T04:13:44.938903+00:00",
-"title": "Bruka Denvera: Nagetsi primili 142 poena, Jokić kaže da mora da bude bolji",
-"bbw": "\"Das sind Ausreden\": Jokic spricht Klartext über Nuggets-Probleme",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Mozzart Sport",
-"star:Jokic",
-"star:Jokić"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 10,
-"Q": 4,
-"C": 15
-},
-"score": 40
-},
-{
-"id": "662ddfe53a",
-"t": "2026-12-12T06:02:22.566108+00:00",
-"title": "NBA: Nowitzki traut Wagner den nächsten Schritt zu",
-"bbw": "Dirk Nowitzki erklärt: So kann Franz Wagner noch gefährlicher werden",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:SPORT1",
-"ger:Nowitzki"
-],
-"parts": {
-"G": 30,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 6,
-"C": 0
-},
-"score": 54
-},
-{
 "id": "6c5b95a7f0",
 "t": "2026-12-12T06:22:48.451524+00:00",
 "title": "NBA Trade Rumors: Anthony Davis Braces For Potential Team Switch With Warriors & 2 Other Teams In Mix Amid Murky Contract Situation",
@@ -31784,5 +31679,109 @@
 "C": 0
 },
 "score": 24
+},
+{
+"id": "b87028fcb3",
+"t": "2027-01-02T10:59:57.903594+00:00",
+"title": "Warriors GM Reveals Draymond Green Reaction to Getting Traded",
+"bbw": "\"Ikone unserer Franchise\": Warriors verabschieden Green - und kündigen Zeremonie an",
+"feat": [
+"comp:NBA",
+"type:Transfer offiziell",
+"src:Yahoo Sports"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 20,
+"S": 0,
+"Q": 6,
+"C": 15
+},
+"score": 36
+},
+{
+"id": "799a8e4b1c",
+"t": "2027-01-02T10:59:57.903594+00:00",
+"title": "Boston e San Antonio inarrestabili! LeBron infinito, tripla doppia a 42 anni",
+"bbw": "NBA - Die meisten Triple-Doubles aller Zeiten: LeBron James geht noch einmal auf Legendenjagd",
+"feat": [
+"comp:NBA",
+"type:Kontroverse",
+"src:La Gazzetta dello Sport",
+"star:LeBron"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 4,
+"C": 0
+},
+"score": 29
+},
+{
+"id": "4b56bfd5e8",
+"t": "2027-01-02T10:59:57.903594+00:00",
+"title": "Curry 'still a little numb' over departure of Draymond",
+"bbw": "\"War ein Schock\": Stephen Curry spricht erstmals über Draymond-Green-Trade der Golden State Warriors",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:theScore",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 6,
+"C": 0
+},
+"score": 26
+},
+{
+"id": "a7516e5a49",
+"t": "2027-01-02T10:59:57.903594+00:00",
+"title": "LeBron James makes NBA history in his first game as a 42-year-old",
+"bbw": "NBA - Historisches Triple-Double für LeBron James- Celtics-Serie immer unheimlicher",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:BasketNews.com",
+"star:LeBron"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 8,
+"C": 6
+},
+"score": 25
+},
+{
+"id": "045142c0b7",
+"t": "2027-01-02T10:59:57.903594+00:00",
+"title": "Steph Curry Gets Real About Draymond and AD",
+"bbw": "\"War ein Schock\": Stephen Curry spricht erstmals über Draymond-Green-Trade der Golden State Warriors",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:BVM Sports",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 4,
+"C": 0
+},
+"score": 25
 }
 ]
