@@ -1,47 +1,5 @@
 [
 {
-"id": "161bcd0150",
-"t": "2026-12-11T20:08:30.273303+00:00",
-"title": "Magic's Franz Wagner: Struggles with turnovers in loss",
-"bbw": "Orlando Magic - Gala von Neuzugang reicht nicht: Siegesserie reißt gegen die Bulls",
-"feat": [
-"comp:NBA",
-"type:Spiel",
-"src:CBS Sports",
-"ger:Franz Wagner",
-"ger:Wagner"
-],
-"parts": {
-"G": 40,
-"K": 15,
-"T": 8,
-"S": 0,
-"Q": 7,
-"C": 15
-},
-"score": 77
-},
-{
-"id": "d92bb6570b",
-"t": "2026-12-11T21:26:22.400390+00:00",
-"title": "Reporting for NBA Today on a whirlwind Nets-Pelicans MPJ-Murphy trade agreement and where both teams go from here:",
-"bbw": "NBA Trade: New Orleans schnappt sich Porter Jr. von den Nets",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Shams Charania (via Bluesky)"
-],
-"parts": {
-"G": 8,
-"K": 15,
-"T": 4,
-"S": 0,
-"Q": 10,
-"C": 15
-},
-"score": 54
-},
-{
 "id": "700187b138",
 "t": "2026-12-11T21:26:22.400390+00:00",
 "title": "Panathinaikos end nearly six-year EuroLeague derby drought against Olympiacos",
@@ -31786,5 +31744,47 @@
 "C": 0
 },
 "score": 28
+},
+{
+"id": "3aeeae0247",
+"t": "2027-01-02T07:36:48.822930+00:00",
+"title": "LeBron, tras su triple doble inédito: \"Cuando era niño, todos querían hacer una sola cosa\"",
+"bbw": "NBA - Historisches Triple-Double für LeBron James- Celtics-Serie immer unheimlicher",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Mundo Deportivo (Baloncesto)",
+"star:LeBron"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 5,
+"C": 0
+},
+"score": 30
+},
+{
+"id": "68314f61a2",
+"t": "2027-01-02T07:36:48.822930+00:00",
+"title": "76ers’ LeBron James is already making history at 42 with record-breaking triple-double",
+"bbw": "NBA - Historisches Triple-Double für LeBron James- Celtics-Serie immer unheimlicher",
+"feat": [
+"comp:NBA",
+"type:Rekord",
+"src:Yahoo Sports",
+"star:LeBron"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 12,
+"S": 10,
+"Q": 6,
+"C": 6
+},
+"score": 25
 }
 ]
