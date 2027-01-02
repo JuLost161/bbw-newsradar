@@ -1,27 +1,5 @@
 [
 {
-"id": "700187b138",
-"t": "2026-12-11T21:26:22.400390+00:00",
-"title": "Panathinaikos end nearly six-year EuroLeague derby drought against Olympiacos",
-"bbw": "Isaac Bonga überragend: Panathinaikos beendet Horrorserie gegen Olympiakos im Gipfeltreffen",
-"feat": [
-"comp:EuroLeague",
-"type:Meldung",
-"src:BasketNews.com",
-"ger:Bonga",
-"ger:Isaac Bonga"
-],
-"parts": {
-"G": 26,
-"K": 11,
-"T": 4,
-"S": 0,
-"Q": 8,
-"C": 6
-},
-"score": 37
-},
-{
 "id": "ef896942c4",
 "t": "2026-12-11T21:50:54.985575+00:00",
 "title": "(VIDEO) Panathinaikos prekinuo crni niz, Isaac Bonga na MVP nivou",
@@ -31786,5 +31764,26 @@
 "C": 6
 },
 "score": 25
+},
+{
+"id": "e3a07624bd",
+"t": "2027-01-02T09:01:09.108171+00:00",
+"title": "\"Fue una jugada bastante mezquina por su parte. Nos dejó tirados\"",
+"bbw": "\"Mieser Zug\": Warriors-GM tritt gegen Porzinigs nach - der antwortet",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Mundo Deportivo (Baloncesto)",
+"star:Anthony Davis"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 8,
+"Q": 5,
+"C": 15
+},
+"score": 56
 }
 ]
