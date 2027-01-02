@@ -1,69 +1,5 @@
 [
 {
-"id": "6c5b95a7f0",
-"t": "2026-12-12T06:22:48.451524+00:00",
-"title": "NBA Trade Rumors: Anthony Davis Braces For Potential Team Switch With Warriors & 2 Other Teams In Mix Amid Murky Contract Situation",
-"bbw": "NBA - Nächster Interessent für Anthony Davis: Neues Team bringt sich wohl in Stellung",
-"feat": [
-"comp:NBA",
-"type:Gerücht",
-"src:Sportskeeda",
-"star:Anthony Davis"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 12,
-"S": 8,
-"Q": 4,
-"C": 15
-},
-"score": 70
-},
-{
-"id": "6b9ca116ce",
-"t": "2026-12-12T06:22:48.451524+00:00",
-"title": "Komentari na vest Bruka Denvera: Nagetsi primili 142 poena, Jokić kaže da mora da bude bolji",
-"bbw": "Streit zwischen Jokic und Gordon: \"Zeigen nicht die nötige Reife\"",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:Mozzart Sport",
-"star:Jokic",
-"star:Jokić"
-],
-"parts": {
-"G": 0,
-"K": 15,
-"T": 4,
-"S": 10,
-"Q": 4,
-"C": 15
-},
-"score": 38
-},
-{
-"id": "e057db7d13",
-"t": "2026-12-12T07:00:35.391381+00:00",
-"title": "Celtics' Jayson Tatum named Emirates NBA Cup MVP",
-"bbw": "Wemby fehlt die Hilfe: Abgezockte Celtics gewinnen NBA Cup",
-"feat": [
-"comp:NBA",
-"type:Meldung",
-"src:NBA.com",
-"star:Jayson Tatum"
-],
-"parts": {
-"G": 6,
-"K": 15,
-"T": 4,
-"S": 8,
-"Q": 8,
-"C": 15
-},
-"score": 73
-},
-{
 "id": "06f24dfc7d",
 "t": "2026-12-12T07:40:59.044557+00:00",
 "title": "Franz Wagner hat noch Luft nach oben: Nowitzki traut dem deutschen NBA-Star Großes zu",
@@ -31783,5 +31719,68 @@
 "C": 0
 },
 "score": 25
+},
+{
+"id": "b04cb05cc9",
+"t": "2027-01-02T11:19:57.274663+00:00",
+"title": "NBA roundup: Unstoppable Spurs and Wembanyama, Aldama pushes Dallas over Houston",
+"bbw": "NBA - Auch ohne Cooper Flagg: Dallas Mavericks setzen Höhenflug fort und überraschen bei den Houston Rockets",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Eurohoops",
+"star:Wembanyama"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 8,
+"C": 0
+},
+"score": 33
+},
+{
+"id": "dbb7444b4b",
+"t": "2027-01-02T11:19:57.274663+00:00",
+"title": "Curry will need time to process departure of dear friend Draymond Green",
+"bbw": "\"War ein Schock\": Stephen Curry spricht erstmals über Draymond-Green-Trade der Golden State Warriors",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:NBA.com",
+"star:Curry"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 8,
+"C": 15
+},
+"score": 30
+},
+{
+"id": "906f8f9c5b",
+"t": "2027-01-02T11:19:57.274663+00:00",
+"title": "LeBron, tras su triple doble inédito: \"Cuando era niño, todos querían hacer una sola cosa. Yo quería aprender a anotar, a pasar la pelota, a atrapar rebotes, a ser una triple amenaza\"",
+"bbw": "NBA - Historisches Triple-Double für LeBron James- Celtics-Serie immer unheimlicher",
+"feat": [
+"comp:NBA",
+"type:Meldung",
+"src:Mundo Deportivo (Baloncesto)",
+"star:LeBron"
+],
+"parts": {
+"G": 0,
+"K": 15,
+"T": 4,
+"S": 10,
+"Q": 5,
+"C": 0
+},
+"score": 28
 }
 ]
